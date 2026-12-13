@@ -618,7 +618,7 @@ def ends_ok(kind, q, page):
     return "no_period"
 
 
-CHECK_NUMBERS = "--check-numbers" in sys.argv
+CHECK_NUMBERS = "--no-check-numbers" not in sys.argv  # شغّال افتراضيًا؛ الفلاج بقى للإطفاء
 
 
 def number_order_ok(q, page):
@@ -870,6 +870,7 @@ def main(selftest=False):
     tail_notes = 0
     tail_note_ids = set()
     len_on_layer = []
+    num_on_layer = []
     two_claims = []
     warn_q2 = []
 
@@ -1072,10 +1073,24 @@ def main(selftest=False):
                     rule_bad.append((c.get("unit_id"), key, verdict, f"{nwords} كلمة · {kind or 'بلا وسم'} · {why}"))
             # عيب (د): ترتيب الأرقام ونقطة مضافة — تقرير يحتاج عين، مش FAIL.
             if CHECK_NUMBERS and not is_caption:
+                _layer = code_kind(code)
+                _weak = _layer in ("reconstructed", "decoded_layer", "text_layer_broken")
+                # عدّاد لوحده مش كفاية: البطاقة لازم تبقى باسمها في طابور المراجعة،
+                # وإلا الـ٢٢٠ رقم بيدفنوا الغلط الحقيقي اللي جوّاهم.
                 if not number_order_ok(qtxt, hit_page):
-                    numorder_bad.append((c.get("unit_id"), key, "ترتيب الأرقام", qtxt[:60]))
+                    if _weak:
+                        num_on_layer.append((c.get("unit_id"), "ترتيب الأرقام", str(code), _layer))
+                        needs_visual.append((c.get("unit_id"), key, str(code), str(page_no),
+                                             qtxt[:200], "ترتيب الأرقام", "text_layer_absent"))
+                    else:
+                        numorder_bad.append((c.get("unit_id"), key, "ترتيب الأرقام", qtxt[:60]))
                 if added_period(qtxt, hit_page):
-                    fakeperiod_bad.append((c.get("unit_id"), key, "نقطة مضافة", qtxt[-60:]))
+                    if _weak:
+                        num_on_layer.append((c.get("unit_id"), "نقطة مضافة", str(code), _layer))
+                        needs_visual.append((c.get("unit_id"), key, str(code), str(page_no),
+                                             qtxt[:200], "نقطة مضافة", "text_layer_absent"))
+                    else:
+                        fakeperiod_bad.append((c.get("unit_id"), key, "نقطة مضافة", qtxt[-60:]))
             # printed_caption: تعليق شكل/جدول مطبوع — مش جملة، ومش لازم ينتهي بنقطة.
             # النوع ده وحده بيتخطى شرط آخر محرف (قرار الفاضل ١١ ديسمبر ٢٠٢٦).
             if is_caption:
@@ -1203,14 +1218,14 @@ def main(selftest=False):
         # والبطاقة اللي فشلت فعلاً مكانها في آخر القايمة، فماحدش كان بيعرف مين هي.
         for uid, key, state, detail in hard_bad[:20]:
             print(f"✗ {uid} · {key} · {state} — {detail}")
-        print(f"RESULT: FAIL — {len(hard_bad)} اقتباس مش في صفحته (اتقاس {measured}) · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed={len(hard_bad)} · منها {len(bad) - len(hard_bad)} محتاج عين (text_layer_absent: الطبقة مش مرجع، مش اقتباس غلط) · الدين {debt} · مطابق على طبقة مساعدة: {helper_hits} · نهاية مش مثبتة (تسامح): {tail_notes} · حكم طول على طبقة مش مرجع: {len(len_on_layer)}")
+        print(f"RESULT: FAIL — {len(hard_bad)} اقتباس مش في صفحته (اتقاس {measured}) · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed={len(hard_bad)} · منها {len(bad) - len(hard_bad)} محتاج عين (text_layer_absent: الطبقة مش مرجع، مش اقتباس غلط) · الدين {debt} · مطابق على طبقة مساعدة: {helper_hits} · نهاية مش مثبتة (تسامح): {tail_notes} · حكم طول على طبقة مش مرجع: {len(len_on_layer)} · حكم أرقام على طبقة مش مرجع: {len(num_on_layer)}")
         return 1
     if bad:
         print(f"WARN محتاج عين: {len(bad)} اقتباس · text_layer_absent — الطبقة مش مرجع، مش اقتباس غلط")
     if measured == 0:
         print(f"RESULT: NOT_MEASURED — مفيش تغيير في نطاق البوابة (اتقاس ٠ · الدين {debt} · مش قابل للقياس {not_measured})")
         return 0
-    print(f"RESULT: OK — الدين {debt} · اتقاس {measured} · مش قابل للقياس {not_measured} · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed=0 · مطابق على طبقة مساعدة (مش طبقة PDF): {helper_hits} · نهاية مش مثبتة (تسامح): {tail_notes} · حكم طول على طبقة مش مرجع: {len(len_on_layer)}")
+    print(f"RESULT: OK — الدين {debt} · اتقاس {measured} · مش قابل للقياس {not_measured} · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed=0 · مطابق على طبقة مساعدة (مش طبقة PDF): {helper_hits} · نهاية مش مثبتة (تسامح): {tail_notes} · حكم طول على طبقة مش مرجع: {len(len_on_layer)} · حكم أرقام على طبقة مش مرجع: {len(num_on_layer)}")
     return 0
 
 
