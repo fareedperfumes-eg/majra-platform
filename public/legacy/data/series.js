@@ -116564,7 +116564,7 @@ window.SERIES = {
      "material": [
       {
        "n": null,
-       "title": "Paul's Online Math Notes — ⁦§1.1⁩ (التعريفات والرتبة والشروط)",
+       "title": "Paul's Online Math Notes — ⁦§1.1⁩ (التعريفات والرتبة والشروط) · مرجع محمي (حقوق محفوظة) مش أساس للنص · الموقع مش كتاب مطبوع ومش عندنا نسخة منه",
        "topic": "",
        "n_verified": false,
        "doc": "Paul's Online Math Notes",
@@ -116572,7 +116572,7 @@ window.SERIES = {
       },
       {
        "n": null,
-       "title": "Paul's Online Math Notes — ⁦§1.2⁩ (حقل الاتجاهات)",
+       "title": "Paul's Online Math Notes — ⁦§1.2⁩ (حقل الاتجاهات) · مرجع محمي (حقوق محفوظة) مش أساس للنص · الموقع مش كتاب مطبوع ومش عندنا نسخة منه",
        "topic": "",
        "n_verified": false,
        "doc": "Paul's Online Math Notes",
@@ -116635,7 +116635,7 @@ window.SERIES = {
       },
       {
        "t": "p",
-       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة فيه بالفصل مش بالصفحة."
+       "ar": "المرجع ده موقع، مش كتاب مطبوع، ومش متاح عندنا كنسخة محفوظة، فالإحالة فيه بالفصل مش بالصفحة."
       },
       {
        "t": "h",
@@ -168543,7 +168543,7 @@ window.SERIES = {
      "material": [
       {
        "n": 53,
-       "title": "QGIS Desktop 3.44 User Guide — الفصل 6 أنظمة الإحداثيات — ص113 إلى ص115",
+       "title": "QGIS Desktop 3.44 User Guide — الفصل 6 أنظمة الإحداثيات — ص113 إلى ص115 · مرجع للفكرة مش أساس — صفر تطابق حرفي وصفر أشكال · الترخيص GNU FDL 1.3+ (كوبي-ليفت)",
        "topic": "",
        "n_verified": true
       }
@@ -174643,7 +174643,7 @@ window.SERIES = {
      "material": [
       {
        "n": 53,
-       "title": "QGIS Desktop 3.44 User Guide — الفصل 18 تخطيط الخرائط — ص747 إلى ص748",
+       "title": "QGIS Desktop 3.44 User Guide — الفصل 18 تخطيط الخرائط — ص747 إلى ص748 · مرجع للفكرة مش أساس — صفر تطابق حرفي وصفر أشكال · الترخيص GNU FDL 1.3+ (كوبي-ليفت)",
        "topic": "",
        "n_verified": true,
        "source_verified": true
