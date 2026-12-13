@@ -562,7 +562,7 @@ def _plain(quote, cp):
 #   short_item    : بند مرقّم كامل — ٤ كلمات على الأقل، بينتهي بنقطة على الصفحة، ورقمه جنبه في الأصل.
 #   long_sentence : جملة كاملة واحدة — لحد ٤٥ كلمة، مفيش قطع ومفيش «…»، وبتقف جملة على الصفحة.
 QMIN_WORDS = 6
-QMIN_SHORT_ITEM = 4
+QMIN_SHORT_ITEM = 5  # قرار المالك ١٣ ديسمبر ٢٠٢٦: ٥ مش ٤
 QMAX_WORDS = 15
 QMAX_LONG_SENTENCE = 45
 SENT_END = ".?!؟"
