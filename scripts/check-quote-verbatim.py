@@ -498,6 +498,20 @@ def compare(quote, page_norm, page_raw=None):
             st2 = "ok"
     if st2 == "ok":
         return "ok_norm", ""
+
+    # عيب (أ): الطبقة المفكوكة بتحصر اللاتيني بين ⟦⟧ (منصوص عليه في docs/reference-text.csv)
+    # وبتكتبه مشوّهًا: «⟦Bypass Builr+In⟧» مقابل «Built-In Bypass»، و«⟦Pre+Filrer⟧» مقابل
+    # «Pre-Filter»، والأقواس بتتقلب «)اختياري(». العربي هو الحكم؛ اللاتيني جوّه ⟦⟧ معلن إنه
+    # غير موثوق وبيتقرا من الصورة — فالمقارنة بتشيل اللاتيني من النصين، والنتيجة «ok_latin»
+    # بتتحسب مطابقة وبتدخل طابور العين بسببها، مش رفض.
+    if page_raw is not None and "⟦" in str(page_raw):
+        # اللاتيني بيتشال **قبل** canon: canon بيشيل المسافات، فلو اتشال بعدها بتفضل
+        # مسافة مكان الكلمة اللاتينية في نص وبتختفي من التاني والمقارنة بتفشل.
+        cp3 = canon(re.sub(r"[A-Za-z]+", " ", page_norm))
+        q3 = canon(re.sub(r"[A-Za-z]+", " ", norm(quote)))
+        st3, _d3 = _plain(q3, cp3)
+        if st3 == "ok":
+            return "ok_latin", ""
     # الطبقة التالتة: فصل التشكيل بمسافة في الطبقة (على النص الخام)
     if page_raw is not None:
         cp3 = canon(dia_norm(page_raw))
@@ -911,6 +925,7 @@ def main(selftest=False):
     helper_hits = 0
     normalised_hits = 0
     dia_hits = 0
+    latin_hits = 0
     short_item_hits = 0
     long_hits = 0
     caption_hits = 0
@@ -1013,7 +1028,7 @@ def main(selftest=False):
             for _idx, page_norm in enumerate(cands):
                 raw = cands_raw[_idx] if _idx < len(cands_raw) else None
                 state, detail = compare(val, page_norm, raw)
-                if state in ("ok", "ok_norm", "ok_dia"):
+                if state in ("ok", "ok_norm", "ok_dia", "ok_latin"):
                     hit_page = cands_raw[_idx] if _idx < len(cands_raw) else page_norm
                     if state == "ok_norm":
                         layer_hits.append(("normalised", c.get("unit_id"), key, str(val).strip(),
@@ -1022,7 +1037,7 @@ def main(selftest=False):
                         layer_hits.append(("diacritics", c.get("unit_id"), key, str(val).strip(),
                                            "", code, page_no))
                     break
-            if state in ("ok", "ok_norm", "ok_dia") and code_kind(code) not in ("native", ""):
+            if state in ("ok", "ok_norm", "ok_dia", "ok_latin") and code_kind(code) not in ("native", ""):
                 # قرار المالك ١١ ديسمبر ٢٠٢٦: المرجع النصي المفكوك مساعد للقراية مش مرجع
                 # للتحقق. المطابقة عليه بتتعدّ، بس بتتعدّ في عدّاد لوحده — لأن البطاقة
                 # ممكن تكون اتبنت من نفس النص، فالتحقق ده دائري ومش دليل.
@@ -1033,6 +1048,11 @@ def main(selftest=False):
                 normalised_hits += 1
             elif state == "ok_dia":
                 dia_hits += 1
+            elif state == "ok_latin":
+                # اللاتيني اتشال من المقارنة (طبقة مكسورة) — العربي مطابق، واللاتيني محتاج عين.
+                latin_hits += 1
+                needs_visual.append((c.get("unit_id"), key, str(code), str(page_no),
+                                     str(val).strip(), "ok_latin", "latin_in_broken_layer"))
             else:
                 # الحروف المتشابهة (ى/ي · ة/ه) بتتقلب في أي نص مستخرج — والمرجع المفكوك نفسه
                 # دقته ٩٩.٦٨٪. فاللي بيفرق في الحروف دي بس مبيعدّيش ومبيترفضش: بيتحط في
@@ -1304,7 +1324,7 @@ def main(selftest=False):
     if measured == 0:
         print(f"RESULT: NOT_MEASURED — مفيش تغيير في نطاق البوابة (اتقاس ٠ · الدين {debt} · مش قابل للقياس {not_measured})")
         return 0
-    print(f"RESULT: OK — الدين {debt} · اتقاس {measured} · مش قابل للقياس {not_measured} · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed=0 · مطابق على طبقة مساعدة (مش طبقة PDF): {helper_hits} · نهاية مش مثبتة (تسامح): {tail_notes} · حكم طول على طبقة مش مرجع: {len(len_on_layer)} · حكم أرقام على طبقة مش مرجع: {len(num_on_layer)}")
+    print(f"RESULT: OK — الدين {debt} · اتقاس {measured} · مش قابل للقياس {not_measured} · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} latin={latin_hits} failed=0 · مطابق على طبقة مساعدة (مش طبقة PDF): {helper_hits} · نهاية مش مثبتة (تسامح): {tail_notes} · حكم طول على طبقة مش مرجع: {len(len_on_layer)} · حكم أرقام على طبقة مش مرجع: {len(num_on_layer)}")
     return 0
 
 
