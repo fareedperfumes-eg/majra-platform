@@ -4,6 +4,7 @@ import { iso } from "@/lib/bidi";
 import { notFound } from "next/navigation";
 import { allEpisodes, episodeById, seasonOf } from "@/data/series";
 import { seriesVideo, seriesPoster } from "@/data/series-videos";
+import { unitExplainers } from "@/data/unit-explainers";
 import { VideoFrame } from "@/components/series/VideoFrame";
 import { ar } from "@/lib/ar";
 import { formatClock } from "@/lib/format";
@@ -176,6 +177,11 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
                 </Link>
                 <span className="text-[10px] text-muted">في المسار</span>
                 {u.part_status ? <span className="chip border-warn/40 bg-warn/10 text-warn">جزئي</span> : null}
+                {unitExplainers[u.code] ? (
+                  <Link href={`/unit/${u.code}/#extra`} className="text-[11px] font-bold text-accent-strong hover:underline">
+                    شرح إضافي على الوحدة
+                  </Link>
+                ) : null}
               </li>
             ))}
           </ul>

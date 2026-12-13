@@ -7,6 +7,7 @@ import { cardsFor, unitCardStats } from "@/data/cards";
 import { UnitCards } from "@/components/units/UnitCards";
 import { courseOfUnit, courseMeta, lessonsByCourse } from "@/data/track-lessons";
 import { ar, arCount } from "@/lib/ar";
+import { unitExplainers } from "@/data/unit-explainers";
 
 type UnitMeta = { code: string; title: string; series: string; seriesAr: string; index: number };
 
@@ -36,6 +37,19 @@ const episodesByUnit = (() => {
   return map;
 })();
 
+/** الحد المعلن للوحدة: مكتوب في الحلقة على الوحدة نفسها (units[].declared_limit). */
+const declaredLimitByUnit = (() => {
+  const map = new Map<string, string>();
+  for (const season of seasons) {
+    for (const ep of season.episodes ?? []) {
+      for (const u of ep.units ?? []) {
+        if (u.declared_limit) map.set(u.code, u.declared_limit);
+      }
+    }
+  }
+  return map;
+})();
+
 export function generateStaticParams() {
   return units.map((u) => ({ code: u.code }));
 }
@@ -56,6 +70,8 @@ export default async function UnitPage({ params }: { params: Promise<{ code: str
   const trackLessons = course ? lessonsByCourse[course] ?? [] : [];
   const trackPublished = trackLessons.filter((l) => l.published);
   const eps = episodesByUnit.get(code) ?? [];
+  const declaredLimit = declaredLimitByUnit.get(code) ?? null;
+  const explainer = unitExplainers[code] ?? null;
   const idx = units.findIndex((x) => x.code === code);
   const prev = idx > 0 ? units[idx - 1] : null;
   const next = idx < units.length - 1 ? units[idx + 1] : null;
@@ -76,6 +92,39 @@ export default async function UnitPage({ params }: { params: Promise<{ code: str
           {cards.length ? <> · {arCount(cards.length, "بطاقة", "بطاقات", "بطاقة")}</> : null}
         </p>
       </header>
+
+      {declaredLimit ? (
+        <section className="card p-4">
+          <h2 className="font-display text-[14px] font-bold text-ink">حدّ الوحدة المعلن</h2>
+          <p className="mt-2 max-w-2xl text-[12.5px] leading-8 text-ink">{declaredLimit}</p>
+          <p className="mt-2 text-[11px] text-muted">
+            الحد مكتوب بالاسم على الوحدة، مش تغطية ناقصة بلا إعلان: اللي مش موجود هنا معروف ومعلن.
+          </p>
+        </section>
+      ) : null}
+
+      {explainer ? (
+        <section id="extra" className="card p-4 scroll-mt-24">
+          <h2 className="font-display text-[15px] font-extrabold text-ink">شرح إضافي على الوحدة</h2>
+          <p className="mt-2 max-w-2xl text-[12.5px] leading-8 text-ink">{explainer.intro}</p>
+          <ol className="mt-4 space-y-4">
+            {explainer.scenes.map((sc) => (
+              <li key={sc.n} className="rounded-lg border border-line/70 p-3">
+                <div className="flex flex-wrap items-baseline gap-2">
+                  <span className="num rounded bg-majra-navy px-1.5 py-0.5 font-mono text-[10px] font-bold text-majra-aqua">{ar(sc.n)}</span>
+                  <h3 className="font-display text-[13.5px] font-bold text-ink">{sc.title}</h3>
+                </div>
+                <p className="mt-1.5 text-[12.5px] leading-8 text-ink">{sc.body}</p>
+                <p className="mt-1 text-[11.5px] leading-7 text-muted">
+                  <span className="font-bold text-accent-strong">لو اتعمل رسم: </span>
+                  {sc.screen}
+                </p>
+                <p className="mt-1 text-[11px] leading-6 text-muted">المصدر: {sc.source}</p>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ) : null}
 
       {cards.length ? (
         <section>

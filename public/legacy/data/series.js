@@ -5074,7 +5074,8 @@ window.SERIES = {
        "code": "20-09",
        "title": "تركيب خطوط الأنابيب",
        "part": true,
-       "part_status": "declared_boundary"
+       "part_status": "declared_boundary",
+       "declared_limit": "الحد المعلن: الحلقة مش بتغطي الوصلات واللحام، ولا ضغط اختبار خط المواسير ومدة تثبيته. السبب إن الاتنين في معايير محفوظة الحقوق (AWWA C600 وNFPA 24) مش في مكتبتنا، ومفيش مصدر حر منشور فيهم عندنا."
       }
      ],
      "material": [
@@ -167558,7 +167559,8 @@ window.SERIES = {
        "code": "21-03",
        "title": "AutoCAD",
        "part": true,
-       "part_status": "declared_boundary"
+       "part_status": "declared_boundary",
+       "declared_limit": "الحد المعلن: الحلقة مش شرح لبرنامج AutoCAD نفسه. دليل البرنامج ملك Autodesk ومش حر، فالإسناد من معيار CAD حكومي أمريكي للممارسة: محتوى الملف وأنواعه وقواعد الطبقات."
       }
      ],
      "material": [
@@ -168537,7 +168539,8 @@ window.SERIES = {
        "code": "21-05",
        "title": "GIS وQGIS وArcGIS",
        "part": true,
-       "part_status": "declared_boundary"
+       "part_status": "declared_boundary",
+       "declared_limit": "الحد المعلن: الحلقة مش بتغطي ArcGIS لأنه برنامج تجاري. وترخيص دليل QGIS اللي اتبنت عليه لسه غير متحقَّق عندنا، فهو مرجع ثانوي مش أساسي."
       }
      ],
      "material": [
@@ -172053,7 +172056,8 @@ window.SERIES = {
        "code": "21-14",
        "title": "Revit وBIM",
        "part": true,
-       "part_status": "declared_boundary"
+       "part_status": "declared_boundary",
+       "declared_limit": "الحد المعلن: الحلقة مش شرح لبرنامج Revit. دليله ملك Autodesk ومش حر، فالإسناد من دليل VA لـBIM: العملية والمعايير، مش البرنامج."
       }
      ],
      "material": [
@@ -173445,7 +173449,8 @@ window.SERIES = {
        "code": "21-16",
        "title": "MATLAB والحسابات العددية",
        "part": true,
-       "part_status": "declared_boundary"
+       "part_status": "declared_boundary",
+       "declared_limit": "الحد المعلن: الحلقة مش بتغطي واجهة MATLAB ولا Simulink ولا الـToolboxes التجارية، وكلها ملك MathWorks ومش حر. الحسابات العددية بتتشرح على SciPy، وهي نفس الحسابات بأدوات مفتوحة."
       }
      ],
      "material": [

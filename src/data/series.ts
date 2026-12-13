@@ -26,7 +26,7 @@ export type EpisodeNumber = {
 export type EpisodeRule = { rule: string; src: string; phrasing?: "own"; basis?: string };
 export type ScriptScene = { n: number; dur: number; vo: string; screen: string };
 export type EpisodeQuiz = { q: string; options: string[]; a: number; why: string };
-export type EpisodeUnit = { code: string; title: string; part: boolean; part_status?: string };
+export type EpisodeUnit = { code: string; title: string; part: boolean; part_status?: string; declared_limit?: string };
 export type EpisodeLink = { series: string; ep: number; title: string };
 
 export type Episode = {
@@ -4773,7 +4773,8 @@ export const seasons: Season[] = [
             "code": "20-09",
             "title": "تركيب خطوط الأنابيب",
             "part": true,
-            "part_status": "declared_boundary"
+            "part_status": "declared_boundary",
+            "declared_limit": "الحد المعلن: الحلقة مش بتغطي الوصلات واللحام، ولا ضغط اختبار خط المواسير ومدة تثبيته. السبب إن الاتنين في معايير محفوظة الحقوق (AWWA C600 وNFPA 24) مش في مكتبتنا، ومفيش مصدر حر منشور فيهم عندنا."
           }
         ],
         "transcript": [
@@ -150907,7 +150908,8 @@ export const seasons: Season[] = [
             "code": "21-03",
             "title": "AutoCAD",
             "part": true,
-            "part_status": "declared_boundary"
+            "part_status": "declared_boundary",
+            "declared_limit": "الحد المعلن: الحلقة مش شرح لبرنامج AutoCAD نفسه. دليل البرنامج ملك Autodesk ومش حر، فالإسناد من معيار CAD حكومي أمريكي للممارسة: محتوى الملف وأنواعه وقواعد الطبقات."
           }
         ],
         "transcript": [
@@ -151768,7 +151770,8 @@ export const seasons: Season[] = [
             "code": "21-05",
             "title": "GIS وQGIS وArcGIS",
             "part": true,
-            "part_status": "declared_boundary"
+            "part_status": "declared_boundary",
+            "declared_limit": "الحد المعلن: الحلقة مش بتغطي ArcGIS لأنه برنامج تجاري. وترخيص دليل QGIS اللي اتبنت عليه لسه غير متحقَّق عندنا، فهو مرجع ثانوي مش أساسي."
           }
         ],
         "transcript": [
@@ -154824,7 +154827,8 @@ export const seasons: Season[] = [
             "code": "21-14",
             "title": "Revit وBIM",
             "part": true,
-            "part_status": "declared_boundary"
+            "part_status": "declared_boundary",
+            "declared_limit": "الحد المعلن: الحلقة مش شرح لبرنامج Revit. دليله ملك Autodesk ومش حر، فالإسناد من دليل VA لـBIM: العملية والمعايير، مش البرنامج."
           }
         ],
         "transcript": [
@@ -156091,7 +156095,8 @@ export const seasons: Season[] = [
             "code": "21-16",
             "title": "MATLAB والحسابات العددية",
             "part": true,
-            "part_status": "declared_boundary"
+            "part_status": "declared_boundary",
+            "declared_limit": "الحد المعلن: الحلقة مش بتغطي واجهة MATLAB ولا Simulink ولا الـToolboxes التجارية، وكلها ملك MathWorks ومش حر. الحسابات العددية بتتشرح على SciPy، وهي نفس الحسابات بأدوات مفتوحة."
           }
         ],
         "transcript": [
