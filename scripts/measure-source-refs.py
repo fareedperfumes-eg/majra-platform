@@ -9,7 +9,20 @@
 import json, glob, re, collections, argparse, os
 
 # صفحة مطبوعة: «ص 30» · «ص II-2-1» · «p.299» · «630-4.34»
-PAGE = re.compile(r"(?:ص\s*[0-9٠-٩]|ص\s*[IVXivx]|ص\s*[A-Z]-|\bp\.\s*[0-9]|\bpp\.\s*[0-9]|\bpage\s*[0-9]|[0-9]+-[0-9]+\.[0-9]+|[0-9]+\s*ص)")
+# صيغ الصفحة اللي شفناها في الشجرة فعلًا. كل صيغة جديدة بتتضاف هنا بعد ما تتشوف،
+# مش بعد ما تتفوّت: «ص من 1 إلى 15» و«ص DG1.1» اتفوّتوا مرة وحسبوا ناقصين وهما موجودين.
+PAGE = re.compile(
+    r"(?:"
+    r"ص\s*من\s*[0-9٠-٩]+"      # ص من 1 إلى 15
+    r"|ص\s*[0-9٠-٩]"            # ص 30
+    r"|ص\s*[IVXivx]"            # ص II-2-1 · ص xxiii
+    r"|ص\s*[A-Z]-"              # ص A-3
+    r"|ص\s*[A-Z]{1,3}[0-9]"     # ص DG1.1
+    r"|\bp{1,2}\.\s*[0-9]"      # p.299 · pp.12
+    r"|\bpage\s*[0-9]"
+    r"|[0-9]+-[0-9]+\.[0-9]+"    # 630-4.34
+    r"|[0-9]+\s*ص"
+    r")")
 
 def kind(sr):
     s = str(sr or "").strip()
@@ -18,6 +31,8 @@ def kind(sr):
     if s.startswith("مش ادعاء") or s.startswith("مفهوم"): return "noclaim"
     if s.startswith("فجوة"): return "gap"
     if s.startswith("قياس داخلي"): return "measure"
+    # موضع مسمّى بغير صفحة، ومكتوب على البطاقة: ورقة محطة CSV، أو وثيقة بلا ترقيم مطبوع.
+    if "بلا ترقيم" in s or "ورقة CSV" in s: return "sheet"
     if "بلا إسناد" in s or s == "بلا مصدر" or s.startswith("إرشاد"): return "authored"
     if PAGE.search(s): return "page"
     if re.match(r"^(?:كود|الوثيقة|دليل|تقرير)\b", s): return "doc_nopage"
@@ -29,7 +44,7 @@ for f in sorted(glob.glob(os.path.join(a.root, "content/encyclopedia/v*/*/cards.
     v = f.split("/")[-3]
     for c in json.load(open(f, encoding="utf-8"))["cards"]:
         vols[v][kind(c.get("source_ref"))] += 1
-cols = ["page", "doc_nopage", "internal", "authored", "noclaim", "gap", "measure", "none", "unknown"]
+cols = ["page", "sheet", "doc_nopage", "internal", "authored", "noclaim", "gap", "measure", "none", "unknown"]
 tot = collections.Counter()
 print("| vol | cards | " + " | ".join(cols) + " | page% | internal% |")
 for v in sorted(vols, key=lambda x: int(x[1:])):

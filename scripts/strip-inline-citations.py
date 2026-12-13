@@ -78,11 +78,16 @@ def main():
         for old, new in edits:
             o = json.dumps(old, ensure_ascii=False)[1:-1]
             n = json.dumps(new, ensure_ascii=False)[1:-1]
-            if o in raw:
+            cnt = raw.count(o)
+            if cnt == 1:
                 raw = raw.replace(o, n, 1)
                 applied += 1
-            else:
+            elif cnt == 0:
                 print(f"تحذير: النص مش موجود في {os.path.relpath(f, root)} — {old[:50]}")
+            else:
+                # نص مكرر في نفس الملف: replace(count=1) بياخد الأول، يعني ممكن يعدّل
+                # بطاقة غير اللي في دماغنا. التعديل بيروح مراجعة يدوية.
+                print(f"تحذير: النص مكرر {cnt} مرات في {os.path.relpath(f, root)} — مراجعة يدوية: {old[:60]}")
         if applied != len(edits):
             print(f"تحذير: {os.path.relpath(f, root)} — اتطبّق {applied} من {len(edits)}، الملف مش هيتكتب")
             continue
