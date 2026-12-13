@@ -105,7 +105,7 @@
    "title": "ماذا يلزم لمضاعفة العائد",
    "body": "لمضاعفة العائد نظريًا يجب زيادة قطر البئر نحو ٩٠ ضعفًا في الأرتيزي، ونحو ٤٥ ضعفًا في غير الأرتيزي.",
    "source_ref": "كود 104 · ص 168",
-   "quote": "To theoretically double the yield within these parameters would require increasing the diameter of the well in the artesian aquifer about 90 times and in the unconfined aquifer about 45 times. (Ground Water Manual, p.168)",
+   "quote": "To theoretically double the yield within these parameters would require increasing the diameter of the well in the artesian aquifer about 90 times and in the unconfined aquifer about 45 times.",
    "verified_by": "unverified"
   },
   {
@@ -163,7 +163,7 @@
    "title": "في غير الأرتيزي",
    "body": "الزيادة في السعة النوعية محدودة، وقدرها يتوقف على مقدار الهبوط، ويُفضّل ألا يتجاوز الهبوط ٦٠ إلى ٦٥% من سماكة الخزان.",
    "source_ref": "كود 104 · ص 169",
-   "quote": "the increase in specific capacity is limited depending on the amount of drawdown experienced and the desirability of limiting it to 60 to 65 percent of the aquifer thickness. (p.169)",
+   "quote": "the increase in specific capacity is limited depending on the amount of drawdown experienced and the desirability of limiting it to 60 to 65 percent of the aquifer thickness.",
    "verified_by": "unverified"
   },
   {
@@ -722,7 +722,7 @@
    "title": "سعة تزيد مع التصريف",
    "body": "سعة نوعية تزيد مع التصريف في بئر جديد تعني تطويرًا غير كافيًا، لا أن البئر أفضل عند تصريف أعلى. وفي البئر القديم تنقص السعة مع التصريف وطول زمن الضخ.",
    "source_ref": "كود 104 · ص 299",
-   "quote": "If a step test of a new well shows increasing specific capacity with increasing discharge, it probably indicates that the well is continuing to develop and that the original development was inadequate. … The specific capacity of wells declines with increasing discharge and length of pumping time. (p.299)",
+   "quote": "If a step test of a new well shows increasing specific capacity with increasing discharge, it probably indicates that the well is continuing to develop and that the original development was inadequate. … The specific capacity of wells declines with increasing discharge and length of pumping time.",
    "verified_by": "unverified"
   },
   {
@@ -757,7 +757,7 @@
    "title": "من أين يأتي التدهور",
    "body": "أسباب تدهور البئر: ترسيب القشور على المصفاة، وانسداد الخزان والحصى، وعوامل مشابهة.",
    "source_ref": "كود 104 · ص 299",
-   "quote": "The yield of most wells declines with use because of general deterioration of the well through buildup of encrustation on screens, plugging of aquifers and gravel packs, and other similar factors. (p.299)",
+   "quote": "The yield of most wells declines with use because of general deterioration of the well through buildup of encrustation on screens, plugging of aquifers and gravel packs, and other similar factors.",
    "verified_by": "unverified"
   },
   {

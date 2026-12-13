@@ -34,11 +34,24 @@ console.log("▸ 1b/3 بوابات ما بعد البناء (postbuild)");
 run("npm run postbuild");
 
 console.log("▸ 2/3 تجهيز مجلد النشر");
-fs.rmSync(DEPLOY, { recursive: true, force: true });
+// قرار المالك ١٤ ديسمبر ٢٠٢٦: السكربت كان بيمسح .deploy كله كل مرة، فكل دفعة كانت
+// بتبدأ مستودع جديد وترفع الموقع كله من الصفر — والدفع بياخد دقيقة+ وبيتقطع.
+// بنسيب .git ونمسح المحتوى بس، فالدفع بيبقى تدريجي (الملفات اللي اتغيرت بس).
+const keepGit = fs.existsSync(path.join(DEPLOY, ".git"));
+if (keepGit) {
+  for (const name of fs.readdirSync(DEPLOY)) {
+    if (name === ".git") continue;
+    fs.rmSync(path.join(DEPLOY, name), { recursive: true, force: true });
+  }
+} else {
+  fs.rmSync(DEPLOY, { recursive: true, force: true });
+}
 fs.cpSync(OUT, DEPLOY, { recursive: true });
 fs.writeFileSync(path.join(DEPLOY, ".nojekyll"), "");
-run(`git init -q`, { cwd: DEPLOY });
-run(`git checkout -q -b gh-pages`, { cwd: DEPLOY });
+if (!keepGit) {
+  run(`git init -q`, { cwd: DEPLOY });
+  run(`git checkout -q -b gh-pages`, { cwd: DEPLOY });
+}
 run(`git add -A`, { cwd: DEPLOY });
 run(
   `git -c user.name="majra-deploy" -c user.email="deploy@majra.local" commit -q -m "deploy ${new Date().toISOString()}"`,
@@ -55,7 +68,18 @@ if (!token) {
 }
 
 console.log("▸ 3/3 دفع gh-pages");
-run(`git push --force -q https://x-access-token:${token}@github.com/${OWNER_REPO}.git gh-pages`, {
-  cwd: DEPLOY,
-});
+// دفع بيقطع = حالة نص-half للمشغّل، مش للمستودع (الدفع ذرّي). لو فشل بنقول بالظبط
+// إيه اللي فاضل بدل ما نسيب اللي بيقرا اللوج يخمّن.
+try {
+  run(`git push --force -q https://x-access-token:${token}@github.com/${OWNER_REPO}.git gh-pages`, {
+    cwd: DEPLOY,
+  });
+} catch (e) {
+  console.error(
+    "\n✗ دفع gh-pages فشل أو اتقطع. المستودع نفسه سليم (الدفع ذرّي)، والناتج جاهز في .deploy.",
+  );
+  console.error(`  الفاضل أمر واحد:\n  git -C .deploy push --force https://x-access-token:<TOKEN>@github.com/${OWNER_REPO}.git gh-pages`);
+  console.error(`  السبب: ${String(e.message).split("\n")[0]}`);
+  process.exit(1);
+}
 console.log(`\n✓ اتنشر. https://fareedperfumes-eg.github.io${BASE_PATH}/`);

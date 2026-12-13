@@ -109,7 +109,7 @@
    "title": "حد صحي: الكروم ٠٫٠٥ ملغم/لتر",
    "body": "قيمة الكروم في جدول المواد ذات المنشأ الطبيعي ٥٠ ميكروغرام/لتر أي ٠٫٠٥ ملغم/لتر، وهي حد صحي. وللزرنيخ والفلورايد بطاقتاهما، فلا تُجمع ثلاث مواد في بطاقة رقم واحدة.",
    "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
-   "quote": "Chromium 50 0.05 For total chromium (جدول ٨.٩، ص192)",
+   "quote": "Chromium 50 0.05 For total chromium",
    "verified_by": "unverified"
   },
   {
@@ -127,7 +127,7 @@
    "title": "جدول منفصل لما يأتي من الزراعة",
    "body": "المواد ذات الأصل الزراعي — ومنها النترات والنتريت — لها جدول خاص. الرقم يُقرأ من هذا الجدول، لا من جدول المواد الطبيعية.",
    "source_ref": "كود 246 · ص 198 · الباب 8 — Chemical aspects",
-   "quote": "Table 8.14 Guideline values for chemicals from agricultural activities that are of health significance in drinking-water — Non-pesticides: Nitrate (as NO3-) 50 000 50 · Nitrite (as NO2-) 3 000 3 (ص198)",
+   "quote": "Table 8.14 Guideline values for chemicals from agricultural activities that are of health significance in drinking-water — Non-pesticides: Nitrate (as NO3-) 50 000 50 · Nitrite (as NO2-) 3 000 3",
    "verified_by": "unverified"
   },
   {
@@ -179,7 +179,7 @@
    "title": "رقم المواد الذائبة يُكتب كأنه حد صحي",
    "body": "أكثر خطأ متوقع في هذا البند: بطاقة أو جدول يقول «الحد ١٠٠٠ ملغم/لتر» بلا نوع الحد. الرقم هنا عتبة قبول في الطعم، لا حدًّا صحيًّا، وخلطهما يجعل القارئ يظن أن ما فوقه خطر صحي وهو ليس كذلك.",
    "source_ref": "كود 246 · ص 246 · الباب 10 — Acceptability aspects",
-   "quote": "The palatability of water with a total dissolved solids (TDS) level of less than about 600 mg/l is generally considered to be good; drinking-water becomes significantly and increasingly unpalatable at TDS levels greater than about 1000 mg/l. No health-based guideline value for TDS has been proposed (الباب 10، ص246)",
+   "quote": "The palatability of water with a total dissolved solids (TDS) level of less than about 600 mg/l is generally considered to be good; drinking-water becomes significantly and increasingly unpalatable at TDS levels greater than about 1000 mg/l. No health-based guideline value for TDS has been proposed",
    "verified_by": "unverified"
   },
   {
@@ -188,7 +188,7 @@
    "title": "الوحدة التي تُكتب بها",
    "body": "المواد الذائبة الكلية تُكتب بملغم/لتر. ووحدة «جزء في المليون» تُستخدم في تقارير قديمة، وهي في الماء قريبة من ملغم/لتر، لكن الخلط بين الوحدتين في جدول واحد يجعل الأرقام غير قابلة للمقارنة.",
    "source_ref": "كود 246 · ص 246 · الباب 10 — Acceptability aspects",
-   "quote": "The palatability of water with a total dissolved solids (TDS) level of less than about 600 mg/l is generally considered to be good; drinking-water becomes significantly and increasingly unpalatable at TDS levels greater than about 1000 mg/l. (الباب 10، ص246)",
+   "quote": "The palatability of water with a total dissolved solids (TDS) level of less than about 600 mg/l is generally considered to be good; drinking-water becomes significantly and increasingly unpalatable at TDS levels greater than about 1000 mg/l.",
    "verified_by": "unverified"
   },
   {
@@ -206,7 +206,7 @@
    "body": "المواد الذائبة الكلية والتوصيل الكهربائي يقيسان الشيء نفسه من زاويتين: الأول كتلة، والثاني قدرة المحلول على تمرير التيار. والعلاقة مذكورة نوعيًّا فقط، بلا معامل تحويل رقمي، وهي في الماء الطبيعي تقريبية لأن التوصيل يعتمد على نوع الأيونات لا على كتلتها وحدها.",
    "source_ref": "كود 65 · ص 9",
    "quote_visual_verified": 9,
-   "quote": "Specific conductance, which is a measure of the ionized salts, gives an indication of the concentration of dissolved solids in the water (كود 65، ص9-10)",
+   "quote": "Specific conductance, which is a measure of the ionized salts, gives an indication of the concentration of dissolved solids in the water",
    "figure": "V9_F31.svg",
    "verified_by": "unverified"
   },
@@ -258,7 +258,7 @@
    "title": "وحدات التوصيل الكهربائي",
    "body": "وحدة التوصيل هنا ميكرومهوس لكل سنتيمتر. وفي أدبيات الري تُستخدم الملّيمْهو لكل سنتيمتر، وهي تساوي الديسيسمنز لكل متر. والتحويل بينهما حسابي: ١ ملّيمْهو/سم = ١٠٠٠ ميكرومْهو/سم.",
    "source_ref": "كود 65 · ص 10",
-   "quote": "The value obtained should be 1,000 micromhos/cm, regardless of the ambient temperature (كود 65، ص10)",
+   "quote": "The value obtained should be 1,000 micromhos/cm, regardless of the ambient temperature",
    "verified_by": "unverified"
   },
   {
@@ -276,7 +276,7 @@
    "title": "الحرارة تغيّر القراءة",
    "body": "توصيل المحلول نفسه يتغيّر بتغيّر حرارته، ولهذا تُصحَّح القراءات إلى حرارة مرجعية، ويُفحص تعويض الحرارة عند المعايرة. قراءة بلا حرارة مرجعية ليست رقمًا قابلًا للمقارنة.",
    "source_ref": "كود 65 · ص 11",
-   "quote": "Figure 6 - Specific conductance of a 0.00702 N potassium chloride solution at various temperatures (كود 65، ص11)",
+   "quote": "Figure 6 - Specific conductance of a 0.00702 N potassium chloride solution at various temperatures",
    "verified_by": "unverified"
   },
   {
@@ -311,7 +311,7 @@
    "body": "التوصيل يُستخدم في الزراعة لتصنيف مياه الري وحساب متطلب الغسل. وهذا تصنيف لمياه صرف زراعي وريّ، وليس حدًّا لمياه الشرب، ولا يُنقل رقمه من سياقه.",
    "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA",
    "quote_visual_verified": 30,
-   "quote": "LR = leaching requirement in percent · ECiw = electrical conductivity of irrigation water … in millimhos per centimeter · ECdw = electrical conductivity of drainage water in mmho/cm (كود 78، ص30)",
+   "quote": "LR = leaching requirement in percent · ECiw = electrical conductivity of irrigation water … in millimhos per centimeter · ECdw = electrical conductivity of drainage water in mmho/cm",
    "verified_by": "unverified",
    "quote_verified_visual": {
     "page": "30",
@@ -387,7 +387,7 @@
    "title": "خطأ: كتابة الأس الهيدروجيني كأنه حد صحي",
    "body": "بطاقة تقول «الحد الصحي للأس الهيدروجيني» خطأ تصنيفًا. الصواب أن يُقال إنه قيمة تشغيلية، مع سبب الضبط.",
    "source_ref": "كود 246 · ص 245 · الباب 10 — Acceptability aspects",
-   "quote": "Although pH usually has no direct impact on consumers, it is one of the most important operational water quality parameters. Careful attention to pH control is necessary at all stages of water treatment to ensure satisfactory water clarification and disinfection (10، ص245)",
+   "quote": "Although pH usually has no direct impact on consumers, it is one of the most important operational water quality parameters. Careful attention to pH control is necessary at all stages of water treatment to ensure satisfactory water clarification and disinfection",
    "verified_by": "unverified"
   },
   {
@@ -458,7 +458,7 @@
    "title": "خطأ: تحويل العسرة إلى قضية صحية",
    "body": "العسرة مسألة قبول وتشغيل: ترسيب وتآكل وطعم. تقديمها كخطر صحي مباشر يضلل القارئ ويصرف الانتباه عن الحدود الصحية الحقيقية.",
    "source_ref": "كود 246 · ص 243 · الباب 10 — Acceptability aspects",
-   "quote": "Hardness caused by calcium and magnesium is usually indicated by precipitation of soap scum… In some instances, consumers tolerate water hardness in excess of 500 mg/l. …water with a hardness above approximately 200 mg/l may cause scale deposition (10، ص243)",
+   "quote": "Hardness caused by calcium and magnesium is usually indicated by precipitation of soap scum… In some instances, consumers tolerate water hardness in excess of 500 mg/l. …water with a hardness above approximately 200 mg/l may cause scale deposition",
    "verified_by": "unverified"
   },
   {
@@ -590,7 +590,7 @@
    "title": "حد صحي: النتريت ٣ ملغم/لتر كـ NO2",
    "body": "قيمة النتريت ٣ ملغم/لتر كـ NO2، مبنية على أثر قصير المدى (الميثيموغلوبينية عند الرضّع) وحامية للأثر طويل المدى، ومحسوبة على أكثر الفئات حساسية: الرضّع تحت ٦ أشهر المعتمدون على الحليب المجفف.",
    "source_ref": "كود 246 · ص 198 · الباب 8 — Chemical aspects",
-   "quote": "Nitrite (as NO2-) 3 000 3 Based on short-term effects, but protective for long-term effects (جدول ٨.١٤، ص198)",
+   "quote": "Nitrite (as NO2-) 3 000 3 Based on short-term effects, but protective for long-term effects",
    "verified_by": "unverified"
   },
   {
@@ -609,7 +609,7 @@
    "title": "حد صحي مؤقت: السيلينيوم ٠٫٠٤ ملغم/لتر",
    "body": "قيمة السيلينيوم في جدول المواد ذات المنشأ الطبيعي ٤٠ ميكروغرام/لتر أي ٠٫٠٤ ملغم/لتر، وهي قيمة مؤقتة معلَّمة بحرف (P).",
    "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
-   "quote": "Selenium 40 (P) 0.04 (P) (جدول ٨.٩، ص192)",
+   "quote": "Selenium 40 (P) 0.04 (P)",
    "verified_by": "unverified"
   },
   {
@@ -627,7 +627,7 @@
    "title": "النترات والنتريت لا يُخلطان في بطاقة واحدة",
    "body": "بطاقة واحدة تحمل رقمين لصيغتين تُنتج خطأ قراءة شبه مؤكد. لكل صيغة بطاقتها ووحدتها وحدّها.",
    "source_ref": "كود 246 · ص 198 · الباب 8 — Chemical aspects",
-   "quote": "Nitrate (as NO3-) 50 000 50 · Nitrite (as NO2-) 3 000 3 (جدول ٨.١٤، ص198)",
+   "quote": "Nitrate (as NO3-) 50 000 50 · Nitrite (as NO2-) 3 000 3",
    "verified_by": "unverified"
   },
   {
@@ -644,7 +644,7 @@
    "title": "حد صحي: الفلورايد ١٫٥ ملغم/لتر",
    "body": "قيمة الفلورايد في جدول المواد ذات المنشأ الطبيعي ١٫٥ ملغم/لتر. الرقم حد صحي، ويُكتب مع وحدته في العنوان نفسه.",
    "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
-   "quote": "Fluoride 1500 1.5 — Volume of water consumed and intake from other sources should be considered when setting national standards (جدول ٨.٩، ص192)",
+   "quote": "Fluoride 1500 1.5 — Volume of water consumed and intake from other sources should be considered when setting national standards",
    "verified_by": "unverified"
   },
   {
@@ -662,7 +662,7 @@
    "title": "الفلورايد في خانة المنشأ الطبيعي",
    "body": "الجدول الذي ترد فيه قيمة الفلورايد مخصص للمواد التي تصل إلى الماء من الصخور والتربة. لذلك يُتوقع وجودها في مياه جوفية دون أي نشاط بشري.",
    "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
-   "quote": "Table 8.9 Guideline values for naturally occurring chemicals that are of health significance in drinking-water (ص192)",
+   "quote": "Table 8.9 Guideline values for naturally occurring chemicals that are of health significance in drinking-water",
    "verified_by": "unverified"
   },
   {
@@ -732,7 +732,7 @@
    "title": "حد صحي مؤقت: المنجنيز ٠٫٠٨ ملغم/لتر",
    "body": "قيمة المنجنيز ٠٫٠٨ ملغم/لتر (٨٠ ميكروغرام/لتر) للشكل الكلي، وهي قيمة مؤقتة كما ينص الجدول. الرقم مأخوذ من النسخة المصحَّحة ٢٠٢٣.",
    "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
-   "quote": "Manganese 80 (P) 0.08 (P) For total manganese. Aesthetic as well as health aspects should be considered when setting national standards (جدول ٨.٩، ص192)",
+   "quote": "Manganese 80 (P) 0.08 (P) For total manganese. Aesthetic as well as health aspects should be considered when setting national standards",
    "verified_by": "unverified"
   },
   {
@@ -750,7 +750,7 @@
    "title": "الحد للمنجنيز الكلي",
    "body": "سطر المنجنيز في الجدول محدد بأنه للمنجنيز الكلي، أي مجموع صوره في الماء، لا لصورة واحدة مقاسة.",
    "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
-   "quote": "Manganese 80 (P) 0.08 (P) For total manganese (جدول ٨.٩، ص192)",
+   "quote": "Manganese 80 (P) 0.08 (P) For total manganese",
    "verified_by": "unverified"
   },
   {
@@ -794,7 +794,7 @@
    "title": "حد صحي: الزرنيخ ٠٫٠١ ملغم/لتر",
    "body": "قيمة الزرنيخ في جدول المواد ذات المنشأ الطبيعي ١٠ ميكروغرام/لتر أي ٠٫٠١ ملغم/لتر.",
    "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
-   "quote": "Arsenic 10 (A, T) 0.01 (A, T) (جدول ٨.٩، ص192)",
+   "quote": "Arsenic 10 (A, T) 0.01 (A, T)",
    "verified_by": "unverified"
   },
   {
@@ -812,7 +812,7 @@
    "title": "حد صحي: الرصاص ٠٫٠١ ملغم/لتر",
    "body": "قيمة الرصاص ١٠ ميكروغرام/لتر أي ٠٫٠١ ملغم/لتر. الرقم يُنقل بعلامته التحذيرية من حيث المصدر: الرصاص قد يأتي من الشبكة لا من الماء الجوفي.",
    "source_ref": "كود 246 · ص 527 · الباب ملحق 3 Chemical summary tables",
-   "quote": "Lead 0.01 (A, T) 10 (A, T) (جدول A3.3، ص527)",
+   "quote": "Lead 0.01 (A, T) 10 (A, T)",
    "verified_by": "unverified"
   },
   {
@@ -821,7 +821,7 @@
    "title": "حد صحي: الزئبق ٠٫٠٠٦ ملغم/لتر",
    "body": "قيمة الزئبق ٦ ميكروغرام/لتر أي ٠٫٠٠٦ ملغم/لتر، محددة للمركبات غير العضوية. الصيغة جزء من الحد.",
    "source_ref": "كود 246 · ص 194 · الباب 8 — Chemical aspects",
-   "quote": "Mercury 6 0.006 For inorganic mercury (جدول ٨.١١، ص194)",
+   "quote": "Mercury 6 0.006 For inorganic mercury",
    "verified_by": "unverified"
   },
   {
@@ -830,7 +830,7 @@
    "title": "حد صحي: النيكل ٠٫٠٧ ملغم/لتر",
    "body": "قيمة النيكل ٧٠ ميكروغرام/لتر أي ٠٫٠٧ ملغم/لتر، ومبنية على أثر طويل المدى.",
    "source_ref": "كود 246 · ص 527 · الباب ملحق 3 Chemical summary tables",
-   "quote": "Nickel 0.07 70 Based on long-term effects, but protective for short-term effects (جدول A3.3، ص527)",
+   "quote": "Nickel 0.07 70 Based on long-term effects, but protective for short-term effects",
    "verified_by": "unverified"
   },
   {
@@ -856,7 +856,7 @@
    "title": "التلوث يُقرأ من مصدره لا من رقمه",
    "body": "قبل أن تقرأ التركيز، حدّد المصدر المحتمل: صرف صحي، صناعة، نشاط زراعي، تعدين. كل مصدر يترك بصمة مختلفة في مجموعة المواد المرفوعة.",
    "source_ref": "كود 246 · ص 195 · الباب 8 — Chemical aspects",
-   "quote": "Most chemicals that may arise from agriculture are pesticides… Contamination can result from application and subsequent movement following rainfall or from inappropriate disposal methods (8.5.3، ص195)",
+   "quote": "Most chemicals that may arise from agriculture are pesticides… Contamination can result from application and subsequent movement following rainfall or from inappropriate disposal methods",
    "verified_by": "unverified"
   },
   {
@@ -865,7 +865,7 @@
    "title": "ارتفاع النترات مؤشر على تلوث من السطح",
    "body": "النترات المرتفعة في مياه جوفية ضحلة مؤشر على تلوث من نشاط بشري في السطح. النترات تصل إلى المياه الجوفية من النشاط الزراعي، ومن التخلص من مياه الصرف، ومن أكسدة الفضلات النيتروجينية. التركيز يحمل معلومة عن المسار بقدر ما يحمل معلومة عن الكمية.",
    "source_ref": "كود 246 · ص 195 · الباب 8 — Chemical aspects",
-   "quote": "Nitrate may be present as a consequence of tillage when there is no growth to take up nitrate released from decomposing plants, from the application of excess inorganic or organic fertilizer and in slurry from animal production (8.5.3، ص195)",
+   "quote": "Nitrate may be present as a consequence of tillage when there is no growth to take up nitrate released from decomposing plants, from the application of excess inorganic or organic fertilizer and in slurry from animal production",
    "verified_by": "unverified"
   },
   {

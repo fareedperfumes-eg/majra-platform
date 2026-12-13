@@ -1071,7 +1071,7 @@
    "front": "استخدام الانكسار فوق طبقة بطيئة",
    "back": "ما يُشاع: الانكسار يصلح في كل مكان.\nالصحيح: الطريقة لا تُوصى بها في المناطق التي قد توجد فيها طبقة بطيئة سميكة على عمق، لأن الأعماق المحسوبة تخرج خاطئة.",
    "evidence_kind": "quote",
-   "evidence": "The seismic refraction method has the limitation that seismic velocity must increase with depth for the interface depths to be computed correctly. Therefore, this method is not recommended for areas where a relatively thick, low-velocity layer may exist at depth. (Ground Water Manual, p.114)",
+   "evidence": "The seismic refraction method has the limitation that seismic velocity must increase with depth for the interface depths to be computed correctly. Therefore, this method is not recommended for areas where a relatively thick, low-velocity layer may exist at depth.",
    "source_ref": "كود 104 · ص 114",
    "href": "/encyclopedia/v9/ch04/"
   },
@@ -1323,7 +1323,7 @@
    "front": "بئر مراقبة قريب جداً",
    "back": "بئر مراقبة قريب جدًا: قياسات أول دقيقة غير ممكنة عمليًا، فلا يُعرَّف من المنحنى إلا جزؤه المسطّح، ومعامل الخزن لا يُستخرج حتى بحدود مرتبة قدر واحدة. وللحصول على التوصيلية والخزن معًا يجب رصد الجزأين الحاد والمسطّح.",
    "evidence_kind": "quote",
-   "evidence": "It is practically impossible to obtain meaningful measurements of drawdown during the first minute of the test. Thus only the flat part of the right-hand curve can be defined by measurements in the available observation well … it is unlikely the storage coefficient could be obtained within an order of magnitude. If the pumping test is to provide accurate values of both T and S, drawdowns must be observed over both the steep and flat parts of the type curve. (Stallman 1971, p.10)",
+   "evidence": "It is practically impossible to obtain meaningful measurements of drawdown during the first minute of the test. Thus only the flat part of the right-hand curve can be defined by measurements in the available observation well … it is unlikely the storage coefficient could be obtained within an order of magnitude. If the pumping test is to provide accurate values of both T and S, drawdowns must be observed over both the steep and flat parts of the type curve.",
    "source_ref": "كود 55 · ص 10",
    "href": "/encyclopedia/v9/ch05/"
   },
@@ -1551,7 +1551,7 @@
    "front": "ماذا يلزم لمضاعفة العائد",
    "back": "لمضاعفة العائد نظريًا يجب زيادة قطر البئر نحو ٩٠ ضعفًا في الأرتيزي، ونحو ٤٥ ضعفًا في غير الأرتيزي.",
    "evidence_kind": "quote",
-   "evidence": "To theoretically double the yield within these parameters would require increasing the diameter of the well in the artesian aquifer about 90 times and in the unconfined aquifer about 45 times. (Ground Water Manual, p.168)",
+   "evidence": "To theoretically double the yield within these parameters would require increasing the diameter of the well in the artesian aquifer about 90 times and in the unconfined aquifer about 45 times.",
    "source_ref": "كود 104 · ص 168",
    "href": "/encyclopedia/v9/ch06/"
   },
@@ -1575,7 +1575,7 @@
    "front": "في غير الأرتيزي",
    "back": "الزيادة في السعة النوعية محدودة، وقدرها يتوقف على مقدار الهبوط، ويُفضّل ألا يتجاوز الهبوط ٦٠ إلى ٦٥% من سماكة الخزان.",
    "evidence_kind": "quote",
-   "evidence": "the increase in specific capacity is limited depending on the amount of drawdown experienced and the desirability of limiting it to 60 to 65 percent of the aquifer thickness. (p.169)",
+   "evidence": "the increase in specific capacity is limited depending on the amount of drawdown experienced and the desirability of limiting it to 60 to 65 percent of the aquifer thickness.",
    "source_ref": "كود 104 · ص 169",
    "href": "/encyclopedia/v9/ch06/"
   },
@@ -1863,7 +1863,7 @@
    "front": "سعة تزيد مع التصريف",
    "back": "سعة نوعية تزيد مع التصريف في بئر جديد تعني تطويرًا غير كافيًا، لا أن البئر أفضل عند تصريف أعلى. وفي البئر القديم تنقص السعة مع التصريف وطول زمن الضخ.",
    "evidence_kind": "quote",
-   "evidence": "If a step test of a new well shows increasing specific capacity with increasing discharge, it probably indicates that the well is continuing to develop and that the original development was inadequate. … The specific capacity of wells declines with increasing discharge and length of pumping time. (p.299)",
+   "evidence": "If a step test of a new well shows increasing specific capacity with increasing discharge, it probably indicates that the well is continuing to develop and that the original development was inadequate. … The specific capacity of wells declines with increasing discharge and length of pumping time.",
    "source_ref": "كود 104 · ص 299",
    "href": "/encyclopedia/v9/ch06/"
   },
@@ -1887,7 +1887,7 @@
    "front": "من أين يأتي التدهور",
    "back": "أسباب تدهور البئر: ترسيب القشور على المصفاة، وانسداد الخزان والحصى، وعوامل مشابهة.",
    "evidence_kind": "quote",
-   "evidence": "The yield of most wells declines with use because of general deterioration of the well through buildup of encrustation on screens, plugging of aquifers and gravel packs, and other similar factors. (p.299)",
+   "evidence": "The yield of most wells declines with use because of general deterioration of the well through buildup of encrustation on screens, plugging of aquifers and gravel packs, and other similar factors.",
    "source_ref": "كود 104 · ص 299",
    "href": "/encyclopedia/v9/ch06/"
   },
@@ -1911,7 +1911,7 @@
    "front": "النموذج نظير رياضي لنظام حقيقي",
    "back": "النموذج الجوفي يحاول تمثيل النظام الفعلي بنظير رياضي. ودقته تتوقف أول ما تتوقف على تصوّر كيف يدخل الماء النظام وكيف يخرج منه.",
    "evidence_kind": "quote",
-   "evidence": "their selection is critical to the development of an accurate model … Not only is the location of the boundaries important, but also their numerical or mathematical representation in the model. (TWRI 3-B8, p.2)",
+   "evidence": "their selection is critical to the development of an accurate model … Not only is the location of the boundaries important, but also their numerical or mathematical representation in the model.",
    "source_ref": "كود 63 · ص 2",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -1971,7 +1971,7 @@
    "front": "حجم شبكة نموذج ألبوكيركي",
    "back": "نموذج حوض ألبوكيركي بُني بـ ١١ طبقة وشبكة من ٢٤٤ صفًا و١٧٨ عمودًا. تباعد الخلايا يبدأ من ٦٥٦ قدمًا (٢٠٠ متر) في منطقة ألبوكيركي ويصل إلى ٣٢٨٠ قدمًا (١ كيلومتر) عند الأطراف.",
    "evidence_kind": "quote",
-   "evidence": "Kernodle and others (1995) used 11 layers … and a finite difference grid of 244 rows and 178 columns to represent the Santa Fe Group aquifer (ص16)",
+   "evidence": "Kernodle and others (1995) used 11 layers … and a finite difference grid of 244 rows and 178 columns to represent the Santa Fe Group aquifer",
    "source_ref": "كود 63 · ص 16",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -2343,7 +2343,7 @@
    "front": "منسوبان ابتدائيان مختلفان يعطيان نتائج مختلفة",
    "back": "في نظام غير خطي بترحيل سطحي، بدء الحل من منسوب ابتدائي ٢٠ مترًا أعطى عند العقدة ٢ منسوبًا ١٫٩٣ متر، وبدؤه من ١٠٠ متر أعطى عند نفس العقدة ١٫٤٦ متر. الفرق سببه أن الحل التكراري في الحالة الثانية قطع خلايا من المنطقة النشطة قبل أوانها.",
    "evidence_kind": "quote",
-   "evidence": "an attempt is made to slow down the convergence of the matrix problem in order to approach the correct solution smoothly and not cause any cells to dry up prematurely. (TWRI 3-B8, p.8)",
+   "evidence": "an attempt is made to slow down the convergence of the matrix problem in order to approach the correct solution smoothly and not cause any cells to dry up prematurely.",
    "source_ref": "كود 63 · ص 8",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -2391,7 +2391,7 @@
    "front": "الطرح السليم يبدأ من الحدود",
    "back": "الطرح السليم يشترط أن تكون مواضع الحدود الداخلية معروفة معرفة تامة، وأن تكون بقية شروط المسألة محددة تحديدًا كاملًا قبل الحل.",
    "evidence_kind": "quote",
-   "evidence": "The positions of all internal boundaries are known exactly. Examples of internal boundaries are abrupt changes in T, R, S, or W; internal known flux (q) boundaries (كود 59، القسم ١، ص2)",
+   "evidence": "The positions of all internal boundaries are known exactly. Examples of internal boundaries are abrupt changes in T, R, S, or W; internal known flux (q) boundaries",
    "source_ref": "كود 59 · القسم ١ · ص 2",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -2487,7 +2487,7 @@
    "front": "طريقتان للمعايرة",
    "back": "المعايرة تجري بالمحاولة والخطأ، أو بطرق التحسين التي تصغّر دالة هدف رسمية. الطريقتان تستخدمان نفس البيانات وتختلفان في التنظيم لا في الهدف.",
    "evidence_kind": "quote",
-   "evidence": "Two basic groups of methods currently in use to accomplish this are: (1) trial and error procedures and (2) optimization methods that minimize a formal objective function. … Trial and error is the method of repeated simulation until the calculated head distribution obtained with a reasonable set of parameters fits closely enough to satisfy the analyst (كود 59، ص5)",
+   "evidence": "Two basic groups of methods currently in use to accomplish this are: (1) trial and error procedures and (2) optimization methods that minimize a formal objective function. … Trial and error is the method of repeated simulation until the calculated head distribution obtained with a reasonable set of parameters fits closely enough to satisfy the analyst",
    "source_ref": "كود 59 · القسم ١ · ص 5",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -2535,7 +2535,7 @@
    "front": "قيد بصيغة حدين",
    "back": "صورة القيد كما وردت: قيمة محصورة بين حد أدنى وحد أعلى، وقد تكون الحدود ثوابت أو دوالًا معروفة. الحل الأفضل يجب أن يحقق هذه الحدود في الوقت نفسه.",
    "evidence_kind": "quote",
-   "evidence": "Examples of constraints are: … where a, b, c, and f are constants or known functions; superscript L refers to a lower limit; and superscript U refers to an upper limit. The best-fit solution obtained by minimizing (or maximizing) the appropriate objective function must simultaneously satisfy the appropriate constraints (كود 59، القسم ١، ص6)",
+   "evidence": "Examples of constraints are: … where a, b, c, and f are constants or known functions; superscript L refers to a lower limit; and superscript U refers to an upper limit. The best-fit solution obtained by minimizing (or maximizing) the appropriate objective function must simultaneously satisfy the appropriate constraints",
    "source_ref": "كود 59 · القسم ١ · ص 6",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -2559,7 +2559,7 @@
    "front": "الاعتماد على المعاملات المقيسة كما هي",
    "back": "استخدام بيانات المعاملات مباشرة في النموذج دون تعديل يعطي في الغالب مطابقة غير مقبولة، لأن البيانات نادرة وغير مكتملة. التعديل جزء من البناء لا استثناء عليه.",
    "evidence_kind": "quote",
-   "evidence": "measured or estimated parameter data, either reliable or complete enough to employ directly in a model to reproduce measured head data with an acceptable model fit, are rare. As a result, adjustment of parameter values, and sometimes basic model structure, is used to improve model fit (كود 59، ص5)",
+   "evidence": "measured or estimated parameter data, either reliable or complete enough to employ directly in a model to reproduce measured head data with an acceptable model fit, are rare. As a result, adjustment of parameter values, and sometimes basic model structure, is used to improve model fit",
    "source_ref": "كود 59 · القسم ١ · ص 5",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -2583,7 +2583,7 @@
    "front": "أول افتراض: يوجد نموذج صحيح",
    "back": "الاستجابة المقيسة تُكتب كدالة في المعاملات زائد خطأ. هذا الافتراض هو ما يجعل التحليل الإحصائي ممكنًا أصلًا.",
    "evidence_kind": "quote",
-   "evidence": "A true model exists: that is, Y = f(b1 … bm) + e (5.2-1). The model response, Y, consists of two parts, a deterministic part, f, and an additive stochastic part (كود 59، ص164)",
+   "evidence": "A true model exists: that is, Y = f(b1 … bm) + e (5.2-1). The model response, Y, consists of two parts, a deterministic part, f, and an additive stochastic part",
    "source_ref": "كود 59 · القسم ٥ · ص 164",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -2619,7 +2619,7 @@
    "front": "مصفوفة التباين والتماثل للمعاملات",
    "back": "مصفوفة التباين والتماثل تعطي تقدير عدم دقة كل معامل، ومنها يُشتق الخطأ المعياري لكل قيمة مقدَّرة.",
    "evidence_kind": "quote",
-   "evidence": "The standard error of the estimate for the ith parameter is given by the square root of the ith diagonal component of (XT omega X)-1 s2. This estimate is a measure of the range over which the respective parameter may be varied to produce a similar solution for the dependent variable as that obtained using b. (5.4.3، ص167)",
+   "evidence": "The standard error of the estimate for the ith parameter is given by the square root of the ith diagonal component of (XT omega X)-1 s2. This estimate is a measure of the range over which the respective parameter may be varied to produce a similar solution for the dependent variable as that obtained using b.",
    "source_ref": "كود 59 · القسم ٥ · ص 167",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -2679,7 +2679,7 @@
    "front": "ثلاثة أسئلة بعد المعايرة",
    "back": "ما قيمة تباين الخطأ؟ وهل المعاملات محدَّدة بدقة كافية؟ وهل يوجد ارتباط قوي بين معاملين يدل على سوء اشتراط؟ ثلاثة أسئلة تكفي للحكم على جودة التقدير قبل تفسيره.",
    "evidence_kind": "quote",
-   "evidence": "Using equation 5.4-13, compute Var(b). Are the parameters determined very precisely? Using equation 5.4-14, determine r, the correlation matrix. Are there any evident problems with conditioning? (Problem 5.4-1، ص167)",
+   "evidence": "Using equation 5.4-13, compute Var(b). Are the parameters determined very precisely? Using equation 5.4-14, determine r, the correlation matrix. Are there any evident problems with conditioning?",
    "source_ref": "كود 59 · القسم ٥ · ص 167",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -2715,7 +2715,7 @@
    "front": "ثلاث حزم لتقطيع الشبكة",
    "back": "الشبكة تُعرَّف بواحدة من ثلاث حزم: تقطيع منظم بطبقات وصفوف وأعمدة، أو تقطيع بالرؤوس لشبكات غير منظمة ذات طبقات، أو تقطيع عام غير منظم يحدد الخلايا وخصائص اتصالاتها.",
    "evidence_kind": "quote",
-   "evidence": "The Discretization by Vertices (DISV) Package defines a grid using a list of (x, y) vertex pairs and the number of layers … unlike the MODFLOW-USG approach, there is no concept of a layer in the DISU Package in MODFLOW 6, but cells may still overlie or underlie one another (كود 52، ص1-7)",
+   "evidence": "The Discretization by Vertices (DISV) Package defines a grid using a list of (x, y) vertex pairs and the number of layers … unlike the MODFLOW-USG approach, there is no concept of a layer in the DISU Package in MODFLOW 6, but cells may still overlie or underlie one another",
    "source_ref": "كود 52 · ص 1–7",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -2775,7 +2775,7 @@
    "front": "الجدول يجمع الحزم واختصاراتها وفئاتها",
    "back": "الجدول في التقرير يسرد حزم نموذج السريان كلها باختصار كل حزمة من ثلاثة أحرف وفئتها. والفئات أربع: داخلية هيدرولوجية (DIS/DISV/DISU · IC · NPF · HFB · GNC · STO)، وإجهادية هيدرولوجية (CHD · WEL · RCH · RIV · GHB · DRN · EVT)، وإجهادية متقدمة (SFR · LAK · MAW · UZF · MVR)، ومخرجات (OBS · OC).",
    "evidence_kind": "quote",
-   "evidence": "Table 1-1 lists the various packages of the GWF Model that are documented in this publication, the three-character abbreviation used for each package, and the package category … The Discretization (DIS, DISV, and DISU) Packages calculate or manage cell surface areas and volumes, and the geometric properties of the connections between cells (كود 52، ص1-4)",
+   "evidence": "Table 1-1 lists the various packages of the GWF Model that are documented in this publication, the three-character abbreviation used for each package, and the package category … The Discretization (DIS, DISV, and DISU) Packages calculate or manage cell surface areas and volumes, and the geometric properties of the connections between cells",
    "source_ref": "كود 52 · ص 1–4",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -2799,7 +2799,7 @@
    "front": "الميزانية المائية أداة التفسير الأولى",
    "back": "تُقرأ الميزانية كجدول: لكل آلية تدفق وارد وصادر وصافي الفرق بينهما، وتُقارن حالتان: قبل التطور وبعده. هذا ما يفسّر من أين جاء التغيّر.",
    "evidence_kind": "quote",
-   "evidence": "Table 3. Simulated annual water budgets for the Albuquerque Basin … (أعمدة: inflow / outflow / net) · Mountain-front and tributary recharge 99,100 0 99,100 131,000 0 131,000 (ص19)",
+   "evidence": "Table 3. Simulated annual water budgets for the Albuquerque Basin … (أعمدة: inflow / outflow / net) · Mountain-front and tributary recharge 99,100 0 99,100 131,000 0 131,000",
    "source_ref": "كود 63 · ص 19",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -2811,7 +2811,7 @@
    "front": "ميزانية حوض ألبوكيركي بوحدة acre-foot في السنة",
    "back": "تساقط جبهة الجبل: ٩٩٬١٠٠ قبل التطور و١٣١٬٠٠٠ في ١٩٩٤. التغذية من الأحواض المجاورة: ٢٨٬٤٠٠ في الحالتين. تسرب النهر والقنوات والخزانات: ١٤١٬٠٠٠ داخلًا و٨٬١٧٠ خارجًا قبل التطور، و٢٤٧٬٠٠٠ و٤٤٬٤٠٠ في ١٩٩٤.",
    "evidence_kind": "quote",
-   "evidence": "Mountain-front and tributary recharge 99,100 0 99,100 131,000 0 131,000 · Ground-water inflow from adjacent basins 28,400 0 28,400 28,400 0 28,400 (جدول ٣، ص19)",
+   "evidence": "Mountain-front and tributary recharge 99,100 0 99,100 131,000 0 131,000 · Ground-water inflow from adjacent basins 28,400 0 28,400 28,400 0 28,400",
    "source_ref": "كود 63 · ص 19",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -2823,7 +2823,7 @@
    "front": "ميزانية لونغ آيلاند بوحدة مليون غالون في اليوم",
    "back": "التغذية من التساقط والماء المرتجع: ١٬١٢٦ قبل التطور و١٬٢٩٣ في الفترة من ١٩٦٨ إلى ١٩٨٣. الضخ: صفر ثم ٤٠٧. تصريف الأنهار: ٤٦٠ ثم ٣٢٥. التصريف عند الشاطئ: ٥٨٥ ثم ٥٠٣.",
    "evidence_kind": "quote",
-   "evidence": "Recharge from precipitation and returned water 1,126 0 1,126 1,293 0 1,293 (جدول ٤، ص23)",
+   "evidence": "Recharge from precipitation and returned water 1,126 0 1,126 1,293 0 1,293",
    "source_ref": "كود 63 · ص 23",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -2835,7 +2835,7 @@
    "front": "اقرأ عمود الصافي لا الوارد وحده",
    "back": "الميزانية تُقرأ بعمود الصافي (وارد ناقص صادر). الرقم المفرد للوارد مش كافي لوحده، والصافي هو ما يفسّر التغيّر.",
    "evidence_kind": "quote",
-   "evidence": "Recharge from precipitation and returned water 1,126 0 1,126 1,293 0 1,293 · Pumpage 0 0 0 0 407 -407 (عمود الصافي، جدول ٤، ص23)",
+   "evidence": "Recharge from precipitation and returned water 1,126 0 1,126 1,293 0 1,293 · Pumpage 0 0 0 0 407 -407",
    "source_ref": "كود 63 · ص 23",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -2847,7 +2847,7 @@
    "front": "الضخ لا يختفي، يظهر ناقصًا في مكان آخر",
    "back": "في لونغ آيلاند ظهر الضخ ٤٠٧ ملايين غالون يوميًا في الفترة من ١٩٦٨ إلى ١٩٨٣ ومعه نقص تصريف الأنهار والتصريف عند الشاطئ. الضخ في الميزانية يعني نقصًا في بند آخر، لا رقمًا زائدًا وحده.",
    "evidence_kind": "quote",
-   "evidence": "Pumpage 0 0 0 0 407 -407 · Stream discharge 0 460 -460 0 325 -325 · Discharge at the shore 0 585 (جدول ٤ — Long Island، ص23)",
+   "evidence": "Pumpage 0 0 0 0 407 -407 · Stream discharge 0 460 -460 0 325 -325 · Discharge at the shore 0 585",
    "source_ref": "كود 63 · ص 23",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -2871,7 +2871,7 @@
    "front": "الحدّ الاصطناعي يُختار لتقليل أثره",
    "back": "الفاصل الجوفي كحدّ اصطناعي: يُختار موضعه ونوعه لتقليل أثره على تحليل النظام. وحين مثّل أحد الأمثلة نصف النظام بحدّ لا تدفق عند الفاصل، مُنع إعادة توزيع الماء فظهر خطأ.",
    "evidence_kind": "quote",
-   "evidence": "In the half system, however, where the divide is represented as a no-flow boundary, this redistribution cannot take place and some error is introduced. (TWRI 3-B8, p.14)",
+   "evidence": "In the half system, however, where the divide is represented as a no-flow boundary, this redistribution cannot take place and some error is introduced.",
    "source_ref": "كود 63 · ص 14",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -2919,7 +2919,7 @@
    "front": "الحساسية تُقاس عند نقطة، فتتغيّر معها",
    "back": "الحساسيات تُحسب عند قيم المعاملات الحالية، فتُعاد الحساب مع كل تكرار. لا يوجد رقم حساسية واحد ثابت للنموذج غير الخطي.",
    "evidence_kind": "quote",
-   "evidence": "The components of J are recognized as sensitivity coefficients, or simply sensitivities (كود 59، القسم ٣، ص62)",
+   "evidence": "The components of J are recognized as sensitivity coefficients, or simply sensitivities",
    "source_ref": "كود 59 · القسم ٣ · ص 62",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -2955,7 +2955,7 @@
    "front": "الحساسية أساس تقدير عدم اليقين",
    "back": "تقدير تباين المعاملات يقوم على مصفوفة الحساسية مضروبة في مصفوفة الأوزان، أي أن عدم اليقين لا يُحسب إلا بعد معرفة الحساسيات.",
    "evidence_kind": "quote",
-   "evidence": "Var(b) = (XT omega X)-1 s2 (5.4-13) — ومعه تعريف r_ij = Cov(b_i,b_j)/[Var(b_i)Var(b_j)]^0.5، وفيه: the variance and covariance terms are components of either (XT omega X)-1 s2 … an indication of the degree of linear dependency in the sensitivity matrix (ص167)",
+   "evidence": "Var(b) = (XT omega X)-1 s2 (5.4-13) — ومعه تعريف r_ij = Cov(b_i,b_j)/[Var(b_i)Var(b_j)]^0.5، وفيه: the variance and covariance terms are components of either (XT omega X)-1 s2 … an indication of the degree of linear dependency in the sensitivity matrix",
    "source_ref": "كود 59 · القسم ٥ · ص 167",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -2967,7 +2967,7 @@
    "front": "اختبار فرضية على مجموعة معاملات",
    "back": "إحصاء المقارنة يقارن نموذجًا مقيّدًا بقيود على مجموعة معاملات بنموذج غير مقيّد، فيحكم على الفرضية كلها لا على معامل واحد.",
    "evidence_kind": "quote",
-   "evidence": "If the model is linear, either equation 5.6-7 or equation 5.6-11 may be used to compute w. Both equations require an unrestricted regression to obtain b and f … equation 5.6-7 requires, in addition, a restricted regression (ص173)",
+   "evidence": "If the model is linear, either equation 5.6-7 or equation 5.6-11 may be used to compute w. Both equations require an unrestricted regression to obtain b and f … equation 5.6-7 requires, in addition, a restricted regression",
    "source_ref": "كود 59 · القسم ٥ · ص 173",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -2979,7 +2979,7 @@
    "front": "عدم يقين التنبؤ يُحسب من المعاملات",
    "back": "تباين القيمة المتنبأ بها يُشتق من مصفوفة التباين والتماثل للمعاملات مضروبة في حساسيات نقطة التنبؤ، لا من ملاحظة بصرية لتقارب المنحنيات.",
    "evidence_kind": "quote",
-   "evidence": "Syj = S sqrt(x_jT (XT omega X)-1 x_j) … and x_j is a row of a sensitivity matrix corresponding to the point j. The point j need not correspond to an observation point (5.7-8، ص176)",
+   "evidence": "Syj = S sqrt(x_jT (XT omega X)-1 x_j) … and x_j is a row of a sensitivity matrix corresponding to the point j. The point j need not correspond to an observation point",
    "source_ref": "كود 59 · القسم ٥ · ص 175",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -2991,7 +2991,7 @@
    "front": "فاصل الثقة للمعامل",
    "back": "فاصل الثقة يعطي المدى الذي يُتوقع أن تقع فيه القيمة الحقيقية للمعامل عند مستوى ثقة معيّن، وهو غير فاصل التنبؤ لرصد.",
    "evidence_kind": "quote",
-   "evidence": "Equation 5.7-8 gives a simultaneous confidence interval. That is, the probability is 1-alpha that f_sj lies within the interval indicated by equation 5.7-7, and that f_p for all other possible points lies within similar intervals simultaneously (ص176)",
+   "evidence": "Equation 5.7-8 gives a simultaneous confidence interval. That is, the probability is 1-alpha that f_sj lies within the interval indicated by equation 5.7-7, and that f_p for all other possible points lies within similar intervals simultaneously",
    "source_ref": "كود 59 · القسم ٥ · ص 175",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -3003,7 +3003,7 @@
    "front": "فاصل الثقة وفاصل التنبؤ شيئان مختلفان",
    "back": "التقرير يفرد فاصلًا للقيمة المتوقعة من النموذج عند نقطة، وفاصلًا آخر للرصد المتوقع عند النقطة نفسها. الثاني أوسع لأنه يضم تباين الرصد فوق تباين التقدير.",
    "evidence_kind": "quote",
-   "evidence": "Equation 5.7-8 gives a simultaneous confidence interval … Usually the prediction interval is computed using k=1 (ص176)",
+   "evidence": "Equation 5.7-8 gives a simultaneous confidence interval … Usually the prediction interval is computed using k=1",
    "source_ref": "كود 59 · القسم ٥ · ص 176",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -3039,7 +3039,7 @@
    "front": "منطقة الثقة قطع ناقص",
    "back": "لمعاملين أو أكثر، منطقة الثقة تُرسم قطعًا ناقصًا (أو سطحًا أعلى الأبعاد) متمركزًا حول التقدير. قراءتها كخط واحد لكل معامل تُفقد معلومة الارتباط.",
    "evidence_kind": "quote",
-   "evidence": "Equation 5.7-8 gives a simultaneous confidence interval … as the number of values of Y considered simultaneously increases, the probability of an arbitrarily large error in at least one of them increases also (ص176)",
+   "evidence": "Equation 5.7-8 gives a simultaneous confidence interval … as the number of values of Y considered simultaneously increases, the probability of an arbitrarily large error in at least one of them increases also",
    "source_ref": "كود 59 · القسم ٥ · ص 174",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -3075,7 +3075,7 @@
    "front": "قبل أن تسلّم رقمًا تنبؤيًا",
    "back": "اسأل: هل الرقم الذي سأسلّمه مصحوب بفاصل تنبؤ، أم رقم واحد يبدو حاسمًا؟ التقرير لا يعطي رقمًا واحدًا، بل صيغة فاصل.",
    "evidence_kind": "quote",
-   "evidence": "Usually the prediction interval is computed using k=1 · Equation 5.7-8 gives a simultaneous confidence interval (ص176)",
+   "evidence": "Usually the prediction interval is computed using k=1 · Equation 5.7-8 gives a simultaneous confidence interval",
    "source_ref": "كود 59 · القسم ٥ · ص 176",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -3447,7 +3447,7 @@
    "front": "حد صحي: الكروم ٠٫٠٥ ملغم/لتر",
    "back": "قيمة الكروم في جدول المواد ذات المنشأ الطبيعي ٥٠ ميكروغرام/لتر أي ٠٫٠٥ ملغم/لتر، وهي حد صحي. وللزرنيخ والفلورايد بطاقتاهما، فلا تُجمع ثلاث مواد في بطاقة رقم واحدة.",
    "evidence_kind": "quote",
-   "evidence": "Chromium 50 0.05 For total chromium (جدول ٨.٩، ص192)",
+   "evidence": "Chromium 50 0.05 For total chromium",
    "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
    "href": "/encyclopedia/v9/ch08/"
   },
@@ -3471,7 +3471,7 @@
    "front": "جدول منفصل لما يأتي من الزراعة",
    "back": "المواد ذات الأصل الزراعي — ومنها النترات والنتريت — لها جدول خاص. الرقم يُقرأ من هذا الجدول، لا من جدول المواد الطبيعية.",
    "evidence_kind": "quote",
-   "evidence": "Table 8.14 Guideline values for chemicals from agricultural activities that are of health significance in drinking-water — Non-pesticides: Nitrate (as NO3-) 50 000 50 · Nitrite (as NO2-) 3 000 3 (ص198)",
+   "evidence": "Table 8.14 Guideline values for chemicals from agricultural activities that are of health significance in drinking-water — Non-pesticides: Nitrate (as NO3-) 50 000 50 · Nitrite (as NO2-) 3 000 3",
    "source_ref": "كود 246 · ص 198 · الباب 8 — Chemical aspects",
    "href": "/encyclopedia/v9/ch08/"
   },
@@ -3519,7 +3519,7 @@
    "front": "رقم المواد الذائبة يُكتب كأنه حد صحي",
    "back": "أكثر خطأ متوقع في هذا البند: بطاقة أو جدول يقول «الحد ١٠٠٠ ملغم/لتر» بلا نوع الحد. الرقم هنا عتبة قبول في الطعم، لا حدًّا صحيًّا، وخلطهما يجعل القارئ يظن أن ما فوقه خطر صحي وهو ليس كذلك.",
    "evidence_kind": "quote",
-   "evidence": "The palatability of water with a total dissolved solids (TDS) level of less than about 600 mg/l is generally considered to be good; drinking-water becomes significantly and increasingly unpalatable at TDS levels greater than about 1000 mg/l. No health-based guideline value for TDS has been proposed (الباب 10، ص246)",
+   "evidence": "The palatability of water with a total dissolved solids (TDS) level of less than about 600 mg/l is generally considered to be good; drinking-water becomes significantly and increasingly unpalatable at TDS levels greater than about 1000 mg/l. No health-based guideline value for TDS has been proposed",
    "source_ref": "كود 246 · ص 246 · الباب 10 — Acceptability aspects",
    "href": "/encyclopedia/v9/ch08/"
   },
@@ -3531,7 +3531,7 @@
    "front": "الوحدة التي تُكتب بها",
    "back": "المواد الذائبة الكلية تُكتب بملغم/لتر. ووحدة «جزء في المليون» تُستخدم في تقارير قديمة، وهي في الماء قريبة من ملغم/لتر، لكن الخلط بين الوحدتين في جدول واحد يجعل الأرقام غير قابلة للمقارنة.",
    "evidence_kind": "quote",
-   "evidence": "The palatability of water with a total dissolved solids (TDS) level of less than about 600 mg/l is generally considered to be good; drinking-water becomes significantly and increasingly unpalatable at TDS levels greater than about 1000 mg/l. (الباب 10، ص246)",
+   "evidence": "The palatability of water with a total dissolved solids (TDS) level of less than about 600 mg/l is generally considered to be good; drinking-water becomes significantly and increasingly unpalatable at TDS levels greater than about 1000 mg/l.",
    "source_ref": "كود 246 · ص 246 · الباب 10 — Acceptability aspects",
    "href": "/encyclopedia/v9/ch08/"
   },
@@ -3543,7 +3543,7 @@
    "front": "علاقة المواد الذائبة بالتوصيل الكهربائي",
    "back": "المواد الذائبة الكلية والتوصيل الكهربائي يقيسان الشيء نفسه من زاويتين: الأول كتلة، والثاني قدرة المحلول على تمرير التيار. والعلاقة مذكورة نوعيًّا فقط، بلا معامل تحويل رقمي، وهي في الماء الطبيعي تقريبية لأن التوصيل يعتمد على نوع الأيونات لا على كتلتها وحدها.",
    "evidence_kind": "quote",
-   "evidence": "Specific conductance, which is a measure of the ionized salts, gives an indication of the concentration of dissolved solids in the water (كود 65، ص9-10)",
+   "evidence": "Specific conductance, which is a measure of the ionized salts, gives an indication of the concentration of dissolved solids in the water",
    "source_ref": "كود 65 · ص 9",
    "href": "/encyclopedia/v9/ch08/"
   },
@@ -3579,7 +3579,7 @@
    "front": "وحدات التوصيل الكهربائي",
    "back": "وحدة التوصيل هنا ميكرومهوس لكل سنتيمتر. وفي أدبيات الري تُستخدم الملّيمْهو لكل سنتيمتر، وهي تساوي الديسيسمنز لكل متر. والتحويل بينهما حسابي: ١ ملّيمْهو/سم = ١٠٠٠ ميكرومْهو/سم.",
    "evidence_kind": "quote",
-   "evidence": "The value obtained should be 1,000 micromhos/cm, regardless of the ambient temperature (كود 65، ص10)",
+   "evidence": "The value obtained should be 1,000 micromhos/cm, regardless of the ambient temperature",
    "source_ref": "كود 65 · ص 10",
    "href": "/encyclopedia/v9/ch08/"
   },
@@ -3603,7 +3603,7 @@
    "front": "الحرارة تغيّر القراءة",
    "back": "توصيل المحلول نفسه يتغيّر بتغيّر حرارته، ولهذا تُصحَّح القراءات إلى حرارة مرجعية، ويُفحص تعويض الحرارة عند المعايرة. قراءة بلا حرارة مرجعية ليست رقمًا قابلًا للمقارنة.",
    "evidence_kind": "quote",
-   "evidence": "Figure 6 - Specific conductance of a 0.00702 N potassium chloride solution at various temperatures (كود 65، ص11)",
+   "evidence": "Figure 6 - Specific conductance of a 0.00702 N potassium chloride solution at various temperatures",
    "source_ref": "كود 65 · ص 11",
    "href": "/encyclopedia/v9/ch08/"
   },
@@ -3627,7 +3627,7 @@
    "front": "تصنيف الري ليس حدًّا للشرب",
    "back": "التوصيل يُستخدم في الزراعة لتصنيف مياه الري وحساب متطلب الغسل. وهذا تصنيف لمياه صرف زراعي وريّ، وليس حدًّا لمياه الشرب، ولا يُنقل رقمه من سياقه.",
    "evidence_kind": "quote",
-   "evidence": "LR = leaching requirement in percent · ECiw = electrical conductivity of irrigation water … in millimhos per centimeter · ECdw = electrical conductivity of drainage water in mmho/cm (كود 78، ص30)",
+   "evidence": "LR = leaching requirement in percent · ECiw = electrical conductivity of irrigation water … in millimhos per centimeter · ECdw = electrical conductivity of drainage water in mmho/cm",
    "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA",
    "href": "/encyclopedia/v9/ch08/"
   },
@@ -3711,7 +3711,7 @@
    "front": "خطأ: كتابة الأس الهيدروجيني كأنه حد صحي",
    "back": "بطاقة تقول «الحد الصحي للأس الهيدروجيني» خطأ تصنيفًا. الصواب أن يُقال إنه قيمة تشغيلية، مع سبب الضبط.",
    "evidence_kind": "quote",
-   "evidence": "Although pH usually has no direct impact on consumers, it is one of the most important operational water quality parameters. Careful attention to pH control is necessary at all stages of water treatment to ensure satisfactory water clarification and disinfection (10، ص245)",
+   "evidence": "Although pH usually has no direct impact on consumers, it is one of the most important operational water quality parameters. Careful attention to pH control is necessary at all stages of water treatment to ensure satisfactory water clarification and disinfection",
    "source_ref": "كود 246 · ص 245 · الباب 10 — Acceptability aspects",
    "href": "/encyclopedia/v9/ch08/"
   },
@@ -3795,7 +3795,7 @@
    "front": "خطأ: تحويل العسرة إلى قضية صحية",
    "back": "العسرة مسألة قبول وتشغيل: ترسيب وتآكل وطعم. تقديمها كخطر صحي مباشر يضلل القارئ ويصرف الانتباه عن الحدود الصحية الحقيقية.",
    "evidence_kind": "quote",
-   "evidence": "Hardness caused by calcium and magnesium is usually indicated by precipitation of soap scum… In some instances, consumers tolerate water hardness in excess of 500 mg/l. …water with a hardness above approximately 200 mg/l may cause scale deposition (10، ص243)",
+   "evidence": "Hardness caused by calcium and magnesium is usually indicated by precipitation of soap scum… In some instances, consumers tolerate water hardness in excess of 500 mg/l. …water with a hardness above approximately 200 mg/l may cause scale deposition",
    "source_ref": "كود 246 · ص 243 · الباب 10 — Acceptability aspects",
    "href": "/encyclopedia/v9/ch08/"
   },
@@ -3903,7 +3903,7 @@
    "front": "حد صحي: النتريت ٣ ملغم/لتر كـ NO2",
    "back": "قيمة النتريت ٣ ملغم/لتر كـ NO2، مبنية على أثر قصير المدى (الميثيموغلوبينية عند الرضّع) وحامية للأثر طويل المدى، ومحسوبة على أكثر الفئات حساسية: الرضّع تحت ٦ أشهر المعتمدون على الحليب المجفف.",
    "evidence_kind": "quote",
-   "evidence": "Nitrite (as NO2-) 3 000 3 Based on short-term effects, but protective for long-term effects (جدول ٨.١٤، ص198)",
+   "evidence": "Nitrite (as NO2-) 3 000 3 Based on short-term effects, but protective for long-term effects",
    "source_ref": "كود 246 · ص 198 · الباب 8 — Chemical aspects",
    "href": "/encyclopedia/v9/ch08/"
   },
@@ -3927,7 +3927,7 @@
    "front": "حد صحي مؤقت: السيلينيوم ٠٫٠٤ ملغم/لتر",
    "back": "قيمة السيلينيوم في جدول المواد ذات المنشأ الطبيعي ٤٠ ميكروغرام/لتر أي ٠٫٠٤ ملغم/لتر، وهي قيمة مؤقتة معلَّمة بحرف (P).",
    "evidence_kind": "quote",
-   "evidence": "Selenium 40 (P) 0.04 (P) (جدول ٨.٩، ص192)",
+   "evidence": "Selenium 40 (P) 0.04 (P)",
    "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
    "href": "/encyclopedia/v9/ch08/"
   },
@@ -3951,7 +3951,7 @@
    "front": "النترات والنتريت لا يُخلطان في بطاقة واحدة",
    "back": "بطاقة واحدة تحمل رقمين لصيغتين تُنتج خطأ قراءة شبه مؤكد. لكل صيغة بطاقتها ووحدتها وحدّها.",
    "evidence_kind": "quote",
-   "evidence": "Nitrate (as NO3-) 50 000 50 · Nitrite (as NO2-) 3 000 3 (جدول ٨.١٤، ص198)",
+   "evidence": "Nitrate (as NO3-) 50 000 50 · Nitrite (as NO2-) 3 000 3",
    "source_ref": "كود 246 · ص 198 · الباب 8 — Chemical aspects",
    "href": "/encyclopedia/v9/ch08/"
   },
@@ -3963,7 +3963,7 @@
    "front": "حد صحي: الفلورايد ١٫٥ ملغم/لتر",
    "back": "قيمة الفلورايد في جدول المواد ذات المنشأ الطبيعي ١٫٥ ملغم/لتر. الرقم حد صحي، ويُكتب مع وحدته في العنوان نفسه.",
    "evidence_kind": "quote",
-   "evidence": "Fluoride 1500 1.5 — Volume of water consumed and intake from other sources should be considered when setting national standards (جدول ٨.٩، ص192)",
+   "evidence": "Fluoride 1500 1.5 — Volume of water consumed and intake from other sources should be considered when setting national standards",
    "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
    "href": "/encyclopedia/v9/ch08/"
   },
@@ -3987,7 +3987,7 @@
    "front": "الفلورايد في خانة المنشأ الطبيعي",
    "back": "الجدول الذي ترد فيه قيمة الفلورايد مخصص للمواد التي تصل إلى الماء من الصخور والتربة. لذلك يُتوقع وجودها في مياه جوفية دون أي نشاط بشري.",
    "evidence_kind": "quote",
-   "evidence": "Table 8.9 Guideline values for naturally occurring chemicals that are of health significance in drinking-water (ص192)",
+   "evidence": "Table 8.9 Guideline values for naturally occurring chemicals that are of health significance in drinking-water",
    "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
    "href": "/encyclopedia/v9/ch08/"
   },
@@ -4047,7 +4047,7 @@
    "front": "حد صحي مؤقت: المنجنيز ٠٫٠٨ ملغم/لتر",
    "back": "قيمة المنجنيز ٠٫٠٨ ملغم/لتر (٨٠ ميكروغرام/لتر) للشكل الكلي، وهي قيمة مؤقتة كما ينص الجدول. الرقم مأخوذ من النسخة المصحَّحة ٢٠٢٣.",
    "evidence_kind": "quote",
-   "evidence": "Manganese 80 (P) 0.08 (P) For total manganese. Aesthetic as well as health aspects should be considered when setting national standards (جدول ٨.٩، ص192)",
+   "evidence": "Manganese 80 (P) 0.08 (P) For total manganese. Aesthetic as well as health aspects should be considered when setting national standards",
    "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
    "href": "/encyclopedia/v9/ch08/"
   },
@@ -4071,7 +4071,7 @@
    "front": "الحد للمنجنيز الكلي",
    "back": "سطر المنجنيز في الجدول محدد بأنه للمنجنيز الكلي، أي مجموع صوره في الماء، لا لصورة واحدة مقاسة.",
    "evidence_kind": "quote",
-   "evidence": "Manganese 80 (P) 0.08 (P) For total manganese (جدول ٨.٩، ص192)",
+   "evidence": "Manganese 80 (P) 0.08 (P) For total manganese",
    "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
    "href": "/encyclopedia/v9/ch08/"
   },
@@ -4119,7 +4119,7 @@
    "front": "حد صحي: الزرنيخ ٠٫٠١ ملغم/لتر",
    "back": "قيمة الزرنيخ في جدول المواد ذات المنشأ الطبيعي ١٠ ميكروغرام/لتر أي ٠٫٠١ ملغم/لتر.",
    "evidence_kind": "quote",
-   "evidence": "Arsenic 10 (A, T) 0.01 (A, T) (جدول ٨.٩، ص192)",
+   "evidence": "Arsenic 10 (A, T) 0.01 (A, T)",
    "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
    "href": "/encyclopedia/v9/ch08/"
   },
@@ -4143,7 +4143,7 @@
    "front": "حد صحي: الرصاص ٠٫٠١ ملغم/لتر",
    "back": "قيمة الرصاص ١٠ ميكروغرام/لتر أي ٠٫٠١ ملغم/لتر. الرقم يُنقل بعلامته التحذيرية من حيث المصدر: الرصاص قد يأتي من الشبكة لا من الماء الجوفي.",
    "evidence_kind": "quote",
-   "evidence": "Lead 0.01 (A, T) 10 (A, T) (جدول A3.3، ص527)",
+   "evidence": "Lead 0.01 (A, T) 10 (A, T)",
    "source_ref": "كود 246 · ص 527 · الباب ملحق 3 Chemical summary tables",
    "href": "/encyclopedia/v9/ch08/"
   },
@@ -4155,7 +4155,7 @@
    "front": "حد صحي: الزئبق ٠٫٠٠٦ ملغم/لتر",
    "back": "قيمة الزئبق ٦ ميكروغرام/لتر أي ٠٫٠٠٦ ملغم/لتر، محددة للمركبات غير العضوية. الصيغة جزء من الحد.",
    "evidence_kind": "quote",
-   "evidence": "Mercury 6 0.006 For inorganic mercury (جدول ٨.١١، ص194)",
+   "evidence": "Mercury 6 0.006 For inorganic mercury",
    "source_ref": "كود 246 · ص 194 · الباب 8 — Chemical aspects",
    "href": "/encyclopedia/v9/ch08/"
   },
@@ -4167,7 +4167,7 @@
    "front": "حد صحي: النيكل ٠٫٠٧ ملغم/لتر",
    "back": "قيمة النيكل ٧٠ ميكروغرام/لتر أي ٠٫٠٧ ملغم/لتر، ومبنية على أثر طويل المدى.",
    "evidence_kind": "quote",
-   "evidence": "Nickel 0.07 70 Based on long-term effects, but protective for short-term effects (جدول A3.3، ص527)",
+   "evidence": "Nickel 0.07 70 Based on long-term effects, but protective for short-term effects",
    "source_ref": "كود 246 · ص 527 · الباب ملحق 3 Chemical summary tables",
    "href": "/encyclopedia/v9/ch08/"
   },
@@ -4191,7 +4191,7 @@
    "front": "التلوث يُقرأ من مصدره لا من رقمه",
    "back": "قبل أن تقرأ التركيز، حدّد المصدر المحتمل: صرف صحي، صناعة، نشاط زراعي، تعدين. كل مصدر يترك بصمة مختلفة في مجموعة المواد المرفوعة.",
    "evidence_kind": "quote",
-   "evidence": "Most chemicals that may arise from agriculture are pesticides… Contamination can result from application and subsequent movement following rainfall or from inappropriate disposal methods (8.5.3، ص195)",
+   "evidence": "Most chemicals that may arise from agriculture are pesticides… Contamination can result from application and subsequent movement following rainfall or from inappropriate disposal methods",
    "source_ref": "كود 246 · ص 195 · الباب 8 — Chemical aspects",
    "href": "/encyclopedia/v9/ch08/"
   },
@@ -4203,7 +4203,7 @@
    "front": "ارتفاع النترات مؤشر على تلوث من السطح",
    "back": "النترات المرتفعة في مياه جوفية ضحلة مؤشر على تلوث من نشاط بشري في السطح. النترات تصل إلى المياه الجوفية من النشاط الزراعي، ومن التخلص من مياه الصرف، ومن أكسدة الفضلات النيتروجينية. التركيز يحمل معلومة عن المسار بقدر ما يحمل معلومة عن الكمية.",
    "evidence_kind": "quote",
-   "evidence": "Nitrate may be present as a consequence of tillage when there is no growth to take up nitrate released from decomposing plants, from the application of excess inorganic or organic fertilizer and in slurry from animal production (8.5.3، ص195)",
+   "evidence": "Nitrate may be present as a consequence of tillage when there is no growth to take up nitrate released from decomposing plants, from the application of excess inorganic or organic fertilizer and in slurry from animal production",
    "source_ref": "كود 246 · ص 195 · الباب 8 — Chemical aspects",
    "href": "/encyclopedia/v9/ch08/"
   },
@@ -4611,7 +4611,7 @@
    "front": "سد الحلقة عند أول طبقة كاتمة",
    "back": "يجب تسدية كل مواسير آبار الرصد عند الوصول إلى أول طبقة كاتمة، لمنع التلوث المتبادل بين النطاقات.",
    "evidence_kind": "quote",
-   "evidence": "All casing must be sealed when the first aquitard is encountered to prevent cross contamination. (Ground Water Manual, p.96)",
+   "evidence": "All casing must be sealed when the first aquitard is encountered to prevent cross contamination.",
    "source_ref": "كود 104 · ص 96",
    "href": "/encyclopedia/v9/ch09/"
   },
@@ -4767,7 +4767,7 @@
    "front": "التحقيق الجوفي يسير على ٤ مراحل",
    "back": "التحقيق الجوفي ٤ مراحل: التخطيط، ثم جمع البيانات والعمل الميداني، ثم تحليل البيانات، ثم إعداد التقرير. ولا يوجد مسار خطوة بخطوة ينجح مع كل الحالات، لأن لكل دراسة مشكلاتها وحلولها. والمراحل الأربع إطار، والتقدير الهندسي هو الذي يملأه.",
    "evidence_kind": "quote",
-   "evidence": "Most ground-water investigations proceed in four stages: Planning · Data collection and field work · Data analysis · Report preparation … no single step-by-step approach will be very successful over the range of investigations encountered by ground-water professionals. (Ground Water Manual, p.29)",
+   "evidence": "Most ground-water investigations proceed in four stages: Planning · Data collection and field work · Data analysis · Report preparation … no single step-by-step approach will be very successful over the range of investigations encountered by ground-water professionals.",
    "source_ref": "كود 104 · ص 29",
    "href": "/encyclopedia/v9/ch10/"
   },
@@ -4779,7 +4779,7 @@
    "front": "زمن التحقيق يتدرج مع حجم المسألة",
    "back": "التدرج الزمني صريح: موقع بئر صغير يمكن تحديده بزيارة استطلاع سريعة وفحص عدد من الآبار القائمة في يوم أو يومين؛ ونزح حفرة محدودة قد يحتاج بئر اختبار أو أكثر وتجربة ضخ، وهو ما يُنجز عادة في حدود أسابيع إلى أشهر؛ أما الحالات المعقدة على مساحة كبيرة فقد تحتاج شهورًا أو سنوات من الدراسة والتحقيق والنمذجة. والرقم هنا ليس تفصيلة، بل هو ما يحدد متى تبدأ التجهيزات قبل التنفيذ.",
    "evidence_kind": "quote",
-   "evidence": "Investigation of a single small well may require only a cursory reconnaissance of an area and an examination of a few existing wells, all of which may be accomplished in a day or two. Investigations leading to dewatering of an excavation of limited size may require one or more test wells and a pumping test, which usually can be completed in several weeks to several months. (Ground Water Manual, p.30)",
+   "evidence": "Investigation of a single small well may require only a cursory reconnaissance of an area and an examination of a few existing wells, all of which may be accomplished in a day or two. Investigations leading to dewatering of an excavation of limited size may require one or more test wells and a pumping test, which usually can be completed in several weeks to several months.",
    "source_ref": "كود 104 · ص 30",
    "href": "/encyclopedia/v9/ch10/"
   },
@@ -4791,7 +4791,7 @@
    "front": "٤ أنواع من النماذج ولكل منها سؤال",
    "back": "النماذج الرياضية تُصنَّف بحسب السؤال: نموذج تدفق حين تكون المسألة إمدادًا أو منسوبًا، ونموذج نقل ملوثات حين تكون المسألة نوعية، ونموذج نقل حرارة حين تكون المسألة حرارية، ونموذج تشوه يجمع التدفق مع معادلات تشوه الخزان حين تكون المسألة هبوطًا أرضيًا. ولكل نوع فروضه، وليس هناك نوع واحد أفضل من الآخر في كل الحالات.",
    "evidence_kind": "quote",
-   "evidence": "Four general types of ground-water models are listed on figure 2-2 … Each type of model has advantages and disadvantages. Consequently, no single approach should be considered superior to others for all applications. (Ground Water Manual, p.34)",
+   "evidence": "Four general types of ground-water models are listed on figure 2-2 … Each type of model has advantages and disadvantages. Consequently, no single approach should be considered superior to others for all applications.",
    "source_ref": "كود 104 · ص 34",
    "href": "/encyclopedia/v9/ch10/"
   },
@@ -4827,7 +4827,7 @@
    "front": "قطر الشبكة الأدنى والمسافة تحت الحصى",
    "back": "الحد الأدنى لقطر الشبكة وماسورة التوصيل ٤٥٠ ملليمترًا، مع أن مقاسات أصغر عملت في إمداد منزلي في بعض المناطق. وحين يُركَّب المعرض في قاع غير نافذ أو فوق قاعدة ضعيفة النفاذية، يجب أن يكون أسفل الشبكة على مسافة تساوي قطر الشبكة على الأقل فوق قاع الحفر. والرقمان يحددان تفصيلة تنفيذية تتحكم في عمر المنشأة.",
    "evidence_kind": "quote",
-   "evidence": "Recommended minimum diameter of screen and conductor pipe is 450 millimeters (18 inches), although smaller sizes have been used successfully for domestic supplies in some areas. … the invert of the screen should be located a distance equal to at least 1 diameter of the screen above the bottom of the excavation. (Ground Water Manual, p.541)",
+   "evidence": "Recommended minimum diameter of screen and conductor pipe is 450 millimeters (18 inches), although smaller sizes have been used successfully for domestic supplies in some areas. … the invert of the screen should be located a distance equal to at least 1 diameter of the screen above the bottom of the excavation.",
    "source_ref": "كود 104 · ص 541",
    "href": "/encyclopedia/v9/ch10/"
   },
@@ -4839,7 +4839,7 @@
    "front": "طول الشبكة في حصى داخل وسط ضعيف النفاذية",
    "back": "حين يكون المعرض محاطًا بحصى عالي النفاذية داخل وسط بطيء النفاذية، يُفترض أن للمجرى وصولًا مباشرًا إلى ردم الحصى، فينزل التدفق من جسم الماء إلى الحصى ثم إلى الماسورة، ويُحسب طول الشبكة بقسمة التصريف المطلوب على حاصل ضرب النفاذية في السمك الهيدروليكي في عرض الخندق. أي أن الطلب يزيد الطول، والنفاذية والعرض والسمك يقللونه.",
    "evidence_kind": "quote",
-   "evidence": "For a gallery surrounded by highly permeable gravel pack in slowly permeable material … the river or lake is assumed to have direct access to the gravel pack or backfill. The flow moves directly downward from the water body into the pack and then into the pipe. The equation for determining the length of screen necessary to yield a given volume is: L = Q / (K H B). (Ground Water Manual, p.541)",
+   "evidence": "For a gallery surrounded by highly permeable gravel pack in slowly permeable material … the river or lake is assumed to have direct access to the gravel pack or backfill. The flow moves directly downward from the water body into the pack and then into the pipe. The equation for determining the length of screen necessary to yield a given volume is: L = Q / (K H B).",
    "source_ref": "كود 104 · ص 541",
    "href": "/encyclopedia/v9/ch10/"
   },
@@ -4851,7 +4851,7 @@
    "front": "منسوب الماء أثناء التنفيذ يبقى تحت القاع بمسافة كافية",
    "back": "منسوب الماء الجوفي أثناء التنفيذ يجب أن يبقى على مسافة لا تقل عن من ٢ إلى ٣ أقدام (من ٠٫٦ إلى ٠٫٩ م)، تحت المنحدرات وقاع الحفر في معظم التربة الحبيبية، حتى تتحقق ظروف العمل الجافة. ومذكرة النزح العربية تحدد المسافة من زاوية أخرى: لا تقل عن ٠٫٥ م تحت قاع الحفر عند العمل بلا معدات ثقيلة، ومتر كامل عند وجود معدات ثقيلة تعمل في القاع. والفرق بين الرقمين ليس خلافًا، بل فرق في الغرض: الأول ثبات المنحدرات، والثاني ظروف تشغيل.",
    "evidence_kind": "quote",
-   "evidence": "the groundwater table during construction should be maintained at least 2 to 3 feet below the slopes and bottom of an excavation in order to ensure dry working conditions. (TM 5-818-5, p.1-1)",
+   "evidence": "the groundwater table during construction should be maintained at least 2 to 3 feet below the slopes and bottom of an excavation in order to ensure dry working conditions.",
    "source_ref": "كود 191 · ص 1-1",
    "href": "/encyclopedia/v9/ch10/"
   },
@@ -4863,7 +4863,7 @@
    "front": "اختيار الطريقة يبدأ من شكل الحفرة لا من المعدات",
    "back": "قبل تصميم المنظومة يجب تقييم: موقع الحفر ونوعه وحجمه وعمقه، وسمك التربة وطباقيتها ونفاذيتها تحت منسوب الماء، والخطر المحتمل من فشل المنظومة، وتكلفة التركيب والتشغيل، ومتطلبات العمالة، ومدة الضخ المطلوبة. والمعدات تأتي بعد هذه القائمة لا قبلها.",
    "evidence_kind": "quote",
-   "evidence": "These factors, as well as the construction schedule, must be determined and evaluated before proceeding with the design of a dewatering system. (TM 5-818-5, p.1-2)",
+   "evidence": "These factors, as well as the construction schedule, must be determined and evaluated before proceeding with the design of a dewatering system.",
    "source_ref": "كود 191 · ص 1-1، 1-2",
    "href": "/encyclopedia/v9/ch10/"
   },
@@ -4875,7 +4875,7 @@
    "front": "المرحلة الواحدة تخفض نحو ١٥ قدمًا",
    "back": "المرحلة الواحدة من إبر الآبار، وهي الإبر المتصلة بمجمِّع على منسوب واحد، قادرة على خفض منسوب الماء الجوفي نحو ١٥ قدمًا (٤٫٦ م)، وأن خفض المنسوب أكثر من ذلك يستلزم عادة منظومة متعددة المراحل. وهذا سقف تشغيلي لا اختيار: من يتجاوزه في التصميم يجد الإبر تشفط هواءً بدل الماء.",
    "evidence_kind": "quote",
-   "evidence": "Generally, a stage of wellpoints (wellpoints connected to a header at a common elevation) is capable of lowering the groundwater table about 15 feet; lowering the groundwater more than 15 feet generally requires a multistage installation of wellpoints. (TM 5-818-5, p.2-2)",
+   "evidence": "Generally, a stage of wellpoints (wellpoints connected to a header at a common elevation) is capable of lowering the groundwater table about 15 feet; lowering the groundwater more than 15 feet generally requires a multistage installation of wellpoints.",
    "source_ref": "كود 191 · ص 2-2",
    "href": "/encyclopedia/v9/ch10/"
   },
@@ -4887,7 +4887,7 @@
    "front": "متى تُفضَّل الآبار العميقة على الإبر",
    "back": "معياران للاختيار: الإبر أنسب عندما تكون المساحة المتاحة لغمر المناخل صغيرة ويكون التقارب الشديد مطلوبًا لاعتراض التسرب؛ والآبار العميقة أنسب للحفر الكبيرة أو العميقة التي يزيد عمقها على ٣٠ أو ٤٠ قدمًا (من ٩ إلى ١٢ م)، أو عندما يلزم تخفيض ضغط ارتوازي في طبقة عميقة. وللآبار العميقة ميزة إضافية: تُركّب حول محيط الحفرة فتبقى مساحة العمل خالية من معدات النزح، ويمكن تجفيف الحفرة لكل عمقها قبل الحفر.",
    "evidence_kind": "quote",
-   "evidence": "Wellpoints are more suitable than deep wells where the submergence available for the well screens is small and close spacing is required to intercept seepage … where artesian pressure in a deep aquifer must be reduced, it may be more practical to use eductor-type wellpoints or deep wells. (TM 5-818-5, p.2-4)",
+   "evidence": "Wellpoints are more suitable than deep wells where the submergence available for the well screens is small and close spacing is required to intercept seepage … where artesian pressure in a deep aquifer must be reduced, it may be more practical to use eductor-type wellpoints or deep wells.",
    "source_ref": "كود 191 · ص 2-4",
    "href": "/encyclopedia/v9/ch10/"
   },
@@ -4899,7 +4899,7 @@
    "front": "التصريف الابتدائي أعلى من المحسوب بـ ٣٠٪",
    "back": "معادلات التصميم في الدليل مبنية على حالة استقرار: سريان صفحي، وطبقة متجانسة ومتساوية النفاذية في كل الاتجاهات، وتصريف ثابت، وظروف تدفق مستتبة. لكن في المراحل الأولى من النزح يُسحب الماء من المخزون فيكون معدل التدفق أكبر من اللازم للحفاظ على الخفض المطلوب، ولذلك تكون معدلات الضخ الابتدائية على الأرجح أعلى بنحو ٣٠٪ من القيم المحسوبة. الرقم يفسر الفرق بين ما تحسبه وما تراه في الموقع.",
    "evidence_kind": "quote",
-   "evidence": "initial pumping rates will probably be about 30 percent larger than computed values. (TM 5-818-5, p.4-1)",
+   "evidence": "initial pumping rates will probably be about 30 percent larger than computed values.",
    "source_ref": "كود 191 · ص 4-1",
    "href": "/encyclopedia/v9/ch10/"
   },
@@ -4935,7 +4935,7 @@
    "front": "نظّم التصريف من كل الآبار بدل إيقاف بعضها",
    "back": "في منظومة الآبار العميقة الأداء الأمثل يحتاج تشغيلًا مستمرًا بلا انقطاع لكل الآبار. فإذا أنتجت المضخات هبوطًا زائدًا في الآبار، فالأفضل تنظيم التصريف من كل الآبار ليطابق تصريف المنظومة، لا تقليل عدد الوحدات العاملة، لأن ذلك يخلق هبوطًا غير متساوٍ في المساحة المنزوح منها. ويكون التنظيم بتغيير سرعة المضخة أو بتغيير ضغط الطرد بمحبس في خط الطرد، والتصريف غير المنظم قد ينتج هبوطًا زائدًا داخل البئر نفسه.",
    "evidence_kind": "quote",
-   "evidence": "it is preferable to regulate the flow from all of the wells to match the flow to the system, rather than reduce the number of units operating and thus create an uneven drawdown in the dewatered area. The discharge of the wells may be regulated by varying the pump speed. (TM 5-818-5, p.6-1)",
+   "evidence": "it is preferable to regulate the flow from all of the wells to match the flow to the system, rather than reduce the number of units operating and thus create an uneven drawdown in the dewatered area. The discharge of the wells may be regulated by varying the pump speed.",
    "source_ref": "كود 191 · ص 6-1",
    "href": "/encyclopedia/v9/ch10/"
   },
@@ -4947,7 +4947,7 @@
    "front": "المعدات الاحتياطية تُشغَّل دوريًا لا تُخزَّن",
    "back": "تُوفَّر مضخات ووحدات قدرة احتياطية في حالة تشغيل، لتشغيلها عند تعطل وحدة ضخ أو أثناء الصيانة الدورية وتغيير الزيت، وأن تُشغَّل كل المعدات الاحتياطية دوريًا للتأكد من جاهزيتها. ويجوز إضافة بادئات أوتوماتيكية وقوابض ومحابس للنظام الاحتياطي، وأضواء إشارة أو أجراس إنذار تدل على تشغيل الوحدة أو تعطلها. وإذا كان التحكم في الماء حرجًا لسلامة الحفرة أو الأساس، فيجب وجود مشغلين على رأس العمل في كل الأوقات.",
    "evidence_kind": "quote",
-   "evidence": "with appropriate valves, crossovers, and standby units so that the system can operate continuously, regardless of interruption for routine maintenance or breakdown. (TM 5-818-5, p.6-2)",
+   "evidence": "with appropriate valves, crossovers, and standby units so that the system can operate continuously, regardless of interruption for routine maintenance or breakdown.",
    "source_ref": "كود 191 · ص 4-36",
    "href": "/encyclopedia/v9/ch10/"
   },
@@ -4959,7 +4959,7 @@
    "front": "كم بييزومترًا تحتاج الحفرة؟",
    "back": "عدد البييزومترات يتحدد بحجم الحفرة وشكلها: من ٣ إلى ٨ في الحفر الكبيرة، ومن ٢ إلى ٣ في الحفر الصغيرة. وتُختار مواقعها بحيث تعطي صورة كاملة وموثوقة للخفض الناتج عن المنظومة، وتُركَّب عند حد الحفرة وخارجها لتحديد شكل منحنى الخفض والمصدر الفعّال للتسرب. وإذا كانت الطبقات النافذة متعددة ووُجد ضغط ارتوازي تحت الحفرة، فتُركَّب بييزومترات في كل طبقة مهمة.",
    "evidence_kind": "quote",
-   "evidence": "Normally, three to eight piezometers are installed in large excavations and two to three in small excavations. (TM 5-818-5, p.6-2)",
+   "evidence": "Normally, three to eight piezometers are installed in large excavations and two to three in small excavations.",
    "source_ref": "كود 191 · ص 6-2",
    "href": "/encyclopedia/v9/ch10/"
   },
@@ -4971,7 +4971,7 @@
    "front": "الجار يهبط حين ينزل المنسوب",
    "back": "نزح الحفرة وسلامة المنشآت المجاورة مرتبطان في موضعين: مراقبة الهبوط عند الجيران واجبة، وإذا لزم تغذية الطبقة قرب منظومة النزح لمنع هبوط المنشآت المجاورة فتُركَّب بييزومترات تحكم في هذه المناطق لمتابعة أثر التغذية. والآلية الفيزيائية للهبوط: نقص الضغط المسامي يزيد الضغط الرأسي الفعّال على الطبقات، فتنضغط وتنخفض سطح الأرض، وقد يظهر الأثر في الأساسات القريبة قبل أن يظهر في أي قياس داخل الحفرة.",
    "evidence_kind": "quote",
-   "evidence": "If recharge of the aquifer near the dewatering system is required to prevent settlement of adjacent structures, control piezometers should be installed in these areas. (TM 5-818-5, p.6-2)",
+   "evidence": "If recharge of the aquifer near the dewatering system is required to prevent settlement of adjacent structures, control piezometers should be installed in these areas.",
    "source_ref": "كود 191 · ص 6-2",
    "href": "/encyclopedia/v9/ch10/"
   },
@@ -4995,7 +4995,7 @@
    "front": "اختباران حقيليان للتربة تحت المنسوب",
    "back": "تحت منسوب المياه الجوفية يقيس الميدان الموصلية الهيدروليكية بطريقتين: اختبار الحفرة البئرية واختبار البييزومتر، وكلتاهما تراقب معدل تغيّر منسوب الماء في الحفرة مع الزمن بعد إحداث سحب. والفرق بينهما في الأداة وحدود العمق لا في المبدأ، فكلتاهما تقرأ منحنى الاسترجاع.",
    "evidence_kind": "quote",
-   "evidence": "Two tests that have been found to be the most adaptable use the auger-hole and piezometer test procedures. Both procedures measure the rate of change of the water level in a hole or the difference of water-level elevation with time. (SCS Drainage Manual, p.61)",
+   "evidence": "Two tests that have been found to be the most adaptable use the auger-hole and piezometer test procedures. Both procedures measure the rate of change of the water level in a hole or the difference of water-level elevation with time.",
    "source_ref": "كود 78 · ص 61 · الباب III — FIELD AND LABORATORY PROCEDURES",
    "href": "/encyclopedia/v9/ch10/"
   },
@@ -5007,7 +5007,7 @@
    "front": "أي تغيّر في القوام يستوجب اختبارًا مستقلًا",
    "back": "التربة غير المتجانسة لا تُقاس باختبار واحد: كل تغيّر في القوام أو التركيب أو اللون يستوجب اختبارًا مستقلًا، لأن الموصلية تتبع أضعف طبقة في مسار الجريان لا متوسط العمق. والاكتفاء باختبار في طبقة واحدة يعطي رقمًا صحيحًا في مكانه وخاطئًا كتمثيل للموقع كله.",
    "evidence_kind": "quote",
-   "evidence": "When the soil is heterogeneous, tests should be made for each change in texture, structure, and color. (p.68)",
+   "evidence": "When the soil is heterogeneous, tests should be made for each change in texture, structure, and color.",
    "source_ref": "كود 78 · ص 68 · الباب III — FIELD AND LABORATORY PROCEDURES",
    "href": "/encyclopedia/v9/ch10/"
   },
@@ -5091,7 +5091,7 @@
    "front": "المصرف الأول يحمل ١٫٥ ضعف المصرف العادي",
    "back": "حين يكفي مصرف واحد أعلى المنحدر ولا يكفي مصرفان، يُصمَّم المصرف الأول ليحمل كل التسرّب العميق بين حافة الحقل والجريان العادي من الجهة الهابطة، أي نحو ١٫٥ ضعف مصرف متباعد عادي. والسبب أن ما يعترضه من ماء أكبر مما يعترضه مصرف داخل شبكة متساوية التباعد، فسعته تُحسب على هذا الحمل لا على الحمل النمطي.",
    "evidence_kind": "quote",
-   "evidence": "The size of the first drain should be designed to handle all deep percolating water between the upper edge of the field plus normal flow from the downslope side—or about 1.5 times as much as a normal spaced drain. (p.186)",
+   "evidence": "The size of the first drain should be designed to handle all deep percolating water between the upper edge of the field plus normal flow from the downslope side—or about 1.5 times as much as a normal spaced drain.",
    "source_ref": "كود 78 · ص 186 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v9/ch10/"
   },
@@ -5151,7 +5151,7 @@
    "front": "غلاف حصوي لا يقل نفاذية عن التربة",
    "back": "يجوز تعويض انخفاض موصلية الغلاف الحصوي بزيادة سماكته، لكن بحذر، ولا يُستعمل غلاف موصليته أقل من موصلية مادة الأساس مطلقًا. والقاعدة أن الغلاف يجب أن يوصّل الماء إلى الأنبوب بأسرع مما توصّله التربة نفسها، وإلا صار هو العنق الذي يحدّد التصريف ولو كان الأنبوب واسعًا.",
    "evidence_kind": "quote",
-   "evidence": "However, compensating for low hydraulic conductivity by increasing the envelope thickness should be done cautiously. Never use envelope material having less hydraulic conductivity than the base material. (p.222)",
+   "evidence": "However, compensating for low hydraulic conductivity by increasing the envelope thickness should be done cautiously. Never use envelope material having less hydraulic conductivity than the base material.",
    "source_ref": "كود 78 · ص 222 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v9/ch10/"
   },

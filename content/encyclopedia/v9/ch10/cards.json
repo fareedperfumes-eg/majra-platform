@@ -181,7 +181,7 @@
    "body": "التحقيق الجوفي ٤ مراحل: التخطيط، ثم جمع البيانات والعمل الميداني، ثم تحليل البيانات، ثم إعداد التقرير. ولا يوجد مسار خطوة بخطوة ينجح مع كل الحالات، لأن لكل دراسة مشكلاتها وحلولها. والمراحل الأربع إطار، والتقدير الهندسي هو الذي يملأه.",
    "source_ref": "كود 104 · ص 29",
    "figure": "V9_F40.svg",
-   "quote": "Most ground-water investigations proceed in four stages: Planning · Data collection and field work · Data analysis · Report preparation … no single step-by-step approach will be very successful over the range of investigations encountered by ground-water professionals. (Ground Water Manual, p.29)",
+   "quote": "Most ground-water investigations proceed in four stages: Planning · Data collection and field work · Data analysis · Report preparation … no single step-by-step approach will be very successful over the range of investigations encountered by ground-water professionals.",
    "verified_by": "unverified"
   },
   {
@@ -198,7 +198,7 @@
    "title": "زمن التحقيق يتدرج مع حجم المسألة",
    "body": "التدرج الزمني صريح: موقع بئر صغير يمكن تحديده بزيارة استطلاع سريعة وفحص عدد من الآبار القائمة في يوم أو يومين؛ ونزح حفرة محدودة قد يحتاج بئر اختبار أو أكثر وتجربة ضخ، وهو ما يُنجز عادة في حدود أسابيع إلى أشهر؛ أما الحالات المعقدة على مساحة كبيرة فقد تحتاج شهورًا أو سنوات من الدراسة والتحقيق والنمذجة. والرقم هنا ليس تفصيلة، بل هو ما يحدد متى تبدأ التجهيزات قبل التنفيذ.",
    "source_ref": "كود 104 · ص 30",
-   "quote": "Investigation of a single small well may require only a cursory reconnaissance of an area and an examination of a few existing wells, all of which may be accomplished in a day or two. Investigations leading to dewatering of an excavation of limited size may require one or more test wells and a pumping test, which usually can be completed in several weeks to several months. (Ground Water Manual, p.30)",
+   "quote": "Investigation of a single small well may require only a cursory reconnaissance of an area and an examination of a few existing wells, all of which may be accomplished in a day or two. Investigations leading to dewatering of an excavation of limited size may require one or more test wells and a pumping test, which usually can be completed in several weeks to several months.",
    "verified_by": "unverified"
   },
   {
@@ -239,7 +239,7 @@
    "title": "٤ أنواع من النماذج ولكل منها سؤال",
    "body": "النماذج الرياضية تُصنَّف بحسب السؤال: نموذج تدفق حين تكون المسألة إمدادًا أو منسوبًا، ونموذج نقل ملوثات حين تكون المسألة نوعية، ونموذج نقل حرارة حين تكون المسألة حرارية، ونموذج تشوه يجمع التدفق مع معادلات تشوه الخزان حين تكون المسألة هبوطًا أرضيًا. ولكل نوع فروضه، وليس هناك نوع واحد أفضل من الآخر في كل الحالات.",
    "source_ref": "كود 104 · ص 34",
-   "quote": "Four general types of ground-water models are listed on figure 2-2 … Each type of model has advantages and disadvantages. Consequently, no single approach should be considered superior to others for all applications. (Ground Water Manual, p.34)",
+   "quote": "Four general types of ground-water models are listed on figure 2-2 … Each type of model has advantages and disadvantages. Consequently, no single approach should be considered superior to others for all applications.",
    "verified_by": "unverified"
   },
   {
@@ -291,7 +291,7 @@
    "title": "قطر الشبكة الأدنى والمسافة تحت الحصى",
    "body": "الحد الأدنى لقطر الشبكة وماسورة التوصيل ٤٥٠ ملليمترًا، مع أن مقاسات أصغر عملت في إمداد منزلي في بعض المناطق. وحين يُركَّب المعرض في قاع غير نافذ أو فوق قاعدة ضعيفة النفاذية، يجب أن يكون أسفل الشبكة على مسافة تساوي قطر الشبكة على الأقل فوق قاع الحفر. والرقمان يحددان تفصيلة تنفيذية تتحكم في عمر المنشأة.",
    "source_ref": "كود 104 · ص 541",
-   "quote": "Recommended minimum diameter of screen and conductor pipe is 450 millimeters (18 inches), although smaller sizes have been used successfully for domestic supplies in some areas. … the invert of the screen should be located a distance equal to at least 1 diameter of the screen above the bottom of the excavation. (Ground Water Manual, p.541)",
+   "quote": "Recommended minimum diameter of screen and conductor pipe is 450 millimeters (18 inches), although smaller sizes have been used successfully for domestic supplies in some areas. … the invert of the screen should be located a distance equal to at least 1 diameter of the screen above the bottom of the excavation.",
    "verified_by": "unverified"
   },
   {
@@ -300,7 +300,7 @@
    "title": "طول الشبكة في حصى داخل وسط ضعيف النفاذية",
    "body": "حين يكون المعرض محاطًا بحصى عالي النفاذية داخل وسط بطيء النفاذية، يُفترض أن للمجرى وصولًا مباشرًا إلى ردم الحصى، فينزل التدفق من جسم الماء إلى الحصى ثم إلى الماسورة، ويُحسب طول الشبكة بقسمة التصريف المطلوب على حاصل ضرب النفاذية في السمك الهيدروليكي في عرض الخندق. أي أن الطلب يزيد الطول، والنفاذية والعرض والسمك يقللونه.",
    "source_ref": "كود 104 · ص 541",
-   "quote": "For a gallery surrounded by highly permeable gravel pack in slowly permeable material … the river or lake is assumed to have direct access to the gravel pack or backfill. The flow moves directly downward from the water body into the pack and then into the pipe. The equation for determining the length of screen necessary to yield a given volume is: L = Q / (K H B). (Ground Water Manual, p.541)",
+   "quote": "For a gallery surrounded by highly permeable gravel pack in slowly permeable material … the river or lake is assumed to have direct access to the gravel pack or backfill. The flow moves directly downward from the water body into the pack and then into the pipe. The equation for determining the length of screen necessary to yield a given volume is: L = Q / (K H B).",
    "verified_by": "unverified"
   },
   {
@@ -342,7 +342,7 @@
    "title": "منسوب الماء أثناء التنفيذ يبقى تحت القاع بمسافة كافية",
    "body": "منسوب الماء الجوفي أثناء التنفيذ يجب أن يبقى على مسافة لا تقل عن من ٢ إلى ٣ أقدام (من ٠٫٦ إلى ٠٫٩ م)، تحت المنحدرات وقاع الحفر في معظم التربة الحبيبية، حتى تتحقق ظروف العمل الجافة. ومذكرة النزح العربية تحدد المسافة من زاوية أخرى: لا تقل عن ٠٫٥ م تحت قاع الحفر عند العمل بلا معدات ثقيلة، ومتر كامل عند وجود معدات ثقيلة تعمل في القاع. والفرق بين الرقمين ليس خلافًا، بل فرق في الغرض: الأول ثبات المنحدرات، والثاني ظروف تشغيل.",
    "source_ref": "كود 191 · ص 1-1",
-   "quote": "the groundwater table during construction should be maintained at least 2 to 3 feet below the slopes and bottom of an excavation in order to ensure dry working conditions. (TM 5-818-5, p.1-1)",
+   "quote": "the groundwater table during construction should be maintained at least 2 to 3 feet below the slopes and bottom of an excavation in order to ensure dry working conditions.",
    "verified_by": "unverified"
   },
   {
@@ -383,7 +383,7 @@
    "title": "اختيار الطريقة يبدأ من شكل الحفرة لا من المعدات",
    "body": "قبل تصميم المنظومة يجب تقييم: موقع الحفر ونوعه وحجمه وعمقه، وسمك التربة وطباقيتها ونفاذيتها تحت منسوب الماء، والخطر المحتمل من فشل المنظومة، وتكلفة التركيب والتشغيل، ومتطلبات العمالة، ومدة الضخ المطلوبة. والمعدات تأتي بعد هذه القائمة لا قبلها.",
    "source_ref": "كود 191 · ص 1-1، 1-2",
-   "quote": "These factors, as well as the construction schedule, must be determined and evaluated before proceeding with the design of a dewatering system. (TM 5-818-5, p.1-2)",
+   "quote": "These factors, as well as the construction schedule, must be determined and evaluated before proceeding with the design of a dewatering system.",
    "verified_by": "unverified"
   },
   {
@@ -417,7 +417,7 @@
    "body": "المرحلة الواحدة من إبر الآبار، وهي الإبر المتصلة بمجمِّع على منسوب واحد، قادرة على خفض منسوب الماء الجوفي نحو ١٥ قدمًا (٤٫٦ م)، وأن خفض المنسوب أكثر من ذلك يستلزم عادة منظومة متعددة المراحل. وهذا سقف تشغيلي لا اختيار: من يتجاوزه في التصميم يجد الإبر تشفط هواءً بدل الماء.",
    "source_ref": "كود 191 · ص 2-2",
    "figure": "V9_F42.svg",
-   "quote": "Generally, a stage of wellpoints (wellpoints connected to a header at a common elevation) is capable of lowering the groundwater table about 15 feet; lowering the groundwater more than 15 feet generally requires a multistage installation of wellpoints. (TM 5-818-5, p.2-2)",
+   "quote": "Generally, a stage of wellpoints (wellpoints connected to a header at a common elevation) is capable of lowering the groundwater table about 15 feet; lowering the groundwater more than 15 feet generally requires a multistage installation of wellpoints.",
    "verified_by": "unverified"
   },
   {
@@ -458,7 +458,7 @@
    "title": "متى تُفضَّل الآبار العميقة على الإبر",
    "body": "معياران للاختيار: الإبر أنسب عندما تكون المساحة المتاحة لغمر المناخل صغيرة ويكون التقارب الشديد مطلوبًا لاعتراض التسرب؛ والآبار العميقة أنسب للحفر الكبيرة أو العميقة التي يزيد عمقها على ٣٠ أو ٤٠ قدمًا (من ٩ إلى ١٢ م)، أو عندما يلزم تخفيض ضغط ارتوازي في طبقة عميقة. وللآبار العميقة ميزة إضافية: تُركّب حول محيط الحفرة فتبقى مساحة العمل خالية من معدات النزح، ويمكن تجفيف الحفرة لكل عمقها قبل الحفر.",
    "source_ref": "كود 191 · ص 2-4",
-   "quote": "Wellpoints are more suitable than deep wells where the submergence available for the well screens is small and close spacing is required to intercept seepage … where artesian pressure in a deep aquifer must be reduced, it may be more practical to use eductor-type wellpoints or deep wells. (TM 5-818-5, p.2-4)",
+   "quote": "Wellpoints are more suitable than deep wells where the submergence available for the well screens is small and close spacing is required to intercept seepage … where artesian pressure in a deep aquifer must be reduced, it may be more practical to use eductor-type wellpoints or deep wells.",
    "verified_by": "unverified"
   },
   {
@@ -595,7 +595,7 @@
    "title": "التصريف الابتدائي أعلى من المحسوب بـ ٣٠٪",
    "body": "معادلات التصميم في الدليل مبنية على حالة استقرار: سريان صفحي، وطبقة متجانسة ومتساوية النفاذية في كل الاتجاهات، وتصريف ثابت، وظروف تدفق مستتبة. لكن في المراحل الأولى من النزح يُسحب الماء من المخزون فيكون معدل التدفق أكبر من اللازم للحفاظ على الخفض المطلوب، ولذلك تكون معدلات الضخ الابتدائية على الأرجح أعلى بنحو ٣٠٪ من القيم المحسوبة. الرقم يفسر الفرق بين ما تحسبه وما تراه في الموقع.",
    "source_ref": "كود 191 · ص 4-1",
-   "quote": "initial pumping rates will probably be about 30 percent larger than computed values. (TM 5-818-5, p.4-1)",
+   "quote": "initial pumping rates will probably be about 30 percent larger than computed values.",
    "verified_by": "unverified"
   },
   {
@@ -744,7 +744,7 @@
    "title": "نظّم التصريف من كل الآبار بدل إيقاف بعضها",
    "body": "في منظومة الآبار العميقة الأداء الأمثل يحتاج تشغيلًا مستمرًا بلا انقطاع لكل الآبار. فإذا أنتجت المضخات هبوطًا زائدًا في الآبار، فالأفضل تنظيم التصريف من كل الآبار ليطابق تصريف المنظومة، لا تقليل عدد الوحدات العاملة، لأن ذلك يخلق هبوطًا غير متساوٍ في المساحة المنزوح منها. ويكون التنظيم بتغيير سرعة المضخة أو بتغيير ضغط الطرد بمحبس في خط الطرد، والتصريف غير المنظم قد ينتج هبوطًا زائدًا داخل البئر نفسه.",
    "source_ref": "كود 191 · ص 6-1",
-   "quote": "it is preferable to regulate the flow from all of the wells to match the flow to the system, rather than reduce the number of units operating and thus create an uneven drawdown in the dewatered area. The discharge of the wells may be regulated by varying the pump speed. (TM 5-818-5, p.6-1)",
+   "quote": "it is preferable to regulate the flow from all of the wells to match the flow to the system, rather than reduce the number of units operating and thus create an uneven drawdown in the dewatered area. The discharge of the wells may be regulated by varying the pump speed.",
    "verified_by": "unverified"
   },
   {
@@ -753,7 +753,7 @@
    "title": "المعدات الاحتياطية تُشغَّل دوريًا لا تُخزَّن",
    "body": "تُوفَّر مضخات ووحدات قدرة احتياطية في حالة تشغيل، لتشغيلها عند تعطل وحدة ضخ أو أثناء الصيانة الدورية وتغيير الزيت، وأن تُشغَّل كل المعدات الاحتياطية دوريًا للتأكد من جاهزيتها. ويجوز إضافة بادئات أوتوماتيكية وقوابض ومحابس للنظام الاحتياطي، وأضواء إشارة أو أجراس إنذار تدل على تشغيل الوحدة أو تعطلها. وإذا كان التحكم في الماء حرجًا لسلامة الحفرة أو الأساس، فيجب وجود مشغلين على رأس العمل في كل الأوقات.",
    "source_ref": "كود 191 · ص 4-36",
-   "quote": "with appropriate valves, crossovers, and standby units so that the system can operate continuously, regardless of interruption for routine maintenance or breakdown. (TM 5-818-5, p.6-2)",
+   "quote": "with appropriate valves, crossovers, and standby units so that the system can operate continuously, regardless of interruption for routine maintenance or breakdown.",
    "verified_by": "unverified"
   },
   {
@@ -762,7 +762,7 @@
    "title": "كم بييزومترًا تحتاج الحفرة؟",
    "body": "عدد البييزومترات يتحدد بحجم الحفرة وشكلها: من ٣ إلى ٨ في الحفر الكبيرة، ومن ٢ إلى ٣ في الحفر الصغيرة. وتُختار مواقعها بحيث تعطي صورة كاملة وموثوقة للخفض الناتج عن المنظومة، وتُركَّب عند حد الحفرة وخارجها لتحديد شكل منحنى الخفض والمصدر الفعّال للتسرب. وإذا كانت الطبقات النافذة متعددة ووُجد ضغط ارتوازي تحت الحفرة، فتُركَّب بييزومترات في كل طبقة مهمة.",
    "source_ref": "كود 191 · ص 6-2",
-   "quote": "Normally, three to eight piezometers are installed in large excavations and two to three in small excavations. (TM 5-818-5, p.6-2)",
+   "quote": "Normally, three to eight piezometers are installed in large excavations and two to three in small excavations.",
    "verified_by": "unverified"
   },
   {
@@ -795,7 +795,7 @@
    "title": "الجار يهبط حين ينزل المنسوب",
    "body": "نزح الحفرة وسلامة المنشآت المجاورة مرتبطان في موضعين: مراقبة الهبوط عند الجيران واجبة، وإذا لزم تغذية الطبقة قرب منظومة النزح لمنع هبوط المنشآت المجاورة فتُركَّب بييزومترات تحكم في هذه المناطق لمتابعة أثر التغذية. والآلية الفيزيائية للهبوط: نقص الضغط المسامي يزيد الضغط الرأسي الفعّال على الطبقات، فتنضغط وتنخفض سطح الأرض، وقد يظهر الأثر في الأساسات القريبة قبل أن يظهر في أي قياس داخل الحفرة.",
    "source_ref": "كود 191 · ص 6-2",
-   "quote": "If recharge of the aquifer near the dewatering system is required to prevent settlement of adjacent structures, control piezometers should be installed in these areas. (TM 5-818-5, p.6-2)",
+   "quote": "If recharge of the aquifer near the dewatering system is required to prevent settlement of adjacent structures, control piezometers should be installed in these areas.",
    "verified_by": "unverified"
   },
   {
@@ -986,7 +986,7 @@
    "title": "اختباران حقيليان للتربة تحت المنسوب",
    "body": "تحت منسوب المياه الجوفية يقيس الميدان الموصلية الهيدروليكية بطريقتين: اختبار الحفرة البئرية واختبار البييزومتر، وكلتاهما تراقب معدل تغيّر منسوب الماء في الحفرة مع الزمن بعد إحداث سحب. والفرق بينهما في الأداة وحدود العمق لا في المبدأ، فكلتاهما تقرأ منحنى الاسترجاع.",
    "source_ref": "كود 78 · ص 61 · الباب III — FIELD AND LABORATORY PROCEDURES",
-   "quote": "Two tests that have been found to be the most adaptable use the auger-hole and piezometer test procedures. Both procedures measure the rate of change of the water level in a hole or the difference of water-level elevation with time. (SCS Drainage Manual, p.61)",
+   "quote": "Two tests that have been found to be the most adaptable use the auger-hole and piezometer test procedures. Both procedures measure the rate of change of the water level in a hole or the difference of water-level elevation with time.",
    "verified_by": "unverified"
   },
   {
@@ -1019,7 +1019,7 @@
    "title": "أي تغيّر في القوام يستوجب اختبارًا مستقلًا",
    "body": "التربة غير المتجانسة لا تُقاس باختبار واحد: كل تغيّر في القوام أو التركيب أو اللون يستوجب اختبارًا مستقلًا، لأن الموصلية تتبع أضعف طبقة في مسار الجريان لا متوسط العمق. والاكتفاء باختبار في طبقة واحدة يعطي رقمًا صحيحًا في مكانه وخاطئًا كتمثيل للموقع كله.",
    "source_ref": "كود 78 · ص 68 · الباب III — FIELD AND LABORATORY PROCEDURES",
-   "quote": "When the soil is heterogeneous, tests should be made for each change in texture, structure, and color. (p.68)",
+   "quote": "When the soil is heterogeneous, tests should be made for each change in texture, structure, and color.",
    "verified_by": "unverified"
   },
   {
@@ -1392,7 +1392,7 @@
    "title": "المصرف الأول يحمل ١٫٥ ضعف المصرف العادي",
    "body": "حين يكفي مصرف واحد أعلى المنحدر ولا يكفي مصرفان، يُصمَّم المصرف الأول ليحمل كل التسرّب العميق بين حافة الحقل والجريان العادي من الجهة الهابطة، أي نحو ١٫٥ ضعف مصرف متباعد عادي. والسبب أن ما يعترضه من ماء أكبر مما يعترضه مصرف داخل شبكة متساوية التباعد، فسعته تُحسب على هذا الحمل لا على الحمل النمطي.",
    "source_ref": "كود 78 · ص 186 · الباب V — DESIGN AND CONSTRUCTION",
-   "quote": "The size of the first drain should be designed to handle all deep percolating water between the upper edge of the field plus normal flow from the downslope side—or about 1.5 times as much as a normal spaced drain. (p.186)",
+   "quote": "The size of the first drain should be designed to handle all deep percolating water between the upper edge of the field plus normal flow from the downslope side—or about 1.5 times as much as a normal spaced drain.",
    "verified_by": "unverified",
    "quote_verified_visual": {
     "page": "186",
@@ -1510,7 +1510,7 @@
    "title": "غلاف حصوي لا يقل نفاذية عن التربة",
    "body": "يجوز تعويض انخفاض موصلية الغلاف الحصوي بزيادة سماكته، لكن بحذر، ولا يُستعمل غلاف موصليته أقل من موصلية مادة الأساس مطلقًا. والقاعدة أن الغلاف يجب أن يوصّل الماء إلى الأنبوب بأسرع مما توصّله التربة نفسها، وإلا صار هو العنق الذي يحدّد التصريف ولو كان الأنبوب واسعًا.",
    "source_ref": "كود 78 · ص 222 · الباب V — DESIGN AND CONSTRUCTION",
-   "quote": "However, compensating for low hydraulic conductivity by increasing the envelope thickness should be done cautiously. Never use envelope material having less hydraulic conductivity than the base material. (p.222)",
+   "quote": "However, compensating for low hydraulic conductivity by increasing the envelope thickness should be done cautiously. Never use envelope material having less hydraulic conductivity than the base material.",
    "verified_by": "unverified"
   },
   {
