@@ -1148,8 +1148,10 @@ def main(selftest=False):
             # قرار المالك ١٢ ديسمبر ٢٠٢٦: البطاقة تروح «محتاج عين» بسببها الحقيقي
             # (text_layer_absent)، مش تتحسب «قصير» أو «أطول من السقف».
             if verdict and code_kind(code) in ("reconstructed", "decoded_layer", "text_layer_broken"):
+                # عيب (ب): الصف كان بيتسجل «طول» بلا السبب، فـ«أطول من السقف» و«مش جملة واحدة»
+                # بيبانوا نفس الحاجة في الطابور. السبب بقى جزء من الحالة.
                 needs_visual.append((c.get("unit_id"), key, str(code), str(page_no),
-                                     qtxt, str(verdict), "text_layer_absent"))
+                                     qtxt, (f"{verdict} — {why}" if why else str(verdict)), "text_layer_absent"))
                 len_on_layer.append((c.get("unit_id"), verdict, str(code), code_kind(code), why))
                 verdict = ""
             if verdict:
