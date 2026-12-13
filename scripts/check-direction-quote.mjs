@@ -223,7 +223,11 @@ for (const [v, x] of [...volInternal.entries()]) {
     console.log(`WARN ${v}: ${x.internal} من ${x.total} بطاقة إسنادها إحالة داخلية (${Math.round((x.internal / x.total) * 100)}%) — المجلد مكتوب مش مقتبس`);
   }
 }
-console.log(`كلمة كمية بإحالة داخلية: ${internalQuant} · منها ${internalQuantOk} متحققة من الفصل · ${internalNeedsEye.length} محتاجة عين`);
+console.log(`كلمة كمية بإحالة داخلية: ${internalQuant} · منها ${internalQuantOk} متحققة من الفصل · ${internalNeedsEye.length} من ${internalQuant} محتاجة عين`);
+{
+  const eye = internalNeedsEye.map((x) => String(x).split(":")[0]).join("\n");
+  fs.writeFileSync("docs/quantity-eyes.txt", "# بطاقات فيها كلمة كمية بإحالة داخلية ومحتاجة عين — البوابة بتكتب الملف كل بناء.\n" + (eye ? eye + "\n" : ""));
+}
 // قرار المالك ١٤ ديسمبر ٢٠٢٦: قاعدة بتفشّل على تخمين بتعلّم الناس يتجاهلوا البوابة.
 // «١٩ سطرًا» و«٨ فصول» مش عدد بطاقات، فمقارنتها بعدد البطاقات تخمين — بتتطبع للمراجعة، مش FAIL.
 for (const p of internalNeedsEye.slice(0, 10)) console.log(`· ${p}`);
