@@ -66,6 +66,45 @@ def word_mismatches(q, page):
     return bad
 
 
+def order_check(q, page, window=6):
+    """كلمات الاقتباس **بالترتيب** على الصفحة، بسماحية كلمة زيادة/ناقصة بين كل كلمتين.
+
+    ده اللي بيفرّق «ضجيج طبقة» عن «اقتباس اتعاد صياغته»: الضجيج بيحطّ كلمة أو رقم
+    بين كلمتين (فالترتيب بيتحقق لو سِبنا نافذة)، وإعادة الصياغة بتقلب الترتيب أو
+    بتستبدل كلمات — والاتنين مش حاجة واحدة.
+    """
+    qw = [w for w in qv.norm(q).split() if w]
+    pw = qv.norm(page).split()
+    if not qw or not pw:
+        return 0.0, qw
+    def walk(start):
+        cur, matched, missing = start, 0, []
+        for w in qw:
+            hit = -1
+            for k in range(cur, min(len(pw), cur + window)):
+                if pw[k] == w or (len(w) >= 4 and abs(len(pw[k]) - len(w)) <= 1 and qv._one_edit(w, pw[k])):
+                    hit = k
+                    break
+            if hit >= 0:
+                matched += 1
+                cur = hit + 1
+            else:
+                missing.append(w)
+        return matched / float(len(qw)), missing
+
+    # الكلمة الأولى بتتكرر على الصفحة في جمل تانية — لازم نجرّب كل مواضعها وناخد أفضل ترتيب،
+    # وإلا أول «تصلح» في الصفحة بتقفل الطريق على الجملة الصح وتطلع «ترتيب مكسور» غلط.
+    starts = [i for i, t in enumerate(pw) if t == qw[0]]
+    if not starts:
+        starts = [0]
+    best = (0.0, qw)
+    for st in starts:
+        r, miss = walk(st)
+        if r > best[0]:
+            best = (r, miss)
+    return best
+
+
 def classify(c, q, page, state):
     classes = []
     if state in ("head_missing", "tail_missing"):
@@ -126,10 +165,16 @@ def main():
                 elif len(bad_words) <= 2 and not ("not_on_page" in classes and not bad_words):
                     status = "مطابق بعد تطبيع"
                 elif not bad_words:
-                    # كل كلمة موجودة على الصفحة بسماحية حرف واحد، بس مش متصلة: طبقة فيها
-                    # ضجيج (رقم زايد · عمود جدول) أو الاقتباس بيمتد على صفحتين. محتاج عين،
-                    # بس سببه معروف — وده اللي بيفرّقه عن «اقتباس مختلف».
-                    status = "غير محسوم — الكلمات موجودة مش متصلة"
+                    ratio, missing = order_check(q, page)
+                    if ratio >= 0.9:
+                        status = "ضجيج — الترتيب متحقق"
+                    else:
+                        status = "ترتيب مكسور — إعادة صياغة"
+                elif all(re.match(r"^[A-Za-z0-9.\-]+$", w) for w in bad_words):
+                    # اللي ناقص لاتيني بس، والعربي متطابق بالترتيب: الطبقة بتكتب اللاتيني
+                    # بحروف مقلوبة («Sodrening Acridlo» مقابل «Actiflo Softening»).
+                    # ده عيب طبقة مش اقتباس — والحكم بيتقرا من الصورة.
+                    status = "مطابق بعد تطبيع — اللاتيني في الطبقة مشوّه"
                 else:
                     status = "غير محسوم — كلمات ناقصة"
                 if not classes:
