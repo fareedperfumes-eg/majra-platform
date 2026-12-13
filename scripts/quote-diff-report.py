@@ -45,6 +45,27 @@ def glued_pairs(q, page):
     return [w for w in qw if w in pairs][:3]
 
 
+def word_mismatches(q, page):
+    """كلمات الاقتباس اللي مش على الصفحة بعد تطبيع `norm`، بسماحية حرف واحد لكل كلمة.
+
+    ده مش تساهل في الحكم: التطبيع بيغطي (أ/إ/آ→ا · ة→ه · ى→ي · التشكيل · الأقواس · الأرقام)،
+    والسماحية دي بتغطي غلطة OCR واحدة في الكلمة (الريفيه/الريقيه). اللي بيفضل بعدها
+    مش تطبيع — ده اقتباس مختلف أو صفحة غلط، وبيطلع في قايمة «غير محسوم».
+    """
+    qw = qv.norm(q).split()
+    pw = set(qv.norm(page).split())
+    if not qw:
+        return []
+    bad = []
+    for w in qw:
+        if w in pw or len(w) < 4:
+            continue
+        if any(qv._one_edit(w, c) for c in pw if abs(len(c) - len(w)) <= 1):
+            continue
+        bad.append(w)
+    return bad
+
+
 def classify(c, q, page, state):
     classes = []
     if state in ("head_missing", "tail_missing"):
@@ -97,13 +118,27 @@ def main():
                 if state in ("ok",):
                     continue
                 classes = classify(c, q, page, state)
+                nwords = len(q.split())
+                # الحالة: مطابق-بعد-تطبيع (OCR) · قصير (< ٨ كلمات) · غير محسوم (الباقي)
+                bad_words = word_mismatches(q, page)
+                if nwords < 8:
+                    status = "قصير"
+                elif len(bad_words) <= 2 and not ("not_on_page" in classes and not bad_words):
+                    status = "مطابق بعد تطبيع"
+                elif not bad_words:
+                    # كل كلمة موجودة على الصفحة بسماحية حرف واحد، بس مش متصلة: طبقة فيها
+                    # ضجيج (رقم زايد · عمود جدول) أو الاقتباس بيمتد على صفحتين. محتاج عين،
+                    # بس سببه معروف — وده اللي بيفرّقه عن «اقتباس مختلف».
+                    status = "غير محسوم — الكلمات موجودة مش متصلة"
+                else:
+                    status = "غير محسوم — كلمات ناقصة"
                 if not classes:
-                    continue
+                    if status == "مطابق بعد تطبيع":
+                        continue
+                    classes = ["word_diff"]
                 rows.append({
-                    # حالة الصف: غير محسوم. الفرق متقاس، والحكم (اقتباس غلط ولا طبقة غلط)
-                    # لسه مش مقيس على الصورة — فالصف مش «متحقق» ولا «فشل»، ومش بيتحسب في عدّاد
-                    # المطابقات في البوابة (العدّاد ده بيعتمد على compare() بس).
-                    "status": "غير محسوم",
+                    "status": status,
+                    "bad_words": " · ".join(bad_words[:4]),
                     "card_id": c.get("unit_id"),
                     "ref": c.get("ref"),
                     "volume_chapter": "%s/%s" % (vol, ch),
@@ -120,7 +155,7 @@ def main():
     with open(OUT, "w", encoding="utf-8", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0].keys()) if rows else
                            ["status", "card_id", "ref", "volume_chapter", "field", "code", "page",
-                            "layer", "state", "class", "words", "quote", "detail"])
+                            "layer", "state", "class", "words", "bad_words", "quote", "detail"])
         w.writeheader()
         w.writerows(rows)
     from collections import Counter
