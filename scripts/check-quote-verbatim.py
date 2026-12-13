@@ -618,7 +618,8 @@ def ends_ok(kind, q, page):
     return "no_period"
 
 
-CHECK_NUMBERS = "--no-check-numbers" not in sys.argv  # شغّال افتراضيًا؛ الفلاج بقى للإطفاء
+CHECK_NUMBERS = "--no-check-numbers" not in sys.argv
+LETTER_DIFF = "--no-letter-diff" not in sys.argv  # شغّال افتراضيًا؛ الفلاج بقى للإطفاء
 
 
 def number_order_ok(q, page):
@@ -651,6 +652,64 @@ def added_period(q, page):
     # فاصلة أو فاصلة منقوطة أو نهاية سطر — يعني الجملة المطبوعة مكمّلة. أي حرف تاني
     # (خصوصًا في طبقة مفكوكة) مش دليل، وكان بيدفن الغلط الحقيقي في ٢٢٠ سطر.
     return bool(nxt) and nxt in "،؛,\n"
+
+
+AR_EQ = [set("ةه"), set("ىي"), set("أإآا")]
+
+
+def _equivalent(x, y):
+    return any(x in g and y in g for g in AR_EQ)
+
+
+def _words(text):
+    t = re.sub(r"[\u064B-\u0652\u0670]", "", str(text or ""))
+    t = re.sub(r"[^\w\u0621-\u064A\s]", " ", t)
+    return [w for w in t.split() if w]
+
+
+def _one_edit(a, b):
+    """فرق حرف واحد (استبدال/إدخال/حذف) — بيرجع الزوج أو None.
+    الفروق المتكافئة (ة/ه · ى/ي · أ/إ/آ/ا) والزيادة في الأول (و/ال) مش فروق."""
+    if a == b:
+        return None
+    if b.startswith("و") and b[1:] == a:
+        return None
+    if b.startswith("ال") and b[2:] == a:
+        return None
+    la, lb = len(a), len(b)
+    if la == lb:
+        diff = [(x, y) for x, y in zip(a, b) if x != y]
+        if len(diff) != 1:
+            return None
+        return None if _equivalent(*diff[0]) else diff[0]
+    if abs(la - lb) == 1:
+        short, long_ = (a, b) if la < lb else (b, a)
+        for i in range(len(long_)):
+            if long_[:i] + long_[i + 1:] == short:
+                if _equivalent(short[min(i, len(short) - 1)], long_[i]):
+                    return None
+                return (short[min(i, len(short) - 1)], long_[i])
+    return None
+
+
+def letter_diff_hits(q, page):
+    """كلمات الاقتباس اللي مش على الصفحة وفيها كلمة على الصفحة بفرق حرف واحد.
+    تقرير يحتاج عين: مش معروف مين الغلط — الاقتباس ولا الطبقة المستخرجة."""
+    pw = _words(page)
+    pset = set(pw)
+    by_len = {}
+    for w in pw:
+        by_len.setdefault(len(w), []).append(w)
+    out = []
+    for w in _words(q):
+        if w in pset or len(w) < 4:
+            continue
+        for c in by_len.get(len(w), []) + by_len.get(len(w) - 1, []) + by_len.get(len(w) + 1, []):
+            d = _one_edit(w, c)
+            if d:
+                out.append((w, c))
+                break
+    return out
 
 
 def is_single_sentence(q, page):
@@ -874,6 +933,7 @@ def main(selftest=False):
     tail_note_ids = set()
     len_on_layer = []
     num_on_layer = []
+    letter_diffs = []
     two_claims = []
     warn_q2 = []
 
@@ -1009,6 +1069,10 @@ def main(selftest=False):
             if detail:
                 tail_notes += 1
                 tail_note_ids.add(c.get("unit_id"))
+            if LETTER_DIFF:
+                _ld = letter_diff_hits(str(val).strip(), hit_page)
+                if _ld:
+                    letter_diffs.append((c.get("unit_id"), key, str(code), str(page_no), _ld[:3]))
             qtxt = str(val).strip()
             nwords = count_words(qtxt)
             # وسم شكل الاقتباس في `quote_form` (source_kind محجوز لنوع الإسناد في بوابة ١٣)
@@ -1198,6 +1262,18 @@ def main(selftest=False):
         for uid, key, reason, d in (numorder_bad + fakeperiod_bad)[:20]:
             print(f"✗ {uid} · {key} · {reason} — {d} · needs_eye")
         print(f"WARN أرقام/نقطة: ترتيب {len(numorder_bad)} · نقطة مضافة {len(fakeperiod_bad)} — محتاج عين، مش FAIL")
+    if letter_diffs:
+        try:
+            with open("docs/quote-letter-diffs.csv", "w", encoding="utf-8") as _lf:
+                _lf.write("card_id,field,code,page,quote_word,page_word\n")
+                for uid, key, code_, pg_, pairs in letter_diffs:
+                    for a, b in pairs:
+                        _lf.write(f'{uid},{key},{code_},{pg_},{a},{b}\n')
+        except Exception as _e:
+            print(f"تحذير: docs/quote-letter-diffs.csv مش اتكتب — {_e}")
+        for uid, key, code_, pg_, pairs in letter_diffs[:10]:
+            print(f"  · {uid} · كود {code_} ص{pg_} · " + " · ".join(f"«{a}»↔«{b}»" for a, b in pairs))
+        print(f"WARN فرق حرف واحد: {len(letter_diffs)} اقتباس — docs/quote-letter-diffs.csv (تقرير، مش FAIL)")
     # الطبقة المشلولة مش مرجع: البطاقة اللي فشلت بسببها بتروح «محتاج عين» مش رفض.
     # الفشل الحقيقي هو اللي الطبقة فيه سليمة والاقتباس مش على الصفحة.
     _eye = {n[0] for n in needs_visual}
