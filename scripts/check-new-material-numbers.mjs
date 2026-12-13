@@ -48,6 +48,39 @@ function materials(doc) {
 const flag = (m) => m.n_in_manifest === true || m.n_verified === true;
 const num = (m) => (m.n === undefined || m.n === null ? null : String(m.n));
 
+/* هوية الصف مش العنوان.
+   العيب (١٣ ديسمبر ٢٠٢٦): المادة كانت بتتعرف بـ`id || title`، و٠ من ٦٨٤ صف عندها id،
+   فالعنوان هو الهوية. أي باتش بيغيّر العنوان (نسبة رخصة، تصحيح صياغة) بيخلي الصف
+   «جديد» في نظر البوابة، فبيتقري كأن رقم دخل — وهو نفس الرقم بالحرف.
+   الهوية دلوقتي: id صريح ← نفس الرقم في نفس الملف ← نفس الموضع. الرقم والقاعدة زي ما هما. */
+function pairRows(prevList, nextList) {
+  const prev = prevList.map((m, i) => ({ m, i }));
+  const used = new Set();
+  const paired = new Array(nextList.length).fill(null);
+  // ١) id صريح
+  for (let i = 0; i < nextList.length; i++) {
+    const id = nextList[i].id == null ? null : String(nextList[i].id);
+    if (id == null) continue;
+    const p = prev.find((x) => !used.has(x.i) && x.m.id != null && String(x.m.id) === id);
+    if (p) { used.add(p.i); paired[i] = p.m; }
+  }
+  // ٢) نفس الرقم في نفس الملف
+  for (let i = 0; i < nextList.length; i++) {
+    if (paired[i]) continue;
+    const n = num(nextList[i]);
+    if (n == null) continue;
+    const p = prev.find((x) => !used.has(x.i) && num(x.m) === n);
+    if (p) { used.add(p.i); paired[i] = p.m; }
+  }
+  // ٣) نفس الموضع
+  for (let i = 0; i < nextList.length; i++) {
+    if (paired[i]) continue;
+    const p = prev[i];
+    if (p && !used.has(p.i)) { used.add(p.i); paired[i] = p.m; }
+  }
+  return paired;
+}
+
 let revOk = true;
 try { git(`rev-parse --verify ${base}`); } catch { revOk = false; }
 if (!revOk) {
@@ -63,10 +96,11 @@ let changedMaterials = 0;
 for (const f of changedFiles) {
   const prev = readAt(base, f);
   const next = readAt("HEAD", f);
-  const prevById = new Map(materials(prev).map((m) => [String(m.id || m.title), m]));
-  for (const m of materials(next)) {
+  const nextList = materials(next);
+  const paired = pairRows(materials(prev), nextList);
+  for (const [mi, m] of nextList.entries()) {
     const id = String(m.id || m.title || m.doc || "?");
-    const p = prevById.get(id);
+    const p = paired[mi];
     changedMaterials++;
     if (m.source_verified === true) continue;
     const hadNumber = p ? flag(p) : false;
