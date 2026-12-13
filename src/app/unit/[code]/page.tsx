@@ -115,10 +115,8 @@ export default async function UnitPage({ params }: { params: Promise<{ code: str
                   <h3 className="font-display text-[13.5px] font-bold text-ink">{sc.title}</h3>
                 </div>
                 <p className="mt-1.5 text-[12.5px] leading-8 text-ink">{sc.body}</p>
-                <p className="mt-1 text-[11.5px] leading-7 text-muted">
-                  <span className="font-bold text-accent-strong">لو اتعمل رسم: </span>
-                  {sc.screen}
-                </p>
+                <p className="mt-1 text-[11px] font-bold text-accent-strong">لو اتعمل رسم</p>
+                <p className="text-[11.5px] leading-7 text-muted">{sc.screen}</p>
                 <p className="mt-1 text-[11px] leading-6 text-muted">المصدر: {sc.source}</p>
               </li>
             ))}
