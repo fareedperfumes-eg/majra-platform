@@ -46,8 +46,13 @@
    "title": "أسماء التصريف بحسب المصدر والشكل والتوقيت",
    "body": "المصطلح يُقسم بحسب مصدر الماء وشكل المنشأ: تصريف سطحي يزيل الماء من على سطح الأرض، وتصريف جوفي يزيل الماء من تحت السطح أو يتحكم فيه، والمصارف إما مفتوحة بسطح ماء ظاهر أو مواسير مدفونة، والتصريف المؤجل هو الذي يُنفَّذ بعد إنشاء المشروع وبدء الري. والاسم الأخير مهم لأنه يعترف بحقيقة: ليست كل مشكلة صرف تظهر قبل الري.",
    "source_ref": "كود 78 · ص 8 · الباب I — INTRODUCTION",
-   "quote": "Drains may be either surface or subsurface, open or pipe, constructed concurrently with project development or deferred. They sometimes consist of wells (recharge, relief, or pumped) and may fall within various functional classifications. (SCS Drainage Manual, p.8)",
-   "verified_by": "unverified"
+   "quote": "Drains may be either surface or subsurface, open or pipe, constructed concurrently with project development or deferred. They sometimes consist of wells (recharge, relief, or pumped) and may fall within various functional classifications.",
+   "verified_by": "unverified",
+   "quote_verified_visual": {
+    "page": "8",
+    "image": "docs/quote-visual-evidence/V9.10.005-p8.png",
+    "note": "ص٨ على الرندر، بند 1–7 Drainage Nomenclature: «Drains may be either surface or subsurface, open or pipe, constructed concurrently with project development or deferred. They sometimes consist of wells (recharge, relief, or pumped) and may fall within various functional classifications.»"
+   }
   },
   {
    "unit_id": "V9.10.006",
@@ -106,7 +111,12 @@
    "body": "قيمة توصيل ماء الصرف تُؤخذ من تحمل المحصول الأقل تحملًا للملوحة بين المحاصيل المزمع زراعتها، والمعيار المستخدم نقص محصول ٢٥٪ لأهم محصول. والسبب هندسي: المحصول الحساس هو الذي يحدد سقف الملوحة الذي يجب أن تحافظ عليه المنظومة، فالحساب على المحصول القوي يترك الحساس يخسر.",
    "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA",
    "quote": "The value for ECdw is determined from the relative salt tolerance of the least salt-tolerant crop to be grown in the area. … Except for some specialty crops, a 25-percent yield reduction for the least salt-tolerant principal crop can be used.",
-   "verified_by": "unverified"
+   "verified_by": "unverified",
+   "quote_verified_visual": {
+    "page": "30",
+    "image": "docs/quote-visual-evidence/V9.10.012-p30.png",
+    "note": "ص٣٠ على الرندر: جملة ECdw نفسها + «Except for some specialty crops, a 25-percent yield reduction for the least salt-tolerant principal crop can be used.»"
+   }
   },
   {
    "unit_id": "V9.10.013",
@@ -147,7 +157,12 @@
    "body": "منحنى تحمل الملوحة لمحاصيل الحقل والخضروات والأعلاف يبين أن لكل محصول عتبة يبدأ عندها نقص المحصول، وأن الأثر يزيد بعد العتبة. وعمليًا، اختيار المحصول ليس قرارًا زراعيًا فقط: هو الذي يحدد سقف ملوحة محلول التربة الذي يُحسب عليه متطلب الغسل، وبالتالي حجم ماء الصرف المطلوب.",
    "source_ref": "كود 78 · ص 31 · الباب II — BASIC DATA",
    "quote": "Figure 2-5.—Salt tolerance for field, vegetable, and forage crops. … Indicates no yield reduction … Indicates 10 percent yield reduction … Indicates 25 percent yield reduction … Indicates 50 percent yield reduction",
-   "verified_by": "unverified"
+   "verified_by": "unverified",
+   "quote_verified_visual": {
+    "page": "31",
+    "image": "docs/quote-visual-evidence/V9.10.017-p31.png",
+    "note": "ص٣١ على الرندر: شكل 2–5 «Salt tolerance for field, vegetable, and forage crops» والدليل بأربع فئات: no yield · 10 · 25 · 50 percent."
+   }
   },
   {
    "unit_id": "V9.10.018",
@@ -1077,8 +1092,13 @@
    "title": "صيغة الآبار غير المحصورة مع نصف قطر تأثير ٥٠٠ مثل",
    "body": "في الطبقة غير المحصورة تُحسب الموصلية من التصريف ونصف قطر التأثير ونصف قطر البئر والمنسوبين الساكن والمتحرك. ويُفترض نصف قطر التأثير ٥٠٠ ضعف نصف قطر البئر في معظم الحالات، لأن هذا الافتراض يغني عن قياس بعيد ومكلف. والنتيجة حساسة له حساسية لوغاريتمية، فتغييره بمعامل كبير يحرّك الموصلية قليلًا.",
    "source_ref": "كود 78 · ص 82 · الباب III — FIELD AND LABORATORY PROCEDURES",
-   "quote": "Assume R = 500 x r for most cases. — Figure 3-11, K = Q loge(R/r) / π(H²−h²) for a uniform unconfined stratum. (p.82)",
-   "verified_by": "unverified"
+   "quote": "Assume R = 500 x r for most cases.",
+   "verified_by": "unverified",
+   "quote_verified_visual": {
+    "page": "82",
+    "image": "docs/quote-visual-evidence/V9.10.126-p82.png",
+    "note": "ص٨٢ على الرندر، شكل 3–11: «Assume R = 500 x r for most cases.» — الصيغة K نفسها مرسومة في الشكل، فمش مقتبسة كنص."
+   }
   },
   {
    "unit_id": "V9.10.127",
@@ -1182,8 +1202,13 @@
    "title": "سماكة الختم: ٠٫٦ مترًا للجصنة و١٫٥ للبنتونيت",
    "body": "عند تثبيت بييزومترات متعددة في الحفرة نفسها يكون الختم بينها هو الفاصل الذي يمنع الماء من الانتقال بين الأعماق. وسماكته الرأسية ٠٫٦ مترًا على الأقل عند استعمال الجصنة، و١٫٥ مترًا على الأقل عند استعمال خليط البنتونيت والتربة. والختم الرقيق لا يُلغي الفصل فقط، بل يجعل كل بييزومتر يقرأ مزيجًا من الطبقتين، فتصير القراءات سليمة الشكل خاطئة المعنى.",
    "source_ref": "كود 78 · ص 112 · الباب III — FIELD AND LABORATORY PROCEDURES",
-   "quote": "This seal should be a minimum of 0.6 meter (2 feet) thick vertically when grout is used and a minimum of 1.5 meters (5 feet) thick when the bentonite-soil mixture is used. (p.112)",
-   "verified_by": "unverified"
+   "quote": "This seal should be a minimum of 0.6 meter (2 feet) thick vertically when grout is used and a minimum of 1.5 meters (5 feet) thick when the bentonite-soil mixture is used.",
+   "verified_by": "unverified",
+   "quote_verified_visual": {
+    "page": "112",
+    "image": "docs/quote-visual-evidence/V9.10.139-p112.png",
+    "note": "ص١١٢ على الرندر: «This seal should be a minimum of 0.6 meter (2 feet) thick vertically when grout is used and a minimum of 1.5 meters (5 feet) thick when the bentonite-soil mixture is used.»"
+   }
   },
   {
    "unit_id": "V9.10.140",
@@ -1223,8 +1248,13 @@
    "title": "المنسوب الأعلى يقع بعد آخر ريّة",
    "body": "يرتفع منسوب المياه الجوفية خلال موسم الري استجابةً للتسرّب العميق، ويبلغ أقصاه في المناطق الجافة بعد آخر ريّة في الموسم، ثم يتراجع في فترة السكون ويعود للارتفاع مع بدء الري في العام التالي. وأثر ذلك في التصميم أن المنسوب الأعلى هو الأساس، وأن التباعد يُحسب على أسوأ حالة لا على متوسط الموسم.",
    "source_ref": "كود 78 · ص 148 · الباب V — DESIGN AND CONSTRUCTION",
-   "quote": "In general, water tables rise during the irrigation season in response to deep percolating water from irrigation applications. In arid areas, water levels reach their highest elevation after the last irrigation of the season. The water table recedes during the slack or nonirrigation period and starts rising again with the beginning of irrigation the following year. (p.148, §5-3 Background of the Method)",
-   "verified_by": "unverified"
+   "quote": "In general, water tables rise during the irrigation season in response to deep percolating water from irrigation applications. In arid areas, water levels reach their highest elevation after the last irrigation of the season. … The water table recedes during the slack or nonirrigation period and starts rising again with the beginning of irrigation the following year.",
+   "verified_by": "unverified",
+   "quote_verified_visual": {
+    "page": "148",
+    "image": "docs/quote-visual-evidence/V9.10.144-p148.png",
+    "note": "ص١٤٨ على الرندر، بند 5–3 Background of the Method: الجملتين موجودتين حرفيًا. الجملة اللي بينهم (year-round cropping) كانت متشالة بدون علامة، فاتحطّ «…» مكانها."
+   }
   },
   {
    "unit_id": "V9.10.145",
@@ -1248,8 +1278,13 @@
    "title": "نصف قطر المصرف الفعّال ٠٫١٨ مترًا",
    "body": "منحنى تصحيح هوغودت مرسوم لنصف قطر مصرف فعّال مقداره ٠٫١٨ مترًا، أي ٠٫٦ قدم. ويُعرَّف نصف القطر الفعّال بأنه نصف قطر الأنبوب الخارجي مضافًا إليه سماكة الغلاف الحصوي. فالمصرف ليس الأنبوب وحده: الغلاف حوله يزيد نصف قطره الفعّال، ولذلك يُحسب عليه لا على الأنبوب.",
    "source_ref": "كود 78 · ص 155 · الباب V — DESIGN AND CONSTRUCTION",
-   "quote": "These curves were developed for an effective drain radius, r, of 0.18 meter (0.6 foot) and should cover most pipe drain conditions. The effective drain radius is defined as the outside radius of the pipe plus the thickness of the gravel envelope. (p.155)",
-   "verified_by": "unverified"
+   "quote": "These curves were developed for an effective drain radius, r, of 0.18 meter (0.6 foot) and should cover most pipe drain conditions. The effective drain radius is defined as the outside radius of the pipe plus the thickness of the gravel envelope.",
+   "verified_by": "unverified",
+   "quote_verified_visual": {
+    "page": "155",
+    "image": "docs/quote-visual-evidence/V9.10.147-p155.png",
+    "note": "ص١٥٥ على الرندر: «These curves were developed for an effective drain radius, r, of 0.18 meter (0.6 foot) and should cover most pipe drain conditions…»"
+   }
   },
   {
    "unit_id": "V9.10.148",
@@ -1289,8 +1324,13 @@
    "title": "معادلة الاستقرار المستمر: التربيع يساوي أربعة K b على Qd",
    "body": "في طريقة الاستقرار المستمر يُحسب مربع التباعد بقسمة أربعة أمثال الموصلية مضروبة في المسافة المكافئة على معدل التغذية اليومي، ثم يُستخرج الجذر التربيعي. والفرق الجوهري عن طريقة الجريان العابر أن الزمن لا يدخل في المعادلة: الناتج تباعد يصلح للاستقرار الدائم لا لحالة موسم واحد.",
    "source_ref": "كود 78 · ص 171 · الباب V — DESIGN AND CONSTRUCTION",
-   "quote": "Using Donnan's formula: L2 = (4)(3.05)(1.49) / 0.0009 = 20,200 m2 (217,000 ft2) and L = 142 meters (466 feet) … (SCS Drainage Manual, p.171)",
-   "verified_by": "unverified"
+   "quote": "Using Donnan's formula: L2 = (4)(3.05)(1.49) / 0.0009 = 20,200 m2 (217,000 ft2) and L = 142 meters (466 feet) …",
+   "verified_by": "unverified",
+   "quote_verified_visual": {
+    "page": "171",
+    "image": "docs/quote-visual-evidence/V9.10.152-p171.png",
+    "note": "ص١٧١ على الرندر: «Using Donnan's formula: L2 = (4)(3.05)(1.49)/0.0009 = 20,200 m2 (217,000 ft2) and L = 142 meters (466 feet)» — كل الأرقام مطابقة."
+   }
   },
   {
    "unit_id": "V9.10.153",
@@ -1322,8 +1362,13 @@
    "title": "مصرف الاعتراض يتحكم في المنحدرات",
    "body": "وظيفة مصرف الاعتراض التحكم في منسوب المياه الجوفية في الأراضي المنحدرة: يُوضع على الحاجز أو أقرب ما يمكن إليه، أي عند سفح تغيّر الانحدار عادةً. ويُفضَّل تنفيذه مصرفًا أنبوبيًا إلا إذا لزم استقبال جريان سطحي. ومكانه هو جوهر عمله: مصرف أسفل المنحدر لا يعترض الماء القادم من أعلاه قبل أن يصل إلى الأرض المزروعة.",
    "source_ref": "كود 78 · ص 175 · الباب V — DESIGN AND CONSTRUCTION",
-   "quote": "The principal function of interceptor drains is to control ground-water levels on sloping lands. As a general rule, this control should be accomplished by pipe drains except where the drain must receive surface runoff … An interceptor drain should be placed on or as close to the barrier as practical, which usually means the drain is located at the toe of a break in slope. (p.175, §5-14)",
-   "verified_by": "unverified"
+   "quote": "The principal function of interceptor drains is to control ground-water levels on sloping lands. As a general rule, this control should be accomplished by pipe drains except where the drain must receive surface runoff … An interceptor drain should be placed on or as close to the barrier as practical, which usually means the drain is located at the toe of a break in slope.",
+   "verified_by": "unverified",
+   "quote_verified_visual": {
+    "page": "175",
+    "image": "docs/quote-visual-evidence/V9.10.156-p175.png",
+    "note": "ص١٧٥ على الرندر، بند 5–14 Introduction: الجملتين حرفيتين، والاختصار معلَّم بـ«…»."
+   }
   },
   {
    "unit_id": "V9.10.157",
@@ -1348,7 +1393,12 @@
    "body": "حين يكفي مصرف واحد أعلى المنحدر ولا يكفي مصرفان، يُصمَّم المصرف الأول ليحمل كل التسرّب العميق بين حافة الحقل والجريان العادي من الجهة الهابطة، أي نحو ١٫٥ ضعف مصرف متباعد عادي. والسبب أن ما يعترضه من ماء أكبر مما يعترضه مصرف داخل شبكة متساوية التباعد، فسعته تُحسب على هذا الحمل لا على الحمل النمطي.",
    "source_ref": "كود 78 · ص 186 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "The size of the first drain should be designed to handle all deep percolating water between the upper edge of the field plus normal flow from the downslope side—or about 1.5 times as much as a normal spaced drain. (p.186)",
-   "verified_by": "unverified"
+   "verified_by": "unverified",
+   "quote_verified_visual": {
+    "page": "186",
+    "image": "docs/quote-visual-evidence/V9.10.159-p186.png",
+    "note": "ص١٨٦ على الرندر: «The size of the first drain should be designed to handle all deep percolating water between the upper edge of the field plus normal flow from the downslope side—or about 1.5 times as much as a normal spaced drain.» — الطبقة النصية بتقراها «fast drain» و«deeppercalatingwater»."
+   }
   },
   {
    "unit_id": "V9.10.160",
@@ -1356,8 +1406,13 @@
    "title": "السرعة الدنيا في المصرف المفتوح لمنع الترسيب",
    "body": "السرعة الدنيا في المصرف المفتوح تُحدَّد بما يجب أن تحمله: من ٠٫٢ إلى ٠٫٣ متر في الثانية تمنع ترسيب الطمي والرمل الناعم، ومن ٠٫٥ إلى ٠٫٦ تمنع الأعشاب، و٠٫٨ متر في الثانية أو أكثر تكبح نمو النباتات المائية. والسرعة الأقل من ذلك لا تعني ماءً أهدأ فقط، بل ترسيبًا يقلّل المقطع سنة بعد سنة.",
    "source_ref": "كود 78 · ص 192 · الباب V — DESIGN AND CONSTRUCTION",
-   "quote": "This velocity would be in the range of 0.2 to 0.3 meter (0.75 to 1.0 foot) per second for prevention of silt and fine sand deposits, 0.5 to 0.6 meter (1.5 to 2.0 feet) per second for the prevention of weeds and grasses, and 0.8 meter (2.5 feet) per second or more to inhibit growth of aquatic plants. (p.192)",
-   "verified_by": "unverified"
+   "quote": "This velocity would be in the range of 0.2 to 0.3 meter (0.75 to 1.0 foot) per second for prevention of silt and fine sand deposits, 0.5 to 0.6 meter (1.5 to 2.0 feet) per second for the prevention of weeds and grasses, and 0.8 meter (2.5 feet) per second or more to inhibit growth of aquatic plants.",
+   "verified_by": "unverified",
+   "quote_verified_visual": {
+    "page": "192",
+    "image": "docs/quote-visual-evidence/V9.10.160-p192.png",
+    "note": "ص١٩٢ على الرندر: نطاقات السرعة 0.2–0.3 · 0.5–0.6 · 0.8 م/ث (0.75–1.0 · 1.5–2.0 · 2.5 قدم/ث) مطابقة."
+   }
   },
   {
    "unit_id": "V9.10.161",
@@ -1389,8 +1444,13 @@
    "title": "منشآت السقوط حسب فرق المنسوب",
    "body": "منشآت السقوط تُختار بفرق المنسوب: من صفر إلى ٠٫٦ متر لا تُستعمل منشأة بل رشمة حجرية، ومن ٠٫٣ إلى ١٫٥ متر سقوط متدرج بالحجر مع ستائر، ومن ١٫٥ متر وأكثر مهدّئ أو سقوط مستطيل مائل. والمديات تتداخل لأن الاختيار يحكمه كذلك الغرض: حماية القاع من النحر عند الفرق الصغير، وتبديد الطاقة عند الفرق الكبير.",
    "source_ref": "كود 78 · ص 200 · الباب V — DESIGN AND CONSTRUCTION",
-   "quote": "Conventional chute structures may be used where appropriate. Drop structures should be used as follows: 0 to 0.6 m — no structure but some riprap; 0.3 to 1.5 m — rock cascade drop with sheet piling; 1.5 m and over — baffled apron or rectangular-inclined (R.I.) drops. (SCS Drainage Manual, p.200)",
-   "verified_by": "unverified"
+   "quote": "Conventional chute structures may be used where appropriate. Drop structures should be used as follows: 0 to 0.6 m — no structure but some riprap; 0.3 to 1.5 m — rock cascade drop with sheet piling; 1.5 m and over — baffled apron or rectangular-inclined (R.I.) drops.",
+   "verified_by": "unverified",
+   "quote_verified_visual": {
+    "page": "200",
+    "image": "docs/quote-visual-evidence/V9.10.164-p200.png",
+    "note": "ص٢٠٠ على الرندر، جدول (b) Drops and Chutes: 0–0.6 · 0.3–1.5 · 1.5 and over — مطابقة."
+   }
   },
   {
    "unit_id": "V9.10.165",
@@ -1406,8 +1466,13 @@
    "title": "حدود معالجة مواسير الصرف الخرسانية",
    "body": "حدود معالجة مواسير الصرف الخرسانية: لا تتجاوز حرارة وسط المعالجة بالبخار ٣٨ درجة مئوية خلال ساعتين من الصب، ولا يزيد معدل ارتفاعها على ١٧ درجة في الساعة، وتُحمى من البرودة تحت ٥ درجات مئوية، ولا يزيد الامتصاص على ٦٫٥ بالمئة في اختبار الغليان ٥ ساعات، وتُجفَّف ٣٠ يومًا قبل التركيب. وكل حد منها يقيس نضج الخرسانة لا شكلها، وماسورة تُركّب قبل نضجها تتشقق تحت الحمل.",
    "source_ref": "كود 78 · ص 205 · الباب V — DESIGN AND CONSTRUCTION",
-   "quote": "The ambient temperature within the curing enclosure shall not exceed 38 °C (100 °F) within 2 hours after completion of molding … The ambient temperature rise within the steam curing enclosure shall not exceed 17 °C (30 °F) per hour. Pipe shall be protected from temperatures below 5 °C (40 °F) … A maximum absorption of not more than 6.5 percent, 5-hour boiling test … Pipe shall be air-dried for not less than 30 days prior to placement in the ground. (p.205)",
-   "verified_by": "unverified"
+   "quote": "The ambient temperature within the curing enclosure shall not exceed 38 °C (100 °F) within 2 hours after completion of molding … The ambient temperature rise within the steam curing enclosure shall not exceed 17 °C (30 °F) per hour. Pipe shall be protected from temperatures below 5 °C (40 °F) … A maximum absorption of not more than 6.5 percent, 5-hour boiling test … Pipe shall be air-dried for not less than 30 days prior to placement in the ground.",
+   "verified_by": "unverified",
+   "quote_verified_visual": {
+    "page": "205",
+    "image": "docs/quote-visual-evidence/V9.10.166-p205.png",
+    "note": "ص٢٠٥ على الرندر: 38°C (100°F) · ساعتين · 17°C (30°F)/ساعة · 5°C (40°F) · 6.5% اختبار غليان ٥ ساعات · تجفيف ٣٠ يومًا — كلها مطابقة."
+   }
   },
   {
    "unit_id": "V9.10.167",
@@ -1431,8 +1496,13 @@
    "title": "جسات كل ١٨٠ مترًا على محور المصرف",
    "body": "تُؤخذ الجسات كل نحو ١٨٠ مترًا أي ٦٠٠ قدم على محور المصرف، ويُحدَّد من أكثر مواد الأساس نفاذيةً على الأطوال المؤثرة. ويُصمَّم الغلاف الحصوي لهذه المادة دون تغيير المتطلبات مع كل قوام جديد. والتباعد بين الجسات ليس رقمًا إداريًا: القرب بينها يكشف تغيّر الطبقة قبل أن يمرّ عليها المصرف بغلاف غير مناسب.",
    "source_ref": "كود 78 · ص 213 · الباب V — DESIGN AND CONSTRUCTION",
-   "quote": "From borings taken about every 180 meters (600 feet) along the centerline of a drain, the most permeable base material for significant lengths of the drain should be determined and the envelope designed for this material … The gradation requirements should not be changed every time a different textured soil is encountered. (p.213)",
-   "verified_by": "unverified"
+   "quote": "From borings taken about every 180 meters (600 feet) along the centerline of a drain, the most permeable base material for significant lengths of the drain should be determined and the envelope designed for this material … The gradation requirements should not be changed every time a different textured soil is encountered.",
+   "verified_by": "unverified",
+   "quote_verified_visual": {
+    "page": "213",
+    "image": "docs/quote-visual-evidence/V9.10.169-p213.png",
+    "note": "ص٢١٣ على الرندر: «From borings taken about every 180 meters (600 feet)…» و«The gradation requirements should not be changed…»"
+   }
   },
   {
    "unit_id": "V9.10.170",
@@ -1465,8 +1535,13 @@
    "title": "حساب مصرف التجميع على مساحة ٢٥٩ هكتارًا",
    "body": "مثال: مساحة ٢٥٩ هكتارًا أي ٦٤٠ فدانًا، وتباعد ١٨٣ مترًا، وموصلية ٠٫٣٧ متر في اليوم، وعمق مكافئ ٥٫٥ متر، وارتفاع أقصى ١٫٥ متر، تعطي عمق جريان ٦٫٢٥ مترًا وتصريفًا يحدّد سعة مصرف التجميع. والخطوات مترابطة: كل مدخل يغذّي الذي بعده، وخطأ في العمق المكافئ ينتقل إلى التصريف ثم إلى اختيار المقطع.",
    "source_ref": "كود 78 · ص 243 · الباب V — DESIGN AND CONSTRUCTION",
-   "quote": "Drainage area = 259 hectares (640 acres); Drain spacing, L = 183 meters (600 feet); Hydraulic conductivity, K = 0.37 meter (1.2 feet) per day; Hooghoudt's equivalent depth, d' = 5.5 meters (18 feet); Maximum distance between drain and root zone, y₀ = 1.5 meters (5 feet). Average flow depth, D' = d' + y₀/2 = 6.25 meters (20.5 feet). (p.243)",
-   "verified_by": "unverified"
+   "quote": "Drainage area = 259 hectares (640 acres); Drain spacing, L = 183 meters (600 feet); Hydraulic conductivity, K = 0.37 meter (1.2 feet) per day; Hooghoudt's equivalent depth, d' = 5.5 meters (18 feet); Maximum distance between drain and root zone, y₀ = 1.5 meters (5 feet). Average flow depth, D' = d' + y₀/2 = 6.25 meters (20.5 feet).",
+   "verified_by": "unverified",
+   "quote_verified_visual": {
+    "page": "243",
+    "image": "docs/quote-visual-evidence/V9.10.173-p243.png",
+    "note": "ص٢٤٣ على الرندر، جدول Known: 259 هكتار (640 فدان) · L=183 م (600 قدم) · K=0.37 م/يوم (1.2 قدم) · d'=5.5 م (18 قدم) · y₀=1.5 م (5 قدم) · D'=6.25 م (20.5 قدم) — كلها مطابقة."
+   }
   },
   {
    "unit_id": "V9.10.174",

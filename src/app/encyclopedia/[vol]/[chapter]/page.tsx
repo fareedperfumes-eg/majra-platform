@@ -5,6 +5,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { volumes, volumeByNumber, type EncCard } from "@/data/encyclopedia";
 import { topicOfChapter } from "@/data/encyclopedia-topics";
+import { legacyAnchor } from "@/data/encyclopedia-anchors";
 import { ar } from "@/lib/ar";
 import { iso } from "@/lib/bidi";
 
@@ -266,6 +267,8 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
           const segs = shown ? shown.split("·").map((t) => ({ t: t.trim(), ltr: !/[\u0621-\u064A]/.test(t) })) : [];
           return (
           <article key={c.id} id={c.id} className="card scroll-mt-24 p-4">
+            {/* اسم قديم للمعرّف: أنجر مخفي عشان اللينكات اللي اتبعتت قبل الترقيم ما تقعش. */}
+            {legacyAnchor(v.v, c.id) ? <span id={legacyAnchor(v.v, c.id)!} aria-hidden="true" /> : null}
             <div className="flex flex-wrap items-baseline justify-between gap-2">
               <span className="chip text-[10px] font-bold text-accent-strong">{TYPE_AR[c.type] ?? c.type}</span>
             </div>
@@ -273,14 +276,16 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
             {c.body ? (
               <p className="mt-2 whitespace-pre-line text-[15px] leading-[1.9] text-ink">{iso(c.body)}</p>
             ) : null}
-            {c.derivation === "inference" || c.derivation === "advisory" ? (
+            {c.derivation === "inference" || c.derivation === "advisory" || c.derivation === "authored" ? (
               <p
                 className="mt-2 rounded-lg border border-amber-300 bg-amber-50 px-3 py-2 text-[12px] leading-6 text-amber-900"
                 data-derivation={c.derivation}
               >
                 {c.derivation === "inference"
                   ? "استنتاج من فريق المنصة، مش من الوثيقة."
-                  : "إرشاد من فريق المنصة، مش نص الوثيقة."}
+                  : c.derivation === "authored"
+                    ? "مؤلَّف داخليًا: مكتوب من حساب فريق المنصة، مش مقتبس من صفحة مطبوعة."
+                    : "إرشاد من فريق المنصة، مش نص الوثيقة."}
               </p>
             ) : null}
             {c.duplicate_of ? (

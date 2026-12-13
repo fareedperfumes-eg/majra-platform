@@ -29,6 +29,16 @@ export default function EncyclopediaIndex() {
           المجلدات هي مصدر البطاقات — مفيش بطاقة اتنقلت بين ملفات، ولا رابط فصل اتغيّر.
         </p>
         <Link
+          href="/encyclopedia/domains/"
+          className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-line bg-surface-2 px-4 py-3 transition hover:border-accent"
+        >
+          <span className="text-[13px] font-bold text-ink">
+            المجالات التسعة: كل مجال وبابه في دوسة واحدة — واللي مش موجود مكتوب عليه كده، مش باب
+            بيدوس على فاضي
+          </span>
+          <span className="num font-mono text-[11px] text-accent-strong">خريطة المجالات ←</span>
+        </Link>
+        <Link
           href="/encyclopedia/v9/"
           className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-accent bg-accent-soft/40 px-4 py-3 transition hover:border-line-strong"
         >

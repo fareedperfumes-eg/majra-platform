@@ -32,6 +32,14 @@ for (const dir of fs.readdirSync(SRC).filter((d) => /^v\d+$/.test(d))) {
     man.card_count = total;
     changed = true;
   }
+  // chapter_count من عدد الفصول المكتوبة في المانيفست نفسه، مش رقم مكتوب باليد:
+  // v9 كان مكتوب فيه ١٤ والمانيفست فيه ١٥، فالمنشور كان ١٧٤ والصح ١٧٥.
+  const nCh = (man.chapters ?? []).length;
+  if (man.chapter_count !== nCh) {
+    console.log(`sync: ${dir} chapter_count ${man.chapter_count} → ${nCh}`);
+    man.chapter_count = nCh;
+    changed = true;
+  }
   if (changed) {
     fs.writeFileSync(manPath, JSON.stringify(man, null, 1) + "\n");
     touched += 1;

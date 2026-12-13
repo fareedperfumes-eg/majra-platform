@@ -38,7 +38,7 @@ const practiceSet = new Set(practiceList);
 let practiceCount = 0;
 const practiceSeen = new Set();
 import { CARD_TYPES_SET as TYPES } from "./lib/card-types.mjs";
-const DERIVATIONS = new Set(["source", "inference", "advisory"]);
+const DERIVATIONS = new Set(["source", "inference", "advisory", "authored"]);
 let bad = 0;
 const fail = (m) => {
   console.error(`✗ ${m}`);
@@ -109,6 +109,11 @@ for (const dir of vols) {
       // قرار المالك (٩ ديسمبر ٢٠٢٦): البطاقة اللي مضمونها مش نص الوثيقة بتتعلّم على المنصة، مش بتتشال.
       // و«إسناد لصفحة» على بطاقة استنتاج أو إرشاد تناقض: الصفحة مش مصدر المضمون.
       if (c.derivation !== undefined && !DERIVATIONS.has(c.derivation)) fail(`${where}: derivation غير معروف ${c.derivation}`);
+      // المحتوى المؤلَّف داخليًا (من حساب فريق المنصة/المحادثة) مالوش صفحة مطبوعة:
+      // إسناد صفحة عليه بيكدب على القارئ، والبوابة بتفشّل البناء لو حصل.
+      if (c.derivation === "authored" && /^كود\s+\d+\s*·\s*ص\s+/.test(String(c.source_ref || ""))) {
+        fail(`${where}: ${c.unit_id} مؤلَّف داخليًا وعليه إسناد صفحة مطبوعة — ممنوع`);
+      }
       if (c.duplicate_of !== undefined) {
         const dup = String(c.duplicate_of).trim();
         if (!/^V\d+\.\d+\.\d+$/.test(dup)) fail(`${where}: duplicate_of مش معرّف بطاقة: ${dup}`);
@@ -284,7 +289,7 @@ const ts = `/** مخرَج من scripts/build-encyclopedia.mjs — لا يُحر
  *  فهرس المجلدات والفصول فقط. بطاقات كل فصل في public/data/encyclopedia/v<N>/<chapter>.json،
  *  وsource_ref في src/data/encyclopedia-admin.json (للأدمن، مش مستورد في أي صفحة). */
 export type EncCardType = "concept" | "rule" | "number" | "example" | "mistake" | "check";
-export type EncCardDerivation = "source" | "inference" | "advisory";
+export type EncCardDerivation = "source" | "inference" | "advisory" | "authored";
 /** derivation: من أين جاء مضمون البطاقة — نص الوثيقة، أو استنتاج فريق المنصة، أو إرشاد منه.
  *  duplicate_of: معرّف البطاقة اللي نفس المضمون بيتكرر معاها في فصل تاني. */
 export type EncCard = { id: string; type: EncCardType; title: string; body: string; figure?: string; derivation?: EncCardDerivation; duplicate_of?: string };

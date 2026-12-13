@@ -126,6 +126,14 @@
   },
   {
    "order": 10,
+   "path": "ch10/",
+   "file": "ch10/cards.json",
+   "title_ar": "حصاد المطر والبرك والتغذية الجوفية المعززة",
+   "title_en": "",
+   "count": 13
+  },
+  {
+   "order": 11,
    "path": "apxA/",
    "file": "apxA/cards.json",
    "title_ar": "كتيّب المعادلات",
@@ -135,7 +143,7 @@
    "note": "ملحق بلا رقم فصل في المصدر"
   },
   {
-   "order": 11,
+   "order": 12,
    "path": "apxB/",
    "file": "apxB/cards.json",
    "title_ar": "أطلس الأشكال",
@@ -143,14 +151,6 @@
    "count": 18,
    "appendix": true,
    "note": "ملحق بلا رقم فصل في المصدر"
-  },
-  {
-   "order": 12,
-   "path": "ch12/",
-   "file": "ch12/cards.json",
-   "title_ar": "حصاد المطر والبرك والتغذية الجوفية المعززة",
-   "title_en": "",
-   "count": 13
   }
  ],
  "figure_count": 44

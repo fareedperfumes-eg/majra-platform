@@ -312,7 +312,12 @@
    "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA",
    "quote_visual_verified": 30,
    "quote": "LR = leaching requirement in percent · ECiw = electrical conductivity of irrigation water … in millimhos per centimeter · ECdw = electrical conductivity of drainage water in mmho/cm (كود 78، ص30)",
-   "verified_by": "unverified"
+   "verified_by": "unverified",
+   "quote_verified_visual": {
+    "page": "30",
+    "image": "docs/quote-visual-evidence/V9.8.033-p30.png",
+    "note": "ص٣٠ على الرندر: «LR = leaching requirement in percent» · «ECiw = electrical conductivity of irrigation water … in millimhos per centimeter» · «ECdw = electrical conductivity of drainage water in mmho/cm». الطبقة النصية لكود ٧٨ ملزوقة الكلمات (leachingrequirementin percent) فالبوابة مش شايفاها."
+   }
   },
   {
    "unit_id": "V9.8.034",
@@ -497,8 +502,13 @@
    "title": "معادلة متطلب الغسل",
    "body": "متطلب الغسل بالنسبة المئوية = (توصيل ماء الري ÷ توصيل ماء الصرف) × ١٠٠. والتوصيلان بوحدة الملّيمْهو لكل سنتيمتر. الناتج نسبة، ويُستخدم بعد ذلك ككسر عشري في حساب الرشح.",
    "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA",
-   "quote": "For planning purposes, the leaching requirement may be determined from the equation: LR = ECiw / ECdw × 100 … where LR = leaching requirement in percent (كود 78، ص30)",
-   "verified_by": "unverified"
+   "quote": "For planning purposes, the leaching requirement may be determined from the equation: LR = ECiw / ECdw × 100 … where LR = leaching requirement in percent",
+   "verified_by": "unverified",
+   "quote_verified_visual": {
+    "page": "30",
+    "image": "docs/quote-visual-evidence/V9.8.054-p30.png",
+    "note": "ص٣٠ على الرندر: «For planning purposes, the leaching requirement may be determined from the equation» + المعادلة LR = ECiw/ECdw × 100. الطبقة النصية لكود ٧٨ ملزوقة الكلمات."
+   }
   },
   {
    "unit_id": "V9.8.055",
@@ -516,7 +526,12 @@
    "body": "قيمة توصيل ماء الصرف في المعادلة تُحدَّد من تحمّل الأملاح للمحصول الأقل تحمّلًا في المنطقة. أي أن الرقم ليس ثابتًا للمنطقة، بل يتبع المحصول المزروع.",
    "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA",
    "quote": "The value for ECdw is determined from the relative salt tolerance of the least salt-tolerant crop to be grown in the area.",
-   "verified_by": "unverified"
+   "verified_by": "unverified",
+   "quote_verified_visual": {
+    "page": "30",
+    "image": "docs/quote-visual-evidence/V9.8.056-p30.png",
+    "note": "ص٣٠ على الرندر، تحت تعريفات المعادلة: «The value for ECdw is determined from the relative salt tolerance of the least salt-tolerant crop to be grown in the area.»"
+   }
   },
   {
    "unit_id": "V9.8.057",

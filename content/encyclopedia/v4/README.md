@@ -1,5 +1,5 @@
 # حزمة نشر المجلد الرابع
 
-manifest.json · spec.md · ch00…ch09 · apxA · apxB · figures/
+manifest.json · spec.md · ch00…ch10 · apxA · apxB · figures/
 
 الملحقان بلا رقم فصل في المصدر، ولكل واحد مفتاحه الخاص في آخر المجلد.

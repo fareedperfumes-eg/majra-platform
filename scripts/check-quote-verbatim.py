@@ -633,6 +633,34 @@ def ends_ok(kind, q, page):
 
 
 CHECK_NUMBERS = "--no-check-numbers" not in sys.argv
+# قاعدة تحريرية (اعتماد ١٤ ديسمبر ٢٠٢٦): الاستشهاد مش جزء من الاقتباس.
+INLINE_CITATION = re.compile(r"\((?=[^()]*?(?:\bp\.\s*\d+|ص\s*\d+))[^()]*\)")
+INLINE_CIT_BASELINE_FILE = os.path.join(ROOT, "docs/quote-inline-citation-baseline.txt")
+
+
+def inline_citation_baseline():
+    if not os.path.exists(INLINE_CIT_BASELINE_FILE):
+        return set()
+    out = set()
+    for line in open(INLINE_CIT_BASELINE_FILE, encoding="utf-8"):
+        line = line.split("#")[0].strip()
+        if line:
+            out.add(line.split(",")[0].strip())
+    return out
+
+
+def silent_omission(q, page):
+    qq = str(q or "")
+    if not qq or "…" in qq or "..." in qq:
+        return ""
+    pp, i, j = _locate(qq, page)
+    if i < 0:
+        return ""
+    qn = len(re.findall(r"\S+", _flat(norm(qq))))
+    sn = len(re.findall(r"\S+", pp[i:j]))
+    return f"{qn} كلمة في الاقتباس مقابل {sn} في المقطع" if sn >= qn + 8 else ""
+
+
 LETTER_DIFF = "--no-letter-diff" not in sys.argv  # شغّال افتراضيًا؛ الفلاج بقى للإطفاء
 
 
@@ -948,6 +976,10 @@ def main(selftest=False):
     tail_note_ids = set()
     len_on_layer = []
     num_on_layer = []
+    num_visual_ok = []
+    inline_cit = []
+    omission_q = []
+    quote_fields_seen = 0
     letter_diffs = []
     two_claims = []
     warn_q2 = []
@@ -1037,6 +1069,13 @@ def main(selftest=False):
                         layer_hits.append(("diacritics", c.get("unit_id"), key, str(val).strip(),
                                            "", code, page_no))
                     break
+            # قاعدة الاستشهاد: بتتقاس على نص الاقتباس نفسه، مهما كانت نتيجة المطابقة
+            # ومهما كانت الوثيقة مقاسة أو لأ — عشان العدّاد يغطي الشجرة كلها.
+            # القفزة الصامتة: بتتقاس على صفحة الإسناد نفسها، سواء الاقتباس طابق أو لأ.
+            _om_page = hit_page or (cands_raw[0] if cands_raw else "")
+            _om = silent_omission(val, _om_page)
+            if _om:
+                omission_q.append((c.get("unit_id"), key, _om))
             if state in ("ok", "ok_norm", "ok_dia", "ok_latin") and code_kind(code) not in ("native", ""):
                 # قرار المالك ١١ ديسمبر ٢٠٢٦: المرجع النصي المفكوك مساعد للقراية مش مرجع
                 # للتحقق. المطابقة عليه بتتعدّ، بس بتتعدّ في عدّاد لوحده — لأن البطاقة
@@ -1167,7 +1206,12 @@ def main(selftest=False):
                 # عدّاد لوحده مش كفاية: البطاقة لازم تبقى باسمها في طابور المراجعة،
                 # وإلا الـ٢٢٠ رقم بيدفنوا الغلط الحقيقي اللي جوّاهم.
                 if not number_order_ok(qtxt, hit_page):
-                    if _weak:
+                    # التحقق البصري المسجّل بيعلو على فحص ترتيب الأرقام: المراجع قرأ
+                    # الاقتباس على صورة الصفحة، والطبقة الملزوقة هي اللي بتلخبط الترتيب.
+                    _vq_num = quote_verified_visual(c)
+                    if _vq_num and _vq_num["ok"]:
+                        num_visual_ok.append((c.get("unit_id"), key, _vq_num["note"]))
+                    elif _weak:
                         num_on_layer.append((c.get("unit_id"), "ترتيب الأرقام", str(code), _layer))
                         needs_visual.append((c.get("unit_id"), key, str(code), str(page_no),
                                              qtxt[:200], "ترتيب الأرقام", "text_layer_absent"))
@@ -1218,6 +1262,8 @@ def main(selftest=False):
           + (f" — {[n[0] for n in needs_visual[:8]]}" if needs_visual else ""))
     print(f"اقتباس مقروء بصريًا (خارج طبقة النص): {len(visual_qv)}"
           + (f" — {[u for u, _k, _n in visual_qv]}" if visual_qv else ""))
+    print(f"ترتيب أرقام مقروء بصريًا (معفى بدليل مسجّل): {len(num_visual_ok)}"
+          + (f" — {[u for u, _k, _n in num_visual_ok]}" if num_visual_ok else ""))
     print(f"تعليق شكل/جدول مطبوع (printed_caption، معفى من آخر محرف): {caption_hits}")
     print(f"مراجعة بصرية مسجّلة: {len(visual_ok)}"
           + (f" — {[u for u, _k, _v in visual_ok[:8]]}" if visual_ok else ""))
@@ -1298,8 +1344,59 @@ def main(selftest=False):
         print(f"WARN فرق حرف واحد: {len(letter_diffs)} اقتباس — docs/quote-letter-diffs.csv (تقرير، مش FAIL)")
     # الطبقة المشلولة مش مرجع: البطاقة اللي فشلت بسببها بتروح «محتاج عين» مش رفض.
     # الفشل الحقيقي هو اللي الطبقة فيه سليمة والاقتباس مش على الصفحة.
+    # العدّ الشامل: كل اقتباس في الشجرة، مش اللي اتقاس بس. الحارس اللي بيغطي جزء
+    # من الشجرة بيقول «٠ جديد» وهو شايف ٣ من ٧٤.
+    inline_cit = []
+    quote_fields_seen = 0
+    policy_hard = []
+    for _f in glob.glob(os.path.join(CARDS, "v*", "*", "cards.json")):
+        try:
+            _data = json.load(open(_f, encoding="utf-8"))
+        except Exception:
+            continue
+        for _c in _data.get("cards") or []:
+            for _k in ("quote", "verify_quote") + tuple(f"quote{i}" for i in range(2, 9)):
+                _val = _c.get(_k)
+                if not _val:
+                    continue
+                quote_fields_seen += 1
+                _m = INLINE_CITATION.search(str(_val))
+                if _m:
+                    inline_cit.append((_c.get("unit_id"), _k, _m.group(0)[:60]))
+    _cit_base = inline_citation_baseline()
+    _cit_new = [x for x in inline_cit if x[0] not in _cit_base]
+    for _uid, _key, _s in _cit_new[:20]:
+        print(f"✗ {_uid} · {_key} · استشهاد داخل الاقتباس — {_s}")
+    print(f"استشهاد داخل الاقتباس: {len(inline_cit)} من {quote_fields_seen} اقتباس في الشجرة · منها {len(_cit_new)} جديد (الدين المسجّل {len(_cit_base)}) — docs/quote-inline-citation-baseline.txt")
+    policy_hard.extend((u, k, "استشهاد داخل الاقتباس", s_) for u, k, s_ in _cit_new)
+    if omission_q:
+        print(f"طابور القفزة الصامتة (مؤشر، مش فشل): {len(omission_q)} اقتباس — {[u for u, _k, _n in omission_q[:8]]}")
+
+    # حارس: الإعفاء البصري بلا صورة دليله في الشجرة = إعفاء بلا سبب.
+    # البطاقة اللي معفية بدليل مسجّل لازم الصورة اللي استندت عليها تكون موجودة،
+    # وإلا بعد شهر محدش يعرف ليه البطاقة دي مستثناة.
+    evidence_missing = []
+    for _f in glob.glob(os.path.join(CARDS, "v*", "*", "cards.json")):
+        try:
+            _data = json.load(open(_f, encoding="utf-8"))
+        except Exception:
+            continue
+        for _c in _data.get("cards") or []:
+            _v = _c.get("quote_verified_visual")
+            if isinstance(_v, dict) and _v:
+                _img = str(_v.get("image") or "").strip()
+                if not _img or not os.path.exists(os.path.join(ROOT, _img)):
+                    evidence_missing.append((_c.get("unit_id"), _img or "بلا صورة"))
+    for _uid, _img in evidence_missing:
+        print(f"✗ {_uid} · دليل بصري بلا صورة — {_img}")
+    policy_hard.extend((u, "quote_verified_visual", "دليل بصري بلا صورة", i) for u, i in evidence_missing)
+    if evidence_missing:
+        print(f"حارس الدليل: {len(evidence_missing)} بطاقة معفاة بصريًا وصورتها مش في الشجرة")
+
     _eye = {n[0] for n in needs_visual}
-    hard_bad = [b for b in bad if b[0] not in _eye]
+    # مخالفات القواعد (استشهاد داخل الاقتباس · دليل بلا صورة) مش بتتشال بإعفاء «محتاج عين»:
+    # البطاقة اللي محتاجة عين على مطابقة نصها مش معناها إن قواعد التحرير مش واقفة عليها.
+    hard_bad = [b for b in bad if b[0] not in _eye] + policy_hard
     # اختبار الفشل المقصود: البوابة لازم تفشّل «SELFTEST.BAD» وتعدّي «SELFTEST.OK».
     # المقارنة على الفشل الحقيقي (hard_bad) مش على bad: بطاقات text_layer_absent
     # محتاجة عين، مش فاشلة — وكانت بتخلّي الـselftest أحمر على طول، فماكانش بيثبت حاجة.
