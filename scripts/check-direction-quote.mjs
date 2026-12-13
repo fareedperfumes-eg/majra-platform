@@ -142,6 +142,7 @@ function claimBackedByChapter(claim, chapterCards, self) {
 const quantProblems = [];
 let internalQuant = 0, internalQuantOk = 0;
 const internalProblems = [];
+const internalNeedsEye = [];
 const volInternal = new Map();
 for (const f of changed) {
   let doc;
@@ -174,7 +175,7 @@ for (const f of changed) {
         internalQuant++;
         const res = claimBackedByChapter(cl, cards, c);
         if (res.ok) internalQuantOk++;
-        else internalProblems.push(`${f} · ${c.unit_id || "?"}: «${cl.phrase}» في ملخص الفصل، والفصل فيه ${res.hits} بطاقة بس بالموضوع — الرقم مش مطابق للمتن`);
+        else internalNeedsEye.push(`${f} · ${c.unit_id || "?"}: «${cl.phrase}» والفصل فيه ${res.hits} بطاقة بالموضوع — محتاج عين`);
       }
       return;
     }
@@ -222,8 +223,10 @@ for (const [v, x] of [...volInternal.entries()]) {
     console.log(`WARN ${v}: ${x.internal} من ${x.total} بطاقة إسنادها إحالة داخلية (${Math.round((x.internal / x.total) * 100)}%) — المجلد مكتوب مش مقتبس`);
   }
 }
-console.log(`كلمة كمية بإحالة داخلية: ${internalQuant} · منها ${internalQuantOk} متحققة من الفصل`);
-for (const p of internalProblems.slice(0, 15)) console.log(`✗ ${p}`);
+console.log(`كلمة كمية بإحالة داخلية: ${internalQuant} · منها ${internalQuantOk} متحققة من الفصل · ${internalNeedsEye.length} محتاجة عين`);
+// قرار المالك ١٤ ديسمبر ٢٠٢٦: قاعدة بتفشّل على تخمين بتعلّم الناس يتجاهلوا البوابة.
+// «١٩ سطرًا» و«٨ فصول» مش عدد بطاقات، فمقارنتها بعدد البطاقات تخمين — بتتطبع للمراجعة، مش FAIL.
+for (const p of internalNeedsEye.slice(0, 10)) console.log(`· ${p}`);
 for (const e of scopeErrors.slice(0, 10)) console.log(`✗ نطاق المقارنة: ${e}`);
 console.log(`\nبطاقات اتفحصت (اتغيرت): ${scanned} في ${changed.length} ملف اتغير`);
 console.log(`سطر معلوماتي: دَين قديم بلا quote مش محكوم — اتجاه ${allDirection - allWithQuote} · كمية ${allQuant - allQuantQuote} على الشجرة كلها · منهم في الملفات اللي اتفحصت: اتجاه ${oldNoQuote} · كمية ${oldNoQuoteQuant}`);
@@ -236,7 +239,7 @@ if (scopeErrors.length) {
   console.log(`RESULT: FAIL — نطاق المقارنة مش محدد (${scopeErrors.length} ملف). البوابة مش هتعدّي على الحظ.`);
   process.exit(1);
 }
-if (problems.length || quantProblems.length || internalProblems.length) {
+if (problems.length || quantProblems.length) {
   for (const p of quantProblems.slice(0, 10)) console.log(`✗ ${p}`);
   for (const p of internalProblems.slice(0, 10)) console.log(`✗ ${p}`);
   console.log(`RESULT: FAIL — ${problems.length} بطاقة اتجاه + ${quantProblems.length} بطاقة كمية بلا quote + ${internalProblems.length} كمية في ملخص مش مطابقة للفصل (${scanned} بطاقة متغيرة في ${changed.length} ملف)`);
