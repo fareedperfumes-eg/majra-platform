@@ -647,7 +647,10 @@ def added_period(q, page):
     if i < 0:
         return False
     nxt = pp[j:j + 1]
-    return bool(nxt) and nxt not in ".!؟\n"
+    # قرار المالك ١٣ ديسمبر ٢٠٢٦: النقطة «مضافة» بس لما اللي بعدها على الصفحة يكون
+    # فاصلة أو فاصلة منقوطة أو نهاية سطر — يعني الجملة المطبوعة مكمّلة. أي حرف تاني
+    # (خصوصًا في طبقة مفكوكة) مش دليل، وكان بيدفن الغلط الحقيقي في ٢٢٠ سطر.
+    return bool(nxt) and nxt in "،؛,\n"
 
 
 def is_single_sentence(q, page):
