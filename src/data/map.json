@@ -7,7 +7,7 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-12T03:04:39+02:00",
+ "generated_at": "2026-12-13T08:30:33+02:00",
  "totals": {
   "families": 23,
   "index_units": 470,
@@ -18,8 +18,8 @@
   "episodes": 418,
   "chapter_pages": 184,
   "not_indexed": 0,
-  "index_only": 13,
-  "source_not_held": 14,
+  "index_only": 15,
+  "source_not_held": 12,
   "units_in_episodes": 468
  },
  "states": {
@@ -1325,7 +1325,7 @@
     {
      "code": "07-19",
      "title": "التشغيل ومراقبة الأداء",
-     "state": "source_not_held",
+     "state": "index_only",
      "ep": 6
     },
     {
@@ -1343,7 +1343,7 @@
     {
      "code": "07-22",
      "title": "التنفيذ والتشغيل والصيانة وتشخيص الأعطال",
-     "state": "source_not_held",
+     "state": "index_only",
      "ep": 13
     },
     {

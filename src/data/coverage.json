@@ -1,6 +1,6 @@
 {
  "covered": 443,
- "partial": 8,
+ "partial": 10,
  "total": 470,
  "percent": 94,
  "dedicated": 360,
@@ -8,7 +8,7 @@
  "wideCovered": 470,
  "percentWide": 100,
  "partialDeclaredBoundary": 5,
- "partialSourceNotHeld": 14,
+ "partialSourceNotHeld": 12,
  "basis": "الرقم المعتمد = الحكم المكتوب في الحلقات (part_status = جزئية: missing_work · declared_boundary · source_not_held). part وحده وصف الملف المصدر مش عدّاد تغطية. الحلقة المخصّصة مؤشر وجود، مش تغطية.",
  "episodes": 418,
  "referred": 2,

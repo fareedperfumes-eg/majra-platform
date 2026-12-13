@@ -40946,7 +40946,7 @@ export const seasons: Season[] = [
             "code": "07-19",
             "title": "التشغيل ومراقبة الأداء",
             "part": true,
-            "part_status": "source_not_held"
+            "part_status": "missing_work"
           }
         ],
         "transcript": [
@@ -42734,7 +42734,7 @@ export const seasons: Season[] = [
             "code": "07-22",
             "title": "التنفيذ والتشغيل والصيانة وتشخيص الأعطال",
             "part": true,
-            "part_status": "source_not_held"
+            "part_status": "missing_work"
           }
         ],
         "transcript": [

@@ -3,7 +3,7 @@
    العنوان من المنهج، والترتيب قوس تعليمي، وكل رقم في الحلقة له صف في numbers بمصدره. */
 window.SERIES = {
  "v": 1,
- "built": "2026-12-12",
+ "built": "2026-12-13",
  "seasons": [
   {
    "id": "ex-s1",
@@ -45248,7 +45248,7 @@ window.SERIES = {
        "code": "07-19",
        "title": "التشغيل ومراقبة الأداء",
        "part": true,
-       "part_status": "source_not_held"
+       "part_status": "missing_work"
       }
      ],
      "material": [
@@ -47273,7 +47273,7 @@ window.SERIES = {
        "code": "07-22",
        "title": "التنفيذ والتشغيل والصيانة وتشخيص الأعطال",
        "part": true,
-       "part_status": "source_not_held"
+       "part_status": "missing_work"
       }
      ],
      "material": [
