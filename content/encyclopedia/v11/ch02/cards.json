@@ -5,7 +5,68 @@
  "kicker": "الباب ١١.2",
  "title_ar": "Companion Reports and Terminology",
  "title_en": "Companion Reports and Terminology",
- "count": 0,
+ "count": 5,
  "source_pages": "2",
- "cards": []
+ "cards": [
+  {
+   "unit_id": "V11.2.001",
+   "ref": "C-1039",
+   "type": "concept",
+   "title": "تقرير منفصل عن عاصفة الأمطار: حدود هذا التقرير",
+   "body": "الوثيقة تحيل تفاصيل تجميع عاصفة الأمطار الحضرية واستخدامها في EAR إلى تقرير منفصل صدر في يوليو ٢٠٢١ بعنوان Enhanced Aquifer Recharge of Stormwater in the United States: State of the Science Review، ويُشار إليه هنا بـ«Stormwater EAR Report».\nوالتقرير المنفصل يغطي اختيار الموقع ومصير مسببات المرض والمركبات العضوية وانتقالها، وتحرك الملوثات في باطن الأرض، والمعالجة المسبقة قبل عمليات التغذية.\nوالقاعدة أن هذا التقرير الحالي لا يدخل في تفاصيل تجميع العاصفة إلا حين تدخل العاصفة في تطبيقات إعادة استخدام مياه الصرف.",
+   "source_ref": "كود 273 · ص 2",
+   "quote": "In July 2021, EPA published a review and summary of the scientific and technical literature on the use of urban stormwater for EAR",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V11.2.002",
+   "ref": "C-1040",
+   "type": "concept",
+   "title": "تقرير UIC: الحقن في الآبار خارج نطاق هذا التقرير",
+   "body": "الوثيقة تحيل تفاصيل برنامج التحكم في الحقن الجوفي (UIC) إلى تقرير قيد الإعداد عن تغذية الخزانات وتخزينها واسترجاعها بالحقن.\nوالتقرير المرتقب يشمل تنظيم الحقن، وملخص اللوائح الاتحادية والولائية، وحصر آبار الحقن في الولايات المتحدة، والتحديات الفنية والتشغيلية للحقن.\nوالقاعدة أن هذا التقرير الحالي لا يعرض تفاصيل برنامج UIC، فمن أرادها يذهب إلى التقرير الآخر.",
+   "source_ref": "كود 273 · ص 2",
+   "quote": "EPA is preparing a report on aquifer recharge (AR) and ASR that focuses on the current state of injection practices within the Underground Injection Control (UIC) Program",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V11.2.003",
+   "ref": "C-1041",
+   "type": "concept",
+   "title": "تعريف تغذية الخزان (AR)",
+   "body": "الوثيقة تعرّف تغذية الخزان بأنها حركة الماء من السطح أو المنطقة غير المشبعة إلى المنطقة المشبعة، أي إلى الخزان الجوفي.\nوالتغذية عملية طبيعية في الأصل، لكنها في سياق التقرير تعني الإمداد المتعمد للخزان بالماء.\nوالقاعدة أن الفرق بين التغذية الطبيعية والمتعمدة هو النية، لا الحركة نفسها.",
+   "source_ref": "كود 273 · ص 2",
+   "quote": "Aquifer recharge (AR): The movement of water from the surface or unsaturated zone into the saturated zone (e.g., an aquifer).",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V11.2.004",
+   "ref": "C-1042",
+   "type": "concept",
+   "title": "تعريف التغذية الجوفية المعززة (EAR)",
+   "body": "الوثيقة تعرّف التغذية المعززة بأنها مجموعة من ممارسات التغذية تختلف في أهدافها ومتطلبات مواقعها وأنواع ماء التغذية والبنية التحتية.\nوالمشروع يُعد مشروع EAR إذا أنتج تغذية أكبر مما تنتجه العمليات الطبيعية وحدها.\nوالقاعدة أن المعيار حَسابي: الزيادة على الطبيعي هي ما يجعل التغذية «معززة».",
+   "source_ref": "كود 273 · ص 2",
+   "quote": "Enhanced aquifer recharge (EAR): A suite of recharge practices with various goals, site requirements, recharge water types, and infrastructure.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V11.2.005",
+   "ref": "C-1043",
+   "type": "rule",
+   "title": "نطاق التقرير: ما لا يغطيه صريحًا",
+   "body": "الوثيقة تعلن حدودها بدل ما تتركها للقارئ.\nفهي لا تدخل في تفاصيل تجميع عاصفة الأمطار الحضرية في EAR أو ASR، إلا في السيناريوهات التي تدخل فيها العاصفة في تطبيقات إعادة استخدام مياه الصرف.\nولا تعرض تفاصيل برنامج UIC.\nوالقاعدة أن الإحالة إلى تقرير آخر ليست نقصًا في التقرير، شرط أن تُعلن باسم التقرير الآخر.",
+   "source_ref": "كود 273 · ص 2",
+   "quote": "Therefore, this current report does not include detail on urban stormwater capture in EAR or ASR, aside from scenarios where stormwater may be incorporated into wastewater reuse applications.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "pdf_layer"
+  }
+ ]
 }

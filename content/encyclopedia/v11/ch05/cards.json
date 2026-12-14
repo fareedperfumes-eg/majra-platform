@@ -5,7 +5,7 @@
  "kicker": "الباب ١١.5",
  "title_ar": "Sources of Recycled Water for EAR and ASR",
  "title_en": "Sources of Recycled Water for EAR and ASR",
- "count": 1,
+ "count": 10,
  "source_pages": "10-14",
  "cards": [
   {
@@ -19,6 +19,114 @@
    "quote_form": "long_sentence",
    "quote_verified_visual": null,
    "verified_by": "none"
+  },
+  {
+   "unit_id": "V11.5.002",
+   "ref": "C-1059",
+   "type": "concept",
+   "title": "مصادر الماء السبع للتغذية",
+   "body": "مشروعات EAR وASR تستخدم طائفة من مصادر الماء: ماء سطحي (تحويلات من البحيرات والجداول والأنهار)، ومياه أمطار، ومياه صرف بلدي وصناعي معالجة، وماء شرب معالج، وماء جوفي من خزان آخر، ومياه صرف زراعي وصرفًا زراعيًا.\nوبعض المشروعات تستخدم أكثر من مصدر، وهو ما يمثل مقاربة أكثر تكاملًا في إدارة الموارد.\nوالقاعدة أن تعدد المصادر تنويع للمخاطر لا زيادة في الكمية وحدها.",
+   "source_ref": "كود 273 · ص 10",
+   "quote": "EAR and ASR projects use a variety of sources of water for recharge including surface water (diversions from lakes, streams, rivers), stormwater, treated municipal and industrial wastewater, treated drinking water, groundwater from another aquifer, and agricultural return flows and drainage.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V11.5.003",
+   "ref": "C-1060",
+   "type": "rule",
+   "title": "اختيار المصدر يتبع أربعة عوامل",
+   "body": "مصدر الماء المستخدم في التغذية يتبع عوامل: التوافر، وجودة ماء المصدر، والجودة المطلوبة لماء التغذية لضمان توافقه مع الماء الجوفي الأصلي، والاستخدامات النهائية.\nتاريخيًا كان الماء السطحي مصدرًا أوليًا، خصوصًا لوفرة في المناخات المعتدلة الرطبة.\nوالقاعدة: يجب اشتقاق الجودة المطلوبة من التوافق والاستخدام، لا من جودة المصدر وحده.",
+   "source_ref": "كود 273 · ص 10",
+   "quote": "The source of water being used for recharge depends on factors such as availability, quality of the source of water, the required quality of the recharge water to ensure compatibility with the native groundwater, and eventual end-uses.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V11.5.004",
+   "ref": "C-1061",
+   "type": "number",
+   "title": "معيار مخاطر المسببات المرضية: أقل من ١ في ١٠٠٠٠ سنويًا",
+   "body": "عمليات المعالجة مثل الأوزون والأشعة فوق البنفسجية عالية الجرعة والأغشية وعمليات تطهير أخرى تُنفذ لخفض تركيز مسببات المرض في مياه الصرف إلى مستوى مقبول وفق اللوائح.\nوعمومًا فإن معيار المخاطر لمسببات المرض في إعادة الاستخدام المباشر لمياه الشرب هو تحقيق مخاطر إصابة سنوية أقل من ١ في ١٠٠٠٠، وهو المستوى المقبول عمومًا لمياه الشرب التقليدية.\nوالقاعدة أن الرقم معيار تصميم لا هدف طموح، ويُكتب بمرجعه.",
+   "source_ref": "كود 273 · ص 11",
+   "quote": "In general, the risk benchmark for pathogens in potable reuse is to achieve a less than 1 in 10,000 annual risk of infection which is the generally accepted level of risk for conventional drinking water",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V11.5.005",
+   "ref": "C-1062",
+   "type": "number",
+   "title": "٣٩٤ ألف مادة كيميائية مسجلة",
+   "body": "إذا لم تُعالج المواد الكيميائية والمركبات الناشئة معالجة مناسبة، فقد تكون خطرًا مزمنًا على الصحة العامة في تطبيقات إعادة استخدام الماء.\nودائرة المستخلصات الكيميائية بالجمعية الكيميائية الأمريكية تسجل أكثر من ٣٩٤٠٠٠ مادة كيميائية، وكثير منها يوجد في أنواع مختلفة من مياه الصرف.\nوالقاعدة أن الحصر الكامل غير ممكن، فيُعتمد على مؤشرات ومجموعات لا على قائمة.",
+   "source_ref": "كود 273 · ص 11",
+   "quote": "The Chemical Abstract Service of the American Chemical Society lists over 394,000 chemicals, many of which are found in different types of wastewater.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V11.5.006",
+   "ref": "C-1063",
+   "type": "number",
+   "title": "كاليفورنيا: نيتروجين كلي أقل من ١٠ ملجم/ل للتغذية",
+   "body": "الماء المعاد الذي لم تُجرَ عليه نترة أو إزالة نترات قد يحتوي أكثر من ٢٠ ملجم/ل من الأمونيا.\nوبعض الولايات تشترط إزالة النيتروجين لبعض أصناف الماء المعاد؛ فكاليفورنيا تشترط نيتروجينًا كليًا أقل من ١٠ ملجم/ل لتغذية المياه الجوفية حمايةً للصحة العامة (Title 22 §60320.110).\nوالقاعدة أن الحد يُكتب بالولاية ومرجعها، لأنه يختلف من ولاية لأخرى.",
+   "source_ref": "كود 273 · ص 12",
+   "quote": "California requires total nitrogen of less than 10 mg/L for groundwater recharge to protect public health",
+   "quote_form": "sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V11.5.007",
+   "ref": "C-1064",
+   "type": "number",
+   "title": "٢٢٠ مليار جالون سنويًا من الصرف الزراعي، ٦٥٪ منها غربًا",
+   "body": "تقدير حجم الصرف المحتمل في الولايات المتحدة (على أساس نسبة الأرض الزراعية المصرفة بأنابيب بلا حساب الأمطار) يشير إلى أن نحو ٢٢٠ مليار جالون ماء سنويًا قد تكون متاحة لإعادة الاستخدام.\nومن هذا المقدار تُنسب ٦٥ في المئة إلى الولايات الغربية.\nوالقاعدة أن الرقم متاح نظريًا فقط، فالانتفاع به يحتاج تخزينًا وضخًا وتوزيعًا وربما معالجة.",
+   "source_ref": "كود 273 · ص 13",
+   "quote": "about 220 billion gallons of water per year may be available for reuse. Of that amount, 65 percent is attributed to western states.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V11.5.008",
+   "ref": "C-1065",
+   "type": "rule",
+   "title": "الصرف الزراعي أعلى ملوحة وأكثر نيتروجينًا من ماء الري",
+   "body": "مكونات القلق في الصرف الزراعي المستخدم في EAR وASR تشمل النترات والفوسفات والأملاح ومواد كيميائية أخرى كالأسمدة والمبيدات.\nوقد توجد عناصر أثرية مثل الزرنيخ والموليبدينوم والسيلينيوم، وتتحرك أثناء الري.\nومقارنة بماء الري المطبق، فالصرف تحت السطحي أعلى ملوحة عمومًا وأكثر نيتروجينًا وربما أكثر مبيدات وفوسفورًا.\nوالقاعدة: يجب قياس جودة الصرف مقابل ماء الري الداخل، لا مقابل ماء نهر.",
+   "source_ref": "كود 273 · ص 13",
+   "quote": "Compared to applied irrigation water, subsurface drainage generally has higher salinity with more nitrogen and potentially more pesticides and phosphorus.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V11.5.009",
+   "ref": "C-1066",
+   "type": "number",
+   "title": "كاليفورنيا: حتى ٣ ملايين فدان-قدم سنويًا من الأمطار",
+   "body": "مياه الأمطار المتولدة من المطر وذوبان الثلوج فوق الأرض أو الأسطح غير المنفذة كثيرًا ما تُنظر إليها كمشكلة تصريف.\nومع تعرض بعض المجتمعات لإجهاد مائي، تُنظر إليها أكثر كمورد يمكن تجميعه ومعالجته واستخدامه، ومن استخداماته تغذية الخزان.\nوفي كاليفورنيا قُدّر أن ما يصل إلى ٣ ملايين فدان-قدم سنويًا من الأمطار متاح للتجميع في المناطق الحضرية.\nوالقاعدة أن الإتاحة متقطعة وتعتمد على المناخ، فلا تُحسب إمدادًا ثابتًا.",
+   "source_ref": "كود 273 · ص 14",
+   "quote": "in California it has been estimated that up to 3 million acre-feet per year of stormwater is available for capture in the urban areas of California",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V11.5.010",
+   "ref": "C-1067",
+   "type": "concept",
+   "title": "مياه الأمطار من مشكلة تصريف إلى مورد",
+   "body": "جريان الأمطار من أحداث المطر وذوبان الثلوج فوق الأرض أو الأسطح غير المنفذة يُنظر إليه كثيرًا كمصدر إزعاج أو مشكلة تصريف تديرها المجتمعات.\nومع مواجهة بعض المجتمعات إجهادًا مائيًا، يُنظر إليه بشكل متزايد كمورد يمكن تجميعه ومعالجته واستخدامه.\nوالقاعدة أن تغيير التصنيف من مشكلة إلى مورد هو قرار إداري قبل أن يكون هندسيًا.",
+   "source_ref": "كود 273 · ص 14",
+   "quote": "Stormwater runoff from rain and snowmelt events that flow over land or impervious surfaces is often viewed as a nuisance or a drainage problem for communities to manage.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "pdf_layer"
   }
  ]
 }

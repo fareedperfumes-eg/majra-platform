@@ -96,10 +96,29 @@ def exempt(card):
     se = card.get('source_error')
     if se:
         return True
+    # قرار المالك ١٤ ديسمبر ٢٠٢٦: بطاقة معلنة الأصل (authored_basis) أرقامها مش منقولة من
+    # صفحة، فطلب اقتباس ليها بيخلّي المؤلف ينقل الرقم من المتن لحقل جانبي عشان يعدّي —
+    # وده بيفصل الرقم عن جملته، أسوأ من الفشل. القيم الموجودة في الشجرة: own_measurement ·
+    # exercise_data · own_plan. البوابة بتحترم الإعلان، زي بوابة البند ٤هـ.
+    if str(card.get('authored_basis') or '').strip():
+        return True
+    # pm1 بيعلن الأصل في حقل تاني: derivation = authored (اشتقاق محسوب، مش منقول من صفحة).
+    # نفس المعنى، فالبوابة لازم تقرا الاتنين وإلا الحقلين يختلفوا على نفس البطاقة.
+    if str(card.get('derivation') or '').strip() in ('authored', 'computed'):
+        return True
     return False
 
 
+def _require_clean_tree():
+    """قرار المالك ١٤ ديسمبر ٢٠٢٦: البوابة بتقيس مدى كوميتات، فمش مسموح تقيس على شجرة موسخة."""
+    dirty = subprocess.run(['git', 'status', '--porcelain'], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+    if dirty:
+        print('RESULT: NOT_MEASURED — الشجرة مش نضيفة (%d ملف متغير) والبوابة بتقيس مدى كوميتات. كومت الأول.' % len(dirty.splitlines()))
+        sys.exit(0)
+
+
 def main():
+    _require_clean_tree()
     head = cards_at('HEAD')
     base = cards_at(BASE)
     changed = []

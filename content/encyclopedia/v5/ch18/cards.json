@@ -5,7 +5,7 @@
  "kicker": "الفصل ٥.١٨",
  "title_ar": "النزح Dewatering",
  "title_en": "Dewatering",
- "count": 11,
+ "count": 14,
  "cards": [
   {
    "unit_id": "V5.18.001",
@@ -105,6 +105,48 @@
    "source_ref": "كود 37 · ص 7",
    "quote": "المعدلات والخامات اللازمة لحساب تكلفة نزح المياة بطريقة النزح السطحي.",
    "verified_by": "unverified"
+  },
+  {
+   "unit_id": "V5.18.015",
+   "type": "concept",
+   "title": "حدود الخفض لكل طريقة نزح — من جدول ٢-١",
+   "body": "جدول ٢-١ يعطي حد الخفض لكل طريقة: الآبار الإبرية التقليدية «Drawdown limited to about 15 ft per stage» أي ١٥ قدمًا لكل مرحلة مع إمكان تكرار المراحل، والإيدكتور «Can lower water table as much as 100 ft from top of excavation» أي حتى ١٠٠ قدم. والفاكيوم لا يضيف كثيرًا إذا زاد الرفع عن ١٥ قدمًا: «Little vacuum effect can be obtained if lift is more than 15 ft».",
+   "source_ref": "كود 191 · جدول 2-1 · ص 2-11",
+   "verified_by": "page_image",
+   "quote": "Drawdown limited to about 15 ft per stage; however, several stages may be used.",
+   "quote_form": "table_cell",
+   "note": "اقتباس مقروء بالعين (الصورة مش في الشجرة، تُضاف مع الرندر) على رندر ١٥٠dpi من ص 2-11 (طبقة OCR الصفحة مش نضيفة). التصرف والنفاذية اللي كانوا في المسودة اتشالوا لأنهم مش في الجدول.",
+   "quote_verified_visual": {
+    "page": "2-11",
+    "image": "docs/quote-visual-evidence/C-0191-p2-11.png",
+    "note": "جدول ٢-١ مقروء بالعين على رندر ١٥٠dpi؛ عمود Remarks: «Drawdown limited to about 15 ft per stage; however, several stages may be used.»"
+   }
+  },
+  {
+   "unit_id": "V5.18.016",
+   "type": "number",
+   "title": "تصرفات مضخات النزح وأقطارها — ص ٢-١٢",
+   "body": "المضخات التوربينية أو الغاطسة لآبار النزح العميقة متاحة بمقاسات ٣ إلى ١٤ بوصة وتصرف ٥ إلى ٥٠٠٠ جالون/دقيقة عند رفع حتى ٥٠٠ قدم. مضخات الآبار الإبرية ٦ إلى ١٢ بوصة بتصرف ٥٠٠ إلى ٥٠٠٠ جالون/دقيقة حسب الفاكيوم وضاغط الطرد. ومضخات الإيدكتور من ٣ إلى ٢٠ جالون/دقيقة لرفع حتى ١٠٠ قدم.",
+   "source_ref": "كود 191 · ص 2-12",
+   "verified_by": "page_image",
+   "quote": "Turbine or submersible pumps for pumping deep wells are available in sizes from 3 to 14 inches with capacities ranging from 5 to 5000 gallons per minute at heads up to 500 feet.",
+   "quote_form": "long_sentence",
+   "note": "اقتباس مقروء بالعين على رندر ١٥٠dpi من ص 2-12 (الصورة في الشجرة).",
+   "quote_verified_visual": {
+    "page": "2-12",
+    "image": "docs/quote-visual-evidence/C-0191-p2-12.png",
+    "note": "ص ٢-١٢ مقروءة بالعين على رندر ١٥٠dpi؛ الفقرة (5) Required rate of pumping."
+   }
+  },
+  {
+   "unit_id": "V5.18.012",
+   "type": "concept",
+   "title": "٥٤ بار تعادل عمود مياه ٥٥٠ مترًا",
+   "body": "الضغط ٥٤ بار يعادل عمود مياه ٥٥٠ مترًا تقريبًا (١ بار ≈ ١٠٫٢ متر عمود مياه). التحويل يُستخدم لقراءة ضغوط الشبكات ومقارنتها بمناسيب المياه.\n\nاشتقاق V5.18.012 في ٧ ديسمبر ٢٠٢٦ — المدخلات: 54 بار · 1 بار = 10.197 م. الخطوات: 54 × 10.197 = 550.6 م ≈ 550 م. الافتراض المعلن: —.",
+   "source_ref": "إحالة داخلية · V5.18.012",
+   "verified_by": "none",
+   "derivation": "authored",
+   "note": "إعادة تحقق مطلوبة لـ V5.18.012: اشتقاق ٧ ديسمبر ٢٠٢٦ قبل إقفال البوابات في ١٣ ديسمبر ٢٠٢٦"
   }
  ]
 }

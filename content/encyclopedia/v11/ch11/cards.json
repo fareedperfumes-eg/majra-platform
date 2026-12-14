@@ -5,7 +5,44 @@
  "kicker": "الباب ١١.11",
  "title_ar": "Summary and Conclusions",
  "title_en": "Summary and Conclusions",
- "count": 0,
+ "count": 3,
  "source_pages": "30",
- "cards": []
+ "cards": [
+  {
+   "unit_id": "V11.11.001",
+   "ref": "C-1112",
+   "type": "concept",
+   "title": "السحب غير المستدام حل مؤقت، والتغذية بالماء المعاد تُعيد الخزان",
+   "body": "مع استمرار تغيّر المناخ في دفع الجفاف، يصبح البحث عن مصادر ماء بديلة أكثر إلحاحًا.\nوالاعتماد الزائد على سحب المياه الجوفية بشكل غير مستدام حل مؤقت للجفاف فقط.\nوالتغذية بالماء المعاد في المواقع المناسبة تساعد على استعادة الحماية للمخزون الجوفي المحلي.\nوالقاعدة أن التغذية ليست مصدرًا جديدًا بقدر ما هي إعادة بناء للمخزون القائم.",
+   "source_ref": "كود 273 · ص 30",
+   "quote": "Overreliance on unsustainable groundwater extraction is only a temporary solution to drought, and recharge with recycled water in appropriate locations can help restore and protect local groundwater supplies.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V11.11.002",
+   "ref": "C-1113",
+   "type": "rule",
+   "title": "الظروف الموقعية تحكم الاختيار والتصميم والتشغيل",
+   "body": "تنفيذ مشروع EAR أو ASR بماء معاد قد يبدو شاقًا لكثرة العوامل التي يجب أخذها في الحساب.\nوالسبب أن كل خزان وكل موقع محتمل فريد في جودة مائه الأصلي وخصائصه الجيوكيميائية وغيرها من الظروف.\nوالظروف الموقعية تؤثر مباشرة في اختيار الموقع والتصميم والتشغيل، وهي التي يجب تطويرها لضمان حماية الصحة العامة والامتثال للوائح الولائية والاتحادية.\nوالقاعدة أن الموقع يُدرس قبل التصميم، لأن الخصائص الجيوكيميائية هي ما يحدد المعالجة.",
+   "source_ref": "كود 273 · ص 30",
+   "quote": "Site-specific conditions have a direct influence on project siting, design, and operations that need to be developed to ensure public health protection and compliance with applicable state and federal regulations.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V11.11.003",
+   "ref": "C-1114",
+   "type": "concept",
+   "title": "أهداف الجودة تتحقق بمزيج من المعالجة الهندسية والعمليات الطبيعية",
+   "body": "اللوائح تختلف من ولاية إلى أخرى، لكن أهداف جودة الماء يمكن بلوغها بمزيج من المعالجة الهندسية والعمليات الطبيعية مثل SAT.\nوالمجتمعات، متى فهمت المسائل الموقعية ومتطلبات المعالجة، تستطيع تصميم مشروعات EAR وASR بالماء المعاد وتنفيذها لتلبية الطلب المتزايد مع حماية المخزون الجوفي.\nوالقاعدة أن المعالجة الطبيعية تُحسب جزءًا من منظومة المعالجة، لا استثناءً منها.",
+   "source_ref": "كود 273 · ص 30",
+   "quote": "Regulations vary from state to state, but water quality goals can be met with a combination of engineered treatment and natural processes such as SAT.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "pdf_layer"
+  }
+ ]
 }

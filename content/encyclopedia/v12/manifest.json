@@ -23,7 +23,7 @@
   "derived"
  ],
  "chapter_count": 7,
- "card_count": 10,
+ "card_count": 40,
  "figures_dir": "figures/",
  "note": "مجلد مستقل لكود ١٠٦ (NAVFAC DM 7.01) بقرار المالك ١١ ديسمبر ٢٠٢٦. الوثيقة ٣ ملفات، وكل إسناد بيسمّي فصله وقسمه بنفسه («الفصل 2 · القسم 5»)، فالباب بيتحدد من الإسناد مش من حدود مخمّنة. عناوين الأبواب منقولة حرفيًا من فهرست الجزء الأول (ص٩)؛ الباب ٥ عنوانه مش مقروء في الاستخراج فسايب فاضي مش مخترع.",
  "chapters": [
@@ -49,7 +49,7 @@
    "file": "ch03/cards.json",
    "title_ar": "LABORATORY TESTING",
    "title_en": "LABORATORY TESTING",
-   "count": 0
+   "count": 6
   },
   {
    "order": 4,
@@ -57,15 +57,15 @@
    "file": "ch04/cards.json",
    "title_ar": "DISTRIBUTION OF STRESSES",
    "title_en": "DISTRIBUTION OF STRESSES",
-   "count": 0
+   "count": 6
   },
   {
    "order": 5,
    "path": "ch05/",
    "file": "ch05/cards.json",
-   "title_ar": "",
-   "title_en": "",
-   "count": 0
+   "title_ar": "تحليل الهبوط وتمدّد الحجم",
+   "title_en": "ANALYSIS OF SETTLEMENT AND VOLUME EXPANSION",
+   "count": 6
   },
   {
    "order": 6,
@@ -73,7 +73,7 @@
    "file": "ch06/cards.json",
    "title_ar": "SEEPAGE AND DRAINAGE",
    "title_en": "SEEPAGE AND DRAINAGE",
-   "count": 0
+   "count": 6
   },
   {
    "order": 7,
@@ -81,7 +81,7 @@
    "file": "ch07/cards.json",
    "title_ar": "SLOPE STABILITY AND PROTECTION",
    "title_en": "SLOPE STABILITY AND PROTECTION",
-   "count": 0
+   "count": 6
   }
  ]
 }

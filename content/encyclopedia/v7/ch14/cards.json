@@ -217,7 +217,7 @@
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
    "verified_by": "none",
    "derivation": "authored",
-   "authored_basis": "exercise_data",
+   "authored_basis": "own_plan",
    "legacy_source_ref": "إحالة داخلية · V7.14.026"
   },
   {
@@ -228,7 +228,7 @@
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
    "verified_by": "none",
    "derivation": "authored",
-   "authored_basis": "exercise_data",
+   "authored_basis": "own_plan",
    "legacy_source_ref": "إحالة داخلية · V7.14.027"
   },
   {
@@ -239,7 +239,7 @@
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
    "verified_by": "none",
    "derivation": "authored",
-   "authored_basis": "exercise_data",
+   "authored_basis": "own_plan",
    "legacy_source_ref": "إحالة داخلية · V7.14.028"
   },
   {
@@ -250,7 +250,7 @@
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
    "verified_by": "none",
    "derivation": "authored",
-   "authored_basis": "exercise_data",
+   "authored_basis": "own_plan",
    "legacy_source_ref": "إحالة داخلية · V7.14.029"
   },
   {
@@ -457,7 +457,8 @@
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
    "verified_by": "none",
    "derivation": "authored",
-   "legacy_source_ref": "إحالة داخلية · V7.14.051"
+   "legacy_source_ref": "إحالة داخلية · V7.14.051",
+   "authored_basis": "exercise_data"
   },
   {
    "unit_id": "V7.14.052",

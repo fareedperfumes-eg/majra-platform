@@ -403,7 +403,7 @@
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
    "verified_by": "none",
    "derivation": "authored",
-   "authored_basis": "own_plan",
+   "authored_basis": "exercise_data",
    "legacy_source_ref": "إحالة داخلية · V2.8.040"
   },
   {
@@ -482,7 +482,8 @@
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
    "verified_by": "none",
    "derivation": "authored",
-   "legacy_source_ref": "إحالة داخلية · V2.8.048"
+   "legacy_source_ref": "إحالة داخلية · V2.8.048",
+   "authored_basis": "exercise_data"
   },
   {
    "unit_id": "V2.8.049",

@@ -5,7 +5,7 @@
  "kicker": "الباب ١١.9",
  "title_ar": "Regulatory Environment",
  "title_en": "Regulatory Environment",
- "count": 1,
+ "count": 9,
  "source_pages": "24-26",
  "cards": [
   {
@@ -19,6 +19,102 @@
    "quote_form": "long_sentence",
    "quote_verified_visual": null,
    "verified_by": "none"
+  },
+  {
+   "unit_id": "V11.9.002",
+   "ref": "C-1093",
+   "type": "rule",
+   "title": "الحد الأدنى في كل الولايات: قانون مياه الشرب الآمنة",
+   "body": "اللوائح تختلف من ولاية لأخرى، لكنها تهدف عمومًا إلى معالجة ملوثات كيميائية وميكروبية مختلفة بمتطلبات ومعايير معالجة تتجاوز غالبًا ما في قانون المياه النظيفة وقانون مياه الشرب الآمنة.\nوفي كل الولايات، ماء الشرب النهائي من مصدر جوفي مدعوم بماء معاد يجب أن يحقق، كحد أدنى، كل متطلبات قانون مياه الشرب الآمنة المنطبقة.\nوالقاعدة أن هذا حد أدنى لا سقف أعلى، فقد تشترط الولاية أكثر.",
+   "source_ref": "كود 273 · ص 24",
+   "quote": "In all states, finished drinking water from a groundwater source augmented by recycled water must, at a minimum, meet all applicable Safe Drinking Water Act requirements.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V11.9.003",
+   "ref": "C-1094",
+   "type": "concept",
+   "title": "آبار الحقن: برنامج UIC هو الجهة المنظمة",
+   "body": "في المشروعات التي تستخدم آبار حقن، تتولى وكالة حماية البيئة أو الولايات ذات السلطة التنفيذية الأولية تنظيم إنشاء آبار الحقن وتشغيلها وترخيصها وإغلاقها عبر برنامج التحكم في الحقن الجوفي (UIC).\nوالقاعدة أن مشروع الحقن يخضع لجهتين: لائحة إعادة الاستخدام ولائحة الحقن.",
+   "source_ref": "كود 273 · ص 24",
+   "quote": "for projects using injection wells, EPA or states with primary enforcement authority regulates the construction, operation, permitting, and closure of injection wells through the UIC program",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V11.9.004",
+   "ref": "C-1095",
+   "type": "number",
+   "title": "كاليفورنيا: تناضح عكسي وأكسدة متقدمة لخفض ٠٫٥ لوغ من 1,4-dioxane",
+   "body": "للتحكم في المواد الكيميائية في مشروعات الحقن، يجب أن تشمل المعالجة التناضح العكسي والأكسدة المتقدمة لتحقيق حد أدنى ٠٫٥ لوغ في خفض 1,4-dioxane (Title 22 §60320.201).\nواللوغ هنا يعني إزالة أو تعطيل ٩٠ في المئة من التركيز الابتدائي.\nوالقاعدة أن الشرط يُكتب بالرقم والمرجع، فهو شرط ترخيص لا توصية.",
+   "source_ref": "كود 273 · ص 25",
+   "quote": "treatment must include reverse osmosis as well as advanced oxidation to provide a minimum of 0.5 log reduction of 1,4-dioxane",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V11.9.005",
+   "ref": "C-1096",
+   "type": "number",
+   "title": "كاليفورنيا: كربون عضوي كلي أقل من ٠٫٥ ملجم/ل",
+   "body": "الماء النهائي يجب أن يحقق حدًا ٠٫٥ ملجم/ل للكربون العضوي الكلي (Title 22 §60320.218)، ويخضع لمتطلبات رصد لمركبات ناشئة مختلفة.\nوالقاعدة أن حد الكربون العضوي هو ما يحكم اختيار سلسلة المعالجة، لأنه يقاس في الماء النهائي لا في ماء التغذية.",
+   "source_ref": "كود 273 · ص 25",
+   "quote": "Finished water must meet a limit of 0.5 mg/L for TOC",
+   "quote_form": "sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V11.9.006",
+   "ref": "C-1097",
+   "type": "rule",
+   "title": "النشر السطحي: معالجة ثلاثية وتطهير، وزمن بقاء شهرين",
+   "body": "في المشروعات التي تستخدم النشر السطحي، يُشترط عادةً معالجة ثلاثية وتطهير فقط، مع قيام SAT بالمعالجة الإضافية اللازمة للمواد الكيميائية ومسببات المرض.\nويوجد كذلك حد أدنى لزمن البقاء في الخزان مقداره شهران.\nوالقاعدة أن زمن البقاء في الخزان بند ترخيصي قابل للقياس، لا نتيجة تصميمية عرضية.",
+   "source_ref": "كود 273 · ص 25",
+   "quote": "for projects using surface spreading, only tertiary treatment and disinfection is typically required, with SAT providing the additional necessary treatment for both chemicals and pathogens. There is also a minimum retention time of two months in the aquifer.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V11.9.007",
+   "ref": "C-1098",
+   "type": "concept",
+   "title": "ماساتشوستس: Zone I ممنوعة، والترخيص حالة بحالة",
+   "body": "ماساتشوستس تستطيع الترخيص باستخدام الماء المعاد في تغذية الخزان داخل «Zone II» أو منطقة حماية رأس البئر المؤقتة.\nو«Zone I»، وهي منطقة أقرب إلى بئر مياه شرب عامة، لا يجوز تعويضها بالماء المعاد.\nولا توجد مواصفات معالجة، لكن تُدرج شروط خاصة في التراخيص على أساس كل حالة.\nوالقاعدة أن القرب من البئر هو ما يحدد المنع، لا نوعية الماء المعاد.",
+   "source_ref": "كود 273 · ص 25",
+   "quote": "Zone I is an area closer to a public water supply well and may not be replenished with recycled water.",
+   "quote_form": "sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V11.9.008",
+   "ref": "C-1099",
+   "type": "rule",
+   "title": "نيفادا: نفس شروط المسببات المرضية بلا تناضح عكسي",
+   "body": "نيفادا لديها لوائح لتغذية المياه الجوفية بالماء المعاد تشبه لوائح كاليفورنيا.\nوفي حين أن لديها نفس متطلبات إزالة مسببات المرض، فليس لديها نفس متطلبات المعالجة للمواد الكيميائية والكربون العضوي الكلي.\nوالفرق الأساسي أن نيفادا لا تشترط التناضح العكسي لمشروعات الحقن.\nوالقاعدة أن اتفاق ولايتين في شرط لا يعني اتفاقهما في السلسلة.",
+   "source_ref": "كود 273 · ص 25",
+   "quote": "Nevada does not require the use of reverse osmosis for injection projects",
+   "quote_form": "sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V11.9.009",
+   "ref": "C-1100",
+   "type": "concept",
+   "title": "حقوق الماء: riparian شرقًا وprior appropriation غربًا",
+   "body": "من الاعتبارات القانونية الشائعة لمشروعات EAR وASR بالماء المعاد حقوق الماء، ولكل ولاية نظامها في تحديد من له الحق في الماء السطحي وكم له أن يستخدم.\nوفي الشرق (شرق خط الطول ١٠٠) تُطبق عمومًا قاعدة riparian، أي أن الماء لمن تلامس أرضه جسم الماء.\nوفي الغرب تُطبق عمومًا قاعدة prior appropriation، وتلخصها عبارة «الأسبق زمنًا أسبق حقًا».\nوبعض الولايات مثل كاليفورنيا وأوكلاهوما تبنت مزيجًا من القاعدتين، وقد يلزم استشارة خبراء قانون الماء في كل ولاية.\nوالقاعدة أن حق الماء يُفحص قبل التصميم، لأنه قد يمنع المشروع كله.",
+   "source_ref": "كود 273 · ص 26",
+   "quote": "In the West (e.g., west of the 100th meridian), the prior appropriation doctrine is generally used.",
+   "quote_form": "sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "pdf_layer"
   }
  ]
 }
