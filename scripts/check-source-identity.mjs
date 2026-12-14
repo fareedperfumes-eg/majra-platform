@@ -57,8 +57,11 @@ for (const l of lines.slice(1)) {
   if (!code) continue;
   const names = [f[iFile], f[iTitle]].map(norm).filter((x) => x.length > 6);
   rawRows.push({ code, file: f[iFile], title: f[iTitle] });
-  if (!byCode.has(code)) byCode.set(code, []);
-  byCode.get(code).push(...names);
+  // المفتاح رقمي بلا أصفار بادئة — نفس تحويل كود البطاقة بالظبط.
+  // قبل كده كان بيتخزن «02» والبطاقة بتسأل عن «2»، فأي كود بصفر بادئ كان بيفشل مهما كتبت في البطاقة.
+  const codeKey = String(Number(code.replace(/[\u0660-\u0669]/g, (d) => "\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669".indexOf(d))));
+  if (!byCode.has(codeKey)) byCode.set(codeKey, []);
+  byCode.get(codeKey).push(...names);
 }
 
 const rawByCode = namesByCodeFrom(rawRows);
