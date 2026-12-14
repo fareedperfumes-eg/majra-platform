@@ -31,6 +31,12 @@ const SCHEMA = {
   verify_quote: "اقتباس للتحقق",
   quote_verified_visual: "الإعفاء البصري {note, page, image}",
   ref: "المرجع المختصر",
+  // حقول v13 (استيراد ١٤ ديسمبر ٢٠٢٦): المعرّف مكرر في id، والموقع في volume/chapter،
+  // واسم الفصل في chapter_title. معلنة هنا عشان البوابة متعدّهاش كـ«مش معروفة».
+  id: "المعرّف (نسخة v13 من unit_id)",
+  volume: "المجلد (v13)",
+  chapter: "الفصل (v13)",
+  chapter_title: "عنوان الفصل (v13)",
   // العرض
   figure: "الشكل",
   figure_publishable: "الشكل قابل للنشر",

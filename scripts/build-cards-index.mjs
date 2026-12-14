@@ -20,6 +20,7 @@
  * الاستخدام: node scripts/build-cards-index.mjs [--check]
  */
 import fs from "node:fs";
+import { execSync } from "node:child_process";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -283,6 +284,9 @@ for (const c of cards) if (c.source_kind) bySourceKind[c.source_kind] = (bySourc
 
 const doc = {
   generated_from: "content/encyclopedia/*/*/cards.json",
+  // قرار المالك ١٤ ديسمبر ٢٠٢٦: الفهرس لازم يقول مبني على أنهي كوميت، عشان أي صفحة
+  // تعرض رقمًا يعرف القارئ إن اللي على الشاشة هو اللي في الريبو.
+  head_sha: execSync("git rev-parse HEAD", { encoding: "utf8" }).trim(),
   total: cards.length,
   parsed: count("parse_status", "parsed"),
   not_document: count("parse_status", "not_document"),
