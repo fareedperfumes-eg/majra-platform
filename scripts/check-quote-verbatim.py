@@ -1693,6 +1693,68 @@ def main(selftest=False):
     # مخالفات القواعد (استشهاد داخل الاقتباس · دليل بلا صورة) مش بتتشال بإعفاء «محتاج عين»:
     # البطاقة اللي محتاجة عين على مطابقة نصها مش معناها إن قواعد التحرير مش واقفة عليها.
     hard_bad = [b for b in bad if b[0] not in _eye] + policy_hard
+
+    # قرار المالك ١٤ ديسمبر ٢٠٢٦: البوابة تلات حالات مش اتنين — PASS · FAIL · NEEDS_EYES.
+    # الاقتباس اللي صفحته ملهاش طبقة نص مش «غلط» ومش «صح»: البوابة مش قادرة تقيسه.
+    # والقايمة اللي بتطلعه لازم تكون مقروءة آليًا عشان حد يقرا الصفحات بعينه.
+    _doc_by_code = {}
+    try:
+        import csv as _csv
+        with open(os.path.join(ROOT, "docs/source-manifest.csv"), encoding="utf-8-sig") as _mf:
+            for _r in _csv.DictReader(_mf):
+                _c = str(_r.get("code") or "").strip()
+                if not _c:
+                    continue
+                _t = (_r.get("title") or "").strip() or (_r.get("file") or "").strip()
+                if _t and _c not in _doc_by_code:
+                    _doc_by_code[_c] = _t
+    except Exception:
+        pass
+    # source_ref الخام لكل بطاقة: وكيل المكتبة بيحوّل المطبوع لـPDF بنفسه، فإحنا
+    # بنسلّم الصفحة المطبوعة زي ما هي مكتوبة، مش صفحة الـPDF ومش إزاحة محسوبة.
+    _sr_by_uid = {}
+    try:
+        for _v in sorted(os.listdir(os.path.join(ROOT, "content/encyclopedia"))):
+            if not _v.startswith("v"):
+                continue
+            _vd = os.path.join(ROOT, "content/encyclopedia", _v)
+            for _ch in sorted(os.listdir(_vd)):
+                _cf = os.path.join(_vd, _ch, "cards.json")
+                if not os.path.exists(_cf):
+                    continue
+                try:
+                    with open(_cf, encoding="utf-8") as _fh:
+                        _dd = json.load(_fh)
+                except Exception:
+                    continue
+                for _cc in (_dd.get("cards") or []):
+                    if _cc.get("unit_id"):
+                        _sr_by_uid[_cc["unit_id"]] = str(_cc.get("source_ref") or "")
+    except Exception:
+        pass
+    import re as _re2
+    def _printed_page(uid):
+        _m = _re2.search(r"ص\s*([0-9٠-٩]+(?:\s*[-–]\s*[0-9٠-٩]+)?)", _sr_by_uid.get(uid, ""))
+        return _m.group(1).strip() if _m else ""
+    _wl_rows = []
+    for _n in needs_visual:
+        _uid, _key, _code, _pg, _q, _st, _rs = _n
+        _doc = f"{_doc_by_code.get(str(_code), 'وثيقة غير مسماة')} (كود {_code})"
+        _wl_rows.append((_uid, _q, _doc, _printed_page(_uid), _sr_by_uid.get(_uid, ""), "text_layer_absent", _rs))
+    for _b in hard_bad:
+        _uid, _key, _st, _dt = _b
+        _code = str(_key).split("/")[0]
+        _doc = _doc_by_code.get(_code, "")
+        _wl_rows.append((_uid, "", _doc, _printed_page(_uid), _sr_by_uid.get(_uid, ""), "suspect_mismatch", f"{_st} · {_dt}"))
+    if _wl_rows:
+        with open(os.path.join(ROOT, "docs/quote-eyes-worklist.csv"), "w", encoding="utf-8-sig") as _wf:
+            _wf.write("card_id,quote,document,page_printed,source_ref,verdict,reason\n")
+            for _uid, _q, _d, _pg, _sr, _vd, _rs in _wl_rows:
+                _wf.write(",".join([str(_uid), '"' + str(_q).replace('"', "'") + '"',
+                                    '"' + str(_d).replace('"', "'") + '"', '"' + str(_pg) + '"',
+                                    '"' + str(_sr).replace('"', "'") + '"', _vd,
+                                    '"' + str(_rs).replace('"', "'") + '"']) + "\n")
+        print(f"worklist محتاج عين: docs/quote-eyes-worklist.csv ({len(_wl_rows)} صف)")
     # اختبار الفشل المقصود: البوابة لازم تفشّل «SELFTEST.BAD» وتعدّي «SELFTEST.OK».
     # المقارنة على الفشل الحقيقي (hard_bad) مش على bad: بطاقات text_layer_absent
     # محتاجة عين، مش فاشلة — وكانت بتخلّي الـselftest أحمر على طول، فماكانش بيثبت حاجة.
@@ -1712,7 +1774,7 @@ def main(selftest=False):
         # والبطاقة اللي فشلت فعلاً مكانها في آخر القايمة، فماحدش كان بيعرف مين هي.
         for uid, key, state, detail in hard_bad[:20]:
             print(f"✗ {uid} · {key} · {state} — {detail}")
-        print(f"RESULT: FAIL — {len(hard_bad)} اقتباس مش في صفحته (اتقاس {measured}) · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed={len(hard_bad)} · منها {len(bad) - len(hard_bad)} محتاج عين (text_layer_absent: الطبقة مش مرجع، مش اقتباس غلط) · الدين {debt} · مطابق على طبقة مساعدة: {helper_hits} · نهاية مش مثبتة (تسامح): {tail_notes} · حكم طول على طبقة مش مرجع: {len(len_on_layer)} · حكم أرقام على طبقة مش مرجع: {len(num_on_layer)}")
+        print(f"RESULT: FAIL — {len(hard_bad)} اقتباس مش في صفحته (اتقاس {measured}) · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed={len(hard_bad)} · منها {len(needs_visual)} محتاج عين (text_layer_absent: الطبقة مش مرجع، مش اقتباس غلط) · الدين {debt} · مطابق على طبقة مساعدة: {helper_hits} · نهاية مش مثبتة (تسامح): {tail_notes} · حكم طول على طبقة مش مرجع: {len(len_on_layer)} · حكم أرقام على طبقة مش مرجع: {len(num_on_layer)}")
         return 1
     if bad:
         print(f"WARN محتاج عين: {len(bad)} اقتباس · text_layer_absent — الطبقة مش مرجع، مش اقتباس غلط")
@@ -1742,7 +1804,7 @@ def main(selftest=False):
     if _floor_fail:
         print(f"RESULT: FAIL — الأرضية: reproducible {measured_repo} (المسجّل {_rf}) · reachable {measured_file} (المسجّل {_fl}) — نزول مش مبرَّر")
         sys.exit(1)
-    print(f"RESULT: OK — الدين {debt} · اتقاس {measured} · مش قابل للقياس {not_measured} · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} latin={latin_hits} failed=0 · مطابق على طبقة مساعدة (مش طبقة PDF): {helper_hits} · نهاية مش مثبتة (تسامح): {tail_notes} · حكم طول على طبقة مش مرجع: {len(len_on_layer)} · حكم أرقام على طبقة مش مرجع: {len(num_on_layer)}")
+    print(f"RESULT: OK — الدين {debt} · محتاج عين {len(needs_visual)} · اتقاس {measured} · مش قابل للقياس {not_measured} · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} latin={latin_hits} failed=0 · مطابق على طبقة مساعدة (مش طبقة PDF): {helper_hits} · نهاية مش مثبتة (تسامح): {tail_notes} · حكم طول على طبقة مش مرجع: {len(len_on_layer)} · حكم أرقام على طبقة مش مرجع: {len(num_on_layer)}")
     return 0
 
 
