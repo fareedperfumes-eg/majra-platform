@@ -74,10 +74,15 @@ def io_read(p):
 
 def cards(code):
     out = []
+    meta = []
     for f in glob.glob(os.path.join(ROOT, 'content/encyclopedia/v*/*/cards.json')):
         for c in json.load(open(f, encoding='utf-8'))['cards']:
             sr = str(c.get('source_ref') or '')
-            if re.match(r'\s*كود\s*' + code + r'\b', sr):
+            if re.search(r'كود\s*' + code + r'\b', sr):
+                # بطاقات القياس الداخلي/الفجوات/الإعلانات مش استشهادات صفحة — مش داخلة في التغطية
+                if not re.search(r'ص\s*[0-9٠-٩]', sr):
+                    meta.append(c.get('unit_id'))
+                    continue
                 m = re.search(r'ص\s*([0-9٠-٩]+)(?:\s*-\s*([0-9٠-٩]+))?', sr)
                 pg = int(ar2en(m.group(1))) if m else None
                 out.append({'id': c.get('id') or c.get('card_id'), 'page': pg, 'ref': sr})
