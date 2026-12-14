@@ -1,7 +1,7 @@
 {
  "generated_by": "scripts/build-review-cards.mjs",
  "rule": "كل بطاقة مراجعة أصلها بطاقة موسوعة عندها دليل (اقتباس أو مراجعة بصرية) ومرجع صفحة في source_ref",
- "total_cards": 1750,
+ "total_cards": 1751,
  "skipped": {
   "no_evidence": 8396,
   "no_page": 5
@@ -761,6 +761,18 @@
    "evidence_kind": "quote",
    "evidence": "During a period of recharge, the zone of saturation thickens at the expense of the zone of aeration. When discharge exceeds recharge, the zone of saturation thins and the zone of aeration thickens.",
    "source_ref": "كود 104 · ص 10",
+   "href": "/encyclopedia/v9/ch01/"
+  },
+  {
+   "id": "V9.1.069",
+   "vol": "v9",
+   "chapter": "ch01",
+   "type": "rule",
+   "front": "نوعا الخزانات",
+   "back": "خزان حر سطحه منسوب الماء، وخزان محصور يقع بين طبقتين أقل نفاذية.",
+   "evidence_kind": "quote",
+   "evidence": "An unconfined aquifer (figure 1-2) does not have an overlying confining layer. The water table, or upper surface of the saturated ground-water body, is in direct contact with the atmosphere through the open pores of the material above and is in balance with atmospheric pressure at all times.",
+   "source_ref": "كود 104 · ص 8",
    "href": "/encyclopedia/v9/ch01/"
   },
   {
