@@ -1,13 +1,16 @@
 {
  "chapters": {
-  "total": 187,
-  "ok": 187,
+  "total": 196,
+  "ok": 194,
   "not_measured": 0,
-  "fail": 0,
+  "fail": 2,
   "known_fail": 0
  },
  "not_measured_detail": [],
- "fail_chapters": [],
+ "fail_chapters": [
+  "v13/ch07",
+  "v13/ch08"
+ ],
  "citation_only": 1,
  "origin_main_sha": "e297cdd9a28104a8e7809082c0853beac5b4d64d",
  "checker_sha256": "fb094ab9f4b9d409d3cd181f98f4ad088b1b08e2a0fc168eb321fef9413fc1f3",
