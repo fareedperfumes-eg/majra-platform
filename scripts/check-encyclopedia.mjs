@@ -870,7 +870,29 @@ for (const c of cards) {
   } else if (GAP_NUMERIC_QUEUE.has(c.unit_id)) numQueued4 += 1;
   else numBad4.push(c.unit_id);
 }
-try { if (numBad4.length && process.argv[2]) fs.appendFileSync("docs/needs-source-4h.txt", numBad4.map((u) => `${process.argv[2]}:${u}`).join("\n") + "\n", "utf8"); } catch {}
+try {
+  if (numBad4.length && process.argv[2]) {
+    // قرار المالك ١٤ ديسمبر ٢٠٢٦: الدَين بيتكتب بصيغة القارئ نفسها، وبلا تكرار.
+    // قبل كده كان بيتكتب «v8/ch01:V8.1.038» والقارئ بيفلتر بـ^V\d — فالسطر كان دَين مش موجود.
+    const path4 = "docs/needs-source-4h.txt";
+    const seen = new Set();
+    try {
+      for (const l of fs.readFileSync(path4, "utf8").split(/\r?\n/)) {
+        const m = /^(V\d+\.\d+\.\d+)\s*\|/.exec(l.trim());
+        if (m) seen.add(m[1]);
+      }
+    } catch {}
+    const add = [];
+    for (const u of numBad4) {
+      if (seen.has(u)) continue;
+      seen.add(u);
+      const c = (cards || []).find((x) => x.unit_id === u);
+      const first = String(c?.body || "").split(/[.\n]/).find((x) => /[0-9٠-٩]/.test(x)) || "";
+      add.push(`${u} | ${first.trim().slice(0, 120)}`);
+    }
+    if (add.length) fs.appendFileSync(path4, add.join("\n") + "\n", "utf8");
+  }
+} catch {}
 console.log(`طابور 4هـ المسمّى (docs/gap-numeric-cards.csv): ${numQueued4} بطاقة — طابور بيتقلّص، مش إعفاء: أي بطاقة فجوة فيها رقم ومش في الملف = FAIL`);
 console.log(`بند ٤هـ · أرقام في المتن: ${numTotal4} · مسنود بمصدر: ${numCovered4} · مؤلَّف معلن أصله: ${Object.values(basisTally).reduce((a, b) => a + b, 0)} (قياس ${basisTally.own_measurement} · خطة ${basisTally.own_plan} · تمرين ${basisTally.exercise_data} · محسوب ${basisTally.computed}) · مؤلَّف بلا إعلان: ${numBad4.length}${basisBad.length ? ` · إعلان ناقص: ${basisBad.length} (${basisBad.slice(0, 4).join(" · ")})` : ""}`);
 if (numBad4.length) bad("4هـ", `تقرير: ${numTotal4} بطاقة فيها رقم في المتن · مغطاة ${numCovered4} · مؤلَّف معلن ${Object.values(basisTally).reduce((a, b) => a + b, 0)} · بلا مصدر ولا إعلان ${numBad4.length}${numBad4.length ? " — " + numBad4.slice(0, 6).join(" · ") + (numBad4.length > 6 ? ` … و${numBad4.length - 6}` : "") : ""}`);
