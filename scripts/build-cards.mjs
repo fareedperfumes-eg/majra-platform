@@ -20,7 +20,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-import { CARD_TYPES_SET as TYPES } from "./lib/card-types.mjs";
+import { CARD_TYPES_SET as TYPES, resolveCardType } from "./lib/card-types.mjs";
 const SOURCE_KINDS = new Set(["public-domain", "authored", "all-rights-reserved", "encyclopedia", "unknown", "topic"]);
 const fail = (m) => {
   console.error(`✗ ${m}`);
@@ -87,7 +87,10 @@ for (const f of files) {
     for (const field of ["id", "type", "title", "body", "source", "quote_ok"]) {
       if (c[field] === undefined || c[field] === null || c[field] === "") fail(`${where}: ناقص ${field}`);
     }
-    if (!TYPES.has(c.type)) fail(`${where}: نوع غير معروف "${c.type}"`);
+    const rt = resolveCardType(c.type);
+    if (!TYPES.has(rt.type)) fail(`${where}: نوع غير معروف "${c.type}"`);
+    c.type = rt.type;
+    c.type_original = rt.type_original;
     if (seenIds.has(c.id)) fail(`${where}: id مكرر "${c.id}"`);
     seenIds.add(c.id);
     if (typeof c.quote_ok !== "boolean") fail(`${where}: quote_ok لازم true/false`);

@@ -15,7 +15,7 @@ export const CORE_CARD_TYPES = ["concept", "rule", "number", "example", "mistake
 // advisory        — تعليق من فريق المنصة، مش مقتبس من الوثيقة.
 // derived         — بطاقة مشتقة باقتباس فاضي، بتشاور على أصلها.
 // printed_caption — تعليق شكل/جدول مطبوع: مش جملة، ومعفى من شرط آخر محرف.
-export const EXTENDED_CARD_TYPES = ["absence", "advisory", "derived", "printed_caption"];
+export const EXTENDED_CARD_TYPES = ["absence", "advisory", "derived", "printed_caption", "spec"];
 
 export const CARD_TYPES = [...CORE_CARD_TYPES, ...EXTENDED_CARD_TYPES];
 export const CARD_TYPES_SET = new Set(CARD_TYPES);
@@ -23,4 +23,29 @@ export const CARD_TYPES_SET = new Set(CARD_TYPES);
 /** أنواع المجلد المعلنة في المانيفست + القايمة الموحّدة. */
 export function cardTypesFor(extra = []) {
   return new Set([...CARD_TYPES, ...(extra || [])]);
+}
+
+// أسماء أنواع قديمة بتتكتب في المصدر. التحويل بيحصل هنا وقت البناء،
+// والمصدر بيفضل بيوصف نفسه صح. أي تحويل في المصدر عشان يعدّي فاحص = فقدان معلومة دائم.
+// القاعدة: docs/type-alias-rule.md
+export const TYPE_ALIASES = {
+  figure: "concept",
+  list: "rule",
+  evidence: "check",
+  limit: "rule",
+  advantage: "concept",
+  case: "example",
+  section: "concept",
+  answer: "check",
+  problem: "example",
+  solution: "rule",
+  constraint: "rule",
+  outlook: "concept",
+};
+
+/** النوع القانوني للبطاقة، ونوعها الأصلي لو مختلف. */
+export function resolveCardType(t) {
+  const orig = String(t ?? "").trim();
+  const canon = TYPE_ALIASES[orig] ?? orig;
+  return { type: canon, type_original: canon === orig ? undefined : orig };
 }

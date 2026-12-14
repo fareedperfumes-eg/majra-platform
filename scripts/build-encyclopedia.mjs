@@ -38,7 +38,7 @@ const practiceList = fs.existsSync(PRACTICE_FILE)
 const practiceSet = new Set(practiceList);
 let practiceCount = 0;
 const practiceSeen = new Set();
-import { CARD_TYPES_SET as TYPES } from "./lib/card-types.mjs";
+import { CARD_TYPES_SET as TYPES, resolveCardType } from "./lib/card-types.mjs";
 const DERIVATIONS = new Set(["source", "inference", "advisory", "authored"]);
 let bad = 0;
 const fail = (m) => {
@@ -108,7 +108,10 @@ for (const dir of vols) {
       if (c.type === "advisory" && c.source_ref) fail(`${where}: advisory معاها source_ref`);
       // جسم فاضي مسموح بس لو البطاقة شكل (figure) — ٨٥ بطاقة في الموسوعة كده.
       if (!c.body && !c.figure) fail(`${where}: جسم فاضي ومفيش شكل`);
-      if (!TYPES.has(c.type)) fail(`${where}: نوع غير معروف ${c.type}`);
+      const rt = resolveCardType(c.type);
+      if (!TYPES.has(rt.type)) fail(`${where}: نوع غير معروف ${c.type}`);
+      c.type = rt.type;
+      c.type_original = rt.type_original;
       // قرار المالك (٩ ديسمبر ٢٠٢٦): البطاقة اللي مضمونها مش نص الوثيقة بتتعلّم على المنصة، مش بتتشال.
       // و«إسناد لصفحة» على بطاقة استنتاج أو إرشاد تناقض: الصفحة مش مصدر المضمون.
       if (c.derivation !== undefined && !DERIVATIONS.has(c.derivation)) fail(`${where}: derivation غير معروف ${c.derivation}`);
@@ -134,7 +137,7 @@ for (const dir of vols) {
       if (c.hidden === true || c.merged_into) continue;
       const unk = unknownTokens(c.body);
       if (unk.length) fail(`${where}: توكن مش معروف ${unk.join(" · ")} — الرقم المحسوب بيتكتب {{…}}، والتوكن الغلط ميطلعش حرفيًا على الصفحة`);
-      pub.push({ id: c.unit_id, type: c.type, title: c.title, body: applyTokens(c.body, TOKENS), figure: c.figure || undefined, derivation: c.derivation || undefined, duplicate_of: c.duplicate_of ? String(c.duplicate_of).trim() : undefined,
+      pub.push({ id: c.unit_id, type: c.type, type_original: c.type_original, title: c.title, body: applyTokens(c.body, TOKENS), figure: c.figure || undefined, derivation: c.derivation || undefined, duplicate_of: c.duplicate_of ? String(c.duplicate_of).trim() : undefined,
         needs_source: c.needs_source ? String(c.needs_source).trim() : undefined,
         computed_value: c.computed_value ? String(c.computed_value).trim() : undefined,
         chat_source: c.chat_source ? { date: String(c.chat_source.date || "").trim(), href: String(c.chat_source.href || "").trim() } : undefined });
@@ -149,7 +152,7 @@ for (const dir of vols) {
         : srcCode === "39" && !String(c.source_ref).includes("طبعة مؤرشفة")
           ? `${c.source_ref} · طبعة مؤرشفة — استُبدلت بـHEC-22 الرابعة (فبراير ٢٠٢٤)`
           : c.source_ref;
-      adm.push({ id: c.unit_id, type: c.type, title: c.title, body: applyTokens(c.body, TOKENS), figure: c.figure || undefined, source_ref: sourceRef, quote: c.quote || undefined, quote2: c.quote2 || undefined });
+      adm.push({ id: c.unit_id, type: c.type, type_original: c.type_original, title: c.title, body: applyTokens(c.body, TOKENS), figure: c.figure || undefined, source_ref: sourceRef, quote: c.quote || undefined, quote2: c.quote2 || undefined });
       const _q = [c.quote, c.quote2].filter((x) => x && String(x).trim()).join("\n…\n");
       if (_q) quoteById.set(`${man.volume}/${key}|${c.unit_id}`, _q);
     }
@@ -305,7 +308,7 @@ export type EncCardType = "concept" | "rule" | "number" | "example" | "mistake" 
 export type EncCardDerivation = "source" | "inference" | "advisory" | "authored";
 /** derivation: من أين جاء مضمون البطاقة — نص الوثيقة، أو استنتاج فريق المنصة، أو إرشاد منه.
  *  duplicate_of: معرّف البطاقة اللي نفس المضمون بيتكرر معاها في فصل تاني. */
-export type EncCard = { id: string; type: EncCardType; title: string; body: string; figure?: string; derivation?: EncCardDerivation; duplicate_of?: string; needs_source?: string; computed_value?: string; chat_source?: { date: string; href: string } };
+export type EncCard = { id: string; type: EncCardType; type_original?: string; title: string; body: string; figure?: string; derivation?: EncCardDerivation; duplicate_of?: string; needs_source?: string; computed_value?: string; chat_source?: { date: string; href: string } };
 export type EncChapterMeta = { key: string; order: number; titleAr: string; titleEn: string; count: number };
 export type EncVolume = { v: number; titleAr: string; titleEn: string; chapters: EncChapterMeta[] };
 
