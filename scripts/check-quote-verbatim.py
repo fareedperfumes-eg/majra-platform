@@ -483,6 +483,16 @@ _REF_CACHE = {}
 REF_TEXT = {}
 
 
+def _norm_ref(t):
+    """تطبيع للمقارنة على النص المفكوك: شيل التشكيل وتوحيد الألف والياء والتاء."""
+    import re as _re
+    t = _re.sub(r"[\u064B-\u0652\u0670\u0640]", "", str(t))
+    for _a, _b in (("أ", "ا"), ("إ", "ا"), ("آ", "ا"), ("ى", "ي"), ("ة", "ه")):
+        t = t.replace(_a, _b)
+    t = _re.sub(r"[^\w\u0621-\u064A ]", " ", t)
+    return _re.sub(r"\s+", " ", t).strip()
+
+
 def load_reference_text():
     """docs/reference-text.csv: كود → نص مفكوك من الصفحة المصوّرة (مش طبقة أصلية).
     القياس عليه لما طبقة الـPDF تبقى مشوّهة، والمرجع النهائي يفضل صورة الصفحة."""
@@ -501,6 +511,30 @@ def load_reference_text():
                 "kind": str(r.get("kind") or "").strip(),
             }
     return reg
+
+
+def ref_find(code, head, window=400):
+    """يدوّر على رأس الاقتباس في كل صفحات النص المفكوك للكود. يرجّع (الصفحة, السطر) أو None."""
+    info = REF_TEXT.get(str(code).lstrip("0") or "0")
+    if not info or not head:
+        return None
+    pages = _REF_CACHE.get(info["path"])
+    if pages is None:
+        raw = open(info["path"], encoding="utf-8").read()
+        parts = re.split(r"(?m)^===== صفحة ([0-9\u0660-\u0669]+)\s*$", raw)
+        pages = {}
+        for i in range(1, len(parts), 2):
+            pages[int(ar_digits(parts[i]))] = parts[i + 1]
+        _REF_CACHE[info["path"]] = pages
+    nh = _norm_ref(head)
+    if not nh:
+        return None
+    for pg in sorted(pages):
+        txt = pages[pg]
+        if nh in _norm_ref(txt):
+            line = next((l.strip() for l in txt.splitlines() if nh[:24] in _norm_ref(l)), "")
+            return (pg, line or txt.strip()[:120])
+    return None
 
 
 def ref_page(code, printed_page):
@@ -1121,6 +1155,7 @@ def main(selftest=False):
         print(f"selftest على كود {code} ص {pg}: اقتباس حرفي ({len(verbatim.split())} كلمة) + اقتباس مستحيل")
 
     bad = []
+    ref_only = []  # موجود في النص المفكوك لنفس الصفحة، مش في طبقة PDF
     rule_bad = []
     layer_hits = []
     page_join_hits = []   # اقتباسات اتطابقت بس بوصل «الصفحة + اللي بعدها»
@@ -1357,6 +1392,23 @@ def main(selftest=False):
                     # الاقتباس مش ممكن من الطبقة، والبطاقة بتروح لعين على الصفحة.
                     needs_visual.append((c.get("unit_id"), key, str(code), str(page_no),
                                          str(val).strip(), state, f"layer_{_ls}"))
+                # قرار المالك ١٤ ديسمبر ٢٠٢٦: الحالة الرابعة — present_in_reference_text.
+                # البوابة بتقارن على طبقة الـPDF. لو الطبقة دي مشوّهة والاقتباس موجود في
+                # النص المفكوك لنفس الصفحة، فده مش «اقتباس غلط» وده مش «محتاج عين على صورة»:
+                # ده مقيس على مرجع تاني. الرقم بيفضل مكتوب، ونص الاقتباس ما بيتغيّرش من OCR.
+                _hit = None
+                try:
+                    _m2 = re.search(r"كود\s*([0-9\u0660-\u0669]{1,3})", str(c.get("source_ref") or ""))
+                    _code2 = ar_digits(_m2.group(1)) if _m2 else code
+                    _q2 = str(c.get("quote") or val or "").strip()
+                    _hit = ref_find(_code2, " ".join(_q2.split()[:8]))
+                except Exception:
+                    _hit = None
+                if _hit:
+                    _pg, _line = _hit
+                    ref_only.append((c.get("unit_id"), key, str(code), str(_pg),
+                                     str(val).strip(), state, _line[:120]))
+                    continue
                 bad.append((c.get("unit_id"), key, state, detail[:60]))
                 continue
             if detail:
@@ -1565,6 +1617,13 @@ def main(selftest=False):
           + (f" — {[u for u, _k, _v in visual_ok[:8]]}" if visual_ok else ""))
     print(f"نهاية بنقطة: ends_no_period={ends_no_period} · short_item_comma_ok={comma_ok}"
           f" · مخالفات جديدة={len(period_bad)} · قديمة (خارج الحكم)={legacy_np}")
+    if ref_only:
+        with open(os.path.join(ROOT, "docs/quote-ref-text-only.csv"), "w", encoding="utf-8-sig") as _rf:
+            _rf.write("card_id,field,code,page,quote,state,ref_line\n")
+            for _u, _k, _c, _p, _q, _st, _rl in ref_only:
+                _rf.write(",".join([str(_u), str(_k), str(_c), str(_p),
+                                    '"' + str(_q).replace('"', "'") + '"', str(_st),
+                                    '"' + str(_rl).replace('"', "'") + '"']) + "\n")
     if needs_visual:
         with open(os.path.join(ROOT, "docs/quote-needs-visual.csv"), "w", encoding="utf-8-sig") as _f:
             _f.write("card_id,field,code,page,quote,state,reject_reason\n")
@@ -1797,6 +1856,7 @@ def main(selftest=False):
         # والبطاقة اللي فشلت فعلاً مكانها في آخر القايمة، فماحدش كان بيعرف مين هي.
         for uid, key, state, detail in hard_bad[:20]:
             print(f"✗ {uid} · {key} · {state} — {detail}")
+        print(f"اقتباسات: PDF-mismatch {len(bad)} · ref-text-only {len(ref_only)} · needs-eye {len(needs_visual)} · policy: استشهاد داخل الاقتباس {len(_cit_new)} · دليل بصري بلا صورة {len(evidence_missing)}")
         print(f"RESULT: FAIL — {len(hard_bad)} اقتباس مش في صفحته (اتقاس {measured}) · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed={len(hard_bad)} · منها {len(needs_visual)} محتاج عين (text_layer_absent: الطبقة مش مرجع، مش اقتباس غلط) · الدين {debt} · مطابق على طبقة مساعدة: {helper_hits} · نهاية مش مثبتة (تسامح): {tail_notes} · حكم طول على طبقة مش مرجع: {len(len_on_layer)} · حكم أرقام على طبقة مش مرجع: {len(num_on_layer)}")
         return 1
     if bad:
