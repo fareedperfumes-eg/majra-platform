@@ -1,10 +1,10 @@
 {
  "generated_by": "scripts/build-review-cards.mjs",
  "rule": "كل بطاقة مراجعة أصلها بطاقة موسوعة عندها دليل (اقتباس أو مراجعة بصرية) ومرجع صفحة في source_ref",
- "total_cards": 1733,
+ "total_cards": 1734,
  "skipped": {
   "no_evidence": 8396,
-  "no_page": 4
+  "no_page": 5
  },
  "items": [
   {
@@ -279,7 +279,7 @@
    "front": "الرص والاحتفاظ بالماء",
    "back": "الرشح الزائد سببه غالباً موقع سيئ: تربة منطقة الحجز منفذة زيادة، والسبب في كتير من الحالات دراسات موقع ناقصة. لو مفيش موقع مناسب تماماً والحاجة للماء كبيرة، التصميم لازم يشمل خطة تقليل الرشح بالإحكام. الرص وحده بيعمل إحكام لو التربة فيها مدى واسع من مقاسات الحبيبات وطين ١٠٪ أو أكثر وسلت كافيين، وهي أرخص طريقة في الكتيب، لكنها محدودة بظروف التربة وبعمق الماء. التنفيذ: تنظيف الموقع من الشجر، ردم جحور الجذور والشقوق بتربة غير منفذة، تخفيف التربة ١٦–١٨ بوصة، إزالة الصخور والجذور، ورصها رطبة بأربع لست تمريرات مدحلة أرجل غنم. سماكة الإحكام ١٢ بوصة على الأقل لماء أقل من ١٠ أقدام، وتزيد بنسبة العمق، وتحسب من معادلة السماكة لو المطلوب أكبر.",
    "evidence_kind": "quote",
-   "evidence": "Some pond areas can be made relatively impervious by compaction alone if the material contains a wide range of particle sizes (small gravel or coarse sand to fine sand) and enough clay (10 percent or more) and silt to effect a seal.",
+   "evidence": "Some pond areas can be made relatively impervious by compaction alone if the material contains a wide range of particle sizes (small gravel or coarse sand to fine sand) and enough clay (10 percent or more) and silt to effect a seal. … Scarify the soil to a depth of 16 to 18 inches with a disk, rototiller, pulverizer, or similar equipment. … Roll the loosened soil under optimum moisture conditions in a dense, tight layer with four to six passes of a sheepsfoot roller in the same manner as for compacting earth embankments. … Make the compacted seal no less than 12 inches thick where less than 10 feet of water is to be impounded.",
    "source_ref": "كود 282 · ص 62",
    "href": "/encyclopedia/v4/ch10/"
   },
@@ -375,7 +375,7 @@
    "front": "نظام النزح السطحي: الخندق المحيط والأبعاد",
    "back": "يُستخدم في حالة التربة الطينية: يتم تنفيذ خندق على محيط الموقع بعمق أقل من ٠٫٥٠ متر عن منسوب قاع الحفر، وبعرض ٠٫٥٠ متر، وبميل جانبي ١:١.\nويتم عمل بيارة صغيرة لتجميع المياه في أي مكان يسهل منه سحب المياه، مع انحدارات في القاع توجّه المياه ناحية البيارة، ومنها إلى فانوس الطلمبة ثم الطرد.",
    "evidence_kind": "quote",
-   "evidence": "ويتم عمل بيارة تجميع صغيرة للمياة في أي مكان يسهل منه سحب المياة.",
+   "evidence": "النزح السطحي: ويستخدم في حالة التربة الطينية وفيه يتم تنفيذ خندق على محيط الموقع بعمق أقل من ٠٫٥٠ م عن منسوب قاع الحفر وبعرض ٠٫٥٠ م وبميل جانبي ١:١ ويتم عمل بيارة تجميع صغيرة للمياة في أي مكان يسهل منه سحب المياة.",
    "source_ref": "كود 37 · ص 6",
    "href": "/encyclopedia/v5/ch18/"
   },
@@ -411,7 +411,7 @@
    "front": "لوحة مناسيب المنشأ وأرض الموقع",
    "back": "مثال: منسوب الأسقف أمام المنشأ ٢٥٠٫٠٠ م، ومتوسط منسوب الأرض الطبيعية ٢٥٠٫٧٥ م، ومنسوب الصفر المعماري ٢٥٠٫٥٠ م، ومنسوب تشطيب الدور الأرضي ٢٥٠٫٥٠ + ٠٫٩٠ = ٢٥١٫٤٠ م.\nوالمنشأ على شارع رئيسي بعرض ٤٠ م، ومنسوب تأسيس منشآت الجار ٢٫٥- م من منسوب الأسقف، ولا توجد حوائط ساندة في المنشآت المجاورة.",
    "evidence_kind": "quote",
-   "evidence": "المنشاء عباره عن مبني سكني مكون من بدروم 6+ أدوار متكررة.",
+   "evidence": "المنشاء عباره عن مبني سكني مكون من بدروم 6+ أدوار متكررة. … منسوب الأسقف أمام المنشاء = ٢٥٠ م. متوسط منسوب الأرض الطبيعية = ٢٥٠٫٧٥ م. منسوب الصفر المعماري = ٢٥٠٫٥٠ م. منسوب تشطيب الدور الأرضي = ٢٥٠٫٥٠ + ٠٫٩٠ = ٢٥١٫٤٠ م. … موقع المنشاء : - الواجهه الرئيسية علي شارع رئيسي بعرض ٤٠ م. … منسوب تأسيس منشات الجار علي ٢٫٥- م من منسوب الأسفلت.",
    "source_ref": "كود 37 · ص 8",
    "href": "/encyclopedia/v5/ch18/"
   },
@@ -423,7 +423,7 @@
    "front": "بيانات الجسة التي تحكم تسعير النزح",
    "back": "تقرير الجسات: التربة طينية، ومنسوب قاع الحفر على منسوب ٢٤٥٫٠٠ م من منسوب الأسقف.\nويتم عمل إحلال أسفل الأساسات بسمك ١٫٥ م من خليط من الرمل والزلط بنسبة ١:١ على طبقات سمك كل طبقة لا يزيد عن ٢٥ سم، ونتائج اختبار تحديد معامل النفاذية باستخدام جهاز النفاذية ذو الارتفاع المتغير.",
    "evidence_kind": "quote",
-   "evidence": "منسوب قاع الحفر علي منسوب 5.00 م من منسوب الأسفلت = 245 م.",
+   "evidence": "منسوب قاع الحفر علي منسوب – ٥٫٠٠ م من منسوب الأسفلت = ٢٤٥ م. … يتم عمل إحلال أسفل الأساسات بسمك ١٫٥ م من خليط من الرمل والزلط بنسبة ١:١ علي طبقات سمك كل طبقة لايزيد عن ٢٥ سم.",
    "source_ref": "كود 37 · ص 9",
    "href": "/encyclopedia/v5/ch18/"
   },
@@ -1383,7 +1383,7 @@
    "front": "التوصيلية من ميل الزمن",
    "back": "في مخطط الهبوط مقابل الزمن: T = ٢٫٣٠٣Q/(٤πΔs)، حيث Δs الفرق في الهبوط على دورة لوغاريتمية كاملة.",
    "evidence_kind": "quote",
-   "evidence": "the straight-line portion of this curve is projected to cover at least one log cycle and the zero drawdown axis … AS is the difference in draw down over one log cycle.",
+   "evidence": "The straight-line portion of this curve is projected to cover at least one log cycle and the zero drawdown axis. Transmissivity is calculated by: T = 2.303Q / 2πΔs where: Δs is the difference in drawdown over one log cycle.",
    "source_ref": "كود 104 · ص 250، 251",
    "href": "/encyclopedia/v9/ch05/"
   },
@@ -1743,8 +1743,8 @@
    "front": "علاقة المصفاة بالحصى",
    "back": "الحصى يُصمم بمعامل انتظام صغير وحبيبات مختارة لمطابقة مادة الخزان، ثم تُختار المصفاة لتمرير ما لا يزيد على ٥% من مادة الحصى، وأقصى حبيبة ٩ مم إن صُبّ الحصى عبر أنبوب صب اسمي ١٠٠ مم.",
    "evidence_kind": "quote",
-   "evidence": "Screens should then be selected to pass not more than 5 percent of the pack material.",
-   "source_ref": "كود 104 · ص 473",
+   "evidence": "Gravel packs should be designed to have a small coefficient of uniformity, and grain sizes should be carefully selected to match the aquifer material. Screens should then be selected to pass not more than 5 percent of the pack material. Maximum grain size of a pack should be 9 millimeters (3/8 inch) if placed through a nominal 100-millimeter (4-inch) tremie pipe.",
+   "source_ref": "كود 104 ج٣ · ص 473",
    "href": "/encyclopedia/v9/ch06/"
   },
   {
@@ -1863,7 +1863,7 @@
    "front": "سرعة الدخول وفواقد البئر",
    "back": "قاعدة مقبولة في تصميم الآبار: متوسط سرعة الدخول Q/A يجب ألا يزيد على ٠٫٠٣ متر (٠٫١ قدم) في الثانية. عند هذه السرعة المنخفضة يكون السريان صفحياً بالكامل، فالاضطراب لا يُسهم في فواقد البئر. وإذا تعذّر تحقيقها، تُعدَّل معايير أخرى للحفاظ عليها، وتُحصَّل بزيادة قطر المصفاة أو طولها، أي بزيادة المساحة المفتوحة الكلية.",
    "evidence_kind": "quote",
-   "evidence": "The hydraulic theory behind this criteria holds that at such low velocities, flow is entirely laminar; thus, turbulence will not contribute to well loss. ... This velocity may be obtained by increasing the diameter or length of the screen or perforated casing used and, hence, the total open area for any pattern of perforations.",
+   "evidence": "A generally acceptable principle of well design holds that the average entrance velocity, based on the percentage of open area of the screen and the desired yield, Q/A, should be 0.03 meter (0.1 foot) per second or less. The hydraulic theory behind this criteria holds that at such low velocities, flow is entirely laminar; thus, turbulence will not contribute to well loss.",
    "source_ref": "كود 104 · ص 171 إلى 172",
    "href": "/encyclopedia/v9/ch06/"
   },
@@ -1995,7 +1995,7 @@
    "front": "حجم شبكة نموذج ألبوكيركي",
    "back": "نموذج حوض ألبوكيركي بُني بـ ١١ طبقة وشبكة من ٢٤٤ صفًا و١٧٨ عمودًا. تباعد الخلايا يبدأ من ٦٥٦ قدمًا (٢٠٠ متر) في منطقة ألبوكيركي ويصل إلى ٣٢٨٠ قدمًا (١ كيلومتر) عند الأطراف.",
    "evidence_kind": "quote",
-   "evidence": "Kernodle and others (1995) used 11 layers … and a finite difference grid of 244 rows and 178 columns to represent the Santa Fe Group aquifer",
+   "evidence": "Kernodle and others (1995) used 11 layers … and a finite difference grid of 244 rows and 178 columns to represent the Santa Fe Group aquifer with the computer code MODFLOW. The grid spacing varies from 656 feet (200 meters) on a side in the Albuquerque area to a maximum of 3,280 feet (1 kilometer) on the side at the basin margins.",
    "source_ref": "كود 63 · ص 16",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -2029,7 +2029,7 @@
    "chapter": "ch07",
    "type": "rule",
    "front": "ست صور رياضية للنهر",
-   "back": "النهر يُمثَّل بست صور: منسوب ثابت، أو تدفق ثابت، أو تدفق معتمد على المنسوب، أو مصرف لا يقبل ماءً من النهر (إذا نزل منسوب الخزان تحت قاعه توقف الدخل تمامًا)، أو تدفق ثابت يسمح بانفصال النهر عن المنطقة المشبعة (الفقد يُثبَّت على قيمة واحدة تحت قاع النهر)، أو نموذج نهر مقترن بنموذج المياه الجوفية يُحسب منسوبه داخل الحل. الشكل V9_F27 يرسم الخمس الأبسط؛ السادسة (النموذج المقترن) بلا رسم.",
+   "back": "النهر يُمثَّل بست صور: منسوب ثابت، أو تدفق ثابت، أو تدفق معتمد على المنسوب، أو مصرف لا يقبل ماءً من النهر (إذا نزل منسوب الخزان تحت قاعه توقف الدخل تمامًا)، أو تدفق ثابت يسمح بانفصال النهر عن المنطقة المشبعة (الفقد يُثبَّت على قيمة واحدة تحت قاع النهر)، أو نموذج نهر مقترن بنموذج المياه الجوفية يُحسب منسوبه داخل الحل. والرسم المقابل يرسم الخمس الأبسط؛ السادسة (النموذج المقترن) بلا رسم.",
    "evidence_kind": "quote",
    "evidence": "The three remaining ways… are nonlinear variations",
    "source_ref": "كود 63 · ص 5",
@@ -2367,8 +2367,8 @@
    "front": "منسوبان ابتدائيان مختلفان يعطيان نتائج مختلفة",
    "back": "في نظام غير خطي بترحيل سطحي، بدء الحل من منسوب ابتدائي ٢٠ مترًا أعطى عند العقدة ٢ منسوبًا ١٫٩٣ متر، وبدؤه من ١٠٠ متر أعطى عند نفس العقدة ١٫٤٦ متر. الفرق سببه أن الحل التكراري في الحالة الثانية قطع خلايا من المنطقة النشطة قبل أوانها.",
    "evidence_kind": "quote",
-   "evidence": "an attempt is made to slow down the convergence of the matrix problem in order to approach the correct solution smoothly and not cause any cells to dry up prematurely.",
-   "source_ref": "كود 63 · ص 8",
+   "evidence": "The starting head for the equation solution is specified at 20 meters, which is above all the bottom elevations of the cells but yet close to the magnitude of the expected results. … Now consider figure 5B, which is the result of a simulation of the same problem, except the starting head for the matrix solution was set at 100 meters.",
+   "source_ref": "كود 63 · ص 8, 9",
    "href": "/encyclopedia/v9/ch07/"
   },
   {
@@ -2835,7 +2835,7 @@
    "front": "ميزانية حوض ألبوكيركي بوحدة acre-foot في السنة",
    "back": "تساقط جبهة الجبل: ٩٩٬١٠٠ قبل التطور و١٣١٬٠٠٠ في ١٩٩٤. التغذية من الأحواض المجاورة: ٢٨٬٤٠٠ في الحالتين. تسرب النهر والقنوات والخزانات: ١٤١٬٠٠٠ داخلًا و٨٬١٧٠ خارجًا قبل التطور، و٢٤٧٬٠٠٠ و٤٤٬٤٠٠ في ١٩٩٤.",
    "evidence_kind": "quote",
-   "evidence": "Mountain-front and tributary recharge 99,100 0 99,100 131,000 0 131,000 · Ground-water inflow from adjacent basins 28,400 0 28,400 28,400 0 28,400",
+   "evidence": "Predevelopment 1994 · Mountain-front and tributary recharge 99,100 0 99,100 131,000 0 131,000 · Ground-water inflow from adjacent basins 28,400 0 28,400 28,400 0 28,400 · River, canal, and reservoir leakage 141,000 8,170 133,000 247,000 44,400 203,000",
    "source_ref": "كود 63 · ص 19",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -2847,7 +2847,7 @@
    "front": "ميزانية لونغ آيلاند بوحدة مليون غالون في اليوم",
    "back": "التغذية من التساقط والماء المرتجع: ١٬١٢٦ قبل التطور و١٬٢٩٣ في الفترة من ١٩٦٨ إلى ١٩٨٣. الضخ: صفر ثم ٤٠٧. تصريف الأنهار: ٤٦٠ ثم ٣٢٥. التصريف عند الشاطئ: ٥٨٥ ثم ٥٠٣.",
    "evidence_kind": "quote",
-   "evidence": "Recharge from precipitation and returned water 1,126 0 1,126 1,293 0 1,293",
+   "evidence": "Predevelopment 1968-1983 · Recharge from precipitation and returned water 1,126 0 1,126 1,293 0 1,293 · Pumpage 0 0 0 0 407 -407 · Stream discharge 0 460 -460 0 325 -325 · Discharge at the shore 0 585 -585 0 503 -503",
    "source_ref": "كود 63 · ص 23",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -3768,10 +3768,10 @@
    "vol": "v9",
    "chapter": "ch08",
    "type": "example",
-   "front": "مثال · عسرة ٢٥٠ ملغم/لتر",
-   "back": "تحليل بئر يعطي عسرة ٢٥٠ ملغم/لتر. الرقم أعلى من ٢٠٠، فيُتوقع ترسيب في السخانات والمواسير. التصنيف: حد قبول. لا يُكتب في التقرير أنه تجاوز حدًّا صحيًّا.",
+   "front": "عسرة أعلى من ٢٠٠ ملغم/لتر: ترسّبات",
+   "back": "عسرة أعلى من ٢٠٠ ملغم/لتر تسبب ترسّبات في السخانات والمواسير. التصنيف: حد قبول. لا يُكتب في التقرير أنه تجاوز حدًّا صحيًّا.",
    "evidence_kind": "quote",
-   "evidence": "hardness above approximately 200 mg/l may cause scale deposition",
+   "evidence": "Depending on the interaction of other factors, such as pH and alkalinity, water with a hardness above approximately 200 mg/l may cause scale deposition in the treatment works, distribution system and pipework and tanks within buildings.",
    "source_ref": "كود 246 · ص 243 · الباب 10 — Acceptability aspects",
    "href": "/encyclopedia/v9/ch08/"
   },
@@ -3867,7 +3867,7 @@
    "front": "مثال عددي: متطلب غسل ٢٤٪",
    "back": "مع متطلب غسل ٢٤٪ واستهلاك ٨٠ ملليمترًا بين الرية والأخرى، يكون إجمالي الرشح ١٠٥ ملليمتر، والرشح العميق ٢٥ ملليمترًا. الرقم الأخير هو ما يغسل الأملاح أسفل الجذور.",
    "evidence_kind": "quote",
-   "evidence": "deep percolation per irrigation = 105 - 80 = 25 millimeters",
+   "evidence": "INF = 80 / (1 - 0.24) = 105 millimeters (rounded). Therefore, deep percolation per irrigation = 105 - 80 = 25 millimeters.",
    "source_ref": "كود 78 · ص 34 · الباب II — BASIC DATA",
    "href": "/encyclopedia/v9/ch08/"
   },
@@ -3915,7 +3915,7 @@
    "front": "حد صحي: النترات ٥٠ ملغم/لتر كـ NO3",
    "back": "قيمة النترات ٥٠ ملغم/لتر كـ NO3، من جدول المواد ذات الأصل الزراعي. القيمة مبنية على أثر قصير المدى وهي حامية للأثر طويل المدى، وأساسها دراسات لم تُظهر أثرًا صحيًّا عند الرضّع تحت هذا التركيز.",
    "evidence_kind": "quote",
-   "evidence": "Based on short-term effects, but protective for long-term effects",
+   "evidence": "Table 8.14 Guideline values for chemicals from agricultural activities that are of health significance in drinking-water · Nitrate (as NO3-) 50 000 50 Based on short-term effects, but protective for long-term effects",
    "source_ref": "كود 246 · ص 198 · الباب 8 — Chemical aspects",
    "href": "/encyclopedia/v9/ch08/"
   },
@@ -4155,7 +4155,7 @@
    "front": "حد صحي: الكادميوم ٠٫٠٠٣ ملغم/لتر",
    "back": "قيمة الكادميوم ٣ ميكروغرام/لتر أي ٠٫٠٠٣ ملغم/لتر، وهي في جدول المواد الآتية من مصادر صناعية ومساكن بشرية (جدول ٨.١١)، لا في جدول المواد ذات المنشأ الطبيعي (جدول ٨.٩).",
    "evidence_kind": "quote",
-   "evidence": "chemicals from industrial sources and human dwellings",
+   "evidence": "Table 8.11 Guideline values for chemicals from industrial sources and human dwellings that are of health significance in drinking-water · Cadmium 3 0.003",
    "source_ref": "كود 246 · ص 194 · الباب 8 — Chemical aspects",
    "href": "/encyclopedia/v9/ch08/"
   },
@@ -4911,8 +4911,8 @@
    "front": "متى تُفضَّل الآبار العميقة على الإبر",
    "back": "معياران للاختيار: الإبر أنسب عندما تكون المساحة المتاحة لغمر المناخل صغيرة ويكون التقارب الشديد مطلوبًا لاعتراض التسرب؛ والآبار العميقة أنسب للحفر الكبيرة أو العميقة التي يزيد عمقها على ٣٠ أو ٤٠ قدمًا (من ٩ إلى ١٢ م)، أو عندما يلزم تخفيض ضغط ارتوازي في طبقة عميقة. وللآبار العميقة ميزة إضافية: تُركّب حول محيط الحفرة فتبقى مساحة العمل خالية من معدات النزح، ويمكن تجفيف الحفرة لكل عمقها قبل الحفر.",
    "evidence_kind": "quote",
-   "evidence": "Wellpoints are more suitable than deep wells where the submergence available for the well screens is small and close spacing is required to intercept seepage … where artesian pressure in a deep aquifer must be reduced, it may be more practical to use eductor-type wellpoints or deep wells.",
-   "source_ref": "كود 191 · ص 2-4",
+   "evidence": "For large or deep excavations where the depth of excavation is more than 30 or 40 feet, or where artesian pressure in a deep aquifer must be reduced, it may be more practical to use eductor-type wellpoints or deep wells (discussed subsequently) with turbine or submersible pumps, using wellpoints as a supplementary method of dewatering if needed.",
+   "source_ref": "كود 191 · ص 2-2, 2-4",
    "href": "/encyclopedia/v9/ch10/"
   },
   {
@@ -4947,7 +4947,7 @@
    "front": "مضاعفة التوصيلية تنصّف الهبوط المحسوب",
    "back": "الهبوط المحسوب يتناسب عكسيًا مع التوصيلية، ومضاعفة قيمة التوصيلية أو أنصافها — وهي احتمال واقعي جدًا في الرواسب النهرية — تنصّف الهبوط المحسوب أو تضاعفه. وفي خزان الماء الحر تنقص التوصيلية مع انخفاض المنسوب لأن سمك الخزان ينقص، فيستحسن الحساب على مدى من القيم لا على قيمة واحدة. كذلك خطأ بمرتبة كاملة في معامل المخزون قد يغيّر الهبوط المحسوب بنحو ٥٠٪. الغلط أن تُقدَّم نتيجة واحدة كأنها رقم تصميم نهائي.",
    "evidence_kind": "quote",
-   "evidence": "Because the calculated value for drawdown is inversely proportional to T, it is important to remember that the value of T in the well array can be significantly different from the value used in the calculation … Also, in water-table aquifers, T decreases as the water-table declines because of the decreased aquifer thickness. … A doubling or halving of the T value, which is a very real possibility in alluvial aquifers, would approximately halve or double the calculated drawdown.",
+   "evidence": "Errors in coefficient of storage also affect the computation. An order of magnitude difference in S, which is quite possible in artesian aquifers and also possible in water-table aquifers where a pronounced change in lithology exists, could affect the drawdown computation by as much as 50 percent.",
    "source_ref": "كود 104 · ص 573، 575",
    "href": "/encyclopedia/v9/ch10/"
   },
@@ -7023,8 +7023,8 @@
    "front": "محطة كبري جورجيا: تصميم على تحليل خام",
    "back": "الصفحة تعرض تصميم وحدة على تحليل الماء الخام، والاقتباس هو جملة التصميم المطبوعة كاملة: تحليل الخام، ومعايير وكالة حماية البيئة الأمريكية التي يتجاوزها، وقطر الاسطوانتين وتوازيهما، والتصرف المصمم له. والشكل (50) صورة الوحدة: اسطوانتان أفقيتان زرقاوان على قاعدة معدنية مع المشعب والمضخات ولوحة تحكم، وتعليقه «وحدة ازالة الحديد و المنجنيز – جورجيا».",
    "evidence_kind": "quote",
-   "evidence": "يحتوي الماء الخام على تركيز حديد أكبر من 0.8 مجم / لتر وتركيز منجنيز أكبر من 0.1 مجم / لتر ، وهو ما يتجاوز معايير وكالة حماية البيئة الأمريكية البالغة 0.3 مجم / لتر حديد و 0.05 مجم / لتر منجنيز للمدينة لإزالة الحديد والمنجنيز على نطاق واسع في جورجيا باستخدام وحدة تحتوي اسطوانتين من الصلب الكربوني بقطر 72 بوصة بالتوازي لمعالجة ما يصل إلى 400 جالون في الدقيقة .",
-   "source_ref": "كود 07 · ص 70",
+   "evidence": "يحتوي الماء الخام على تركيز حديد أكبر من 0.8 مجم / لتر وتركيز منجنيز أكبر من 0.1 مجم / لتر ، وهو ما يتجاوز معايير وكالة حماية البيئة الأمريكية البالغة 0.3 مجم / لتر حديد و 0.05 مجم / لتر منجنيز وبناء محطة معالجة الحديد والمنغنيز للمدينة لإزالة الحديد والمنجنيز على نطاق واسع في جورجيا باستخدام وحدتين اسطوانيتين من الصلب الكربوني بقطر 72 بوصة بالتوازي لمعالجة ما يصل إلى 400 جالون في الدقيقة .",
+   "source_ref": "كود 07 · معالجة المياه الجوفية من الحديد والمنجنيز · ص 70",
    "href": "/encyclopedia/v9/ch15/"
   },
   {
@@ -7527,7 +7527,7 @@
    "front": "خنادق الترشيح: الفكرة والأرقام المصرية",
    "back": "خنادق الترشيح تُحفر تحت طبقة الحجر الجيري القريب من الشاطئ والموازي له، وتغذيها مياه الأمطار المتسربة في باطن الأرض والتي تتدفق إلى البحر.\nويُراعى السحب المتوازن للمياه حتى لا تزداد ملوحة المياه نتيجة السحب الزائد.\nومما يساعد على تعويض كميات المياه المسحوبة من الآبار أو خنادق الترشيح، أن تُقام عدة سدود ترابية أو مباني حجرية لحجز مياه الأمطار وتوجيهها إلى الأودية لتتشبع بها التربة، مما يزيد من غنوبة الماء وزيادة مخزونها.\nوقد تم إنشاء ١٢٢٣٥ متر طولي من هذه الخنادق من عام ١٩٦٠ إلى ١٩٨٠ بالصحراء المصرية، ثم ٤٣٠٠ متر طولي من عام ١٩٨٠ إلى ١٩٨٧.",
    "evidence_kind": "quote",
-   "evidence": "يتم نحت هذه الخنادق في طبقة الحجر الجيري القريب من الشاطئ والموازى له ، تغذى هذه الخنادق من مياه الأمطار المتسربة في باطن الأرض والتي تتدفق إلى البحر .",
+   "evidence": "يتم نحت هذه الخنادق في طبقة الحجر الجيري القريب من الشاطئ والموازى له ، تغذى هذه الخنادق من مياه الأمطار المتسربة في باطن الأرض والتي تتدفق إلى البحر . … تم إنشاء 12235 م . ط من هذه الخنادق من عام 1960 - 1980 بالصحراء المصرية. تم إنشاء 4300 م . ط من عام 1980 - 1987 بالصحراء المصرية.",
    "source_ref": "كود 02 · ص 10",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -7551,7 +7551,7 @@
    "front": "مميزات الطلمبات الهندية ومعدل صيانتها",
    "back": "المميزات المطبوعة: سحب حتى 60 متر، بدون تحضير، قليلة الصيانة، الجزء الأعلى معزول، رخص التكاليف، وإنتاج 20 لتر/دقيقة. معدل الصيانة مرة إلى مرتين كل عام، وفيه ملاحظة إن فني في قرية مصرية ركّب موتور كهربي على الطلمبة ونجحت التجربة.",
    "evidence_kind": "quote",
-   "evidence": "قليلة الصيانة وتتحمل ظروف التشغيل القاسية.",
+   "evidence": "يمكن للطلمبة سحب المياه من عمق حتى 60 متر. لا تحتاج إلى تحضير. قليلة الصيانة وتتحمل ظروف التشغيل القاسية. الجزء الأعلى بها معزول لمنع أي تلوث سطحي من الدخول لماسورة الطلمبة. رخص التكاليف. تنتج مياه مقدارها 20 لتر / دقيقة.",
    "source_ref": "كود 02 · ص 6",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -7563,7 +7563,7 @@
    "front": "شروط تنفيذ خندق الترشيح",
    "back": "شروط التنفيذ المطبوعة: ركام خشن متدرج من 2 إلى 1 بوصة بفاقد غسيل لا يزيد عن 0,5٪ وفراغات 40٪، جيوتكستيل غير منسوج على القاع والجوانب بتداخل لا يقل عن 16 بوصة، وأنبوب مثقوب بقطر داخلي 8 بوصات على ميل ثابت، ثم تثبيت التربة السطحية.",
    "evidence_kind": "quote",
-   "evidence": "ضع جيوتكستيل غير منسوج على طول قاع الخندق وجوانبه.",
+   "evidence": "1. حفريات ضحلة توضع بها أحجار خنادق الترشيح Infiltration Trench عبارة عن ركام خشن متدرج بشكل موحد من 2 بوصة إلى 1 بوصة ، مع فاقد غسيل Wash Loss لا يزيد عن 0,5٪ ، ويجب أن تحتوي على فراغات بنسبة 40٪ . 2 - ضع جيوتكستيل غير منسوج على طول قاع الخندق وجوانبه. يجب أن تتداخل لفائف التكسية الأرضية غير المنسوجة بما لا يقل عن 16 بوصة داخل الخندق. 3 - يجب أن يكون الأنبوب مثقوبا بشكل مستمر ، من الداخل الأملس ، بقطر داخلي لا يقل عن 8 بوصات.",
    "source_ref": "كود 02 · ص 10",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -7611,7 +7611,7 @@
    "front": "مواصفات توربينة الرياح",
    "back": "أرقام التوربينة المطبوعة: ارتفاع 10,5 متر، عدد الريش 15، قطر الجزء الدوار 3,06 متر، سرعة قصوى 110 لفة/دقيقة، قدرة من 0,3 إلى 0,4 حصان، وتصرف تقديري 25 م3/ساعة عند سرعة هواء 3,6 م/ث ومنسوب رفع 20 متر.",
    "evidence_kind": "quote",
-   "evidence": "عدد الريش = 15 ريشة.",
+   "evidence": "الارتفاع = 10,5 متر . عدد الريش = 15 ريشة . قطر الجزء الدوار = 3,06 متر . السرعة القصوي للمروحة = 110 لفة / دقيقة . القدرة = 0,3 – 0,4 حصان . كمية مياه التصرف التقديرية عند سرعة هواء = 3,6 م/ ث ومنسوب رفع 20 متر = 25 م3 / ساعة .",
    "source_ref": "كود 02 · ص 14",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -7659,7 +7659,7 @@
    "front": "تكلفة محطات الرفع الشمسية: أرقام مقارنة",
    "back": "الرقم المطبوع: 500 ألف جنيه تكلفة إقامة محطة رفع تنتج 100 متر مكعب في الساعة. وجنبها مقارنة بين محطة ألمانية 22 كيلو وات بنحو 380 ألف جنيه ومحطة مصرية 40 حصان بنحو 495 ألف جنيه.",
    "evidence_kind": "quote",
-   "evidence": "500 ألف جنيه تكلفة إقامة محطة رفع تنتج 100 متر مكعب / ساعة.",
+   "evidence": "500 ألف جنيه تكلفة إقامة محطة رفع تنتج 100 متر مكعب / ساعة . … وتقدر التكلفة الاستثمارية لمحطة الكهرباء الألمانية التى تنتج 22 كيلو وات من الشمس تصل لنحو 380 ألف جنيه، بينما تقدر تكلفة المحطة المصرية حوالى 495 ألف جنيه بقدرة 40 حصان تنتج 30 كيلو وات كهرباء قادرة على إنتاج 100 مكعب مياه فى الساعة",
    "source_ref": "كود 02 · ص 20",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -7683,7 +7683,7 @@
    "front": "صعوبات المضخة البخارية الشمسية",
    "back": "الصعوبات المطبوعة: مسطحات أرض كبيرة (100 هكتار لحد 4000 م3/يوم)، مسطحات زجاجية كبيرة، واعتماد على حالة الجو وسطوع الشمس طوال العام. والمحطة نفسها بتحتاج طاقة كهربية لتشغيل طلمبات الضخ.",
    "evidence_kind": "quote",
-   "evidence": "تعتمد على حالة الجو وسطوع الشمس طوال العام.",
+   "evidence": "1 - احتياجها لمسطحات كبيرة من الأرض لإنشاء محطة تحلية لتغذية مجتمع صغير ، ففي حالة الاحتياج إلى 4000 م3 مياه نقية / اليوم ، فأننا نحتاج إلى مسطح من الأرض يصل إلى 100 هكتار ، لذلك فهي تصلح للأماكن الصحراوية حيث رخص ثمن الأرض . … 3 - تعتمد على حالة الجو وسطوع الشمس طوال العام .",
    "source_ref": "كود 02 · ص 23",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -7707,7 +7707,7 @@
    "front": "تنفيذ البئر المحفور بطريقة التغويص",
    "back": "طريقة التغويص: حفر مكشوف 2 متر، السكينة القاطعة (الخنزيرة) بالقطر المطلوب وأفقية تمامًا، ثم مداميك دبش أو طوب فوقها بتنزل بالحفر لحد العمق. آخر 3 أمتار من أعلى لازم تبقى غير منفذة، وأرضية حول الفوهة 2 متر، وسقف خرسانة بفتحة 75 سم.",
    "evidence_kind": "quote",
-   "evidence": "يبني آخر 3 أمتار من الجزء العلوي للبئر من الخرسانة أو المباني بالمونه ليكون هذا الجزء غير منفذ للمياه ، لمنع دخول المياه السطحية الملوثة إلى داخل البئر.",
+   "evidence": "3- يبنى آخر 3 أمتار من الجزء العلوي للبئر من الخرسانة أو المباني بالمونه ليكون هذا الجزء غير منفذ للمياه ، لمنع دخول المياه السطحية الملوثة إلى داخل البئر . يراعى أن تكون المباني أعلى من منسوب الأرض الطبيعية بمقدار 50 سم . 4 - تعمل أرضية حول فوهة البئر لمسافة 2 متر علي الأقل من كل الاتجاهات. 5 - ينشأ سقف مناسب من الخرسانة المسلحة للبئر مع عمل فتحة مناسبة بقطر 75 سم لنزول الأفراد في حالة الحاجة إلى تنظيف وصيانة البئر .",
    "source_ref": "كود 02 · ص 24",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -7779,7 +7779,7 @@
    "front": "ملاحظات أقطار البئر المثقوب وتجهيزه",
    "back": "الملاحظات: القطر من 6 إلى 36 بوصة حسب كمية المياه وقطر الطلمبة، وطاقة كهربائية مناسبة مع مولد احتياطي بنفس القدرة، وصمام قاع وشبكة على ماسورة السحب عشان الطلمبة تشتغل بدون تحضير.",
    "evidence_kind": "quote",
-   "evidence": "يجب توافر الطاقة الكهربائية المناسبة لتشغيل الطلمبة من المنطقة ، كما يفضل أن يكون هناك مولد كهرباء احتياطي له نفس القدرة المطلوبة للطلمبة أو مجموعة الطلمبات للعمل وقت انقطاع التيار الكهربي.",
+   "evidence": "1 - يتراوح قطر البئر من 6\" إلى 36\" حسب كمية المياه المطلوبة وقطر الطلمبة . 2 - يجب توافر الطاقة الكهربائية المناسبة لتشغيل الطلمبة من المنطقة ، كما يفضل أن يكون هناك مولد كهرباء احتياطي له نفس القدرة المطلوبة للطلمبة أو مجموعة الطلمبات للعمل وقت انقطاع التيار الكهربي . 3 - يفضل تزويد ماسورة السحب للطلمبة ، بصمام قاع وشبكة لمنع نزول المياه أثناء توقف الطلمبة ، وليمكن أعادة تشغيل الطلمبة بدون تحضير .",
    "source_ref": "كود 02 · ص 28",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -7791,7 +7791,7 @@
    "front": "الآبار ذات الممدادات الأفقية",
    "back": "الآبار ذات الممدادات الأفقية بتتعمل عند جوانب الجبال والمرتفعات: خنادق أفقية موزعة حوالين بئر مركزي، والمياه بتتجمّع فيها وتصب في البئر المركزي. قطر البئر المركزي من 4 إلى 6 متر، والمدادات مواسير بميل صغير توصل 12 مداد بطول 50 متر وقطر 4 بوصة.",
    "evidence_kind": "quote",
-   "evidence": "تنشأ هذه الآبار عند جوانب الجبال والمرتفعات ، وهي عبارة عن عده خنادق أفقية موزعة في اتجاه بئر مركزي.",
+   "evidence": "تنشأ هذه الآبار عند جوانب الجبال والمرتفعات ، وهي عبارة عن عده خنادق أفقية موزعة في اتجاه بئر مركزي . تتجمع المياه من الخنادق وتصب المياه إلى البئر المركزي ، حيث يمكن سحب المياه أو ضخها للاستهلاك الآدمي . يتراوح قطر البئر المركزي بين 4 - 6 متر وينفذ بنفس طريقة البئر المحفورة السابق ذكرها - (طريقة التغويص) ، يتم أنشاء مدادات أفقية (خطوط مواسير بميل صغير) يمكن أن يصل عددها إلى 12 مدادا بطول حوالي 50 مترا وقطر 4 بوصة .",
    "source_ref": "كود 02 · ص 29",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -7815,7 +7815,7 @@
    "front": "تنفيذ بيارة البئر الأفقي بالتعويض",
    "back": "تنفيذ البيارة بالتغويص: إطار معدني (خنزيرة) بقطر البئر، شدة خشبية داخلية، تسليح ونجارة، صب خرسانة حطة حطة لحد 10 أمتار، ثم استخراج الأتربة من الداخل بينما الجسم بيغوص، وتكرار التعلية لحد المنسوب المطلوب.",
    "evidence_kind": "quote",
-   "evidence": "يبدأ تغويص البئر باستخراج الأتربة من داخله بشكل مستمر بينما يغوص جسم البئر حتى آخر ارتفاع الحائط الخرسانة.",
+   "evidence": "4 - يتم صب الخرسانة المسلحة ، حطة حطة ، حتى نصل إلى ارتفاع مناسب للحائط وليكن 10 أمتار . 5 - يبدأ تغويص البئر باستخراج الأتربة من داخله بشكل مستمر بينما يغوص جسم البئر حتى آخر ارتفاع الحائط الخرسانة .",
    "source_ref": "كود 02 · ص 32",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -7839,7 +7839,7 @@
    "front": "إنشاء المدادات الأفقية",
    "back": "خطوات المدادات: تحديد المحاور والحفر على المحور لحد المنسوب المطلوب، فرشة زلط متدرج تعمل كمرشح، ومواسير فخار أو بلاستيك بقطر 4 بوصة مثقبة وبميل بسيط ناحية البئر، بطول من 30 إلى 100 متر.",
    "evidence_kind": "quote",
-   "evidence": "تنشا المواسير بميل بسيط بحيث تتجة المياه المتجمعة داخل المواسير إلى البئر مباشرة بالجانبية الأرضية.",
+   "evidence": "3 - تنشأ المواسير بميل بسيط بحيث تتجة المياه المتجمعة داخل المواسير إلى البئر مباشرة بالجاذبية الأرضية . تورد المواسير من الفخار أو البلاستيك بقطر \"4 ، مثقبة في جدرانها بالقطر المطلوب ، وأيضا ، بدون لحامات مونة عند الوصلات لإمكان تجميع المياه . يكون طول المداد من 30-100 متر .",
    "source_ref": "كود 02 · ص 32",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -7887,7 +7887,7 @@
    "front": "الآبار الرومانية المحلية بالساحل الشمالي المصري",
    "back": "اختلاف التركيب الجيولوجي بين شرق الساحل الشمالي وغربه خلّى وسائل وطرق التخزين تختلف. التخزين في خزانات أرضية من 10 إلى 50 متر مكعب أو صهاريج توصل 5000 متر مكعب، والسكان أقاموا نظم حصد أمطار منذ العصر الروماني.",
    "evidence_kind": "quote",
-   "evidence": "نظرا لاختلاف التركيب الجيولوجى للوحدات الأرضية فى كل من الساحل الشمالى الشرقى و الغربى فإن وسائل و طرق التخزين تختلف فى كلا منهما.",
+   "evidence": "نظرا لاختلاف التركيب الجيولوجى للوحدات الأرضية فى كل من الساحل الشمالى الشرقى و الغربى فإن وسائل و طرق التخزين تختلف فى كلا منهما. … خزانات أرضية يتراوح حجمها 10 – 50 متر مكعب ، أو صهاريج تصل سعتها التخزينية الي 5000 متر مكعب",
    "source_ref": "كود 02 · ص 35",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -7923,7 +7923,7 @@
    "front": "معادلة تصرف البئر بالضخ",
    "back": "المعادلة المطبوعة: Q = 2πKm/2.3 × (H²-h²)/Log R/r، وحيث: K معامل النفاذية، m سمك الطبقة الحاملة، H ارتفاع المياه من منسوبها الأصلي حتى قاع البئر، h ارتفاع المياه داخل البئر أثناء الضخ، R نصف قطر دائرة التأثير، r نصف قطر البئر.",
    "evidence_kind": "quote",
-   "evidence": "Q = تصرف البئر (م3 / ث).",
+   "evidence": "Q = 2 π K m / 2.3 (H²-h²) / Log R/r. حيث : Q = تصرف البئر (م3 / ث). K = معامل النفاذيه (متر / ث). m = سمك الطبقة الحاملة للمياه (متر).",
    "source_ref": "كود 02 · ص 37",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -7947,7 +7947,7 @@
    "front": "ماسورة البئر الداخلية وتغليفها",
    "back": "الماسورة الداخلية مقاومة للصدأ ومسدودة من أسفل، وقطرها أقل من قطر البئر بمقدار 2 بوصة يتم ملؤها بزلط Pea Gravel. آخر 3 متر مصمتة لاحتواء الرمال، والباقي مثقب 20% من المساحة السطحية ومغلف بشبك بلاستيك.",
    "evidence_kind": "quote",
-   "evidence": "تغلف الماسورة بالمونة الأسمنتية لعمق 2.5 متر من سطح الأرض لتسد القطاع حول الماسورة الداخلية لمنع أي تلوث للبئر.",
+   "evidence": "3- ماسورة البئر الداخلية : و تكون بطول البئر ، و من مادة مقاومة للصدأ و مسدودة من أسفل . يقل هذا القطر عن قطر البئر الخارجي بمقدار 2\" الذي يتم ملئه بالزلط المتدرج الصغير Pea Gravel . تغلف الماسورة بالمونة الأسمنتية لعمق 2.5 متر من سطح الأرض لتسد القطاع حول الماسورة الداخلية لمنع أي تلوث للبئر . آخر 3 متر أسفل الماسورة تكون مصمتة لاحتواء الرمال المتسربة . باقي طول الماسورة يكون مثقبا بتقوب = 20 % من المساحة السطحية للماسورة",
    "source_ref": "كود 02 · ص 39",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -7959,7 +7959,7 @@
    "front": "تصميم الخزان العالي",
    "back": "الخزان العالي بيتصمم على معطيين: الارتفاع فوق سطح الأرض بأبعد نقطة في الشبكة مع الفواقد وارتفاع آخر مبنى والضاغط المطلوب لتدفق آمن، والسعة التخزينية اللي تأمّن استهلاك 24 ساعة.",
    "evidence_kind": "quote",
-   "evidence": "حيث يتم تقدير أبعد نقطة في شبكة التوزيع و حساب الفواقد في خطوط المياه حتى هذه النقطة ، إضافة لارتفاع آخر مبنى بالقربة والضاغط المطلوب لتحقيق تدفق آمن للمياه في هذه النقطة.",
+   "evidence": "حيث يتم تقدير أبعد نقطة في شبكة التوزيع و حساب الفواقد في خطوط المياه حتى هذه النقطة ، إضافة لارتفاع آخر مبنى بالقربة والضاغط المطلوب لتحقيق تدفق آمن للمياه في هذه النقطة. ** السعة التخزينية اللازمة لتأمين استهلاك المياه طوال 24 ساعة.",
    "source_ref": "كود 02 · ص 40",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -7971,7 +7971,7 @@
    "front": "شبكة التوزيع وجودة المياه في الشبكة",
    "back": "الشبكة بتتعمل بحيث تخدم كل أطراف القرية، والتنقية عليها عناية عشان ميبقاش فيه فواقد. والمياه بتتعيّن دوريًا من أطراف الشبكة في معامل وزارة الصحة، والكلور المتبقي ما يقلش عن 0,1 ملجم/لتر.",
    "evidence_kind": "quote",
-   "evidence": "تنشأ شبكة التوزيع بحيث تخدم كل أطراف القرية ويتم العناية بالتنقية حتى لا يكون هناك فواقد في المياه.",
+   "evidence": "** تنشأ شبكة التوزيع بحيث تخدم كل أطراف القرية ويتم العناية بالتنفيذ حتى لا يكون هناك فواقد في المياه . ** تؤخذ عينات من المياه ) بشكل دورى( من أطراف الشبكة وتحليلها في معامل وزاره الصحة للتأكد من نظافة المياه وصلاحيتها للاستهلاك الآدمي ، أيضا ، لقياس نسبة الكلور المتبقي والذي يجب ألا يقل عن 0,1 ملجم / لتر لضمان خلو الشبكة من أي ملوثات .",
    "source_ref": "كود 02 · ص 40",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -8007,7 +8007,7 @@
    "front": "دراسة الموقع",
    "back": "بعد تحديد الموقع المحتمل تبدأ دراسة الموقع: رفع مساحي لتخطيط وتصميم السد والمصارف وباقي العناصر. المطلوب: ملف طولي على منتصف السد، وملف على منتصف المصرف الترابي، وقياسات كافية لتقدير حجم البركة. والملف الطولي يمتد على ارتفاع الضفتين فوق منسوب قمة السد وخارج موقع المصرف المساعد، وبيسجل المنسوب عند كل تغير في الميل وعلى مسافات ما تزيدش عن ١٠٠ قدم. وفي نفس الصفحة تبدأ دراسة تربة موقع السد.",
    "evidence_kind": "quote",
-   "evidence": "Once you determine the probable location of the pond, conduct a site survey to plan and design the dam, spillways, and other features.",
+   "evidence": "Once you determine the probable location of the pond, conduct a site survey to plan and design the dam, spillways, and other features. … The profile should show the surface elevation at all significant changes in slope and at intervals of no more than 100 feet.",
    "source_ref": "كود 282 · ص 24",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -8019,7 +8019,7 @@
    "front": "حوض التغذية",
    "back": "حوض التغذية: تقدير كفاية مساحة الصرف بيبدأ من منحنى يربط مساحة الصرف المطلوبة بحجم التخزين المرغوب لكل قدم-فدان، مع تعديل القيم حسب خصائص الجريان: تخفيض لحد ٢٥٪ لخصائص شديدة الجريان، وزيادة ٥٠٪ أو أكثر لخصائص منخفضة الجريان. والعوامل المؤثرة: كمية المطر وشدته ومدته، والميول، ونفاذية التربة، والغطاء النباتي، والتخزين السطحي. وعمق البركة الأدنى بيتحدد من منحنى تاني، ويزيد في المناطق اللي الرشح فيها أكبر من ٣ بوصة شهرياً.",
    "evidence_kind": "quote",
-   "evidence": "Each must be considered when evaluating the watershed area conditions for a particular pond site.",
+   "evidence": "Each must be considered when evaluating the watershed area conditions for a particular pond site. … Figure 11 is a general guide for estimating the approximate size of drainage area needed for a desired water-storage capacity. … Reduce the values by as much as 25 percent for drainage areas having extreme runoff-producing characteristics. Increase them by 50 percent or more for low runoff-producing characteristics. … Deeper ponds are needed where a permanent or year-round water supply is essential or where seepage losses exceed 3 inches per month.",
    "source_ref": "كود 282 · ص 10",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -8031,7 +8031,7 @@
    "front": "حساب حجم التخزين",
    "back": "طريقة تقدير حجم التخزين: تعليم منسوب امتلاء البركة العادي وشد خط الماء عليه، وقياس عرض الوادي على مناسيب منتظمة لحساب مساحة السطح بالفدان، ثم ضرب المساحة × ٠.٤ × أقصى عمق عند السد. المثال: مساحة ٣.٢ فدان وعمق ١٢.٥ قدم تدّي ١٦ قدم-فدان (٠.٤ × ٣.٢ × ١٢.٥)، والقدم-الفدان = ٣٢٥٦٥١ جالون. وفي نفس الصفحة تقييم الموقع من ناحية المنظر: خطوط النظر ونقاط المشاهدة وتوزيع السد والمصرف بره مجال الرؤية.",
    "evidence_kind": "quote",
-   "evidence": "Estimate pond capacity to be sure that enough water is stored in the pond to satisfy the intended use requirements.",
+   "evidence": "Estimate pond capacity to be sure that enough water is stored in the pond to satisfy the intended use requirements. … Multiply the surface area by 0.4 times the maximum water depth in feet measured at the dam. For example, a pond with a surface area of 3.2 acres and a depth of 12.5 feet at the dam has an approximate capacity of 16 acre-feet (0.4 x 3.2 x 12.5 = 16 acre-feet) [1 acre-foot = 325,651 gallons].",
    "source_ref": "كود 282 · ص 12",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -8043,7 +8043,7 @@
    "front": "السد الترابي",
    "back": "السد الترابي: مادة الردم لازم لها مقاومة كافية لاستقرار السد، ومحكمة بما يكفي وقت الرص لمنع الرشح الزائد من خلالها. أفضل مادة خليط من الحصى الصغير أو الرمل الخشن إلى الرمل الناعم والطين بنسب مناسبة، وفيها حوالي ٢٠٪ طين بالوزن. التربة عالية الحصى أو الرمل الخشن منفذة، فتُحط نواة طينية في وسط الردم وتُبسّط الميول عشان خط الرشح ما يطلعش على الميل الأسفل. وجسات التربة توصل لعمق ١.٥ ضعف ارتفاع السد، والجوانب والحامل تحت السد تُدرس للتشققات والفواصل.",
    "evidence_kind": "quote",
-   "evidence": "Materials selected must have enough strength for the dam to remain stable and be tight enough, when properly compacted, to prevent excessive or harmful percolation of water through the dam.",
+   "evidence": "The depth of the holes should be at least 1-1/2 times the height of the proposed dam. … Materials selected must have enough strength for the dam to remain stable and be tight enough, when properly compacted, to prevent excessive or harmful percolation of water through the dam. … The best material for an earthfill contains particles ranging from small gravel or coarse sand to fine sand and clay in the desired proportions. This material should contain about 20 percent, by weight, clay particles.",
    "source_ref": "كود 282 · ص 25",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -8067,7 +8067,7 @@
    "front": "مأخذ الماء والمخرج",
    "back": "مأخذ الماء والمخرج: ماسورة بتمر من تحت السد أو خلاله لحماية الغطاء النباتي في قناة المصرف الترابي من التشبع بجريان الينابيع أو التصرفات الصغيرة بعد العاصفة. منسوب عتبة المدخل ١٢ بوصة أو أكثر أسفل قمة المقطع المتحكم في المصرف الاحتياطي، والماسورة تكفي تصرف الينابيع وذوبان الثلج والرشح والجريان السطحي المديد. ومدخل الهبوط عبارة عن برميل تحت السد ورايزر على طرفه العلوي، والرايزر بيفتح بمحبس أو بوابة على طرفه العلوي لتفضيض البركة، فبقى المأخذ والمخرج في نفس العنصر. وقطر البرميل ما يقلش عن ٦ بوصة لأنه بيتسد بالشوائب والقوارض.",
    "evidence_kind": "quote",
-   "evidence": "This riser can also be used to drain the pond if a suitable valve or gate is attached at its upstream end (fig. 23).",
+   "evidence": "The crest elevation of the entrance should be 12 inches or more below the top of the control section of the auxiliary spillway. … This riser can also be used to drain the pond if a suitable valve or gate is attached at its upstream end (fig. 23). … Because pipes of small diameter are easily clogged by trash and rodents, no pipe smaller than 6 inches in diameter should be used for the barrel.",
    "source_ref": "كود 282 · ص 36",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -8079,7 +8079,7 @@
    "front": "الأنواع المعتمدة من الطلمبات اليدوية: ١٢ نوعية",
    "back": "اليونيسيف أوصى بـ12 نوعية من الطلمبات اليدوية، بعد دراسات على نوعياتها على المستوى العالمي.\nوأشهر هذه الأنواع النوع الهندي Indian Mark 11، الذي بدأ استخدامه بكفاءة في بعض قرى صعيد مصر.\nالطلمبة الواحدة تخدم 50 فردًا شاملة استهلاك الحيوانات والطيور، وإنتاجها يصل إلى 20 لترًا في الدقيقة.\nوالقاعدة أن اختيار الطلمبة يبدأ من عدد الأفراد الذين تخدمهم ومعدل إنتاجها، مش من شكلها.",
    "evidence_kind": "quote",
-   "evidence": "اليونيسيف باستخدام 12نوعية من هذه الطلمبات بعد عدة دراسات علي نوعياتها علي المستوى العالمي .",
+   "evidence": "اليونيسيف باستخدام 12نوعية من هذه الطلمبات بعد عدة دراسات علي نوعياتها علي المستوى العالمي . ولعل من أشهر هذه الأنواع هو النوع الهندي Indian Mark 11 والذي بدأ استخدامه بكفاءة في بعض القرى في صعيد مصر , تخدم هذه الطلمبة 50 فردا )شاملة استهلاك الحيوانات والطيور(000 ، حيث أن إنتاجها يصل إلى 20لتر / دقيقة ,",
    "source_ref": "كود 02 · ص 6",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -8115,7 +8115,7 @@
    "front": "وصف بئر الطلمبة: القطر والعمق وماسورة التغليف",
    "back": "البئر التي تعمل عليها الطلمبة موصوفة بثلاثة أرقام: القطر 6 بوصات، والعمق من 35 إلى 45 مترًا حتى الطبقة الحاملة للمياه.\nوماسورة البئر من مادة بولي فينيل كلورايد، مقاومة للصدأ ومثقبة، وهذا ما يزيد في عمر البئر.\nوالقاعدة أن العمق هنا محكوم بالطبقة الحاملة، لا برقم ثابت يُحفظ.",
    "evidence_kind": "quote",
-   "evidence": "3- ماسورة البئر من مادة بولي فينيل كلورايد المقاومة للصدأ والمثقبة، مما يزيد في عمر البئر.",
+   "evidence": "1 - قطر البئر = 6\" . 2 - عمق البئر = 35 - 45 متر حتى الطبقة الحاملة للمياه. 3- ماسورة البئر من مادة بولي فينيل كلورايد المقاومة للصدأ والمثقبة، مما يزيد في عمر البئر.",
    "source_ref": "كود 02 · ص 9",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -8139,7 +8139,7 @@
    "front": "البئر الارتوازي المتدفق: بحيرة فوق الفوهة",
    "back": "في البئر الارتوازي المتدفق يكون منسوب مياه الرشح أعلى من فوهة البئر، لذلك تتكون شبه بحيرة فوق الفوهة.\nولاستغلال هذه المياه طبيعيًا تُنشأ بيارة فوق الفوهة من الطوب أو الدبش، مدماك مبني بالمونة ومدماك تالٍ يُبنى على الناشف، وتُغوَّص بعمق مناسب.\nويفرش على أرضية البئر 15 سم على الأقل من الزلط المتدرج لمنع تفوير المياه، ويُفضّل مأوى للطلمبة مغطى بسقف من الخرسانة المسلحة بفتحة لنزول عامل الصيانة.\nوالقاعدة أن المتدفق يحتاج مأوى وحماية سقف، لأن فوهته هي خط الدفاع الوحيد.",
    "evidence_kind": "quote",
-   "evidence": "وفيه يكون منسوب مياه الرشح أعلي من فوهة البئر ، لذلك تتكون شبه بحيرة فوق فوهة البئر .",
+   "evidence": "وفيه يكون منسوب مياه الرشح أعلي من فوهة البئر ، لذلك تتكون شبه بحيرة فوق فوهة البئر . لاستغلال هذه المياه المتدفقة طبيعيا ، تنشأ بياره فوق فوهة البئر من مباني من الطوب أو الدبش ، تبني بحيث يكون مدماك مباني مغذي بالمونة ، بينما المدماك التالي يبني علي الناشف يتم تغويصها بعمق مناسب ويركب علي البئر طلمبة مياه لسحبها وقت الحاجة. يفرش علي أرضيه البئر 15 سم علي الأقل من الزلط المتدرج لمنع تفوير المياه .",
    "source_ref": "كود 02 · ص 41",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -8151,7 +8151,7 @@
    "front": "البئر الارتوازي غير المتدفق: منسوب تحت الأرض",
    "back": "في البئر الارتوازي غير المتدفق يكون منسوب المياه عند فوهة البئر أوطى من منسوب الأرض الطبيعية، فلا تتدفق من نفسها.\nوتُنشأ بيارة من الدبش أو المباني فوق البئر، على أن يكون قاعها أوطى من منسوب مياه الرشح بدرجة كافية لاستخراج المياه بشكل اقتصادي.\nويفرش الزلط بسمك لا يقل عن 15 سم لمنع فوران القاع، ويغطى السقف بالخرسانة المسلحة بفتحة للكشف، وتُركّب طلمبة تسحب المياه إلى خزان مجاور.\nوالقاعدة أن الفرق بين المتدفق وغير المتدفق منسوب واحد: فوق الأرض أو تحتها.",
    "evidence_kind": "quote",
-   "evidence": "يكون منسوب المياه عند فوهة البئر أوطى من منسوب الأرض الطبيعية – شكل (13) .",
+   "evidence": "يكون منسوب المياه عند فوهة البئر أوطي من منسوب الأرض الطبيعية – شكل (13) تبني بيارة من الدبش أو المباني فوق البئر علي أن يكون القاع أوطي من منسوب مياه الرشح بدرجه كافيه لإمكان استخراج المياه بشكل اقتصادي . يفرش طبقة من الزلط علي الأرضية بسمك لا يقل عن 15 سم لمنع فوران أرضية القاع .",
    "source_ref": "كود 02 · ص 41",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -8163,7 +8163,7 @@
    "front": "معادلة تصرف البئر الارتوازي ورموزها",
    "back": "تصرف البئر الارتوازي يُقاس بنفس معدلات الآبار العادية، بالمعادلة المطبوعة: Q / km = 2 π * 2.3 * (H-h) / Log R/r.\nوالرموز: Q معدل التصرف (م3/ث)، وK معامل النفاذية (م/ث)، وH الارتفاع الأصلي لمنسوب المياه قبل الضخ وقاع البئر (م)، وh ارتفاع المياه في البئر أثناء السحب (م).\nوR نصف قطر دائرة التأثير للبئر، وr نصف قطر ماسورة البئر، وm ارتفاع الطبقة الحاملة للمياه.\nوالقاعدة أن الفرق بين H وh هو الهبوط الذي يحرك المعادلة: كلما زاد، زاد التصرف.",
    "evidence_kind": "quote",
-   "evidence": "H = الارتفاع الأصلي لمنسوب المياه قبل الضخ وقاع البئر (م).",
+   "evidence": "Q / km = 2 π * 2.3 * (H-h) / Log R/r حيث : Q = معدل التصرف (م3/ث). K = معامل النفاذية (م/ث) H = الارتفاع الأصلي لمنسوب المياه قبل الضخ وقاع البئر (م) . h = ارتفاع المياه في البئر أثناء السحب (م). R = نصف قطر دائرة التأثير للبئر (م).",
    "source_ref": "كود 02 · ص 41",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -8259,7 +8259,7 @@
    "front": "تصفية الماء بالقماش: أول خطوة في المعالجة البسيطة",
    "back": "تقع هذه الخطوة تحت البند «13 - خطوات معالجة المياه بالتكنولوجيات البسيطة في الأماكن المنعزلة»، وأولها التصفية بالقماش.\nيجب تصفية المياه من خلال قطعة قماش قطنية نظيفة لإزالة كمية معينة من الطمي العالق والمواد الصلبة. من المهم أن تكون قطعة القماش المستخدمة نظيفة، لأن القماش المتسخ قد يؤدي إلى ملوثات إضافية.\nويمكن استخدام أقمشة الترشيح أحادية الخيوط المصنوعة خصيصًا في المناطق التي ينتشر فيها مرض الدودة الغينية.\nوالقاعدة أن نظافة القماش جزء من المعالجة: القماش المتسخ يضيف ملوثات بدل أن يزيلها.",
    "evidence_kind": "quote",
-   "evidence": "يجب تصفية المياه من خلال قطعة قماش قطنية نظيفة لإزالة كمية معينة من الطمي العالق والمواد الصلبة.",
+   "evidence": "13 - خطوات معالجة المياه بالتكنولوجيات البسيطة في الأماكن المنعزلة : يجب تصفية المياه من خلال قطعة قماش قطنية نظيفة لإزالة كمية معينة من الطمي العالق والمواد الصلبة .",
    "source_ref": "كود 02 · ص 47",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -8367,7 +8367,7 @@
    "front": "الحالة الدراسية: محطة قنا وطاقتها وخطوطها",
    "back": "الحالة الدراسية في الصفحة: تغذية مياه الشرب عن طريق إنشاء محطة عمومية (محطة أم) لتغذية مدينة قنا (جمهورية مصر العربية) بالنظام التقليدي، لإمدادها بمياه الشرب بالإضافة إلى تغذية القرى المحيطة.\nتقام المحطة في قرية الصالحية المتاخمة لمدينة قنا على ترعة الكلابية، وطاقة المحطة التصميمية 600/1200 لتر/ثانية.\nويخرج من المحطة خطان مواسير تغذية إلى مدينة قنا قطر كل منهما 700 مم من الزهر المرن، كما أُنشئ أيضًا ثلاثة خزانات مياه علوية سعة كل منها 5000 م3 بارتفاع 57 متر.\nوالقاعدة أن المحطة الأم تُقاس بمخرجاتها: خطان وثلاثة خزانات علوية، ثم خطوط القرى.",
    "evidence_kind": "quote",
-   "evidence": "تغذية مياه الشرب عن طريق إنشاء محطة عمومية (محطة أم) - لتغذية مدينة قنا (جمهورية مصر العربية) بالنظام التقليدي لإمدادها بمياه الشرب بالإضافة إلى تغذية القرى المحيطة بمياه الشرب.",
+   "evidence": "تغذية مياه الشرب عن طريق إنشاء محطة عمومية (محطة أم) - لتغذية مدينة قنا (جمهورية مصر العربية) بالنظام التقليدي لإمدادها بمياه الشرب بالإضافة إلى تغذية القرى المحيطة بمياه الشرب. تقام المحطة في قرية الصالحية المتاخمة لمدينة قنا على ترعة الكلابية ، طاقة المحطة التصميمية 600/1200 لتر / ثانية . يخرج من المحطة المذكورة خطان مواسير تغذية إلى مدينة قنا قطر كل منهما 700 مم من الزهر المرن ، كما أنشأ أيضا ثلاثة خزانات مياه علوية سعة كل منها 5000 م3 بارتفاع 57 متر ، كما يخرج من المدينة 2 خط قطر 600 مم لتغذية القرى المحيطة",
    "source_ref": "كود 02 · ص 56",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -8379,7 +8379,7 @@
    "front": "الخط الأول: قرى بحري قنا",
    "back": "الخط الأول لتغذية قرى بحري قنا يبدأ بقطر 600 مم ويتدرج إلى 200 مم، ويغذي إحدى عشرة قرية من نجع الجنزرية والشيخ عيسى والمخادمة والقناوية والأشراف البحرية والغوصة والحجيرات والطوابية وجزيرة الطوابية وأولاد عمرو إلى النوافلة.\nويذكر النص بعده: أنشأ خزانا علويا سعة 1700 م3 بارتفاع 30 متر + رافع أسفل الخزان حسب الضرورة.\nوالقاعدة أن القطر يتدرج مع اقتراب الخط من نهايته: 600 مم في البداية و200 مم عند آخر القرى.",
    "evidence_kind": "quote",
-   "evidence": "لتغذية قرى بحري قنا، يبدأ بقطر 600 مم ويتدرج إلى 200 مم وهى: قري نجع الجنزرية - الشيخ عيسى - المخادمة - القناوية - الأشراف البحرية - الغوصة - الحجيرات - الطوابية - جزيرة الطوابية - أولاد عمرو - النوافلة.",
+   "evidence": "لتغذية قرى بحري قنا، يبدأ بقطر 600 مم ويتدرج إلى 200 مم وهى: قري نجع الجنزرية - الشيخ عيسى - المخادمة - القناوية - الأشراف البحرية - الغوصة - الحجيرات - الطوابية - جزيرة الطوابية - أولاد عمرو - النوافلة. أنشأ خزانا علويا سعة 1700 م3 بارتفاع 30 متر + رافع أسفل الخزان حسب الضرورة .",
    "source_ref": "كود 02 · ص 56",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -8451,7 +8451,7 @@
    "front": "المرشحات البطيئة: طريقة قديمة رخيصة للقرى الصغيرة",
    "back": "المرشحات البطيئة طريقة قديمة، تكنولوجيتها منخفضة وتكاليفها رخيصة، وتصلح لإمداد القرى والمجتمعات الصغيرة بالمياه.\nوالمرشح نفسه حوض من الخرسانة أو الطوب أو الدبش بمقاسات مناسبة مانع لتسرب المياه، يغطى قاعه بشبكة مواسير مفتوحة الوصلات لتصريف المياه المرشحة، ويعلو الشبكة زلط بسمك من 30 إلى 45 سم ثم رمل بسمك من 90 إلى 120 سم.\nومنسوب المياه فوق طبقة الرمل من 120 إلى 150 سم، ومعدل الترشيح المطبوع من 3 إلى 5 متر مكعب / م2 / اليوم.\nوالقاعدة أن بطء الترشيح هو الذي يعطي النقاء، من غير أي إضافة كيميائية.",
    "evidence_kind": "quote",
-   "evidence": "تعتبر طريقة تنقية المياه باستخدام المرشحات البطيئة طريقة قديمة وذات تكنولوجيا منخفضة ورخيصة التكاليف ، تصلح لإمداد القرى والمجتمعات الصغيرة بالمياه – شكل (15).",
+   "evidence": "تعتبر طريقة تنقية المياه باستخدام المرشحات البطيئة طريقة قديمة وذات تكنولوجيا منخفضة ورخيصة التكاليف ، تصلح لإمداد القرى والمجتمعات الصغيرة بالمياه – شكل (15). … المرشح الرملي البطيء عبارة عن حوض من الخرسانة أو الطوب أو الدبش بالمقاسات المناسبة ، مانع لتسرب المياه . يغطى القاع شبكة من المواسير المفتوحة الوصلات لتصريف المياه المرشحة من الحوض . يعلو شبكة المواسير طبقات من الزلط بسمك 30-45 سم ، يعلوها طبقة من الرمل بسمك 90-120 سم .ارتفاع المياه فوق طبقة الرمل 120-150 سم - معدل الترشيح = 5-3 متر مكعب / م2 / اليوم .",
    "source_ref": "كود 02 · ص 44",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -8463,7 +8463,7 @@
    "front": "مزايا المرشحات البطيئة: تشغيل بسيط وكفاءة عالية",
    "back": "قائمة المزايا المطبوعة: سهولة التشغيل والصيانة وعدم الحاجة إلى كوادر فنية عالية أو معدات معقدة، ورخص التكاليف، وإنتاج مياه جودة عالية متطابقة مع المعايير الصحية.\nومن غير مواد كيميائية في أي مرحلة: يزيل العكارة بنسبة 100%، والبكتيريا من 89 إلى 99%، واللون من 20 إلى 30%، ومركبات الحديد 60%.\nومرونة في التشغيل: يمكن بناء محطة لخدمة 500 نسمة فقط وحتى 50000 نسمة، وتُنظَّف كل عدة شهور، فتوفر كميات المياه اللازمة للغسيل.\nوالقاعدة أن الميزة الحقيقية في المجتمعات الصغيرة هي غياب الكيماويات والكوادر المتخصصة.",
    "evidence_kind": "quote",
-   "evidence": "1 - سهولة التشغيل والصيانة وعدم الحاجة إلى كوادر فنية على مستوى عالى أو معدات معقدة للتشغيل .",
+   "evidence": "1 - سهولة التشغيل والصيانة وعدم الحاجة إلى كوادر فنية على مستوى عالي أو معدات معقده للتشغيل . 2 - رخص التكاليف الأنشائية. 3 - إنتاج مياه ذات جوده عالية متطابقة مع المعايير الصحية . 4 - لا تحتاج إلى مواد كيماوية في مراحلها المختلفة . 5 - يزيل العكاره بنسبه 100% . 6 - إزالة 89-99 % من البكتيريا . 7 - إزالة 20-30 % من اللون . 8 - إزالة 60% من مركبات الحديد . 9 - تتميز المرشحات البطيئة بمرونة عالية في التشغيل ، حيث يمكن بناء محطة لخدمة 500 نسمة فقط حتى 50000 نسمة . 10 - تنظف كل عدة شهور مما يوفر في كميات المياه اللازمة للغسيل .",
    "source_ref": "كود 02 · ص 44",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -8535,7 +8535,7 @@
    "front": "أبعاد البئر المحفور",
    "back": "أبعاد البئر المحفور: القطر لا يقل عن 1,2 متر ويوصل لـ3 أمتار لو الاستهلاك أكبر، والعمق في حدود 15 متر حسب الوصول للطبقة الحاملة، والجدران بتتبطّن خرسانة أو مواسير وتنزل تحت منسوب المياه بمسافة كافية.",
    "evidence_kind": "quote",
-   "evidence": "عمق البئر في حدود 15 متر حسب الوصول إلى الطبقة الحاملة للمياه.",
+   "evidence": "يحفر البئر بقطر لا يقل عن 1,2 متر ، وقد يصل القطر إلى 3 أمتار إذا كان مخصصا لاستهلاك أعداد أكثر . عمق البئر في حدود 15 متر حسب الوصول إلى الطبقة الحاملة للمياه .",
    "source_ref": "كود 02 · ص 24",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -8631,7 +8631,7 @@
    "front": "مسافات البئر من مصادر التلوث: ١٥ و٥٠ و٣٠ و١٠٠ متر",
    "back": "المسافة بين البئر وأقرب مصدر للتلوث (ترانشات أو خزانات تحليل أو مصارف زراعية) مطبوعة بأربعة أرقام: 15 مترًا على الأقل إذا كان موقع البئر فوق اتجاه سريان المياه بالنسبة لخزانات التحليل، و50 مترًا على الأقل في الأراضي الرملية.\nوفي الأراضي الطينية 30 مترًا، وفي حالة وجود تلوث كيماوي 100 متر.\nوالقاعدة أن المسافة تكبر كلما كانت الأرض أسرع في نقل التلوث، والرمل أسرع من الطين.",
    "evidence_kind": "quote",
-   "evidence": "15 متر علي الأقل إذا كان موقع بئر المياه فوق اتجاه سريان المياه بالنسبة لخزانات التحليل Up Stream of Septic Tanks.",
+   "evidence": "15 متر علي الأقل إذا كان موقع بئر المياه فوق اتجاه سريان المياه بالنسبة لخزانات التحليل Up Stream of Septic Tanks . 50 متر علي الأقل في الأراضي الرملية . 30 متر في الأراضي الطينية. 100متر في حالة وجود تلوث الكيماوي .",
    "source_ref": "كود 02 · ص 9",
    "href": "/encyclopedia/v10/ch01/"
   },
@@ -8787,7 +8787,7 @@
    "front": "الخط الأول: قرى بحري قنا من ٦٠٠ مم إلى ٢٠٠ مم",
    "back": "الخط الأول يغذي قرى بحري قنا: يبدأ بقطر 600 مم ويتدرج إلى 200 مم، ويخدم إحدى عشرة قرية: نجع الجزيرة، الشيخ عيسى، المخادمة، القناوية، الأشراف البحرية، الغوصة، الحجيرات، الطوابية، جزيرة الطوابية، أولاد عمرو، النوافلة. ومع الخط خزان علوي سعة 1700 م³ بارتفاع 30 متر، ورافع أسفل الخزان حسب الضرورة.",
    "evidence_kind": "quote",
-   "evidence": "قرى نجع الجزيرة - الشيخ عيسى - المخادمة - القناوية - الأشراف البحرية - الغوصة - الحجيرات - الطوابية - جزيرة الطوابية - أولاد عمرو - النوافلة .",
+   "evidence": "لتغذية قرى بحري قنا ، يبدأ بقطر 600 مم ويتدرج إلى 200 مم وهى : قرى نجع الجزيرة - الشيخ عيسى - المخادمة - القناوية - الأشراف البحرية - الغوصة - الحجيرات - الطوابية - جزيرة الطوابية - أولاد عمرو - النوافلة . أنشأ خزانا علويا سعة 1700 م3 بارتفاع 30 متر + رافع أسفل الخزان حسب الضرورة .",
    "source_ref": "كود 02 · ص 56",
    "href": "/encyclopedia/v10/ch02/"
   },
@@ -8799,7 +8799,7 @@
    "front": "خزان الخط الأول: ١٧٠٠ م³ على ارتفاع ٣٠ متر",
    "back": "مع الخط الأول أنشئ خزان علوي سعة 1700 م³ بارتفاع 30 متر، ورافع أسفل الخزان حسب الضرورة. وهو أصغر من خزانات المدينة الثلاثة (5000 م³ لكل منها بارتفاع 57 متر)، لأن وظيفته تغذية قرى طرفية على خط متدرج القطر لا تغذية مدينة.",
    "evidence_kind": "quote",
-   "evidence": "أنشأ خزانا علويا سعة 1700 م3 بارتفاع 30 متر + رافع أسفل الخزان حسب الضرورة .",
+   "evidence": "يخرج من المحطة المذكورة خطان مواسير تغذية إلى مدينة قنا قطر كل منهما 700 مم من الزهر المرن ، كما أنشأ أيضا ثلاثة خزانات مياه علوية سعة كل منها 5000 م3 بارتفاع 57 متر ، كما يخرج من المدينة 2 خط قطر 600 مم لتغذية القرى المحيطة … أنشأ خزانا علويا سعة 1700 م3 بارتفاع 30 متر + رافع أسفل الخزان حسب الضرورة .",
    "source_ref": "كود 02 · ص 56",
    "href": "/encyclopedia/v10/ch02/"
   },
@@ -8811,7 +8811,7 @@
    "front": "الخط الثاني: قرى قبلي قنا",
    "back": "الخط الثاني يغذي قرى قبلي قنا: يبدأ بقطر 600 مم أيضا، ويخدم عشر قرى: الصالحية، نجع الشوبه، الشيخ ركاب، الجبلاوى، العيسلية، كرم عمران، أبنود، الأشراف القبلية، الكرادين، الهجانة. الخط الأول خدم إحدى عشرة قرية، والثاني عشرا، فيكون مجموع ما تخدمه الشبكة من القرى المحيطة 21 قرية.",
    "evidence_kind": "quote",
-   "evidence": "قرى الصالحية - نجع الشوبه - الشيخ ركاب - الجبلاوى - العيسلية - كرم عمران - أبنود - الأشراف القبلية - الكرادين - الهجانة .",
+   "evidence": "لتغذية قرى قبلي قنا ، يبدأ بقطر 600 مم أيضا وهى : قرى الصالحية - نجع الشوبه - الشيخ ركاب - الجبلاوى - العيسلية - كرم عمران - أبنود - الأشراف القبلية - الكرادين - الهجانات .",
    "source_ref": "كود 02 · ص 56",
    "href": "/encyclopedia/v10/ch02/"
   },
@@ -8835,7 +8835,7 @@
    "front": "التليين بالجير (عملية كلارك)",
    "back": "طريقة كلارك: إضافة جير محسوب فتترسب كربونات الكالسيوم والماغنسيوم، وتحويل البيكربونات لكربونات بهيدروكسيد الكالسيوم. المعادلة المطبوعة: Ca(HCO3)2 + Ca(OH)2 → 2CaCO3 + 2H2O. وفي التليين المعزز يرفع الرقم الهيدروجيني لـ10.6 على الأقل لإزالة المغنسيوم كمان.",
    "evidence_kind": "quote",
-   "evidence": "إضافة الجير من الطرق القديمة المستخدمة لتليين المياه التي تحتوي على صلابة مؤقتة. يتم إضافة كمية الجير المحسوبة و تترسب كربونات الكالسيوم والماغنسيوم.",
+   "evidence": "إضافة الجير من الطرق القديمة المستخدمة لتليين المياه التي تحتوي على صلابة مؤقتة. يتم إضافة كمية الجير المحسوبة و تترسب كربونات الكالسيوم والماغنسيوم. طريقة كلارك تزيل عسر الماء (الصلابة المؤقتة) عن طريق تحويل البيكربونات إلى كربونات. … في عملية التليين المعزز Enhanced Softening، يزداد الرقم الهيدروجيني بشكل أكبر في مرحلة ثانية، إلى 10.6 على الأقل لإزالة المغنسيوم أيضًا.",
    "source_ref": "كود 02 · ص 59",
    "href": "/encyclopedia/v10/ch03/"
   },
@@ -8847,7 +8847,7 @@
    "front": "بدائل عملية التليين بالجير والصودا",
    "back": "التليين بالجير الزائد على مرحلتين بيدي أقصى تليين: كالسيوم لحد من 30 إلى 40 مجم/لتر ومغنسيوم حوالي 10 مجم/لتر. والمرحلة الواحدة الانتقائية للكالسيوم تناسب مصادر عسر مغنسيومها 40 مجم/لتر أو أقل، وبتشيل صلابة الكالسيوم بس. والمعالجة المنقسمة Split Treatment بديل لما المغنسيوم أكثر من 40.",
    "evidence_kind": "quote",
-   "evidence": "تعتبر عملية إزالة الكالسيوم الانتقالية أحادية المرحلة Single-Stage مناسبة لمصادر المياه ذات عسر المغنسيوم 40 مجم / لتر أو أقل.",
+   "evidence": "توفر عملية تليين الجير الزائدة المكونة من مرحلتين أقصى تليين كامل. إنه قادر على إزالة صلابة الكالسيوم والمغنسيوم والصلابة غير الكربونية، وصولًا إلى حدود تتراوح من حوالي 30 إلى 40 مجم / لتر من صلابة الكالسيوم وحوالي 10 مجم / لتر من صلابة المغنسيوم. تعتبر عملية إزالة الكالسيوم الانتقالية أحادية المرحلة Single-Stage مناسبة لمصادر المياه ذات عسر المغنسيوم 40 مجم / لتر أو أقل.",
    "source_ref": "كود 02 · ص 59",
    "href": "/encyclopedia/v10/ch03/"
   },
@@ -9003,7 +9003,7 @@
    "front": "خزان الموازنة وضبط المياه قبل التخثير",
    "back": "تدفق المياه من حقل الآبار إلى خزان الموازنة غير منتظم، فيضاف الكلور ويضخ الهواء لقتل البكتيريا وإزالة أيونات الحديد والمنغنيز بالأكسدة. ثم تعدل حموضة المياه بجعلها تميل إلى الوسط القاعدي، أو إلى وسط حمضي ضعيف بين 5 و6,5، تهيئة لها للتخثير والترسيب.",
    "evidence_kind": "quote",
-   "evidence": "تعديل حموضة المياه : وذلك بجعل المياه تميل إلى الوسط القاعدي (وفي بعض المركبات تكون المياه ذات وسط حمضي ضعيف حيث يكون الأس الهيدروجيني pH بين 5 -6,5 وذلك لتهيئتها للتخثير والترسيب .",
+   "evidence": "تعديل حموضة المياه : وذلك بجعل المياه تميل إلى الوسط القاعدي وفي بعض المركبات تكون المياه ذات وسط حمضي ضعيف حيث يكون الأس الهيدروجيني pH بين 5 -6,5 وذلك لتهيئتها للتخثير والترسيب .",
    "source_ref": "كود 02 · ص 66",
    "href": "/encyclopedia/v10/ch04/"
   },
@@ -9663,7 +9663,7 @@
    "front": "الزيوليت الطبيعي مقابل المصنّع",
    "back": "الزيوليت الطبيعي أخضر اللون ولهذا يسمى الرمل الأخضر أو الجلوكونيت، وقدرته التبادلية محدودة نسبيًا. أما المصنّع وأشهره بيرموتيت فيُحضر من الفلسبار وطين الكاولين والصودا، وقيمته التبادلية تتراوح بين 35000 و40000 جم من الصلابة لكل متر مكعب، أي أعلى بكثير، لكن الرمل الأخضر أكثر وعورة وأشد مقاومة للهجوم العدواني.",
    "evidence_kind": "quote",
-   "evidence": "تتراوح قيمة تبادل الرمل الأخضر من 7000 إلى 9000 جم من الصلابة لكل م 3 من الزيوليت .",
+   "evidence": "تتراوح قيمة تبادل الرمل الأخضر من 7000 إلى 9000 جم من الصلابة لكل م 3 من الزيوليت . … تتراوح قيمة تبادل Permutit بين 35000 و 40000 جم من الصلابة لكل م 3 من الزيوليت - شكل (40)",
    "source_ref": "كود 02 · ص 93",
    "href": "/encyclopedia/v10/ch04/"
   },
@@ -9723,7 +9723,7 @@
    "front": "سمك طبقة الزيوليت ومعدل التدفق",
    "back": "أجهزة التنقية بالزيوليت تشبه مرشحات الرمل السريعة من نوع الضغط أو نوع الجاذبية، ويتراوح سمك طبقة الزيوليت فيها بين 75 و190 سم. والاتجاه المعتاد لتدفق المياه عبر السرير نحو 250 لترًا في الدقيقة لكل متر مربع من مساحة السرير، ويكون التدفق الهابط أكثر شيوعًا من الصاعد.",
    "evidence_kind": "quote",
-   "evidence": "يتراوح سمك طبقة الزيوليت من 75 سم إلى 190 سم.",
+   "evidence": "يتراوح سمك طبقة الزيوليت من 75 سم إلى 190 سم. … يبلغ المعدل المعتاد لتدفق المياه من خلال طبقة الزيوليت حوالي 250 لترًا في الدقيقة لكل متر مربع من مساحة السرير.",
    "source_ref": "كود 02 · ص 95",
    "href": "/encyclopedia/v10/ch04/"
   },
@@ -9951,8 +9951,8 @@
    "front": "لماذا UF هو الخيار الأفضل",
    "back": "أغشية الترشيح الفائق UF هي الخيار الأفضل للحفاظ على الكائنات الدقيقة والخميرة والجزيئات المعلقة، بينما الملاح والبروتينات والجزيئات العضوية الأصغر يمكن أن تمر عبر الغشاء.",
    "evidence_kind": "quote",
-   "evidence": "تعد أغشية الترشيح الفائق (UF) هي الخيار الأفضل للحفاظ بالكائنات الدقيقة والخميرة والجزيئات المعلقة ، بينما يمكن للملاح والبروتينات والجزيئات العضوية الأصغر أن تمر عبر الغشاء.",
-   "source_ref": "كود 02 · ص 107",
+   "evidence": "تعد أغشية الترشيح الفائق (UF) هي الخيار الأفضل للحفاظ بالكائنات الدقيقة والخميرة والجزيئات المعلقة ، بينما يمكن للأملاح والبروتينات والجزيئات العضوية الأصغر أن تمر عبر الغشاء.",
+   "source_ref": "كود 02 · التغذية بمياه الشرب في القرى والمجتمعات المنعزلة (وإزالة العسر) · ص 107",
    "href": "/encyclopedia/v10/ch04/"
   },
   {
@@ -10119,7 +10119,7 @@
    "front": "FilmTec NF: متانة وتنظيف عند pH ١ و١٣",
    "back": "تكملة مواصفات أغشية FilmTec NF من ص١١٢: تصل حرارتها إلى 45 درجة مئوية، ويمكن تنظيفها بشكل فعال عند درجة حموضة 1 و 13 حسب درجة الحرارة، وهي متينة وسهلة التنظيف وتمتاز بأداء مستقر على مدى عدة سنوات حتى في ظل ظروف التشغيل القاسية.",
    "evidence_kind": "quote",
-   "evidence": "بأداء مستقر على مدى عدة سنوات ، حتى في ظل ظروف التشغيل القاسية .",
+   "evidence": "حرارة تصل إلى 45 درجة مئوية ، يمكن تنظيفها بشكل فعال عند درجة حموضة 1 و 13 ، حسب درجة الحرارة . إنها متينة وسهلة التنظيف ، وتتميز بأداء مستقر على مدى عدة سنوات ، حتى في ظل ظروف التشغيل القاسية .",
    "source_ref": "كود 02 · ص 113",
    "href": "/encyclopedia/v10/ch04/"
   },
@@ -10167,7 +10167,7 @@
    "front": "التحلية وحد الأملاح المسموح: ٥٠٠ جزء بالمليون",
    "back": "التحلية عملية فصل وخفض نسبة الأملاح الذائبة في المياه المالحة إلى مستوى تصبح معه قابلة للاستعمال والشرب. وقد حُددت الأملاح الذائبة في المياه المحلاة بنسبة 500 جزء بالمليون لتكون النسبة المسموح بها دوليًا لجميع الاستعمالات المنزلية والصناعية والزراعية.",
    "evidence_kind": "quote",
-   "evidence": "التحلية هي عملية فصل و خفض نسبة الأملاح الذائبة في المياه المالحة إلى مستوى تصبح معه هذه المياه قابلة للاستعمال و الشرب .",
+   "evidence": "التحلية هي عملية فصل و خفض نسبة الأملاح الذائبة في المياه المالحة إلى مستوى تصبح معه هذه المياه قابلة للاستعمال و الشرب . وقد تم تحديد الأملاح الذائبة في المياه المحلاة بنسبة 500 جزء بالمليون لتكون النسبة المسموح بها دوليا لجميع الاستعمالات المنزلية , الصناعية و الزراعية.",
    "source_ref": "كود 02 · ص 113",
    "href": "/encyclopedia/v10/ch04/"
   },
@@ -10419,7 +10419,7 @@
    "front": "رابعاً: مرحلة التثبيت (مابعد المعالجة)",
    "back": "في هذه المرحلة تُضبط حموضة المياه العذبة الناتجة بالضبط الكيميائي للرقم الهيدروجيني pH برفعه من حوالي الرقم 5 إلى 7,5 (الكتاب يطبع الرقمين 5 و7.5). ويُضاف الكلور في هذه المرحلة أيضًا للحفاظ على المياه معقمة من الدقائق الحية والبكتيريا التي قد تصلها خلال فترات التخزين والضخ عبر الشبكة.",
    "evidence_kind": "quote",
-   "evidence": "ويتم خلال هذه المرحلة أيضا إضافة الكلور للحفاظ على المياه معقمة من الدقائق الحية والبكتيريا التي قد تصلها خلال فترات التخزين والضخ عبر الشبكة .",
+   "evidence": "يتم في هذه المرحلة ضبط حموضة المياه العذبة الناتجة من خلال عملية الضبط الكيميائية للرقم الهيدروجيني للمياه pH Adjustment برفعها من حوالي الرقم 5 الى 7.5 . ويتم خلال هذه المرحلة أيضا إضافة الكلور للحفاظ على المياه معقمة من الدقائق الحية والبكتيريا التي قد تصلها خلال فترات التخزين والضخ عبر الشبكة .",
    "source_ref": "كود 02 · ص 120",
    "href": "/encyclopedia/v10/ch04/"
   },
@@ -10453,9 +10453,9 @@
    "chapter": "ch04",
    "type": "spec",
    "front": "إزالة أكثر من ٧٥٪ وقياس مسامات الأغشية",
-   "back": "تعمل هذه الأغشية على إزالة أكثر من 75 بالمائة من الأملاح، إضافة إلى معظم أنواع العضويات والفيروسات (Virus) والجراثيم وغيرها من الملوثات الكيميائية، وتتراوح قياس مسامات الأنواع المختلفة من الأغشية بين أقل من 10 انغستروم إلى 100 ميكرون. (جملة نسبة الـ75٪ في الكتاب تنتهي بفاصلة لا بنقطة، فلذلك الاقتباس من الجملة التالية، والنسبة مثبتة في المتن من ص 120.)",
+   "back": "تعمل هذه الأغشية على إزالة أكثر من 75 بالمائة من الأملاح، إضافة إلى معظم أنواع العضويات والفيروسات (Virus) والجراثيم وغيرها من الملوثات الكيميائية، وتتراوح قياس مسامات الأنواع المختلفة من الأغشية بين أقل من 10 انغستروم إلى 100 ميكرون.",
    "evidence_kind": "quote",
-   "evidence": "تتراوح قياس مسامات الأنواع المختلفة من الأغشية بين اقل من 10 انغستروم الى 100 ميكرون.",
+   "evidence": "كما تعمل هذه الأغشية على إزالة أكثر من 75 بالمائة من الأملاح إضافة إلى معظم أنواع العضويات ، الحميات ، Virus ، الجراثيم و غيرها من الملوثات الكيميائية. تتراوح قياس مسامات الأنواع المختلفة من الأغشية بين اقل من 10 انغستروم الى 100 ميكرون.",
    "source_ref": "كود 02 · ص 120",
    "href": "/encyclopedia/v10/ch04/"
   },
@@ -10467,7 +10467,7 @@
    "front": "محاسن التناضح العكسي الخمسة",
    "back": "محاسن التناضح العكسي كما يسردها الكتاب: (1) تحلية الماء المالح بفصل المواد الصلبة الذائبة؛ (2) تقليل درجة تركيز المواد الصلبة الذائبة الكلية للماء الخام بنسبة إزالة تصل إلى 99%؛ (3) التخلص من المواد الحيوية والمواد الغروانية من الماء بنسبة إزالة تصل إلى 98%؛ (4) إزالة الخلايا الميكروبية من بكتيريا وفيروسات وغيرها بنسبة إزالة كلية؛ (5) إزالة معظم المواد الصلبة العضوية بنسبة إزالة قد تصل إلى 97%.",
    "evidence_kind": "quote",
-   "evidence": "تقلل من درجة تركيز المواد الصلبة الذائبة الكلية للماء الخام بنسبة إزالة تصل إلى 99 % .",
+   "evidence": "تقلل من درجة تركيز المواد الصلبة الذائبة الكلية للماء الخام بنسبة إزالة تصل إلى 99 % . -3 تتخلص من المواد الحيوية والمواد الغروانية من الماء بنسبة إزالة تصل إلى 98 % -4 إزالة الخلايا الميكروبية من بكتيريا وفيروسات وغيرها بنسبة إزالة كلية . -5 إزالة معظم المواد الصلبة العضوية بنسبة إزالة قد تصل إلى 97 %.",
    "source_ref": "كود 02 · ص 120",
    "href": "/encyclopedia/v10/ch04/"
   },
@@ -10875,8 +10875,8 @@
    "front": "نظرة عامة على تصميم ACTIFLO Softening",
    "back": "تم تصميم ACTIFLO Softening لزيادة تحسين جودة المياه، وهو يجمع في وحدة معالجة واحدة مدمجة بين عمليات التصفية والتليين لتقليل قلوية المياه وصلابتها. في الوقت نفسه تزيل العملية مكونات الماء الأخرى مثل السيليكا والمعادن الثقيلة والفلوريدات والفوسفات وكذلك المواد الصلبة العالقة الكلية TSS. وهو سريع وفعال وينتج مياه عالية الجودة.",
    "evidence_kind": "quote",
-   "evidence": "تتم تصميم ACTIFLO Softening لزيادة تحسين جودة المياه ، وهو يجمع في وحدة معالجة واحدة مدمجة بين عمليات التصفية والتليين لتقليل قلوية المياه وصلابتها.",
-   "source_ref": "كود 02 · ص 83",
+   "evidence": "تم تصميم ACTIFLO Softening لزيادة تحسين جودة المياه ، وهو يجمع في وحدة معالجة واحدة مدمجة بين عمليات التصفية والتليين لتقليل قلوية المياه وصلابتها.",
+   "source_ref": "كود 02 · التغذية بمياه الشرب في القرى والمجتمعات المنعزلة (وإزالة العسر) · ص 83",
    "href": "/encyclopedia/v10/ch05/"
   },
   {
@@ -10899,7 +10899,7 @@
    "front": "فوائد ACTIFLO Softening",
    "back": "الفوائد كما يسردها الكتاب: يشغل مساحة صغيرة جدًا (أصغر حتى 10 مرات من عمليات التليين التقليدية)؛ ارتفاع معدل الارتفاع High Rise Rate حتى 120 م/ساعة؛ التعديل والتحديث يمكن تنفيذه بسهولة في الخزانات الموجودة؛ تحسين الترسيب الكيميائي باستخدام أنبوب السحب Turbomix Draft Tube؛ يقلل من استهلاك المواد المخثرة Minimizes Coagulant Consumption نتيجة ترسيب المواد الصلبة مع كربونات الكالسيوم؛ الحمأة بنسبة تصل إلى 8% من المواد الصلبة الجافة، ويمكن أن تتكاثف بسهولة وتجفيفها من الماء؛ سهولة البدء في غضون دقائق قليلة؛ الأتمتة على مستوى المصنع Plant-Wide Automation: يمكن أن يكون ACTIFLO® Softening مؤتمتة بالكامل ودمجها في المصانع الحالية.",
    "evidence_kind": "quote",
-   "evidence": "يشغل مساحة صغيرة جدًا : ACTIFLO® Softening أصغر حتى 10 مرات من عمليات التليين التقليدية .",
+   "evidence": "يشغل مساحة صغيرة جدًا : ACTIFLO® Softening أصغر حتى 10 مرات من عمليات التليين التقليدية . ارتفاع معدل الارتفاع High Rise Rate : حتى 120 م / ساعة . … الحمأة بنسبة تصل إلى 8٪ من المواد الصلبة الجافة ؛ يمكن أن تتكاثف بسهولة وتجفيفها من الماء .",
    "source_ref": "كود 02 · ص 135",
    "href": "/encyclopedia/v10/ch05/"
   },
@@ -10911,7 +10911,7 @@
    "front": "مرشح المياه بالجاذبية: وسائط الترشيح وعمقها",
    "back": "مرشح المياه بالجاذبية يعمل على إزالة الجسيمات والكتل التي لا تستقر بالجانبية في عملية الترسيب. وأنواع الوسائط الحبيبية: الرمل + أنثراسايت – الكربون المنشط الحبيبي، ويتراوح عمق الوسائط من 24 إلى 72 بوصة – شكل (67) — ص 136.",
    "evidence_kind": "quote",
-   "evidence": "يعمل الترشيح على إزالة الجسيمات والكتل التي لا تستقر بالجانبية في عملية الترسيب .",
+   "evidence": "يعمل الترشيح علي إزالة الجسيمات والكتل التي لا تستقر بالجاذبية في عملية الترسيب . أنواع الوسائط الحبيبية : الرمل + أنثراسايت - الكربون المنشط الحبيبي . يتراوح عمق الوسائط من 24 إلى 72 بوصة . - شكل (67) .",
    "source_ref": "كود 02 · ص 135",
    "href": "/encyclopedia/v10/ch05/"
   },
@@ -10923,8 +10923,8 @@
    "front": "التعريف بفوائد الفلاتر المختلفة",
    "back": "قائمة الفلاتر وفوائدها كما يسردها الكتاب: مرشح التعادل Calcite Neutralizer Filter لعلاج المياه الحامضية؛ مرشح الكربون Carbon Filter أكسدة الحديد والمنجنيز في الماء بالكلور وتحويلهما إلى هيدروكسيد الحديديك وثاني أكسيد المنجنيز؛ مرشحات الرمل الأخضر Greensand Filter أكسدة وإزالة الحديد والمنجنيز الذائب وكبريتيد الهيدروجين والزرنيخ والراديوم والملوثات عند التلامس؛ مرشح الرواسب Sediment Filter إزالة الرواسب والجزيئات الصلبة؛ مرشح إزالة الحديد Iron Filter؛ مرشح Pro-OX Iron Filter إزالة الحديد والمنجنيز والرواسب؛ مليّن الماء Water Softener؛ مرشح النترات Nitrate Filter إزالة النترات من المياه؛ مرشح بيرم Birm Filter من الفلاتر المؤكسدة (Oxidizing Filters) لتقليل مركبات الحديد والمنجنيز الذائبة.",
    "evidence_kind": "quote",
-   "evidence": "يعمل مليّن الماء على معالجة الماء العسر عن طريق إزالة الكالسيوم والمغنيسموم وبعض الكاتيونات المعدنية الأخرى في الماء العسر . يتم حجز الأيونات المعدنية التي تسبب صلابة وتلقًا بواسطة الراتنج داخل النظام ويتم استبدالها بأيونات الصوديوم والبوتاسيوم .",
-   "source_ref": "كود 02 · ص 102",
+   "evidence": "يعمل مليّن الماء على معالجة الماء العسر عن طريق إزالة الكالسيوم والمغنيسموم وبعض الكاتيونات المعدنية الأخرى في الماء العسر . يتم حجز الأيونات المعدنية التي تسبب صلابة وتلقًا لمنزلك بواسطة الراتنج داخل النظام ويتم استبدالها بأيونات الصوديوم والبوتاسيوم .",
+   "source_ref": "كود 02 · التغذية بمياه الشرب في القرى والمجتمعات المنعزلة (وإزالة العسر) · ص 102",
    "href": "/encyclopedia/v10/ch05/"
   },
   {
@@ -11127,7 +11127,7 @@
    "front": "مقارنة الاستهلاك: ١٥٠ لترا في المملكة المتحدة و١٠٠ في الدول النامية",
    "back": "الوثيقة تقيس الإنتاج بالاستهلاك: المياه المطلوبة للفرد في المملكة المتحدة 150 لترا في اليوم (أي تمد 600000 فرد يوميا)، وفي الدول النامية 100 لتر في اليوم (أي تمد مليون نسمة يوميا). الفرق في الرقم يفسر لماذا يكون نفس الإنتاج كافيا هنا وغير كاف هناك.",
    "evidence_kind": "quote",
-   "evidence": "وتقدر المياه المطلوبة للفرد في المملكة المتحدة بمقدار 150 لتر / يوم . أي تمد 600000 فرد / يوم .",
+   "evidence": "وتقدر المياه المطلوبة للفرد في المملكة المتحدة بمقدار 150 لتر / يوم . أي تمد 600000 فرد / يوم . المياه المطلوبة للفرد في الدول النامية = 100 لتر / يوم . أي تمد 1 مليون نسمة / يوم .",
    "source_ref": "كود 02 · ص 140",
    "href": "/encyclopedia/v10/ch06/"
   },
@@ -11163,7 +11163,7 @@
    "front": "حجم خزان التحلية: ٨ ملايين متر مكعب",
    "back": "من الأبعاد السابقة: حجم المياه = 3.14 × 500 × 500 × 10 = 8 مليون متر مكعب. والوثيقة تقارنه بالإنتاج 100000 م³ في اليوم، فتكون عملية ملء الخزان كل 80 يوم.",
    "evidence_kind": "quote",
-   "evidence": "حجم المياه = 3,14 × 500 × 500 × 10 = 8 مليون متر مكعب .",
+   "evidence": "حجم المياه = 3,14 × 500 × 500 × 10 = 8 مليون متر مكعب . ولو أن الإنتاج = 100000 م3 / يوم . تكون عملية ملء الخزان كل 80 يوم .",
    "source_ref": "كود 02 · ص 140",
    "href": "/encyclopedia/v10/ch06/"
   },
@@ -11355,7 +11355,7 @@
    "front": "القرص الجديد: خيط ١ مم ومن ٦ إلى ٨ لترات للمتر المربع",
    "back": "من أرقام النموذج الثاني: النظام الجديد يستخدم خيطا قطبيا بقطر 1 ملم لنقل المياه المالحة إلى قرص التبخر، ويمتص هذا القرص أكثر من 94% من ترددات الطيف الشمسي بأكمله، والجهاز الجديد المبكر قادر حاليا على إنتاج من 6 إلى 8 لترات من المياه المحلاة لكل متر مربع من المساحة السطحية كل يوم.",
    "evidence_kind": "quote",
-   "evidence": "يستخدم النظام الجديد خيطا قطبيا بقطر 1 ملم لنقل المياه المالحة إلى قرص التبخر، حيث يتم احتجاز المياه النقية وتتدفق الأملاح جانبا باستخدام طاقة الشمس.",
+   "evidence": "يستخدم النظام الجديد خيطًا قطبيًا بقطر 1 ملم لنقل المياه المالحة إلى قرص التبخر، حيث يتم احتجاز المياه النقية وتتدفق الأملاح جانبًا باستخدام طاقة الشمس. يمتص هذا القرص أكثر من 94% من ترددات الطيف الشمسي بأكمله لذلك فهو يعمل مهما كانت خصائص الضوء الشمسي المتوفر. … أن الجهاز الجديد المبكر قادر حاليًا على إنتاج 8-6 لترات من المياه المحلاة لكل متر مربع من المساحة السطحية كل يوم.",
    "source_ref": "كود 02 · ص 150",
    "href": "/encyclopedia/v10/ch06/"
   },
@@ -11367,7 +11367,7 @@
    "front": "منصة هليوفلوت: ١٠٠ متر و٣٢٨ قدما",
    "back": "النموذج الثالث: الألواح الشمسية تطفو فوق سطح البحيرات والخزانات، وقد طور الباحثون الآن في النمسا بارجة نموذجية محملة بخلايا شمسية قادرة على التعامل مع موجات المحيط المتقلبة بشكل خطير، تعتمد المنصات التي يبلغ ارتفاعها 100 متر (328 قدما) على نظام تعويم جديد يسمى Heliofloat.",
    "evidence_kind": "quote",
-   "evidence": "الألواح الشمسية تطفو فوق سطح البحيرات والخزانات ، وقد طور الباحثون الآن في النمسا بارجة نموذجية محملة بخلايا شمسية قادرة على التعامل مع موجات المحيط المتقلبة بشكل خطير .",
+   "evidence": "الألواح الشمسية تطفو فوق سطح البحيرات والخزانات، وقد طور الباحثون الآن في النمسا بارجة نموذجية محملة بخلايا شمسية قادرة على التعامل مع موجات المحيط المتقلبة بشكل خطر. تعتمد المنصات التي يبلغ ارتفاعها 100 متر (328 قدمًا) على نظام تعويم جديد يسمى Heliofloat، والذي يمكن الألواح الشمسية من الانزلاق مع تضخم البحر والاستمرار في إنتاج الكهرباء.",
    "source_ref": "كود 02 · ص 150",
    "href": "/encyclopedia/v10/ch06/"
   },
@@ -11415,7 +11415,7 @@
    "front": "الطاقة الفعلية ١٢٠ جول للجرام مقابل ٢٫٤ النظرية",
    "back": "النص يفصل بين حرارة التبخير النظرية (٢٫٤ جول للجرام) والطاقة الفعلية اللازمة لتنقية جرام واحد من الماء محلاة، وهي ١٢٠ جول. وبالقسمة على هذا الرقم يعطي كمية المياه المحلاة في اليوم = ١٠٠ مليون لتر أي ١٠٠٠٠٠ م٣ / يوم. الأرقام كلها من ص١٤٠.",
    "evidence_kind": "quote",
-   "evidence": "الطاقة الفعلية اللازمة لتنقية 1 جم من الماء محلاة = 120 جول .",
+   "evidence": "الطاقة اللازمة لـ 1 جم من الماء حتي يتبخر = 30 + 540 كالوري - أي تساوي 2,4 جول . وفي حالة الطاقة المستعادة الخارجة بنسبة 20 % . الطاقة الفعلية اللازمة لتنقية 1 جم من الماء محلاة = 120 جول . كمية المياه المحلاة في اليوم = 12 10 × 12 ÷ 120 = 100 مليون لتر أي 100000 م3 / يوم .",
    "source_ref": "كود 02 · ص 140",
    "href": "/encyclopedia/v10/ch06/"
   },
@@ -11499,7 +11499,7 @@
    "front": "النموذج السادس: شكل (٨٠) محطة شمسية عائمة في اليابان",
    "back": "النموذج السادس يحمل شكل (80): «يتم بناء أكبر محطة للطاقة الشمسية العامة في العالم في اليابان». وتُبنى المنشأة على خزان سد ياماكورا جنوب شرق طوكيو في اليابان، وتُنتج 13.7 ميجاوات (MW) من الطاقة، بتركيب حوالي 51000 لوح كهروضوئي تغطي مساحة تبلغ حوالي 180.000 متر مربع (حوالي 44.5 فدان) من المساحة (مثل 18 ملعب كرة قدم). وقبلها على الصفحة شكل (79) «يمكن استخدام التكنولوجيا الجديدة لبناء مزارع شمسية في البحر»: صورة تخيّلية لألواح شمسية عائمة على سطح البحر. والشكلان تعليقهما بلا جملة تامة في حالة (79)، ولذلك الاقتباس من متن النموذج.",
    "evidence_kind": "quote",
-   "evidence": "وسيتم تركيب حوالي 51000 لوح كهروضوئي مغطاة لتغطية مساحة تبلغ حوالي 180.000 متر مربع (حوالي 44.5 فدان) من المساحة (مثل 18 ملعب كرة قدم) .",
+   "evidence": "سيتم بناء المنشأة على خزان سد ياماكورا إلى جنوب شرق طوكيو في اليابان، وسيتم إنتاج 13.7 ميجاوات (MW) من الطاقة وسيتم تركيب حوالي 51000 لوح كهروضوئي مغطاة لتغطية مساحة تبلغ حوالي 180.000 متر مربع (حوالي 44.5 فدان) من المساحة (مثل 18 ملعب كرة قدم).",
    "source_ref": "كود 02 · ص 152",
    "href": "/encyclopedia/v10/ch06/"
   },
@@ -11547,7 +11547,7 @@
    "front": "٩٨٪ من مياه العالم في المحيط و٧٣٪ يسكنون السواحل",
    "back": "يشير بارنارد إلى أن هذا يرجع إلى أن 98% من مياه العالم توجد في المحيط، وأن 73% من سكان العالم يعيشون في المناطق الساحلية، حيث تكون مياه الآبار عرضة لأن تصبح معدنة الملوحة. وبالإضافة إلى ذلك فإن عمليات السحب لمحطات تحلية المياه بالطاقة الشمسية البعيدة عن الساحل باهظة الثمن، كما أن مزارع المياه الشمسية الساحلية القادمة على الآبار لا تجهد طبقات المياه الجوفية. وركزت المنظمة غير الربحية على توفير الإضاءة التي تعمل بالطاقة الشمسية للمدارس بدون كهرباء على أمل أن يفتح هذا فرصًا تعليمية للفتيات في البلدان النامية.",
    "evidence_kind": "quote",
-   "evidence": "وأن 73% من سكان العالم يعيشون في المناطق الساحلية ، حيث تكون مياه الآبار عرضة لأن تصبح معدنة الملوحة .",
+   "evidence": "وأشار بارنارد إلى أن هذا يرجع إلى أن 98% من مياه العالم توجد في المحيط، وأن 73% من سكان العالم يعيشون في المناطق الساحلية، حيث تكون مياه الآبار عرضة لأن تصبح معدنة الملوحة.",
    "source_ref": "كود 02 · ص 154",
    "href": "/encyclopedia/v10/ch06/"
   },
@@ -11568,8 +11568,8 @@
    "vol": "v10",
    "chapter": "ch06",
    "type": "number",
-   "front": "٢٦٥٠ منشأة شمسية في سبعة عشر دولة وقصة كيونجا",
-   "back": "قامت شركة GivePower بتركيب 2650 منشأة للطاقة الشمسية في القرى عبر سبعة عشر دولة مختلفة لمؤسسات مثل المدارس الابتدائية والعيادات الطبية، وتنقل GivePower صيانتها وتشغيلها إلى المجتمعات المحلية. وإحدى هذه المجتمعات كانت كيونجا في كينيا، وهي بلدة ساحلية بالقرب من الحدود مع الصومال؛ ولكن بينما كان يجري تركيب نظام الطاقة الشمسية لاحظ المهندسون أن الناس لديهم حاجة أكثر إلحاحًا من الكهرباء: بعد 5 سنوات من الجفاف لم يكن لديهم مياه نظيفة للشرب أو الاستحمام فيها، وكانت المياه قليلة الملوحة التي كانوا يستخدمونها تسبب المرض وأمراضًا أخرى. لذلك اخترع فريق GivePower محطة تحلية تعمل بالطاقة الشمسية يمكن وضعها داخل حاويات شحن قياسية بطول 20 قدمًا. وصفحة 155 تحمل شكل (83) مرة ثانية بصورة لخزانات ماء أسطوانية تحت مظلة ألواح شمسية، وتعليق «محطة تحلية المياه بالطاقة الشمسية».",
+   "front": "٢٦٥٠ منشأة شمسية في سبعة عشر دولة",
+   "back": "قامت شركة GivePower بتركيب 2650 منشأة للطاقة الشمسية في القرى عبر سبعة عشر دولة مختلفة لمؤسسات مثل المدارس الابتدائية والعيادات الطبية، وتنقل GivePower صيانتها وتشغيلها إلى المجتمعات المحلية. وصفحة 155 تحمل شكل (83) مرة ثانية بصورة لخزانات ماء أسطوانية تحت مظلة ألواح شمسية، وتعليق «محطة تحلية المياه بالطاقة الشمسية».",
    "evidence_kind": "quote",
    "evidence": "قامت شركة GivePower بتركيب 2650 منشأة للطاقة الشمسية في القرى عبر سبعة عشر دولة مختلفة لمؤسسات مثل المدارس الابتدائية والعيادات الطبية.",
    "source_ref": "كود 02 · ص 155",
@@ -11583,7 +11583,7 @@
    "front": "٢٤ ساعة و٧٠٠٠٠ لتر و٢٠٠ مليون ساعة",
    "back": "يمكن نشر تقنية تحلية وتنقية المياه التي تعمل بالطاقة الشمسية بسرعة في المناطق الساحلية حول العالم التي تعاني من نقص المياه النظيفة. وبفضل تخزين البطارية المدمج يمكنها العمل على مدار 24 ساعة في اليوم لتحويل ما يصل إلى 70000 لتر من المياه قليلة الملوحة أو المالحة إلى مياه شرب نظيفة وصحية يوميًا. ولا يساعد النظام في الحد من الأمراض التي تنتقل عن طريق المياه فحسب، بل له تأثير تحولي على الاقتصاد المحلي، وخاصة النساء اللائي يضطررن في كثير من الأحيان إلى قضاء معظم ساعات استيقاظهن في الحمل. وتقدّر اليونيسف أن النساء في إفريقيا يقضين 200 مليون ساعة في اليوم في نقل المياه. ويواجه ثلاثة من كل عشرة أشخاص في العالم تحديات ندرة المياه التي تهدد حياتهم مع استمرار أزمة المياه العالمية في النمو بمعدل ينذر بالخطر.",
    "evidence_kind": "quote",
-   "evidence": "بفضل تخزين البطارية المدمج ، يمكنها العمل على مدار 24 ساعة في اليوم لتحويل ما يصل إلى 70000 لتر من المياه النظيفة.",
+   "evidence": "بفضل تخزين البطارية المدمج ، يمكنها العمل على مدار 24 ساعة في اليوم لتحويل ما يصل إلى 70000 لتر من المياه النظيفة. … تقدّر اليونيسف أن النساء في إفريقيا يقضين 200 مليون ساعة في اليوم في نقل المياه .",
    "source_ref": "كود 02 · ص 155",
    "href": "/encyclopedia/v10/ch06/"
   },
@@ -12533,6 +12533,18 @@
    "evidence_kind": "quote",
    "evidence": "In the West (e.g., west of the 100th meridian), the prior appropriation doctrine is generally used.",
    "source_ref": "كود 273 · ص 26",
+   "href": "/encyclopedia/v11/ch09/"
+  },
+  {
+   "id": "V11.9.010",
+   "vol": "v11",
+   "chapter": "ch09",
+   "type": "concept",
+   "front": "سحب المياه الجوفية تنظّمه الولايات، والإفراط في الضخ له ثمن معروف",
+   "back": "سحب المياه الجوفية في الولايات المتحدة تنظّمه الولايات، لا سلطة اتحادية.\nومع تزايد الطلب على المياه الجوفية زاد الانتباه إلى احتمال الإفراط في ضخ بعض الأحواض، وما ينتج عنه من ارتفاع تكاليف الضخ، والحاجة إلى آبار أعمق، وهبوط الأرض، وتداخل ماء البحر.\nوهذا هو سياق الفصل الذي تُقرأ فيه اللوائح: القاعدة الاتحادية غائبة، والحوض هو وحدة القرار، وثمن الإفراط يُدفع في الضخ والأرض معًا.",
+   "evidence_kind": "quote",
+   "evidence": "Groundwater withdrawal in the United States is regulated by the states. As groundwater demand has increased over time, more attention has been given to the potential for certain groundwater basins to be over-pumped, leading to increased pumping costs, the need for deeper wells, land subsidence, and seawater intrusion.",
+   "source_ref": "كود 273 · ص 24 · الفصل 9 · Regulatory Environment",
    "href": "/encyclopedia/v11/ch09/"
   },
   {
@@ -14704,7 +14716,7 @@
    "back": "تسمية الصرف معقّدة وتطوّرت من ظروف مثل مصدر الماء المطلوب نقله، ومتى وأين تُنشأ المجاري، ووظيفتها. فالمجاري قد تكون سطحية أو تحت سطحية، مفتوحة أو من المواسير، وتُنشأ مع تطوير المشروع أو مؤجَّلة. وقد تتكون أحيانًا من آبار (تغذية أو تخفيف أو ضخّ) وقد تقع تحت تصنيفات وظيفية مختلفة.",
    "evidence_kind": "quote",
    "evidence": "Drains may be either surface or subsurface, open or pipe, constructed concurrently with project development or deferred. They sometimes consist of wells (recharge, relief, or pumped) and may fall within various functional classifications:",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7 · ص 8",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7 · ص 8 · الباب I — INTRODUCTION",
    "href": "/encyclopedia/v13/ch07/"
   },
   {
@@ -14716,7 +14728,7 @@
    "back": "الصرف السطحي هو إزالة الماء من سطح الأرض. والمواقف التي قد تُوجب الحاجة إليه: هطول زائد، أو ماء يُطبَّق في الري، أو فواقد من قنوات النقل ومنشآت التخزين، أو ماء تسرَّب من مياه جوفية على منسوب أعلى. والتحكم في الماء السطحي يتم عادةً بتوفير قنوات تُسهّل إزالته.",
    "evidence_kind": "quote",
    "evidence": "Surface drainage is the removal of water from the surface of the land. Situations which may produce the need for surface drainage include excess precipitation, water applied in irrigation, losses from conveyance channels and storage facilities, or water which has seeped from ground water at a higher elevation. Control of surface water is normally accomplished by providing channels to facilitate removal.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7(a) · ص 8",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7(a) · ص 8 · الباب I — INTRODUCTION",
    "href": "/encyclopedia/v13/ch07/"
   },
   {
@@ -14728,7 +14740,7 @@
    "back": "الصرف تحت السطحي هو إزالة أو التحكم في الماء الجوفي، وإزالة أو التحكم في الأملاح، باستخدام الماء كوسيلة نقل. والمواقف التي قد تُوجب الحاجة إليه: رشح من الهطول أو الري، أو تسرّب من قنوات أو مجاري أو مسطحات مائية على منسوب أعلى، أو تسرّب من خزانات حاملة تحت ضغط (artesian). وعمومًا يُعدّ صرفًا تحت سطحي أيّ مجرى أو بئر يُصمَّم للتحكم في الماء الجوفي أو خفضه.",
    "evidence_kind": "quote",
    "evidence": "Subsurface drainage is the removal or control of ground water and the removal or control of salts, using water as the vehicle.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7(b) · ص 8",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7(b) · ص 8 · الباب I — INTRODUCTION",
    "href": "/encyclopedia/v13/ch07/"
   },
   {
@@ -14740,7 +14752,7 @@
    "back": "المجاري المفتوحة قنوات سطح الماء فيها مكشوف. ومجاري المواسير هي مواسير مدفونة أيًّا كانت مادتها أو مقاسها أو شكلها. وتنطبق عمومًا كل تسميات أنواع المجاري الأخرى على المفتوحة وعلى مواسير الصرف. ومقاس المجرى وغرضه وحالة التربة الفيزيائية والطبوغرافيا وتباعد المجاري المطلوب وتكاليف التشغيل والصيانة السنوية هي ما يحكم بدرجة كبيرة اختيار المفتوح أو الماسورة.",
    "evidence_kind": "quote",
    "evidence": "Open drains are channels with an exposed water surface. Pipe drains are buried pipe regardless of material, size, or shape.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7(c) · ص 8",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7(c) · ص 8 · الباب I — INTRODUCTION",
    "href": "/encyclopedia/v13/ch07/"
   },
   {
@@ -14752,7 +14764,7 @@
    "back": "الصرف المؤجَّل هو ما يُوفَّر بعد إنشاء أعمال المشروع وبدء الري. وتأجيل إنشاء هذه المجاري ضروري عادةً لصعوبة تحديدها وتصميمها بدقة قبل ري الأراضي وظهور مشكلة الصرف. ويُستخدم المصطلح أكثر في الصرف تحت السطحي، لأن الحاجة إلى مجاري سطحية تُنشأ كجزء من أعمال المشروع الأولية أكثر وضوحًا.",
    "evidence_kind": "quote",
    "evidence": "Deferred drainage is that which is provided after project works have been constructed and the irrigation has begun. The deferral of construction of such drains usually is necessary because of the difficulty of locating and designing them accurately before the lands are irrigated and the drainage problem becomes evident.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7(d) · ص 8",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7(d) · ص 8 · الباب I — INTRODUCTION",
    "href": "/encyclopedia/v13/ch07/"
   },
   {
@@ -14764,7 +14776,7 @@
    "back": "تُحسب سرعة الجريان في مجرى الصرف بمعادلة مانينج: v = (1.486/n)·r^(2/3)·s^(1/2)، حيث v السرعة بالقدم في الثانية، وr نصف القطر الهيدروليكي بالقدم، وs ميل المجرى بالقدم لكل قدم، وn معامل الخشونة. وللسرعة بالمتر في الثانية تُحذف 1.486 من المعادلة، وتصبح v = (1/n)·r^(2/3)·s^(1/2) بصيغة القياس المتري، حيث r بالمتر وs بالمتر لكل متر.",
    "evidence_kind": "quote",
    "evidence": "v = (1.486/n) r^(2/3) s^(1/2) ... (metric form) v = (r^(2/3) s^(1/2))/n",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-18 · ص 190",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-18 · ص 190 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch07/"
   },
   {
@@ -14776,7 +14788,7 @@
    "back": "أقصى السرعات المسموحة في المجاري المفتوحة بحسب قوام التربة: الطين ١٫٢ م/ث (٤٫٠ قدم/ث) · الطمي الرملي ٠٫٨ م/ث (٢٫٥ قدم/ث) · الرمال الناعمة ٠٫٥ م/ث (١٫٥ قدم/ث).",
    "evidence_kind": "quote",
    "evidence": "Clay 1.2 (4.0) / Sandy loam 0.8 (2.5) / Fine sands 0.5 (1.5)",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-19 · ص 190",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-19 · ص 190 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch07/"
   },
   {
@@ -14788,7 +14800,7 @@
    "back": "في بعض الترب قد يلزم تحليل لقوة السحب (tractive force) لتحديد استقرار قناة الصرف. والهدف إنشاء قناة مستقرة نسبيًا لا تنحر ولا تكون عرضة لترسيب كميات غير مرغوبة من الطمي. ويجب دائمًا استخدام أقصى ميل مسموح في ظروف التضاريس والتربة القائمة، بشرط أن تبقى السرعة تحت الحد الذي يسبب نحرًا معتبرًا من عاصفة مدتها ٥ سنوات. وحيث تكون ميول السطح شديدة يجب توفير منشآت للتحكم في السرعات.",
    "evidence_kind": "quote",
    "evidence": "In some soils, a tractive force analysis may be necessary to determine the stability of the drainage channel. The objective is to construct a relatively stable channel which will neither erode nor be subject to deposition of objectionable amounts of sediment. The maximum permissible gradient under given topographic and soil conditions should always be used, provided the velocity is kept below that which would cause significant erosion from a 5-year storm.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-19 · ص 190",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-19 · ص 190 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch07/"
   },
   {
@@ -14799,8 +14811,8 @@
    "front": "جدول جاهز: المساحة ونصف القطر الهيدروليكي لخنادق V صغيرة",
    "back": "الجدول ٥-٦أ يعطي المساحة المقطعية A ونصف القطر الهيدروليكي r لخنادق صغيرة على شكل V، في أربعة ميول جانبية: ١٫٥:١ و٢:١ و٢٫٥:١ و٣:١، وعمق من ٠ إلى ١ متر، وعرض قاع من ٠٫٠ إلى ٠٫٤ متر. الجدول يُقرأ مباشرة من صورته، ولم تُنقل خلاياه هنا. والنسخة الإنجليزية المقابلة هي الجدول ٥-٦ب.",
    "evidence_kind": "quote",
-   "evidence": "Table 5-6a.--Cross-sectional area and hydraulic radius for small V-shaped ditches (metric units).",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · جدول 5-6a · ص 191",
+   "evidence": "Table 5-6a.--Cross-sectional area and hydraulic radius for small V-shaped ditches (metric units). Drawing 103-D-682. 1½:1 SIDE SLOPES · 2:1 SIDE SLOPES · 2½:1 SIDE SLOPES · 3:1 SIDE SLOPES · DEPTH (meters) 0.0 0.1 0.2 0.3 0.4 · 0 · 1",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · جدول 5-6a · ص 191 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch07/"
   },
   {
@@ -14812,7 +14824,7 @@
    "back": "كل الأراضي المروية تقريبًا تحتاج في النهاية إلى مجارٍ متباعدة. والتباعد الصحيح مهم لكنه صعب حيث الخبرة الحقلية غير كافية أو معدومة. والتباعد الذي يكون كفئًا وفعّالًا واقتصاديًا يعتمد على النظر الكامل في: عمق المجرى · العمق إلى طبقة حاجزة قليلة النفاذية · التوصيل الهيدروليكي والمردود النوعي للتربة · عمق التهوية المطلوب لنمو النبات · أثر ممارسات الري على الرشح العميق · طول موسم الري · عدد الريات · كمية الرشح العميق · الظروف المناخية · جودة ماء الري.",
    "evidence_kind": "quote",
    "evidence": "Spacing of drains that will be efficient, effective, and economical depends upon the full consideration of such factors as: depth of drain, depth to a slowly permeable barrier, hydraulic conductivity and specific yield of the soil, required depth of soil aeration for plant growth, effects of irrigation practices on deep percolation, length of irrigation season, number of irrigations, amount of deep percolation, climatic conditions, and irrigation water quality.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-1 · ص 147",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-1 · ص 147 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch07/"
   },
   {
@@ -14824,7 +14836,7 @@
    "back": "معظم طرق تقدير تباعد المجاري تجريبية وطُوِّرت لخصائص منطقة بعينها. وبعضها مبني على افتراض جريان في حالة استقرار حيث لا يتغير العمود الهيدروليكي مع الزمن، وبعضها يفترض جريانًا عابرًا يتغير فيه العمود مع الزمن. وطبيعة الهطول وممارسات الري تقتضي أن يتبع تخزين الماء الجوفي وتصريفه نظامًا عابرًا غير مستقر.",
    "evidence_kind": "quote",
    "evidence": "Most methods for estimating drain spacing are empirical and were developed to meet specific characteristics of a particular area. Some methods are based on assumptions of steady-state flow conditions where the hydraulic head does not vary with time. Other methods assume transient flow conditions where the hydraulic head changes with time. The very nature of precipitation and irrigation practices dictates that storage and discharge of ground water follow a transient or nonsteady-state flow regimen.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-1 · ص 147",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-1 · ص 147 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch07/"
   },
   {
@@ -14836,7 +14848,7 @@
    "back": "في الخمسينيات طوّر مكتب الاستصلاح طريقة لتقدير تباعد المجاري مبنية على ظروف الجريان العابر، تربط سلوك منسوب الماء الجوفي بالزمن وبتباعد المجاري. وصحة الطريقة يبيّنها التقارب الوثيق بين التباعد وقيم الهبوط الفعلية وبين القيم المتوقعة.",
    "evidence_kind": "quote",
    "evidence": "In the 1950's, the Bureau of Reclamation developed a method for estimating drain spacing based on transient flow conditions that relates the behavior of the water table to time and drain spacing. The validity of this method is demonstrated by the close correlation between actual spacing and drawdown values, and the corresponding predicted values.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-2 · ص 147",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-2 · ص 147 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch07/"
   },
   {
@@ -14848,7 +14860,7 @@
    "back": "عمق الجريان هو متوسط عمق الجريان الذي ينقل الماء إلى المجرى. وكما في الشكل ٥-٤، فإن D يساوي المسافة من الطبقة الحاجزة إلى المجرى، زائد نصف المسافة من المجرى إلى منتصف منسوب الماء الجوفي في بداية أي فترة تصريف: D = d + y₀/2.",
    "evidence_kind": "quote",
    "evidence": "The flow depth is the average flow depth transmitting water to the drain. As shown on figure 5-4, D is equal to the distance from the barrier to the drain, plus one-half the distance from the drain to the midpoint water table at the beginning of any drainout period, D = d + y0/2.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-4(f) · ص 154",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-4(f) · ص 154 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch07/"
   },
   {
@@ -14860,7 +14872,7 @@
    "back": "الاشتقاق النظري لحالة وجود المجاري أعلى الطبقة الحاجزة بُني على افتراض أن المسافة من المجرى إلى الحاجز d كبيرة بالمقارنة بارتفاع منتصف منسوب الماء الجوفي y₀. وفي التحقق من صلاحية الشكل ٥-٤ دلت الدراسات على أنه عندما d/y₀ ≤ ٠٫١٠ تُجرى حسابات التباعد كأن المجاري على الحاجز، وعندما d/y₀ ≥ ٠٫٨٠ تُجرى كأن المجاري أعلى الحاجز. ويمكن رسم عائلة منحنيات بين المنحنيين أو استخدام برنامج حاسب لقيم d/y₀ بين ٠٫١٠ و٠٫٨٠، لكن الحاجة إلى أي من هذين التحسينين في التطبيق العملي غير ضرورية.",
    "evidence_kind": "quote",
    "evidence": "In verifying the applicability of figure 5-4, studies have indicated when d/y0 ≤ 0.10, the spacing computations should be made as if the drains were located on the barrier, and when d/y0 ≥ 0.80, the computations should be made as if the drains were located above the barrier.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-4(f) · ص 154",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-4(f) · ص 154 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch07/"
   },
   {
@@ -14872,7 +14884,7 @@
    "back": "تباعد المجاري L هو المسافة بين مجاري متوازية، لكنه لا يُحسب مباشرة بهذه الطريقة: قيم L يجب أن تُفرَض حتى يُسفِر الحل بالمحاولة والخطأ عن تراكم سنوي لمنسوب الماء الجوفي وانحدار يتعادلان في حدود مقبولة. وهذه الحالة الناتجة تُعرَّف بأنها حالة اتزان ديناميكي.",
    "evidence_kind": "quote",
    "evidence": "Values of L must be assumed until a solution by trial and error results in annual water table buildup and decline that will offset each other within acceptable limits. This resulting condition is defined as a state of dynamic equilibrium.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-4(g) · ص 154",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-4(g) · ص 154 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch07/"
   },
   {
@@ -14884,7 +14896,7 @@
    "back": "عندما يتجه الماء الجوفي نحو المجرى يتقارب قرب المجرى، وهذا التقارب يسبب فقدًا في العمود في نظام الماء الجوفي ويجب حسابه في تباعد المجاري؛ فالشكل ٥-٤ لا يحسب فقد التقارب عندما يكون المجرى أعلى الحاجز، والتباعد المستخرج منه يكون أكبر من اللازم. وطريقة حساب فقد التقارب التي طوّرها المهندس الهولندي هوخود تعتبر الفقد في العمود اللازم للتغلب على التقارب داخل حساب التباعد الأساسي، ب استخدام عمق مكافئ d′ بدل العمق المقيس d في حساب D = d + y₀/2.",
    "evidence_kind": "quote",
    "evidence": "A method of accounting for convergence loss, developed by the Dutch engineer Hooghoudt, considers the loss in head required to overcome convergence in the primary spacing calculation. His method accounts for this head loss by using an equivalent depth, d', to replace the measured depth, d, in the calculation of D = d + y0/2.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-5 · ص 154",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-5 · ص 154 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch07/"
   },
   {
@@ -14896,7 +14908,7 @@
    "back": "بمعادلة دونان: L² = (4)(3.05)(1.49)/0.0009 = ٢٠٢٠٠ م² (٢١٧٠٠٠ قدم²)، ومنها L = ١٤٢ مترًا (٤٦٦ قدمًا)، مقابل ١٢٥ مترًا (٤١٠ أقدام) بطريقة الجريان العابر في القسم ٥-٩. والمثال يبيّن أن الطريقتين لا تعطيان نفس التباعد.",
    "evidence_kind": "quote",
    "evidence": "L2 = (4)(3.05)(1.49)/0.0009 = 20,200 m2 (217,000 ft2) and L = 142 meters (466 feet) as compared to 125 meters (410 feet) by the transient flow method in section 5-9.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-11 · ص 171",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-11 · ص 171 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch07/"
   },
   {
@@ -14908,7 +14920,7 @@
    "back": "الطريقة المستقرّة لا تعطي بالضرورة نفس تباعد طرق الجريان العابر، وهذا متوقع لأن Qd قيمة تجريبية. لكنها تعطي تباعدًا قريبًا بدرجة معقولة للاستخدام في التقديرات السريعة أو كتقريب أول جيد لطريقة الجريان العابر. والتباعدات الضيقة جدًا المحسوبة بالطريقة المستقرّة وُجدت غير صالحة بسبب مشكلات في الافتراض الأساسي لظروف الاستقرار. والتباعدات الناتجة عنها يجب تصحيحها للتقارب بالطرق الموصوفة في القسم ٥-٥.",
    "evidence_kind": "quote",
    "evidence": "The previous examples show that the steady-state method does not necessarily result in the same drain spacings as the transient flow methods. Because Qd is an empirical value, this result is expected. The steady-state method does, however, give spacings which are reasonably close for use where quick estimates are needed or as good first approximations for the transient flow method. Very narrow spacings calculated by the steady-state method have been found invalid because of problems with the basic assumption of steady-state conditions. The drain spacings obtained using the steady-state method should be corrected for convergence, using the methods previously described in section 5-5.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-11 · ص 171",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-11 · ص 171 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch07/"
   },
   {
@@ -14920,7 +14932,7 @@
    "back": "تصريف المجاري المتباعدة يُحسب بمعادلتين: للمجاري أعلى الطبقة الحاجزة qp = 2πK·y₀·D / (86400·L)، وللمجاري على الحاجز qp = 4K·H² / (86400·L). وqp تصريف الجانبين لكل وحدة طول من المجرى بالمتر المكعب في الثانية لكل متر (أو القدم المكعبة في الثانية لكل قدم)؛ وy₀ أو H أقصى ارتفاع لمنسوب الماء الجوفي فوق بطن المجرى بالمتر (أو القدم)؛ وK متوسط التوصيل الهيدروليكي الموزون لقطاع التربة بين أقصى منسوب وبين الحاجز أو المجرى بالمتر (أو القدم) في اليوم؛ وD متوسط عمق الجريان.",
    "evidence_kind": "quote",
    "evidence": "qp = 2πKy0D / 86,400L (for drains above a barrier) ... qp = 4KH2 / 86,400L (for drains on a barrier)",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-12 · ص 171",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-12 · ص 171 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch07/"
   },
   {
@@ -14932,7 +14944,7 @@
    "back": "في مرحلة تخطيط مشروع الري يجب النظر في أثر الرشح من القنوات والترع غير المبطنة على متطلبات الصرف؛ فإذا كانت البطانة لازمة ولم تُنفَّذ فقد تُحتاج مجارٍ إضافية لحماية المحاصيل المجاورة. ولتقييم فوائد تقليل الرشح إلى الماء الجوفي يجب معرفة مقدار هذا الرشح، ويمكن تحديد أثر التبطين على متطلبات الصرف وعمل مقارنة تكلفة بين تبطين القناة وإنشاء المجاري. ومتطلبات الصرف قد تنقص بالتبطين وقد تُلغى في بعض الحالات. لكن التبطين لا يسمح بافتراض أن الرشح انتهى، لأن أفضل بطانة تسمح عادةً ببعض الرشح؛ وأثر التبطين يعتمد على قدرة التكوين على توصيل الماء بالنسبة لمعدلات الرشح.",
    "evidence_kind": "quote",
    "evidence": "The drainage requirement may be reduced by lining the canals and in some instances may be eliminated. Lining of a canal does not permit the assumption that seepage is eliminated because even the best lining usually permits some seepage. The effect of canal lining on the drainage requirement will depend upon the capability of the formation to convey water in relation to the seepage rates.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-13 · ص 173",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-13 · ص 173 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch07/"
   },
   {
@@ -14944,7 +14956,7 @@
    "back": "تُصمَّم المجاري على مجموع الإضافات: q = qp + qu، حيث q وحدات التصريف الحجمية لكل وحدة زمن لكل وحدة طول من المجرى، وqp التدفق الناتج عن الرشح العميق، وqu التدفق الناتج عن تدفق باطني من خارج المنطقة أو عن رشح من مسطحات مائية سطحية.",
    "evidence_kind": "quote",
    "evidence": "q = qp + qu (5) ... q = cubic units of flow per unit of time per unit length of drain; qp = flow in above units due to deep percolation; and qu = flow in above units due to underflow from outside the area or due to seepage from surface water bodies.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-13 · ص 173",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-13 · ص 173 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch07/"
   },
   {
@@ -14956,7 +14968,7 @@
    "back": "تصريف q في المعادلة ٥، المحدَّد لكل وحدة طول من الماسورة، يُستخدم في المعادلة Q = q·L حيث Q التصريف بوحدات حجمية في الثانية عند نهاية ماسورة طولها L. وهذه المعادلة صالحة لطول ماسورة L يخدم مساحة يمكن ريّها في نحو يومين. وإذا كانت q أقصى معدل تصريف لكل وحدة طول، فالمعادلة تعطي التصريف لفترة ارتفاع المنسوب فقط، وفي أي وقت آخر يكون معدل التصريف أقل من الأقصى.",
    "evidence_kind": "quote",
    "evidence": "The discharge q in equation 5, determined for each unit length of pipe, can be used in the formula Q = qL, where Q is the discharge in cubic units per second at the end of a pipe L units long. This formula for Q is applicable for a length of pipe, L, which serves an area that can be irrigated within about 2 days.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-13 · ص 173",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-13 · ص 173 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch07/"
   },
   {
@@ -14968,7 +14980,7 @@
    "back": "بما أن المجاري المغلقة في الأراضي المروية تُوضع عادةً على عمق معتبر تحت سطح الأرض، فقدرة الماسورة على حمل حمل الردم اعتبار مهم. والخرسانة والطين يُصنعان بعدة مقاوميات، فتصميم المقاومية الصحيحة ضروري لضمان دوام المجرى وللاستخدام الاقتصادي للماسورة. والأحمال في الشكل ٥-٢٧ مبنية على معادلة مارستون كما في الشكل ٥-٢٩، وعروض الخنادق تُقاس عند أعلى الماسورة وتُستخدم سواء كانت جوانب الخندق رأسية أو مائلة. ويُستخدم معامل أمان ١٫٥ لتحديد مقاومية ماسورة الخرسانة أو الطين المطلوبة عندما تُحدَّد المقاوميات بالاختبار الفيزيائي.",
    "evidence_kind": "quote",
    "evidence": "The loads are based on Marston's formula as shown on figure 5-29. Note that trench widths are measured at the top of the pipe, and these values are used whether the trench sides are vertical or sloping. A nomograph for solving the Marston formula for rigid pipe is given on figure 5-28. A safety factor of 1.5 should be used to determine the strength of concrete or clay pipe required when strengths are determined by physical testing.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-46(a) · ص 229",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-46(a) · ص 229 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch08/"
   },
   {
@@ -14980,7 +14992,7 @@
    "back": "الجدول ٥-٩ يعطي مقاومة السحق المسموحة لمختلف المواسير الموضوعة في غلاف حصوي. أما الماسورة غير الموضوعة في غلاف حصوي فيُستخدم ٧٥ بالمئة فقط من هذه القيم. والقيم الجدولية تفترض أن ينتج عن الغلاف الحصوي فراش من الدرجة C، وهو فراش مشكَّل ملائم للجزء السفلي من الماسورة؛ وإذا توفّر فراش من درجة أخرى يمكن تعديل القيم الجدولية وفقًا لذلك.",
    "evidence_kind": "quote",
    "evidence": "Table 5-9 shows the allowable crushing strength of various pipe laid in a gravel envelope. For pipe not laid in a gravel envelope, only 75 percent of these values should be used. The tabular values shown in table 5-9 assume that a class C bedding will result when using a gravel envelope.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-46(b) · ص 229",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-46(b) · ص 229 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch08/"
   },
   {
@@ -14991,8 +15003,8 @@
    "front": "مثال محلول: ماسورة ٢٥٠ مم تحت ردب ٢٫٦ م — الحمل ٢١٨٩ كجم/م",
    "back": "مثال من الدليل: ماسورة خرسانية بقطر ٢٥٠ مم (١٠ بوصات) وعمق ردم فوقها ٢٫٦ م (٨٫٦ قدم). ولماسورة ٢٥٠ مم بغلاف حصوي ١٠٠ مم (٤ بوصات) يكفي خندق بعرض ٦١٠ مم (٢٤ بوصة)، لكن الأرض غير مستقرة، فقُدِّر عرض خندق ٠٫٨ م (٢٫٥ قدم) عند أعلى الماسورة، ومادة الردم تربة سطحية مشبعة بوزن ١٧٦٠ كجم/م³ (١١٠ رطل/قدم³). ومن الشكل ٥-٢٧، لغطاء ٢٫٦ م (٨٫٥ قدم) يكون الحمل: (1990)(1.1) = ٢١٨٩ كجم لكل متر طولي (١٤٧٢ رطل لكل قدم طولي).",
    "evidence_kind": "quote",
-   "evidence": "From figure 5-27, for a 2.6-meter (8.5-foot) cover, the load is: (1990)(1.1) = 2,189 kilograms per linear meter (1,472 pounds per linear foot)",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-46 · ص 229",
+   "evidence": "Example: Assume the preliminary design indicates a 250-millimeter (10-inch) diameter concrete pipe is required and the depth of backfill over the pipe will be 2.6 meters (8.6 feet). For a 250-millimeter (10-inch) pipe with a 100-millimeter (4-inch) gravel envelope, a 610-millimeter (24-inch) wide ditch should be satisfactory; however, this ground is not expected to be stable, so a ditch width of 0.8 meter (2.5 feet) at top of the pipe is estimated. The backfill material will be saturated topsoil weighing 1,760 kilograms per cubic meter (110 pounds per cubic foot). From figure 5-27, for a 2.6-meter (8.5-foot) cover, the load is: (1990)(1.1) = 2,189 kilograms per linear meter (1,472 pounds per linear foot)",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-46 · ص 229 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch08/"
   },
   {
@@ -15004,7 +15016,7 @@
    "back": "يُوضع نحو ٠٫٣ متر (قدم واحد) من الردم بعناية فوق الغلاف قبل بدء أعمال الردم العامة، لضمان ألا يسقط الردم مباشرة على الغلاف الحصوي فيسبب إزاحة الماسورة أو انهيارها. ولا يجوز أن يكون مفتوحًا أكثر من نحو ٣٠٠ متر (١٠٠٠ قدم) من الخندق في أي وقت، ويُقلَّل هذا الطول في الترب غير المستقرة إلى ٨ أمتار (٢٥ قدمًا) أو أقل. ولا تُسمح صخور أكبر من ١٣٠ مم (٥ بوصات) في القطر داخل ٠٫٣ متر (قدم) فوق الماسورة، ولا كتل تراب متجمدة داخل ١٫٢ متر (٤ أقدام) فوقها.",
    "evidence_kind": "quote",
    "evidence": "About 0.3 meter (1 foot) of fill should be carefully placed over the envelope before starting the general backfilling operations. This procedure ensures that backfill material does not drop directly onto the gravel envelope causing pipe displacement or failure. No more than about 300 meters (1,000 feet) of trench should be open at any one time. In unstable soils, this open trench length should be reduced to 8 meters (25 feet) or less. Rocks larger than 130 millimeters (5 inches) in diameter should not be permitted within 0.3 meter (1 foot) above the pipe, and frozen earth clods should not be permitted within 1.2 meters (4 feet) above the pipe.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-42 · ص 226",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-42 · ص 226 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch08/"
   },
   {
@@ -15015,8 +15027,8 @@
    "front": "الدمك تحت الطرق والمجاري — ١ متر أسفل القاع",
    "back": "الدمك الخاص للردم غير مطلوب إلا حيث تعبر مواسير الصرف أسفل مجاري ري أو صرف سطحي أو طرق. وفي هذه المواضع يُدمك ردم التراب إلى عمق ١ متر (٣ أقدام) أسفل قاع المجرى أو جسم الطريق المعبور، ويستمر الدمك على أطوال من الخندق بحيث لا يحدث هبوط أو نحر تحت الطريق أو المجرى. وأعلى ٠٫٦ متر (قدمان) من الخندق في الحقل يُردم بتربة سطحية كانت قد عُزلت أثناء الحفر.",
    "evidence_kind": "quote",
-   "evidence": "Special compaction of the backfill is not required except where pipe drains cross below irrigation or surface water drainage ditches or roads. At these locations, earth backfill should be compacted to a depth of 1 meter (3 feet) below the bottom of the ditch or roadbed being crossed. The compaction should be carried for such lengths along the trench that settlement or erosion under the road or ditch will not occur.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-42 · ص 226",
+   "evidence": "Special compaction of the backfill is not required except where pipe drains cross below irrigation or surface water drainage ditches or roads. At these locations, earth backfill should be compacted to a depth of 1 meter (3 feet) below the bottom of the ditch or roadbed being crossed. The compaction should be carried for such lengths along the trench that settlement or erosion under the road or ditch will not occur. The top 0.6 meter (2 feet) of a trench in a field should be backfilled with topsoil that has been laid aside during the excavation of the trench.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-42 · ص 226 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch08/"
   },
   {
@@ -15028,7 +15040,7 @@
    "back": "تُوضع المناهل في مواسير الصرف لتكون صناديق وصل، ومصائد طمي ورمال، وآبار مشاهدة، ومنشآت قياس تصريف، ومداخل للمجرى لأعمال الصيانة، ولتسهيل تحديد موقع المجرى. ولا توجد معايير محددة لتباعد المناهل؛ وعمومًا تُستخدم عند نقاط الوصل في المجرى أو عند التغييرات الكبيرة في الاتجاه في مجاري التجميع والفروع. ولا تُشترط المناهل عند كل وصلة من مجاري التخفيف أو الاعتراض المتقاربة (أقل من ٢١٠ أمتار / ٧٠٠ قدم)، ولا تُستخدم عادةً عند تغيّر الميل إذا صار الميل أشد.",
    "evidence_kind": "quote",
    "evidence": "Manholes are located in pipe drains to serve as junction boxes, silt and sand traps, observation wells, discharge measurement facilities, entrances to the drain for maintenance, and to permit easy location of the drain. There are no set criteria for the spacing of manholes. In general, a manhole should be used at junction points on a drain or at major changes in alignment on collector and suboutlet drains. Manholes are not required at every junction of closely spaced [less than 210 meters (700 feet)] relief or interceptor drains or collector drains.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-43 · ص 226",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-43 · ص 226 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch08/"
   },
   {
@@ -15040,7 +15052,7 @@
    "back": "تمتد المناهل بحد أدنى ٣٠٠ مم (١٢ بوصة) وحد أقصى ٦٠٠ مم (٢٤ بوصة) فوق سطح الأرض الطبيعية لتسهيل التعرف عليها، وتُوضع في صفوف الأسوار أو في مواضع بعيدة عن الطريق إن أمكن. ولا يُشترط منهل أو فتحة تنظيف عند الطرف الأعلى من الخط، لكن يجب سدّ هذا الطرف، ويُسجَّل موضع الطرف المسدود في دفاتر الحقل وفي المخططات التنفيذية.",
    "evidence_kind": "quote",
    "evidence": "Manholes should extend a minimum of 300 millimeters (12 inches) and a maximum of 600 millimeters (24 inches) above the natural ground surface for easy recognition. They should be placed in fence rows or at other out-of-the-way locations if at all possible. Neither a manhole nor a cleanout is required at the upper end of a line, but this end of the line must be plugged.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-43 · ص 226",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-43 · ص 226 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch08/"
   },
   {
@@ -15052,7 +15064,7 @@
    "back": "يجب أن يكون قاع المنهل نحو ٤٥٠ مم (١٨ بوصة) أسفل قاع ماسورة التصريف، لتكوين مصيدة تلتقط أي مخلفات قد تدخل الخط. وعند إتمام مجرى جديد تُنظَّف كل المصائد وتُركَّب أغطية المناهل، وتُنظَّف المصائد دوريًا كبند صيانة.",
    "evidence_kind": "quote",
    "evidence": "The base of the manhole should be about 450 millimeters (18 inches) below the bottom of the effluent pipe to form a trap that will catch any debris that may enter the line. Upon completion of a new drain, all traps should be cleaned out and the manhole covers set. Traps should also be cleaned periodically as a maintenance item.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-43 · ص 227",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-43 · ص 227 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch08/"
   },
   {
@@ -15064,7 +15076,7 @@
    "back": "لتعويض فواقد العمود داخل المنهل، جرت العادة على توفير هبوط في منسوب البطن بين ماسورتي الدخول والخروج. والممارسة مُرضية لكنها غير لازمة تمامًا، وأحيانًا تخلق مشكلات في الأراضي المستوية حيث يجب أن تكون خطوط الميل أكبر من ميول سطح الأرض. وفي هذه الحالة يمكن وضع أعلى ماسورتي الدخول والخروج على نفس المنسوب: فإذا أظهرت بيانات التصميم أن ماسورة الدخول على سعتها الكاملة عند المنهل، يُزاد مقاس ماسورة الخروج فيتوفر الهبوط اللازم في الماسورة الأكبر. وإذا لم يكن تغيير المقاس لازمًا عند المنهل، فلا ماسورة منهما على سعتها الكاملة، ويبقى فقد العمود القليل المطلوب متاحًا في السعة غير المستخدمة.",
    "evidence_kind": "quote",
    "evidence": "To compensate for the head losses within a manhole, the general practice has been to provide a drop at the invert elevation between the inlet and outlet pipes. This practice is satisfactory but not absolutely necessary and sometimes creates problems on level lands where the gradelines have to be greater than the gradients of the land surface. For this condition, the top of the inlet and outlet pipes can be placed at the same elevation.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-43 · ص 227",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-43 · ص 227 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch08/"
   },
   {
@@ -15076,7 +15088,7 @@
    "back": "عمومًا لا يُسمح للماء السطحي بدخول مجرى مغلق، لكن في بعض الحالات قد يلزم التخلص من كميات صغيرة من الماء السطحي بهذه الطريقة، وحتى حينها تُتخذ احتياطات خاصة لإزالة حمل الحشائش والطمي. وقد يسمح الوضع الطبوغرافي بأن يصب مجرى مفتوح مباشرة في المجرى المغلق، لكن الأكثر شيوعًا أن يصب في منهل. وفي الحالتين تُتخذ كل احتياطة ممكنة لمنع دخول مادة قد تسدّ المجرى المغلق؛ والحد الأدنى أن يُركَّب مصب شبكي ذاتي التنظيف في المجرى المفتوح يمنع دخول الصخور الكبيرة والأخشاب والمخلفات، ويُوفَّر حوض ترسيب إذا كان الماء يحمل كميات معتبرة من الطمي.",
    "evidence_kind": "quote",
    "evidence": "In general, surface water should not be allowed to enter a closed drain. In some instances, however, it may be necessary to dispose of small amounts of surface water in this manner. Even then, special precautions should be taken to remove weed and silt load from the surface water.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-44 · ص 227",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-44 · ص 227 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch08/"
   },
   {
@@ -15088,7 +15100,7 @@
    "back": "طرف المخرج للمجرى المغلق، إن لم يُحمَ جيدًا، يُنحَر بفعل ماء التصريف؛ وهذا النحر يجعل المجرى يخرج عن المنسوب والاتجاه الصحيحين ويخلق مشكلات صيانة مكلفة، وقد يحدث انسداد كامل للمخرج أيضًا. ولمنع الخروج عن الاتجاه يُوضع ٣٫٦ إلى ٤٫٦ متر (١٢ إلى ١٥ قدمًا) من مواسير CMP ثقيلة الجدار مغطاة بالأسفلت أو بالبوليمر عند طرف المخرج، وتُستخدم أيضًا مواسير البولي إيثيلين عالي الكثافة المضلعة لمخارج أنظمة الصرف. وتُركَّب شبكة على الماسورة لمنع دخول القوارض، وبعض المخارج تحتاج صمامات قلابية لمنع دخول التصريفات العالية من المجرى المفتوح إلى ماسورة الصرف.",
    "evidence_kind": "quote",
    "evidence": "To prevent misalignment, 3.6 to 4.6 meters (12 to 15 feet) of heavy-gauge, asphalt-dipped, or polymer-coated CMP should be placed at the outlet end of closed drains. Corrugated, high-density polyethylene pipe is also used for drain system outlets. A screen should be placed on the pipe to keep rodents from entering. Some drain outlets require flap valves to keep high flows in the open drain from entering the pipe drain.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-45 · ص 227",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-45 · ص 227 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch08/"
   },
   {
@@ -15100,7 +15112,7 @@
    "back": "تُصمَّم ماسورة الصرف على الجريان ممتلئة، باستخدام معادلات الإضافة الجوفية في القسمين ٥-١٢ و٥-١٣. ولا يُنصح بماسورة قطرها الداخلي أقل من ١٠٠ مم (٤ بوصات)، ومقاس ١٠٠ مم يُستخدم فقط في الأعالي العليا من المجرى التي لن تكون لها متطلبات مستقبلية للتوسعة أو التفرعات.",
    "evidence_kind": "quote",
    "evidence": "Using the formulas for ground-water accretion given in sections 5-12 and 5-13, the pipe drain is designed to run full. Pipe with less than a 100-millimeter (4-inch) inside diameter is not recommended. The 100-millimeter (4-inch) size should be used only in the upper reaches of a drain that will not have future requirements for extensions or branches.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-47 · ص 237",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-47 · ص 237 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch08/"
   },
   {
@@ -15112,7 +15124,7 @@
    "back": "تُحدَّد مقاسات المواسير بحسابات تشمل التصريف المطلوب والميل الهيدروليكي، وبمعرفة التصريف المطلوب وميل الخط يُستخرج المقاس من منحنيات الشكل ٥-٣١ المبنية على معادلة مانينج بالمعادلة ١٤ في القسم ٥-١٨ بمعامل n = ٠٫٠١٥. وهذه القيمة مُرضية للمجاري المنشأة من الخرسانة والطين والبلاستيك المضلع حتى قطر نحو ٣٠٠ مم (١٢ بوصة). وتزداد قيم n للمواسير البلاستيكية المضلعة الأكبر: ٠٫٠١٨ لمقاسي ٣٠٠ و٣٧٥ مم (١٢ و١٥ بوصة)، و٠٫٠٢٠ لمقاسي ٤٥٠ و٦٠٠ مم (١٨ و٢٤ بوصة).",
    "evidence_kind": "quote",
    "evidence": "These curves are based on Manning's formula, equation (14) in section 5-18, using n = 0.015. This value has been found satisfactory for drains constructed with concrete, clay, and corrugated plastic pipe up to about 300-millimeter (12-inch) diameter. Manning's n values should be increased for larger diameter corrugated plastic pipe. An n value of 0.018 is recommended for 300- and 375-millimeter (12- and 15-inch) pipe and an n value of 0.020 for 450- and 600-millimeter (18- and 24-inch) pipe.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-47 · ص 237",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-47 · ص 237 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch08/"
   },
   {
@@ -15124,7 +15136,7 @@
    "back": "الأحمال الواردة تفترض وضع الماسورة دون أي شدّ للتضليع. وقد لوحظ أن شدًّا بنسبة ١٥ بالمئة يسبب انهيار الماسورة عندما تكون الجساءة أكثر من ضعف ما تحدده مواصفات مكتب الاستصلاح. ومواصفات المكتب تحدّ شدّ الماسورة عند التركيب بأقل من ٥ بالمئة.",
    "evidence_kind": "quote",
    "evidence": "The above loadings assume that the pipe is laid without any stretching of the corrugations. Fifteen percent stretch has been observed to cause collapse of the pipe when the stiffness was more than double that specified by Reclamation specifications. Reclamation specifications limit stretching of pipe upon installation to less than 5 percent.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-47 · ص 237",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-47 · ص 237 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch08/"
   },
   {
@@ -15135,8 +15147,8 @@
    "front": "مثال حساب مقاسات المواسير — من ٦ بوصات إلى ١٠ بوصات",
    "back": "الجدول ٥-١٠ مثال حساب مقاسات مواسير لمشروع Upper John Day، نظام الصرف Member 26-13-34 D، بتاريخ ١١ مايو ١٩٩٢. أعمدة الجدول: المحطات · الطول · معدل الإضافة · الإضافات للطول المحدد · مجموع الإضافات حتى الطرف السفلي · الميل · مقاس الماسورة بالبوصة من الشكل ٥-٣١ب. ومقاسات المواسير في المثال: ٦ بوصات في أربعة أطوال، ثم ٨ بوصات، ثم ١٠ بوصات عند الطرف السفلي.",
    "evidence_kind": "quote",
-   "evidence": "Table 5-10.--Sample pipe-sizing computation. Project Upper John Day - Drain System Member 26-13-34 D. Date May 11, 1992 - Computed by GDS",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · جدول 5-10 · ص 238",
+   "evidence": "Table 5-10.--Sample pipe-sizing computation. Project Upper John Day - Drain System Member 26-13-34 D. Date May 11, 1992 - Computed by GDS · Col. 1 Col. 2 Col. 3 Col. 4 Col. 5 Col. 6 Col. 7 Sta. to sta. Length q Q Qf Slope Pipe size · 19+00-14.90 410 .000379 .155 .155 .001 6 · 14+90-10+100 490 .000095 .047 .202 .002 6 · 7+50-0+00 750 .000189 .142 .142 .001 6 · 5+25-0+00 525 .000189 .099 .099 .001 6 · 10+00-5+00 500 .000095 .048 .491 .003 8 · 5+00-0+00 500 .000095 .048 .539 .002 10",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · جدول 5-10 · ص 238 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch08/"
   },
   {
@@ -15148,7 +15160,7 @@
    "back": "سعة مواسير الصرف يجب أن تكون عادةً كافية لحمل الإضافة الجوفية فقط. أما مواسير التجميع والمخارج فيجب أن تحمل أيضًا التصريفات الواصلة إليها من مجارٍ أخرى. وفي الحالة النادرة التي تصبّ فيها مجارٍ مفتوحة في مواسير صرف، تُصمَّم المواسير على الجريان نصف ممتلئ فقط، شاملًا التصريف القادم من المجاري المفتوحة.",
    "evidence_kind": "quote",
    "evidence": "The capacity of pipe drains usually has to be sufficient to carry ground-water accretion only. Collector and outlet pipe drains must, of course, also carry the flows delivered to them by other drains. In the rare case where open drains discharge into pipe drains, the pipe drains should be designed to run only half full, including the flow from the open drains.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-48 · ص 238",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-48 · ص 238 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch08/"
   },
   {
@@ -15160,7 +15172,7 @@
    "back": "مناطق كثيرة تحتاج صرفًا ولا يوجد لها مخرج بالجاذبية، ويمكن صرفها بمحطات ضخ بتكلفة معقولة، كما تُستخدم محطات الضخ لتوفير ميل كافٍ في أنظمة المواسير. والمجاري تُحفر بعمق ٢٫٧ إلى ٣ أمتار (٩ إلى ١٠ أقدام) بتكلفة اقتصادية، لكن التكلفة تزيد بسرعة للأعماق الأكبر؛ وبحفر المجاري إلى نحو ٣ أمتار (١٠ أقدام) ثم رفع الماء ١٫٢ أو ١٫٥ متر (٤ أو ٥ أقدام) تتوفر ميول كافية في المساحات الكبيرة المستوية. وخطوات تصميم حوض التجميع ومحطة الضخ: (أ) تحديد أقصى تدفق داخل إلى الحوض · (ب) تحديد مقدار التخزين المطلوب · (ج) تحديد معدل الضخ · (د) تحديد مناسيب البدء والتوقف والتصريف · (هـ) تحديد نوع التخزين المطلوب · (و) اختيار المضخة ووحدة الطاقة.",
    "evidence_kind": "quote",
    "evidence": "Drains can be excavated 2.7 to 3 meters (9 to 10 feet) deep at an economical cost, but the cost increases rapidly for greater depths. By excavating drains to about 3 meters (10 feet) and then pumping the water up 1.2 or 1.5 meters (4 or 5 feet), adequate grades can be obtained in large, flat areas.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-49 · ص 238",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-49 · ص 238 · الباب V — DESIGN AND CONSTRUCTION",
    "href": "/encyclopedia/v13/ch08/"
   },
   {
