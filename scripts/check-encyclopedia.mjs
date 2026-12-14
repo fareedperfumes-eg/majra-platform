@@ -423,7 +423,15 @@ if (!argTarget || argTarget === "--all") {
   } catch {}
   console.log("");
   console.log("══════════════════════════════════════════════════════════");
-  console.log(`  OK: ${greenAll} · NOT_MEASURED: ${nomesAll} · FAIL: ${redAll} · منهم ${citationOnly} إسناد خارجي   (من ${chAll} فصلًا · معروف مسبقًا: ${redChapters.length - newRed.length})`);
+  // الحالة التالتة لازم تتقرا من أول سطر: «مش متقاس» مش نجاح ومش فشل — سببها إن الصفحات
+  // المبنية مش موجودة. السطر القديم (OK: 0 · NOT_MEASURED: 197) كان بيتقرا فشل.
+  if (nomesAll === chAll && chAll > 0) {
+    console.log(`  مش متقاس — ${chAll} فصل كلهم محتاجين بناء. مفيش صفحة مبنية نقيس عليها، فمفيش حكم.`);
+    console.log(`  شغّل الباني الأول: npm run prebuild && npx next build — وبعدها البوابة بتقيس.`);
+  } else {
+    console.log(`  OK: ${greenAll} · NOT_MEASURED: ${nomesAll} · FAIL: ${redAll} · منهم ${citationOnly} إسناد خارجي   (من ${chAll} فصلًا · معروف مسبقًا: ${redChapters.length - newRed.length})`);
+    if (nomesAll > 0 && greenAll === 0 && redAll === 0) console.log(`  ⚠ كل الفصول مش متقاسة — محتاج بناء قبل الحكم.`);
+  }
   try { const mf = path.join(root, "docs/catalog-missing-file.csv");
     const n = fs.readFileSync(mf, "utf8").replace(/^\uFEFF/, "").split("\n").filter(l => l.trim()).length - 1;
     if (n > 0) console.log(`  حالة missing_file: ${n} صف في كتالوج المكتبة — بيوعد بوثيقة مش موجودة (مفيش ملف، مفيش بصمة). مش «بيانات ناقصة»، ومش وثيقة.`);

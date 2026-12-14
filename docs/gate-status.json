@@ -208,7 +208,7 @@
  "fail_chapters": [],
  "citation_only": 1,
  "origin_main_sha": "e297cdd9a28104a8e7809082c0853beac5b4d64d",
- "checker_sha256": "b57a4ca141cd12ca934c9d622fd57e2af762b14f53ff98af2aff6cd568bf1d2d",
+ "checker_sha256": "2eba7fda61586b4c5b52b3d2abc70e7896faa99cd13be57b1ab25e2f86f2945d",
  "baselines": {
   "check-offsets": {
    "fail": 424,
