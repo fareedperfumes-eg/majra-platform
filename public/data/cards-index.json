@@ -1,13 +1,13 @@
 {
  "generated_from": "content/encyclopedia/*/*/cards.json",
- "total": 9994,
- "parsed": 7193,
+ "total": 10008,
+ "parsed": 7207,
  "not_document": 2787,
  "unresolved": 14,
  "malformed": 0,
  "by_scheme": {
   "section_page": 1756,
-  "book_page": 5243,
+  "book_page": 5257,
   "composite": 91,
   "appendix_page": 48,
   "sheet": 17,
@@ -14205,6 +14205,19 @@
    "unresolved_reason": ""
   },
   {
+   "card_id": "V10.5.039",
+   "volume": "v10",
+   "chapter": "ch05",
+   "source_ref": "كود 02 · ص 71",
+   "printed_page_raw": "71",
+   "printed_page_kind": "page",
+   "code": "02",
+   "printed_page": "71",
+   "page_scheme": "book_page",
+   "parse_status": "parsed",
+   "unresolved_reason": ""
+  },
+  {
    "card_id": "V10.5.001",
    "volume": "v10",
    "chapter": "ch05",
@@ -14777,6 +14790,19 @@
    "unresolved_reason": ""
   },
   {
+   "card_id": "V10.6.063",
+   "volume": "v10",
+   "chapter": "ch06",
+   "source_ref": "كود 02 · ص 137",
+   "printed_page_raw": "137",
+   "printed_page_kind": "page",
+   "code": "02",
+   "printed_page": "137",
+   "page_scheme": "book_page",
+   "parse_status": "parsed",
+   "unresolved_reason": ""
+  },
+  {
    "card_id": "V10.6.007",
    "volume": "v10",
    "chapter": "ch06",
@@ -14869,6 +14895,19 @@
   },
   {
    "card_id": "V10.6.014",
+   "volume": "v10",
+   "chapter": "ch06",
+   "source_ref": "كود 02 · ص 139",
+   "printed_page_raw": "139",
+   "printed_page_kind": "page",
+   "code": "02",
+   "printed_page": "139",
+   "page_scheme": "book_page",
+   "parse_status": "parsed",
+   "unresolved_reason": ""
+  },
+  {
+   "card_id": "V10.6.064",
    "volume": "v10",
    "chapter": "ch06",
    "source_ref": "كود 02 · ص 139",
@@ -15050,6 +15089,19 @@
    "unresolved_reason": ""
   },
   {
+   "card_id": "V10.6.065",
+   "volume": "v10",
+   "chapter": "ch06",
+   "source_ref": "كود 02 · ص 142",
+   "printed_page_raw": "142",
+   "printed_page_kind": "page",
+   "code": "02",
+   "printed_page": "142",
+   "page_scheme": "book_page",
+   "parse_status": "parsed",
+   "unresolved_reason": ""
+  },
+  {
    "card_id": "V10.6.028",
    "volume": "v10",
    "chapter": "ch06",
@@ -15063,7 +15115,33 @@
    "unresolved_reason": ""
   },
   {
+   "card_id": "V10.6.066",
+   "volume": "v10",
+   "chapter": "ch06",
+   "source_ref": "كود 02 · ص 143",
+   "printed_page_raw": "143",
+   "printed_page_kind": "page",
+   "code": "02",
+   "printed_page": "143",
+   "page_scheme": "book_page",
+   "parse_status": "parsed",
+   "unresolved_reason": ""
+  },
+  {
    "card_id": "V10.6.029",
+   "volume": "v10",
+   "chapter": "ch06",
+   "source_ref": "كود 02 · ص 144",
+   "printed_page_raw": "144",
+   "printed_page_kind": "page",
+   "code": "02",
+   "printed_page": "144",
+   "page_scheme": "book_page",
+   "parse_status": "parsed",
+   "unresolved_reason": ""
+  },
+  {
+   "card_id": "V10.6.067",
    "volume": "v10",
    "chapter": "ch06",
    "source_ref": "كود 02 · ص 144",
@@ -15115,6 +15193,45 @@
    "unresolved_reason": ""
   },
   {
+   "card_id": "V10.6.068",
+   "volume": "v10",
+   "chapter": "ch06",
+   "source_ref": "كود 02 · ص 146",
+   "printed_page_raw": "146",
+   "printed_page_kind": "page",
+   "code": "02",
+   "printed_page": "146",
+   "page_scheme": "book_page",
+   "parse_status": "parsed",
+   "unresolved_reason": ""
+  },
+  {
+   "card_id": "V10.6.069",
+   "volume": "v10",
+   "chapter": "ch06",
+   "source_ref": "كود 02 · ص 147",
+   "printed_page_raw": "147",
+   "printed_page_kind": "page",
+   "code": "02",
+   "printed_page": "147",
+   "page_scheme": "book_page",
+   "parse_status": "parsed",
+   "unresolved_reason": ""
+  },
+  {
+   "card_id": "V10.6.070",
+   "volume": "v10",
+   "chapter": "ch06",
+   "source_ref": "كود 02 · ص 147",
+   "printed_page_raw": "147",
+   "printed_page_kind": "page",
+   "code": "02",
+   "printed_page": "147",
+   "page_scheme": "book_page",
+   "parse_status": "parsed",
+   "unresolved_reason": ""
+  },
+  {
    "card_id": "V10.6.033",
    "volume": "v10",
    "chapter": "ch06",
@@ -15141,6 +15258,19 @@
    "unresolved_reason": ""
   },
   {
+   "card_id": "V10.6.071",
+   "volume": "v10",
+   "chapter": "ch06",
+   "source_ref": "كود 02 · ص 148",
+   "printed_page_raw": "148",
+   "printed_page_kind": "page",
+   "code": "02",
+   "printed_page": "148",
+   "page_scheme": "book_page",
+   "parse_status": "parsed",
+   "unresolved_reason": ""
+  },
+  {
    "card_id": "V10.6.035",
    "volume": "v10",
    "chapter": "ch06",
@@ -15155,6 +15285,32 @@
   },
   {
    "card_id": "V10.6.036",
+   "volume": "v10",
+   "chapter": "ch06",
+   "source_ref": "كود 02 · ص 150",
+   "printed_page_raw": "150",
+   "printed_page_kind": "page",
+   "code": "02",
+   "printed_page": "150",
+   "page_scheme": "book_page",
+   "parse_status": "parsed",
+   "unresolved_reason": ""
+  },
+  {
+   "card_id": "V10.6.072",
+   "volume": "v10",
+   "chapter": "ch06",
+   "source_ref": "كود 02 · ص 150",
+   "printed_page_raw": "150",
+   "printed_page_kind": "page",
+   "code": "02",
+   "printed_page": "150",
+   "page_scheme": "book_page",
+   "parse_status": "parsed",
+   "unresolved_reason": ""
+  },
+  {
+   "card_id": "V10.6.073",
    "volume": "v10",
    "chapter": "ch06",
    "source_ref": "كود 02 · ص 150",
@@ -15284,7 +15440,33 @@
    "unresolved_reason": ""
   },
   {
+   "card_id": "V10.6.074",
+   "volume": "v10",
+   "chapter": "ch06",
+   "source_ref": "كود 02 · ص 151",
+   "printed_page_raw": "151",
+   "printed_page_kind": "page",
+   "code": "02",
+   "printed_page": "151",
+   "page_scheme": "book_page",
+   "parse_status": "parsed",
+   "unresolved_reason": ""
+  },
+  {
    "card_id": "V10.6.046",
+   "volume": "v10",
+   "chapter": "ch06",
+   "source_ref": "كود 02 · ص 152",
+   "printed_page_raw": "152",
+   "printed_page_kind": "page",
+   "code": "02",
+   "printed_page": "152",
+   "page_scheme": "book_page",
+   "parse_status": "parsed",
+   "unresolved_reason": ""
+  },
+  {
+   "card_id": "V10.6.075",
    "volume": "v10",
    "chapter": "ch06",
    "source_ref": "كود 02 · ص 152",
