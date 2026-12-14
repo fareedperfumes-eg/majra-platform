@@ -2104,7 +2104,7 @@
    "back": "يثبّت المنسوب على سطح أو خط، ويُستخدم حيث يتصل النظام بجسم مائي كبير يضبط منسوبه ولا يتأثر به.",
    "evidence_kind": "quote",
    "evidence": "2. Specified-head boundary.—A more general type of boundary condition, of which the constant-head boundary is actually a special case, occurs wherever head can be specified as a function of position and time over a part of the boundary",
-   "source_ref": "كود 61 · ص 2",
+   "source_ref": "كود 61 · ص 3",
    "href": "/encyclopedia/v9/ch07/"
   },
   {
@@ -2524,7 +2524,7 @@
    "back": "تصغير أي من دوال الهدف بالنسبة لمعاملات النموذج يعطي حلاً هو أفضل تطابق مع البيانات وفق تلك الدالة. ولو غُيّرت إشارات الدوال، فإن التكبير يعطي النتيجة نفسها.",
    "evidence_kind": "quote",
    "evidence": "If the signs of the functions were changed, maximization would produce the same result",
-   "source_ref": "كود 59 · القسم ١ · ص 6",
+   "source_ref": "كود 59 · القسم ١ · ص 5–6",
    "href": "/encyclopedia/v9/ch07/"
   },
   {
@@ -2547,7 +2547,7 @@
    "front": "ما يلي المعايرة",
    "back": "بعد الحصول على المطابقة: اختبار جودة المطابقة، وتحديد موثوقية النموذج ومعاملاته ودلالتها، وتصحيح ما انتُهك من افتراضات، وتقدير موثوقية التنبؤات التي سيُنتجها النموذج.",
    "evidence_kind": "quote",
-   "evidence": "estimating parameters, testing model fit, determining the reliability and significance of the model and the parameters… effecting corrective measures for violation of some assumptions, and estimating the reliability of predictions",
+   "evidence": "Methods have been developed for estimating parameters, testing assumptions made during development of techniques, testing model fit, determining the reliability and significance of the model and the parameters contained in it, effecting corrective measures for violation of some assumptions, and estimating the reliability of predictions",
    "source_ref": "كود 59 · القسم ١ · ص 6",
    "href": "/encyclopedia/v9/ch07/"
   },

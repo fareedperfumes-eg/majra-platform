@@ -42,6 +42,7 @@ const SCHEMA = {
   needs_source: "اسم الوثيقة المطلوبة (شريط «فجوة معلنة»، حدود متقطعة)",
   computed_value: "الصيغة المحسوبة عندنا (شريط «محسوب»، حدود مصمتة)",
   chat_source: "من الشات {date, href} (شريط «من الشات» + لينك الأصل)",
+  authored_basis: "إعلان أصل رقم البطاقة المؤلَّفة: own_measurement · own_plan · exercise_data · computed (قرار المالك ١٤ ديسمبر ٢٠٢٦)",
   legacy_source_ref: "الإسناد القديم محفوظ بعد تحويل الإحالة الداخلية (قرار المالك ١٤ ديسمبر ٢٠٢٦)",
   needs_eye_reason: "سبب الحاجة لعين",
   authored_addendum: "إضافة مؤلَّفة",

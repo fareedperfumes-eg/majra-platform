@@ -190,7 +190,7 @@
    "type": "concept",
    "title": "حدّ المنسوب الثابت",
    "body": "يثبّت المنسوب على سطح أو خط، ويُستخدم حيث يتصل النظام بجسم مائي كبير يضبط منسوبه ولا يتأثر به.",
-   "source_ref": "كود 61 · ص 2",
+   "source_ref": "كود 61 · ص 3",
    "quote": "2. Specified-head boundary.—A more general type of boundary condition, of which the constant-head boundary is actually a special case, occurs wherever head can be specified as a function of position and time over a part of the boundary",
    "verified_by": "unverified"
   },
@@ -523,7 +523,7 @@
    "title": "إشارة الدالة تحدد اتجاه التحسين",
    "body": "تصغير أي من دوال الهدف بالنسبة لمعاملات النموذج يعطي حلاً هو أفضل تطابق مع البيانات وفق تلك الدالة. ولو غُيّرت إشارات الدوال، فإن التكبير يعطي النتيجة نفسها.",
    "authored_addendum": "قاعدة عملية مننا: الاتجاه يتبع صيغة الدالة لا العكس. اختر صيغة دالة الهدف أولاً، وبعدها حدد هل تُصغَّر أم تُكبَّر.",
-   "source_ref": "كود 59 · القسم ١ · ص 6",
+   "source_ref": "كود 59 · القسم ١ · ص 5–6",
    "quote": "If the signs of the functions were changed, maximization would produce the same result",
    "verified_by": "unverified"
   },
@@ -542,7 +542,7 @@
    "title": "ما يلي المعايرة",
    "body": "بعد الحصول على المطابقة: اختبار جودة المطابقة، وتحديد موثوقية النموذج ومعاملاته ودلالتها، وتصحيح ما انتُهك من افتراضات، وتقدير موثوقية التنبؤات التي سيُنتجها النموذج.",
    "source_ref": "كود 59 · القسم ١ · ص 6",
-   "quote": "estimating parameters, testing model fit, determining the reliability and significance of the model and the parameters… effecting corrective measures for violation of some assumptions, and estimating the reliability of predictions",
+   "quote": "Methods have been developed for estimating parameters, testing assumptions made during development of techniques, testing model fit, determining the reliability and significance of the model and the parameters contained in it, effecting corrective measures for violation of some assumptions, and estimating the reliability of predictions",
    "verified_by": "unverified"
   },
   {
