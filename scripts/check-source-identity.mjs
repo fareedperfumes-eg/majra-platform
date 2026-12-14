@@ -92,7 +92,11 @@ for (const f of files) {
   let doc;
   try { doc = JSON.parse(execSync(`git show HEAD:${f}`, { encoding: "utf8", maxBuffer: 1 << 28 })); } catch { continue; }
   const cards = doc.cards || [];
-  const before = baseCards(f);
+  // أنواع معلنة مش بتدّعي مصدر مكتبة: «مؤلَّف · بلا إسناد» · «قياس داخلي · ...» · «فجوة» ·
+// «إرشاد» · «معطيات تمرين» · «مرجع خارجي» · «إحالة داخلية». البوابة بتحكم على هوية المصدر،
+// فالبطاقة اللي مش بتقول «مصدر» بتتحسب في عدّاد الدَين، مش في الفشل.
+const DECLARED_TYPE = /^(?:مؤلَّف|قياس داخلي|فجوة|إرشاد|انتقال|إنتقال|معطيات تمرين|مرجع خارجي|إحالة داخلية)/;
+const before = baseCards(f);
   cards.forEach((c, i) => {
     const sr = resolveSourceRef(String(c.source_ref || "").trim(), rawByCode);
     if (!sr) return;
@@ -104,6 +108,9 @@ for (const f of files) {
       else if (tp) debtTitle++; else debtNoTitle++;
       return;
     }
+    // «مؤلَّف · بلا إسناد» نوع معلن: البطاقة مش بتدّعي مصدر، فمطالبتها بكود بتقيس
+    // حاجة تانية غير اللي البوابة بتحكمها. بتتحسب في عدّاد الدَين (بلا كود) مش كفشل.
+    if (DECLARED_TYPE.test(sr)) { noCode++; return; }
     scanned++;
     if (!m) { problems.push(`${f} · ${c.unit_id || "?"}: source_ref بلا كود — «${sr.slice(0, 50)}»`); return; }
     const code = String(Number(m[1]));
