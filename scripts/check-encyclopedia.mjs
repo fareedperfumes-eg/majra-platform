@@ -1253,7 +1253,16 @@ if (!SOURCED) { notes.push(`نوع الفصل: ${CHAPTER_TYPE} — بنود ٤ �
       if (!m) return true;
       return !tocNames.some((n) => n.startsWith(`الباب ${m[1]} —`) && n.includes(m[2].trim()));
     });
-    if (bad78.length) bad("4ج-ب", `بطاقات كود 78 بلا باب من الفهرس السبعة: ${bad78.slice(0, 6).map((c) => c.unit_id).join(" · ")}${bad78.length > 6 ? ` … و${bad78.length - 6}` : ""}`);
+    if (bad78.length) {
+      // الرقم لازم يبقى المجموع، مش «الباقي بعد الستة». «… و١٦» كانت بتتقري ١٦ إجمالي وهي ٢٢.
+      bad("4ج-ب", `بطاقات كود 78 بلا باب من الفهرس السبعة: ${bad78.length} بطاقة`);
+      for (const c of bad78) {
+        const ref = String(c.source_ref || "");
+        const m = /الباب\s+([IVX]+|APPENDIX)\s*—\s*([^·]+)/.exec(ref);
+        const why = m ? `الباب «${m[1]} — ${m[2].trim()}» مش من السبعة` : "source_ref بلا «الباب <رقم> — <اسم>»";
+        console.log(`    · ${c.unit_id} — ${why} — «${ref.slice(0, 70)}»`);
+      }
+    }
   }
 }
 // عدّاد الطريق اللي بيعدّي بالتفرّد: لازم يتقال بالرقم، وإلا القبول اللي اتوسّع بيبقى مخفي.
