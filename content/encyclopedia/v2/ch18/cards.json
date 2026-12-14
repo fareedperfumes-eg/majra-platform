@@ -297,7 +297,8 @@
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
    "verified_by": "none",
    "derivation": "authored",
-   "legacy_source_ref": "إحالة داخلية · V2.18.030"
+   "legacy_source_ref": "إحالة داخلية · V2.18.030",
+   "authored_basis": "exercise_data"
   },
   {
    "unit_id": "V2.18.031",

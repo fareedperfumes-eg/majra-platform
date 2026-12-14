@@ -55,7 +55,8 @@
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
    "verified_by": "none",
    "derivation": "authored",
-   "legacy_source_ref": "إحالة داخلية · V6.0.005"
+   "legacy_source_ref": "إحالة داخلية · V6.0.005",
+   "authored_basis": "exercise_data"
   },
   {
    "unit_id": "V6.0.006",

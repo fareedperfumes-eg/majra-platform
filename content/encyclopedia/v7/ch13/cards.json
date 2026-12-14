@@ -221,7 +221,7 @@
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
    "verified_by": "none",
    "derivation": "authored",
-   "authored_basis": "exercise_data",
+   "authored_basis": "own_plan",
    "legacy_source_ref": "إحالة داخلية · V7.13.025"
   },
   {
@@ -232,7 +232,8 @@
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
    "verified_by": "none",
    "derivation": "authored",
-   "legacy_source_ref": "إحالة داخلية · V7.13.026"
+   "legacy_source_ref": "إحالة داخلية · V7.13.026",
+   "authored_basis": "own_plan"
   },
   {
    "unit_id": "V7.13.027",
@@ -252,7 +253,7 @@
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
    "verified_by": "none",
    "derivation": "authored",
-   "authored_basis": "exercise_data",
+   "authored_basis": "own_plan",
    "legacy_source_ref": "إحالة داخلية · V7.13.028"
   },
   {
