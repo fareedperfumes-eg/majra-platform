@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import AskArchive from "@/components/ask/AskArchive";
+import AskEngine from "@/components/ask/AskEngine";
 import { ASK_SUBJECT, OWNER_EMAIL } from "@/data/site";
 
 export const metadata: Metadata = {
@@ -14,7 +15,7 @@ export default function AskPage() {
     <div className="space-y-6">
       <header>
         <p className="eyebrow">اسأل المهندس</p>
-        <h1 className="section-title mt-1">سؤال وجواب، بإجابات مكتوبة مش موعود بها</h1>
+        <h1 className="section-title mt-1">اسأل بالعربي، والإجابة من بطاقة في الموسوعة بمصدرها</h1>
         <p className="mt-3 max-w-3xl text-sm leading-8 text-muted">
           الأرشيف تحت فيه أسئلة هندسية حقيقية من بنك أسئلة المنصة (مجموعة المقابلات)، كل سؤال بإجابته
           المختصرة وبرابط الموضوع اللي بيخصه. مفيش سؤال مزوّد بإجابة مخترعة، ومفيش وعد برد حيّ.
@@ -31,6 +32,8 @@ export default function AskPage() {
           <code dir="ltr">src/data/site.ts</code>) وبيتغيّر من سطر واحد.
         </p>
       </header>
+
+      <AskEngine />
 
       <AskArchive />
 
