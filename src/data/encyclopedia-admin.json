@@ -21781,21 +21781,21 @@
    "type": "concept",
    "title": "القمة تُقاس من منسوب الماء التصميمي لا من الأرض",
    "body": "القمة لا تُقاس من الأرض بل من منسوب الماء التصميمي، ويُضاف إليه إعداد الريح وصعود الموج على المنحدر وهامش تشغيلي. والدليل المتخصص يعرّف المسافة الحرة بأنها المسافة من منسوب ماء الخزان إلى منسوب القمة التصميمي، فمن بدأ من الأرض قاس ما لا يُقاس.",
-   "source_ref": "كود 294 · Chapter 6: Freeboard (DS-13(6)-2.1 · ص 6-11"
+   "source_ref": "كود 294 · USBR Design Standards No. 13, Chapter 6: Freeboard (DS-13(6)-2.1, June 2021) · ص 6-11"
   },
   {
    "id": "V5.2.007",
    "type": "rule",
    "title": "معادلة منسوب القمة من المسافة الحرة",
    "body": "Ec = WSE + Fb ⏎ Ec منسوب القمة، وWSE منسوب الماء التصميمي، وFb المسافة الحرة. والمسافة الحرة تُبنى من عناصر مذكورة لا من رقم واحد متعارف عليه، ولهذا لا تُنسخ من جدول جاهز بلا معرفة منسوب الماء الذي تُقاس منه.",
-   "source_ref": "كود 294 · Chapter 6: Freeboard (DS-13(6)-2.1 · ص 6-11"
+   "source_ref": "كود 294 · USBR Design Standards No. 13, Chapter 6: Freeboard (DS-13(6)-2.1, June 2021) · ص 6-11"
   },
   {
    "id": "V5.2.008",
    "type": "rule",
    "title": "المسافة الحرة = إعداد الريح + صعود الموج، والهبوط خارجها",
    "body": "المسافة الحرة في السدود الترابية تُبنى أساساً من عنصرين: إعداد الريح على سطح الخزان، وصعود الموج على المنحدر الأعلى. والهبوط المتوقع ليس جزءاً من المسافة الحرة: الدليل يعالجه بحَدَبة مبنية في الجسم، وينص أن الحَدَبة ليست من المسافة الحرة. والحائط الساتر قد يُستعمل للموج لا لمخزون الفيضان.",
-   "source_ref": "كود 294 · Chapter 6: Freeboard (DS-13(6)-2.1 · ص 6-11"
+   "source_ref": "كود 294 · USBR Design Standards No. 13, Chapter 6: Freeboard (DS-13(6)-2.1, June 2021) · ص 6-11"
   },
   {
    "id": "V5.2.009",
@@ -21965,7 +21965,7 @@
    "type": "rule",
    "title": "قاموس الفصل — المسافة الحرة",
    "body": "Freeboard ⏎ المسافة الحرة ⏎ ما بين منسوب الماء التصميمي ومنسوب القمة، وتُبنى من إعداد الريح وصعود الموج؛ والهبوط المتوقع يُعالج بحَدَبة في الجسم لا بزيادة فيها.",
-   "source_ref": "كود 294 · Chapter 6: Freeboard (DS-13(6)-2.1 · ص 6-11"
+   "source_ref": "كود 294 · USBR Design Standards No. 13, Chapter 6: Freeboard (DS-13(6)-2.1, June 2021) · ص 6-11"
   },
   {
    "id": "V5.2.033",
@@ -43630,7 +43630,7 @@
    "type": "concept",
    "title": "حدود مقياس الحوض: الإشارة تختلط بالضجيج الطبيعي",
    "body": "عند مقياس حوض صغير يتقارب أثر عدم اليقين الطبيعي (تقلب الأمطار من سنة إلى أخرى) مع أثر التغير المناخي، فلا يمكن فصل الإشارة عن الضجيج بثقة. وأمطار العواصف الحملية القصيرة هي الأصعب لأنها دون دقة النماذج.",
-   "source_ref": "كود 295 · \"Climate Change 2021 - The Physical Science Basis · ص 1141"
+   "source_ref": "كود 295 · Climate Change 2021 - The Physical Science Basis, Chapter 8: Water Cycle Changes (IPCC AR6 WG1) · ص 1141"
   },
   {
    "id": "V7.6.015",
@@ -43665,7 +43665,7 @@
    "type": "mistake",
    "title": "الاعتماد على نموذج واحد — الاعتماد على نموذج واحد",
    "body": "أثره على النتيجة: ثقة لا يسندها تباين النماذج\nالتصريف الصحيح: استخدم مجموعة وانشر تباينها",
-   "source_ref": "كود 295 · \"Climate Change 2021 - The Physical Science Basis · ص 1131"
+   "source_ref": "كود 295 · Climate Change 2021 - The Physical Science Basis, Chapter 8: Water Cycle Changes (IPCC AR6 WG1) · ص 1131"
   },
   {
    "id": "V7.6.020",
@@ -43679,7 +43679,7 @@
    "type": "mistake",
    "title": "الاستناد إلى دقة الشبكة — الاستناد إلى دقة الشبكة",
    "body": "أثره على النتيجة: افتراض معلومة محلية غير موجودة\nالتصريف الصحيح: اذكر مقياس الموثوقية",
-   "source_ref": "كود 295 · \"Climate Change 2021 - The Physical Science Basis · ص 1141"
+   "source_ref": "كود 295 · Climate Change 2021 - The Physical Science Basis, Chapter 8: Water Cycle Changes (IPCC AR6 WG1) · ص 1141"
   },
   {
    "id": "V7.6.022",
@@ -43975,7 +43975,7 @@
    "type": "concept",
    "title": "هامش الأمان: زيادة معلنة فوق المحسوب",
    "body": "هامش الأمان زيادة معلنة فوق القيمة المحسوبة (ارتفاع إضافي، أو سعة أكبر) تغطي ما لا نعرفه. والمرونة قدرة المنشأة على تحمل حدث أكبر من التصميم دون انهيار مفاجئ، كمفيض طوارئ أو سطح يتحمل الفيضان فوقه.",
-   "source_ref": "كود 294 · Chapter 6: Freeboard (DS-13(6)-2.1 · ص 6-3"
+   "source_ref": "كود 294 · USBR Design Standards No. 13, Chapter 6: Freeboard (DS-13(6)-2.1, June 2021) · ص 6-3"
   },
   {
    "id": "V7.7.009",
@@ -44228,7 +44228,7 @@
    "type": "rule",
    "title": "قاموس الفصل — Safety margin",
    "body": "Safety margin\nهامش الأمان\nزيادة معلنة فوق القيمة المحسوبة لتغطية ما لا نعرفه.",
-   "source_ref": "كود 294 · Chapter 6: Freeboard (DS-13(6)-2.1 · ص 6-3"
+   "source_ref": "كود 294 · USBR Design Standards No. 13, Chapter 6: Freeboard (DS-13(6)-2.1, June 2021) · ص 6-3"
   },
   {
    "id": "V7.7.045",
@@ -44291,28 +44291,28 @@
    "type": "rule",
    "title": "حد الفري بورد الأدنى: الأعلى من ٣ أقدام أو علو الصعود والانخفاض",
    "body": "في السدود الترابية يُرفع منسوب القمة إلى الأعلى من قيمتين: منسوب المياه الأعلى للخدمة مضافاً إليه ٣ أقدام (قدم)، أو منسوب المياه الأعلى للخدمة مضافاً إليه علو صعود الموجة والانخفاض من ريح تتجاوز ١٠٪ من الوقت. والقيمة الأعلى هي التي تُعتمد، لا الأسهل.\nالجدول الذي يجمع المعايير: الجدول 6.1.4-1 (Freeboard Calculations) يسمّي «Minimum freeboard» ويحيل إلى القسم 6.2.1 نفسه — فالقيمة في القسم، والجدول فهرسها لا مصدرها.",
-   "source_ref": "كود 294 · Chapter 6: Freeboard (DS-13(6)-2.1 · ص 6-2 · القسم 6.2.1"
+   "source_ref": "كود 294 · USBR Design Standards No. 13, Chapter 6: Freeboard (DS-13(6)-2.1, June 2021) · ص 6-2 · القسم 6.2.1"
   },
   {
    "id": "V7.7.054",
    "type": "rule",
    "title": "الفري بورد العادي: منسوب التشغيل مضافاً إليه الصعود والانخفاض من ريح ١٠٠ ميل/ساعة",
    "body": "الفري بورد العادي يُحسب من منسوب المياه العادي للخدمة مضافاً إليه علو الصعود والانخفاض الناتجين عن ريح سرعتها ١٠٠ ميل في الساعة (ميل/ساعة)، ويُقارَن بالحد الأدنى فيُعتمد الأعلى، لأن الريح الشديدة ترفع سطح الماء قبل أن يصل الحدث.",
-   "source_ref": "كود 294 · Chapter 6: Freeboard (DS-13(6)-2.1 · ص 6-2 · القسم 6.2.2"
+   "source_ref": "كود 294 · USBR Design Standards No. 13, Chapter 6: Freeboard (DS-13(6)-2.1, June 2021) · ص 6-2 · القسم 6.2.2"
   },
   {
    "id": "V7.7.055",
    "type": "check",
    "title": "فحوص كفاية الفري بورد: ٢ قدم و٤ أقدام",
    "body": "يُفحص كفاية الفري بورد بشرطين: أن يكون المنسوب كافياً إذا صمد المنشأ لتصريف الفيضان التصميمي والمستودع داخل ٢ قدم (قدم) من منسوب المياه الأعلى للخدمة، وداخل ٤ أقدام (قدم) منه في الحالة الأوسع. والفحص يُسجَّل بمنسوبه لا بحكم عام.\nالجدول الذي يجمع المعايير: الجدول 6.1.4-1 (Freeboard Calculations) يسمّي «Checks» ويحيل إلى القسم 6.3.1(2) نفسه — فالقيمتان (٢ و٤ أقدام) في القسم، والجدول فهرسهما لا مصدرهما.",
-   "source_ref": "كود 294 · Chapter 6: Freeboard (DS-13(6)-2.1 · ص 6-2 · القسم 6.3.1"
+   "source_ref": "كود 294 · USBR Design Standards No. 13, Chapter 6: Freeboard (DS-13(6)-2.1, June 2021) · ص 6-2 · القسم 6.3.1"
   },
   {
    "id": "V7.7.056",
    "type": "rule",
    "title": "٣ أقدام كافية حين يكون المستودع ٥ أقدام تحت القمة",
    "body": "حين يكون المستودع ٥ أقدام (قدم) تحت القمة أو أقل، تكون ٣ أقدام (قدم) من الفري بورد الأدنى كافية. والقاعدة تربط الكفاية بمستوى المستودع وقت الريح، فلا تُقرأ ٣ أقدام كرقم ثابت لكل الحالات.",
-   "source_ref": "كود 294 · Chapter 6: Freeboard (DS-13(6)-2.1 · ص 6-9 · القسم 6.3"
+   "source_ref": "كود 294 · USBR Design Standards No. 13, Chapter 6: Freeboard (DS-13(6)-2.1, June 2021) · ص 6-9 · القسم 6.3"
   },
   {
    "id": "V7.7.057",
@@ -56812,105 +56812,105 @@
    "type": "concept",
    "title": "ما اختبار الضخ",
    "body": "تجربة حقلية مضبوطة لقياس الخصائص الهيدروليكية للصخور الحاملة والمجاورة، بمراقبة السريان الناتج عن حدود هيدروليكية معروفة.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 1"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 1"
   },
   {
    "id": "V9.5.002",
    "type": "rule",
    "title": "أربعة عناصر قبل أي تنبؤ",
    "body": "نوع التحكم ومقداره، ونصف قطر البئر والفواصل المفتوحة، وتوزيع التوصيلية في المنطقة المتأثرة، وخصائص الخزن.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 1"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 1"
   },
   {
    "id": "V9.5.003",
    "type": "rule",
    "title": "ثلاث مراحل",
    "body": "تصميم، ثم رصد ميداني، ثم تحليل بيانات. التصميم أهمها وأقلها شهرة.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 2"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 2"
   },
   {
    "id": "V9.5.004",
    "type": "concept",
    "title": "فرضيات Theis",
    "body": "تصريف يتغير بمقدار Q عند زمن مرجعي، وبئر نصف قطره مهمل مفتوح لكامل السماكة، ووسط متجانس متساوي الخواص ممتد لانهائياً بين طبقتين صمّاءين، وخزن يتناسب مع المنسوب.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 1"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 1"
   },
   {
    "id": "V9.5.005",
    "type": "mistake",
    "title": "اختبار بلا تصميم",
    "body": "إنفاق المال على قياسات لا تحدد المنحنى كاملاً. التصميم هو ما يحدد توقيت القياسات ومواضع الآبار.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 2"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 2"
   },
   {
    "id": "V9.5.006",
    "type": "check",
    "title": "هل الحدود معروفة؟",
    "body": "قبل التحليل اسأل: هل أعرف حدود الخزان، وهل البئر مفتوح لكامل السماكة؟ الإجابة تغيّر المنحنى الذي تطابق عليه.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 1"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 1"
   },
   {
    "id": "V9.5.007",
    "type": "concept",
    "title": "الهبوط والاسترجاع",
    "body": "الفرق الوحيد بين اختبار الهبوط واختبار الاسترجاع هو اتجاه تغير المنسوب، لا مقدار الاستجابة.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 1"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 1"
   },
   {
    "id": "V9.5.008",
    "type": "number",
    "title": "تقدير افتراضي عند غياب البيانات",
    "body": "التوصيلية T = ١٠٠٬٠٠٠ gal/day per ft، أي ١٣٬٠٠٠ ft²/day، ومعامل الخزن الأرتيزي = ١×١٠⁻⁶ مضروباً في سماكة الخزان بالقدم.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 8"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 8"
   },
   {
    "id": "V9.5.009",
    "type": "rule",
    "title": "تقييم الموقع أولاً",
    "body": "ابحث عن آبار إنتاج أو آبار مهجورة تصلح للاختبار قبل إنشاء آبار جديدة، فالغالب أن التركيبات القائمة غير صالحة للمراقبة.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 8"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 8"
   },
   {
    "id": "V9.5.010",
    "type": "rule",
    "title": "متطلبات بئر التحكم",
    "body": "طاقة ومضخة وتحكم تصريف موثوقة، وصرف المياه بعيداً عن الخزان، ووصول لرأس البئر، وإمكانية قياس العمق قبل الضخ وأثناءه وبعده.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 6"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 6"
   },
   {
    "id": "V9.5.011",
    "type": "rule",
    "title": "متطلبات آبار المراقبة",
    "body": "اختبار استجابة كل بئر بحقن حجم معروف، وتثبيت نقطة قياس، وقياس المسافة من بئر التحكم بدقة.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 6"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 6"
   },
   {
    "id": "V9.5.012",
    "type": "number",
    "title": "افتراضات عند غياب أي بيانات",
    "body": "في غياب أي بيانات تُفترض: التوصيلية ١٠٠٠٠٠ gal/day per ft، والخزن الأرتيزي ١×١٠⁻⁶ × السماكة، والإنتاج النوعي ٠٫٢٠ في الأنظمة غير المحصورة، والتوصيلية الرأسية ١٫٣ ft/day. والافتراضات تُعلن في التقرير لأنها تدخل توقع الاستجابة قبل الاختبار.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 8"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 8"
   },
   {
    "id": "V9.5.013",
    "type": "mistake",
    "title": "تجاهل تقييم الموقع",
    "body": "تجاهل التقييم دعوة صريحة لفشل الاختبار، وهو أهم ما يُراجَع قبل الضخ. والتقييم يبيّن صلاحية الآبار القائمة وتجهيزاتها للرصد، وعناصره تنطبق أيضًا لو حُفرت آبار جديدة للاختبار.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 8"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 8"
   },
   {
    "id": "V9.5.014",
    "type": "check",
    "title": "أين تذهب مياه التصريف؟",
    "body": "إن عادت المياه المصروفة إلى الخزان أثناء الاختبار فأنت تقيس شيئاً غير ما تظن. ويجب توصيل التصريف بعيدًا عن بئر التحكم حتى لا يعود إلى الخزان، والشرط خاص الأهمية في اختبار الخزانات غير المحصورة الضحلة.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 8"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 8"
   },
   {
    "id": "V9.5.015",
    "type": "concept",
    "title": "أربع معلومات للتصميم",
    "body": "وضع جيولوجي وهيدروليكي واضح، ومنحنيات استجابة متاحة أو قابلة للتطوير، ومعدات رصد، ومجموعة قياسات تعطي نتيجة حاسمة.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 2"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 2"
   },
   {
    "id": "V9.5.016",
@@ -56924,56 +56924,56 @@
    "type": "rule",
    "title": "المنحنى يحتاج جزأين",
    "body": "لقياس التوصيلية والخزن بدقة يجب أن تغطي البيانات الجزء الحاد والجزء المسطح من منحنى النوع.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 10"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 10"
   },
   {
    "id": "V9.5.018",
    "type": "rule",
    "title": "بئر واحد يكفي أحياناً",
    "body": "بئر مراقبة واحد على مسافة مناسبة يعطي بيانات حاسمة للتوصيلية والخزن، والمسافة هي التي تحدد أين يقع القياس على المنحنى.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 10"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 10"
   },
   {
    "id": "V9.5.019",
    "type": "number",
    "title": "أثر المسافة على الزمن",
    "body": "زمن الاستجابة يتناسب مع مربع المسافة، فمضاعفة المسافة ١٠ مرات تُزيح مقياس الزمن نحو ١٠٠ مرة.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 10"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 10"
   },
   {
    "id": "V9.5.020",
    "type": "rule",
    "title": "كل الآبار على ورقة واحدة",
    "body": "ارسم الهبوط المتوقع لكل بئر مقابل t/r² على ورقة واحدة، ليكمل مجموع البيانات شكل المنحنى.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 10"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 10"
   },
   {
    "id": "V9.5.021",
    "type": "concept",
    "title": "الأرتيزي أسهل من غيره",
    "body": "السريان الأرتيزي أبسط حدوداً؛ وفي غير الأرتيزي تتحرك الحدود العليا وتظهر مركبات سريان رأسية وإطلاق غير خطي من الخزن.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 10"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 10"
   },
   {
    "id": "V9.5.022",
    "type": "rule",
    "title": "متى يفسد السريان العمودي القياس",
    "body": "في غير الأرتيزي يتأثر الهبوط بالسريان العمودي عندما يكون الزمن أقل من ٥bS/Kv في النطاق بين صفر و٠٫٢ لقيمة r/b.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 11"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 11"
   },
   {
    "id": "V9.5.023",
    "type": "number",
    "title": "مثال على طول الانتظار",
    "body": "بسماكة ١٠٠ ft وإنتاج نوعي ٠٫٢ وتوصيلية رأسية ١٠ ft/day، يظل السريان العمودي مؤثراً نحو عشرة أيام قرب البئر المضخوخ.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 11"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 11"
   },
   {
    "id": "V9.5.024",
    "type": "mistake",
    "title": "بئر مراقبة قريب جداً",
    "body": "بئر مراقبة قريب جدًا: قياسات أول دقيقة غير ممكنة عمليًا، فلا يُعرَّف من المنحنى إلا جزؤه المسطّح، ومعامل الخزن لا يُستخرج حتى بحدود مرتبة قدر واحدة. وللحصول على التوصيلية والخزن معًا يجب رصد الجزأين الحاد والمسطّح.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 10",
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 10",
    "quote": "It is practically impossible to obtain meaningful measurements of drawdown during the first minute of the test. Thus only the flat part of the right-hand curve can be defined by measurements in the available observation well … it is unlikely the storage coefficient could be obtained within an order of magnitude. If the pumping test is to provide accurate values of both T and S, drawdowns must be observed over both the steep and flat parts of the type curve."
   },
   {
@@ -56981,84 +56981,84 @@
    "type": "number",
    "title": "دقة القياس المطلوبة",
    "body": "عمق الماء ±٠٫٠١ ft، والمسافة بين الآبار ±٠٫٥%، وتزامن الزمن ±١% من الزمن منذ بدء التحكم.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 11"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 11"
   },
   {
    "id": "V9.5.026",
    "type": "rule",
    "title": "نقطة القياس",
    "body": "نقطة مرجعية ثابتة وحدّ حاد بحيث لا يتجاوز عدم اليقين في منسوب العلامة ٠٫٠٠٣ ft، وتُعلَّم بطلاء ليقيس الراصد في الموضع نفسه.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 15"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 15"
   },
   {
    "id": "V9.5.027",
    "type": "rule",
    "title": "رصد قبل الاختبار",
    "body": "الفترة السابقة للاختبار يجب أن تكون ضعف مدته على الأقل، وإلا تعذّر فصل الاستجابة عن الاتجاه الطبيعي.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 15"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 15"
   },
   {
    "id": "V9.5.028",
    "type": "rule",
    "title": "عشر نقاط لكل دورة",
    "body": "كل دورة لوغاريتمية في الزمن يجب أن تحتوي عشرة قياسات موزعة خلالها، لا قياساً عند كل طرف.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 16"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 16"
   },
   {
    "id": "V9.5.029",
    "type": "number",
    "title": "جدول القياس الابتدائي",
    "body": "بعد بدء الضخ: ١، ١٫٢، ١٫٥، ٢، ٢٫٥، ٣، ٤، ٥، ٦، ٧، ٨ دقائق، ثم مضاعفات عشرية لهذه الأرقام حتى نهاية الاختبار.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 16"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 16"
   },
   {
    "id": "V9.5.030",
    "type": "rule",
    "title": "التصحيح البارومتري",
    "body": "في الآبار الأرتيزية قد يصل أثر الضغط الجوي إلى قدم في أيام، فيُسجَّل الضغط الجوي بحساسية ٠٫٠١ inch of mercury ويُستخدم لتصحيح المناسيب.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 15"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 15"
   },
   {
    "id": "V9.5.031",
    "type": "mistake",
    "title": "نقطة قياس غير مؤشرة",
    "body": "راصد بلا نقطة مؤشَّرة يجد نقطته بنفسه، فيخرج منحنى متذبذب، وهذا سبب كافٍ للفشل.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 15"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 15"
   },
   {
    "id": "V9.5.032",
    "type": "check",
    "title": "هل هناك اتجاه سابق؟",
    "body": "قبل الحكم على الهبوط، مدّ خط الاتجاه السابق واستمر به، والهبوط هو الفرق عن الخط لا عن أول قياس.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 15"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 15"
   },
   {
    "id": "V9.5.033",
    "type": "number",
    "title": "دقة التصريف",
    "body": "تصريف بئر التحكم يُقاس بدقة ±١٠%، وعمق الماء في الآبار ±٠٫٠١ ft، والمسافة من بئر التحكم إلى بئر المراقبة ±٠٫٥%، والتوقيت المتزامن ±١% من الزمن منذ بدء التحكم، ومناسيب نقاط القياس ±٠٫٠١ ft. وهذه حدود السماح في السجل الميداني.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 11"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 11"
   },
   {
    "id": "V9.5.034",
    "type": "rule",
    "title": "حد التذبذب المسموح",
    "body": "لا يُسمح بتغير التصريف أكثر من ±١٠%، وإلا ظهرت تشوهات يصعب علاجها في التحليل.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 17"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 17"
   },
   {
    "id": "V9.5.035",
    "type": "number",
    "title": "فرق المصدر بين المحركات",
    "body": "المضخات الكهربائية تعطي تصريفاً أكثر ثباتاً، أما محركات الاحتراق فقد يتغير تصريفها بين الليل والنهار بنسبة ٢٥ إلى ٥٠%.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 16"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 16"
   },
   {
    "id": "V9.5.036",
    "type": "number",
    "title": "كيف تقيس التصريف",
    "body": "التصريفات الصغيرة حتى ٥٠ gal/min تُقاس بحجم معروف وزمن، وما يزيد على ١٠٠٠ gal/min يُقاس بالهدارات أو بطرق قياس المجاري.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 16",
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 16",
    "quote": "Small discharge rates, say not more than 50 gpm (gallons per minute), can be measured conveniently by noting the time needed to fill a container of known volume. Discharge rates in excess of 1,000 gpm, if carried from the pump in an open channel, are sometimes measured by stream-gaging methods or by weirs temporarily installed in the channel."
   },
   {
@@ -57066,42 +57066,42 @@
    "type": "rule",
    "title": "جدول قياس التصريف",
    "body": "للمعدات الكهربائية: ٥، ١٠، ٢٠، ٣٠، ٦٠، ١٢٠، ٢٤٠، ٤٨٠، ٧٢٠، ١٤٤٠ دقيقة بعد بدء المضخة، ثم يومياً.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 16"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 16"
   },
   {
    "id": "V9.5.038",
    "type": "rule",
    "title": "اختبار المراحل وصمام التصريف",
    "body": "يُغلق الصمام جزئياً قبل التشغيل، ثم يُفتح تدريجياً كلما انخفض المنسوب للحفاظ على تصريف ثابت.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 16"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 16"
   },
   {
    "id": "V9.5.039",
    "type": "mistake",
    "title": "تصريف يهبط بلا رصد",
    "body": "تصريف أقل يعني هبوطاً أقل، فتُقرأ معاملات خاطئة. رصد التصريف جزء من الاختبار لا عمل إضافي.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 17"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 17"
   },
   {
    "id": "V9.5.040",
    "type": "check",
    "title": "هل المقياس معاير؟",
    "body": "العتاد يُعاير قبل الاختبار، والعدادات التالفة تُستبدل ولا تُصحَّح حسابياً بعد الاختبار.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 15"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 15"
   },
   {
    "id": "V9.5.041",
    "type": "rule",
    "title": "معادلة Theis",
    "body": "الهبوط s يُحسب بدلالة دالة البئر W(u)، والوسيط u = r²S/(٤Tt)، حيث r المسافة من البئر وt الزمن منذ بدء التصريف.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 4"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 4"
   },
   {
    "id": "V9.5.042",
    "type": "concept",
    "title": "دالة البئر",
    "body": "W(u) تسمى دالة البئر، وهي الجزء الذي يحمل شكل المنحنى؛ والباقي ثوابت للاختبار الواحد.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 5"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 5"
   },
   {
    "id": "V9.5.043",
@@ -57109,21 +57109,21 @@
    "title": "المطابقة اللوغاريتمية",
    "body": "ارسم s مقابل r²/t، أو مقابل ١/t لبئر واحدة، على ورق لوغاريتمي بنفس مقياس منحنى النوع، ثم حرّك الورقة بالتوازي حتى أفضل مطابقة.",
    "figure": "V9_F19.svg",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 2"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 2"
   },
   {
    "id": "V9.5.044",
    "type": "concept",
    "title": "الشكل العام",
    "body": "كل اختبار يمكن كتابته على صورة s = C·f(r²S/Tt، α، β…)، حيث C وf يعتمدان على شكل الخزان وتوزيع معاملاته.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 4-6"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 4-6"
   },
   {
    "id": "V9.5.045",
    "type": "rule",
    "title": "من أين تأتي التوصيلية والخزن",
    "body": "بعد المطابقة تُحسب التوصيلية من إزاحة المحور الرأسي، ومعامل الخزن من إزاحة المحور الأفقي، عند نقطة مطابقة واحدة.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 4",
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 4",
    "quote": "An arbitrary point is selected anywhere on the overlapping [part] of the sheets and the coordinates of this common point are recorded … These data are then used with equations 3 and 4 to solve for T and S."
   },
   {
@@ -57131,21 +57131,21 @@
    "type": "mistake",
    "title": "التقاطعات والحالات الخاصة",
    "body": "حفظ الصيغ المقيدة والتقاطعات لا يُحسّن دقة النتائج، والمطابقة اللوغاريتمية هي الطريق الأكثر أماناً.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 2"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 2"
   },
   {
    "id": "V9.5.047",
    "type": "check",
    "title": "هل غطيت الجزأين؟",
    "body": "إن كانت بياناتك على الجزء المسطح فقط فقد تصلح التوصيلية، وقد يخطئ معامل الخزن بمرتبة كاملة.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 10"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 10"
   },
   {
    "id": "V9.5.048",
    "type": "concept",
    "title": "حدود المطابقة",
    "body": "المطابقة تفترض تحقق فرضيات Theis؛ وإن كان الخزان متسرباً أو غير أرتيزي فالمطابقة تعطي أرقاماً لا معاملات.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 18"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 18"
   },
   {
    "id": "V9.5.049",
@@ -57231,14 +57231,14 @@
    "type": "concept",
    "title": "أقدم من Theis",
    "body": "ثيم (١٩٠٦) قدّم معادلة الاستجابة للسريان الشعاعي المستقر، وظلت أساس التحليل نحو ٣٠ عاماً قبل Theis.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 5"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 5"
   },
   {
    "id": "V9.5.061",
    "type": "rule",
    "title": "مقابل Theis",
    "body": "Theis أضاف الخزن فسمح باختبارات أقصر بكثير؛ أما ثيم فيحتاج استقراراً قد لا يأتي في الخزان.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 5"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 5"
   },
   {
    "id": "V9.5.062",
@@ -57267,35 +57267,35 @@
    "type": "concept",
    "title": "Jacob 1946",
    "body": "Jacob أدخل معادلة السريان المستقر لخزان متسرب، أي خزان إحدى طبقتيه الحاجزتين أو كلتاهما منفذة.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 5"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 5"
   },
   {
    "id": "V9.5.066",
    "type": "concept",
    "title": "Hantush وJacob 1955",
    "body": "قدّما حلاً للسريان غير المستقر في الخزان المتسرب بافتراض سريان مستقر مستمر في إحدى الطبقتين.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 5 إلى 6"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 5 إلى 6"
   },
   {
    "id": "V9.5.067",
    "type": "concept",
    "title": "Hantush 1960",
    "body": "حل يشمل المساهمتين غير المستقرتين من الطبقتين الحاجزتين، ويُعد الأعم من كل ما قبله.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 6"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 6"
   },
   {
    "id": "V9.5.068",
    "type": "rule",
    "title": "معامل التسرب",
    "body": "عندما يكون معامل التسرب صفراً فالخزان محكم ومنحناه هو منحنى Theis نفسه؛ وكلما زاد المعامل زادت مساهمة الطبقات المنفذة في السريان.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 18"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 18"
   },
   {
    "id": "V9.5.069",
    "type": "mistake",
    "title": "Theis على خزان متسرب",
    "body": "تطبيق منحنى Theis دون تمييز قد يخطئ التوصيلية بمرتبة كاملة، ويكون الخطأ في معامل الخزن أكبر إذا كانت الطبقات منفذة.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 19",
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 19",
    "quote": "It is easily seen that if the Theis type curve is applied to data without discrimination, errors in T may easily be as much as an order of magnitude, while the computed value of S can be in greater error if the confining beds are permeable."
   },
   {
@@ -57439,63 +57439,63 @@
    "type": "rule",
    "title": "أول خطوة في التحليل",
    "body": "ارسم أعماق المناسيب والتصريف مقابل الزمن لكل نقطة رصد، ودوّن على المنحنيات مصادر الشواذ.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 17"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 17"
   },
   {
    "id": "V9.5.090",
    "type": "rule",
    "title": "تصحيح السحب في غير الأرتيزي",
    "body": "Jacob (١٩٦٣) بيّن أن طرح s²/٢b من الهبوط يجعل معادلات السريان الأرتيزي صالحة، ويُرسَم s − s²/٢b مقابل الزمن.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 17"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 17"
   },
   {
    "id": "V9.5.091",
    "type": "rule",
    "title": "من الخزن الظاهري إلى الخزن",
    "body": "S = S'·(b − s)/b، حيث s الهبوط التقريبي عند المتوسط الهندسي لأنصاف أقطار آبار المراقبة في نهاية الضخ.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 17"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 17"
   },
   {
    "id": "V9.5.092",
    "type": "example",
    "title": "مثال Nevius",
    "body": "هبوط ٩ ft من سماكة مشبعة ٣٨ ft في اختبار بتصريف ٢٠٠٠ gal/min استمر نحو ثلاثة أيام؛ صُححت البيانات للنزح قبل المطابقة.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 19"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 19"
   },
   {
    "id": "V9.5.093",
    "type": "mistake",
    "title": "تصحيح Jacob في غير موضعه",
    "body": "التصحيح يصلح للسريان الشعاعي الغالب فقط، ولا يُعتمد قرب بئر جزئي الاختراق أو في الأزمنة المبكرة.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 17"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 17"
   },
   {
    "id": "V9.5.094",
    "type": "example",
    "title": "مثال Boulton",
    "body": "عندما تتجاوز Tt/SB² القيمة ٣ عند r/B أقل من ٠٫٥ تصبح آثار الإطلاق المتأخر مهملة؛ وفي موقع Nevius تحقق ذلك بعد نحو ١٫٢ يوم.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 21"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 21"
   },
   {
    "id": "V9.5.095",
    "type": "concept",
    "title": "حدود اليقين",
    "body": "نتائج الخزانات غير الأرتيزية غير مؤكدة، ونسبة التوصيلية الرأسية إلى الأفقية لا تُستنتج من بيانات Nevius وحدها.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 23"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 23"
   },
   {
    "id": "V9.5.096",
    "type": "check",
    "title": "قبل تفسير أي شاذة",
    "body": "اسأل: هل الشاذة من الخزان أم من نقطة القياس أو التصريف أو الضغط الجوي؟ التصحيح يسبق التفسير.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 17"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 17"
   },
   {
    "id": "V9.5.097",
    "type": "concept",
    "title": "تخطيط الاختبار قبل تنفيذه",
    "body": "اختبار الضخ ليس إجراءً ميدانيًّا يُدار بالحدس، بل تجربة تُصمم: ما الهدف؟ ما الخصائص المطلوبة؟ ما دقة الأرقام المطلوبة؟ من الإجابات تُشتق مدة الاختبار ومعدل الضخ ومواقع آبار المراقبة. اختبار بلا هدف واضح يعطي بيانات لا تُحلَّل. هذا يحدد ما يجب قياسه.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 3",
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 3",
    "quote": "the analysis of the problem in the design phase contains uncertainties"
   },
   {
@@ -57503,7 +57503,7 @@
    "type": "concept",
    "title": "مراقبة المنسوب أثناء الاختبار",
    "body": "القياسات في بئر المراقبة هي ما يعطي خصائص الطبقة، أما القياس في بئر الضخ فيتأثر بفقد الضغط حول المصفاة. الاعتماد على بئر الضخ وحده يعطي نفاذية أقل من الحقيقية، لأن جزءًا من الهبوط يستهلكه البئر نفسه.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 14",
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 14",
    "quote": "Float-operated recorders are convenient if the test is to be of long duration"
   },
   {
@@ -57511,7 +57511,7 @@
    "type": "concept",
    "title": "ضبط معدل الضخ",
    "body": "معدل الضخ يجب أن يبقى ثابتًا خلال الاختبار، لأن المعادلات تفترض ثباته. أي تغير يجب أن يُسجل بوقته، ويُعالج في التحليل. الاختبار الذي يتغير معدله بلا توثيق يعطي منحنى لا يمكن تفسيره بثقة. وفي الميدان، يُستخدم خزان معايرة وتُقاس الكمية دوريًّا، لأن الاعتماد على تقدير المضخة وحدها ليس قياسًا.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 17",
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 17",
    "quote": "variations produce aberrations in drawdowns that are difficult to treat in data analysis"
   },
   {
@@ -57519,7 +57519,7 @@
    "type": "concept",
    "title": "تطبيق منحنيات النوع",
    "body": "منحنيات النوع طريقة لمطابقة البيانات المقاسة بمنحنى نظري معروف، للحصول على خصائص الطبقة. تُستخدم عند عدم توفر حل مباشر أو عند الحاجة إلى التحقق من شكل المنحنى. المطابقة تحتاج اختيار الجزء الصحيح من البيانات، وهذا هو موضع الخطأ الأكثر شيوعًا.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 19",
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 19",
    "quote": "if the Theis type curve is applied to data without discrimination"
   },
   {
@@ -57527,7 +57527,7 @@
    "type": "concept",
    "title": "الخزانات الحرة والتعامل معها",
    "body": "في الخزان الحر يتغير الجزء المشبع أثناء الضخ، فتصير السماكة متغيرة، وهذا يخالف افتراض المعادلات. الحل العملي تصحيح الهبوط إلى ما يعادل خزانًا محبوسًا، ثم تحليل البيانات. إغفال التصحيح يعطي معامل خزن مبالغًا فيه.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · ص 23",
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 23",
    "quote": "would better define specific yield and its variation with time"
   },
   {
@@ -57535,14 +57535,14 @@
    "type": "concept",
    "title": "مدة الاختبار",
    "body": "مدة الاختبار تحدد ما يمكن استنتاجه: اختبار قصير يعطي نفاذية، واختبار طويل يكشف الحدود والتغذية. من يريد معرفة أثر الحدود يحتاج وقتًا يكفي لوصول تأثيرها إلى بئر المراقبة. المدة تُحسب من المسافة ومن الانتشارية المتوقعة.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · كود 55"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · كود 55"
   },
   {
    "id": "V9.5.103",
    "type": "concept",
    "title": "من البيانات إلى التقرير",
    "body": "التقرير الجيد يعرض البيانات الخام، والافتراضات، وطريقة التحليل، والنتيجة مع نطاقها. رقم واحد بلا نطاق يوحي بدقة غير موجودة.",
-   "source_ref": "كود 55 · Observation and Data Analysis (Stallman 1971).pdf\" · كود 55"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · كود 55"
   },
   {
    "id": "V9.5.104",
@@ -59992,7 +59992,7 @@
    "type": "check",
    "title": "سؤال: أي منجنيز وأي نسخة؟",
    "body": "السؤالان يُطرحان معًا: هل الرقم للمنجنيز الكلي؟ وهل مصدره النسخة المصحَّحة ٢٠٢٣؟ إن غاب أحدهما فالبطاقة غير جاهزة.",
-   "source_ref": "كود 246 · 4th edition incorporating the first and second addenda — WHO-GDWQ-4th-ed-2022-893276bc.pdf\" · ص 244",
+   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th edition incorporating the first and second addenda — WHO-GDWQ-4th-ed-2022-893276bc · ص 244",
    "quote": "The health-based guideline value of 0.08 mg/l for manganese (see section 12.1)"
   },
   {
@@ -60047,7 +60047,7 @@
    "type": "number",
    "title": "حد صحي للنحاس ٢ ملغم/لتر، والتلوين عتبة قبول أدنى",
    "body": "قيمة النحاس ٢ ملغم/لتر، وهي الحد الصحي، والماء عنده مقبول طعمًا. أما التلوين فيبدأ عند تركيزات أعلى من ١ ملغم/لتر، وفوق ٥ ملغم/لتر يظهر لون وطعم مر. ومصدر النحاس في الشبكة غالبًا تآكل المواسير، وتركيزه في الماء الراكد أعلى منه في الماء الجاري. فلا تُقرأ القيمة كأنها عتبة مظهر.",
-   "source_ref": "كود 246 · 4th edition incorporating the first and second addenda — WHO-GDWQ-4th-ed-2022-893276bc.pdf\" · ص 243، 369، 525",
+   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th edition incorporating the first and second addenda — WHO-GDWQ-4th-ed-2022-893276bc · ص 243، 369، 525",
    "quote": "it should be acceptable at the health-based guideline value of 2 mg/l"
   },
   {
@@ -60194,7 +60194,7 @@
    "type": "concept",
    "title": "إطار سلامة مياه الشرب",
    "body": "سلامة مياه الشرب تُبنى على إطار متكامل يبدأ من حماية المصدر، ويمر بالمعالجة، وينتهي عند نقطة الاستخدام. الإطار يجمع ثلاثة عناصر: تقييم المخاطر، وضبط التشغيل، والمراقبة. لا يوجد عنصر يكفي وحده؛ معالجة ممتازة بمصدر غير محمي تعطي نتيجة هشة، ومصدر محمي بشبكة مهملة يصل ملوثًا إلى المستخدم. وأساس الإطار هو أن تُفهم المخاطر قبل أن تُقاس، وأن تُدار بنظام لا برد فعل. الجهة التي تعمل بلا تقييم للمخاطر تكتشف المشكلة من شكوى المستخدمين أو من نتيجة فحص متأخرة، وكلاهما متأخر.",
-   "source_ref": "كود 246 · 4th edition incorporating the first and second addenda — WHO-GDWQ-4th-ed-2022-893276bc.pdf\" · ص 33",
+   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th edition incorporating the first and second addenda — WHO-GDWQ-4th-ed-2022-893276bc · ص 33",
    "quote": "regulatory mechanisms include those related to source water protection, infrastructure, water treatment and delivery"
   },
   {
@@ -60202,7 +60202,7 @@
    "type": "concept",
    "title": "المخاطر الميكروبية أولًا",
    "body": "في معظم أنظمة المياه، الخطر الأكبر على الصحة يأتي من الملوثات الميكروبية لا الكيميائية، لأنها تسبب المرض بجرعات صغيرة وبسرعة. لذلك يُبنى التصميم على الحواجز المتتالية: حماية المصدر، ثم المعالجة، ثم التَّطْهِير، ثم الحفاظ على الجودة في الشبكة. أي ضعف في حلقة من هذه الحلقات يلغي أثر الأخرى. والفحص يبقى ضروريًا للتأكد من أن الحواجز تعمل، لا كبديل عنها. وفي الأنظمة التي تعتمد على مصدر سطحي، يكون الحاجز الأول هو حماية الحوض من التلوث، وهو أرخص الحواجز جميعًا.",
-   "source_ref": "كود 246 · 4th edition incorporating the first and second addenda — WHO-GDWQ-4th-ed-2022-893276bc.pdf\" · ص 35",
+   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th edition incorporating the first and second addenda — WHO-GDWQ-4th-ed-2022-893276bc · ص 35",
    "quote": "health outcome targets (e.g. tolerable burdens of disease)"
   },
   {
@@ -60210,7 +60210,7 @@
    "type": "concept",
    "title": "التطهير ومعناه الحقيقي",
    "body": "التَّطْهِير ليس إضافة مادة كيميائية فقط، بل إحداث جرعة كافية وزمن تلامس كافٍ لتدمير الممرضات، ثم الحفاظ على أثر متبقٍ يحمي الماء في الشبكة. اختيار طريقة التطهير يعتمد على جودة الماء قبل التطهير، لأن العَكَارَة والمواد العضوية تستهلك المطهر قبل أن يعمل. ومن الأخطاء العملية قياس المطهر عند المخرج فقط؛ القياس يجب أن يكون عند أطراف الشبكة أيضًا، لأن الأثر المتبقي هو ما يحمي الماء أثناء انتقاله. غياب الأثر المتبقي دليل على أن الماء محمي حتى باب المحطة فقط.",
-   "source_ref": "كود 246 · 4th edition incorporating the first and second addenda — WHO-GDWQ-4th-ed-2022-893276bc.pdf\" · ص 44",
+   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th edition incorporating the first and second addenda — WHO-GDWQ-4th-ed-2022-893276bc · ص 44",
    "quote": "filtration and disinfection of surface water"
   },
   {
@@ -60218,7 +60218,7 @@
    "type": "concept",
    "title": "الأدوار والمسؤوليات",
    "body": "سلامة المياه لا تتحقق بجهة واحدة: هناك من يدير المورد، ومن يشرف على الصحة العامة، ومن يشغّل الشبكة، ومن يضع اشتراطات التمديدات الداخلية، والمستخدم نفسه. الإطار يوزع الأدوار بوضوح لأن الفراغ بين جهتين هو المكان الذي تحدث فيه معظم حالات الفشل. وفي الأنظمة الصغيرة، تظهر الحاجة إلى دعم فني خارجي وإلى مشغل مدرَّب، لأن ضعف التشغيل هو السبب الأول لتدهور الجودة في المنشآت الصغيرة، لا ضعف التصميم.",
-   "source_ref": "كود 246 · 4th edition incorporating the first and second addenda — WHO-GDWQ-4th-ed-2022-893276bc.pdf\" · ص 33",
+   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th edition incorporating the first and second addenda — WHO-GDWQ-4th-ed-2022-893276bc · ص 33",
    "quote": "regulatory mechanisms include those related to source water protection"
   },
   {
@@ -60226,7 +60226,7 @@
    "type": "concept",
    "title": "خطط سلامة المياه",
    "body": "خطة سلامة المياه وثيقة عملية تصف النظام من المصدر إلى المستخدم، وتحدد نقاط الخطر والضوابط عندها وإجراءات المراقبة والتصحيح. قيمتها أنها تُعدّ قبل الأزمة، وتُختبر بعدها. الخطة التي تُكتب مرة وتوضع في الدرج لا تحمي شيئًا. ومن علامات الخطة الجيدة أنها تسمّي المسؤول عن كل إجراء بالاسم والوظيفة، وتحدد ما يُفعل عند تجاوز حد معين، ومن يُبلَّغ، وفي أي مدة. الغموض في هذه النقاط يجعل الاستجابة بطيئة عند أول حادث.",
-   "source_ref": "كود 246 · 4th edition incorporating the first and second addenda — WHO-GDWQ-4th-ed-2022-893276bc.pdf\" · ص 41",
+   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th edition incorporating the first and second addenda — WHO-GDWQ-4th-ed-2022-893276bc · ص 41",
    "quote": "as part of the water safety plan"
   },
   {
@@ -60234,7 +60234,7 @@
    "type": "concept",
    "title": "التوثيق والسجلات",
    "body": "السجلات هي ذاكرة النظام: نتائج التحاليل، وأعطال التشغيل، وأعمال الصيانة، والشكاوى. بدونها لا يمكن معرفة ما إذا كانت الجودة تتدهور ببطء، ولا إثبات أن النظام يعمل كما يجب. السجل الجيد يُكتب في وقته، لا يُعاد بناؤه لاحقًا. البيانات المتناثرة في دفاتر لا تُستخدم عمليًا في القرار.",
-   "source_ref": "كود 246 · 4th edition incorporating the first and second addenda — WHO-GDWQ-4th-ed-2022-893276bc.pdf\" · ص 35",
+   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th edition incorporating the first and second addenda — WHO-GDWQ-4th-ed-2022-893276bc · ص 35",
    "quote": "the development of water safety plans and verification of health goals"
   },
   {
@@ -60274,7 +60274,7 @@
    "type": "concept",
    "title": "المخاطر الكيميائية والإشعاعية",
    "body": "المخاطر الكيميائية تختلف عن الميكروبية: أثرها يظهر على مدى سنوات لا أيام، وكثير منها لا يُزال بالمعالجة التقليدية. لذلك يكون الحل في اختيار المصدر أو خلطه أو معالجته معالجة متخصصة.",
-   "source_ref": "كود 246 · 4th edition incorporating the first and second addenda — WHO-GDWQ-4th-ed-2022-893276bc.pdf\" · ص 35",
+   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th edition incorporating the first and second addenda — WHO-GDWQ-4th-ed-2022-893276bc · ص 35",
    "quote": "water quality targets (e.g. guideline values for chemical hazards)"
   },
   {
@@ -60282,7 +60282,7 @@
    "type": "concept",
    "title": "المراقبة والرقابة: فرق الوظيفة",
    "body": "المراقبة التشغيلية يجريها المشغّل للتحقق من أن الضوابط تعمل، أما الرقابة المستقلة فتتحقق من أن النظام كله يحقق النتائج. الخلط بينهما يجعل المشغّل يقيّم نفسه، وهو ما يُفقد الثقة في النتائج.",
-   "source_ref": "كود 246 · 4th edition incorporating the first and second addenda — WHO-GDWQ-4th-ed-2022-893276bc.pdf\" · ص 64",
+   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th edition incorporating the first and second addenda — WHO-GDWQ-4th-ed-2022-893276bc · ص 64",
    "quote": "will typically involve periodic sanitary inspection"
   },
   {
@@ -60290,7 +60290,7 @@
    "type": "concept",
    "title": "حماية المورد",
    "body": "تتضمن تحديد مناطق الحماية حول الآبار والبحيرات، وضبط الأنشطة داخلها، ومراقبة المَنْسُوب والنوعية. المناطق تُحدد بمسارات الجريان الفعلية لا بدوائر حول البئر.",
-   "source_ref": "كود 246 · 4th edition incorporating the first and second addenda — WHO-GDWQ-4th-ed-2022-893276bc.pdf\" · ص 50",
+   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th edition incorporating the first and second addenda — WHO-GDWQ-4th-ed-2022-893276bc · ص 50",
    "quote": "Variations in the turbidity and other parameters of raw surface waters can be considerable"
   },
   {
@@ -62573,7 +62573,7 @@
    "type": "concept",
    "title": "طرق تقدير النفاذية",
    "body": "النفاذية تُقدَّر بثلاث عائلات من الطرق: قياسات معملية على عينات، وقياسات ميدانية في ثقب أو بئر، واختبارات ضخ. كل طريقة تقيس حجمًا مختلفًا من الطبقة، ولذلك تعطي أرقامًا مختلفة. والقياس المعملي يعطي خاصية العينة، والقياس الحقلي يعطي خاصية قريبة من الثقب، واختبار الضخ يعطي خاصية مساحة أوسع. وفي التقارير، يُذكر حجم الطبقة الذي يمثله الرقم، لأن الرقم بلا نطاقه مضلل.",
-   "source_ref": "كود 392 · Transmissibility and Drawdown (106 ص).pdf\" · ص 243",
+   "source_ref": "كود 392 · USGS WSP 1536-I - Methods of Determining Permeability, Transmissibility and Drawdown (106 ص) · ص 243",
    "quote": "The development of the nonequilibrium formula by Theis (1935) was a major advance"
   },
   {
@@ -62581,7 +62581,7 @@
    "type": "concept",
    "title": "القياسات المعملية",
    "body": "في المعمل، تُقاس النفاذية بتمرير ماء عبر عينة معلومة الأبعاد وقياس التصرف والفرق في الضغط. النتيجة تصف العينة فقط، ولا تعكس الشقوق أو التباين في الموقع. وفي العينات الرخوة، قد يتغير تركيب العينة أثناء التحضير، فتختلف النتيجة عن الواقع.",
-   "source_ref": "كود 392 · Transmissibility and Drawdown (106 ص).pdf\" · ص 265",
+   "source_ref": "كود 392 · USGS WSP 1536-I - Methods of Determining Permeability, Transmissibility and Drawdown (106 ص) · ص 265",
    "quote": "Laboratory determinations of the permeability of bailer samples"
   },
   {
@@ -62589,7 +62589,7 @@
    "type": "concept",
    "title": "القياسات في الثقب",
    "body": "بعض الطرق تقيس النفاذية داخل الثقب نفسه، بإحداث تغير في المنسوب ثم مراقبة عودته. النتيجة تصف الطبقة القريبة من الثقب، وهي مفيدة حيث لا يمكن إجراء اختبار ضخ. ومن مزاياها السرعة وقلة التكلفة، ومن عيوبها أن المنطقة المقاسة صغيرة وقد تكون متأثرة بالحفر. وفي الممارسة، تُجرى بعد تطوير الثقب، لأن جدارًا ملوثًا يعطي نتيجة منخفضة.",
-   "source_ref": "كود 392 · Transmissibility and Drawdown (106 ص).pdf\" · ص 246",
+   "source_ref": "كود 392 · USGS WSP 1536-I - Methods of Determining Permeability, Transmissibility and Drawdown (106 ص) · ص 246",
    "quote": "determine the permeability of an aquifer from drawdowns in two observation wells"
   },
   {
@@ -62597,7 +62597,7 @@
    "type": "concept",
    "title": "اختبار الضخ والحل الأساسي",
    "body": "اختبار الضخ هو المرجع لأن منطقة تأثيره أكبر بكثير. الحل الأساسي يربط الهبوط بالزمن والمسافة والتصرف، ومنه تُستخرج النفاذية ومعامل الخزن. وشرط صلاحيته أن يكون التصرف ثابتًا والطبقة ممتدة بلا حدود قريبة خلال فترة الاختبار. وفي الممارسة، يُستخدم أكثر من طريقة تحليل على نفس البيانات، ويُقارن الناتج.",
-   "source_ref": "كود 392 · Transmissibility and Drawdown (106 ص).pdf\" · ص 243",
+   "source_ref": "كود 392 · USGS WSP 1536-I - Methods of Determining Permeability, Transmissibility and Drawdown (106 ص) · ص 243",
    "quote": "did much to make the formula a practical tool"
   },
   {
@@ -62605,7 +62605,7 @@
    "type": "concept",
    "title": "طريقة الميل شبه اللوغاريتمي",
    "body": "في جزء معين من البيانات، يظهر الهبوط كعلاقة خطية مع لوغاريتم الزمن. من ميل هذا الخط تُستخرج النفاذية، ومن تقاطعه تُستخرج خصائص أخرى. وهذه الطريقة أسرع من مطابقة المنحنيات، لكنها تحتاج اختيار الجزء الخطي بدقة، وهو موضع الخطأ الأكثر شيوعًا. وفي الخزانات ذات التغذية أو الحدود القريبة، لا يظهر خط مستقيم طويل، فتفشل الطريقة.",
-   "source_ref": "كود 392 · Transmissibility and Drawdown (106 ص).pdf\" · ص 247",
+   "source_ref": "كود 392 · USGS WSP 1536-I - Methods of Determining Permeability, Transmissibility and Drawdown (106 ص) · ص 247",
    "quote": "the value of k can be determined from the slope of the straight line"
   },
   {
@@ -62613,7 +62613,7 @@
    "type": "concept",
    "title": "الاستعادة كتقدير سريع",
    "body": "قياس ارتفاع المنسوب بعد إيقاف الضخ يعطي تقديرًا للنفاذية دون الحاجة إلى معرفة التصرف بدقة. لذلك يُستخدم كثيرًا في الآبار التي لا تتوفر لها بيانات تشغيل موثوقة. والطريقة تفترض أن الضخ كان ثابتًا قبل الإيقاف، وأن المنسوب استقر نسبيًّا. وفي الممارسة، تُجرى على نفس البئر مرات متعددة لمقارنة النتائج.",
-   "source_ref": "كود 392 · Transmissibility and Drawdown (106 ص).pdf\" · ص 283",
+   "source_ref": "كود 392 · USGS WSP 1536-I - Methods of Determining Permeability, Transmissibility and Drawdown (106 ص) · ص 283",
    "quote": "The Theis recovery method for determining the coefficient of transmissibility"
   },
   {
@@ -62621,7 +62621,7 @@
    "type": "concept",
    "title": "الهبوط وتصحيحاته",
    "body": "الهبوط المقاس يحتاج تصحيحًا لعدة عوامل: تغير الضغط الجوي، ودرجة الحرارة، وأثر المد، وفقد الضغط في البئر. إهمالها يُدخل خطأً يظهر في شكل المنحنى. وفي الآبار العميقة، قد يكون فقد الضغط في البئر كبيرًا، فيُستخدم بئر مراقبة للتحليل.",
-   "source_ref": "كود 392 · Transmissibility and Drawdown (106 ص).pdf\" · ص 242",
+   "source_ref": "كود 392 · USGS WSP 1536-I - Methods of Determining Permeability, Transmissibility and Drawdown (106 ص) · ص 242",
    "quote": "Coefficients of transmissibility and storage determined from the corrected drawdowns"
   },
   {
@@ -62629,7 +62629,7 @@
    "type": "concept",
    "title": "التصرف النوعي والتقدير التقريبي",
    "body": "التصرف النوعي هو التصرف لكل متر هبوط، ويُستخدم مؤشرًا تقريبيًّا على النفاذية. العلاقة بينهما ليست ثابتة، لكنها مفيدة عند غياب بيانات أفضل. وفي الممارسة، يُقاس التصرف النوعي في اختبار قصير، ثم يُراجع بعد التشغيل.",
-   "source_ref": "كود 392 · Transmissibility and Drawdown (106 ص).pdf\" · ص 240",
+   "source_ref": "كود 392 · USGS WSP 1536-I - Methods of Determining Permeability, Transmissibility and Drawdown (106 ص) · ص 240",
    "quote": "Estimating the transmissibility of aquifers from the specific capacity of wells"
   },
   {
@@ -62637,7 +62637,7 @@
    "type": "concept",
    "title": "جمع الطرق في تقرير واحد",
    "body": "الطرق المختلفة تعطي أرقامًا مختلفة، والقيمة الحقيقية في عرضها معًا: أرقام المعمل، والقياسات الحقلي، ونتيجة اختبار الضخ. وفي التصميم، يُستخدم الرقم الأكثر تحفظًا عند حساب التصرف الآمن، والأكثر تفاؤلًا عند تقدير المخزون.",
-   "source_ref": "كود 392 · Transmissibility and Drawdown (106 ص).pdf\" · ص 237",
+   "source_ref": "كود 392 · USGS WSP 1536-I - Methods of Determining Permeability, Transmissibility and Drawdown (106 ص) · ص 237",
    "quote": "This compilation consists of reports by the following authors"
   },
   {
@@ -62645,7 +62645,7 @@
    "type": "concept",
    "title": "الأخطاء الشائعة",
    "body": "أكثر الأخطاء: استخدام رقم معملي كأنه خاصية طبقة، وإهمال تصحيح الهبوط، واختيار جزء خاطئ من المنحنى، وإغفال أثر الحدود. وكل خطأ من هذه يعطي رقمًا يبدو معقولًا، وهذا أخطر من رقم شاذ يلفت النظر. وفي الممارسة، تُراجع النتائج بمقارنتها بآبار مجاورة في نفس الطبقة.",
-   "source_ref": "كود 392 · Transmissibility and Drawdown (106 ص).pdf\" · ص 246",
+   "source_ref": "كود 392 · USGS WSP 1536-I - Methods of Determining Permeability, Transmissibility and Drawdown (106 ص) · ص 246",
    "quote": "To minimize errors of observation as well as errors arising from inhomogeneities of structure"
   },
   {
@@ -62735,7 +62735,7 @@
    "type": "concept",
    "title": "اختيار طريقة الحفر",
    "body": "طريقة الحفر تُختار بحسب الطبقة والعمق والغرض: حفر بالدق، أو بالدوران، أو بالمثقاب. لكل طريقة أثر مختلف على جودة العينة وعلى استقرار الجدار. وفي الطبقات الرخوة، قد تُستخدم طريقة تحفظ الجدار مؤقتًا، بينما الطبقات الصلبة تحتاج طريقة أقوى. الاختيار الخاطئ يعني فقدان معلومات أو انهيار جدار. الغرض يحدد الأسلوب والتكلفة. وفي المشاريع الكبيرة، يُجرى ثقب استكشافي أولًا، ثم يُصمم البئر على أساس ما ظهر فيه.",
-   "source_ref": "كود 60 · Coring and Sampling Techniques to Test Holes and Wells (Shuter and Teasdale 1989).pdf\" · ص 1",
+   "source_ref": "كود 60 · USGS TWRI 2-F1 - Drilling, Coring and Sampling Techniques to Test Holes and Wells (Shuter and Teasdale 1989) · ص 1",
    "quote": "to provide ground-water hydrologists with a working knowledge of the techniques of test drilling"
   },
   {
@@ -62743,7 +62743,7 @@
    "type": "concept",
    "title": "سائل الحفر ووظائفه",
    "body": "سائل الحفر ليس ماءً فقط: وظيفته تبريد أداة الحفر، وحمل الفتات إلى السطح، ودعم جدار الثقب. تغيّر خواصه يغيّر سلوك الحفر وسلوك الجدار. وفي الطبقات المنفذة، قد يتسرب السائل إلى الطبقة ويغيّر خواصها قرب الجدار، أو يلوث العينات. لذلك تُسجل كميات السائل المفقودة، لأنها مؤشر على طبقة منفذة. وفي التقارير، يُذكر نوع السائل وتغيّر خواصه مع العمق، لأن ذلك يفسر كثيرًا من قراءات الحفر.",
-   "source_ref": "كود 60 · Coring and Sampling Techniques to Test Holes and Wells (Shuter and Teasdale 1989).pdf\" · ص 1",
+   "source_ref": "كود 60 · USGS TWRI 2-F1 - Drilling, Coring and Sampling Techniques to Test Holes and Wells (Shuter and Teasdale 1989) · ص 1",
    "quote": "a detailed discussion of drilling muds, as related to hole conditioning"
   },
   {
@@ -62751,7 +62751,7 @@
    "type": "concept",
    "title": "العينات واللباب",
    "body": "اللباب يعطي صورة متصلة للطبقة، ويُستخدم لتحديد التتابع والخصائص. جودة اللباب تعتمد على طريقة الحفر وعلى سرعة التقدم وعلى نوع الأداة. وفي الطبقات الرخوة، يكون استخراج لباب سليم صعبًا، فتُستخدم عينات مقلقلة مع تدوين نسبة الاسترجاع. وفي السجل، يُذكر عمق كل قطعة ونسبة الاسترجاع، لأن الرقم بلا عمق لا قيمة له.",
-   "source_ref": "كود 60 · Coring and Sampling Techniques to Test Holes and Wells (Shuter and Teasdale 1989).pdf\" · ص 2",
+   "source_ref": "كود 60 · USGS TWRI 2-F1 - Drilling, Coring and Sampling Techniques to Test Holes and Wells (Shuter and Teasdale 1989) · ص 2",
    "quote": "Auger drilling is one of the best methods for collecting uncontaminated, representative samples"
   },
   {
@@ -62759,7 +62759,7 @@
    "type": "concept",
    "title": "جودة العينة",
    "body": "العينة الجيدة تمثل الطبقة في مكانها: لا مقلقلة، ولا مختلطة، ولا متأثرة بسائل الحفر. جودة العينة تحدد صلاحيتها للاختبارات، لأن عينة سيئة تعطي خصائص أقل من الحقيقية. وفي الميدان، تُدوَّن ملاحظات عن صعوبة الأخذ، لأنها مؤشر على طبيعة الطبقة وعلى جودة العينة نفسها.",
-   "source_ref": "كود 60 · Coring and Sampling Techniques to Test Holes and Wells (Shuter and Teasdale 1989).pdf\" · ص 51",
+   "source_ref": "كود 60 · USGS TWRI 2-F1 - Drilling, Coring and Sampling Techniques to Test Holes and Wells (Shuter and Teasdale 1989) · ص 51",
    "quote": "several sampler types can be used to obtain representative samples or cores from the hole"
   },
   {
@@ -62767,7 +62767,7 @@
    "type": "concept",
    "title": "تسجيل الحفر",
    "body": "سجل الحفر وثيقة تُكتب أثناء العمل: العمق، والطبقة، وسرعة التقدم، وفقدان السائل، ومستوى الماء. هذا السجل هو ما يعتمد عليه التصميم لاحقًا، ولا يمكن إعادة بنائه. وفي الممارسات الجيدة، يُسجل الوقت أيضًا، لأن تغير سرعة التقدم في وقت معين قد يكشف طبقة لم تُلاحظ.",
-   "source_ref": "كود 60 · Coring and Sampling Techniques to Test Holes and Wells (Shuter and Teasdale 1989).pdf\" · ص 61",
+   "source_ref": "كود 60 · USGS TWRI 2-F1 - Drilling, Coring and Sampling Techniques to Test Holes and Wells (Shuter and Teasdale 1989) · ص 61",
    "quote": "The drillers should be instructed to keep an accurate driller's log of the penetrated rock"
   },
   {
@@ -62775,7 +62775,7 @@
    "type": "concept",
    "title": "استقرار جدار الثقب",
    "body": "الجدار قد ينهار أثناء الحفر أو بعده، خاصة في الطبقات الرخوة أو المتشققة. الانهيار يغيّر قطر الثقب ويصعب تركيب الغلاف، وقد يدفن المعدات. وفي الطبقات الحصوية، قد يتسرب السائل فيقل الدعم، فتظهر مشاكل مفاجئة في عمق غير متوقع.",
-   "source_ref": "كود 60 · Coring and Sampling Techniques to Test Holes and Wells (Shuter and Teasdale 1989).pdf\" · ص 5",
+   "source_ref": "كود 60 · USGS TWRI 2-F1 - Drilling, Coring and Sampling Techniques to Test Holes and Wells (Shuter and Teasdale 1989) · ص 5",
    "quote": "decrease caving and widening at the mouth of the hole"
   },
   {
@@ -62783,7 +62783,7 @@
    "type": "concept",
    "title": "الغلاف والمصفاة",
    "body": "الغلاف يحفظ جدار البئر، والمصفاة تسمح بدخول الماء وتمنع الرمل. تصميمهما يعتمد على تدرج الطبقة وعلى التصرف المطلوب. ومصفاة خاطئة التدرج تسمح بدخول الرمل أو تسد بسرعة، وكلاهما ينهي عمر البئر مبكرًا. وفي التقرير، تُذكر أطوال المصفاة وأعماقها، لأنها تحدد أي جزء من الطبقة يخدم البئر فعلًا.",
-   "source_ref": "كود 60 · Coring and Sampling Techniques to Test Holes and Wells (Shuter and Teasdale 1989).pdf\" · ص 2",
+   "source_ref": "كود 60 · USGS TWRI 2-F1 - Drilling, Coring and Sampling Techniques to Test Holes and Wells (Shuter and Teasdale 1989) · ص 2",
    "quote": "the hole easily can be cased after removal of the auger"
   },
   {
@@ -62791,21 +62791,21 @@
    "type": "concept",
    "title": "تطوير البئر بعد الحفر",
    "body": "بعد التركيب، لا يكون البئر جاهزًا: جداره يحمل بقايا سائل الحفر وفتات الصخور. التطوير يزيل هذه البقايا ويحسّن اتصال الطبقة بالمصفاة. وبدون تطوير، يعطي البئر تصرفًا أقل من المتوقع، وقد يستمر في إنتاج رمل. وفي الممارسة، تُختار طريقة التطوير بحسب نوع الطبقة، لأن طريقة قوية قد تضر طبقة هشة.",
-   "source_ref": "كود 60 · Coring and Sampling Techniques to Test Holes and Wells (Shuter and Teasdale 1989).pdf\" · كود 60"
+   "source_ref": "كود 60 · USGS TWRI 2-F1 - Drilling, Coring and Sampling Techniques to Test Holes and Wells (Shuter and Teasdale 1989) · كود 60"
   },
   {
    "id": "V9.12.009",
    "type": "concept",
    "title": "ثقوب الاختبار والقياس",
    "body": "ثقب الاختبار يُحفر لجمع معلومات لا للإنتاج، ولذلك يُصمم بشكل يسمح بالقياس والرصد. قد يُترك مفتوحًا لفترة لمراقبة المنسوب. وفي المشاريع، تُترك ثقوب رصد بعد الانتهاء، لأنها تفيد في المراقبة طويلة الأمد.",
-   "source_ref": "كود 60 · Coring and Sampling Techniques to Test Holes and Wells (Shuter and Teasdale 1989).pdf\" · كود 60"
+   "source_ref": "كود 60 · USGS TWRI 2-F1 - Drilling, Coring and Sampling Techniques to Test Holes and Wells (Shuter and Teasdale 1989) · كود 60"
   },
   {
    "id": "V9.12.010",
    "type": "concept",
    "title": "من الحفر إلى القرار",
    "body": "كل ما سبق يخدم قرارًا: هل هذا الموقع يصلح؟ بأي عمق؟ بأي تصميم؟ الحفر ليس غاية بل وسيلة لجمع معلومات تُبنى عليها قرارات مكلفة. وفي التقرير، تُذكر المعلومات التي لم تُحصل، لأنها تحدد ما يبقى مجهولًا في التصميم.",
-   "source_ref": "كود 60 · Coring and Sampling Techniques to Test Holes and Wells (Shuter and Teasdale 1989).pdf\" · ص 1",
+   "source_ref": "كود 60 · USGS TWRI 2-F1 - Drilling, Coring and Sampling Techniques to Test Holes and Wells (Shuter and Teasdale 1989) · ص 1",
    "quote": "The information contained in this manual is intended to help ground-water hydrologists"
   },
   {

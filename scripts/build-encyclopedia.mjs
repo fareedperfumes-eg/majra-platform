@@ -40,16 +40,17 @@ let practiceCount = 0;
 const practiceSeen = new Set();
 import { CARD_TYPES_SET as TYPES, resolveCardType } from "./lib/card-types.mjs";
 import { resolveSourceRef, namesByCodeFrom } from "./lib/source-ref.mjs";
+import { parseCsvLine } from "./lib/csv.mjs";
 
 // عنوان الوثيقة في source_ref — نفس الدالة اللي البوابة بتستعملها (docs/one-transform-rule.md).
 const SRC_NAMES = (() => {
   try {
     const raw = fs.readFileSync(path.join(process.cwd(), "docs/source-manifest.csv"), "utf8").replace(/^\uFEFF/, "");
     const lines = raw.split(/\r?\n/).filter(Boolean);
-    const head = lines[0].split(",").map((x) => x.trim());
+    const head = parseCsvLine(lines[0]).map((x) => x.trim());
     const iC = head.indexOf("code"), iF = head.indexOf("file"), iT = head.indexOf("title");
     return namesByCodeFrom(lines.slice(1).map((l) => {
-      const f = l.split(",");
+      const f = parseCsvLine(l);
       return { code: f[iC], file: f[iF], title: f[iT] };
     }));
   } catch { return new Map(); }
