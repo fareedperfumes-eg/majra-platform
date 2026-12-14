@@ -813,7 +813,7 @@
    "title": "معامل الحساسية",
    "body": "الحساسية هي معدل تغيّر استجابة النموذج بالنسبة إلى المعامل. تُجمع في مصفوفة الحساسية: سطر لكل رصد وعمود لكل معامل.",
    "source_ref": "كود 59 · القسم ٣ · ص 62",
-   "quote": "The components of S are recognized as sensitivity coefficients, or simply sensitivities",
+   "quote": "The components of X_0 are recognized as sensitivity coefficients, or simply sensitivities",
    "verified_by": "unverified"
   },
   {
@@ -840,7 +840,7 @@
    "title": "الحساسية تُقاس عند نقطة، فتتغيّر معها",
    "body": "الحساسيات تُحسب عند قيم المعاملات الحالية، فتُعاد الحساب مع كل تكرار. لا يوجد رقم حساسية واحد ثابت للنموذج غير الخطي.",
    "source_ref": "كود 59 · القسم ٣ · ص 62",
-   "quote": "The components of J are recognized as sensitivity coefficients, or simply sensitivities",
+   "quote": "The components of X_0 are recognized as sensitivity coefficients, or simply sensitivities",
    "verified_by": "unverified"
   },
   {
@@ -892,7 +892,7 @@
    "type": "concept",
    "title": "عدم يقين التنبؤ يُحسب من المعاملات",
    "body": "تباين القيمة المتنبأ بها يُشتق من مصفوفة التباين والتماثل للمعاملات مضروبة في حساسيات نقطة التنبؤ، لا من ملاحظة بصرية لتقارب المنحنيات.",
-   "source_ref": "كود 59 · القسم ٥ · ص 175",
+   "source_ref": "كود 59 · القسم ٥ · ص 176",
    "quote": "Syj = S sqrt(x_jT (XT omega X)-1 x_j) … and x_j is a row of a sensitivity matrix corresponding to the point j. The point j need not correspond to an observation point",
    "verified_by": "unverified"
   },
@@ -937,7 +937,7 @@
    "type": "concept",
    "title": "منطقة الثقة قطع ناقص",
    "body": "لمعاملين أو أكثر، منطقة الثقة تُرسم قطعًا ناقصًا (أو سطحًا أعلى الأبعاد) متمركزًا حول التقدير. قراءتها كخط واحد لكل معامل تُفقد معلومة الارتباط.",
-   "source_ref": "كود 59 · القسم ٥ · ص 174",
+   "source_ref": "كود 59 · القسم ٥ · ص 176",
    "quote": "Equation 5.7-8 gives a simultaneous confidence interval … as the number of values of Y considered simultaneously increases, the probability of an arbitrarily large error in at least one of them increases also",
    "verified_by": "unverified"
   },
@@ -1119,7 +1119,7 @@
    "title": "الانحدار: الفكرة",
    "body": "الانحدار يبحث عن علاقة بين متغير يُراد تقديره ومتغيرات أخرى معروفة. في الهيدرولوجيا، يُستخدم لتقدير تصرف من خصائص حوض، أو منسوب من مطر. والعلاقة الإحصائية لا تعني السببية: ارتباط قوي قد ينشأ من عامل ثالث غير داخل النموذج. وفي الممارسة، يُختبر النموذج على بيانات لم تُستخدم في بنائه، لأن ذلك هو الاختبار الحقيقي.",
    "source_ref": "كود 59 · ص 57",
-   "quote": "Regression Model is Linear",
+   "quote": "Regression When the Model is Linear",
    "verified_by": "unverified"
   },
   {
