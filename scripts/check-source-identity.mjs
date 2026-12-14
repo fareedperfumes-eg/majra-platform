@@ -1,0 +1,116 @@
+#!/usr/bin/env node
+/* scripts/check-source-identity.mjs — الكود لوحده مش معرّف.
+ *
+ * قرار المالك ١٤ ديسمبر ٢٠٢٦: نفس رقم الكود بيدل على وثيقة مختلفة في فهرس المكتبة
+ * وفي docs/source-manifest.csv (٣٦٧ = fsea-paper-mdpi في المانيفست وWHO-GDWQ في المكتبة).
+ * فبطاقة بتستشهد بـ«كود 372 · ص III-188» مش قابلة للتحقق: الكود موجود، والوثيقة اللي
+ * قدام القارئ ممكن تكون تانية. الحل إن الـsource_ref يحمل عنوان الوثيقة كمان.
+ *
+ * طبقتين:
+ *   ١) صارمة: أي بطاقة جديدة أو متعدّلة لازم source_ref بتاعها فيه عنوان يطابق صف المانيفست
+ *      لنفس الكود. غير كده FAIL.
+ *   ٢) عدّاد: البطاقات القديمة تتعدّ وتتطبع كدَين، مش تفشل — بوابة بتفشل ٦٢٤٧ مرة محدش يقراها.
+ */
+import fs from "node:fs";
+import { execSync } from "node:child_process";
+
+const base = process.env.GATE_BASE_REF || "HEAD~1";
+{
+  const dirty = execSync("git status --porcelain", { encoding: "utf8" }).trim();
+  if (dirty) {
+    console.log(`RESULT: NOT_MEASURED — الشجرة مش نضيفة (${dirty.split("\n").length} ملف متغير). كومت الأول.`);
+    process.exit(0);
+  }
+}
+
+const norm = (s) => String(s || "")
+  .replace(/\.pdf$/i, "")
+  .replace(/[\u064B-\u0652]/g, "")
+  .replace(/[^0-9A-Za-z\u0621-\u064A]+/g, "")
+  .toLowerCase();
+
+// المانيفست: كود → عناوين (اسم الملف + عمود title)
+const manRaw = fs.readFileSync("docs/source-manifest.csv", "utf8").replace(/^\uFEFF/, "");
+const lines = manRaw.split(/\r?\n/).filter((l) => l.trim());
+const splitCsv = (l) => {
+  const out = []; let cur = ""; let q = false;
+  for (let i = 0; i < l.length; i++) {
+    const ch = l[i];
+    if (ch === '"') { if (q && l[i + 1] === '"') { cur += '"'; i++; } else q = !q; }
+    else if (ch === "," && !q) { out.push(cur); cur = ""; }
+    else cur += ch;
+  }
+  out.push(cur);
+  return out;
+};
+const head = splitCsv(lines[0]).map((x) => x.trim());
+const iCode = head.indexOf("code");
+const iFile = head.indexOf("file");
+const iTitle = head.indexOf("title");
+const byCode = new Map();
+for (const l of lines.slice(1)) {
+  const f = splitCsv(l);
+  const code = String(f[iCode] || "").trim();
+  if (!code) continue;
+  const names = [f[iFile], f[iTitle]].map(norm).filter((x) => x.length > 6);
+  if (!byCode.has(code)) byCode.set(code, []);
+  byCode.get(code).push(...names);
+}
+
+const files = execSync("git ls-tree -r --name-only HEAD -- content/encyclopedia", { encoding: "utf8" })
+  .trim().split("\n").filter((f) => f.endsWith("cards.json"));
+
+const PAGEISH = /^(?:ص|§|البند|بند|الجزء|ج|Section|Sec|p|pp|PDF|مطبوع|غير مطبوع|و)?\s*[\d.\-\u0660-\u0669IVXivx\s،,؛;()]+$/;
+function titlePart(sr) {
+  for (const p of String(sr || "").split(/[·|]/)) {
+    const q = p.replace(/^\s*كود\s*[0-9]{1,3}\s*/, "").trim();
+    if (!q || PAGEISH.test(q)) continue;
+    if ((q.match(/[\u0621-\u064A]/g) || []).length >= 8) return q;
+    if ((q.match(/[A-Za-z]/g) || []).length >= 8) return q;
+  }
+  return "";
+}
+const keyOf = (c, i) => String(c.unit_id || c.card_id || c.title || `#${i}`);
+const baseCards = (f) => {
+  const m = new Map();
+  try { JSON.parse(execSync(`git show ${base}:${f}`, { encoding: "utf8", maxBuffer: 1 << 28 })).cards?.forEach((c, i) => m.set(keyOf(c, i), JSON.stringify(c))); } catch { /* ملف جديد */ }
+  return m;
+};
+
+let scanned = 0, strictOk = 0, debtTitle = 0, debtNoTitle = 0, noCode = 0;
+const problems = [];
+for (const f of files) {
+  let doc;
+  try { doc = JSON.parse(execSync(`git show HEAD:${f}`, { encoding: "utf8", maxBuffer: 1 << 28 })); } catch { continue; }
+  const cards = doc.cards || [];
+  const before = baseCards(f);
+  cards.forEach((c, i) => {
+    const sr = String(c.source_ref || "").trim();
+    if (!sr) return;
+    const m = sr.match(/كود\s*([0-9]{1,3})/);
+    const changed = !before.has(keyOf(c, i)) || before.get(keyOf(c, i)) !== JSON.stringify(c);
+    const tp = titlePart(sr);
+    if (!changed) {
+      if (!m) noCode++;
+      else if (tp) debtTitle++; else debtNoTitle++;
+      return;
+    }
+    scanned++;
+    if (!m) { problems.push(`${f} · ${c.unit_id || "?"}: source_ref بلا كود — «${sr.slice(0, 50)}»`); return; }
+    const code = String(Number(m[1]));
+    const names = byCode.get(code) || [];
+    if (!tp) { problems.push(`${f} · ${c.unit_id || "?"}: كود ${code} بلا عنوان وثيقة — «${sr.slice(0, 50)}»`); return; }
+    const nt = norm(tp);
+    const hit = names.some((n) => n.includes(nt.slice(0, 18)) || nt.includes(n.slice(0, 18)));
+    if (hit) strictOk++;
+    else problems.push(`${f} · ${c.unit_id || "?"}: عنوان «${tp.slice(0, 40)}» مش مطابق لعنوان كود ${code} في المانيفست`);
+  });
+}
+console.log(`كوميت القياس: ${execSync("git rev-parse --short HEAD", { encoding: "utf8" }).trim()}`);
+console.log(`الطبقة الصارمة (بطاقات جديدة/متعدّلة): ${scanned} اتفحصت · ${strictOk} مطابقة · ${problems.length} مش مطابقة`);
+console.log(`العدّاد (دَين قديم، مش فشل): ${debtTitle} فيها عنوان · ${debtNoTitle} بلا عنوان · ${noCode} بلا كود · الإجمالي ${debtTitle + debtNoTitle + noCode}`);
+for (const p of problems.slice(0, 15)) console.log(`✗ ${p}`);
+if (problems.length > 15) console.log(`… و${problems.length - 15} غيرهم`);
+if (!scanned) { console.log("RESULT: NOT_MEASURED — مفيش بطاقة جديدة أو متعدّلة في نطاق البوابة"); process.exit(0); }
+if (problems.length) { console.log(`RESULT: FAIL — ${problems.length} بطاقة من ${scanned} بلا هوية مصدر مطابقة`); process.exit(1); }
+console.log(`RESULT: OK — ${scanned} بطاقة متغيرة، كلها بهوية مصدر مطابقة · الدَين القديم: ${debtNoTitle} بلا عنوان من ${debtTitle + debtNoTitle + noCode}`);
