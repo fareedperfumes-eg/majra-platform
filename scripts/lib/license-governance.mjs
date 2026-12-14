@@ -7,7 +7,7 @@ import { readCsvObjects } from "./csv.mjs";
 
 // الملف الحاكم: نسخة مثبّتة جوه الريبو، وبصمتها هنا (المكان الوحيد اللي البناء بيقرا منه).
 export const GOV_FILE = "docs/license-governor-464.csv";
-export const GOV_SHA256 = "a28968ff3b284bd8ed3f0d234e98aea76e454aff212d32f92c23126008f997ba";
+export const GOV_SHA256 = "6ce8e3cea6bba172d5afae8825b808766c64309b008280c7d85839ff28dfaa19";
 export const GOV_ROWS = 576;
 
 // طبقة التصحيح (قرار المالك ١١ ديسمبر ٢٠٢٦): الحاكم مربوط ببصمة، فلو فيه صف غلط
@@ -16,7 +16,7 @@ export const GOV_ROWS = 576;
 // الصف: code · old_value · new_value · reason · source_url · date
 export const CORR_FILE = "docs/license-governor-corrections.csv";
 // sha256(بايتات الحاكم + بايتات التصحيحات)
-export const GOV_COMBINED_SHA256 = "019b5455425ad43fe0013dfb18264fc8df33c8def4ff23bb7b287a29f6636ac1";
+export const GOV_COMBINED_SHA256 = "1288d77417fea46f7206ef6b29e8b159f55ff3df889c805280b3d364d6900279";
 
 // الأصناف اللي يُسمح بالمجاني عليها كما هي.
 export const PUBLISH_SAFE = new Set(["public domain", "مفتوح (مجاني)", "CC-BY", "مملوك (عملنا)"]);
