@@ -5,7 +5,7 @@
  "kicker": "الباب ١٠.٣",
  "title_ar": "أزالة العسر المؤقت من المياه الجوفية",
  "title_en": "",
- "count": 5,
+ "count": 6,
  "source_pages": "57-61",
  "cards": [
   {
@@ -25,7 +25,7 @@
    "title": "حدود طريقة الغليان",
    "body": "الغليان بيعالج الصلابة المؤقتة بس. العسر الدائم ما بيتشالش بالغليان، وسببه كبريتات الكالسيوم والمغنسيوم و/أو الكلوريدات. والغلي كمان بيقتل الفيروسات والبكتيريا والأوليات بتكسير المكونات الهيكلية بالحرارة. وفي الماء العسر الصابون أقل فاعلية لأنه بيكوّن أملاح غير قابلة للذوبان وحثالة رمادية.",
    "source_ref": "كود 02 · ص 59",
-   "quote": "العسر الدائم هو العسر الذي لا يمكن إزالته بالغليان. عادة ما يحدث بسبب وجود كبريتات الكالسيوم والمغنسيوم و / أو الكلوريدات في الماء.",
+   "quote": "العسر الدائم هو العسر الذي لا يمكن إزالتها بالغليان. عادة ما يحدث بسبب وجود كبريتات الكالسيوم والمغنسيوم و / أو الكلوريدات في الماء.",
    "quote_form": "long_sentence",
    "quote_verified_visual": null,
    "verified_by": "none"
@@ -64,6 +64,21 @@
    "quote": "طريقة مثبتة وسهلة الاستخدام لإزالة الصلابة الكبيرة.",
    "quote_form": "short_item",
    "quote_verified_visual": null,
+   "verified_by": "none"
+  },
+  {
+   "unit_id": "V10.3.006",
+   "ref": "C-1075",
+   "type": "figure",
+   "title": "شكل (٢٠): مخططات معالجة المياه العسرة بإضافة الجير",
+   "body": "شكل (20) «مخطط معالجة المياه العسرة بإضافة الجير» على ص 60، وفيه ثلاثة مخططات من American Water College: (أ) Single-Stage Process «تليين المياه العسرة على مرحلة واحدة» — Alum ثم Rapid Mix ثم Flocculation ثم Settling ثم Solids-Contact Basin مع Lime أو Excess Lime and Soda Ash ثم pH = 8.6 ثم Recarbonation ثم Carbon Dioxide ثم Filters، ومكتوب أعلى المخطط Ca precipitates at pH 9.4 وMagnesium precipitates at pH 10.6؛ (ب) Double-Stage Process «تليين المياه العسرة على مرحلتين» — First Stage بـــ pH = 10.8 ثم pH > 9.5، وSecond Stage بـــ pH = 8.6، ومكتوب تحته Designed to achieve greater Magnesium removal than the single stage process؛ (ج) Split Treatment «تليين المياه العسرة - المعالجة المنقسمة» — Wells ثم Flow Splitter يتفرع منه Bypass Flow، ثم Rapid Mix مع Polymer Addition، ثم Solids-Contact Basin مع Lime أو Excess Lime، ثم pH = 8.6 ثم Recarbonation ثم Filters مع Flow Control Valve.",
+   "source_ref": "كود 02 · ص 60",
+   "quote": "",
+   "quote_verified_visual": {
+    "page": "60",
+    "image": "/downloads/c02/p200/p-060.png",
+    "note": "تحقق بصري من الرندر 200dpi"
+   },
    "verified_by": "none"
   }
  ]
