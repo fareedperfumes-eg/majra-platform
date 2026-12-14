@@ -6,7 +6,7 @@ import crypto from "node:crypto";
 import { parseCsvLine } from "./lib/csv.mjs";
 import fs from "node:fs";
 import { hasNumericRange } from "./lib/dash-rule.mjs";
-import { cardTypesFor } from "./lib/card-types.mjs";
+import { cardTypesFor, resolveCardType } from "./lib/card-types.mjs";
 // سجل الدَين المسمّى لبند ٤هـ: كل بطاقة مؤلَّفة فيها رقم بلا إعلان أصل، بمعرّفها ونص رقمها.
 // البوابة بتقرا السجل (مش بتكتبه) — أي بطاقة جديدة بلا إعلان = «جديد» = FAIL.
 const DEBT_4H_FILE = "docs/needs-source-4h.txt";
@@ -1606,7 +1606,12 @@ nonExternal.length
 // نوع خامس: «إثبات غياب» — دليله البحث نفسه مش صفحة، وله حقوله الإلزامية تحت.
 // advisory = تعليق من فريق المنصة، مش مقتبس من الوثيقة (قرار المالك ٢٠٢٦-١٢-٠٩).
 const TYPES = cardTypesFor(volManifest.types || []);
-const typeBad = cards.filter(c => !TYPES.has(c.type)).map(c => `${c.unit_id}:${c.type}`);
+// البوابة بتقرا المصدر، والبناء بيقرا خريطة الأسماء. لازم الاتنين يمرّوا على نفس الدالة،
+// وإلا البوابة بترفض `figure` والبناء بينشرها `concept` — وهما بيتكلموا عن نفس البطاقة.
+const typeBad = cards
+  .map((c) => ({ c, rt: resolveCardType(c.type) }))
+  .filter(({ rt }) => !TYPES.has(rt.type))
+  .map(({ c }) => `${c.unit_id}:${c.type}`);
 // الملاحق مسارها apxB مش chNN — فالبادئة V4.B مش V4.NaN (فشل كاذب ×18 كان من هنا).
 const chSlug = String(target).split("/")[1] || "";
 const isApx = /^apx/i.test(chSlug);
