@@ -361,18 +361,19 @@ export default function DomainsPage() {
           <li>
             <strong className="text-ink">المجالات التسعة مش بتغطي كل الموسوعة:</strong> موضوع
             «المرجع المهني والقاموس» ({ar(reference?.chapters ?? 0)} فصول · {ar(reference?.cards ?? 0)}{" "}
-            بطاقة) مش مجال، فمش على الخريطة. المجالات السبعة {ar(openCards)} بطاقة + المرجع{" "}
-            {ar(reference?.cards ?? 0)} = <strong className="num text-ink">{ar(totalCards)}</strong>{" "}
+            بطاقة) مش مجال، فمش على الخريطة. المجالات السبعة <span data-count="domain-cards">{ar(openCards)}</span> بطاقة + المرجع{" "}
+            {ar(reference?.cards ?? 0)} = <strong className="num text-ink" data-count="published-total">{ar(totalCards)}</strong>{" "}
             بطاقة منشورة.
           </li>
           <li>
             <strong className="text-ink">
-              ليه {ar(totalCards)} منشورة وفيه {ar(totalCards + AUDIT_ONLY_CARDS.length)} على القرص:
+              ليه <span data-count="published-total-2">{ar(totalCards)}</span> منشورة وفيه <span data-count="disk-total">{ar(totalCards + AUDIT_ONLY_CARDS.length)}</span> على القرص:
             </strong>{" "}
-            {ar(AUDIT_ONLY_CARDS.length)} بطاقات معلّمة للتدقيق ومش بتنشر —{" "}
-            <code className="num">V9.1.069</code> و<code className="num">V9.1.070</code> (اندمجوا في{" "}
-            <code className="num">V9.1.061</code>)، و<code className="num">V9.2.060</code> (اندمج في{" "}
-            <code className="num">V9.2.038</code>).
+            <span data-count="audit-only">{ar(AUDIT_ONLY_CARDS.length)}</span> بطاقات معلّمة للتدقيق ومش بتنشر —{" "}
+            <code className="num">V9.1.070</code> نصه حرفيًا في <code className="num">V9.1.062</code>،
+            و<code className="num">V9.2.060</code> نصه حرفيًا في <code className="num">V9.2.053</code>{" "}
+            (الاتنين تكرار اتشال، المحتوى موجود)، و<code className="num">V9.1.069</code>{" "}
+            <strong className="text-ink">نصه مش موجود في أي بطاقة تانية</strong> — محتواه مش منشور ومحتاج قرار.
           </li>
         </ul>
         <p className="pt-1">
