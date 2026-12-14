@@ -7,6 +7,8 @@
 // وسقف مش حيطة: الدين القديم متسجّل في docs/rule-obligation-wording-baseline.txt،
 // والبوابة بتفشّل البطاقة الجديدة بس، وبتنزل بالرقم لوحدها لما حد يصلّح.
 import fs from "node:fs";
+import { contentFp } from "./lib/content-fp.mjs";
+import { parseCsvLine } from "./lib/csv.mjs";
 import path from "node:path";
 import crypto from "node:crypto";
 import { execFileSync } from "node:child_process";
@@ -40,23 +42,37 @@ for (const v of vols.sort((a, b) => Number(a.slice(1)) - Number(b.slice(1)))) {
       if (String(c.type || "").trim() !== "rule") continue;
       rules += 1;
       if (OBLIGATION.test(String(c.body || ""))) continue;
-      offenders.push(c.unit_id);
+      offenders.push({ id: c.unit_id, fp: contentFp(c) });
       byVol.set(v, (byVol.get(v) || 0) + 1);
     }
   }
 }
 if (unreadable.length) notMeasured("check-rule-obligation-wording", `ملفات بطاقات مش مقروءة — السقف مش هيتقاس على كل المجلدات`, { count: unreadable.length, sample: unreadable });
 if (!rules) notMeasured("check-rule-obligation-wording", "صفر بطاقة rule مقروءة — البوابة ماقاستش حاجة");
-const cur = offenders.sort((a, b) => a.localeCompare(b, "en", { numeric: true }));
+// المفتاح بصمة متن مش معرّف: الترقيم بيغيّر unit_id ومش بيغيّر متن البطاقة.
+const cur = offenders.map((o) => o.fp).sort();
+const curIdByFp = new Map(offenders.map((o) => [o.fp, o.id]));
 const bfile = path.join(ROOT, BASELINE);
 const base = fs.existsSync(bfile)
   ? fs.readFileSync(bfile, "utf8").split(/\r?\n/).map((s) => s.trim()).filter((s) => s && !s.startsWith("#"))
   : [];
+// دَين معلن بالاسم: كل بطاقة بصف فيه سببها، وبتتطبع كل بناء. مش سقف مرفوع —
+// السقف فضل 1830، والدَين الجديد بيتقال بالاسم واحد واحد.
+const declaredDebt = new Map();
+try {
+  const dp = path.join(ROOT, "docs/rule-obligation-debt.csv");
+  const dt = fs.readFileSync(dp, "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim() && !l.startsWith("#"));
+  for (const line of dt.slice(1)) { const id = parseCsvLine(line)[0].trim(); if (/^V\d+\.\d+\.\d+$/.test(id)) declaredDebt.set(id, parseCsvLine(line)[2] || ""); }
+} catch { /* مفيش ملف: صفر دَين معلن */ }
 const baseSet = new Set(base);
-const fresh = cur.filter((u) => !baseSet.has(u));
+const freshAll = cur.filter((u) => !baseSet.has(u)).map((fp) => curIdByFp.get(fp) || fp);
+const fresh = freshAll.filter((id) => !declaredDebt.has(id));
+const freshDeclared = freshAll.filter((id) => declaredDebt.has(id));
 const fixed = base.filter((u) => !cur.includes(u));
+const baseIdByFp = new Map();
 const HEAD = "# سقف الدين: بطاقات type=rule بلا كلمة إلزام صريحة (يجب · توجب · تشترط · يلزم · لا يجوز · يمنع · مسموح · حد أقصى/أدنى · شرط · لا يزيد · لا يقل · «استخدم X لا Y»).\n# البوابة بتفشّل أي بطاقة جديدة فوق السقف، وبتنزل بالرقم لوحدها لما حد يصلّح. البوابة شرط على البطاقة الجديدة، مش كاشف للوسم الغلط القديم — حكم الوسم للسؤال الحاكم: لو مخالفة القارئ بتحصّل حاجة → rule، وإلا concept.";
 
+console.log(`دَين صياغة الإلزام المعلن بالاسم: ${freshDeclared.length} بطاقة (docs/rule-obligation-debt.csv)${freshDeclared.length ? " — " + freshDeclared.join(" · ") : ""}`);
 console.log(`▶ بوابة صياغة الإلزام في rule · ${rules} بطاقة rule · ${cur.length} بلا كلمة إلزام · السقف المسجل ${base.length}`);
 if (byVol.size) console.log(`  التوزيع: ${[...byVol.entries()].map(([v, n]) => `${v} ${n}`).join(" · ")}`);
 

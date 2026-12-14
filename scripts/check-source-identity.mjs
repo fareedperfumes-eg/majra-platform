@@ -79,10 +79,11 @@ function titlePart(sr) {
   }
   return "";
 }
-const keyOf = (c, i) => String(c.unit_id || c.card_id || c.title || `#${i}`);
+// المفتاح بصمة متن مش معرّف: الترقيم بيغيّر unit_id ومش بيغيّر المحتوى.
+const keyOf = (c, i) => contentFp(c);
 const baseCards = (f) => {
   const m = new Map();
-  try { JSON.parse(execSync(`git show ${base}:${f}`, { encoding: "utf8", maxBuffer: 1 << 28 })).cards?.forEach((c, i) => m.set(keyOf(c, i), JSON.stringify(c))); } catch { /* ملف جديد */ }
+  try { JSON.parse(execSync(`git show ${base}:${f}`, { encoding: "utf8", maxBuffer: 1 << 28 })).cards?.forEach((c, i) => m.set(keyOf(c, i), true)); } catch { /* ملف جديد */ }
   return m;
 };
 
@@ -95,7 +96,7 @@ let debtDeclared = 0;
 const IDENTITY_DEBT = new Set();
 try {
 const dt = fs.readFileSync("docs/source-identity-debt.csv", "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim() && !l.startsWith("#"));
-for (const line of dt.slice(1)) { const id = line.split(",")[0].trim(); if (/^V\d+\.\d+\.\d+$/.test(id)) IDENTITY_DEBT.add(id); }
+for (const line of dt.slice(1)) { const id = parseCsvLine(line)[0].trim(); if (/^V\d+\.\d+\.\d+$/.test(id)) IDENTITY_DEBT.add(id); }
 } catch { /* مفيش ملف: صفر دَين معلن */ }
 
 const problems = [];
@@ -109,7 +110,7 @@ const before = baseCards(f);
     const sr = resolveSourceRef(String(c.source_ref || "").trim(), rawByCode);
     if (!sr) return;
     const m = sr.match(/كود\s*([0-9]{1,3})/);
-    const changed = !before.has(keyOf(c, i)) || before.get(keyOf(c, i)) !== JSON.stringify(c);
+    const changed = !before.has(keyOf(c, i));
     const tp = titlePart(sr);
     if (!changed) {
       if (!m) noCode++;
