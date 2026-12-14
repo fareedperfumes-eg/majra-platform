@@ -1,0 +1,79 @@
+{
+ "volume": "V13",
+ "name": "أعمال الري والصرف",
+ "chapters": [
+  {
+   "chapter": "ch01",
+   "title": "القناة ونظمها",
+   "cards": 10,
+   "first_ref": "C-0910",
+   "last_ref": "C-0919",
+   "path": "ch01/cards.json"
+  },
+  {
+   "chapter": "ch02",
+   "title": "السعة والميول",
+   "cards": 25,
+   "first_ref": "C-0920",
+   "last_ref": "C-0944",
+   "path": "ch02/cards.json"
+  },
+  {
+   "chapter": "ch03",
+   "title": "المنشآت — أسس التصميم",
+   "cards": 27,
+   "first_ref": "C-0945",
+   "last_ref": "C-0971",
+   "path": "ch03/cards.json"
+  },
+  {
+   "chapter": "ch04",
+   "title": "السيفونات والهدارات والمنحدرات وأحواض التهدئة",
+   "cards": 20,
+   "first_ref": "C-0972",
+   "last_ref": "C-0991",
+   "path": "ch04/cards.json"
+  },
+  {
+   "chapter": "ch05",
+   "title": "شبكات التوزيع بالأنابيب",
+   "cards": 18,
+   "first_ref": "C-0992",
+   "last_ref": "C-1009",
+   "path": "ch05/cards.json"
+  },
+  {
+   "chapter": "ch06",
+   "title": "المنشآت — الكباري",
+   "cards": 26,
+   "first_ref": "C-1010",
+   "last_ref": "C-1035",
+   "path": "ch06/cards.json"
+  },
+  {
+   "chapter": "ch07",
+   "title": "الصرف — التسمية وتصميم التباعد",
+   "cards": 22,
+   "first_ref": "C-1036",
+   "last_ref": "C-1057",
+   "path": "ch07/cards.json"
+  },
+  {
+   "chapter": "ch08",
+   "title": "الصرف — منشآت المجاري ومقاومة المواسير",
+   "cards": 17,
+   "first_ref": "C-1058",
+   "last_ref": "C-1074",
+   "path": "ch08/cards.json"
+  },
+  {
+   "chapter": "ch09",
+   "title": "التشغيل والصيانة والقياس",
+   "cards": 21,
+   "first_ref": "C-1075",
+   "last_ref": "C-1095",
+   "path": "ch09/cards.json"
+  }
+ ],
+ "total_cards": 186
+}
