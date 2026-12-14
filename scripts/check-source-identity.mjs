@@ -47,7 +47,10 @@ const head = splitCsv(lines[0]).map((x) => x.trim());
 const iCode = head.indexOf("code");
 const iFile = head.indexOf("file");
 const iTitle = head.indexOf("title");
+import { resolveSourceRef, namesByCodeFrom } from "./lib/source-ref.mjs";
+
 const byCode = new Map();
+const rawRows = [];
 for (const l of lines.slice(1)) {
   const f = splitCsv(l);
   const code = String(f[iCode] || "").trim();
@@ -56,6 +59,8 @@ for (const l of lines.slice(1)) {
   if (!byCode.has(code)) byCode.set(code, []);
   byCode.get(code).push(...names);
 }
+
+const rawByCode = namesByCodeFrom(rawRows);
 
 const files = execSync("git ls-tree -r --name-only HEAD -- content/encyclopedia", { encoding: "utf8" })
   .trim().split("\n").filter((f) => f.endsWith("cards.json"));
@@ -85,7 +90,7 @@ for (const f of files) {
   const cards = doc.cards || [];
   const before = baseCards(f);
   cards.forEach((c, i) => {
-    const sr = String(c.source_ref || "").trim();
+    const sr = resolveSourceRef(String(c.source_ref || "").trim(), rawByCode);
     if (!sr) return;
     const m = sr.match(/كود\s*([0-9]{1,3})/);
     const changed = !before.has(keyOf(c, i)) || before.get(keyOf(c, i)) !== JSON.stringify(c);

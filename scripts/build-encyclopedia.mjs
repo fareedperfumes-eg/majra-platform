@@ -39,6 +39,21 @@ const practiceSet = new Set(practiceList);
 let practiceCount = 0;
 const practiceSeen = new Set();
 import { CARD_TYPES_SET as TYPES, resolveCardType } from "./lib/card-types.mjs";
+import { resolveSourceRef, namesByCodeFrom } from "./lib/source-ref.mjs";
+
+// عنوان الوثيقة في source_ref — نفس الدالة اللي البوابة بتستعملها (docs/one-transform-rule.md).
+const SRC_NAMES = (() => {
+  try {
+    const raw = fs.readFileSync(path.join(process.cwd(), "docs/source-manifest.csv"), "utf8").replace(/^\uFEFF/, "");
+    const lines = raw.split(/\r?\n/).filter(Boolean);
+    const head = lines[0].split(",").map((x) => x.trim());
+    const iC = head.indexOf("code"), iF = head.indexOf("file"), iT = head.indexOf("title");
+    return namesByCodeFrom(lines.slice(1).map((l) => {
+      const f = l.split(",");
+      return { code: f[iC], file: f[iF], title: f[iT] };
+    }));
+  } catch { return new Map(); }
+})();
 const DERIVATIONS = new Set(["source", "inference", "advisory", "authored"]);
 let bad = 0;
 const fail = (m) => {
@@ -151,7 +166,7 @@ for (const dir of vols) {
         ? "بلا مصدر"
         : srcCode === "39" && !String(c.source_ref).includes("طبعة مؤرشفة")
           ? `${c.source_ref} · طبعة مؤرشفة — استُبدلت بـHEC-22 الرابعة (فبراير ٢٠٢٤)`
-          : c.source_ref;
+          : resolveSourceRef(c.source_ref, SRC_NAMES);
       adm.push({ id: c.unit_id, type: c.type, type_original: c.type_original, title: c.title, body: applyTokens(c.body, TOKENS), figure: c.figure || undefined, source_ref: sourceRef, quote: c.quote || undefined, quote2: c.quote2 || undefined });
       const _q = [c.quote, c.quote2].filter((x) => x && String(x).trim()).join("\n…\n");
       if (_q) quoteById.set(`${man.volume}/${key}|${c.unit_id}`, _q);
