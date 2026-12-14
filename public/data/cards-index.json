@@ -30,8 +30,8 @@
   "unrecognized-shape:A": 1,
   "no-page-field": 13
  },
- "source_not_held": 243,
- "unverified_file_state": 495,
+ "source_not_held": 221,
+ "unverified_file_state": 517,
  "cards": [
   {
    "card_id": "V1.0.001",
@@ -55533,29 +55533,29 @@
    "card_id": "V5.6.004",
    "volume": "v5",
    "chapter": "ch06",
-   "source_ref": "كود 372 · ص III-188",
+   "source_ref": "كود 475 · STD & SPEC 3.20-4 - Rock Check Dams (Virginia, 1992) · ص III-188",
    "printed_page_raw": "III-188",
    "printed_page_kind": "section",
-   "code": "372",
+   "code": "475",
    "printed_page": "III-188",
    "page_scheme": "section_page",
    "parse_status": "parsed",
    "unresolved_reason": "",
-   "source_not_held": true
+   "unverified_file_state": true
   },
   {
    "card_id": "V5.6.005",
    "volume": "v5",
    "chapter": "ch06",
-   "source_ref": "كود 373 · §2-2 و§7-1 · ص 2-1، 7-1",
+   "source_ref": "كود 478 · USACE EM 1110-2-1603 - Hydraulic Design of Spillways (1990) · §2-2 و§7-1 · ص 2-1، 7-1",
    "printed_page_raw": "2-1،",
    "printed_page_kind": "page",
-   "code": "373",
+   "code": "478",
    "printed_page": "2-1",
    "page_scheme": "section_page",
    "parse_status": "parsed",
    "unresolved_reason": "",
-   "source_not_held": true
+   "unverified_file_state": true
   },
   {
    "card_id": "V5.6.006",
@@ -55645,15 +55645,15 @@
    "card_id": "V5.6.012",
    "volume": "v5",
    "chapter": "ch06",
-   "source_ref": "كود 372 · ص III-189",
+   "source_ref": "كود 475 · STD & SPEC 3.20-4 - Rock Check Dams (Virginia, 1992) · ص III-189",
    "printed_page_raw": "III-189",
    "printed_page_kind": "section",
-   "code": "372",
+   "code": "475",
    "printed_page": "III-189",
    "page_scheme": "section_page",
    "parse_status": "parsed",
    "unresolved_reason": "",
-   "source_not_held": true
+   "unverified_file_state": true
   },
   {
    "card_id": "V5.6.013",
@@ -55728,15 +55728,15 @@
    "card_id": "V5.6.018",
    "volume": "v5",
    "chapter": "ch06",
-   "source_ref": "كود 373 · §2-2 · ص 2-1",
+   "source_ref": "كود 478 · USACE EM 1110-2-1603 - Hydraulic Design of Spillways (1990) · §2-2 · ص 2-1",
    "printed_page_raw": "2-1",
    "printed_page_kind": "page",
-   "code": "373",
+   "code": "478",
    "printed_page": "2-1",
    "page_scheme": "section_page",
    "parse_status": "parsed",
    "unresolved_reason": "",
-   "source_not_held": true
+   "unverified_file_state": true
   },
   {
    "card_id": "V5.6.019",
@@ -55755,43 +55755,43 @@
    "card_id": "V5.6.020",
    "volume": "v5",
    "chapter": "ch06",
-   "source_ref": "كود 372 · ص III-188",
+   "source_ref": "كود 475 · STD & SPEC 3.20-4 - Rock Check Dams (Virginia, 1992) · ص III-188",
    "printed_page_raw": "III-188",
    "printed_page_kind": "section",
-   "code": "372",
+   "code": "475",
    "printed_page": "III-188",
    "page_scheme": "section_page",
    "parse_status": "parsed",
    "unresolved_reason": "",
-   "source_not_held": true
+   "unverified_file_state": true
   },
   {
    "card_id": "V5.6.021",
    "volume": "v5",
    "chapter": "ch06",
-   "source_ref": "كود 372 · ص III-188",
+   "source_ref": "كود 475 · STD & SPEC 3.20-4 - Rock Check Dams (Virginia, 1992) · ص III-188",
    "printed_page_raw": "III-188",
    "printed_page_kind": "section",
-   "code": "372",
+   "code": "475",
    "printed_page": "III-188",
    "page_scheme": "section_page",
    "parse_status": "parsed",
    "unresolved_reason": "",
-   "source_not_held": true
+   "unverified_file_state": true
   },
   {
    "card_id": "V5.6.022",
    "volume": "v5",
    "chapter": "ch06",
-   "source_ref": "كود 372 · ص III-189",
+   "source_ref": "كود 475 · STD & SPEC 3.20-4 - Rock Check Dams (Virginia, 1992) · ص III-189",
    "printed_page_raw": "III-189",
    "printed_page_kind": "section",
-   "code": "372",
+   "code": "475",
    "printed_page": "III-189",
    "page_scheme": "section_page",
    "parse_status": "parsed",
    "unresolved_reason": "",
-   "source_not_held": true
+   "unverified_file_state": true
   },
   {
    "card_id": "V5.6.023",
@@ -57774,15 +57774,15 @@
    "card_id": "V5.8.058",
    "volume": "v5",
    "chapter": "ch08",
-   "source_ref": "كود 373 · §7-5 · ص 7-2",
+   "source_ref": "كود 478 · USACE EM 1110-2-1603 - Hydraulic Design of Spillways (1990) · §7-5 · ص 7-2",
    "printed_page_raw": "7-2",
    "printed_page_kind": "page",
-   "code": "373",
+   "code": "478",
    "printed_page": "7-2",
    "page_scheme": "section_page",
    "parse_status": "parsed",
    "unresolved_reason": "",
-   "source_not_held": true
+   "unverified_file_state": true
   },
   {
    "card_id": "V5.8.059",
@@ -57801,15 +57801,15 @@
    "card_id": "V5.8.060",
    "volume": "v5",
    "chapter": "ch08",
-   "source_ref": "كود 373 · §7-5 · ص 7-3",
+   "source_ref": "كود 478 · USACE EM 1110-2-1603 - Hydraulic Design of Spillways (1990) · §7-5 · ص 7-3",
    "printed_page_raw": "7-3",
    "printed_page_kind": "page",
-   "code": "373",
+   "code": "478",
    "printed_page": "7-3",
    "page_scheme": "section_page",
    "parse_status": "parsed",
    "unresolved_reason": "",
-   "source_not_held": true
+   "unverified_file_state": true
   },
   {
    "card_id": "V5.8.061",
@@ -57843,15 +57843,15 @@
    "card_id": "V5.8.063",
    "volume": "v5",
    "chapter": "ch08",
-   "source_ref": "كود 373 · ص 4-5",
+   "source_ref": "كود 478 · USACE EM 1110-2-1603 - Hydraulic Design of Spillways (1990) · ص 4-5",
    "printed_page_raw": "4-5",
    "printed_page_kind": "page",
-   "code": "373",
+   "code": "478",
    "printed_page": "4-5",
    "page_scheme": "section_page",
    "parse_status": "parsed",
    "unresolved_reason": "",
-   "source_not_held": true
+   "unverified_file_state": true
   },
   {
    "card_id": "V5.8.064",
@@ -57870,15 +57870,15 @@
    "card_id": "V5.8.065",
    "volume": "v5",
    "chapter": "ch08",
-   "source_ref": "كود 373 · §7-11 · ص 7-6",
+   "source_ref": "كود 478 · USACE EM 1110-2-1603 - Hydraulic Design of Spillways (1990) · §7-11 · ص 7-6",
    "printed_page_raw": "7-6",
    "printed_page_kind": "page",
-   "code": "373",
+   "code": "478",
    "printed_page": "7-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
    "unresolved_reason": "",
-   "source_not_held": true
+   "unverified_file_state": true
   },
   {
    "card_id": "V5.8.066",
@@ -57897,29 +57897,29 @@
    "card_id": "V5.8.067",
    "volume": "v5",
    "chapter": "ch08",
-   "source_ref": "كود 373 · ص 4-5",
+   "source_ref": "كود 478 · USACE EM 1110-2-1603 - Hydraulic Design of Spillways (1990) · ص 4-5",
    "printed_page_raw": "4-5",
    "printed_page_kind": "page",
-   "code": "373",
+   "code": "478",
    "printed_page": "4-5",
    "page_scheme": "section_page",
    "parse_status": "parsed",
    "unresolved_reason": "",
-   "source_not_held": true
+   "unverified_file_state": true
   },
   {
    "card_id": "V5.8.068",
    "volume": "v5",
    "chapter": "ch08",
-   "source_ref": "كود 373 · §7-12 · ص 7-6",
+   "source_ref": "كود 478 · USACE EM 1110-2-1603 - Hydraulic Design of Spillways (1990) · §7-12 · ص 7-6",
    "printed_page_raw": "7-6",
    "printed_page_kind": "page",
-   "code": "373",
+   "code": "478",
    "printed_page": "7-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
    "unresolved_reason": "",
-   "source_not_held": true
+   "unverified_file_state": true
   },
   {
    "card_id": "V5.8.069",
@@ -66178,15 +66178,15 @@
    "card_id": "V5.15.011",
    "volume": "v5",
    "chapter": "ch15",
-   "source_ref": "كود 374 · §1 · ص 1",
+   "source_ref": "كود 476 · VA DEQ Stormwater Spec No. 7 - Permeable Pavement (2013) · §1 · ص 1",
    "printed_page_raw": "1",
    "printed_page_kind": "page",
-   "code": "374",
+   "code": "476",
    "printed_page": "1",
    "page_scheme": "book_page",
    "parse_status": "parsed",
    "unresolved_reason": "",
-   "source_not_held": true
+   "unverified_file_state": true
   },
   {
    "card_id": "V5.15.012",
@@ -66232,15 +66232,15 @@
    "card_id": "V5.15.015",
    "volume": "v5",
    "chapter": "ch15",
-   "source_ref": "كود 374 · §1 · ص 1",
+   "source_ref": "كود 476 · VA DEQ Stormwater Spec No. 7 - Permeable Pavement (2013) · §1 · ص 1",
    "printed_page_raw": "1",
    "printed_page_kind": "page",
-   "code": "374",
+   "code": "476",
    "printed_page": "1",
    "page_scheme": "book_page",
    "parse_status": "parsed",
    "unresolved_reason": "",
-   "source_not_held": true
+   "unverified_file_state": true
   },
   {
    "card_id": "V5.15.016",
@@ -66299,29 +66299,29 @@
    "card_id": "V5.15.020",
    "volume": "v5",
    "chapter": "ch15",
-   "source_ref": "كود 374 · §6 · ص 13",
+   "source_ref": "كود 476 · VA DEQ Stormwater Spec No. 7 - Permeable Pavement (2013) · §6 · ص 13",
    "printed_page_raw": "13",
    "printed_page_kind": "page",
-   "code": "374",
+   "code": "476",
    "printed_page": "13",
    "page_scheme": "book_page",
    "parse_status": "parsed",
    "unresolved_reason": "",
-   "source_not_held": true
+   "unverified_file_state": true
   },
   {
    "card_id": "V5.15.021",
    "volume": "v5",
    "chapter": "ch15",
-   "source_ref": "كود 374 · §6 · ص 13",
+   "source_ref": "كود 476 · VA DEQ Stormwater Spec No. 7 - Permeable Pavement (2013) · §6 · ص 13",
    "printed_page_raw": "13",
    "printed_page_kind": "page",
-   "code": "374",
+   "code": "476",
    "printed_page": "13",
    "page_scheme": "book_page",
    "parse_status": "parsed",
    "unresolved_reason": "",
-   "source_not_held": true
+   "unverified_file_state": true
   },
   {
    "card_id": "V5.15.022",
@@ -66392,15 +66392,15 @@
    "card_id": "V5.15.027",
    "volume": "v5",
    "chapter": "ch15",
-   "source_ref": "كود 374 · §6.9 · ص 17",
+   "source_ref": "كود 476 · VA DEQ Stormwater Spec No. 7 - Permeable Pavement (2013) · §6.9 · ص 17",
    "printed_page_raw": "17",
    "printed_page_kind": "page",
-   "code": "374",
+   "code": "476",
    "printed_page": "17",
    "page_scheme": "book_page",
    "parse_status": "parsed",
    "unresolved_reason": "",
-   "source_not_held": true
+   "unverified_file_state": true
   },
   {
    "card_id": "V5.15.028",
@@ -66475,15 +66475,15 @@
    "card_id": "V5.15.033",
    "volume": "v5",
    "chapter": "ch15",
-   "source_ref": "كود 374 · §6 · ص 13",
+   "source_ref": "كود 476 · VA DEQ Stormwater Spec No. 7 - Permeable Pavement (2013) · §6 · ص 13",
    "printed_page_raw": "13",
    "printed_page_kind": "page",
-   "code": "374",
+   "code": "476",
    "printed_page": "13",
    "page_scheme": "book_page",
    "parse_status": "parsed",
    "unresolved_reason": "",
-   "source_not_held": true
+   "unverified_file_state": true
   },
   {
    "card_id": "V5.15.034",
@@ -66753,29 +66753,29 @@
    "card_id": "V5.15.053",
    "volume": "v5",
    "chapter": "ch15",
-   "source_ref": "كود 374 · §6 · ص 13",
+   "source_ref": "كود 476 · VA DEQ Stormwater Spec No. 7 - Permeable Pavement (2013) · §6 · ص 13",
    "printed_page_raw": "13",
    "printed_page_kind": "page",
-   "code": "374",
+   "code": "476",
    "printed_page": "13",
    "page_scheme": "book_page",
    "parse_status": "parsed",
    "unresolved_reason": "",
-   "source_not_held": true
+   "unverified_file_state": true
   },
   {
    "card_id": "V5.15.054",
    "volume": "v5",
    "chapter": "ch15",
-   "source_ref": "كود 375 · §6.1 · ص 10",
+   "source_ref": "كود 477 · VA DEQ Stormwater Spec No. 8 - Infiltration (2013) · §6.1 · ص 10",
    "printed_page_raw": "10",
    "printed_page_kind": "page",
-   "code": "375",
+   "code": "477",
    "printed_page": "10",
    "page_scheme": "book_page",
    "parse_status": "parsed",
    "unresolved_reason": "",
-   "source_not_held": true
+   "unverified_file_state": true
   },
   {
    "card_id": "V5.15.055",
@@ -66862,15 +66862,15 @@
    "card_id": "V5.15.061",
    "volume": "v5",
    "chapter": "ch15",
-   "source_ref": "كود 374 · ص 10",
+   "source_ref": "كود 476 · VA DEQ Stormwater Spec No. 7 - Permeable Pavement (2013) · ص 10",
    "printed_page_raw": "10",
    "printed_page_kind": "page",
-   "code": "374",
+   "code": "476",
    "printed_page": "10",
    "page_scheme": "book_page",
    "parse_status": "parsed",
    "unresolved_reason": "",
-   "source_not_held": true
+   "unverified_file_state": true
   },
   {
    "card_id": "V5.15.062",
