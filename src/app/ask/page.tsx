@@ -35,7 +35,7 @@ export default function AskPage() {
 
       <p className="rounded-xl border border-line bg-canvas px-4 py-3 text-[12px] leading-7 text-muted">
         <strong>نسخة أولى</strong> — بتختار من الموسوعة وبتعرض النص حرفيًا، وبتقول «مش عندي» لما متلاقيش.
-        الدقة في اختيار البطاقة الصح <strong>٥٠٪</strong> وبتتحسّن.
+        الدقة في اختيار البطاقة الصح <strong>٦٧٪</strong> وبتتحسّن، ومقاسة على مجموعة اختبار داخلية.
       </p>
 
       <AskEngine />

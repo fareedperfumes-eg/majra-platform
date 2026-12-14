@@ -2,36 +2,18 @@
 
 import { useCallback, useRef, useState } from "react";
 import { ar } from "@/lib/ar";
+import { tokens } from "@/lib/ar-stem";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
 type Meta = [string, string, string, string, string]; // id, volume, chapter, title, source_ref
 type AskIndex = { total: number; meta: Meta[]; post: Record<string, number[]>; tk: Record<string, number[]> };
 
-const DIACRITICS = /[\u064B-\u0652\u0670\u0640]/g;
-const STOP = new Set(
-  "ما ماذا لماذا كيف متى اين أين كم من عن في على الى إلى مع او أو و ثم هذا هذه ذلك تلك التي الذي هو هي هم كان كانت يكون تكون قد لقد لكن لكنه لان لأن اذا إذا كل بعض غير بين عند حتى لا لم لن هل أى اي أي كيفيه كيفية يعني".split(/\s+/)
-);
 
-function norm(s: string): string {
-  return String(s || "")
-    .replace(DIACRITICS, "")
-    .replace(/[أإآٱ]/g, "ا")
-    .replace(/ى/g, "ي")
-    .replace(/ة/g, "ه")
-    .replace(/ؤ/g, "و")
-    .replace(/ئ/g, "ي")
-    .replace(/[^\w\u0621-\u064A]+/g, " ")
-    .toLowerCase()
-    .trim();
-}
-function tokens(s: string): string[] {
-  return norm(s).split(/\s+/).filter((t) => t.length >= 3 && !STOP.has(t));
-}
 
 /** حد القبول: لازم نص كلمات السؤال يلاقي بطاقة، ونص وزن السؤال يتحقق. */
 const MIN_COVERAGE = 0.6;
-const MIN_MASS = 0.5;
+const MIN_MASS = 0.4;
 
 type Answer = {
   id: string;
@@ -105,10 +87,12 @@ export default function AskEngine() {
           const inTitle = new Set(ix.tk[t] || []);
           for (const i of hits) scores.set(i, (scores.get(i) || 0) + w * (inTitle.has(i) ? 2.5 : 1));
         }
-        const coverage = matched / terms.length;
+        const available = terms.filter((t) => (ix.post[t] || []).length > 0).length;
+        const coverage = available ? matched / available : 0;
         const ranked = [...scores.entries()].sort((a, b) => b[1] - a[1]).slice(0, 5);
         const top = ranked[0];
-        if (!top || coverage < MIN_COVERAGE || top[1] < MIN_MASS * mass) {
+        const availMass = terms.reduce((a, t) => a + ((ix.post[t] || []).length ? idf(t) : 0), 0);
+        if (!top || coverage < MIN_COVERAGE || top[1] < MIN_MASS * availMass) {
           setMissed(ranked.slice(0, 3).map(([i]) => ix.meta[i][3]));
           setBusy(false);
           return;

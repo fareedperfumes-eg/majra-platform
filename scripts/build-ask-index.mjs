@@ -12,29 +12,13 @@
  */
 import fs from "node:fs";
 import path from "node:path";
+import { tokens } from "./lib/ar-stem.mjs";
 
 const ROOT = process.cwd();
 const ENC = path.join(ROOT, "content/encyclopedia");
 const OUT = path.join(ROOT, "public/data/ask-index.json");
 
-const DIACRITICS = /[\u064B-\u0652\u0670\u0640]/g;
-const STOP = new Set(("ما ماذا لماذا كيف متى اين أين كم من عن في على الى إلى مع او أو و ثم هذا هذه ذلك تلك التي الذي هو هي هم كان كانت يكون تكون قد لقد لكن لكنه لان لأن اذا إذا كل بعض غير بين عند حتى لا لم لن هل أى اي أي كيفيه كيفية يعني").split(/\s+/));
 
-function norm(s) {
-  return String(s || "")
-    .replace(DIACRITICS, "")
-    .replace(/[أإآٱ]/g, "ا")
-    .replace(/ى/g, "ي")
-    .replace(/ة/g, "ه")
-    .replace(/ؤ/g, "و")
-    .replace(/ئ/g, "ي")
-    .replace(/[^\w\u0621-\u064A]+/g, " ")
-    .toLowerCase()
-    .trim();
-}
-function tokens(s) {
-  return norm(s).split(/\s+/).filter((t) => t.length >= 3 && !STOP.has(t));
-}
 
 const files = [];
 for (const vol of fs.readdirSync(ENC).sort()) {
