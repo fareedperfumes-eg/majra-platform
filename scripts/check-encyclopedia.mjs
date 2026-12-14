@@ -308,7 +308,15 @@ if (!argTarget || argTarget === "--all") {
   for (const r of table) console.log(`${r.vol} · ${r.chapters} · ${r.red} · ${r.circ + r.inner} · ${r.gap}`);
   console.log(`الإجمالي · ${chAll} · ${redAll} · ${table.reduce((a, r) => a + r.circ + r.inner, 0)} · ${table.reduce((a, r) => a + r.gap, 0)}`);
   const bands = [...tally.entries()].sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} → ${n}`).join(" · ");
-  console.log(`بند ٤هـ · أرقام في المتن: ${numAll} · مسنود بمصدر: ${numCovAll} · مؤلَّف معلن أصله: ${Object.values(basisAll).reduce((a, b) => a + b, 0)} (قياس ${basisAll.own_measurement} · خطة ${basisAll.own_plan} · تمرين ${basisAll.exercise_data} · محسوب ${basisAll.computed}) · مؤلَّف بلا إعلان: ${debtAll + numBadAll} (دَين مسجّل: ${debtAll} · جديد: ${numBadAll})`);
+    const _declared4 = Object.values(basisAll).reduce((a, b) => a + b, 0);
+  const _sum4 = numCovAll + _declared4 + debtAll + numBadAll;
+  console.log("بند ٤هـ · أرقام في المتن: " + numAll);
+  console.log("       · مسنود بمصدر:        " + numCovAll);
+  console.log("       · مؤلَّف معلن أصله:     " + _declared4 + " (قياس " + basisAll.own_measurement + " · خطة " + basisAll.own_plan + " · تمرين " + basisAll.exercise_data + " · محسوب " + basisAll.computed + ")");
+  console.log("       · دَين مسجّل:          " + debtAll);
+  console.log("       · بلا إعلان (جديد):    " + numBadAll);
+  console.log("       · المجموع: " + _sum4 + " من " + numAll + (_sum4 === numAll ? "" : " ← مش مطابق، FAIL"));
+  if (_sum4 !== numAll) incomplete.push(`مجموع بنود ٤هـ ${_sum4} مش مطابق لأرقام المتن ${numAll}`);
   console.log(`فصول اتعدّت: ${chaptersCounted} من ${chAll}${missingJson.length ? ` — مردّتش JSON: ${missingJson.length} (${missingJson.slice(0, 6).join(" · ")})` : ""}`);
   if (missingJson.length) incomplete.push(`${missingJson.length} فصل مردّش JSON`);
   if (WRITE_DEBT) {

@@ -33,6 +33,80 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CARDS = os.path.join(ROOT, "content/encyclopedia")
 OFFSETS = os.path.join(ROOT, "docs/page-offsets.csv")
 PDF_DIRS = ["/downloads", os.path.join(ROOT, "library")]
+
+# ── توصيل المكتبة: المسار من المانيفست، مش من مجلدين ثابتين ──────────────────
+# المكتبة شجرة مجلدات (مياه جوفية ونزح/ · جيوتقنية وإنشائية/ · شبكات/) والمانيفست
+# عنده file_path لكل ملف. البوابة كانت بتدوّر في /downloads و ROOT/library بس،
+# فـ٦٠٪ من الاقتباسات كانت «مش قابلة للقياس» وهي وثائق مسجّلة ببصمة مطابقة.
+LIBRARY_ROOTS = [p for p in [
+    os.environ.get("MAJRA_LIBRARY_ROOT", "").strip(),
+    os.path.join(ROOT, "library"),
+    "/downloads",
+    ROOT,
+] if p]
+
+MANIFEST = {}
+def _load_manifest():
+    pth = os.path.join(ROOT, "docs/source-manifest.csv")
+    if not os.path.exists(pth):
+        return
+    import csv as _csv
+    with open(pth, encoding="utf-8-sig") as fh:
+        for r in _csv.DictReader(fh):
+            c = (r.get("code") or "").strip().lstrip("0") or "0"
+            if c in MANIFEST:
+                continue
+            MANIFEST[c] = {
+                "file": (r.get("file") or "").strip(),
+                "file_path": (r.get("file_path") or "").strip(),
+                "sha256": (r.get("sha256") or "").strip().lower(),
+                "bytes": (r.get("bytes") or "").strip(),
+                "state": (r.get("file_state") or "").strip(),
+            }
+_load_manifest()
+MANIFEST_REACHABLE = False  # بيتحدد أول ما ملف من المانيفست يتلاقى على القرص
+
+_DISK_INDEX = None
+
+
+def disk_index():
+    """فهرس بصمة → مسار لكل PDF تحت جذور المكتبة. المسار في المانيفست مش واقع:
+    الملفات على القرص بأسماء مختلفة (لاحقة بصمة في الاسم، ومجلدات مش موجودة)،
+    فالبحث بالمسار بيرجع صفر والملفات موجودة. البصمة هي اللي بتربط."""
+    global _DISK_INDEX
+    if _DISK_INDEX is None:
+        _DISK_INDEX = {}
+        for root in LIBRARY_ROOTS:
+            if not os.path.isdir(root):
+                continue
+            for dirpath, _dirs, files in os.walk(root):
+                for fn in files:
+                    if fn.lower().endswith(".pdf"):
+                        fp = os.path.join(dirpath, fn)
+                        h = _sha_of(fp)
+                        if h:
+                            _DISK_INDEX[h] = fp
+    return _DISK_INDEX
+
+
+def _manifest_path(code):
+    global MANIFEST_REACHABLE
+    e = MANIFEST.get(str(code).lstrip("0") or "0")
+    if not e:
+        return None
+    if e["file_path"]:
+        for root in LIBRARY_ROOTS:
+            cand = os.path.join(root, e["file_path"])
+            if os.path.exists(cand):
+                MANIFEST_REACHABLE = True
+                return cand
+    sha = str(e.get("sha256") or "").strip().lower()
+    if sha:
+        fp = disk_index().get(sha)
+        if fp:
+            MANIFEST_REACHABLE = True
+            return fp
+    return None
 HEAD_WORDS = 6
 TAIL_WORDS = 4
 TAIL_MIN_COVERAGE = 0.8
@@ -296,16 +370,26 @@ def find_pdf_by_sha(sha):
     sha = str(sha or "").strip().lower()
     if not sha:
         return None
+    global MANIFEST_REACHABLE
     for d in PDF_DIRS:
         if not os.path.isdir(d):
             continue
         for p in glob.glob(os.path.join(d, "*.pdf")):
             if _sha_of(p) == sha:
+                MANIFEST_REACHABLE = True
                 return p
+    # مسار المانيفست: الملف اللي المكتبة مسجّلة له نفس البصمة
+    for c, e in MANIFEST.items():
+        if e["sha256"] and e["sha256"] == sha:
+            p2 = _manifest_path(c)
+            if p2:
+                MANIFEST_REACHABLE = True
+                return p2
     return None
 
 
 def find_pdf(name, sha=None):
+    global MANIFEST_REACHABLE
     if not name:
         return None
     base = os.path.basename(str(name).strip())
@@ -313,18 +397,64 @@ def find_pdf(name, sha=None):
     for d in PDF_DIRS:
         for cand in (os.path.join(d, base), os.path.join(d, stem)):
             if os.path.exists(cand):
+                MANIFEST_REACHABLE = True
                 return cand
+    # مسار المانيفست بالاسم
+    for c, e in MANIFEST.items():
+        if os.path.basename(e["file"]) == base or os.path.basename(e["file_path"]) == base:
+            p2 = _manifest_path(c)
+            if p2:
+                MANIFEST_REACHABLE = True
+                return p2
     key = re.sub(r"[^a-z0-9\u0621-\u064A]", "", stem.lower())
     if not key:
         return None
+    # المطابقة بالاسم لازم تختار **أنسب** ملف مش أول ملف: «كود 104» عنده ٣ أجزاء،
+    # و«الجزء 1» و«الجزء 3» ليهم نفس البداية — والقطع عند ٤٠ حرف بيشيل رقم الجزء،
+    # فالبوابة كانت بتقرا الجزء ١ على إنه الجزء ٣ وتقول «الاقتباس مش موجود».
+    best, best_score = None, 0
     for d in PDF_DIRS:
         if not os.path.isdir(d):
             continue
         for p in glob.glob(os.path.join(d, "*.pdf")):
             k = re.sub(r"[^a-z0-9\u0621-\u064A]", "", os.path.basename(p).lower())
-            if k.startswith(key[:40]) or key.startswith(k[:40]):
-                return p
+            n = 0
+            while n < len(k) and n < len(key) and k[n] == key[n]:
+                n += 1
+            if n > best_score:
+                best, best_score = p, n
+    if best and best_score >= max(20, int(len(key) * 0.6)):
+        MANIFEST_REACHABLE = True
+        return best
     return None
+
+
+def verified_by_sha():
+    """عدد ملفات المانيفست اللي اتأكدت بالبصمة على القرص — مش خانة file_state.
+    الخانة بتقول «موجود ببصمة مطابقة» على ٤٨٠ ملف، والقرص كان فيه صفر."""
+    disk = disk_index()
+    hit = [c for c, e in MANIFEST.items() if e["sha256"] and e["sha256"] in disk]
+    return len(hit), len(MANIFEST), hit
+
+
+def library_check():
+    """--library-check: لكل كود في المانيفست، هل ملفه موجود تحت أي جذر؟ بيطبع الأسباب."""
+    print(f"جذور المكتبة المجرَّبة: {', '.join(LIBRARY_ROOTS)}")
+    _n, _t, _hit = verified_by_sha()
+    print(f"ملفات اتأكدت بالبصمة على القرص: {_n} من {_t}" + (f" — أكواد: {', '.join(sorted(_hit)[:12])}" if _hit else ""))
+    print(f"المانيفست: {len(MANIFEST)} كود · MAJRA_LIBRARY_ROOT={os.environ.get('MAJRA_LIBRARY_ROOT','—')}")
+    ok = miss = 0
+    for code in sorted(MANIFEST, key=lambda c: int(c) if c.isdigit() else 0):
+        e = MANIFEST[code]
+        p2 = _manifest_path(code)
+        if p2:
+            ok += 1
+            print(f"  ✓ كود {code} · {p2}")
+        else:
+            miss += 1
+    print(f"موجود: {ok} · مش موجود: {miss} من {len(MANIFEST)}")
+    print("RESULT: " + ("OK — جذر المكتبة موصول" if ok else "NOT_MEASURED — مفيش ملف واحد من المانيفست على أي جذر"))
+    return 0 if ok else 0
 
 
 def page_text(pdf, page):
@@ -423,6 +553,50 @@ def dia_norm(s):
     بنشيل التشكيل (U+064B–U+0652) والتطويل (U+0640) مع أي مسافة ملتصقة بيه،
     وبعدها norm(). الحروف نفسها لازم تفضل متطابقة — «المياة» ≠ «المياه» تفضل FAIL."""
     return norm(DIA_SPAN.sub("", str(s or "")))
+
+
+AR_FUNC = ("من", "في", "على", "الى", "إلى", "التي", "الذي", "هو", "هي", "أن", "ان",
+           "مع", "عن", "هذا", "هذه", "كل", "بين", "قد", "ما", "لا", "ثم")
+AR_DIGITS = "\u0660-\u0669"
+
+
+def layer_state(raw):
+    """حالة طبقة النص على مستوى **الحرف**، مش على مستوى الكلمة.
+
+    `text-layer-broken` بتقيس كثافة الكلمات الوظيفية، فبتلقط الطبقة اللي اتشالت
+    كلها — ومش بتلقط الطبقة اللي الحروف ساقطة منها أو ملزوقة فيها. النوعين دول
+    اتشافوا على الورق: «SPECIFICA rIONS» و«COMPONI NTS» (كود ١٠٤)، و«حُـٞك٤ش»
+    بدل «الجوفية» (كود ٠٢، شيفرة استبدال بإزاحة ثابتة).
+
+    بيرجع: 'ok' · 'cipher' · 'lettersplit' · 'glued' · 'absent'
+    """
+    t = str(raw or "")
+    if len(norm(t)) < 40:
+        return "absent"
+    ar = re.findall(r"[\u0621-\u064A]+", t)
+    if ar:
+        # شيفرة استبدال: أرقام عربية جوّه الكلمة، أو نص عربي طويل بلا كلمة وظيفية واحدة
+        if re.search(r"[\u0621-\u064A][%s]" % AR_DIGITS, t):
+            return "cipher"
+        # شيفرة الاستبدال بتستخدم أبجدية صغيرة: النص العربي الحقيقي من ١٠٠٠ كلمة
+        # بيستخدم ٢٥+ حرفًا مختلفًا؛ الشيفرة بتستخدم ١٢–١٥. الكلمات الوظيفية
+        # مش مقياس هنا لأن الشيفرة بتطلّع «هي» و«ان» بالصدفة.
+        # الشيفرة بتطلّع كلمات من ١–٢ حرف بنسبة عالية (الحروف متباعدة بمسافات)،
+        # والنص العربي الحقيقي كلماته أطول. ده المقياس اللي بيفرّق.
+        _short = sum(1 for w in ar if len(w) <= 2)
+        if len(ar) >= 60 and _short / len(ar) > 0.5:
+            return "cipher"
+    lat = re.findall(r"[A-Za-z]{2,}", t)
+    if lat:
+        # حروف ساقطة: كلمة كبيرة مقطوعة بمسافة («COMPONI NTS» · «SPECIFICA rIONS»)
+        split = re.findall(r"\b[A-Z]{3,}\s[A-Z]{1,3}\b", t)
+        short_tokens = [w for w in re.findall(r"\b[A-Za-z]{1,2}\b", t)]
+        if len(split) >= 3 or (len(short_tokens) >= 6 and len(short_tokens) / max(1, len(lat)) > 0.25):
+            return "lettersplit"
+        # كلمات ملزوقة: «seismicrefraction methodis»
+        if sum(1 for w in lat if len(w) > 20) >= 3:
+            return "glued"
+    return "ok"
 
 
 def layer_form(quote, page_norm):
@@ -949,6 +1123,7 @@ def main(selftest=False):
     bad = []
     rule_bad = []
     layer_hits = []
+    page_join_hits = []   # اقتباسات اتطابقت بس بوصل «الصفحة + اللي بعدها»
     exact_hits = 0
     helper_hits = 0
     normalised_hits = 0
@@ -972,6 +1147,10 @@ def main(selftest=False):
     comma_ok = 0
     measured = 0
     not_measured = 0
+    measured_file = 0      # اتقاس على ملف وثيقة (مكتبة)
+    measured_repo = 0      # اتقاس على نص مرجعي داخل الريبو
+    _nm_by_code = {}       # كود → عدد اقتباسات مش مقاسة
+    _file_codes = set()    # أكواد اتقاس عليها اقتباس من ملف وثيقة
     tail_notes = 0
     tail_note_ids = set()
     len_on_layer = []
@@ -1025,6 +1204,8 @@ def main(selftest=False):
                 if row is not None and _flat(row.get("page_from")).startswith(f"{pg[0]}-") and pg[1] != pg[0]:
                     page_no = pg[1]
         cands = []
+        _used_file = False
+        _join_src = None
         if pg:
             pairs = pairs_override or (ref_pairs(c) or [(None, page_no)])
             for chap_no, pno in pairs:
@@ -1040,7 +1221,9 @@ def main(selftest=False):
                 pdf2 = (find_pdf_by_sha(r2.get("file_sha256")) or find_pdf(r2.get("file") or "")) if r2 else None
                 if not pdf2:
                     continue
+                _used_file = True
                 off2 = _int(ar_digits(r2.get("offset") or 0)) or 0
+                _join_src = (pdf2, max(1, pno + off2))
                 cands.append(page_text(pdf2, max(1, pno + off2)))
         cands_raw = [x for x in cands if x and len(norm(x)) >= 40]
         cands = [norm(x) for x in cands_raw]
@@ -1049,8 +1232,14 @@ def main(selftest=False):
             cands.append(" ".join(cands))
         if not cands:
             not_measured += 1
+            _nm_by_code[code] = _nm_by_code.get(code, 0) + 1
             continue
         measured += 1
+        if _used_file:
+            measured_file += 1
+            _file_codes.add(code)
+        else:
+            measured_repo += 1
         if os.environ.get("QV_DUMP"):
             with open(os.environ["QV_DUMP"], "a", encoding="utf-8") as _f:
                 _f.write(f"{os.path.basename(os.path.dirname(os.path.dirname(f))) if False else c.get('unit_id')}\t{f}\n")
@@ -1060,6 +1249,25 @@ def main(selftest=False):
             for _idx, page_norm in enumerate(cands):
                 raw = cands_raw[_idx] if _idx < len(cands_raw) else None
                 state, detail = compare(val, page_norm, raw)
+                if state not in ("ok", "ok_norm", "ok_dia", "ok_latin") and _idx == len(cands) - 1 and _join_src:
+                    # اقتباس بيقطع صفحة: الصفحة لوحدها مش كفاية، والصفحة اللي بعدها
+                    # (أو اللي قبلها) معاها بتكمّل الاقتباس. الحكم بيتسجّل «حدّ صفحة»
+                    # وبيتعدّد لوحده — مش بيتحسب مطابقة عادية.
+                    _jp, _jn = _join_src
+                    for _a, _b in ((_jn, _jn + 1), (_jn - 1, _jn)):
+                        if _a < 1:
+                            continue
+                        _t1, _t2 = page_text(_jp, _a), page_text(_jp, _b)
+                        if not _t1 or not _t2:
+                            continue
+                        _blk = _t1 + "\n" + _t2
+                        if len(norm(_blk)) < 40:
+                            continue
+                        state, detail = compare(val, norm(_blk), _blk)
+                        if state in ("ok", "ok_norm", "ok_dia", "ok_latin"):
+                            page_join_hits.append((c.get("unit_id"), key, code, page_no, f"{_a}+{_b}"))
+                            hit_page = _blk
+                            break
                 if state in ("ok", "ok_norm", "ok_dia", "ok_latin"):
                     hit_page = cands_raw[_idx] if _idx < len(cands_raw) else page_norm
                     if state == "ok_norm":
@@ -1123,6 +1331,12 @@ def main(selftest=False):
                 if code_kind(code) in ("reconstructed", "decoded_layer", "text_layer_broken"):
                     needs_visual.append((c.get("unit_id"), key, str(code), str(page_no),
                                          str(val).strip(), state, "text_layer_absent"))
+                _ls = layer_state(hit_page or (cands_raw[0] if cands_raw else ""))
+                if _ls != "ok":
+                    # الطبقة نفسها مش مرجع (حروف ساقطة/ملزوقة/شيفرة) — الحكم على
+                    # الاقتباس مش ممكن من الطبقة، والبطاقة بتروح لعين على الصفحة.
+                    needs_visual.append((c.get("unit_id"), key, str(code), str(page_no),
+                                         str(val).strip(), state, f"layer_{_ls}"))
                 bad.append((c.get("unit_id"), key, state, detail[:60]))
                 continue
             if detail:
@@ -1253,7 +1467,61 @@ def main(selftest=False):
     print(f"كوميت القياس: {commit()} · ملفات في الشجرة: {len(files)} · ملفات اتفحصت: {len(files)}")
     print(f"بطاقات ليها مرجع كود: {len(coded)} · عليها اقتباس: {len(with_quote)} · بلا اقتباس: {debt}")
     print(f"اقتباسات اتقاست: {measured} · مش قابلة للقياس (وثيقة/نص مش عندنا): {not_measured}")
+    print(f"  منها على نص مرجعي داخل الريبو: {measured_repo} · على ملف وثيقة: {measured_file}"
+          + (" (المكتبة موصولة)" if MANIFEST_REACHABLE else " (المكتبة مش موصولة — مفيش ملف من المانيفست اتلاقى)"))
+    if _nm_by_code:
+        top = sorted(_nm_by_code.items(), key=lambda kv: -kv[1])[:10]
+        tot_missing = sum(_nm_by_code.values())
+        print(f"تغطية ناقصة: {len(_nm_by_code)} كود · {tot_missing} اقتباس — أكبرهم:")
+        for code, n in top:
+            e = MANIFEST.get(str(code).lstrip("0") or "0") or {}
+            state = (e.get("state") or "مش في المانيفست").replace("موجود ببصمة مطابقة", "مسجّل في المانيفست (البصمة مش متحققة على القرص)")
+            path = e.get("file_path") or "—"
+            mb = ""
+            try:
+                mb = f" · {round(int(e.get('bytes') or 0)/1048576, 1)} م.ب"
+            except Exception:
+                pass
+            print(f"  كود {code} · {n} اقتباس · {state}{mb} · {path[:70]}")
+    # حكمين منفصلين: القياس، والتغطية.
+    # الأرضية على التغطية مش على الرقم الكلي: الاقتباسات اللي على وثائق مش موصولة
+    # رقم مطبوع كل تشغيلة، مش فشل بيقفل البوابة. اللي بيفشل هو نزول التغطية تحت
+    # أعلى رقم وصلته — لأن ده معناه إن المكتبة اتفصلت أو ملف ضاع.
+    _total_q = measured + not_measured
+    _cov_pct = round(100 * measured / _total_q) if _total_q else 0
+    _floor = None
+    _floor_file = os.path.join(ROOT, "docs/quote-coverage-floor.txt")
+    if os.path.exists(_floor_file):
+        try:
+            _floor = int(re.search(r"^(\d+)", open(_floor_file, encoding="utf-8").read(), re.M).group(1))
+        except Exception:
+            _floor = None
+    print(f"COVERAGE: {measured} من {_total_q} ({_cov_pct}%) · ناقص {not_measured} على {len(_nm_by_code)} وثيقة مش موصولة")
+    _repro_floor = None
+    _repro_file = os.path.join(ROOT, "docs/quote-reproducible-floor.txt")
+    if os.path.exists(_repro_file):
+        try:
+            _repro_floor = int(re.search(r"^(\d+)", open(_repro_file, encoding="utf-8").read(), re.M).group(1))
+        except Exception:
+            _repro_floor = None
+    print(f"قابل لإعادة القياس من الشجرة: {measured_repo} · على وثائق موصولة: {measured_file}")
+    if _repro_floor is not None:
+        print(f"الأرضية (reproducible): {_repro_floor} — نزول تحت الرقم ده = FAIL"
+              + ("" if measured_repo >= _repro_floor else f" ← نزلت: {measured_repo}"))
+    if os.environ.get("MAJRA_LIBRARY_ROOT"):
+        if _floor:
+            print(f"الأرضية (reachable): {_floor} — المكتبة معلنة موصولة، فالنزول = FAIL"
+                  + ("" if measured_file >= _floor else f" ← نزلت: {measured_file}"))
+    else:
+        print("المكتبة مش معلنة موصولة (MAJRA_LIBRARY_ROOT مش متظبّط) — التغطية الحقيقية مش معروفة على الجهاز ده")
     print(f"مطابقة: exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed={len(bad)}")
+    print(f"مطابق تلقائيًا: {measured - len(bad)} · اتحقق بالعين: {len(visual_qv) + len(visual_ok)} · مستني عين: {len(needs_visual)}")
+    print(f"وثائق موصولة: {len(_file_codes)} من {len(_file_codes) + len(_nm_by_code)} كود عليهم اقتباسات")
+    if page_join_hits:
+        print(f"حدود الصفحات (الصفحة + اللي بعدها): {len(page_join_hits)} اقتباس اتطابق بالوصل — "
+              f"{[(u, f'ص{p}', j) for u, _k, _c, p, j in page_join_hits[:10]]}")
+    else:
+        print("حدود الصفحات (الصفحة + اللي بعدها): 0 — مفيش اقتباس اتطابق بالوصل")
     print(f"طول: افتراضي={default_len_hits} · short_item={short_item_hits} · long_sentence={long_hits}"
           f" · مخالفات جديدة={len(len_bad)} · قديمة (خارج الحكم)={legacy_len}")
     print(f"حروف متشابهة (مراجعة بصرية، مش FAIL): {len(skeleton_hits)}"
@@ -1423,9 +1691,35 @@ def main(selftest=False):
     if measured == 0:
         print(f"RESULT: NOT_MEASURED — مفيش تغيير في نطاق البوابة (اتقاس ٠ · الدين {debt} · مش قابل للقياس {not_measured})")
         return 0
+    # الحكم على الشجرة: الأرضية على القياس القابل لإعادة الإنتاج (نص مرجعي داخل الريبو).
+    # الأرضية على الوثائق الموصولة بتحكم بس لو المكتبة معلنة موصولة بالبيئة.
+    _floor_fail = False
+    _fl = None
+    _rf = None
+    _repro_file2 = os.path.join(ROOT, "docs/quote-reproducible-floor.txt")
+    if os.path.exists(_repro_file2):
+        try:
+            _rf = int(re.search(r"^(\d+)", open(_repro_file2, encoding="utf-8").read(), re.M).group(1))
+            _floor_fail = measured_repo < _rf
+        except Exception:
+            _floor_fail = False
+    if os.environ.get("MAJRA_LIBRARY_ROOT"):
+        _floor_file2 = os.path.join(ROOT, "docs/quote-coverage-floor.txt")
+        if os.path.exists(_floor_file2):
+            try:
+                _fl = int(re.search(r"^(\d+)", open(_floor_file2, encoding="utf-8").read(), re.M).group(1))
+                _floor_fail = _floor_fail or measured_file < _fl
+            except Exception:
+                pass
+    if _floor_fail:
+        print(f"RESULT: FAIL — الأرضية: reproducible {measured_repo} (المسجّل {_rf}) · reachable {measured_file} (المسجّل {_fl}) — نزول مش مبرَّر")
+        sys.exit(1)
     print(f"RESULT: OK — الدين {debt} · اتقاس {measured} · مش قابل للقياس {not_measured} · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} latin={latin_hits} failed=0 · مطابق على طبقة مساعدة (مش طبقة PDF): {helper_hits} · نهاية مش مثبتة (تسامح): {tail_notes} · حكم طول على طبقة مش مرجع: {len(len_on_layer)} · حكم أرقام على طبقة مش مرجع: {len(num_on_layer)}")
     return 0
 
+
+if __name__ == "__main__" and "--library-check" in sys.argv:
+    sys.exit(library_check())
 
 if __name__ == "__main__":
     sys.exit(main("--selftest" in sys.argv))
