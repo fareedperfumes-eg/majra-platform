@@ -19,6 +19,14 @@ import fs from "node:fs";
 import { execSync } from "node:child_process";
 
 const base = process.env.GATE_BASE_REF || "HEAD~1";
+// قرار المالك ١٤ ديسمبر ٢٠٢٦: البوابة بتقيس مدى كوميتات، فمش مسموح تقيس على شجرة موسخة.
+{
+  const dirty = execSync("git status --porcelain", { encoding: "utf8" }).trim();
+  if (dirty) {
+    console.log(`RESULT: NOT_MEASURED — الشجرة مش نضيفة (${dirty.split("\n").length} ملف متغير) والبوابة بتقيس مدى كوميتات. كومت الأول.`);
+    process.exit(0);
+  }
+}
 const DIR = "content/encyclopedia";
 
 // القايمة في docs/direction-words.json — ملف واحد يقراه كل من بيعدّ الاتجاه.
