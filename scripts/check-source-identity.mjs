@@ -56,6 +56,7 @@ for (const l of lines.slice(1)) {
   const code = String(f[iCode] || "").trim();
   if (!code) continue;
   const names = [f[iFile], f[iTitle]].map(norm).filter((x) => x.length > 6);
+  rawRows.push({ code, file: f[iFile], title: f[iTitle] });
   if (!byCode.has(code)) byCode.set(code, []);
   byCode.get(code).push(...names);
 }
