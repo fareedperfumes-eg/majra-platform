@@ -1,16 +1,18 @@
 {
  "chapters": {
   "total": 187,
-  "ok": 187,
+  "ok": 186,
   "not_measured": 0,
-  "fail": 0,
+  "fail": 1,
   "known_fail": 0
  },
  "not_measured_detail": [],
- "fail_chapters": [],
+ "fail_chapters": [
+  "v10/ch04"
+ ],
  "citation_only": 1,
  "origin_main_sha": "e297cdd9a28104a8e7809082c0853beac5b4d64d",
- "checker_sha256": "ee6e7b54f108a24a8563122c445abf23a89525b16201497d072089cdc0fb1143",
+ "checker_sha256": "fb094ab9f4b9d409d3cd181f98f4ad088b1b08e2a0fc168eb321fef9413fc1f3",
  "baselines": {
   "check-offsets": {
    "fail": 424,
