@@ -143,12 +143,9 @@
       "source_ref": "كود 78 · USBR Drainage Manual (1978) · جدول 5-6a · ص 191 · الباب V — DESIGN AND CONSTRUCTION",
       "quote": "Table 5-6a.--Cross-sectional area and hydraulic radius for small V-shaped ditches (metric units). Drawing 103-D-682. 1½:1 SIDE SLOPES · 2:1 SIDE SLOPES · 2½:1 SIDE SLOPES · 3:1 SIDE SLOPES · DEPTH (meters) 0.0 0.1 0.2 0.3 0.4 · 0 · 1",
       "quote_form": "caption",
-      "quote_verified_visual": {
-        "page": "191",
-        "image": "docs/quote-visual-evidence/v78-p191.jpg",
-        "note": "كود ٧٨ ص ١٩١ مطبوعة ومقروءة بالعين. **الوثيقة تطبع الميول كسورًا**: «1½:1» و«2½:1» — والمتن كتبهم ١٫٥ و٢٫٥. وعروض القاع في رأس الجدول 0.0 إلى 0.4، والأعماق صفّين 0 و1 متر."
-      },
-      "verified_by": "page_image"
+      "quote_verified_visual": {"page": "191", "image": "docs/quote-visual-evidence/v78-p191.jpg", "note": "كود ٧٨ ص ١٩١ مطبوعة ومقروءة بالعين. **الوثيقة تطبع الميول كسورًا**: «1½:1» و«2½:1» — والمتن كتبهم ١٫٥ و٢٫٥. وعروض القاع في رأس الجدول 0.0 إلى 0.4، والأعماق صفّين 0 و1 متر."},
+      "verified_by": "page_image",
+      "quote_verified_visual": false
     },
     {
       "id": "V13.7.010",
