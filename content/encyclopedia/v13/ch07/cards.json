@@ -15,7 +15,7 @@
       "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7 · ص 8",
       "quote": "Drains may be either surface or subsurface, open or pipe, constructed concurrently with project development or deferred. They sometimes consist of wells (recharge, relief, or pumped) and may fall within various functional classifications:",
       "quote_form": "prose",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -31,7 +31,7 @@
       "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7(a) · ص 8",
       "quote": "Surface drainage is the removal of water from the surface of the land. Situations which may produce the need for surface drainage include excess precipitation, water applied in irrigation, losses from conveyance channels and storage facilities, or water which has seeped from ground water at a higher elevation. Control of surface water is normally accomplished by providing channels to facilitate removal.",
       "quote_form": "prose",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -47,7 +47,7 @@
       "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7(b) · ص 8",
       "quote": "Subsurface drainage is the removal or control of ground water and the removal or control of salts, using water as the vehicle.",
       "quote_form": "prose",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -63,7 +63,7 @@
       "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7(c) · ص 8",
       "quote": "Open drains are channels with an exposed water surface. Pipe drains are buried pipe regardless of material, size, or shape.",
       "quote_form": "prose",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -79,7 +79,7 @@
       "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7(d) · ص 8",
       "quote": "Deferred drainage is that which is provided after project works have been constructed and the irrigation has begun. The deferral of construction of such drains usually is necessary because of the difficulty of locating and designing them accurately before the lands are irrigated and the drainage problem becomes evident.",
       "quote_form": "prose",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -95,7 +95,7 @@
       "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-18 · ص 190",
       "quote": "v = (1.486/n) r^(2/3) s^(1/2) ... (metric form) v = (r^(2/3) s^(1/2))/n",
       "quote_form": "formula",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -111,7 +111,7 @@
       "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-19 · ص 190",
       "quote": "Clay 1.2 (4.0) / Sandy loam 0.8 (2.5) / Fine sands 0.5 (1.5)",
       "quote_form": "table",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -127,7 +127,7 @@
       "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-19 · ص 190",
       "quote": "In some soils, a tractive force analysis may be necessary to determine the stability of the drainage channel. The objective is to construct a relatively stable channel which will neither erode nor be subject to deposition of objectionable amounts of sediment. The maximum permissible gradient under given topographic and soil conditions should always be used, provided the velocity is kept below that which would cause significant erosion from a 5-year storm.",
       "quote_form": "prose",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -143,7 +143,7 @@
       "source_ref": "كود 78 · USBR Drainage Manual (1978) · جدول 5-6a · ص 191",
       "quote": "Table 5-6a.--Cross-sectional area and hydraulic radius for small V-shaped ditches (metric units).",
       "quote_form": "caption",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -159,7 +159,7 @@
       "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-1 · ص 147",
       "quote": "Spacing of drains that will be efficient, effective, and economical depends upon the full consideration of such factors as: depth of drain, depth to a slowly permeable barrier, hydraulic conductivity and specific yield of the soil, required depth of soil aeration for plant growth, effects of irrigation practices on deep percolation, length of irrigation season, number of irrigations, amount of deep percolation, climatic conditions, and irrigation water quality.",
       "quote_form": "list",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -175,7 +175,7 @@
       "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-1 · ص 147",
       "quote": "Most methods for estimating drain spacing are empirical and were developed to meet specific characteristics of a particular area. Some methods are based on assumptions of steady-state flow conditions where the hydraulic head does not vary with time. Other methods assume transient flow conditions where the hydraulic head changes with time. The very nature of precipitation and irrigation practices dictates that storage and discharge of ground water follow a transient or nonsteady-state flow regimen.",
       "quote_form": "prose",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -191,7 +191,7 @@
       "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-2 · ص 147",
       "quote": "In the 1950's, the Bureau of Reclamation developed a method for estimating drain spacing based on transient flow conditions that relates the behavior of the water table to time and drain spacing. The validity of this method is demonstrated by the close correlation between actual spacing and drawdown values, and the corresponding predicted values.",
       "quote_form": "prose",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -207,7 +207,7 @@
       "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-4(f) · ص 154",
       "quote": "The flow depth is the average flow depth transmitting water to the drain. As shown on figure 5-4, D is equal to the distance from the barrier to the drain, plus one-half the distance from the drain to the midpoint water table at the beginning of any drainout period, D = d + y0/2.",
       "quote_form": "formula",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -223,7 +223,7 @@
       "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-4(f) · ص 154",
       "quote": "In verifying the applicability of figure 5-4, studies have indicated when d/y0 ≤ 0.10, the spacing computations should be made as if the drains were located on the barrier, and when d/y0 ≥ 0.80, the computations should be made as if the drains were located above the barrier.",
       "quote_form": "formula",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -239,7 +239,7 @@
       "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-4(g) · ص 154",
       "quote": "Values of L must be assumed until a solution by trial and error results in annual water table buildup and decline that will offset each other within acceptable limits. This resulting condition is defined as a state of dynamic equilibrium.",
       "quote_form": "prose",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -255,7 +255,7 @@
       "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-5 · ص 154",
       "quote": "A method of accounting for convergence loss, developed by the Dutch engineer Hooghoudt, considers the loss in head required to overcome convergence in the primary spacing calculation. His method accounts for this head loss by using an equivalent depth, d', to replace the measured depth, d, in the calculation of D = d + y0/2.",
       "quote_form": "prose",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -271,7 +271,7 @@
       "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-11 · ص 171",
       "quote": "L2 = (4)(3.05)(1.49)/0.0009 = 20,200 m2 (217,000 ft2) and L = 142 meters (466 feet) as compared to 125 meters (410 feet) by the transient flow method in section 5-9.",
       "quote_form": "formula",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -287,7 +287,7 @@
       "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-11 · ص 171",
       "quote": "The previous examples show that the steady-state method does not necessarily result in the same drain spacings as the transient flow methods. Because Qd is an empirical value, this result is expected. The steady-state method does, however, give spacings which are reasonably close for use where quick estimates are needed or as good first approximations for the transient flow method. Very narrow spacings calculated by the steady-state method have been found invalid because of problems with the basic assumption of steady-state conditions. The drain spacings obtained using the steady-state method should be corrected for convergence, using the methods previously described in section 5-5.",
       "quote_form": "prose",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -303,7 +303,7 @@
       "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-12 · ص 171",
       "quote": "qp = 2πKy0D / 86,400L (for drains above a barrier) ... qp = 4KH2 / 86,400L (for drains on a barrier)",
       "quote_form": "formula",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -319,7 +319,7 @@
       "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-13 · ص 173",
       "quote": "The drainage requirement may be reduced by lining the canals and in some instances may be eliminated. Lining of a canal does not permit the assumption that seepage is eliminated because even the best lining usually permits some seepage. The effect of canal lining on the drainage requirement will depend upon the capability of the formation to convey water in relation to the seepage rates.",
       "quote_form": "prose",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -335,7 +335,7 @@
       "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-13 · ص 173",
       "quote": "q = qp + qu (5) ... q = cubic units of flow per unit of time per unit length of drain; qp = flow in above units due to deep percolation; and qu = flow in above units due to underflow from outside the area or due to seepage from surface water bodies.",
       "quote_form": "formula",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -351,7 +351,7 @@
       "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-13 · ص 173",
       "quote": "The discharge q in equation 5, determined for each unit length of pipe, can be used in the formula Q = qL, where Q is the discharge in cubic units per second at the end of a pipe L units long. This formula for Q is applicable for a length of pipe, L, which serves an area that can be irrigated within about 2 days.",
       "quote_form": "formula",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     }
   ]

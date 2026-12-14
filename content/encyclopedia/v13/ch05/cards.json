@@ -15,7 +15,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.1 · ص 277",
       "quote": "In pipe distribution systems, buried closed conduits are used for conveyance of irrigation water to the delivery point on the farmer's land. Normally, pipelines are placed adjacent to roads and may be installed both up and down slope if the pipe can be kept below the hydraulic gradient.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -31,7 +31,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.1 · ص 277",
       "quote": "The closed (or full pressure) system may be one of two types. One type gives the farmer only a few feet of head so he can put in a pressure pipe system or an open ditch system to distribute water on his land. The other type assures the farmer sufficient head (78 feet or more) to distribute water on the land by sprinklers.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -47,7 +47,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.2 · ص 277",
       "quote": "To limit pressure on delivery valves, to permit the use of low-head pipe, and to make the stands more accessible and less costly, the baffle height is usually limited to less than 20 feet. This type system should only be used when a closed or full pressure system is not practical.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -63,7 +63,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.2 · ص 277",
       "quote": "The open or limited pressure system utilizes low-head pipe with open baffle or gate-controlled stands located at irregular intervals along the pipeline. Equal spacing of stands may cause serious line surges at partial capacity flow.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -79,7 +79,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.3A · ص 278",
       "quote": "If pressure regulators are used, the downhill system must have some type of protection such as a relief valve to protect the lower system from regulator valve malfunction.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -95,7 +95,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.3A · ص 278",
       "quote": "An overflow must be provided from the open tank to bypass the flow into a natural watercourse or into the discharge line downstream in the event the tank controls fail to operate properly. Failure to provide this protection may result in bursting of the pipe.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -111,7 +111,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.3A.A · ص 278",
       "quote": "Figures 2 and 3 show installations that have proved successful for differential heads up to 100 feet across the valve.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -127,7 +127,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.3A.A · ص 278",
       "quote": "Valve adjustments on farm deliveries should be made slowly so that excessive pressure surges in the lateral pipe system will be avoided.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -143,7 +143,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.3A.A · ص 278",
       "quote": "In general, the closed system is easier to operate and requires fewer operators than the open system.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -159,7 +159,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.4.A.1 · ص 278",
       "quote": "Water transmission losses are small and are negligible compared to those in an open canal.",
       "quote_form": "prose",
-      "verified_by": "eye-200dpi (triage: gate FAIL resolved as instrument artefact)",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -175,7 +175,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.4.A.2 · ص 278",
       "quote": "In a given area, net acreages to be irrigated by a pipe distribution system will be greater than those for an open lateral system by the portion of the farm ownerships normally deducted for canal and lateral rights-of-way.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -191,7 +191,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.4.B.1 · ص 278",
       "quote": "The minimum theoretical pipeline capacity must deliver farm headgate requirements with continuous 24-hour operation of the turnout throughout the maximum demand period.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -207,7 +207,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.4.B.1 · ص 278",
       "quote": "In order to reduce farm labor costs, it is customary (where the soil infiltration rates permit) to select the farm delivery capacity so as to deliver full requirements to several farmers on a turn or \"rotation\" basis. Criteria developed on this basis usually employ a \"sliding\" time requirement scale so that small acreages require less time per irrigation than larger holdings.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -223,7 +223,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.4.B.2 · ص 278",
       "quote": "The construction cost increases more rapidly for pipe systems than for open laterals when the capacity increases; therefore, the rotation plan for deliveries is used more extensively than demand irrigation for pipe distribution systems.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -239,7 +239,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.3A · ص 278",
       "quote": "Pipelines are sized to provide for the total governing farm deliveries during periods of maximum demand.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -255,7 +255,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.2 · ص 279",
       "quote": "Max D of delivery pipe may not exceed the max D of lateral",
       "quote_form": "plate-note",
-      "verified_by": "eye-400dpi (plate, hand-lettered)",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -271,7 +271,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.2 · ص 279",
       "quote": "All pipe 24\" to 57\" in dia inclusive shall have only spigot cut end inserted into structure base",
       "quote_form": "plate-note",
-      "verified_by": "eye-400dpi (plate, hand-lettered)",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -287,7 +287,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.2 · ص 279",
       "quote": "DIMENSIONS — STAND DIA. 42 48 54 60 66 72 78 84 90 96",
       "quote_form": "table",
-      "verified_by": "eye-400dpi (plate, hand-lettered)",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     }
   ]

@@ -15,7 +15,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.1 · ص 1",
       "quote": "The following paragraphs deal briefly with total water demand and flow capacity requirements, the two general requirements which must be fulfilled by any type of canal and lateral system.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -31,7 +31,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.2 · ص 1",
       "quote": "It is primarily based upon four factors: acreage to be irrigated, estimated duty of water, estimated seepage losses plus an allowance for operational waste, and evaporation loss.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi (triage: gate FAIL resolved as instrument artefact)",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -47,7 +47,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.2C · ص 1",
       "quote": "For preliminary estimates it may be assumed that, in typical unlined earth canals under usual conditions, about one-third of the total water diverted will be lost by seepage, operational waste, and evaporation.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -63,7 +63,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.2C · ص 1",
       "quote": "The Moritz formula suggests computations of total seepage loss in cubic feet per second (cfs) per mile of canal as follows:",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -79,7 +79,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.2C · ص 2",
       "quote": "Cemented gravel and hardpan with sandy loam 0.34 · Clay and clayey loam 0.41 · Sandy loam 0.66 · Volcanic ash 0.68 · Volcanic ash with sand 0.98 · Sand and volcanic ash or clay 1.20 · Sandy soil with rock 1.68 · Sandy and gravelly soil 2.20",
       "quote_form": "short_item",
-      "verified_by": "eye-200dpi (triage: gate FAIL resolved as instrument artefact)",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -95,7 +95,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.2D · ص 2",
       "quote": "Evaporation from canals and laterals is usually such a small quantity compared with seepage that it may be neglected. However, where there are reservoirs along a canal, evaporation should be considered.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -111,7 +111,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.3 · ص 2",
       "quote": "The maximum demand may generally be estimated at 125 to 150 percent of the average demand.",
       "quote_form": "short_item",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -127,7 +127,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.3 · ص 2",
       "quote": "Systems operating for a 12-month season may require a capacity large enough to carry, in the maximum month, from 10 to 15 percent of the total annual demand.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -143,7 +143,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.4 · ص 2",
       "quote": "It is the policy of the Bureau of Reclamation, in order to conserve water and to secure other benefits, to consider fully the lining or placing in pipe of all constructed waterways for the conveyance and distribution of project water supplies.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -159,7 +159,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.5 · ص 3",
       "quote": "Justification for using unlined waterways is sometimes very complicated because of the large number of factors to be considered.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi (triage: gate FAIL resolved as instrument artefact)",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -175,7 +175,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.6 · ص 3",
       "quote": "An unlined canal or lateral is defined as an open channel excavated and shaped to the required cross section in natural earth or fill without special treatment of the wetted surface.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -191,7 +191,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.7 · ص 3",
       "quote": "The ratio of bottom width to depth usually ranges from 2:1 for small channels to 8:1 for canals with capacities of about 10,000 cfs.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -207,7 +207,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.7 · ص 3",
       "quote": "Inside slopes of 1.5:1 or 2:1 (horizontal to vertical) are practically standard for earth canals under ordinary conditions",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -223,7 +223,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.8 · ص 3",
       "quote": "A canal should divert from a supply source at sufficient elevation (static or pumped) to reach, with proper gradients and by the most economic route, the land to be irrigated.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -239,7 +239,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.9 · ص 3",
       "quote": "Velocities in unlined canals ordinarily vary from 1.0 to 3.5 feet per second.",
       "quote_form": "short_item",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -255,7 +255,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.9 · ص 4",
       "quote": "A suggested rule is that the radius to the canal centerline should be from three to seven times the water surface width (the larger ratios for the larger capacities)",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -271,7 +271,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.10 · ص 4",
       "quote": "Freeboard in a canal will normally be governed by considerations of the canal size and location, velocity, storm-water inflow, water-surface fluctuations caused by checks, wind action, soil characteristics, percolation gradients, operating-road requirements, and availability of excavated material.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -287,7 +287,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.11 · ص 4",
       "quote": "Banks used as operation and maintenance roads may range from 12 feet wide for canals with a capacity of 100 cfs to 20 feet and wider for canals with a capacity of 2,500 cfs or more.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -303,7 +303,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.12 · ص 5",
       "quote": "A roughness coefficient \"n\" of 0.025 is generally used for earth canals with capacities less than 100 cfs and 0.020 or 0.0225 for larger canals.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -319,7 +319,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.12 · ص 5",
       "quote": "For uniform channel sections covered with sand and gravel, the Manning's \"n\" may be determined by the Strickler equation,",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -335,7 +335,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.12 · ص 5",
       "quote": "The Kennedy formula for sediment-laden water flowing in a bed of similar material is,",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -351,7 +351,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.12 · ص 6",
       "quote": "This often results in an increase in the nonscour velocities of up to 50 percent.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -367,7 +367,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.12 · ص 6",
       "quote": "Bureau canal designs are based on the capacity required to supply the maximum 10-day demand period.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -383,7 +383,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.13 · ص 6",
       "quote": "Hydraulic bore, which is discussed briefly under Subparagraph 1.23A, may occur in unlined canals. It may be caused by the shutdown of a pumping plant, rapid closure of a check or gate, or as a result of sudden inflow causing a wave in the canal.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -399,7 +399,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.17 · ص 8",
       "quote": "Hard-surface linings permit higher velocities than earth sections. Usually these velocities should be less than 8 feet per second to avoid the possibility of converting velocity head through a crack to pressure head under the lining and lifting the lining.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     }
   ]

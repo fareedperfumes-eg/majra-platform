@@ -15,7 +15,7 @@
       "source_ref": "كود 184 · USBR Canal Operator Manual · Why This Manual Matters · ص 1",
       "quote": "Reclamation has constructed approximately 8,000 miles of canal, with 25,000 miles of distribution laterals in the Western United States.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -31,7 +31,7 @@
       "source_ref": "كود 184 · USBR Canal Operator Manual · Why This Manual Matters · ص 1",
       "quote": "As a result of this urbanization, a canal operator's job is more important—and more challenging—than ever.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -47,7 +47,7 @@
       "source_ref": "كود 184 · USBR Canal Operator Manual · Why Your Work Is Important · ص 3",
       "quote": "Reclamation water irrigates 10 million acres of farmland and serves one in five western farmers. 31 million people use 10 trillion gallons of Reclamation water for municipal, residential, and industrial, uses.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi (triage: gate FAIL resolved as instrument artefact)",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -63,7 +63,7 @@
       "source_ref": "كود 184 · USBR Canal Operator Manual · Why Your Work Is Important · ص 3",
       "quote": "Diligent operation and active maintenance (O&M) of the canal system are your tools to defend against these potential impacts.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -79,7 +79,7 @@
       "source_ref": "كود 184 · USBR Canal Operator Manual · Operations: Running Smoothly · ص 7",
       "quote": "Filling the canal too fast can cause large waves that can cause scour damage to the canal prism.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -95,7 +95,7 @@
       "source_ref": "كود 184 · USBR Canal Operator Manual · Operations: Running Smoothly · ص 8",
       "quote": "Canals convey water downstream through a series of controlled canal reaches, separated by check structures",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -111,7 +111,7 @@
       "source_ref": "كود 184 · USBR Canal Operator Manual · Operations: Running Smoothly · ص 9",
       "quote": "A controlled reach is that section of the canal identified by the water contained between structures, including checks, wasteways, diversion dams, etc., where the structures are used to control flow rates or required water surface elevations.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi (triage: gate FAIL resolved as instrument artefact)",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -127,7 +127,7 @@
       "source_ref": "كود 184 · USBR Canal Operator Manual · Operations: Running Smoothly · ص 10",
       "quote": "Water out equals water in minus deliveries and losses.",
       "quote_form": "short_item",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -143,7 +143,7 @@
       "source_ref": "كود 184 · USBR Canal Operator Manual · Operations: Running Smoothly · ص 11",
       "quote": "Freeboard is the designed vertical clearance above the maximum design water surface",
       "quote_form": "short_item",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -159,7 +159,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §General · ص 15",
       "quote": "A study of the soils in which the proposed canal is to be excavated will assist in determination of whether, for stability, the wetted slopes of the section should be 1-1/2:1, 1-3/4:1 or flatter.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     }
   ]

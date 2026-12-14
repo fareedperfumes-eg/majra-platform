@@ -15,7 +15,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.2 · ص 163",
       "quote": "A siphon (sometimes called an inverted siphon, sag pipe, or sag line) is a closed conduit designed to run full, and usually under pressure, that transports canal and lateral water by gravity under railroads, roads, various types of drainage channels, and depressions.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -31,7 +31,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.3 · ص 163",
       "quote": "The shape and number of barrels will be governed by the local conditions and economy. The shape of the sections most commonly used are circular and rectangular, although trapezoidal and other shapes have been used for specific requirements.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -47,7 +47,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.3.A · ص 163",
       "quote": "Precast concrete pressure pipe and monolithic concrete pipes are the most common types of circular siphon barrels used for heads up to about 125 feet.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -63,7 +63,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.3.A · ص 163",
       "quote": "Precast concrete pressure pipe is normally used for diameters up to about 96 inches; however, larger sizes have been used in some areas. Monolithic concrete pipe is generally used for diameters larger than 96 inches and in some areas for smaller sizes.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -79,7 +79,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.3.B · ص 163",
       "quote": "Rectangular single- or multiple-barrel box sections are often used for short siphons when the head is 30 feet or less on the inside top of the box.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -95,7 +95,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.4 · ص 163",
       "quote": "Normally, the head loss through a siphon should include friction losses in transitions and barrel, inlet convergence and outlet divergence losses, bend losses, and check loss when a check is installed in the transition. A 10-percent safety factor is usually added to all losses.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -111,7 +111,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.4 · ص 163",
       "quote": "Although available head and economy usually determine the barrel size, where sand or other abrasive material is carried by the water it is desirable to limit the velocity to about 10 feet per second.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -127,7 +127,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.4 · ص 163",
       "quote": "For minimum hydraulic loss, it is desirable to provide a seal of 1.5Δhv (3 inches minimum) at the inlet headwall measured from the upstream water surface and no submergence at the outlet headwall.",
       "quote_form": "prose",
-      "verified_by": "eye-200dpi (triage: gate FAIL resolved as instrument artefact)",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -143,7 +143,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.15 · ص 167",
       "quote": "A loss equal to 0.5 times the difference in velocity head between the check opening and the upstream canal section usually is adequate, but more accurate computations may be required where head is critical.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -159,7 +159,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.15 · ص 167",
       "quote": "Use 0.1 foot minimum loss for isolated checks in small canals and 0.05 foot in large canals where check structures are provided with streamlined transitions.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -175,7 +175,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.15 · ص 167",
       "quote": "About 3.5 feet per second is the maximum velocity through check structures using stop planks, owing to difficulty in operation, whereas a velocity of 5 feet per second is not objectionable through most structures using gates.",
       "quote_form": "prose",
-      "verified_by": "eye-200dpi (triage: gate FAIL resolved as instrument artefact)",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -191,7 +191,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.16 · ص 167",
       "quote": "Flumes are used to convey water along steep hillsides, across depressions, and where restricted right-of-way or other reasons makes the construction of canal banks undesirable or impracticable. Flumes set on the ground are called bench flumes, and those supported above the ground, elevated flumes.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -207,7 +207,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.16.A · ص 167",
       "quote": "The flume should be provided with rubber waterstop joints every 25 feet. These joints can be butt joints except that elastic filler joints should be added from the PC to the PT of curves and adjacent to transitions. Bell joints are not recommended.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -223,7 +223,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.16.B · ص 167",
       "quote": "Hydraulic losses in a flume should be computed the same as for a siphon, except that the 10 percent excess loss is not provided. The velocity in a flume should be low enough to avoid approaching critical depth at structure irregularities or at the maximum grade allowed by construction tolerances with an assumed n = 0.011.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -239,7 +239,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.17 · ص 167",
       "quote": "Chutes and inclined drops are structures commonly used to convey water to a lower elevation. When not more than 15 feet of fall in the energy gradient occurs at the structure, it is generally called an inclined drop, and when more than 15 feet of fall in the energy gradient is to be dissipated by the structure, it is generally called a chute.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -255,7 +255,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.16.A · ص 167",
       "quote": "However, where the width exceeds 20 feet it may be more economical to use an \"ell\" wall section separated from the floor by a joint and to carry the center section loads between supports in the floor slab.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -271,7 +271,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.21 · ص 172",
       "quote": "Where use of the stilling pool is to be intermittent and for short duration of flow, such as in most wasteways or structures carrying floodwater, the minimum pool length should be 3d2. Where uninterrupted use or long duration of flow is expected, the minimum pool length should be 4d2.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -287,7 +287,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.22 · ص 172",
       "quote": "Chute and pool blocks should be provided to break up jet flow and stabilize the hydraulic jump in a stilling pool.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -303,7 +303,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.23 · ص 172",
       "quote": "The cross-sectional water area at the downstream end of the outlet structure should be equal to that of the canal downstream, or should be sufficient to produce a safe noneroding velocity for the channel.",
       "quote_form": "prose",
-      "verified_by": "render-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -319,7 +319,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.25 · ص 172",
       "quote": "(1) Set the longitudinal slope of the floor and side walls at 2:1. (2) Approximate width of structure should be set by the relation, w = Q/q where w = width, Q = maximum total discharge, and q = allowable discharge per foot of width. (3) Allowable q may be as much as 60 cfs per foot when the total discharge is over 1,000 cfs.",
       "quote_form": "list",
-      "verified_by": "eye-200dpi (triage: gate FAIL resolved as instrument artefact)",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     }
   ]

@@ -15,7 +15,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.1 · ص 47",
       "quote": "The loadings and standards given in this chapter are adequate for most conditions; however, engineering judgment must be exercised to determine when they do not fit local conditions.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -31,7 +31,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.2 · ص 47",
       "quote": "Design data are prepared or obtained by field forces. It is their responsibility to anticipate the needs of the designers and obtain reliable information on all factors that may influence design.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi (triage: gate FAIL resolved as instrument artefact)",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -47,7 +47,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.4 · ص 47",
       "quote": "Most designs for canal structures are based on 3,000-psi strength concrete and reinforcement with a specified minimum yield strength of 40,000-psi or 3,750-psi strength concrete and reinforcement with a specified minimum yield strength of 60,000 psi.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -63,7 +63,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.4 · ص 47",
       "quote": "Reduced steel stresses are used to decrease cracks in the concrete, thereby minimizing leakage.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -79,7 +79,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.5 · ص 48",
       "quote": "The maximum reinforcement spacing shall be twice the thickness of the member for stress bars and three times the thickness of the member for temperature bars. In either case the maximum spacing is 18 inches with a preferred limit of 12 inches.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -95,7 +95,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.7 · ص 48",
       "quote": "Protective cover over reinforcement in the top face of concrete exposed to scour shall be increased by one-half inch if the water velocity exceeds 10 feet per second and an additional one-half inch for each increment of velocity of 10 feet per second.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -111,7 +111,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.10 · ص 48",
       "quote": "The minimum reinforcement for canal structures shall be No. 4 bars at 12 inches in all exposed faces and where reinforcement is placed in a single layer, and No. 4 bars at 18 inches in unexposed faces with two-layer reinforcement.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -127,7 +127,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.13 · ص 50",
       "quote": "Cutoffs are provided to reduce percolation around structures, to prevent movement of structures, and to make transitions more rigid.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -143,7 +143,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.13 · ص 50",
       "quote": "Cutoff walls should, in general, be a minimum of 24 inches deep, measured perpendicular to the inside of the structure, for water depths up to 3 feet over the cutoff, 2 feet 6 inches for water depths of 3 to 6 feet, and 3 feet for water depths over 6 feet.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -159,7 +159,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.14 · ص 50",
       "quote": "The joints are so constructed that there will be no bond between the concrete surfaces forming the joint.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -175,7 +175,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.20 · ص 52",
       "quote": "The backfill load must be considered regardless of compaction. If the backfill can become saturated, the additional load must be used for design.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -191,7 +191,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.24 · ص 52",
       "quote": "The Manning formula (Paragraph 1.12) is generally used for designing canals and related structures except in precast concrete pipe distribution systems.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -207,7 +207,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.25A · ص 52",
       "quote": "In open channel systems a roughness coefficient \"n\" of 0.014 is used for all monolithic-concrete structures except conduits. If constructed with steel forms, monolithic-concrete pipe and tunnels use a roughness coefficient of 0.013.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -223,7 +223,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.25A · ص 52",
       "quote": "A coefficient of retardation, Cs, of 0.345 is used for pipe diameters 22 inches and smaller and a Cs of 0.370 for pipe sizes 24 inches and greater.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi (triage: gate FAIL resolved as instrument artefact)",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -239,7 +239,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.25B · ص 52",
       "quote": "Inlet transitions for minimum hydraulic loss and smooth operation should have a submergence or seal of 1.5 (hvp - hvc) or 3 inches minimum",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -255,7 +255,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.25B · ص 53",
       "quote": "The maximum angle between the water surface and the centerline should not exceed 27-1/2° for inlet transitions and 22-1/2° for outlet transitions for the best hydraulic conditions.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -271,7 +271,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.25B · ص 53",
       "quote": "Designs should provide for a loss through most check structures of about 0.5 times the difference in velocity head through the check opening and the upstream canal section.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -287,7 +287,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.26 · ص 54",
       "quote": "Minimum freeboard (inches): 0 to 1.25 = 6 · 1.26 to 2.00 = 9 · 2.01 to 5.00 = 12 · 5.01 to 7.00 = 15 · 7.01 to 9.00 = 18 · 9.01 to 12.00 = 21",
       "quote_form": "short_item",
-      "verified_by": "eye-200dpi (triage: gate FAIL resolved as instrument artefact)",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -303,7 +303,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.26 · ص 54",
       "quote": "The earth bank freeboard should be increased 50 percent (1.0 foot maximum) adjacent to siphons, wasteways, and checks without overflows, to prevent washouts at these locations",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -319,7 +319,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.27 · ص 55",
       "quote": "The percolation factor should be at least 2.5:1 as computed by Lane's weighted creep method, and 3.5:1 on a straight path.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -335,7 +335,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.27 · ص 55",
       "quote": "For computing weighted creep distance, the horizontal distance is considered to be one-third as effective as the vertical distance.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -351,7 +351,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.28 · ص 55",
       "quote": "The sliding factor, defined as the ratio of the horizontal forces to the total weight reduced by uplift, should not exceed 0.35 for most conditions.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -367,7 +367,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.30 · ص 55",
       "quote": "Except for cross-drainage structures, Type 3 minimum protection should be used where velocities exceed 5 feet per second, regardless of depth.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -383,7 +383,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.33 · ص 56",
       "quote": "Protection is not required on the inlets to most small turnouts. If the turnout capacity is 50 percent or more of the capacity of the canal, the protection recommended for siphon inlets should be used.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -399,7 +399,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.38 · ص 57",
       "quote": "The very basic components of an automatic gate are: a water stage sensor, a means of converting this information to commands, and the necessary mechanization to move the gate as commanded.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -415,7 +415,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.39 · ص 58",
       "quote": "The mode of communication is either radio or wire.",
       "quote_form": "short_item",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     },
     {
@@ -431,7 +431,7 @@
       "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.40 · ص 58",
       "quote": "Automatic closure of gates or stopping of pumps may be incorporated in a system to provide for protection of the canal against excessive flows.",
       "quote_form": "long_sentence",
-      "verified_by": "eye-200dpi",
+      "verified_by": "unverified",
       "quote_verified_visual": false
     }
   ]
