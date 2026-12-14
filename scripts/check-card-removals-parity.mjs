@@ -12,6 +12,7 @@
 // اللي في السجل بس. اللي مش في السجل مش بيتحاكم هنا.
 
 import fs from "node:fs";
+import { parseCsvLine } from "./lib/csv.mjs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 
@@ -26,9 +27,9 @@ function readCsv(file) {
   const text = fs.readFileSync(file, "utf8").replace(/^\uFEFF/, "");
   const lines = text.split(/\r?\n/).filter((l) => l.trim());
   if (!lines.length) return [];
-  const head = lines[0].split(",").map((h) => h.trim());
+  const head = parseCsvLine(lines[0]).map((h) => h.trim());
   return lines.slice(1).map((line) => {
-    const cells = line.split(",");
+    const cells = parseCsvLine(line);
     const row = {};
     head.forEach((h, i) => (row[h] = (cells[i] ?? "").trim()));
     return row;
@@ -110,7 +111,7 @@ try {
     .replace(/^\uFEFF/, "")
     .split(/\r?\n/)
     .slice(1)
-    .map((l) => l.split(",")[0]?.trim())
+    .map((l) => parseCsvLine(l)[0]?.trim())
     .filter((x) => x && /^C-\d{4}$/.test(x));
   const now = new Set(ledger.map((r) => r.card_id));
   const vanished = prevIds.filter((id) => !now.has(id));

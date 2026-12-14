@@ -21,12 +21,12 @@
   "mistake",
   "check"
  ],
- "chapter_count": 13,
- "card_count": 502,
+ "chapter_count": 14,
+ "card_count": 518,
  "figures_dir": "figures/",
  "chapter_numbering": {
   "mode": "position-derived",
-  "note": "كل الـchap-kicker في المصدر مكتوبة «الفصل الرابع» (٩ مرات)، فالفصل مأخوذ من الاصطلاح ٤.١–٤.٩ بالترتيب بموافقة المالك، لا من الكلمة.",
+  "note": "الفصل ١ «أساسيات الأغشية» مُدخَل جديد (صفر بطاقات حتى الآن) قبل التحلية الحرارية بطلب المالك ١٤ ديسمبر ٢٠٢٦؛ كل فصول ch01–ch10 القديمة اتزحزحت ترتيبًا واحدًا، ومعرّفات بطاقاتها اتغيّرت +١ في المقطع الثاني. المصدر الأصلي مكتوب «الفصل الرابع» ٩ مرات، والفصل مأخوذ من الاصطلاح ٤.١–٤.٩ بالترتيب.",
   "appendix_keys": [
    "apxA",
    "apxB"
@@ -49,109 +49,112 @@
    "path": "ch00/",
    "file": "ch00/cards.json",
    "title_ar": "المقدمة",
-   "title_en": "Front Matter",
+   "title_en": "",
    "count": 16
   },
   {
    "order": 1,
    "path": "ch01/",
    "file": "ch01/cards.json",
-   "title_ar": "التحلية الحرارية: من الحرارة إلى ماء عذب",
-   "title_en": "Thermal Desalination in Depth",
-   "count": 48
+   "title_ar": "أساسيات الأغشية: التناضح العكسي والترشيح الغشائي",
+   "title_en": "Membrane Fundamentals: Reverse Osmosis and Membrane Filtration",
+   "count": 16
   },
   {
    "order": 2,
    "path": "ch02/",
    "file": "ch02/cards.json",
-   "title_ar": "إدارة المحلول الملحي والهندسة البيئية",
-   "title_en": "Brine Management and Environmental Engineering",
-   "count": 33
+   "title_ar": "التحلية الحرارية: من الحرارة إلى ماء عذب",
+   "title_en": "",
+   "count": 48
   },
   {
    "order": 3,
    "path": "ch03/",
    "file": "ch03/cards.json",
-   "title_ar": "حالات صناعية حقيقية موثقة",
-   "title_en": "Documented Industrial Case Studies",
-   "count": 34
+   "title_ar": "إدارة المحلول الملحي والهندسة البيئية",
+   "title_en": "",
+   "count": 33
   },
   {
    "order": 4,
    "path": "ch04/",
    "file": "ch04/cards.json",
-   "title_ar": "مشروع تصميم محطة تناضح عكسي تعليمي كامل",
-   "title_en": "A Complete Educational SWRO Design Project",
-   "count": 43
+   "title_ar": "حالات صناعية حقيقية موثقة",
+   "title_en": "",
+   "count": 34
   },
   {
    "order": 5,
    "path": "ch05/",
    "file": "ch05/cards.json",
-   "title_ar": "أحدث الابتكارات وتقنيات المستقبل",
-   "title_en": "Recent Innovations and Future Technologies",
-   "count": 34
+   "title_ar": "مشروع تصميم محطة تناضح عكسي تعليمي كامل",
+   "title_en": "",
+   "count": 43
   },
   {
    "order": 6,
    "path": "ch06/",
    "file": "ch06/cards.json",
-   "title_ar": "التطوير المهني للمهندس",
-   "title_en": "Professional Development for the Engineer",
-   "count": 49
+   "title_ar": "أحدث الابتكارات وتقنيات المستقبل",
+   "title_en": "",
+   "count": 34
   },
   {
    "order": 7,
    "path": "ch07/",
    "file": "ch07/cards.json",
-   "title_ar": "التحضير للمقابلات الفنية",
-   "title_en": "Technical Interview Preparation",
-   "count": 64
+   "title_ar": "التطوير المهني للمهندس",
+   "title_en": "",
+   "count": 49
   },
   {
    "order": 8,
    "path": "ch08/",
    "file": "ch08/cards.json",
-   "title_ar": "القاموس الهندسي الشامل عربي-إنجليزي",
-   "title_en": "Comprehensive Bilingual Engineering Glossary",
-   "count": 9
+   "title_ar": "التحضير للمقابلات الفنية",
+   "title_en": "",
+   "count": 64
   },
   {
    "order": 9,
    "path": "ch09/",
    "file": "ch09/cards.json",
-   "title_ar": "المكتبة المرجعية الموحدة",
-   "title_en": "Unified Reference Library",
-   "count": 101
+   "title_ar": "القاموس الهندسي الشامل عربي-إنجليزي",
+   "title_en": "",
+   "count": 9
   },
   {
    "order": 10,
    "path": "ch10/",
    "file": "ch10/cards.json",
-   "title_ar": "حصاد المطر والبرك والتغذية الجوفية المعززة",
+   "title_ar": "المكتبة المرجعية الموحدة",
    "title_en": "",
-   "count": 13,
-   "printed_index": false
+   "count": 101
   },
   {
    "order": 11,
+   "path": "ch11/",
+   "file": "ch11/cards.json",
+   "title_ar": "حصاد المطر والبرك والتغذية الجوفية المعززة",
+   "title_en": "",
+   "count": 13
+  },
+  {
+   "order": 12,
    "path": "apxA/",
    "file": "apxA/cards.json",
    "title_ar": "كتيّب المعادلات",
    "title_en": "Formula Handbook",
-   "count": 40,
-   "appendix": true,
-   "note": "ملحق بلا رقم فصل في المصدر"
+   "count": 40
   },
   {
-   "order": 12,
+   "order": 13,
    "path": "apxB/",
    "file": "apxB/cards.json",
    "title_ar": "أطلس الأشكال",
    "title_en": "Atlas of Figures",
-   "count": 18,
-   "appendix": true,
-   "note": "ملحق بلا رقم فصل في المصدر"
+   "count": 18
   }
  ],
  "figure_count": 44
