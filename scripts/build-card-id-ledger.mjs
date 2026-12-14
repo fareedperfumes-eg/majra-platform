@@ -33,4 +33,19 @@ rows.sort((a, b) => a.ref.localeCompare(b.ref, "en", { numeric: true }));
 const head = "card_id,code,unit_id,volume,chapter,source";
 const body = rows.map((r) => [r.ref, r.code, r.unit_id, r.volume, r.chapter, `tree:${r.volume}/${r.chapter}`].join(","));
 fs.writeFileSync(OUT, `${head}\n${body.join("\n")}\n`, "utf8");
+
+// سجل «كل رقم اتولد مرة» — append-only. البوابة بتقارنه بالشجرة: رقم اختفى من غير
+// سطر إزالة في docs/card-removals.md = شجرة بتفقد بطاقات في الهدوء.
+const EVER = path.join(ROOT, "docs/card-ids-ever.txt");
+const ever = new Set();
+if (fs.existsSync(EVER)) {
+  for (const l of fs.readFileSync(EVER, "utf8").split(/\r?\n/)) {
+    const v = l.trim();
+    if (/^C-\d{4}$/.test(v)) ever.add(v);
+  }
+}
+let added = 0;
+for (const r of rows) if (!ever.has(r.ref)) { ever.add(r.ref); added++; }
+fs.writeFileSync(EVER, [...ever].sort((a, b) => a.localeCompare(b, "en", { numeric: true })).join("\n") + "\n", "utf8");
+console.log(`▶ card-ids-ever: ${ever.size} رقم مسجّل (+${added} جديد)`);
 console.log(`▶ card-id-ledger: ${rows.length} مرجع مولّد من الشجرة → docs/card-id-ledger.csv`);
