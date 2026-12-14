@@ -1129,6 +1129,7 @@ def main(selftest=False):
     normalised_hits = 0
     window_eye = []      # اقتباسات فيها نافذة ٤ كلمات مش موجودة (إبلاغ)
     window_total = 0     # اقتباسات اتفحصت بالنافذة
+    win_by_code = {}     # كود → [مقيس بالنافذة, فيهم نافذة ناقصة]
     dia_hits = 0
     latin_hits = 0
     short_item_hits = 0
@@ -1302,6 +1303,10 @@ def main(selftest=False):
                     for _i in range(len(_qw) - 3):
                         if " ".join(_qw[_i:_i + 4]) not in _pg:
                             _miss += 1
+                    _wc = win_by_code.setdefault(str(code), [0, 0])
+                    _wc[0] += 1
+                    if _miss:
+                        _wc[1] += 1
                     if _miss:
                         window_eye.append((c.get("unit_id"), _miss))
             if state == "ok":
@@ -1531,9 +1536,14 @@ def main(selftest=False):
         print("المكتبة مش معلنة موصولة (MAJRA_LIBRARY_ROOT مش متظبّط) — التغطية الحقيقية مش معروفة على الجهاز ده")
     print(f"مطابقة: exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed={len(bad)}")
     print(f"مطابق تلقائيًا: {measured - len(bad)} · اتحقق بالعين: {len(visual_qv) + len(visual_ok)} · مستني عين: {len(needs_visual)}")
-    print(f"اقتباسات محتاجة عين (نافذة ٤ كلمات على الاقتباس كله): {len(window_eye)} من {window_total}"
+    print(f"اقتباسات محتاجة عين (الوثائق الموصولة عندنا): {len(window_eye)} من {window_total}"
           + (f" — أولهم: {[u for u, _n in window_eye[:8]]}" if window_eye else "")
           + " · إبلاغ مش حكم: الحكم على أول ٦ + آخر ٤")
+    for _c in sorted(win_by_code, key=lambda k: (-win_by_code[k][1], -win_by_code[k][0], k)):
+        _t, _m = win_by_code[_c]
+        if _t:
+            print(f"  كود {_c}: {_t} اقتباس ≥٨ كلمات · {_m} نافذتهم مش موجودة في طبقة النص")
+    print(f"  مجموع التفصيل: {sum(v[0] for v in win_by_code.values())} مقيس · {sum(v[1] for v in win_by_code.values())} ناقص النافذة")
     print(f"وثائق موصولة: {len(_file_codes)} من {len(_file_codes) + len(_nm_by_code)} كود عليهم اقتباسات")
     if page_join_hits:
         print(f"حدود الصفحات (الصفحة + اللي بعدها): {len(page_join_hits)} اقتباس اتطابق بالوصل — "

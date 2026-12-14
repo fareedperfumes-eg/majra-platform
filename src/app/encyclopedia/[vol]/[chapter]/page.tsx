@@ -77,6 +77,7 @@ function asciiPage(ref: string): string {
 }
 
 let srcRefs: Map<string, string> | null = null;
+let quoteRefs: Map<string, string> | null = null;
 // قاعدة page-edition (scripts/lib/page-edition.mjs): رقم صفحة على وثيقة مش مقيسة أو على طبعة
 // تانية = «الصفحة غير متحققة» بتتعرض للطالب. الحالة بتتقري من docs/doc-status.csv وقت البناء،
 // فلو وثيقة بقت measured العلامة بتتشال لوحدها.
@@ -101,15 +102,23 @@ function pageUnverified(v: number, key: string, id: string): boolean {
   return st ? needsUnverified(ref, st) : false;
 }
 
+function quoteOf(v: number, key: string, id: string): string | undefined {
+  sourceRef(v, key, id);
+  return quoteRefs?.get(`${v}/${key}|${id}`);
+}
+
 function sourceRef(v: number, key: string, id: string): string | undefined {
   if (!srcRefs) {
     srcRefs = new Map();
     try {
       const raw = fs.readFileSync(path.join(process.cwd(), "src/data/encyclopedia-admin.json"), "utf8");
-      const all = JSON.parse(raw) as Record<string, Array<{ id: string; source_ref?: string; page_reference_unverified?: boolean }>>;
+      const all = JSON.parse(raw) as Record<string, Array<{ id: string; source_ref?: string; quote?: string; quote2?: string; page_reference_unverified?: boolean }>>;
+      quoteRefs = new Map();
       for (const [chapterKey, cards] of Object.entries(all)) {
         for (const c of cards) {
           if (c.source_ref) srcRefs.set(`${chapterKey}|${c.id}`, c.source_ref);
+          const q = [c.quote, c.quote2].filter((x) => x && String(x).trim()).join("\n…\n");
+          if (q) quoteRefs.set(`${chapterKey}|${c.id}`, q);
         }
       }
       docStatus = new Map();
@@ -294,6 +303,18 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
             {c.body ? (
               <p className="mt-2 whitespace-pre-line text-[15px] leading-[1.9] text-ink">{iso(c.body)}</p>
             ) : null}
+            {quoteOf(v.v, ch.key, c.id) ? (
+              <details className="mt-2 rounded-lg border border-line bg-surface px-3 py-2 text-[12px] leading-6 text-muted" data-original-quote="1">
+                <summary className="cursor-pointer font-bold text-ink">الاقتباس الأصلي من المصدر</summary>
+                <p className="mt-2 whitespace-pre-line border-r-2 border-amber-300 pr-2 text-[13px] leading-7 text-ink">
+                  {iso(quoteOf(v.v, ch.key, c.id)!)}
+                </p>
+              </details>
+            ) : (
+              <p className="mt-2 text-[11px] leading-6 text-muted" data-original-quote="none">
+                البطاقة دي مش مقتبسة من نص.
+              </p>
+            )}
             {c.needs_source ? (
               <p className="mt-2 rounded-lg border border-dashed border-amber-400 bg-amber-50/60 px-3 py-2 text-[12px] leading-6 text-amber-900" data-origin-note="needs_source">
                 <span className="font-bold">فجوة معلنة · المصدر المطلوب: </span>

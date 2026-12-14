@@ -146,7 +146,7 @@ for (const dir of vols) {
         : srcCode === "39" && !String(c.source_ref).includes("طبعة مؤرشفة")
           ? `${c.source_ref} · طبعة مؤرشفة — استُبدلت بـHEC-22 الرابعة (فبراير ٢٠٢٤)`
           : c.source_ref;
-      adm.push({ id: c.unit_id, type: c.type, title: c.title, body: applyTokens(c.body, TOKENS), figure: c.figure || undefined, source_ref: sourceRef });
+      adm.push({ id: c.unit_id, type: c.type, title: c.title, body: applyTokens(c.body, TOKENS), figure: c.figure || undefined, source_ref: sourceRef, quote: c.quote || undefined, quote2: c.quote2 || undefined });
     }
     const payload = { v: man.volume, key, titleAr: ch.title_ar ?? data.title_ar ?? "", titleEn: ch.title_en ?? data.title_en ?? "", count: pub.length, cards: pub };
     // بطاقات اتنقلت لفصل تاني: بتفضل معرّفاتها القديمة في إحالات صغيرة، ومش بتتحسب في عدّ الفصل.
