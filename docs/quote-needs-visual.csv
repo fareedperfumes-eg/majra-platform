@@ -119,6 +119,13 @@ V10.6.050,quote,02,154,"وأن 73% من سكان العالم يعيشون في 
 V10.6.053,quote,02,155,"بفضل تخزين البطارية المدمج ، يمكنها العمل على مدار 24 ساعة في اليوم لتحويل ما يصل إلى 70000 لتر من المياه النظيفة.",طول — مش جملة واحدة,text_layer_absent
 V10.6.055,quote,02,153,"نحتاج إلى أن نرى أن هذه المشاريع الخيرية مجدية اقتصاديًا - وأن هذه المشاريع يمكن أن تستمر في العمل دون تمويل مستمر من الجهات المانحة للحفاظ على تشغيل الأنظمة",طول — مش جملة واحدة,text_layer_absent
 V10.6.061,quote,02,155,"بعد 5 سنوات من الجفاف ، لم يكن لديهم مياه نظيفة للشرب أو الاستحمام فيها. كانت المياه قليلة الملوحة التي كانوا يستخدمونها تسبب المرض وأمراض أخرى.",طول — مش جملة واحدة,text_layer_absent
+V13.7.001,quote,78,8,"Drains may be either surface or subsurface, open or pipe, constructed concurrently with project development or deferred. They sometimes consist of wells (recharge, relief, or pumped) and may fall within various functional classifications:",head_missing,layer_glued
+V13.7.006,quote,78,190,"v = (1.486/n) r^(2/3) s^(1/2) ... (metric form) v = (r^(2/3) s^(1/2))/n",head_missing,layer_glued
+V13.7.007,quote,78,190,"Clay 1.2 (4.0) / Sandy loam 0.8 (2.5) / Fine sands 0.5 (1.5)",head_missing,layer_glued
+V13.7.009,quote,78,191,"Table 5-6a.--Cross-sectional area and hydraulic radius for small V-shaped ditches (metric units).",head_missing,layer_lettersplit
+V13.7.019,quote,78,171,"qp = 2πKy0D / 86,400L (for drains above a barrier) ... qp = 4KH2 / 86,400L (for drains on a barrier)",head_missing,layer_lettersplit
+V13.7.021,quote,78,173,"q = qp + qu (5) ... q = cubic units of flow per unit of time per unit length of drain; qp = flow in above units due to deep percolation; and qu = flow in above units due to underflow from outside the area or due to seepage from surface water bodies.",head_missing,layer_lettersplit
+V13.8.015,quote,78,238,"Table 5-10.--Sample pipe-sizing computation. Project Upper John Day - Drain System Member 26-13-34 D. Date May 11, 1992 - Computed by GDS",head_missing,layer_glued
 V9.15.029,quote,07,32,"لا تستخدم المؤكسدات القوية مثل O3 و Cl2 و ClO2 و KMnO4 مع المخاطر المرتبطة بها .",head_missing,text_layer_absent
 V9.15.047,quote,07,45,"تقليل الحديد والمنجنيز والكبريت.",قصير — أقل من 5 كلمات,text_layer_absent
 V9.15.061,quote,07,59,"فلتر باستعمال وسيط بيرم",قصير — أقل من 5 كلمات,text_layer_absent

@@ -1791,10 +1791,8 @@ def main(selftest=False):
                     if _cc.get("unit_id"):
                         _sr_by_uid[_cc["unit_id"]] = str(_cc.get("source_ref") or "")
                         _q = str(_cc.get("quote") or "").strip() or str(_cc.get("quote2") or "").strip()
-                        if not _q:
-                            # بطاقة بلا حقل اقتباس: عمود الاقتباس بيفضل مليان بمتنها،
-                            # ومفيش صف فاضي في الورك‌ليست (شرط المالك ١٤ ديسمبر ٢٠٢٦).
-                            _q = str(_cc.get("body") or "").strip()[:300]
+                        # عمود الاقتباس مايتلوّنش بمتن البطاقة: الاقتباس حقل بيتقاس،
+                        # ولو مش موجود لازم يبان فاضي مش مقصوص عند ٣٠٠ حرف.
                         if _q:
                             _quote_by_uid[_cc["unit_id"]] = _q
     except Exception:

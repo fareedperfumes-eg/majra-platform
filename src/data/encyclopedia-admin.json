@@ -68503,6 +68503,1512 @@
    "quote": "For slopes in relatively homogeneous soil"
   }
  ],
+ "13/ch01": [
+  {
+   "id": "V13.1.001",
+   "type": "number",
+   "title": "حجم الشبكة: ٨٠٠٠ ميل قناة و٢٥٠٠٠ ميل ترعة",
+   "body": "تعطي الوثيقة مقياس الشبكة التي يعمل فيها المشغّل: نحو ٨٠٠٠ ميل من القنوات، و٢٥٠٠٠ ميل من الترع الفرعية للتوزيع، في غرب الولايات المتحدة.\nوتضيف أن ثلثي هذه المرافق انتقلت إلى جهات تشغيل غير فيدرالية تتولى التشغيل والصيانة والاستبدال.\nفالمشغّل الذي يفتح بوابة واحدة لا يتعامل مع مقطع، بل مع شبكة طولها عشرات الآلاف من الأميال.\nوالقاعدة أن الصيانة الروتينية واليقظة المستمرة تقلّلان الأعطال المكلفة، وتمنعان انهيار القناة.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · Why This Manual Matters · ص 1",
+   "quote": "Reclamation has constructed approximately 8,000 miles of canal, with 25,000 miles of distribution laterals in the Western United States."
+  },
+  {
+   "id": "V13.1.002",
+   "type": "rule",
+   "title": "الزحف العمراني غيّر عمل المشغّل",
+   "body": "بُنيت معظم قنوات المكتب في مناطق نائية، ثم زحف العمران إليها: نحو ١٠٠٠ ميل من القنوات أصبحت داخل مناطق حضرية.\nوالنتيجة التي تذكرها الوثيقة صريحة: عمل مشغّل القناة صار أهم وأصعب من أي وقت مضى.\nفالمشغّل لم يعد يعمل في فراغ زراعي، بل بجوار بيوت وطرق تحتاج الحماية نفسها.\nوالقاعدة أن القناة التي يتغيّر جوارها تتغيّر أولويات تشغيلها معه.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · Why This Manual Matters · ص 1",
+   "quote": "As a result of this urbanization, a canal operator's job is more important—and more challenging—than ever."
+  },
+  {
+   "id": "V13.1.003",
+   "type": "number",
+   "title": "ما الذي يفعله الماء الذي تنقله القناة",
+   "body": "تربط الوثيقة عمل المشغّل بالحجم الذي يخدمه: ماء المكتب يروي ١٠ ملايين فدان، ويخدم واحدًا من كل خمسة مزارعين في الغرب.\nويستخدمه ٣١ مليون شخص في أغراض بلدية وسكنية وصناعية.\nفالتسليم الذي يتوقف ساعة لا يتوقف عند بوابة، بل عند مدن ومزارع.\nوالقاعدة أن المشغّل يحمل مسؤولية حجم لا يظهر في مقطع القناة.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · Why Your Work Is Important · ص 3",
+   "quote": "Reclamation water irrigates 10 million acres of farmland and serves one in five western farmers. 31 million people use 10 trillion gallons of Reclamation water for municipal, residential, and industrial, uses."
+  },
+  {
+   "id": "V13.1.004",
+   "type": "rule",
+   "title": "منع الانهيار هو المهمة الثانية",
+   "body": "تسمّي الوثيقة أربعة آثار لانهيار القناة: قطع تسليم الماء، وإتلاف الممتلكات، وتعريض الناس للخطر، وزيادة التكاليف.\nوتضع في مقابلها أداتين: التشغيل اليقظ، والصيانة النشطة.\nفالانهيار ليس حادثًا منفصلًا عن العمل اليومي، بل نتيجة تُبنى أو تُمنع فيه.\nوالقاعدة أن الصيانة النشطة أرخص من إصلاح ما بعد الانهيار.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · Why Your Work Is Important · ص 3",
+   "quote": "Diligent operation and active maintenance (O&M) of the canal system are your tools to defend against these potential impacts."
+  },
+  {
+   "id": "V13.1.005",
+   "type": "rule",
+   "title": "التعبئة السريعة تنحر جسم القناة",
+   "body": "تحدد الوثيقة ما يحدث عند ملء القناة بسرعة: موجات كبيرة تعمل نحرًا في جسم القناة.\nوالتعبئة البطيئة ليست احتياطًا زائدًا، بل وسيلة للتأكد من أن العناصر الجديدة تعمل كما صُممت.\nفالسرعة في الملء تكسب وقتًا وتخسر مقطعًا.\nوالقاعدة أن الملء يُقاس بما تحمله الجدران، لا بما تسمح به البوابة.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · Operations: Running Smoothly · ص 7",
+   "quote": "Filling the canal too fast can cause large waves that can cause scour damage to the canal prism."
+  },
+  {
+   "id": "V13.1.006",
+   "type": "concept",
+   "title": "القناة سلسلة أطوال محكومة تفصلها منشآت تحكم",
+   "body": "تنقل القناة الماء في سلسلة من الأطوال المحكومة، تفصلها منشآت تحكم تُسمّى checks.\nوتخدم هذه المنشآت غرضين: تنظيم منسوب الماء داخل الطول، والحد من كمية الماء الخارجة عند حدوث فشل.\nولها جزآن: بوابات تصنع تعديلات صغيرة وتتيح التشغيل الآلي، وهدارات وستوب لوجز تصنع تعديلات أكبر تحتاج تخطيطًا.\nوالقاعدة أن التشغيل اليومي موازنة بين ماء يكفي التسليم وماء لا يتجاوز الفريهورد.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · Operations: Running Smoothly · ص 8",
+   "quote": "Canals convey water downstream through a series of controlled canal reaches, separated by check structures"
+  },
+  {
+   "id": "V13.1.007",
+   "type": "concept",
+   "title": "الطول المحكوم: تعريفه وما داخله",
+   "body": "الطول المحكوم هو قطاع القناة الذي يحدده الماء المحتجز بين المنشآت، ومنها منشآت التحكم والمصارف الزائدة وسدود التحويل.\nوتُستخدم هذه المنشآت للتحكم في معدلات التصرف أو في مناسيب سطح الماء المطلوبة، وللحد من الماء المصروف عند الفشل.\nوداخل كل طول توجد مآخذ (turnouts) تغذّي قنوات أصغر وترعًا خاصة، ومصارف زائدة (wasteways) تصرف الفائض إلى مجرى طبيعي أو منشأ حماية للقناة والجوار.\nوالقاعدة أن المشغّل لا يعرف القناة إلا بعدد أطوالها المحكومة ومواضع منشآتها.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · Operations: Running Smoothly · ص 9",
+   "quote": "A controlled reach is that section of the canal identified by the water contained between structures, including checks, wasteways, diversion dams, etc., where the structures are used to control flow rates or required water surface elevations."
+  },
+  {
+   "id": "V13.1.008",
+   "type": "rule",
+   "title": "ميزان الماء: الخارج يساوي الداخل ناقص التسليمات والفاقد",
+   "body": "تختصر الوثيقة ميزان التشغيل في سطر واحد: الماء الخارج يساوي الماء الداخل ناقص التسليمات والفاقد.\nوالمطلوب من المشغّل أن يدير الوارد ويخطط التسليمات مع مشرف الماء ومديره، حتى يبقى العمق في الأطوال ثابتًا.\nوالوسائل هي البوابات والمآخذ والمصارف الزائدة، ووظيفتها إبقاء العمق ثابتًا وتقليل الماء الذيلية والهدر.\nوالقاعدة أن أي زيادة في طول لا تُصرَّف في طول أدنى تصبح خطرًا في الطول الأعلى.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · Operations: Running Smoothly · ص 10",
+   "quote": "Water out equals water in minus deliveries and losses."
+  },
+  {
+   "id": "V13.1.009",
+   "type": "concept",
+   "title": "الفريهورد: خلوص رأسي محسوب فوق أعلى منسوب تصميم",
+   "body": "تعرف الوثيقة الفريهورد بأنه الخلوص الرأسي المصمَّم فوق أعلى منسوب ماء تصميمي.\nووظيفته الأولى منع نحر البنك بفعل موجات الريح، والثانية أنه عنصر أمان لمياه أعلى من الطبيعي بسبب الترسيب في القناة أو تشغيل شاذ مؤقت أو تصرفات زائدة من جريان العواصف.\nوتضيف أن الماء فوق الفريهورد يسبب نحر البنك واحتمال طفح القناة.\nوالقاعدة أن كل متر فريهورد يُشترى بالتكلفة، ويُدفع ثمن فقدانه بالانهيار.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · Operations: Running Smoothly · ص 11",
+   "quote": "Freeboard is the designed vertical clearance above the maximum design water surface"
+  },
+  {
+   "id": "V13.1.010",
+   "type": "concept",
+   "title": "مقطع القناة يتبع تربة موقعها",
+   "body": "تقرر الوثيقة أن المقاطع الجدولية تمثل قنوات وترعًا أنشأها المكتب أو اقترحها، وأنها قابلة للانحراف عند اختلاف الظروف المحلية.\nوالمتغير الحاكم هو التربة: دراسة تربة الموقع تحدد هل تكون ميول الجانب المبلول ١٫٥:١ أو ١٫٧٥:١ أو أفلح، من أجل الاستقرار.\nفالمقطع ليس شكلًا قياسيًا يُنسخ، بل نتيجة قراءة تربة.\nوالقاعدة أن الميل الأشد يوفّر حفرًا، والأفلح يشتري ثباتًا، والتربة هي التي تحكم بينهما.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §General · ص 15",
+   "quote": "A study of the soils in which the proposed canal is to be excavated will assist in determination of whether, for stability, the wetted slopes of the section should be 1-1/2:1, 1-3/4:1 or flatter."
+  }
+ ],
+ "13/ch02": [
+  {
+   "id": "V13.2.001",
+   "type": "concept",
+   "title": "شرطان عامّان يجب أن يحققهما أي نظام قنوات وترع",
+   "body": "تفتتح الوثيقة الباب بشرطين تصفهما بأنهما الشرطان العامّان الواجبان على أي نوع من أنظمة القنوات والترع: متطلب الطلب المائي الكلي، ومتطلب السعة التصرفية.\nوتنبّه إلى أن المادة كلها تخص القنوات والترع المستخدمة للري، إلا ما ذُكر خلاف ذلك.\nفالسعة ليست رقمًا يُختار، بل نتيجة لطلب مائي محسوب أولًا.\nوالقاعدة أن من يبدأ بالمقطع قبل الطلب يقيس ماءً لا يعرف إلى أين يذهب.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.1 · ص 1",
+   "quote": "The following paragraphs deal briefly with total water demand and flow capacity requirements, the two general requirements which must be fulfilled by any type of canal and lateral system."
+  },
+  {
+   "id": "V13.2.002",
+   "type": "concept",
+   "title": "الطلب المائي الكلي: أربعة عوامل لا أكثر",
+   "body": "تُبنى حاجة المشروع من الماء على أربعة عوامل: المساحة المروية، ومعدّل الحصة المائية المقدّرة، وفاقد التسرب مضافًا إليه سماح للهدر التشغيلي، وفاقد البخر.\nوالمساحة الصافية تُحسب من تصنيف الأرض ودراسات موقع القناة الأولية، ولا تُعرف بدقة قبل تثبيت المسارات النهائية.\nوالحصة المائية تُقدَّر من سجلات استعمال الماء في ظروف ومحاصيل مشابهة، وقد تحتاج دراسة للتربة والصرف وطرق التطبيق.\nوالقاعدة أن الطلب ليس مساحة × رقم، بل أربعة عوامل يُخطئ من يختصرها إلى واحد.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.2 · ص 1",
+   "quote": "It is primarily based upon four factors: acreage to be irrigated, estimated duty of water, estimated seepage losses plus an allowance for operational waste, and evaporation loss."
+  },
+  {
+   "id": "V13.2.003",
+   "type": "number",
+   "title": "تقدير أولي: ثلث الماء المصرَّف يُفقد قبل أن يصل",
+   "body": "تعطي الوثيقة رقمًا تقديريًا للتخطيط الأولي: في القنوات الترابية غير المبطنة وتحت الظروف المعتادة، يمكن افتراض أن نحو ثلث الماء المصرَّف كله يُفقد بالتسرب والهدر التشغيلي والبخر.\nوتضيف أن ما يُبلَّغ عنه كفاقد تسرب كثيرًا ما يشمل تسريبًا من المنشآت وهدرًا تشغيليًا وزيادة في التسليم للمزارعين.\nوتنبّه إلى أن التسرب قد يصبح كسبًا لا خسارة إذا كان منسوب الماء الأرضي مرتفعًا.\nوالقاعدة أن الثلث رقم تقدير لا حكم، ويُستبدل بقياسات ميدانية حيث يُشكّ.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.2C · ص 1",
+   "quote": "For preliminary estimates it may be assumed that, in typical unlined earth canals under usual conditions, about one-third of the total water diverted will be lost by seepage, operational waste, and evaporation."
+  },
+  {
+   "id": "V13.2.004",
+   "type": "number",
+   "title": "معادلة موريتز: الفاقد بالقدم المكعبة في الثانية لكل ميل",
+   "body": "تقترح معادلة موريتز حساب الفاقد الكلي للتسرب بالقدم المكعبة في الثانية لكل ميل من القناة.\nوتُدخل في المعادلة التصرف ومتوسط سرعة الجريان ومعاملًا يمثل القدم المكعبة المفقودة في ٢٤ ساعة من كل قدم مربع من السطح المبلول لجسم القناة.\nوالملاحظات على ثمانية مشاريع مختلفة أعطت قيمًا متوسطة لهذا المعامل.\nوالقاعدة أن المعادلة تعطي مقدارًا لا موضعًا: هي تقول كم يُفقد، ولا تقول من أي مقطع.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.2C · ص 1",
+   "quote": "The Moritz formula suggests computations of total seepage loss in cubic feet per second (cfs) per mile of canal as follows:"
+  },
+  {
+   "id": "V13.2.005",
+   "type": "number",
+   "title": "معامل التسرب من ٠٫٣٤ إلى ٢٫٢٠ حسب نوع المادة",
+   "body": "تعطي الوثيقة جدولًا لمعامل الفاقد C في القنوات الترابية، يبدأ من ٠٫٣٤ للحصى الأسمنتي والصلب الترابي مع الطمي الرملي، وينتهي عند ٢٫٢٠ للتربة الرملية الحصوية.\nوبينهما: الطين والطمي الطيني ٠٫٤١، والطمي الرملي ٠٫٦٦، والرماد البركاني ٠٫٦٨، والرماد البركاني مع رمل ٠٫٩٨، والرمل مع الرماد أو الطين ١٫٢٠، والتربة الرملية مع صخر ١٫٦٨.\nوتحذر من أن القياسات أظهرت أن الفاقد الفعلي يتفاوت تفاوتًا واسعًا داخل النوع الواحد.\nوالقاعدة أن الجدول يفتح تقديرًا أوليًا، ويُغلقه اختبار حقلي في المواضع المشكوكة.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.2C · ص 2",
+   "quote": "Cemented gravel and hardpan with sandy loam 0.34 · Clay and clayey loam 0.41 · Sandy loam 0.66 · Volcanic ash 0.68 · Volcanic ash with sand 0.98 · Sand and volcanic ash or clay 1.20 · Sandy soil with rock 1.68 · Sandy and gravelly soil 2.20"
+  },
+  {
+   "id": "V13.2.006",
+   "type": "rule",
+   "title": "البخر يُهمل إلا عند وجود خزانات",
+   "body": "تقرر الوثيقة أن البخر من القنوات والترع كمية صغيرة جدًا إذا قيست بالتسرب، فيمكن إهماله.\nوتستثني حالة وجود خزانات على مسار القناة، فحينها يجب اعتباره.\nفالعامل الذي يستحق الحساب هو ما يتسرب في التربة، لا ما يتبخر في الهواء.\nوالقاعدة أن ما يُهمل يُهمل بشرط، وشرط البخر هو غياب الخزانات.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.2D · ص 2",
+   "quote": "Evaporation from canals and laterals is usually such a small quantity compared with seepage that it may be neglected. However, where there are reservoirs along a canal, evaporation should be considered."
+  },
+  {
+   "id": "V13.2.007",
+   "type": "number",
+   "title": "السعة القصوى: ١٢٥ إلى ١٥٠٪ من الطلب المتوسط",
+   "body": "تحدد الوثيقة أساس السعة التصرفية: الطلب الأقصى يُقدَّر عمومًا بنسبة ١٢٥ إلى ١٥٠٪ من الطلب المتوسط.\nوتضيف أن السعات يجب أن تكون كافية لخدمة أقصى طلب لعشرة أيام.\nأما الطلب الأقصى الفعلي فيُحدَّد بتحليل تفصيلي لكل مشروع على حدة.\nوالقاعدة أن السعة تُبنى على ذروة عشرة أيام، لا على متوسط السنة.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.3 · ص 2",
+   "quote": "The maximum demand may generally be estimated at 125 to 150 percent of the average demand."
+  },
+  {
+   "id": "V13.2.008",
+   "type": "number",
+   "title": "حصة الشهر الأقصى تتبع طول موسم التشغيل",
+   "body": "تربط الوثيقة سعة الشبكة بطول موسم التشغيل: الأنظمة التي تعمل ١٢ شهرًا قد تحتاج سعة تحمل في الشهر الأقصى من ١٠ إلى ١٥٪ من الطلب السنوي الكلي.\nوالأنظمة التي تعمل ٧ أشهر قد تحتاج من ٢٠ إلى ٢٥٪ أو أكثر من الطلب السنوي في شهرها الأقصى.\nفالموسم الأقصر يجمع الطلب في زمن أقل، فتعلو الذروة.\nوالقاعدة أن تقليص الموسم يوفّر وقتًا ويضاعف السعة المطلوبة.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.3 · ص 2",
+   "quote": "Systems operating for a 12-month season may require a capacity large enough to carry, in the maximum month, from 10 to 15 percent of the total annual demand."
+  },
+  {
+   "id": "V13.2.009",
+   "type": "rule",
+   "title": "سياسة المكتب: التبطين أو الأنابيب تُدرَس لكل ممر مائي",
+   "body": "تعلن الوثيقة سياسة المكتب: أن يُدرَس بالكامل تبطين أو وضع كل الممرات المائية المنشأة لنقل وتوزيع مياه المشروع في أنابيب، حفظًا للماء وتحقيقًا لمنافع أخرى.\nوفي الحالات التي لا توصي فيها التوصيات بالتبطين أو الأنابيب، يُطلب تبرير كامل لاستخدام ممر غير مبطن.\nوتُطبَّق السياسة فورًا على المشاريع غير المصرَّح بها التي لم تكتمل دراساتها الميدانية.\nوالقاعدة أن غير المبطن هو الاستثناء الذي يُبرَّر، والمبطن هو الأصل الذي يُدرَس.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.4 · ص 2",
+   "quote": "It is the policy of the Bureau of Reclamation, in order to conserve water and to secure other benefits, to consider fully the lining or placing in pipe of all constructed waterways for the conveyance and distribution of project water supplies."
+  },
+  {
+   "id": "V13.2.010",
+   "type": "concept",
+   "title": "تبرير الممر غير المبطن: قائمة عوامل لا عامل واحد",
+   "body": "تصف الوثيقة تبرير استخدام الممرات غير المبطنة بأنه معقّد جدًا لكثرة العوامل التي يجب اعتبارها.\nومن هذه العوامل: معدلات التسرب مع التبطين وبدونه، وقيمة الماء الموفَّر، وتكاليف التشغيل والصيانة، وتكاليف الصرف أو قيمة الأرض التي يخرجها التسرب من الزراعة، وحجم القناة والخزان، والحق في المرور، والسرعات المسموحة، وتكاليف المنشآت، وأنواع التبطين أو الأنابيب.\nوتضيف أن الاعتبارات يجب أن تشمل العوامل غير الملموسة في المشروع.\nوالقاعدة أن قرار التبطين حساب منظومة، لا مقارنة سعر متر مسطح.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.5 · ص 3",
+   "quote": "Justification for using unlined waterways is sometimes very complicated because of the large number of factors to be considered."
+  },
+  {
+   "id": "V13.2.011",
+   "type": "concept",
+   "title": "تعريف القناة غير المبطنة: الدمك ليس تبطينًا",
+   "body": "تعرف الوثيقة القناة أو الترعة غير المبطنة بأنها قناة مفتوحة تُحفر وتُشكَّل إلى المقطع المطلوب في تربة طبيعية أو ردم، دون معالجة خاصة للسطح المبلول.\nوتستثني صراحةً دمك مادة البنك أو الردم لأغراض التثبيت، فلا يُعدّ عملية تبطين.\nفالحد الفاصل هو معالجة السطح المبلول نفسه، لا كثافة التربة تحته.\nوالقاعدة أن الدمك يثبّت الشكل، والتبطين يمنع التسرب، وهما عملان مختلفان.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.6 · ص 3",
+   "quote": "An unlined canal or lateral is defined as an open channel excavated and shaped to the required cross section in natural earth or fill without special treatment of the wetted surface."
+  },
+  {
+   "id": "V13.2.012",
+   "type": "number",
+   "title": "نسبة العرض إلى العمق: من ٢:١ إلى ٨:١",
+   "body": "تربط الوثيقة شكل المقطع بالسعة: نسبة عرض القاع إلى العمق تتراوح عادة من ٢:١ للقنوات الصغيرة إلى ٨:١ للقنوات التي تبلغ سعتها نحو ١٠٠٠٠ قدم مكعبة في الثانية.\nوتضيف أن المقطع المختار يجب أن يحمل السعة القصوى وأن يحقق العلاقات الصحيحة بين عرض القاع والعمق والميول الجانبية والفريهورد وأبعاد البنك.\nفكلما كبرت السعة اتسع القاع نسبةً إلى العمق.\nوالقاعدة أن المقطع الضيق العميق يوفّر حفرًا، والعريض الضحل يوفّر سرعة، والنسبة تحكم بينهما.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.7 · ص 3",
+   "quote": "The ratio of bottom width to depth usually ranges from 2:1 for small channels to 8:1 for canals with capacities of about 10,000 cfs."
+  },
+  {
+   "id": "V13.2.013",
+   "type": "rule",
+   "title": "الميل الجانبي الداخلي ١٫٥:١ أو ٢:١ هو المعتاد",
+   "body": "تقرر الوثيقة أن الميول الجانبية الداخلية ١٫٥:١ أو ٢:١ (أفقي إلى رأسي) هي المعتاد عمليًا في القنوات الترابية تحت الظروف العادية.\nوتضيف أن الميول تعتمد على ثبات المادة التي تُحفر فيها القناة.\nوفي المواقع الجبلية الجانبية يجوز جعل الميل الداخلي للبنك الأعلى أشد إذا تحملت المادة، تجنبًا لحفر زائد.\nوالقاعدة أن الميل يتبعه الحفر، والتربة هي التي تحدد أيهما أرخص.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.7 · ص 3",
+   "quote": "Inside slopes of 1.5:1 or 2:1 (horizontal to vertical) are practically standard for earth canals under ordinary conditions"
+  },
+  {
+   "id": "V13.2.014",
+   "type": "rule",
+   "title": "المنسوب أولًا: القناة تصل بجاذبيتها إلى الأرض",
+   "body": "تشترط الوثيقة أن تأخذ القناة ماءها من مصدر على منسوب كاف، ساكن أو مضخوط، لتصل بميول صحيحة وبأقل مسار تكلفة إلى الأرض المطلوب ريها.\nوقد يكون المقطع المائي في القطع أو الردم أو بينهما، حسبما يحقق السلامة والتصميم والتوزيع وأقل تكلفة سنوية شاملة الصيانة.\nوإذا كان المقطع في ردم، يجب النظر في استخدام بنوك مدموكة أو وسائل أخرى تمنع التسرب والرشح الزائد عبر الردم.\nوالقاعدة أن المنسوب يُحدَّد قبل المقطع، لأن قناة بمقطع صحيح على منسوب خاطئ لا تروي شيئًا.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.8 · ص 3",
+   "quote": "A canal should divert from a supply source at sufficient elevation (static or pumped) to reach, with proper gradients and by the most economic route, the land to be irrigated."
+  },
+  {
+   "id": "V13.2.015",
+   "type": "number",
+   "title": "سرعات القنوات غير المبطنة: من ١ إلى ٣٫٥ قدم في الثانية",
+   "body": "تحدد الوثيقة نطاق السرعات في القنوات غير المبطنة بأنه من ١٫٠ إلى ٣٫٥ قدم في الثانية.\nوتضيف أن السرعة ليست متغيرًا رياضيًا حادًا، لكن لها تأثيرًا ملموسًا في نصف قطر الانحناء المطلوب.\nفالماء الجاري بسرعة ٣٫٥ قدم في الثانية يُحدث نحرًا أكبر ويولّد موجات أكبر من الماء الجاري بسرعة ١٫٠ عند نفس الانحناء.\nوالقاعدة أن السرعة العالية تشتري سعة أصغر وتدفع ثمنها في النحر والانحناءات.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.9 · ص 3",
+   "quote": "Velocities in unlined canals ordinarily vary from 1.0 to 3.5 feet per second."
+  },
+  {
+   "id": "V13.2.016",
+   "type": "rule",
+   "title": "نصف قطر الانحناء: من ٣ إلى ٧ أمثال عرض سطح الماء",
+   "body": "تقترح الوثيقة قاعدة لنصف قطر الانحناء: أن يكون نصف القطر إلى خط منتصف القناة من ثلاثة إلى سبعة أمثال عرض سطح الماء، والنسب الأكبر للسعات الأكبر.\nويتبع الاختيار حجم القناة وخصائص التربة والسرعة.\nوتوضح أن طبيعة التربة تؤثر تأثيرًا حاسمًا، فقد تتراوح من متماسكة إلى متحركة، وقد تكون حساسة للجريان المنحني.\nوالقاعدة أن الانحناء ليس تفصيلًا هندسيًا فقط، بل موضع يبدأ فيه النحر.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.9 · ص 4",
+   "quote": "A suggested rule is that the radius to the canal centerline should be from three to seven times the water surface width (the larger ratios for the larger capacities)"
+  },
+  {
+   "id": "V13.2.017",
+   "type": "concept",
+   "title": "الفريهورد يحكمه عشرة اعتبارات لا اعتبار واحد",
+   "body": "تعدد الوثيقة ما يحكم الفريهورد في القناة: حجم القناة وموقعها، والسرعة، ودخول ماء العواصف، وتقلبات سطح الماء بسبب منشآت التحكم، وفعل الريح، وخصائص التربة، وميول الرشح، ومتطلبات طريق التشغيل، وتوافر مادة الحفر.\nوتشير إلى أن المقاطع الترابية النموذجية تتضمن الفريهورد الأدنى الموصى به، وأن ارتفاع البنك فوق سطح الماء يمكن أن يُستخدم دليلًا.\nوتحذر من أن البنوك العالية الزائدة، خصوصًا على المنحدرات الجانبية، تزيد خطر انزلاق البنك.\nوالقاعدة أن الفريهورد الأدنى ليس رقمًا واحدًا، بل حصيلة ما قد يحدث للقناة.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.10 · ص 4",
+   "quote": "Freeboard in a canal will normally be governed by considerations of the canal size and location, velocity, storm-water inflow, water-surface fluctuations caused by checks, wind action, soil characteristics, percolation gradients, operating-road requirements, and availability of excavated material."
+  },
+  {
+   "id": "V13.2.018",
+   "type": "number",
+   "title": "عرض البنك: ١٢ قدمًا عند ١٠٠ قدم مكعبة إلى ٢٠ قدمًا عند ٢٥٠٠",
+   "body": "تربط الوثيقة عرض البنك بالسعة عندما يُستخدم طريقًا للتشغيل والصيانة: من ١٢ قدمًا للقنوات ذات السعة ١٠٠ قدم مكعبة في الثانية، إلى ٢٠ قدمًا وأكثر للقنوات ذات السعة ٢٥٠٠ قدم مكعبة في الثانية أو أكثر.\nوإذا لم يكن طريق التشغيل على البنك، فقد ينزل عرض البنك إلى ٣ أقدام في الترع الصغيرة.\nوتشترط الوثيقة توفير الوصول إلى الممرات المائية دائمًا، ويكون عادة بطريق تشغيل على البنك.\nوالقاعدة أن عرض البنك يُقاس بما تحتاجه المعدة التي ستمر عليه، لا بما يحتاجه الماء.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.11 · ص 4",
+   "quote": "Banks used as operation and maintenance roads may range from 12 feet wide for canals with a capacity of 100 cfs to 20 feet and wider for canals with a capacity of 2,500 cfs or more."
+  },
+  {
+   "id": "V13.2.019",
+   "type": "concept",
+   "title": "مانينغ معادلة الجريان في القنوات المفتوحة",
+   "body": "تقرر الوثيقة أن معادلة مانينغ هي المستخدمة عمومًا للجريان في القنوات المفتوحة، وتعطي معامل خشونة ٠٫٠٢٥ للقنوات الترابية التي تقل سعتها عن ١٠٠ قدم مكعبة في الثانية، و٠٫٠٢٠ أو ٠٫٠٢٢٥ للقنوات الأكبر.\nوتتكون المعادلة من السرعة بدلالة الميل ومعامل الخشونة ونصف القطر الهيدروليكي، أي مساحة الماء مقسومة على المحيط المبلول.\nوتحيل إلى جداول المكتب الهيدروليكية والحفرية للمعاملات الموصى بها.\nوالقاعدة أن معامل الخشونة هو الرقم الذي يحوّل مقطعًا مرسومًا إلى تصرف متوقع.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.12 · ص 5",
+   "quote": "A roughness coefficient \"n\" of 0.025 is generally used for earth canals with capacities less than 100 cfs and 0.020 or 0.0225 for larger canals."
+  },
+  {
+   "id": "V13.2.020",
+   "type": "number",
+   "title": "ستريكلر: الخشونة من مقاس الحبيبات",
+   "body": "تعطي الوثيقة معادلة ستريكلر لتحديد معامل خشونة مانينغ في المقاطع المنتظمة المغطاة بالرمل والحصى.\nويعتمد المعامل فيها على المقاس الذي يكون ٥٠٪ من مادة القاع أخشن منه بالوزن.\nفالخشونة تُقرأ من حبيبات القاع لا من مظهر السطح.\nوالقاعدة أن كل زيادة في مقاس الحبيبات ترفع الخشونة وترفع الفاقد.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.12 · ص 5",
+   "quote": "For uniform channel sections covered with sand and gravel, the Manning's \"n\" may be determined by the Strickler equation,"
+  },
+  {
+   "id": "V13.2.021",
+   "type": "number",
+   "title": "كنيدي: سرعة عدم النحر وعدم الترسيب حسب التربة",
+   "body": "تحدد الوثيقة معادلة كنيدي للسرعة التي لا تنحر ولا تسمح بالترسيب، في الماء المحمّل بالرسوب الجاري في قاع من مادة مشابهة.\nويعتمد معاملها على نوع التربة: ٠٫٨٤ للتربة الرملية الخفيفة الناعمة، و٠٫٩٢ للأخشن، و١٫٠١ للطمي الرملي، و١٫٠٩ للطمي الخشن أو حطام التربة الصلب.\nوتعطي تعديلًا مقترحًا للمعادلة في الماء الصافي.\nوالقاعدة أن السرعة الآمنة ليست رقمًا واحدًا، بل رقم يتبع تربة القاع وحمولة الماء.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.12 · ص 5",
+   "quote": "The Kennedy formula for sediment-laden water flowing in a bed of similar material is,"
+  },
+  {
+   "id": "V13.2.022",
+   "type": "rule",
+   "title": "التماسك يرفع سرعة عدم النحر حتى ٥٠٪",
+   "body": "تحذر الوثيقة من أن الجريان بعد تشغيل طويل قد يحمل تراكيز عالية من الرسوب الناعم، فيسبب تماسكًا لبعض الرمال الناعمة في القاع.\nوالنتيجة أن سرعات عدم النحر قد ترتفع بما يصل إلى ٥٠٪.\nفالمقطع الذي صُمم على أساس تربة رخوة قد يتحمل أكثر بعد سنوات من التشغيل.\nوالقاعدة أن التربة تتغير تحت الماء، فالحساب الذي يفترض قاعًا ثابتًا يخطئ في الاتجاه الآمن.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.12 · ص 6",
+   "quote": "This often results in an increase in the nonscour velocities of up to 50 percent."
+  },
+  {
+   "id": "V13.2.023",
+   "type": "concept",
+   "title": "التصميم على ذروة عشرة أيام يعني تشغيلًا تحت السعة",
+   "body": "تشرح الوثيقة نتيجة تصميمية مهمة: تصميم القنوات على السعة المطلوبة لأقصى طلب لعشرة أيام يجعلها تعمل معظم السنة تحت سعتها التصميمية، وغالبًا بمنشآت تحكم لتنفيذ التسليمات.\nولذلك يجب استبعاد أي رسوب أكبر من الحجم الغروي عند المآخذ أو إزالته من مكان في الشبكة.\nفالقنوات تُصمم عادة لتتجنب النحر عند أقصى تصرف، ويُتاح في الوقت نفسه ترتيب لإزالة الرسوب.\nوالقاعدة أن مقطعًا مصممًا للذروة يبقى بطيئًا في غيرها، والرسوب يستقر حيث تسكن السرعة.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.12 · ص 6",
+   "quote": "Bureau canal designs are based on the capacity required to supply the maximum 10-day demand period."
+  },
+  {
+   "id": "V13.2.024",
+   "type": "concept",
+   "title": "الموجة الجارفة: أسبابها في القناة غير المبطنة",
+   "body": "تعدد الوثيقة أسباب الموجة الجارفة في القنوات غير المبطنة: توقف محطة ضخ، أو إغلاق سريع لمنشأة تحكم أو بوابة، أو وارد مفاجئ يولّد موجة في القناة.\nوالموجة ليست حادثًا خارجيًا، بل نتيجة تصرف تشغيلي داخل الشبكة.\nفهي تنتقل في الطول المحكوم وتضرب البنوك بسرعة لم تُصمم لها.\nوالقاعدة أن كل إغلاق سريع يخزن طاقة في الماء، والماء يفرّغها في البنك.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.13 · ص 6",
+   "quote": "Hydraulic bore, which is discussed briefly under Subparagraph 1.23A, may occur in unlined canals. It may be caused by the shutdown of a pumping plant, rapid closure of a check or gate, or as a result of sudden inflow causing a wave in the canal."
+  },
+  {
+   "id": "V13.2.025",
+   "type": "number",
+   "title": "حد السرعة في التبطين الصلب: أقل من ٨ أقدام في الثانية",
+   "body": "تحدد الوثيقة حدًا للسرعة في القنوات ذات التبطين الصلب: يجب أن تكون أقل من ٨ أقدام في الثانية.\nوالسبب أن السرعة العالية تسمح بتحويل عالية السرعة عبر شق في التبطين إلى ضغط تحت البطانة، فيرفعها.\nوتضيف أن التبطين الصلب يسمح بسرعات أعلى من المقاطع الترابية.\nوالقاعدة أن التبطين يرفع السرعة المسموحة، لكنه يخلق خطرًا جديدًا: الرفع بالضغط من تحته.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §1.17 · ص 8",
+   "quote": "Hard-surface linings permit higher velocities than earth sections. Usually these velocities should be less than 8 feet per second to avoid the possibility of converting velocity head through a crack to pressure head under the lining and lifting the lining."
+  }
+ ],
+ "13/ch03": [
+  {
+   "id": "V13.3.001",
+   "type": "concept",
+   "title": "حدود الفصل: معايير كافية، وحكم هندسي مطلوب",
+   "body": "تحدد الوثيقة نطاق الباب: معلومات تصميم تخدم أنواعًا كثيرة من منشآت القنوات، والتصميم الهيدروليكي والإنشائي فيها يقوم عمومًا على مراجع تصميم معروفة.\nوتضيف أن الأحمال والمعايير المعطاة كافية لمعظم الظروف، لكن يجب ممارسة الحكم الهندسي لتحديد متى لا تناسب الظروف المحلية.\nفالمعيار نقطة بداية لا قرارًا جاهزًا.\nوالقاعدة أن الرقم القياسي يُستخدم بعد أن يُسأل: هل ظرفي هو الظرف الذي كُتب له؟",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.1 · ص 47",
+   "quote": "The loadings and standards given in this chapter are adequate for most conditions; however, engineering judgment must be exercised to determine when they do not fit local conditions."
+  },
+  {
+   "id": "V13.3.002",
+   "type": "rule",
+   "title": "بيانات التصميم مسؤولية القوات الميدانية",
+   "body": "تقرر الوثيقة أن بيانات التصميم تُعدّ أو تُحصل عليها بواسطة القوات الميدانية.\nوالمسؤولية عليها أن تستبق احتياجات المصممين وتحصل على معلومات موثوقة عن كل العوامل التي قد تؤثر في التصميم، وأن تشمل الرسومات وغيرها ما يلزم للتصميم الكامل للمنشآت.\nوتحدد مقاييس مرغوبة للرسومات الطولية: بوصة تساوي ١٠ أقدام رأسيًا وبوصة تساوي ٢٠٠ قدم أفقيًا، وقد تحتاج كثافة المنشآت مقياسًا أفقيًا ١٠٠ قدم.\nوالقاعدة أن خطأ الميدان لا يُصلحه حساب المصمم.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.2 · ص 47",
+   "quote": "Design data are prepared or obtained by field forces. It is their responsibility to anticipate the needs of the designers and obtain reliable information on all factors that may influence design."
+  },
+  {
+   "id": "V13.3.003",
+   "type": "number",
+   "title": "الخرسانة المسلحة: ٣٠٠٠ رطل/بوصة² مع حديد ٤٠٠٠٠ أو ٣٧٥٠ مع ٦٠٠٠٠",
+   "body": "تحدد الوثيقة أساس التصميم الإنشائي لمنشآت القنوات: معظم التصاميم تقوم على خرسانة مقاومة ٣٠٠٠ رطل لكل بوصة مربعة مع حديد تسليح مقاومة خضوع لا تقل عن ٤٠٠٠٠ رطل، أو خرسانة ٣٧٥٠ رطل مع حديد لا تقل مقاومته عن ٦٠٠٠٠ رطل.\nوتجيز الوثيقة طريقتي التصميم: إجهادات التشغيل أو المقاومة القصوى.\nفالزوجان ليسا بديلين حرّين، بل اقترانًا بين مقاومة الخرسانة ومقاومة الحديد.\nوالقاعدة أن رفع مقاومة الخرسانة وحدها لا يشتري السعة إن لم يرتفع الحديد معها.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.4 · ص 47",
+   "quote": "Most designs for canal structures are based on 3,000-psi strength concrete and reinforcement with a specified minimum yield strength of 40,000-psi or 3,750-psi strength concrete and reinforcement with a specified minimum yield strength of 60,000 psi."
+  },
+  {
+   "id": "V13.3.004",
+   "type": "rule",
+   "title": "إجهادات الحديد المخفَّضة تُخفِّض الشقوق وتُقلِّل التسريب",
+   "body": "تشرح الوثيقة سبب استخدام إجهادات حديد مخفَّضة: تقليل الشقوق في الخرسانة، وبالتالي تقليل التسريب.\nوتعطي جدولين للإجهادات المسموحة المخفَّضة لحالة الرأس الانفجاري فقط: في الصناديق المستطيلة من ٢٠٠٠٠ رطل عند رأس ١٠ أقدام إلى ١٥٠٠٠ رطل عند ٣٤ قدمًا، وفي الأنابيب المتجانسة من ١٦٠٠٠ رطل عند ٥٠ قدمًا إلى ١٢٥٠٠ عند ١٢٥ قدمًا.\nفالحديد في منشآت الماء لا يُحسب للمقاومة فقط، بل لإغلاق الشق.\nوالقاعدة أن منشأة تتحمل ولا تسرّب تحتاج حديدًا أكثر من منشأة تتحمل فقط.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.4 · ص 47",
+   "quote": "Reduced steel stresses are used to decrease cracks in the concrete, thereby minimizing leakage."
+  },
+  {
+   "id": "V13.3.005",
+   "type": "number",
+   "title": "أقصى تباعد للتسليح: ١٨ بوصة، والمفضل ١٢",
+   "body": "تحدد الوثيقة أقصى تباعد بين قضبان التسليح: ضعف سماكة العضو لقضبان الإجهاد، وثلاثة أمثال السماكة لقضبان الحرارة.\nوفي الحالتين لا يزيد التباعد على ١٨ بوصة، والحد المفضل ١٢ بوصة.\nويُكتب التباعد على الرسومات من المركز إلى المركز، كما تحدد جمعية الخرسانة الأمريكية الحد الأدنى للتباعد بين القضبان غير المتلامسة.\nوالقاعدة أن التباعد سقف لا هدف: ١٨ بوصة حد التصميم، و١٢ بوصة حد الراحة.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.5 · ص 48",
+   "quote": "The maximum reinforcement spacing shall be twice the thickness of the member for stress bars and three times the thickness of the member for temperature bars. In either case the maximum spacing is 18 inches with a preferred limit of 12 inches."
+  },
+  {
+   "id": "V13.3.006",
+   "type": "rule",
+   "title": "الغطاء الخرساني يزيد نصف بوصة لكل ١٠ أقدام/ثانية سرعة",
+   "body": "تشترط الوثيقة زيادة الغطاء الخرساني فوق التسليح في الوجه العلوي المعرّض للنحر نصف بوصة إذا تجاوزت سرعة الماء ١٠ أقدام في الثانية.\nوتضيف نصف بوصة أخرى عن كل زيادة قدرها ١٠ أقدام في الثانية.\nفالسرعة تأكل الخرسانة، والغطاء يُشترى بالسرعة.\nوالقاعدة أن حساب الغطاء في مقطع سريع يبدأ من السرعة لا من السماكة المعتادة.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.7 · ص 48",
+   "quote": "Protective cover over reinforcement in the top face of concrete exposed to scour shall be increased by one-half inch if the water velocity exceeds 10 feet per second and an additional one-half inch for each increment of velocity of 10 feet per second."
+  },
+  {
+   "id": "V13.3.007",
+   "type": "number",
+   "title": "الحد الأدنى للتسليح: قضيب رقم ٤ كل ١٢ بوصة في الأوجه المكشوفة",
+   "body": "تحدد الوثيقة الحد الأدنى للتسليح في منشآت القنوات: قضبان رقم ٤ كل ١٢ بوصة في كل الأوجه المكشوفة وفي حالة الطبقة الواحدة.\nوفي الأوجه غير المكشوفة ذات الطبقتين: قضبان رقم ٤ كل ١٨ بوصة.\nوالنسب المئوية المذكورة في الجدول تُحسب على المساحة الكلية للمقطع دون الزوايا المستديرة، وبسماكة ١٥ بوصة إذا زادت سماكة المقطع عليها.\nوالقاعدة أن الحد الأدنى ليس اختياريًا: هو ما يمنع الشق الحراري في منشأة لا تحمل إلا نفسها.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.10 · ص 48",
+   "quote": "The minimum reinforcement for canal structures shall be No. 4 bars at 12 inches in all exposed faces and where reinforcement is placed in a single layer, and No. 4 bars at 18 inches in unexposed faces with two-layer reinforcement."
+  },
+  {
+   "id": "V13.3.008",
+   "type": "concept",
+   "title": "أدوار جدران القطع: رشح، حركة، وصلابة",
+   "body": "تعدد الوثيقة وظائف جدران القطع: تقليل الرشح حول المنشآت، ومنع حركة المنشآت، وجعل الانتقالات أكثر صلابة.\nوهي مطلوبة في نهايات انتقالات المنشآت في القنوات المبطنة بالخرسانة كما في غيرها من القنوات المبطنة أو الترابية.\nفالجدار لا يمنع الماء فقط، بل يثبّت المنشأة في مكانها.\nوالقاعدة أن منشأة بلا جدران قطع منشأة تعوم على ماء أرضي.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.13 · ص 50",
+   "quote": "Cutoffs are provided to reduce percolation around structures, to prevent movement of structures, and to make transitions more rigid."
+  },
+  {
+   "id": "V13.3.009",
+   "type": "number",
+   "title": "عمق جدار القطع يتبع عمق الماء فوقه",
+   "body": "تربط الوثيقة عمق جدار القطع بعمق الماء فوقه: ٢٤ بوصة على الأقل لأعماق ماء حتى ٣ أقدام، و٢ قدمان و٦ بوصات لأعماق من ٣ إلى ٦ أقدام، و٣ أقدام لأعماق تزيد على ٦ أقدام.\nوفي المنشآت الصغيرة قد تكفي جدران ١٨ بوصة، والحد الأدنى لسماكة الخرسانة ٦ بوصات لجدران ١٨ و٢٤ بوصة، و٨ بوصات لجدران القدمين والنصف والثلاثة أقدام.\nوفي التربة الشديدة القابلية للنزّ يُمدّ الجدار أفقيًا أو رأسيًا لحماية كافية ضد الرشح.\nوالقاعدة أن عمق القطع يُقاس بما يهرب تحت المنشأة، لا بما يظهر منها.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.13 · ص 50",
+   "quote": "Cutoff walls should, in general, be a minimum of 24 inches deep, measured perpendicular to the inside of the structure, for water depths up to 3 feet over the cutoff, 2 feet 6 inches for water depths of 3 to 6 feet, and 3 feet for water depths over 6 feet."
+  },
+  {
+   "id": "V13.3.010",
+   "type": "concept",
+   "title": "وصلات الإنشاء تربط، ووصلات الانكماش تفصل",
+   "body": "تفرّق الوثيقة بين وصلتين: وصلة الإنشاء تُوضع لتسهيل التنفيذ أو تنشأ عن تأخير في الصب، ويُطلب فيها الترابط سواء استمر التسليح عبرها أم لا.\nووصلة الانكماش تُوضع لتوفير انكماش حجمي أو حركة بين وحدتين، وتُبنى بحيث لا يوجد ترابط بين سطحي الخرسانة المكوّنين للوصلة.\nوفي وصلة الانكماش يُطلى السطح الأول بمركّب عازل، ويُغلف أحد طرفي القضبان العابرة إن وُجدت، ويُوضع حاجز مطاطي إسفنجي عند توقع التمدد.\nوالقاعدة أن الوصلة التي تربط تحمل قوة، والوصلة التي تفصل تمنع شقًا.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.14 · ص 50",
+   "quote": "The joints are so constructed that there will be no bond between the concrete surfaces forming the joint."
+  },
+  {
+   "id": "V13.3.011",
+   "type": "rule",
+   "title": "حمل الردم يُحسب دائمًا، ومعه حمله المشبع",
+   "body": "تقرر الوثيقة أن حمل الردم يجب أن يُؤخذ في الحساب مهما كانت درجة الدمك.\nوإذا كان الردم قابلًا للتشبع، يجب استخدام الحمل الإضافي في التصميم.\nوفي الجدار غير المردوم يكون التصميم على ماء داخلي حتى قمة الجدار، مع ضغط الجليد حيث يمكن حدوثه.\nوالقاعدة أن الردم الجاف يصبح مشبعًا مرة واحدة في عمر المنشأة، والحساب يجب أن يغطي تلك المرة.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.20 · ص 52",
+   "quote": "The backfill load must be considered regardless of compaction. If the backfill can become saturated, the additional load must be used for design."
+  },
+  {
+   "id": "V13.3.012",
+   "type": "rule",
+   "title": "مانينغ للمنشآت، وسكوبي للأنابيب الخرسانية الجاهزة",
+   "body": "تحدد الوثيقة المعادلة المستخدمة: معادلة مانينغ هي المستخدمة عمومًا في تصميم القنوات والمنشآت المرتبطة بها، إلا في شبكات توزيع الأنابيب الخرسانية الجاهزة.\nوفي تلك الشبكات تُستخدم معادلة سكوبي، بقيمة موصى بها لمعامل التأخير تُعطى في جداول المكتب الهيدروليكية والحفرية.\nفالمعادلة تتبع نوع المنشأة، لا تفضيل المصمم.\nوالقاعدة أن أنبوبًا جاهزًا له معادلة غير معادلة قناة مفتوحة.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.24 · ص 52",
+   "quote": "The Manning formula (Paragraph 1.12) is generally used for designing canals and related structures except in precast concrete pipe distribution systems."
+  },
+  {
+   "id": "V13.3.013",
+   "type": "number",
+   "title": "خشونة الخرسانة المتجانسة ٠٫٠١٤، ومع القوالب الفولاذية ٠٫٠١٣",
+   "body": "تعطي الوثيقة معاملات الخشونة في أنظمة القنوات المفتوحة: ٠٫٠١٤ لكل المنشآت الخرسانية المتجانسة عدا المواسير.\nوإذا نُفذت المواسير والأنفاق الخرسانية المتجانسة بقوالب فولاذية، يُستخدم معامل ٠٫٠١٣، وهو نفسه المستخدم في الأنابيب الخرسانية الجاهزة.\nففرق ٠٫٠٠١ في المعامل ليس تفصيلًا: هو فرق تصرف في مقطع كبير.\nوالقاعدة أن خشونة السطح نتيجة طريقة التنفيذ، فتُكتب في التصميم كما تُكتب المقاسات.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.25A · ص 52",
+   "quote": "In open channel systems a roughness coefficient \"n\" of 0.014 is used for all monolithic-concrete structures except conduits. If constructed with steel forms, monolithic-concrete pipe and tunnels use a roughness coefficient of 0.013."
+  },
+  {
+   "id": "V13.3.014",
+   "type": "number",
+   "title": "سكوبي: معامل تأخير ٠٫٣٤٥ حتى ٢٢ بوصة و٠٫٣٧٠ فوقها",
+   "body": "تحدد الوثيقة معامل التأخير في معادلة سكوبي لأنظمة التوزيع المغلقة التي تحمل ماءً صافيًا: ٠٫٣٤٥ للأنابيب التي قطرها ٢٢ بوصة وأقل، و٠٫٣٧٠ للأنابيب ٢٤ بوصة وأكثر.\nفالمعامل يتغير عند حدّ القطر، لا تدريجيًا معه.\nوالقاعدة أن تصميم شبكة أنابيب بقطرين مختلفين يحتاج معاملين، لا معاملًا متوسطًا.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.25A · ص 52",
+   "quote": "A coefficient of retardation, Cs, of 0.345 is used for pipe diameters 22 inches and smaller and a Cs of 0.370 for pipe sizes 24 inches and greater."
+  },
+  {
+   "id": "V13.3.015",
+   "type": "number",
+   "title": "غمر مدخل الانتقال: ١٫٥ من فرق العُقد أو ٣ بوصات",
+   "body": "تشترط الوثيقة لمداخل الانتقالات — لتحقيق أقل فاقد هيدروليكي وتشغيل سلس — غمرًا أو إحكامًا مقداره ١٫٥ من فرق عقدة السرعة بين سطح الماء الأعلى وفتحة الحاجز، أو ٣ بوصات كحد أدنى.\nوتضيف أنه إذا تجاوز الغمر سدس عمق الفتحة عند المخرج، يُحسب الفاقد على أساس توسّع مفاجئ لا على أساس انتقال مخرج.\nفالغمر شرط لدخول الماء بهدوء.\nوالقاعدة أن انتقالًا غير مغمور يبدأ عمله بموجة.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.25B · ص 52",
+   "quote": "Inlet transitions for minimum hydraulic loss and smooth operation should have a submergence or seal of 1.5 (hvp - hvc) or 3 inches minimum"
+  },
+  {
+   "id": "V13.3.016",
+   "type": "number",
+   "title": "أقصى زاوية بين سطح الماء والمحور: ٢٧٫٥° دخول و٢٢٫٥° خروج",
+   "body": "تحدد الوثيقة أقصى زاوية بين سطح الماء ومحور الانتقال لأفضل ظروف هيدروليكية: ٢٧٫٥ درجة لانتقالات الدخول و٢٢٫٥ درجة لانتقالات الخروج.\nوتضيف أنه قد يكون اقتصاديًا استخدام ٢٥ درجة ليعمل الهيكل نفسه مدخلًا ومخرجًا.\nوتُستخدم زاوية ٣٠ درجة كثيرًا في انتقالات الدخول مع منشآت التحكم، ويُسمح حينها بفاقد إضافي للمنشأة.\nوالقاعدة أن الزاوية الأوسع توفّر طولًا وتدفع فاقدًا.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.25B · ص 53",
+   "quote": "The maximum angle between the water surface and the centerline should not exceed 27-1/2° for inlet transitions and 22-1/2° for outlet transitions for the best hydraulic conditions."
+  },
+  {
+   "id": "V13.3.017",
+   "type": "number",
+   "title": "فاقد منشأة التحكم: نصف فرق عقدة السرعة",
+   "body": "توصي الوثيقة بأن يوفر التصميم فاقدًا عبر معظم منشآت التحكم مقداره نحو ٠٫٥ من فرق عقدة السرعة بين فتحة المنشأة ومقطع القناة الأعلى.\nوفي انتقال دخول متصل بأنبوب مغلق محكم، تُحدد الكمية المسموح بمرورها بمعادلة الفتحة، بمعامل ٠٫٦، ويُقاس الرأس من مركز الفتحة إلى سطح ماء الدخول.\nوتحذر من أن الأنبوب الطويل الذي قد يعمل بغير إحكام قد يُحدث موجة جارفة تُنتج رجوعًا وتشغيلًا غير مرغوب.\nوالقاعدة أن منشأة التحكم بلا فاقد محسوب تصبح نقطة تحكم غير معروفة.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.25B · ص 53",
+   "quote": "Designs should provide for a loss through most check structures of about 0.5 times the difference in velocity head through the check opening and the upstream canal section."
+  },
+  {
+   "id": "V13.3.018",
+   "type": "number",
+   "title": "فريهورد الانتقالات: من ٦ بوصات إلى ٢١ بوصة حسب العمق",
+   "body": "تعطي الوثيقة جدول الفريهورد الأدنى عند جدران قطع الانتقالات في القنوات غير المبطنة والترابية.\nويبدأ من ٦ بوصات لعمق ماء حتى ١٫٢٥ قدم، ويرتفع إلى ٩ بوصات حتى قدمين، ثم ١٢ بوصة حتى ٥ أقدام، و١٥ بوصة حتى ٧ أقدام، و١٨ بوصة حتى ٩ أقدام، و٢١ بوصة حتى ١٢ قدمًا.\nوفي المنشآت الصغيرة التي تصل بأنابيب ٢٤ بوصة وأقل يجوز أن يكون أعلى جدران الانتقال أفقيًا.\nوالقاعدة أن الفريهورد عند المنشأة أعلى منه في القناة، لأنه موضع الاضطراب.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.26 · ص 54",
+   "quote": "Minimum freeboard (inches): 0 to 1.25 = 6 · 1.26 to 2.00 = 9 · 2.01 to 5.00 = 12 · 5.01 to 7.00 = 15 · 7.01 to 9.00 = 18 · 9.01 to 12.00 = 21"
+  },
+  {
+   "id": "V13.3.019",
+   "type": "rule",
+   "title": "فريهورد البنك الترابي يزيد ٥٠٪ بجوار السيفونات والمصارف",
+   "body": "توصي الوثيقة بزيادة فريهورد البنك الترابي ٥٠٪، بحد أقصى قدم واحدة، بجوار السيفونات والمصارف الزائدة ومنشآت التحكم التي بلا طفح.\nوالسبب أن هذه المواضع قد تستقبل ماء عواصف أكثر مما سمح به التصميم، أو تُشغَّل تشغيلًا غير سليم، فتتآكل البنوك.\nوتشترط أن يمتد الفريهورد الزائد بعيدًا عن المنشأة إلى نقطة يكون فيها أقل ضرر من الطفح، أو مسافة ٥٠ قدمًا كحد أدنى.\nوالقاعدة أن المنشأة تجمع الماء، والبنك المجاور يدفع ثمن جمعه.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.26 · ص 54",
+   "quote": "The earth bank freeboard should be increased 50 percent (1.0 foot maximum) adjacent to siphons, wasteways, and checks without overflows, to prevent washouts at these locations"
+  },
+  {
+   "id": "V13.3.020",
+   "type": "number",
+   "title": "معامل الرشح: ٢٫٥ بطريقة لين، و٣٫٥ على المسار المستقيم",
+   "body": "تحدد الوثيقة معامل الرشح المطلوب: ٢٫٥ على الأقل محسوبًا بطريقة لين للزحف الموزون، و٣٫٥ على المسار المستقيم.\nوتضيف أن معاملات ٥ على المسار المستقيم شائعة، وأن معاملات أكبر قد تُطلب حسب نوع التربة أو أهمية المنشأة.\nفالمعامل ليس رقمًا واحدًا، بل ثلاثة أرقام لثلاث حالات.\nوالقاعدة أن طول مسار الرشح هو ما يُشترى بالقطع، ومعامله هو ما يُحسب به.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.27 · ص 55",
+   "quote": "The percolation factor should be at least 2.5:1 as computed by Lane's weighted creep method, and 3.5:1 on a straight path."
+  },
+  {
+   "id": "V13.3.021",
+   "type": "rule",
+   "title": "المسافة الأفقية في حساب الزحف ثلث قيمتها الرأسية",
+   "body": "تقرر الوثيقة أن المسافة الأفقية تُحسب في الزحف الموزون بثلث فعاليتها فقط مقارنة بالمسافة الرأسية.\nوتشترط أن تكون جدران القطع متباعدة بما يكفي لمنع قصر دائرة بين أطرافها: المسافة الفعلية بينها لا تقل عن نصف مسافة الزحف الموزون بين أطرافها.\nفالجدار القريب من جاره يلغي عمله.\nوالقاعدة أن طول مسار الرشح يُقاس بالوزن لا بالمسافة على الورق.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.27 · ص 55",
+   "quote": "For computing weighted creep distance, the horizontal distance is considered to be one-third as effective as the vertical distance."
+  },
+  {
+   "id": "V13.3.022",
+   "type": "number",
+   "title": "معامل الانزلاق لا يزيد على ٠٫٣٥",
+   "body": "تشترط الوثيقة فحص كل المنشآت للثبات، وتنبه إلى أن منشآت التحكم الصغيرة كثيرًا ما تحتاج طولًا إضافيًا لمنع الانقلاب أو الانزلاق عند أقصى منسوب أعلى وأدنى منسوب أسفل.\nوتحدد معامل الانزلاق بأنه نسبة القوى الأفقية إلى الوزن الكلي منقوصًا منه الرفع، وألا يزيد على ٠٫٣٥ في معظم الظروف.\nويمكن إضافة جدران قطع لزيادة مقاومة الانزلاق.\nوالقاعدة أن المنشأة تتحرك عندما يزيد الدفع على ما يحمله الوزن بعد الرفع.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.28 · ص 55",
+   "quote": "The sliding factor, defined as the ratio of the horizontal forces to the total weight reduced by uplift, should not exceed 0.35 for most conditions."
+  },
+  {
+   "id": "V13.3.023",
+   "type": "rule",
+   "title": "حماية النحر: نوع ٣ كحد أدنى فوق ٥ أقدام/ثانية",
+   "body": "تحدد الوثيقة أربعة أنواع للحماية: نوع ١ حصى خشن ٦ بوصات، ونوع ٢ حصى خشن ١٢ بوصة، ونوع ٣ رِب راب ١٢ بوصة مع فرشة رمل وحصى ٦ بوصات، ونوع ٤ رِب راب ١٨ بوصة مع فرشة ٦ بوصات.\nوتقرر أنه فيما عدا منشآت التصريف العرضي، تُستخدم حماية نوع ٣ كحد أدنى حيث تتجاوز السرعات ٥ أقدام في الثانية، مهما كان العمق.\nفالسرعة هي التي تفرض النوع، لا العمق.\nوالقاعدة أن الحماية تُختار من السرعة، وتُراجع من التربة.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.30 · ص 55",
+   "quote": "Except for cross-drainage structures, Type 3 minimum protection should be used where velocities exceed 5 feet per second, regardless of depth."
+  },
+  {
+   "id": "V13.3.024",
+   "type": "rule",
+   "title": "المآخذ الصغيرة لا تحتاج حماية، إلا إذا بلغت نصف سعة القناة",
+   "body": "تقرر الوثيقة أن الحماية غير مطلوبة على مداخل معظم المآخذ الصغيرة.\nوإذا كانت سعة المأخذ ٥٠٪ أو أكثر من سعة القناة، تُستخدم الحماية الموصى بها لمداخل السيفونات.\nوتكون الحماية عند مخارج المآخذ كحماية السيفونات، على أساس عمق الماء في الترعة المجاورة لمخرج الانتقال.\nوالقاعدة أن المأخذ الصغير لا يحرّك ماءً يكفي للنحر، والكبير يعامل كسيفون.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.33 · ص 56",
+   "quote": "Protection is not required on the inlets to most small turnouts. If the turnout capacity is 50 percent or more of the capacity of the canal, the protection recommended for siphon inlets should be used."
+  },
+  {
+   "id": "V13.3.025",
+   "type": "concept",
+   "title": "البوابة الآلية: حساس منسوب، تحويل، وميكانيكا تحريك",
+   "body": "تحدد الوثيقة المكونات الأساسية للبوابة الآلية: حساس لمنسوب الماء، ووسيلة لتحويل هذه المعلومة إلى أوامر، والميكانيكا اللازمة لتحريك البوابة كما تُؤمر.\nوفي الممرات المفتوحة يمكن تعيين موضع سطح الماء ميكانيكيًا بعوّامة أو كهربائيًا بمجس، ثم تفعيل دوائر كهربية لرفع البوابة أو خفضها للحفاظ على المنسوب المطلوب.\nوتوصي بالنظر في التحكم الآلي للبوابات على منشآت مثل سدود التحويل ومآخذ القنوات ومنشآت التحكم.\nوالقاعدة أن الأتمتة ثلاث خطوات: إحساس، وقرار، وحركة، وسقوط أي واحدة يُلغيها.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.38 · ص 57",
+   "quote": "The very basic components of an automatic gate are: a water stage sensor, a means of converting this information to commands, and the necessary mechanization to move the gate as commanded."
+  },
+  {
+   "id": "V13.3.026",
+   "type": "rule",
+   "title": "الإشراف عن بُعد: البيانات تُرسل، والأوامر تُنفَّذ",
+   "body": "تعدد الوثيقة ما يمكن إرساله إلى مركز تحكم عبر دوائر إشراف: منسوب الخزان، وضغوط الأنابيب، وأعماق الجريان في القناة، ومواضع البوابات والصمامات.\nويمكن فتح البوابات وإغلاقها وتعديلها، وتشغيل المضخات وإيقافها، عن بعد.\nوتقرر أن وسيلة الاتصال إما لاسلكية وإما سلكية.\nوالقاعدة أن التحكم عن بعد يوسّع مساحة المشغّل، ولا يُلغي حاجته إلى قراءة الميدان.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.39 · ص 58",
+   "quote": "The mode of communication is either radio or wire."
+  },
+  {
+   "id": "V13.3.027",
+   "type": "concept",
+   "title": "عناصر الأمان: إغلاق تلقائي وإنذار مركزي",
+   "body": "تذكر الوثيقة إمكان إدراج إغلاق تلقائي للبوابات أو إيقاف للمضخات داخل النظام، حمايةً للقناة من التصرفات الزائدة.\nوتضيف إمكان إدراج إنذارات في مركز تحكم مع دوائر الإشراف، لتحذير النظام من أخطار وشيكة.\nفالأمان طبقتان: فعل تلقائي يمنع الضرر، وإنذار يسبقه.\nوالقاعدة أن نظامًا يغلق تلقائيًا بلا إنذار يوقف الماء دون أن يعرف أحد لماذا.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §2.40 · ص 58",
+   "quote": "Automatic closure of gates or stopping of pumps may be incorporated in a system to provide for protection of the canal against excessive flows."
+  }
+ ],
+ "13/ch04": [
+  {
+   "id": "V13.4.001",
+   "type": "concept",
+   "title": "تعريف السيفون",
+   "body": "السيفون (ويُسمى السيفون المقلوب أو أنبوب الانخفاض) ماسورة مغلقة مصمَّمة للعمل ممتلئة، وتحت ضغط في الغالب، تنقل مياه القناة والترعة بالجاذبية أسفل السكك الحديدية والطرق وقنوات الصرف بأنواعها والمنخفضات.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.2 · ص 163",
+   "quote": "A siphon (sometimes called an inverted siphon, sag pipe, or sag line) is a closed conduit designed to run full, and usually under pressure, that transports canal and lateral water by gravity under railroads, roads, various types of drainage channels, and depressions."
+  },
+  {
+   "id": "V13.4.002",
+   "type": "spec",
+   "title": "شكل مقطع السيفون وعدد المواسير",
+   "body": "شكل المقاطع وعدد المواسير يحكمهما الظروف المحلية والاقتصاد. الشكلان الأكثر شيوعًا هما الدائري والمستطيل، وقد استُخدمت المقاطع شبه المنحرفة وغيرها لاحتياجات خاصة.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.3 · ص 163",
+   "quote": "The shape and number of barrels will be governed by the local conditions and economy. The shape of the sections most commonly used are circular and rectangular, although trapezoidal and other shapes have been used for specific requirements."
+  },
+  {
+   "id": "V13.4.003",
+   "type": "spec",
+   "title": "حد الضغط للأنابيب الخرسانية سابقة الصب — ١٢٥ قدمًا",
+   "body": "أنابيب الضغط الخرسانية سابقة الصب والأنابيب الخرسانية المتجانسة هي أكثر أنواع مواسير السيفون الدائرية استخدامًا لرؤوس تصل إلى نحو ١٢٥ قدمًا.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.3.A · ص 163",
+   "quote": "Precast concrete pressure pipe and monolithic concrete pipes are the most common types of circular siphon barrels used for heads up to about 125 feet."
+  },
+  {
+   "id": "V13.4.004",
+   "type": "spec",
+   "title": "حد القطر ٩٦ بوصة",
+   "body": "أنبوب الضغط الخرساني سابق الصب يُستخدم عادةً لأقطار تصل إلى نحو ٩٦ بوصة، مع استخدام أقطار أكبر في بعض المناطق. أما الأنبوب الخرساني المتجانس فيُستخدم عمومًا لأقطار تزيد على ٩٦ بوصة، وفي بعض المناطق لأقطار أصغر.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.3.A · ص 163",
+   "quote": "Precast concrete pressure pipe is normally used for diameters up to about 96 inches; however, larger sizes have been used in some areas. Monolithic concrete pipe is generally used for diameters larger than 96 inches and in some areas for smaller sizes."
+  },
+  {
+   "id": "V13.4.005",
+   "type": "spec",
+   "title": "مقاطع الصندوق — رأس ٣٠ قدمًا أو أقل",
+   "body": "مقاطع الصندوق المستطيلة أحادية أو متعددة المواسير تُستخدم كثيرًا في السيفونات القصيرة حين يكون الرأس ٣٠ قدمًا أو أقل على السطح العلوي الداخلي للصندوق.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.3.B · ص 163",
+   "quote": "Rectangular single- or multiple-barrel box sections are often used for short siphons when the head is 30 feet or less on the inside top of the box."
+  },
+  {
+   "id": "V13.4.006",
+   "type": "spec",
+   "title": "مكوّنات فقد الرأس في السيفون ومعامل أمان ١٠٪",
+   "body": "فقد الرأس عبر السيفون يشمل فقد الاحتكاك في الانتقالات والماسورة، وفقد التقارب عند المدخل والتباعد عند المخرج، وفقد الانحناءات، وفقد البوابة حين تُركَّب في الانتقال. ويُضاف عادةً معامل أمان ١٠٪ على كل الفواقد.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.4 · ص 163",
+   "quote": "Normally, the head loss through a siphon should include friction losses in transitions and barrel, inlet convergence and outlet divergence losses, bend losses, and check loss when a check is installed in the transition. A 10-percent safety factor is usually added to all losses."
+  },
+  {
+   "id": "V13.4.007",
+   "type": "spec",
+   "title": "حد السرعة ١٠ أقدام/ثانية عند وجود رمل أو مواد كاشطة",
+   "body": "الرأس المتاح والاقتصاد هما ما يحدد حجم الماسورة عادةً، لكن حين تحمل المياه رملًا أو مواد كاشطة أخرى فمن المستحسن تحديد السرعة عند نحو ١٠ أقدام في الثانية.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.4 · ص 163",
+   "quote": "Although available head and economy usually determine the barrel size, where sand or other abrasive material is carried by the water it is desirable to limit the velocity to about 10 feet per second."
+  },
+  {
+   "id": "V13.4.008",
+   "type": "spec",
+   "title": "غمر المدخل ١٫٥Δhv وبحد أدنى ٣ بوصات",
+   "body": "لأقل فقد هيدروليكي يُستحسن توفير غمر مقداره ١٫٥Δhv (بحد أدنى ٣ بوصات) عند جدار المدخل، يُقاس من سطح الماء الأعلى، مع عدم وجود غمر عند جدار المخرج.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.4 · ص 163",
+   "quote": "For minimum hydraulic loss, it is desirable to provide a seal of 1.5Δhv (3 inches minimum) at the inlet headwall measured from the upstream water surface and no submergence at the outlet headwall."
+  },
+  {
+   "id": "V13.4.009",
+   "type": "spec",
+   "title": "فقد الرأس في البوابات — نصف فرق رأس السرعة",
+   "body": "الفقد المساوي لنصف (٠٫٥) فرق رأس السرعة بين فتحة البوابة ومقطع القناة الأعلى يكفي عادةً، وقد يلزم حساب أدق حين يكون الرأس حرجًا.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.15 · ص 167",
+   "quote": "A loss equal to 0.5 times the difference in velocity head between the check opening and the upstream canal section usually is adequate, but more accurate computations may be required where head is critical."
+  },
+  {
+   "id": "V13.4.010",
+   "type": "spec",
+   "title": "أدنى فقد في البوابات — ٠٫١ و٠٫٠٥ قدم",
+   "body": "يُستخدم أدنى فقد ٠٫١ قدم للبوابات المنفردة في القنوات الصغيرة، و٠٫٠٥ قدم في القنوات الكبيرة حين تُزوَّد منشآت البوابات بانتقالات انسيابية.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.15 · ص 167",
+   "quote": "Use 0.1 foot minimum loss for isolated checks in small canals and 0.05 foot in large canals where check structures are provided with streamlined transitions."
+  },
+  {
+   "id": "V13.4.011",
+   "type": "spec",
+   "title": "حد السرعة عبر البوابات — ٣٫٥ قدم/ثانية بالألواح و٥ أقدام/ثانية بالبوابات",
+   "body": "نحو ٣٫٥ قدم في الثانية هو أقصى سرعة عبر منشآت البوابات التي تستخدم ألواح الإيقاف، لصعوبة التشغيل؛ أما سرعة ٥ أقدام في الثانية فليست محل اعتراض عبر معظم المنشآت التي تستخدم بوابات.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.15 · ص 167",
+   "quote": "About 3.5 feet per second is the maximum velocity through check structures using stop planks, owing to difficulty in operation, whereas a velocity of 5 feet per second is not objectionable through most structures using gates."
+  },
+  {
+   "id": "V13.4.012",
+   "type": "concept",
+   "title": "تعريف الهدار (Flume) وحالات استخدامه",
+   "body": "تُستخدم الهدارات لتمرير المياه على المنحدرات الشديدة، وعبر المنخفضات، وحيث يحوّل حق الارتفاع المقيَّد أو أسباب أخرى بناء جوانب القناة إلى أمر غير مرغوب أو غير عملي. الهدار المستند على الأرض يسمى هدارًا أرضيًا، والمسنود فوق الأرض يسمى هدارًا مرتفعًا.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.16 · ص 167",
+   "quote": "Flumes are used to convey water along steep hillsides, across depressions, and where restricted right-of-way or other reasons makes the construction of canal banks undesirable or impracticable. Flumes set on the ground are called bench flumes, and those supported above the ground, elevated flumes."
+  },
+  {
+   "id": "V13.4.013",
+   "type": "spec",
+   "title": "فواصل مانعة للماء كل ٢٥ قدمًا في الهدار",
+   "body": "يُزوَّد الهدار بفواصل مطاطية مانعة للماء كل ٢٥ قدمًا. هذه الفواصل يمكن أن تكون فواصل تلامس، إلا أنه تُضاف فواصل حشو مرنة من نقطة التماس PC إلى نقطة الظل PT في المنحنيات وبجوار الانتقالات. ولا يُوصى بفواصل الجرس.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.16.A · ص 167",
+   "quote": "The flume should be provided with rubber waterstop joints every 25 feet. These joints can be butt joints except that elastic filler joints should be added from the PC to the PT of curves and adjacent to transitions. Bell joints are not recommended."
+  },
+  {
+   "id": "V13.4.014",
+   "type": "spec",
+   "title": "الفواقد الهيدروليكية في الهدار — بلا معامل ١٠٪ وخشونة ٠٫٠١١",
+   "body": "تُحسب الفواقد الهيدروليكية في الهدار كما في السيفون، إلا أن معامل الفقد الزائد ١٠٪ لا يُطبَّق. وينبغي أن تكون السرعة في الهدار منخفضة بما يكفي لتجنّب الاقتراب من العمق الحرج عند مخالفات المنشأ أو عند الحد الأقصى المسموح به لتفاوتات البناء بافتراض n = 0.011.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.16.B · ص 167",
+   "quote": "Hydraulic losses in a flume should be computed the same as for a siphon, except that the 10 percent excess loss is not provided. The velocity in a flume should be low enough to avoid approaching critical depth at structure irregularities or at the maximum grade allowed by construction tolerances with an assumed n = 0.011."
+  },
+  {
+   "id": "V13.4.015",
+   "type": "concept",
+   "title": "الفرق بين المنحدر المائل والمجرى المائل — ١٥ قدمًا",
+   "body": "المنحدرات والمجارٍ المائلة منشآت تُستخدم لنقل المياه إلى مستوى أخفض. فحين لا يزيد سقوط منحدر الطاقة عند المنشأ على ١٥ قدمًا يسمى عادةً منحدرًا مائلًا، وحين يزيد السقوط على ١٥ قدمًا ويُبدَّد بالمنشأ يسمى مجرى مائلًا.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.17 · ص 167",
+   "quote": "Chutes and inclined drops are structures commonly used to convey water to a lower elevation. When not more than 15 feet of fall in the energy gradient occurs at the structure, it is generally called an inclined drop, and when more than 15 feet of fall in the energy gradient is to be dissipated by the structure, it is generally called a chute."
+  },
+  {
+   "id": "V13.4.016",
+   "type": "spec",
+   "title": "جدار على شكل حرف L حين يزيد العرض على ٢٠ قدمًا",
+   "body": "جدران الهدار المرتفع تُعامَل عادةً ككمرات تحمل الحمل بين السنادات. وحين يزيد العرض على ٢٠ قدمًا فقد يكون أكثر اقتصادًا استخدام مقطع جدار على شكل حرف L منفصل عن الأرضية بفاصل، مع حمل أحمال مقطع المنتصف على السنادات في بلاطة الأرضية.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.16.A · ص 167",
+   "quote": "However, where the width exceeds 20 feet it may be more economical to use an \"ell\" wall section separated from the floor by a joint and to carry the center section loads between supports in the floor slab."
+  },
+  {
+   "id": "V13.4.017",
+   "type": "spec",
+   "title": "طول حوض التهدئة — ٣d₂ للمتقطع و٤d₂ للمستمر",
+   "body": "حين يكون استخدام حوض التهدئة متقطعًا وقصير المدة، كما في معظم المصارف أو المنشآت التي تنقل مياه الأمطار، يكون أدنى طول للحوض ٣d₂. أما مع الاستخدام غير المتقطع أو التدفق الطويل المدة فأدنى طول ٤d₂.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.21 · ص 172",
+   "quote": "Where use of the stilling pool is to be intermittent and for short duration of flow, such as in most wasteways or structures carrying floodwater, the minimum pool length should be 3d2. Where uninterrupted use or long duration of flow is expected, the minimum pool length should be 4d2."
+  },
+  {
+   "id": "V13.4.018",
+   "type": "spec",
+   "title": "كتل المجرى والحوض",
+   "body": "تُزوَّد كتل المجرى والحوض لكسر تدفق النافورة وتثبيت الوثبة الهيدروليكية داخل حوض التهدئة.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.22 · ص 172",
+   "quote": "Chute and pool blocks should be provided to break up jet flow and stabilize the hydraulic jump in a stilling pool."
+  },
+  {
+   "id": "V13.4.019",
+   "type": "spec",
+   "title": "مساحة مقطع المخرج — مساوية للقناة أو كافية لسرعة غير ناشرة",
+   "body": "مساحة مقطع الماء عند الطرف الأسفل لمنشأ المخرج يجب أن تساوي مساحة القناة أسفلها، أو تكون كافية لإنتاج سرعة آمنة غير ناشرة للقناة. ويُضبط طول وشكل انتقال المخرج بحيث يعطي زوايا سطح الماء والمتطلبات الهيدروليكية الموصوفة في الفصل الثاني، مع افتراض عدم وجود فقد للانتقال.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.23 · ص 172",
+   "quote": "The cross-sectional water area at the downstream end of the outlet structure should be equal to that of the canal downstream, or should be sufficient to produce a safe noneroding velocity for the channel."
+  },
+  {
+   "id": "V13.4.020",
+   "type": "spec",
+   "title": "أبعاد المآزر المصدّمة — ميل ٢:١ وعرض w=Q/q و٦٠ قدمًا³/ث للقدم",
+   "body": "تُضبط أبعاد المآزر المصدّمة على ثلاث خطوات: ميل الأرضية والجدران الجانبية ٢:١ طوليًا؛ وعرض المنشأ التقريبي من العلاقة w = Q/q حيث Q أقصى تصرف كلي وq التصرف المسموح لكل قدم عرض؛ ويجوز أن يصل q إلى ٦٠ قدمًا مكعبة في الثانية لكل قدم حين يزيد التصرف الكلي على ١٠٠٠ قدم مكعبة في الثانية. ويُوضع الصف الأول من الكتل بحيث يكون وجهه الأعلى عند الطرف الأسفل للمنحنى الدائري وبما لا يزيد على ١٢ بوصة انخفاضًا تحت القمة.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.25 · ص 172",
+   "quote": "(1) Set the longitudinal slope of the floor and side walls at 2:1. (2) Approximate width of structure should be set by the relation, w = Q/q where w = width, Q = maximum total discharge, and q = allowable discharge per foot of width. (3) Allowable q may be as much as 60 cfs per foot when the total discharge is over 1,000 cfs."
+  }
+ ],
+ "13/ch05": [
+  {
+   "id": "V13.5.001",
+   "type": "concept",
+   "title": "تعريف شبكة التوزيع بالأنابيب",
+   "body": "في شبكات التوزيع بالأنابيب تُستخدم المواسير المدفونة المغلقة لتوصيل مياه الري إلى نقطة التسليم في أرض المزارع. وتوضع المواسير عادةً بجوار الطرق، ويجوز مدّها صعودًا وهبوطًا ما دام يمكن إبقاء الماسورة تحت المنسوب الهيدروليكي؛ فلا حاجة لتتبّع الكونتور كما في القناة.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.1 · ص 277",
+   "quote": "In pipe distribution systems, buried closed conduits are used for conveyance of irrigation water to the delivery point on the farmer's land. Normally, pipelines are placed adjacent to roads and may be installed both up and down slope if the pipe can be kept below the hydraulic gradient."
+  },
+  {
+   "id": "V13.5.002",
+   "type": "spec",
+   "title": "رأس ٧٨ قدمًا أو أكثر للري بالرشاشات",
+   "body": "النظام المغلق (كامل الضغط) قد يكون من نوعين: نوع يعطي المزارع بضعة أقدام فقط من الرأس ليستخدمها في نظام أنابيب ضغط أو قناة مفتوحة لتوزيع المياه في أرضه، ونوع يؤمّن للمزارع رأسًا كافيًا (٧٨ قدمًا أو أكثر) لتوزيع المياه في الأرض بالرشاشات.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.1 · ص 277",
+   "quote": "The closed (or full pressure) system may be one of two types. One type gives the farmer only a few feet of head so he can put in a pressure pipe system or an open ditch system to distribute water on his land. The other type assures the farmer sufficient head (78 feet or more) to distribute water on the land by sprinklers."
+  },
+  {
+   "id": "V13.5.003",
+   "type": "spec",
+   "title": "ارتفاع الحاجز في النظام المفتوح — أقل من ٢٠ قدمًا",
+   "body": "لتقليل الضغط على محابس التسليم، وللسماح باستخدام أنابيب منخفضة الرأس، ولجعل الحوامل أكثر سهولة وأقل تكلفة، يكون ارتفاع الحاجز محدودًا عادةً بأقل من ٢٠ قدمًا. وهذا النوع لا يُستخدم إلا حين لا يكون النظام المغلق أو كامل الضغط عمليًا.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.2 · ص 277",
+   "quote": "To limit pressure on delivery valves, to permit the use of low-head pipe, and to make the stands more accessible and less costly, the baffle height is usually limited to less than 20 feet. This type system should only be used when a closed or full pressure system is not practical."
+  },
+  {
+   "id": "V13.5.004",
+   "type": "spec",
+   "title": "تباعد الحوامل وانتظامه في النظام المفتوح",
+   "body": "النظام المفتوح أو محدود الضغط يستخدم أنابيب منخفضة الرأس مع حوامل مفتوحة أو محكومة ببوابات تُقام على مسافات غير منتظمة على طول الخط. التباعد المنتظم للحوامل قد يسبب موجات ضغط حادة عند التصرف الجزئي.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.2 · ص 277",
+   "quote": "The open or limited pressure system utilizes low-head pipe with open baffle or gate-controlled stands located at irregular intervals along the pipeline. Equal spacing of stands may cause serious line surges at partial capacity flow."
+  },
+  {
+   "id": "V13.5.005",
+   "type": "spec",
+   "title": "صمام تنفيس يحمي النظام الأسفل من خلل منظم الضغط",
+   "body": "حين تُستخدم منظمات ضغط، يجب أن يكون في النظام النازل نوع من الحماية مثل صمام تنفيس يحمي النظام الأسفل من خلل منظم الضغط.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.3A · ص 278",
+   "quote": "If pressure regulators are used, the downhill system must have some type of protection such as a relief valve to protect the lower system from regulator valve malfunction."
+  },
+  {
+   "id": "V13.5.006",
+   "type": "spec",
+   "title": "طَفْح إلزامي من الخزان المفتوح",
+   "body": "يجب توفير طفح من الخزان المفتوح لتحويل التدفق إلى مجرى مائي طبيعي أو إلى خط التصريف أسفل منه في حال فشل تشغيل تحكمات الخزان. وعدم توفير هذه الحماية قد يؤدي إلى انفجار الماسورة.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.3A · ص 278",
+   "quote": "An overflow must be provided from the open tank to bypass the flow into a natural watercourse or into the discharge line downstream in the event the tank controls fail to operate properly. Failure to provide this protection may result in bursting of the pipe."
+  },
+  {
+   "id": "V13.5.007",
+   "type": "spec",
+   "title": "فرق رأس ١٠٠ قدم عبر الصمام",
+   "body": "تظهر الأشكال ٢ و٣ تركيبات أثبتت نجاحها لفروق رؤوس تصل إلى ١٠٠ قدم عبر الصمام.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.3A.A · ص 278",
+   "quote": "Figures 2 and 3 show installations that have proved successful for differential heads up to 100 feet across the valve."
+  },
+  {
+   "id": "V13.5.008",
+   "type": "spec",
+   "title": "تعديل الصمامات ببطء لتجنّب موجات الضغط",
+   "body": "يجب إجراء تعديلات الصمامات على تسليمات المزارع ببطء حتى تُتجنَّب موجات الضغط الزائدة في شبكة الأنابيب الفرعية.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.3A.A · ص 278",
+   "quote": "Valve adjustments on farm deliveries should be made slowly so that excessive pressure surges in the lateral pipe system will be avoided."
+  },
+  {
+   "id": "V13.5.009",
+   "type": "spec",
+   "title": "النظام المغلق أسهل تشغيلًا وأقل عمالة",
+   "body": "عمومًا، النظام المغلق أسهل في التشغيل ويحتاج عمالة أقل من النظام المفتوح.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.3A.A · ص 278",
+   "quote": "In general, the closed system is easier to operate and requires fewer operators than the open system."
+  },
+  {
+   "id": "V13.5.010",
+   "type": "spec",
+   "title": "فواقد النقل في الأنابيب مهملة",
+   "body": "فواقد نقل المياه في شبكة الأنابيب صغيرة ومهملة بالمقارنة مع فواقد القناة المفتوحة.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.4.A.1 · ص 278",
+   "quote": "Water transmission losses are small and are negligible compared to those in an open canal."
+  },
+  {
+   "id": "V13.5.011",
+   "type": "spec",
+   "title": "صافي المساحة المروية أكبر في شبكة الأنابيب",
+   "body": "في منطقة معينة يكون صافي المساحات التي تُروى بشبكة أنابيب أكبر من نظيرتها في نظام الترع المفتوحة بمقدار الجزء من ملكيات المزارع الذي يُخصم عادةً لحقوق مرور القنوات والترع.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.4.A.2 · ص 278",
+   "quote": "In a given area, net acreages to be irrigated by a pipe distribution system will be greater than those for an open lateral system by the portion of the farm ownerships normally deducted for canal and lateral rights-of-way."
+  },
+  {
+   "id": "V13.5.012",
+   "type": "spec",
+   "title": "سعة الأنبوب النظرية الدنيا — تشغيل ٢٤ ساعة",
+   "body": "السعة النظرية الدنيا لخط الأنابيب يجب أن تُوصِّل متطلبات بوابة المزرعة بتشغيل متصل ٢٤ ساعة للمأخذ خلال فترة الطلب الأقصى.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.4.B.1 · ص 278",
+   "quote": "The minimum theoretical pipeline capacity must deliver farm headgate requirements with continuous 24-hour operation of the turnout throughout the maximum demand period."
+  },
+  {
+   "id": "V13.5.013",
+   "type": "spec",
+   "title": "التناوب ومقياس الزمن المنزلق",
+   "body": "لتقليل تكاليف عمالة المزرعة، جرت العادة (حيث تسمح معدلات تسرب التربة) على اختيار سعة تسليم المزرعة بحيث تُوصِّل المتطلبات الكاملة لعدة مزارعين على أساس التناوب. والمعايير المبنية على هذا الأساس تستخدم عادةً مقياس متطلبات زمنيًا «منزلقًا» بحيث تحتاج المساحات الصغيرة زمنًا أقل للرية الواحدة من الحيازات الأكبر.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.4.B.1 · ص 278",
+   "quote": "In order to reduce farm labor costs, it is customary (where the soil infiltration rates permit) to select the farm delivery capacity so as to deliver full requirements to several farmers on a turn or \"rotation\" basis. Criteria developed on this basis usually employ a \"sliding\" time requirement scale so that small acreages require less time per irrigation than larger holdings."
+  },
+  {
+   "id": "V13.5.014",
+   "type": "spec",
+   "title": "تكلفة الإنشاء تنمو أسرع مع السعة — لذلك يغلب التناوب",
+   "body": "تكلفة الإنشاء تزيد بوتيرة أسرع في شبكات الأنابيب منها في الترع المفتوحة عند زيادة السعة؛ ولهذا تُستخدم خطة التناوب في التسليم على نطاق أوسع من الري بالطلب في شبكات التوزيع بالأنابيب.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.4.B.2 · ص 278",
+   "quote": "The construction cost increases more rapidly for pipe systems than for open laterals when the capacity increases; therefore, the rotation plan for deliveries is used more extensively than demand irrigation for pipe distribution systems."
+  },
+  {
+   "id": "V13.5.015",
+   "type": "spec",
+   "title": "تحجيم الخطوط على إجمالي تسليمات المزارع الحاكمة",
+   "body": "تُحجَّم خطوط الأنابيب لتوفير إجمالي تسليمات المزارع الحاكمة خلال فترات الطلب الأقصى.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.3A · ص 278",
+   "quote": "Pipelines are sized to provide for the total governing farm deliveries during periods of maximum demand."
+  },
+  {
+   "id": "V13.5.016",
+   "type": "spec",
+   "title": "قطر ماسورة التسليم لا يزيد على أقصى قطر للترعة",
+   "body": "من ملاحظات لوحة الحوامل النمطية: أقصى قطر لماسورة التسليم يجب ألا يتجاوز أقصى قطر للترعة. واللوحة تغطي أقطار حوامل من ٤٢ بوصة إلى ٩٦ بوصة على عشر درجات.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.2 · ص 279",
+   "quote": "Max D of delivery pipe may not exceed the max D of lateral"
+  },
+  {
+   "id": "V13.5.017",
+   "type": "spec",
+   "title": "الأنابيب من ٢٤ إلى ٥٧ بوصة — طرف جرس مقطوع فقط",
+   "body": "كل الأنابيب من ٢٤ إلى ٥٧ بوصة قطرًا شاملة تُدخل في قاعدة المنشأ بطرف جرس مقطوع فقط.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.2 · ص 279",
+   "quote": "All pipe 24\" to 57\" in dia inclusive shall have only spigot cut end inserted into structure base"
+  },
+  {
+   "id": "V13.5.018",
+   "type": "spec",
+   "title": "مدى أقطار الحوامل النمطية — ٤٢ إلى ٩٦ بوصة",
+   "body": "جدول أبعاد الحوامل النمطية يغطي عشرة أقطار: 42 · 48 · 54 · 60 · 66 · 72 · 78 · 84 · 90 · 96 بوصة، ولكل قطر أربعة عشر عمودًا من الأبعاد.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §8.2 · ص 279",
+   "quote": "DIMENSIONS — STAND DIA. 42 48 54 60 66 72 78 84 90 96"
+  }
+ ],
+ "13/ch06": [
+  {
+   "id": "V13.6.001",
+   "type": "spec",
+   "title": "كباري السكك الحديدية — مسار مفرد أو مزدوج وحمولة E",
+   "body": "قد تكون كباري السكك الحديدية بمسار مفرد أو مزدوج بحسب متطلبات حق المرور. وتعتمد الأحمال على طبيعة المعدات التي تستخدمها السكك، بحمولة من نوع E وفقًا لما تستخدمه السكة نفسها.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §9.4F · ص 298",
+   "quote": "Railroad bridges may have single or double tracks as determined by right-of-way requirements. Loadings depend on the nature of the equipment used by the railroads, with an E loading in accordance with that used by the railroad."
+  },
+  {
+   "id": "V13.6.002",
+   "type": "spec",
+   "title": "عدد البحور وحالات منع الركائز داخل المقطع — ١٥ قدمًا/ثانية",
+   "body": "يُحدَّد عدد بحور الكوبري بمقارنة تقديرات التكلفة أو بالمقارنة بمنشآت مشابهة أُقيمت سابقًا. وللقنوات ذات السرعة العالية (١٥ قدمًا في الثانية أو أكثر) كالمجارٍ المائلة والمصارف، أو للقنوات التي تُشغَّل شتاءً حيث يجب اعتبار الجليد، تُستخدم كباري تمتد من ضفة إلى ضفة دون ركائز داخل مقطع القناة. وفي غير ذلك يجوز استخدام ركائز أو حوامل خوازيق داخل المقطع.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §9.5 · ص 298",
+   "quote": "For channels with high velocity of water (15 feet per second or more), such as chutes and spillways, or for canals operated in winter where ice must be considered, bridges spanning from bank to bank without piers in the channel section should be used."
+  },
+  {
+   "id": "V13.6.003",
+   "type": "spec",
+   "title": "الأساسات — قواعد منتشرة أو خوازيق",
+   "body": "عمومًا، كباري القنوات والترع لها قواعد منتشرة. وتُستخدم أساسات الخوازيق حيث لا تكون التربة كافية لتحمل قاعدة منتشرة، وفي المصارف أو قنوات الصرف الطبيعية حيث يُتوقع النحر، أو حيث تجعل منسوب المياه الجوفية إنشاء القواعد المنتشرة مكلفًا.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §9.5 · ص 298",
+   "quote": "Generally, bridges over canals and laterals have spread foundations. Pile foundations should be used where the soil is not adequate to support a spread footing and in wasteways or natural drainage channels where erosion may be expected, or where the ground-water table would make construction of spread foundations expensive."
+  },
+  {
+   "id": "V13.6.004",
+   "type": "spec",
+   "title": "سبعة أصناف من الكباري تجمَّع في ثلاثة أنواع",
+   "body": "الأصناف السبعة للكباري تُنشأ من الخشب أو الخرسانة المسلحة أو الصلب الإنشائي أو مزيج منها: الكباري المؤقتة عمومًا من خشب غير معالَج، وكباري التشغيل والمزارع من خرسانة مسلحة على أساسات خرسانية، وكباري المقاطعات والطرق السريعة من خرسانة مسلحة أو صلب إنشائي أو مزيج منهما، وكباري السكك عمومًا خرسانة مسلحة ومنشآت فولاذية. ولتشابه معايير التصميم للمواد المتشابهة تُجمَّع هذه الأصناف في ثلاثة أنواع: كباري خشبية، وكباري طرق خرسانية وفولاذية، وكباري سكك خرسانية وفولاذية.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §9.6 · ص 298",
+   "quote": "Since design criteria for bridges constructed of similar materials are very similar, it is convenient to group the various classes of bridges into three types: timber bridges; concrete and steel highway bridges; and concrete and steel railroad bridges."
+  },
+  {
+   "id": "V13.6.005",
+   "type": "spec",
+   "title": "الكباري الخشبية المؤقتة — بحر واحد حتى ٣٤ قدمًا",
+   "body": "تُصان الكباري المؤقتة عمومًا بواسطة المكتب. ويجوز استخدام كباري خشب غير معالَج بأرضيات ألواح بدلًا من الأرضيات المُصفَّحة. وفي الكباري المؤقتة متعددة البحور تكون السنادات الوسيطة حوامل خشبية أو حوامل خوازيق خشبية. وتصميمات قياسية متاحة لحمولات الطرق H5 حتى H20، ويُستخدم البحر المفرد عمومًا حتى ٣٤ قدمًا؛ وإذا زاد الكوبري على ذلك تُستخدم بحور متعددة. ولا تُشترط فواصل تمدد للكباري الخشبية.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §9.7 · ص 298",
+   "quote": "Standard bridge designs are available for standard H5 through H20 highway loadings. In general, single spans should be used up to 34 feet. If a bridge is longer than this, multiple spans should be used. Expansion joints are not required for timber bridges."
+  },
+  {
+   "id": "V13.6.006",
+   "type": "spec",
+   "title": "أنواع الخشب وتشطيب الأسطح",
+   "body": "الخشب يكون دوغلاس فير (منطقة الساحل) أو صنوبر أصفر جنوبي أو صنوبر أصفر طويل الورق. وألواح الأرضية والتجليف والقبعات والعرائض تُصنَّف «إنشاء كثيف» إذا كانت من دوغلاس فير، و«إنشائي ممتاز» إذا كانت من الصنوبر الأصفر طويل الورق، و«إنشائي كثيف» إذا كانت من الصنوبر الأصفر الجنوبي. والتشطيب: ألواح الأرضية والتجليف والحواف والقبعات S4S · العرائض والقبعات S2E · القواعد والقبعات والكواشط S2S · الدرابزين وقوائمه وعلامات الخلوص S4S · وباقي الأخشاب خشن.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §9.8 · ص 298",
+   "quote": "Floor plank, floor laminations, curbs, and headers S4S; Stringers and caps S2E; Sills, caps, and scuppers S2S; Railing, railing posts, and clearance markers S4S; All other lumber Rough"
+  },
+  {
+   "id": "V13.6.007",
+   "type": "spec",
+   "title": "ارتفاع الدرابزين المعدني ٢ قدمان و٨ بوصات",
+   "body": "تُزوَّد الكباري الخشبية المؤقتة ذات الأرضيات المُصفَّحة بدرابزين معدني بارتفاع ٢ قدم و٨ بوصات. أما الكباري ذات الأرضية اللوحية والخشب غير المعالَج فعادةً درابزين خشبي بارتفاع ٣ أقدام و٦ بوصات، ويجوز أن يكون درابزينًا خشبيًا منخفضًا.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §9.9 · ص 299",
+   "quote": "Metal railings 2 feet 8 inches high are to be provided on the temporary timber bridges with surfaced laminated floors. Bridges with plank floor and untreated timber usually have timber railings 3 feet 6 inches high, but may have a low timber railing."
+  },
+  {
+   "id": "V13.6.008",
+   "type": "spec",
+   "title": "كباري الطرق — اشتراطات الجهة المالكة ومواصفات AASHO",
+   "body": "كباري الطرق الخرسانية والفولاذية يجب أن تحقق اشتراطات الجهة التي صُمِّم الكوبري من أجلها. وهذه الاشتراطات تتفاوت كثيرًا بين الجهات كإدارات الطرق بالولايات والمقاطعات، لكنها تتبع عمومًا مواصفات AASHO القياسية لكباري الطرق. ونظرًا لهذا التفاوت لم يكن عمليًا وضع تصميمات قياسية.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §9.10 · ص 299",
+   "quote": "Concrete and steel highway bridges must meet requirements of the agency for which the bridge was designed. These requirements vary considerably for different agencies such as State Highway and County Highway Departments, but in general follow the AASHO Standard Specifications for Highway Bridges. Owing to the variations it has not been practicable to establish standard designs."
+  },
+  {
+   "id": "V13.6.009",
+   "type": "spec",
+   "title": "الإنشاء المستمر أوفر لأكثر من بحرين — وشرط الأساس",
+   "body": "عمومًا، في الكباري التي تزيد على بحرين، يكون الإنشاء المستمر أوفر اقتصادًا من خلال تطوير عزوم سالبة وتقليل المحامل وفواصل التمدد المطلوبة، وهي ميزة من وجهة الصيانة. ومن الضروري لسلامة الكباري المستمرة أن تُؤسَّس على مادة أساس جيدة بحيث تكون الكتفان والركائز خالية من الهبوط. وليس ضروريًا توفر أساس صخري، إذ قد تكون القواعد المنتشرة بضغوط تحمّل منخفضة مُرضية أيضًا.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §9.11 · ص 299",
+   "quote": "In general, for bridges of more than two spans, continuous-type construction offers the most economy, through development of negative moment stresses and permitting fewer required bearings and expansion joints--a desirable feature from the standpoint of maintenance. It is essential for the safety of continuous-span bridges that they be founded on good foundation material such that the abutments and piers will be free of settlement."
+  },
+  {
+   "id": "V13.6.010",
+   "type": "spec",
+   "title": "الأساسات الطينية غير مقبولة للمنشآت المستمرة",
+   "body": "عمومًا، الأساسات الطينية التي تكون جافة في حالتها الأصلية وتصبح رطبة بعد إنشاء القناة غير مقبولة للمنشآت المستمرة.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §9.11 · ص 299",
+   "quote": "Generally, clay foundations that are dry in the original state and will become wet after a canal is built are not acceptable for continuous structures."
+  },
+  {
+   "id": "V13.6.011",
+   "type": "spec",
+   "title": "بلاطات الخرسانة البسيطة — ٤٠ قدمًا وزاوية تقاطع ١٥°",
+   "body": "بلاطات الخرسانة البسيطة تُنشأ عمومًا كبحور بسيطة بطول أقصى نحو ٤٠ قدمًا، وبزاوية تقاطع لا تزيد على ١٥ درجة. ولا تُشترط فواصل تمدد لعبور من بحر أو بحرين. وفي الكوبري ذي البحرين يمتد الفولاذ الموجب عبر الفاصل مع مادة حشو مطاطية إسفنجية تمتد داخل البلاطة. والبلاطات تُعطَّى تحدبًا بضبط الشدات لميل الحمل الميت.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §9.11A · ص 299",
+   "quote": "Concrete slab spans are generally constructed as simple spans of about 40 feet maximum length with a maximum skew of the crossing not exceeding 15 degrees. Expansion joints are not required for a one- or two-span crossing."
+  },
+  {
+   "id": "V13.6.012",
+   "type": "spec",
+   "title": "بلاطات سابقة الإجهاد مجوّفة — بحر بسيط فقط و٥٠ قدمًا",
+   "body": "البلاطات السابقة الإجهاد المجوّفة تُستخدم للإنشاء ذي البحر البسيط فقط. وأطوال الوحدات السابقة الصبّ محدودة بوزن المناولة، وهو ما يجعل البحور القصوى نحو ٥٠ قدمًا. وقد يكون الكوبري ببحر واحد أو بحور متعددة، مع حشو مطاطي إسفنجي عند الركائز.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §9.11C · ص 300",
+   "quote": "Precast prestressed slabs with voids are used only for simple span construction. Lengths of precast units are limited by handling weight, resulting in maximum spans of approximately 50 feet."
+  },
+  {
+   "id": "V13.6.013",
+   "type": "spec",
+   "title": "كباري العوارض المصبوبة في الموقع — ٤٠ إلى ٧٠ قدمًا",
+   "body": "عوارض الخرسانة المصبوبة في الموقع المتجانسة مع بلاطة الطريق تُستخدم كباري ببحر واحد أو بحور متعددة بأطوال بحر نحو ٤٠ إلى ٧٠ قدمًا. وللاقتصاد تُصمَّم كباري البحرين كبحور بسيطة، بينما يجوز تصميم الثلاثة بحور أو أكثر كمنشأ مستمر إذا سمحت مادة الأساس. وزاوية تقاطع العبور غير محدودة في هذا النوع من الإنشاء.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §9.11D · ص 300",
+   "quote": "Cast-in-place monolithic concrete beam and roadway slab spans are used as single- or multiple-span bridges with span lengths of approximately 40 to 70 feet."
+  },
+  {
+   "id": "V13.6.014",
+   "type": "spec",
+   "title": "بحور العوارض الفولاذية المدرفلة",
+   "body": "بحور العوارض الفولاذية المدرفلة مع بلاطات طريق خرسانية تُستخدم لكباري بحر واحد أو متعددة البحور بسيطة أو مستمرة. ويُحصَل على تصميمات اقتصادية باستخدام ألواح تغطية ملحومة للعوارض وباستخدام التصميم المركّب. وفي الكباري متعددة البحور يُوفَّر التمدد في موضع أو أكثر بحسب طول المنشأ، بمحامل هزّازة أو دحروجة وفواصل تمدد معدنية ببلاطة الطريق.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §9.11E · ص 300",
+   "quote": "Rolled steel beam spans with concrete roadway slabs are used for simple or continuous multispan bridges. Economical designs may be obtained by use of welded cover plates to beams and using composite design."
+  },
+  {
+   "id": "V13.6.015",
+   "type": "spec",
+   "title": "عوارض الخرسانة السابقة الإجهاد — ٣٠ إلى ١٠٠ قدم وأربعة أنواع قياسية",
+   "body": "عوارض الخرسانة السابقة الإجهاد مع بلاطات طريق خرسانية تُستخدم لبحور من ٣٠ إلى ١٠٠ قدم. وأربعة أنواع قياسية من العوارض توفرها اللجنة المشتركة AASHO للكباري والمنشآت ومعهد الخرسانة السابقة الإجهاد. وهذه العوارض تُستخدم عمومًا للإنشاء ذي البحر البسيط فقط، وفي الكباري متعددة البحور يُوفَّر حشو مطاطي إسفنجي بين البحور.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §9.11F · ص 300",
+   "quote": "Prestressed concrete beams with concrete roadway slabs are used for spans from 30 to 100 feet. Four standard types of beams are provided by the Joint Committee AASHO on Bridges and Structures and the Prestressed Concrete Institute."
+  },
+  {
+   "id": "V13.6.016",
+   "type": "spec",
+   "title": "العوارض اللوحية الملحومة — اقتصادية فوق ٦٠–٨٠ قدمًا وبحور تجاوز ٤٠٠ قدم",
+   "body": "عمومًا، حيث تتجاوز البحور ٦٠ إلى ٨٠ قدمًا تكون العوارض اللوحية الملحومة اقتصادية. واستخدام التصميم المركّب يزيد الاقتصاد ويقلل عمق المنشأ. وأقصى أطوال بحور العوارض المنفَّذة يزيد على ٤٠٠ قدم، وهو ما يتيح للمهندس اختيارات كثيرة في أنواع المنشآت. واختيار التصميم البسيط أو الكابولي أو المستمر يُحدَّد بتقديرات مقارنة، إذ لم يُوجَد قانون عام لتحديد النوع الأكثر اقتصادًا.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §9.11G · ص 300",
+   "quote": "In general, where spans exceed 60 to 80 feet, welded plate girders are economical. Use of composite design results in additional economy and less depth of structure. The maximum span lengths of girders built are in excess of 400 feet, which allows the engineer a great many selections in structure types."
+  },
+  {
+   "id": "V13.6.017",
+   "type": "spec",
+   "title": "تحدب جميع البحور بمقدار الهبوط المحسوب للحمل الميت",
+   "body": "جميع البحور تُعطَّى تحدبًا بمقدار الهبوط المحسوب للحمل الميت كلما تجاوز تفاوتات المواصفات. وبالإضافة إلى ذلك يجب أن تكون الهبوطات الناتجة عن الأحمال الحية داخل تفاوتات المواصفات.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §9.11G · ص 300",
+   "quote": "All spans are cambered for the total calculated dead-load deflection whenever it exceeds the tolerance provided by the specifications. In addition, deflections due to live loads must be within specification tolerances."
+  },
+  {
+   "id": "V13.6.018",
+   "type": "spec",
+   "title": "بحور الجملونات والأقواس — فوق ١٢٠ قدمًا وفواصل وسيطة فوق ٣٠٠ قدم",
+   "body": "البحور التي تتجاوز ١٢٠ قدمًا يجوز إنشاؤها اقتصاديًا باستخدام الجملونات بحسب التحميل والخلوص والتضاريس. وفي إنشاء الطرق تُوفَّر فواصل تمدد وسيطة في بلاطة الطريق للبحور التي تزيد على ٣٠٠ قدم. وجميع البحور تُعطَّى تحدبًا للحمل الميت للمنشأ، وقد تكون الجملونات بسيطة أو كابولية أو مستمرة.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §9.11H · ص 300–301",
+   "quote": "Spans in excess of 120 feet may economically be constructed using trusses, depending on loading, clearance, and terrain. In highway construction intermediate expansion joints in the roadway slab are provided in spans over 300 feet."
+  },
+  {
+   "id": "V13.6.019",
+   "type": "spec",
+   "title": "أرضيات كباري السكك — البلاستية أوفر صيانةً والركائز تُقلَّل",
+   "body": "الأرضيات الخشبية المفتوحة استُخدمت كثيرًا لكباري السكك لأنها اقتصادية عمومًا في التكلفة الأولى، لكنها تتطلب تجليف أرضية خاصًا ولا تسمح بعمليات وضع السكة الآلية الحديثة كما تفعل الأرضيات البلاستية، والبلاستية أقل تكلفة في الصيانة أيضًا. ولهذا قد تشترط متطلبات السكك الحديثة، خصوصًا على الخطوط الرئيسية، استخدام أرضيات بلاستية. وبما أن ركائز كباري السكك ضخمة، يجب الإقلال من عددها في الكباري متعددة البحور على عبور القنوات، خصوصًا حين تكون خسارة العمود المائي مهمة.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §9.12 · ص 301",
+   "quote": "As piers for railroad bridges are massive, their number should be held to a minimum for multiple-span bridges on canal crossings, particularly when loss of head in the canal is important."
+  },
+  {
+   "id": "V13.6.020",
+   "type": "spec",
+   "title": "عوارض السكك الفولاذية — حتى ٥٠ قدمًا وعارضتان تحت كل قضيب",
+   "body": "عوارض الصلب تُستخدم لأرضية مفتوحة أو بلاستية ببحور تصل إلى نحو ٥٠ قدمًا. والتصميم المركّب مع بلاطة مصبوبة في الموقع يتيح بحورًا أطول واقتصادًا أكبر لكنه يتطلب موافقة خاصة من السكة. وعارضتان فولاذيتان موصولتان بحواجز فولاذية مطلوبتان عمومًا تحت كل قضيب. وتُستخدم الكباري ذات البحر البسيط بدلًا من المستمرة، لأن الحمل الحي الثقيل الملازم لكل إنشاء سككي يجعل قوى الرفع تستلزم محامل تثبيت مكلفة في البحور المستمرة.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §9.13A · ص 301",
+   "quote": "Steel beams are used for open or ballasted deck with spans up to approximately 50 feet. Composite design with cast-in-place deck would allow longer spans and more economy, but would require specific railroad approval. Two steel beams connected by steel diaphragms are generally required under each rail."
+  },
+  {
+   "id": "V13.6.021",
+   "type": "spec",
+   "title": "عوارض السكك اللوحية — ٤٥ إلى ١٢٠ قدمًا وتباعد ٦٫٥ إلى ٨ أقدام",
+   "body": "عوارض الصلب اللوحية تُستخدم عمومًا لكباري أرضية مفتوحة أو بلاستية ببحور من ٤٥ إلى ١٢٠ قدمًا. والتباعد من المركز إلى المركز بين العوارض في كباري الأرضية يتفاوت من ٦ أقدام و٦ بوصات للبحور القصيرة إلى ٨ أقدام للبحور الأطول. وفي بحور العوارض اللوحية المخترقة يُحدَّد تباعد العوارض بمواصفات الخلوص، وينبغي تجنب العوارض المخترقة إن أمكن لأسباب اقتصادية إلا حيث لا تسمح خلوصات المجرى المائي الرأسية بأنواع أخرى.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §9.13B · ص 301",
+   "quote": "Steel girders are generally used for open or ballasted deck bridges of spans 45 to 120 feet. Center-to-center girder spacing for deck bridges varies from 6 feet 6 inches for short spans to 8 feet for the longer spans."
+  },
+  {
+   "id": "V13.6.022",
+   "type": "spec",
+   "title": "عوارض الصندوق الخرسانية السابقة الإجهاد لكباري السكة البلاستية",
+   "body": "عوارض الصندوق الخرسانية السابقة الإجهاد تُستخدم لكباري السكة ذات الأرضية البلاستية. وتُركَّب هذه الوحدات دون الحاجة إلى شدّات، وهو ما يقلل زمن توقف السكة عن التشغيل. والبحور مزودة بحشوات مطاطية مرنة للتمدد والدوران الناتج عن الهبوط، ومُزوَّدة بمسامير ربط (Dowels) بالحجم الكافي عند الطرف الثابت لنقل التحميل الطولي. وأقصى طول بحر لهذا النوع يُحدَّده سعة المعدات التي ترفع عارضة الصندوق.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §9.13C · ص 302",
+   "quote": "Prestressed concrete box girders are used for ballasted track bridges. These units are erected requiring no falsework, thus reducing the time the railroad is out of operation. The spans are provided with elastomeric pads for expansion and rotation due to deflection."
+  },
+  {
+   "id": "V13.6.023",
+   "type": "spec",
+   "title": "جملونات كباري السكة — فوق ١٢٠ قدمًا وفواصل خاصة فوق ٣٠٠ قدم",
+   "body": "كباري البحور التي تزيد على ١٢٠ قدمًا نادرًا ما تُستخدم لعبور القنوات، لكنها تُستخدم لعبور الأنهار في ارتباطات إعادة مسار السكك ولاستيعاب إنشاء الخزانات. وبحور الجملونات التي تتجاوز ٣٠٠ قدم تتطلب تدابير خاصة للتمدد في نظام الأرضية. وتصميم الجملون يتطلب اعتبارًا خاصًا للظروف المحلية التي تمليه.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §9.13D · ص 302",
+   "quote": "Bridges for spans above 120 feet are seldom used for canal crossings, but are used for river crossings in connection with railway relocations and to accommodate reservoir construction. Truss spans exceeding 300 feet require special provisions for expansion in the floor system."
+  },
+  {
+   "id": "V13.6.024",
+   "type": "spec",
+   "title": "كباري السقالات الخرسانية المسلحة — بلاطات سابقة الصبّ نحو ٢٢ قدمًا",
+   "body": "كباري السقالات الخرسانية المسلحة تتكون عادةً من سلسلة بحور قصيرة بلاستية من بلاطات خرسانية سابقة الصبّ بطول أقصى نحو ٢٢ قدمًا، محمولة على دعامات خوازيق. والدعامات تتكون عادةً من ثلاثة خوازيق أو أكثر مع تاج خرساني مسلح مصبوب في الموقع، والخوازيق قد تكون خرسانة مسلحة سابقة الصبّ أو أنابيب فولاذية مملوءة بالخرسانة أو خوازيق فولاذية على شكل H.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §9.13E · ص 302",
+   "quote": "Reinforced concrete trestle bridges are usually composed of a series of ballasted short spans of precast concrete slabs approximately 22 feet in maximum length, supported on pile bents."
+  },
+  {
+   "id": "V13.6.025",
+   "type": "spec",
+   "title": "بلاطات الخرسانة المكتَّفة (Haunched) — ثلاثة بحور مستمرة أو أكثر و٦٠ قدمًا",
+   "body": "بلاطات الخرسانة المكتَّفة تُنشأ لثلاثة بحور مستمرة أو أكثر فقط، وحيث يكون الأساس خاليًا من الهبوط. وأقصى طول بحر لهذا النوع من المنشأ نحو ٦٠ قدمًا، وأقصى زاوية تقاطع للعبور لا تزيد على ١٥ درجة.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §9.11B · ص 299",
+   "quote": "Haunched concrete slab spans are constructed for bridges of three or more continuous spans only where the foundation will be free of settlement. Maximum span length for this type of structure is approximately 60 feet. Maximum skew of the crossing should not exceed 15 degrees."
+  },
+  {
+   "id": "V13.6.026",
+   "type": "spec",
+   "title": "الاستغناء عن فواصل التمدد بالتمدد ضد التراب",
+   "body": "الكباري المستمرة متعددة البحور يجوز إنشاؤها دون فواصل تمدد بالتمدد ضد التراب. وإذا استلزم الطول الكلي فواصل تمدد للحركة، تُوفَّر محامل ثابتة ومحامل تمدد مع فواصل تمدد معدنية في بلاطات الطريق عند نقاط الحركة. ويجوز أيضًا أن تكون الكباري متعددة البحور سلسلة بحور بسيطة بحشو مطاطي إسفنجي بين البحور.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §9.11 · ص 299",
+   "quote": "Continuous-type multiple-span bridges may be built without expansion joints by expanding against the earth as shown in Figure 3. If overall length requires expansion joints for movement, fixed bearings and expansion bearings with metal expansion joints in roadway slabs at points of movement are provided."
+  }
+ ],
+ "13/ch07": [
+  {
+   "id": "V13.7.001",
+   "type": "definition",
+   "title": "تصنيف مجاري الصرف: سطحي أو تحت سطحي · مفتوح أو ماسورة · مؤجَّل",
+   "body": "تسمية الصرف معقّدة وتطوّرت من ظروف مثل مصدر الماء المطلوب نقله، ومتى وأين تُنشأ المجاري، ووظيفتها. فالمجاري قد تكون سطحية أو تحت سطحية، مفتوحة أو من المواسير، وتُنشأ مع تطوير المشروع أو مؤجَّلة. وقد تتكون أحيانًا من آبار (تغذية أو تخفيف أو ضخّ) وقد تقع تحت تصنيفات وظيفية مختلفة.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7 · ص 8",
+   "quote": "Drains may be either surface or subsurface, open or pipe, constructed concurrently with project development or deferred. They sometimes consist of wells (recharge, relief, or pumped) and may fall within various functional classifications:"
+  },
+  {
+   "id": "V13.7.002",
+   "type": "definition",
+   "title": "الصرف السطحي — إزالة الماء من سطح الأرض",
+   "body": "الصرف السطحي هو إزالة الماء من سطح الأرض. والمواقف التي قد تُوجب الحاجة إليه: هطول زائد، أو ماء يُطبَّق في الري، أو فواقد من قنوات النقل ومنشآت التخزين، أو ماء تسرَّب من مياه جوفية على منسوب أعلى. والتحكم في الماء السطحي يتم عادةً بتوفير قنوات تُسهّل إزالته.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7(a) · ص 8",
+   "quote": "Surface drainage is the removal of water from the surface of the land. Situations which may produce the need for surface drainage include excess precipitation, water applied in irrigation, losses from conveyance channels and storage facilities, or water which has seeped from ground water at a higher elevation. Control of surface water is normally accomplished by providing channels to facilitate removal."
+  },
+  {
+   "id": "V13.7.003",
+   "type": "definition",
+   "title": "الصرف تحت السطحي — تصريف الماء والأملاح معًا",
+   "body": "الصرف تحت السطحي هو إزالة أو التحكم في الماء الجوفي، وإزالة أو التحكم في الأملاح، باستخدام الماء كوسيلة نقل. والمواقف التي قد تُوجب الحاجة إليه: رشح من الهطول أو الري، أو تسرّب من قنوات أو مجاري أو مسطحات مائية على منسوب أعلى، أو تسرّب من خزانات حاملة تحت ضغط (artesian). وعمومًا يُعدّ صرفًا تحت سطحي أيّ مجرى أو بئر يُصمَّم للتحكم في الماء الجوفي أو خفضه.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7(b) · ص 8",
+   "quote": "Subsurface drainage is the removal or control of ground water and the removal or control of salts, using water as the vehicle."
+  },
+  {
+   "id": "V13.7.004",
+   "type": "definition",
+   "title": "المجاري المفتوحة والمواسير — والتعريف الذي يحكم الاختيار بينهما",
+   "body": "المجاري المفتوحة قنوات سطح الماء فيها مكشوف. ومجاري المواسير هي مواسير مدفونة أيًّا كانت مادتها أو مقاسها أو شكلها. وتنطبق عمومًا كل تسميات أنواع المجاري الأخرى على المفتوحة وعلى مواسير الصرف. ومقاس المجرى وغرضه وحالة التربة الفيزيائية والطبوغرافيا وتباعد المجاري المطلوب وتكاليف التشغيل والصيانة السنوية هي ما يحكم بدرجة كبيرة اختيار المفتوح أو الماسورة.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7(c) · ص 8",
+   "quote": "Open drains are channels with an exposed water surface. Pipe drains are buried pipe regardless of material, size, or shape."
+  },
+  {
+   "id": "V13.7.005",
+   "type": "definition",
+   "title": "الصرف المؤجَّل — يُنشأ بعد بدء الري لأن التصميم قبل الري غير موثوق",
+   "body": "الصرف المؤجَّل هو ما يُوفَّر بعد إنشاء أعمال المشروع وبدء الري. وتأجيل إنشاء هذه المجاري ضروري عادةً لصعوبة تحديدها وتصميمها بدقة قبل ري الأراضي وظهور مشكلة الصرف. ويُستخدم المصطلح أكثر في الصرف تحت السطحي، لأن الحاجة إلى مجاري سطحية تُنشأ كجزء من أعمال المشروع الأولية أكثر وضوحًا.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7(d) · ص 8",
+   "quote": "Deferred drainage is that which is provided after project works have been constructed and the irrigation has begun. The deferral of construction of such drains usually is necessary because of the difficulty of locating and designing them accurately before the lands are irrigated and the drainage problem becomes evident."
+  },
+  {
+   "id": "V13.7.006",
+   "type": "formula",
+   "title": "معادلة مانينج لسرعة الجريان في مجرى الصرف",
+   "body": "تُحسب سرعة الجريان في مجرى الصرف بمعادلة مانينج: v = (1.486/n)·r^(2/3)·s^(1/2)، حيث v السرعة بالقدم في الثانية، وr نصف القطر الهيدروليكي بالقدم، وs ميل المجرى بالقدم لكل قدم، وn معامل الخشونة. وللسرعة بالمتر في الثانية تُحذف 1.486 من المعادلة، وتصبح v = (1/n)·r^(2/3)·s^(1/2) بصيغة القياس المتري، حيث r بالمتر وs بالمتر لكل متر.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-18 · ص 190",
+   "quote": "v = (1.486/n) r^(2/3) s^(1/2) ... (metric form) v = (r^(2/3) s^(1/2))/n"
+  },
+  {
+   "id": "V13.7.007",
+   "type": "table",
+   "title": "أقصى سرعة مسموحة في المجاري المفتوحة بحسب قوام التربة",
+   "body": "أقصى السرعات المسموحة في المجاري المفتوحة بحسب قوام التربة: الطين ١٫٢ م/ث (٤٫٠ قدم/ث) · الطمي الرملي ٠٫٨ م/ث (٢٫٥ قدم/ث) · الرمال الناعمة ٠٫٥ م/ث (١٫٥ قدم/ث).",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-19 · ص 190",
+   "quote": "Clay 1.2 (4.0) / Sandy loam 0.8 (2.5) / Fine sands 0.5 (1.5)"
+  },
+  {
+   "id": "V13.7.008",
+   "type": "spec",
+   "title": "تحليل قوة السحب — قناة لا تنحر ولا ترسّب طميًا",
+   "body": "في بعض الترب قد يلزم تحليل لقوة السحب (tractive force) لتحديد استقرار قناة الصرف. والهدف إنشاء قناة مستقرة نسبيًا لا تنحر ولا تكون عرضة لترسيب كميات غير مرغوبة من الطمي. ويجب دائمًا استخدام أقصى ميل مسموح في ظروف التضاريس والتربة القائمة، بشرط أن تبقى السرعة تحت الحد الذي يسبب نحرًا معتبرًا من عاصفة مدتها ٥ سنوات. وحيث تكون ميول السطح شديدة يجب توفير منشآت للتحكم في السرعات.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-19 · ص 190",
+   "quote": "In some soils, a tractive force analysis may be necessary to determine the stability of the drainage channel. The objective is to construct a relatively stable channel which will neither erode nor be subject to deposition of objectionable amounts of sediment. The maximum permissible gradient under given topographic and soil conditions should always be used, provided the velocity is kept below that which would cause significant erosion from a 5-year storm."
+  },
+  {
+   "id": "V13.7.009",
+   "type": "table",
+   "title": "جدول جاهز: المساحة ونصف القطر الهيدروليكي لخنادق V صغيرة",
+   "body": "الجدول ٥-٦أ يعطي المساحة المقطعية A ونصف القطر الهيدروليكي r لخنادق صغيرة على شكل V، في أربعة ميول جانبية: ١٫٥:١ و٢:١ و٢٫٥:١ و٣:١، وعمق من ٠ إلى ١ متر، وعرض قاع من ٠٫٠ إلى ٠٫٤ متر. الجدول يُقرأ مباشرة من صورته، ولم تُنقل خلاياه هنا. والنسخة الإنجليزية المقابلة هي الجدول ٥-٦ب.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · جدول 5-6a · ص 191",
+   "quote": "Table 5-6a.--Cross-sectional area and hydraulic radius for small V-shaped ditches (metric units)."
+  },
+  {
+   "id": "V13.7.010",
+   "type": "spec",
+   "title": "عوامل تباعد المجاري — قائمة التصميم الكاملة",
+   "body": "كل الأراضي المروية تقريبًا تحتاج في النهاية إلى مجارٍ متباعدة. والتباعد الصحيح مهم لكنه صعب حيث الخبرة الحقلية غير كافية أو معدومة. والتباعد الذي يكون كفئًا وفعّالًا واقتصاديًا يعتمد على النظر الكامل في: عمق المجرى · العمق إلى طبقة حاجزة قليلة النفاذية · التوصيل الهيدروليكي والمردود النوعي للتربة · عمق التهوية المطلوب لنمو النبات · أثر ممارسات الري على الرشح العميق · طول موسم الري · عدد الريات · كمية الرشح العميق · الظروف المناخية · جودة ماء الري.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-1 · ص 147",
+   "quote": "Spacing of drains that will be efficient, effective, and economical depends upon the full consideration of such factors as: depth of drain, depth to a slowly permeable barrier, hydraulic conductivity and specific yield of the soil, required depth of soil aeration for plant growth, effects of irrigation practices on deep percolation, length of irrigation season, number of irrigations, amount of deep percolation, climatic conditions, and irrigation water quality."
+  },
+  {
+   "id": "V13.7.011",
+   "type": "spec",
+   "title": "طرق التباعد تجريبية — والحالة الحقيقية غير مستقرة",
+   "body": "معظم طرق تقدير تباعد المجاري تجريبية وطُوِّرت لخصائص منطقة بعينها. وبعضها مبني على افتراض جريان في حالة استقرار حيث لا يتغير العمود الهيدروليكي مع الزمن، وبعضها يفترض جريانًا عابرًا يتغير فيه العمود مع الزمن. وطبيعة الهطول وممارسات الري تقتضي أن يتبع تخزين الماء الجوفي وتصريفه نظامًا عابرًا غير مستقر.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-1 · ص 147",
+   "quote": "Most methods for estimating drain spacing are empirical and were developed to meet specific characteristics of a particular area. Some methods are based on assumptions of steady-state flow conditions where the hydraulic head does not vary with time. Other methods assume transient flow conditions where the hydraulic head changes with time. The very nature of precipitation and irrigation practices dictates that storage and discharge of ground water follow a transient or nonsteady-state flow regimen."
+  },
+  {
+   "id": "V13.7.012",
+   "type": "spec",
+   "title": "طريقة الجريان العابر — تطوير مكتب الاستصلاح في الخمسينيات",
+   "body": "في الخمسينيات طوّر مكتب الاستصلاح طريقة لتقدير تباعد المجاري مبنية على ظروف الجريان العابر، تربط سلوك منسوب الماء الجوفي بالزمن وبتباعد المجاري. وصحة الطريقة يبيّنها التقارب الوثيق بين التباعد وقيم الهبوط الفعلية وبين القيم المتوقعة.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-2 · ص 147",
+   "quote": "In the 1950's, the Bureau of Reclamation developed a method for estimating drain spacing based on transient flow conditions that relates the behavior of the water table to time and drain spacing. The validity of this method is demonstrated by the close correlation between actual spacing and drawdown values, and the corresponding predicted values."
+  },
+  {
+   "id": "V13.7.013",
+   "type": "formula",
+   "title": "عمق الجريان D = d + y₀/2",
+   "body": "عمق الجريان هو متوسط عمق الجريان الذي ينقل الماء إلى المجرى. وكما في الشكل ٥-٤، فإن D يساوي المسافة من الطبقة الحاجزة إلى المجرى، زائد نصف المسافة من المجرى إلى منتصف منسوب الماء الجوفي في بداية أي فترة تصريف: D = d + y₀/2.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-4(f) · ص 154",
+   "quote": "The flow depth is the average flow depth transmitting water to the drain. As shown on figure 5-4, D is equal to the distance from the barrier to the drain, plus one-half the distance from the drain to the midpoint water table at the beginning of any drainout period, D = d + y0/2."
+  },
+  {
+   "id": "V13.7.014",
+   "type": "spec",
+   "title": "حدود استخدام منحنى الشكل ٥-٤: d/y₀ ≤ ٠٫١٠ و≥ ٠٫٨٠",
+   "body": "الاشتقاق النظري لحالة وجود المجاري أعلى الطبقة الحاجزة بُني على افتراض أن المسافة من المجرى إلى الحاجز d كبيرة بالمقارنة بارتفاع منتصف منسوب الماء الجوفي y₀. وفي التحقق من صلاحية الشكل ٥-٤ دلت الدراسات على أنه عندما d/y₀ ≤ ٠٫١٠ تُجرى حسابات التباعد كأن المجاري على الحاجز، وعندما d/y₀ ≥ ٠٫٨٠ تُجرى كأن المجاري أعلى الحاجز. ويمكن رسم عائلة منحنيات بين المنحنيين أو استخدام برنامج حاسب لقيم d/y₀ بين ٠٫١٠ و٠٫٨٠، لكن الحاجة إلى أي من هذين التحسينين في التطبيق العملي غير ضرورية.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-4(f) · ص 154",
+   "quote": "In verifying the applicability of figure 5-4, studies have indicated when d/y0 ≤ 0.10, the spacing computations should be made as if the drains were located on the barrier, and when d/y0 ≥ 0.80, the computations should be made as if the drains were located above the barrier."
+  },
+  {
+   "id": "V13.7.015",
+   "type": "spec",
+   "title": "تباعد المجاري L يُحلّ بالمحاولة حتى الاتزان الديناميكي",
+   "body": "تباعد المجاري L هو المسافة بين مجاري متوازية، لكنه لا يُحسب مباشرة بهذه الطريقة: قيم L يجب أن تُفرَض حتى يُسفِر الحل بالمحاولة والخطأ عن تراكم سنوي لمنسوب الماء الجوفي وانحدار يتعادلان في حدود مقبولة. وهذه الحالة الناتجة تُعرَّف بأنها حالة اتزان ديناميكي.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-4(g) · ص 154",
+   "quote": "Values of L must be assumed until a solution by trial and error results in annual water table buildup and decline that will offset each other within acceptable limits. This resulting condition is defined as a state of dynamic equilibrium."
+  },
+  {
+   "id": "V13.7.016",
+   "type": "spec",
+   "title": "تصحيح التقارب لهوخود — العمق المكافئ d′",
+   "body": "عندما يتجه الماء الجوفي نحو المجرى يتقارب قرب المجرى، وهذا التقارب يسبب فقدًا في العمود في نظام الماء الجوفي ويجب حسابه في تباعد المجاري؛ فالشكل ٥-٤ لا يحسب فقد التقارب عندما يكون المجرى أعلى الحاجز، والتباعد المستخرج منه يكون أكبر من اللازم. وطريقة حساب فقد التقارب التي طوّرها المهندس الهولندي هوخود تعتبر الفقد في العمود اللازم للتغلب على التقارب داخل حساب التباعد الأساسي، ب استخدام عمق مكافئ d′ بدل العمق المقيس d في حساب D = d + y₀/2.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-5 · ص 154",
+   "quote": "A method of accounting for convergence loss, developed by the Dutch engineer Hooghoudt, considers the loss in head required to overcome convergence in the primary spacing calculation. His method accounts for this head loss by using an equivalent depth, d', to replace the measured depth, d, in the calculation of D = d + y0/2."
+  },
+  {
+   "id": "V13.7.017",
+   "type": "worked-example",
+   "title": "مثال محلول: ١٤٢ مترًا بالحالة المستقرّة مقابل ١٢٥ مترًا بالجريان العابر",
+   "body": "بمعادلة دونان: L² = (4)(3.05)(1.49)/0.0009 = ٢٠٢٠٠ م² (٢١٧٠٠٠ قدم²)، ومنها L = ١٤٢ مترًا (٤٦٦ قدمًا)، مقابل ١٢٥ مترًا (٤١٠ أقدام) بطريقة الجريان العابر في القسم ٥-٩. والمثال يبيّن أن الطريقتين لا تعطيان نفس التباعد.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-11 · ص 171",
+   "quote": "L2 = (4)(3.05)(1.49)/0.0009 = 20,200 m2 (217,000 ft2) and L = 142 meters (466 feet) as compared to 125 meters (410 feet) by the transient flow method in section 5-9."
+  },
+  {
+   "id": "V13.7.018",
+   "type": "spec",
+   "title": "الحالة المستقرّة للتقدير السريع فقط — والتباعد الضيق غير صالح",
+   "body": "الطريقة المستقرّة لا تعطي بالضرورة نفس تباعد طرق الجريان العابر، وهذا متوقع لأن Qd قيمة تجريبية. لكنها تعطي تباعدًا قريبًا بدرجة معقولة للاستخدام في التقديرات السريعة أو كتقريب أول جيد لطريقة الجريان العابر. والتباعدات الضيقة جدًا المحسوبة بالطريقة المستقرّة وُجدت غير صالحة بسبب مشكلات في الافتراض الأساسي لظروف الاستقرار. والتباعدات الناتجة عنها يجب تصحيحها للتقارب بالطرق الموصوفة في القسم ٥-٥.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-11 · ص 171",
+   "quote": "The previous examples show that the steady-state method does not necessarily result in the same drain spacings as the transient flow methods. Because Qd is an empirical value, this result is expected. The steady-state method does, however, give spacings which are reasonably close for use where quick estimates are needed or as good first approximations for the transient flow method. Very narrow spacings calculated by the steady-state method have been found invalid because of problems with the basic assumption of steady-state conditions. The drain spacings obtained using the steady-state method should be corrected for convergence, using the methods previously described in section 5-5."
+  },
+  {
+   "id": "V13.7.019",
+   "type": "formula",
+   "title": "تصريف المجاري المتباعدة — معادلتان: أعلى الحاجز وعلى الحاجز",
+   "body": "تصريف المجاري المتباعدة يُحسب بمعادلتين: للمجاري أعلى الطبقة الحاجزة qp = 2πK·y₀·D / (86400·L)، وللمجاري على الحاجز qp = 4K·H² / (86400·L). وqp تصريف الجانبين لكل وحدة طول من المجرى بالمتر المكعب في الثانية لكل متر (أو القدم المكعبة في الثانية لكل قدم)؛ وy₀ أو H أقصى ارتفاع لمنسوب الماء الجوفي فوق بطن المجرى بالمتر (أو القدم)؛ وK متوسط التوصيل الهيدروليكي الموزون لقطاع التربة بين أقصى منسوب وبين الحاجز أو المجرى بالمتر (أو القدم) في اليوم؛ وD متوسط عمق الجريان.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-12 · ص 171",
+   "quote": "qp = 2πKy0D / 86,400L (for drains above a barrier) ... qp = 4KH2 / 86,400L (for drains on a barrier)"
+  },
+  {
+   "id": "V13.7.020",
+   "type": "spec",
+   "title": "تبطين القناة يقلل متطلبات الصرف ولا يلغي الرشح",
+   "body": "في مرحلة تخطيط مشروع الري يجب النظر في أثر الرشح من القنوات والترع غير المبطنة على متطلبات الصرف؛ فإذا كانت البطانة لازمة ولم تُنفَّذ فقد تُحتاج مجارٍ إضافية لحماية المحاصيل المجاورة. ولتقييم فوائد تقليل الرشح إلى الماء الجوفي يجب معرفة مقدار هذا الرشح، ويمكن تحديد أثر التبطين على متطلبات الصرف وعمل مقارنة تكلفة بين تبطين القناة وإنشاء المجاري. ومتطلبات الصرف قد تنقص بالتبطين وقد تُلغى في بعض الحالات. لكن التبطين لا يسمح بافتراض أن الرشح انتهى، لأن أفضل بطانة تسمح عادةً ببعض الرشح؛ وأثر التبطين يعتمد على قدرة التكوين على توصيل الماء بالنسبة لمعدلات الرشح.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-13 · ص 173",
+   "quote": "The drainage requirement may be reduced by lining the canals and in some instances may be eliminated. Lining of a canal does not permit the assumption that seepage is eliminated because even the best lining usually permits some seepage. The effect of canal lining on the drainage requirement will depend upon the capability of the formation to convey water in relation to the seepage rates."
+  },
+  {
+   "id": "V13.7.021",
+   "type": "formula",
+   "title": "التصريف الكلي للمجرى = رشح عميق + تدفق من الخارج",
+   "body": "تُصمَّم المجاري على مجموع الإضافات: q = qp + qu، حيث q وحدات التصريف الحجمية لكل وحدة زمن لكل وحدة طول من المجرى، وqp التدفق الناتج عن الرشح العميق، وqu التدفق الناتج عن تدفق باطني من خارج المنطقة أو عن رشح من مسطحات مائية سطحية.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-13 · ص 173",
+   "quote": "q = qp + qu (5) ... q = cubic units of flow per unit of time per unit length of drain; qp = flow in above units due to deep percolation; and qu = flow in above units due to underflow from outside the area or due to seepage from surface water bodies."
+  },
+  {
+   "id": "V13.7.022",
+   "type": "formula",
+   "title": "تصريف مجرى التجميع Q = q·L وصلاحيته لمساحة تُروى في يومين",
+   "body": "تصريف q في المعادلة ٥، المحدَّد لكل وحدة طول من الماسورة، يُستخدم في المعادلة Q = q·L حيث Q التصريف بوحدات حجمية في الثانية عند نهاية ماسورة طولها L. وهذه المعادلة صالحة لطول ماسورة L يخدم مساحة يمكن ريّها في نحو يومين. وإذا كانت q أقصى معدل تصريف لكل وحدة طول، فالمعادلة تعطي التصريف لفترة ارتفاع المنسوب فقط، وفي أي وقت آخر يكون معدل التصريف أقل من الأقصى.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-13 · ص 173",
+   "quote": "The discharge q in equation 5, determined for each unit length of pipe, can be used in the formula Q = qL, where Q is the discharge in cubic units per second at the end of a pipe L units long. This formula for Q is applicable for a length of pipe, L, which serves an area that can be irrigated within about 2 days."
+  }
+ ],
+ "13/ch08": [
+  {
+   "id": "V13.8.001",
+   "type": "spec",
+   "title": "مقاومة مواسير الصرف — معامل أمان ١٫٥ والأحمال بمعادلة مارستون",
+   "body": "بما أن المجاري المغلقة في الأراضي المروية تُوضع عادةً على عمق معتبر تحت سطح الأرض، فقدرة الماسورة على حمل حمل الردم اعتبار مهم. والخرسانة والطين يُصنعان بعدة مقاوميات، فتصميم المقاومية الصحيحة ضروري لضمان دوام المجرى وللاستخدام الاقتصادي للماسورة. والأحمال في الشكل ٥-٢٧ مبنية على معادلة مارستون كما في الشكل ٥-٢٩، وعروض الخنادق تُقاس عند أعلى الماسورة وتُستخدم سواء كانت جوانب الخندق رأسية أو مائلة. ويُستخدم معامل أمان ١٫٥ لتحديد مقاومية ماسورة الخرسانة أو الطين المطلوبة عندما تُحدَّد المقاوميات بالاختبار الفيزيائي.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-46(a) · ص 229",
+   "quote": "The loads are based on Marston's formula as shown on figure 5-29. Note that trench widths are measured at the top of the pipe, and these values are used whether the trench sides are vertical or sloping. A nomograph for solving the Marston formula for rigid pipe is given on figure 5-28. A safety factor of 1.5 should be used to determine the strength of concrete or clay pipe required when strengths are determined by physical testing."
+  },
+  {
+   "id": "V13.8.002",
+   "type": "spec",
+   "title": "ماسورة بغير غلاف حصوي = ٧٥٪ من قيم الجدول فقط",
+   "body": "الجدول ٥-٩ يعطي مقاومة السحق المسموحة لمختلف المواسير الموضوعة في غلاف حصوي. أما الماسورة غير الموضوعة في غلاف حصوي فيُستخدم ٧٥ بالمئة فقط من هذه القيم. والقيم الجدولية تفترض أن ينتج عن الغلاف الحصوي فراش من الدرجة C، وهو فراش مشكَّل ملائم للجزء السفلي من الماسورة؛ وإذا توفّر فراش من درجة أخرى يمكن تعديل القيم الجدولية وفقًا لذلك.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-46(b) · ص 229",
+   "quote": "Table 5-9 shows the allowable crushing strength of various pipe laid in a gravel envelope. For pipe not laid in a gravel envelope, only 75 percent of these values should be used. The tabular values shown in table 5-9 assume that a class C bedding will result when using a gravel envelope."
+  },
+  {
+   "id": "V13.8.003",
+   "type": "worked-example",
+   "title": "مثال محلول: ماسورة ٢٥٠ مم تحت ردب ٢٫٦ م — الحمل ٢١٨٩ كجم/م",
+   "body": "مثال من الدليل: ماسورة خرسانية بقطر ٢٥٠ مم (١٠ بوصات) وعمق ردم فوقها ٢٫٦ م (٨٫٦ قدم). ولماسورة ٢٥٠ مم بغلاف حصوي ١٠٠ مم (٤ بوصات) يكفي خندق بعرض ٦١٠ مم (٢٤ بوصة)، لكن الأرض غير مستقرة، فقُدِّر عرض خندق ٠٫٨ م (٢٫٥ قدم) عند أعلى الماسورة، ومادة الردم تربة سطحية مشبعة بوزن ١٧٦٠ كجم/م³ (١١٠ رطل/قدم³). ومن الشكل ٥-٢٧، لغطاء ٢٫٦ م (٨٫٥ قدم) يكون الحمل: (1990)(1.1) = ٢١٨٩ كجم لكل متر طولي (١٤٧٢ رطل لكل قدم طولي).",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-46 · ص 229",
+   "quote": "From figure 5-27, for a 2.6-meter (8.5-foot) cover, the load is: (1990)(1.1) = 2,189 kilograms per linear meter (1,472 pounds per linear foot)"
+  },
+  {
+   "id": "V13.8.004",
+   "type": "spec",
+   "title": "الردم: ٠٫٣ م فوق الغلاف · خندق مفتوح ≤٣٠٠ م · صخور >١٣٠ مم ممنوعة",
+   "body": "يُوضع نحو ٠٫٣ متر (قدم واحد) من الردم بعناية فوق الغلاف قبل بدء أعمال الردم العامة، لضمان ألا يسقط الردم مباشرة على الغلاف الحصوي فيسبب إزاحة الماسورة أو انهيارها. ولا يجوز أن يكون مفتوحًا أكثر من نحو ٣٠٠ متر (١٠٠٠ قدم) من الخندق في أي وقت، ويُقلَّل هذا الطول في الترب غير المستقرة إلى ٨ أمتار (٢٥ قدمًا) أو أقل. ولا تُسمح صخور أكبر من ١٣٠ مم (٥ بوصات) في القطر داخل ٠٫٣ متر (قدم) فوق الماسورة، ولا كتل تراب متجمدة داخل ١٫٢ متر (٤ أقدام) فوقها.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-42 · ص 226",
+   "quote": "About 0.3 meter (1 foot) of fill should be carefully placed over the envelope before starting the general backfilling operations. This procedure ensures that backfill material does not drop directly onto the gravel envelope causing pipe displacement or failure. No more than about 300 meters (1,000 feet) of trench should be open at any one time. In unstable soils, this open trench length should be reduced to 8 meters (25 feet) or less. Rocks larger than 130 millimeters (5 inches) in diameter should not be permitted within 0.3 meter (1 foot) above the pipe, and frozen earth clods should not be permitted within 1.2 meters (4 feet) above the pipe."
+  },
+  {
+   "id": "V13.8.005",
+   "type": "spec",
+   "title": "الدمك تحت الطرق والمجاري — ١ متر أسفل القاع",
+   "body": "الدمك الخاص للردم غير مطلوب إلا حيث تعبر مواسير الصرف أسفل مجاري ري أو صرف سطحي أو طرق. وفي هذه المواضع يُدمك ردم التراب إلى عمق ١ متر (٣ أقدام) أسفل قاع المجرى أو جسم الطريق المعبور، ويستمر الدمك على أطوال من الخندق بحيث لا يحدث هبوط أو نحر تحت الطريق أو المجرى. وأعلى ٠٫٦ متر (قدمان) من الخندق في الحقل يُردم بتربة سطحية كانت قد عُزلت أثناء الحفر.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-42 · ص 226",
+   "quote": "Special compaction of the backfill is not required except where pipe drains cross below irrigation or surface water drainage ditches or roads. At these locations, earth backfill should be compacted to a depth of 1 meter (3 feet) below the bottom of the ditch or roadbed being crossed. The compaction should be carried for such lengths along the trench that settlement or erosion under the road or ditch will not occur."
+  },
+  {
+   "id": "V13.8.006",
+   "type": "spec",
+   "title": "المناهل — وظائفها ولا معيار ثابت لتباعدها",
+   "body": "تُوضع المناهل في مواسير الصرف لتكون صناديق وصل، ومصائد طمي ورمال، وآبار مشاهدة، ومنشآت قياس تصريف، ومداخل للمجرى لأعمال الصيانة، ولتسهيل تحديد موقع المجرى. ولا توجد معايير محددة لتباعد المناهل؛ وعمومًا تُستخدم عند نقاط الوصل في المجرى أو عند التغييرات الكبيرة في الاتجاه في مجاري التجميع والفروع. ولا تُشترط المناهل عند كل وصلة من مجاري التخفيف أو الاعتراض المتقاربة (أقل من ٢١٠ أمتار / ٧٠٠ قدم)، ولا تُستخدم عادةً عند تغيّر الميل إذا صار الميل أشد.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-43 · ص 226",
+   "quote": "Manholes are located in pipe drains to serve as junction boxes, silt and sand traps, observation wells, discharge measurement facilities, entrances to the drain for maintenance, and to permit easy location of the drain. There are no set criteria for the spacing of manholes. In general, a manhole should be used at junction points on a drain or at major changes in alignment on collector and suboutlet drains. Manholes are not required at every junction of closely spaced [less than 210 meters (700 feet)] relief or interceptor drains or collector drains."
+  },
+  {
+   "id": "V13.8.007",
+   "type": "spec",
+   "title": "منسوب غطاء المنهل: ٣٠٠ مم إلى ٦٠٠ مم فوق سطح الأرض",
+   "body": "تمتد المناهل بحد أدنى ٣٠٠ مم (١٢ بوصة) وحد أقصى ٦٠٠ مم (٢٤ بوصة) فوق سطح الأرض الطبيعية لتسهيل التعرف عليها، وتُوضع في صفوف الأسوار أو في مواضع بعيدة عن الطريق إن أمكن. ولا يُشترط منهل أو فتحة تنظيف عند الطرف الأعلى من الخط، لكن يجب سدّ هذا الطرف، ويُسجَّل موضع الطرف المسدود في دفاتر الحقل وفي المخططات التنفيذية.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-43 · ص 226",
+   "quote": "Manholes should extend a minimum of 300 millimeters (12 inches) and a maximum of 600 millimeters (24 inches) above the natural ground surface for easy recognition. They should be placed in fence rows or at other out-of-the-way locations if at all possible. Neither a manhole nor a cleanout is required at the upper end of a line, but this end of the line must be plugged."
+  },
+  {
+   "id": "V13.8.008",
+   "type": "spec",
+   "title": "قاع المنهل ٤٥٠ مم أسفل ماسورة الصرف — مصيدة الرواسب",
+   "body": "يجب أن يكون قاع المنهل نحو ٤٥٠ مم (١٨ بوصة) أسفل قاع ماسورة التصريف، لتكوين مصيدة تلتقط أي مخلفات قد تدخل الخط. وعند إتمام مجرى جديد تُنظَّف كل المصائد وتُركَّب أغطية المناهل، وتُنظَّف المصائد دوريًا كبند صيانة.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-43 · ص 227",
+   "quote": "The base of the manhole should be about 450 millimeters (18 inches) below the bottom of the effluent pipe to form a trap that will catch any debris that may enter the line. Upon completion of a new drain, all traps should be cleaned out and the manhole covers set. Traps should also be cleaned periodically as a maintenance item."
+  },
+  {
+   "id": "V13.8.009",
+   "type": "spec",
+   "title": "تعويض فواقد العمود في المنهل — وأرض المستوية تكسر القاعدة",
+   "body": "لتعويض فواقد العمود داخل المنهل، جرت العادة على توفير هبوط في منسوب البطن بين ماسورتي الدخول والخروج. والممارسة مُرضية لكنها غير لازمة تمامًا، وأحيانًا تخلق مشكلات في الأراضي المستوية حيث يجب أن تكون خطوط الميل أكبر من ميول سطح الأرض. وفي هذه الحالة يمكن وضع أعلى ماسورتي الدخول والخروج على نفس المنسوب: فإذا أظهرت بيانات التصميم أن ماسورة الدخول على سعتها الكاملة عند المنهل، يُزاد مقاس ماسورة الخروج فيتوفر الهبوط اللازم في الماسورة الأكبر. وإذا لم يكن تغيير المقاس لازمًا عند المنهل، فلا ماسورة منهما على سعتها الكاملة، ويبقى فقد العمود القليل المطلوب متاحًا في السعة غير المستخدمة.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-43 · ص 227",
+   "quote": "To compensate for the head losses within a manhole, the general practice has been to provide a drop at the invert elevation between the inlet and outlet pipes. This practice is satisfactory but not absolutely necessary and sometimes creates problems on level lands where the gradelines have to be greater than the gradients of the land surface. For this condition, the top of the inlet and outlet pipes can be placed at the same elevation."
+  },
+  {
+   "id": "V13.8.010",
+   "type": "spec",
+   "title": "المداخل السطحية — مصب شبكي ذاتي التنظيف وأحواض ترسيب",
+   "body": "عمومًا لا يُسمح للماء السطحي بدخول مجرى مغلق، لكن في بعض الحالات قد يلزم التخلص من كميات صغيرة من الماء السطحي بهذه الطريقة، وحتى حينها تُتخذ احتياطات خاصة لإزالة حمل الحشائش والطمي. وقد يسمح الوضع الطبوغرافي بأن يصب مجرى مفتوح مباشرة في المجرى المغلق، لكن الأكثر شيوعًا أن يصب في منهل. وفي الحالتين تُتخذ كل احتياطة ممكنة لمنع دخول مادة قد تسدّ المجرى المغلق؛ والحد الأدنى أن يُركَّب مصب شبكي ذاتي التنظيف في المجرى المفتوح يمنع دخول الصخور الكبيرة والأخشاب والمخلفات، ويُوفَّر حوض ترسيب إذا كان الماء يحمل كميات معتبرة من الطمي.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-44 · ص 227",
+   "quote": "In general, surface water should not be allowed to enter a closed drain. In some instances, however, it may be necessary to dispose of small amounts of surface water in this manner. Even then, special precautions should be taken to remove weed and silt load from the surface water."
+  },
+  {
+   "id": "V13.8.011",
+   "type": "spec",
+   "title": "منشأ المخرج — ٣٫٦ إلى ٤٫٦ م مواسير CMP وشبكة ضد القوارض",
+   "body": "طرف المخرج للمجرى المغلق، إن لم يُحمَ جيدًا، يُنحَر بفعل ماء التصريف؛ وهذا النحر يجعل المجرى يخرج عن المنسوب والاتجاه الصحيحين ويخلق مشكلات صيانة مكلفة، وقد يحدث انسداد كامل للمخرج أيضًا. ولمنع الخروج عن الاتجاه يُوضع ٣٫٦ إلى ٤٫٦ متر (١٢ إلى ١٥ قدمًا) من مواسير CMP ثقيلة الجدار مغطاة بالأسفلت أو بالبوليمر عند طرف المخرج، وتُستخدم أيضًا مواسير البولي إيثيلين عالي الكثافة المضلعة لمخارج أنظمة الصرف. وتُركَّب شبكة على الماسورة لمنع دخول القوارض، وبعض المخارج تحتاج صمامات قلابية لمنع دخول التصريفات العالية من المجرى المفتوح إلى ماسورة الصرف.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-45 · ص 227",
+   "quote": "To prevent misalignment, 3.6 to 4.6 meters (12 to 15 feet) of heavy-gauge, asphalt-dipped, or polymer-coated CMP should be placed at the outlet end of closed drains. Corrugated, high-density polyethylene pipe is also used for drain system outlets. A screen should be placed on the pipe to keep rodents from entering. Some drain outlets require flap valves to keep high flows in the open drain from entering the pipe drain."
+  },
+  {
+   "id": "V13.8.012",
+   "type": "spec",
+   "title": "أقل قطر مسموح ١٠٠ مم — ولا يُستخدم إلا في أعالي الخط",
+   "body": "تُصمَّم ماسورة الصرف على الجريان ممتلئة، باستخدام معادلات الإضافة الجوفية في القسمين ٥-١٢ و٥-١٣. ولا يُنصح بماسورة قطرها الداخلي أقل من ١٠٠ مم (٤ بوصات)، ومقاس ١٠٠ مم يُستخدم فقط في الأعالي العليا من المجرى التي لن تكون لها متطلبات مستقبلية للتوسعة أو التفرعات.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-47 · ص 237",
+   "quote": "Using the formulas for ground-water accretion given in sections 5-12 and 5-13, the pipe drain is designed to run full. Pipe with less than a 100-millimeter (4-inch) inside diameter is not recommended. The 100-millimeter (4-inch) size should be used only in the upper reaches of a drain that will not have future requirements for extensions or branches."
+  },
+  {
+   "id": "V13.8.013",
+   "type": "spec",
+   "title": "معامل مانينج n يتغير بالقطر: ٠٫٠١٥ حتى ٣٠٠ مم · ٠٫٠١٨ · ٠٫٠٢٠",
+   "body": "تُحدَّد مقاسات المواسير بحسابات تشمل التصريف المطلوب والميل الهيدروليكي، وبمعرفة التصريف المطلوب وميل الخط يُستخرج المقاس من منحنيات الشكل ٥-٣١ المبنية على معادلة مانينج بالمعادلة ١٤ في القسم ٥-١٨ بمعامل n = ٠٫٠١٥. وهذه القيمة مُرضية للمجاري المنشأة من الخرسانة والطين والبلاستيك المضلع حتى قطر نحو ٣٠٠ مم (١٢ بوصة). وتزداد قيم n للمواسير البلاستيكية المضلعة الأكبر: ٠٫٠١٨ لمقاسي ٣٠٠ و٣٧٥ مم (١٢ و١٥ بوصة)، و٠٫٠٢٠ لمقاسي ٤٥٠ و٦٠٠ مم (١٨ و٢٤ بوصة).",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-47 · ص 237",
+   "quote": "These curves are based on Manning's formula, equation (14) in section 5-18, using n = 0.015. This value has been found satisfactory for drains constructed with concrete, clay, and corrugated plastic pipe up to about 300-millimeter (12-inch) diameter. Manning's n values should be increased for larger diameter corrugated plastic pipe. An n value of 0.018 is recommended for 300- and 375-millimeter (12- and 15-inch) pipe and an n value of 0.020 for 450- and 600-millimeter (18- and 24-inch) pipe."
+  },
+  {
+   "id": "V13.8.014",
+   "type": "spec",
+   "title": "شدّ المواسير المضلعة ١٥٪ يسبب الانهيار والمواصفات تحدّه بـ٥٪",
+   "body": "الأحمال الواردة تفترض وضع الماسورة دون أي شدّ للتضليع. وقد لوحظ أن شدًّا بنسبة ١٥ بالمئة يسبب انهيار الماسورة عندما تكون الجساءة أكثر من ضعف ما تحدده مواصفات مكتب الاستصلاح. ومواصفات المكتب تحدّ شدّ الماسورة عند التركيب بأقل من ٥ بالمئة.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-47 · ص 237",
+   "quote": "The above loadings assume that the pipe is laid without any stretching of the corrugations. Fifteen percent stretch has been observed to cause collapse of the pipe when the stiffness was more than double that specified by Reclamation specifications. Reclamation specifications limit stretching of pipe upon installation to less than 5 percent."
+  },
+  {
+   "id": "V13.8.015",
+   "type": "table",
+   "title": "مثال حساب مقاسات المواسير — من ٦ بوصات إلى ١٠ بوصات",
+   "body": "الجدول ٥-١٠ مثال حساب مقاسات مواسير لمشروع Upper John Day، نظام الصرف Member 26-13-34 D، بتاريخ ١١ مايو ١٩٩٢. أعمدة الجدول: المحطات · الطول · معدل الإضافة · الإضافات للطول المحدد · مجموع الإضافات حتى الطرف السفلي · الميل · مقاس الماسورة بالبوصة من الشكل ٥-٣١ب. ومقاسات المواسير في المثال: ٦ بوصات في أربعة أطوال، ثم ٨ بوصات، ثم ١٠ بوصات عند الطرف السفلي.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · جدول 5-10 · ص 238",
+   "quote": "Table 5-10.--Sample pipe-sizing computation. Project Upper John Day - Drain System Member 26-13-34 D. Date May 11, 1992 - Computed by GDS"
+  },
+  {
+   "id": "V13.8.016",
+   "type": "spec",
+   "title": "سعة المواسير — نصف ممتلئة إذا صبّ فيها مجرى مفتوح",
+   "body": "سعة مواسير الصرف يجب أن تكون عادةً كافية لحمل الإضافة الجوفية فقط. أما مواسير التجميع والمخارج فيجب أن تحمل أيضًا التصريفات الواصلة إليها من مجارٍ أخرى. وفي الحالة النادرة التي تصبّ فيها مجارٍ مفتوحة في مواسير صرف، تُصمَّم المواسير على الجريان نصف ممتلئ فقط، شاملًا التصريف القادم من المجاري المفتوحة.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-48 · ص 238",
+   "quote": "The capacity of pipe drains usually has to be sufficient to carry ground-water accretion only. Collector and outlet pipe drains must, of course, also carry the flows delivered to them by other drains. In the rare case where open drains discharge into pipe drains, the pipe drains should be designed to run only half full, including the flow from the open drains."
+  },
+  {
+   "id": "V13.8.017",
+   "type": "spec",
+   "title": "حوض التجميع ومحطة الضخ — حفر ٢٫٧ إلى ٣ م ورفع ١٫٢–١٫٥ م",
+   "body": "مناطق كثيرة تحتاج صرفًا ولا يوجد لها مخرج بالجاذبية، ويمكن صرفها بمحطات ضخ بتكلفة معقولة، كما تُستخدم محطات الضخ لتوفير ميل كافٍ في أنظمة المواسير. والمجاري تُحفر بعمق ٢٫٧ إلى ٣ أمتار (٩ إلى ١٠ أقدام) بتكلفة اقتصادية، لكن التكلفة تزيد بسرعة للأعماق الأكبر؛ وبحفر المجاري إلى نحو ٣ أمتار (١٠ أقدام) ثم رفع الماء ١٫٢ أو ١٫٥ متر (٤ أو ٥ أقدام) تتوفر ميول كافية في المساحات الكبيرة المستوية. وخطوات تصميم حوض التجميع ومحطة الضخ: (أ) تحديد أقصى تدفق داخل إلى الحوض · (ب) تحديد مقدار التخزين المطلوب · (ج) تحديد معدل الضخ · (د) تحديد مناسيب البدء والتوقف والتصريف · (هـ) تحديد نوع التخزين المطلوب · (و) اختيار المضخة ووحدة الطاقة.",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-49 · ص 238",
+   "quote": "Drains can be excavated 2.7 to 3 meters (9 to 10 feet) deep at an economical cost, but the cost increases rapidly for greater depths. By excavating drains to about 3 meters (10 feet) and then pumping the water up 1.2 or 1.5 meters (4 or 5 feet), adequate grades can be obtained in large, flat areas."
+  }
+ ],
+ "13/ch09": [
+  {
+   "id": "V13.9.001",
+   "type": "procedure",
+   "title": "املأ القناة ببطء — الموجات الكبيرة تنحر مقطع القناة",
+   "body": "تشغيل القناة تشغيلًا سليمًا أساسي في توصيل الماء ومنع الانهيارات؛ والأهم استخدام السدادات والمحابس والمصارف للحفاظ على عمق الماء وللتصريف، وملء القنوات وتفريغها ببطء لمنع الأضرار. والملء السريع يسبب موجات كبيرة تُحدث نحرًا في مقطع القناة، أما الملء البطيء فيساعد على التأكد من أن العناصر الجديدة تعمل كما صُمِّمت.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · ص 7 · Filling the Canal",
+   "quote": "Filling the canal too fast can cause large waves that can cause scour damage to the canal prism. Filling slowly will help you ensure new features are performing as intended."
+  },
+  {
+   "id": "V13.9.002",
+   "type": "checklist",
+   "title": "أربعة أشياء تُراقبها وأنت تملأ القناة",
+   "body": "أثناء ملء القناة تُراقب أربعة أشياء: رشح من جسر القناة أو من خارجه · نبع (boil) خارج جسر القناة · دوامات في القناة · حركة موجية أسفل البوابات الرأسية (headgates).",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · ص 7 · Filling the Canal",
+   "quote": "Seepage from or outside of the canal embankment · Boils outside of the canal embankment · Whirlpools in the canal · Wave action downstream from the headgates."
+  },
+  {
+   "id": "V13.9.003",
+   "type": "procedure",
+   "title": "افتح بوابات المأخذ ببطء حتى لا تتجاوز الاضطرابات منشأ السدّ",
+   "body": "تُفتح بوابات المأخذ (headwork gates) دائمًا ببطء بحيث لا تكتسح الاضطرابات ما بعد منشأ السدّ (check structure). ومنشآت حماية القناة مصمَّمة لاستيعاب الاضطراب الناتج عن تغيّر سرعة الماء أو العمق أو مسارات الجريان.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · ص 7 · Filling the Canal",
+   "quote": "Always open headwork gates slowly so that turbulence does not sweep beyond the check structure. Canal protective structures are designed to accommodate turbulence from changing water velocity, depth, or flow paths."
+  },
+  {
+   "id": "V13.9.004",
+   "type": "procedure",
+   "title": "حصر كل الماء — تتبّع أين يذهب لتفسير الفواقد",
+   "body": "تتبّع أين يذهب الماء مهم جدًا لفهم الفواقد أو الاستخدامات غير المصرَّح بها وللإبلاغ عنها، بما يساعد على إنشاء نظام فعّال.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · ص 13 · Accounting for All Water",
+   "quote": "Tracking where the water goes is extremely important to understand and report the losses or unauthorized water uses to help create an effective system."
+  },
+  {
+   "id": "V13.9.005",
+   "type": "checklist",
+   "title": "خمسة أشياء تبحث عنها في الجولات",
+   "body": "في الجولات التفتيشية تبحث عن: بوابات مفتوحة ولا يجب أن تكون مفتوحة، أو مفتوحة أكثر من اللازم · إيصال ماء إلى أراضٍ خارج حدود المشروع أو منطقة الخدمة المصرَّح بها · ريّ مساحة أكبر من المسموح · سحب زائد أو أخذ ماء أكثر من المقرَّر · مواسير أو مضخات أو خراطيم حدائق أو أنظمة جديدة تُستخدم لنقل ماء غير مصرَّح به.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · ص 13 · Accounting for All Water",
+   "quote": "Open gates when they should not be open, or gates that are open too much · Applying water to lands outside the authorized project boundaries or service area · Irrigating more acreage than allowed · Over-drafting or taking more water than allotted · New pipes, pumps, garden hoses, or other systems being used to convey unauthorized water"
+  },
+  {
+   "id": "V13.9.006",
+   "type": "spec",
+   "title": "التسليم الزائد يظلم من لم يستلم مقرَّره",
+   "body": "التسليم الزائد — إيصال ماء أكثر لبعض المستخدمين أكثر مما يجب — يغضب مستخدمين آخرين لا يستلمون الماء المقرَّر لهم. كما أن هذه المشكلات تسبب مشاكل في القنوات وتضر بجسورها.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · ص 13 · Accounting for All Water",
+   "quote": "Over delivery. Delivering more water to a few users than they should get will upset other users who are not getting their allotted water."
+  },
+  {
+   "id": "V13.9.007",
+   "type": "checklist",
+   "title": "ثلاثة أسباب للطفح فوق القناة",
+   "body": "لا تعرف متى يندفع الماء إلى نظام القناة فيسبب الطفح؛ والتدفقات غير المتوقعة من مصادر خارجية قد تتجاوز سعة القناة وتلقي رواسب فيها. والقنوات قد تطفح بسبب: أحداث عواصف · عوائق في نظام القناة · أخطاء أو تعارضات في التسليم أو التشغيل.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · ص 15 · Preventing Overtopping",
+   "quote": "Canals can overtop because of: Storm events · Obstructions in the canal system · Delivery/operational errors or conflicts"
+  },
+  {
+   "id": "V13.9.008",
+   "type": "spec",
+   "title": "استمرار الطفح ينحر الجسر ويسبب انهيارات",
+   "body": "إلى جانب إهدار الماء وإغراق الممتلكات، فإن استمرار الطفح يمكن أن ينحر جسر القناة ويسبب انهيارات.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · ص 15 · Preventing Overtopping",
+   "quote": "Aside from wasting water and flooding property, if overtopping continues, it can erode the embankment and cause failures."
+  },
+  {
+   "id": "V13.9.009",
+   "type": "spec",
+   "title": "حجم ماء العاصفة يعتمد على خصائص الحوض وشدة العاصفة",
+   "body": "حجم الماء الداخل إلى نظام القناة من عاصفة يعتمد على: الخصائص الفيزيائية لحوض التصريف (من أين يمكن أن يجري الماء على منحدر ويدخل القناة؟) · شدة العاصفة. فثلاث بوصات مطر تُسكب في ساعات قليلة قد تسبب ضررًا أكبر من مطر موزَّع بلطف على يومين.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · ص 15 · Preventing Overtopping",
+   "quote": "The volume of water entering the canal system from a storm depends on: The watershed's physical characteristics (Where can water run down a hillside and into a canal?) · The storm's intensity. (Three inches of rain dumped in a few hours may cause more damage than a rain gently spread out over a couple of days.)"
+  },
+  {
+   "id": "V13.9.010",
+   "type": "checklist",
+   "title": "أبقِ القناة والمصرف خاليين لينقل الماء",
+   "body": "لضمان أن القنوات والمصارف تحمل الماء: أزل العوائق · نظّف المصافي الشبكية (trashracks) ليستمر الماء في الجريان · احفر الجرف (dredge) أحيانًا لإزالة الرواسب والحشائش الزائدة · إذا كانت القنوات تنحر أو تنهار (sloughing) فقد يلزم تدعيم بالحجر (riprap) أو أنواع حماية أخرى.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · ص 37 · Keep Canals and Wasteways Clear",
+   "quote": "Clear obstructions. · Clean trashracks so water continues to flow. · Occasionally dredge to remove excessive sedimentation and vegetation. · If channels are eroding or sloughing, then riprap or other types of protection may be needed."
+  },
+  {
+   "id": "V13.9.011",
+   "type": "spec",
+   "title": "اختراقات الماسورة تُمرّر الماء خارجها وتنحر الجسر من الداخل",
+   "body": "المصارف والمحابس والبرابخ ومواسير المخارج والعبّارات تحت/فوق السحّابات وغيرها من معابر القنوات قد تسبب مشكلات: فأثناء العواصف قد توجّه ماء العاصفة إلى القنوات، وإذا لم تستطع القنوات حمل هذا الماء الزائد فقد تطفح. كما أن اختراقات المواسير توفّر مواضع يجري فيها الماء أو «يتسرب بأنبوبية» على السطح الخارجي للماسورة فيسبب نحرًا داخليًا في جسر القناة.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · ص 37 · Monitor Drains, Pipes",
+   "quote": "During storm events, they can direct storm water into the canals. If canals can't handle that extra water, they may overtop."
+  },
+  {
+   "id": "V13.9.012",
+   "type": "procedure",
+   "title": "راقب أنماط الجريان — الاضطراب المعتبر علامة انسداد أو انهيار",
+   "body": "لاحظ أنماط الجريان وراقب التغيّرات في التصريف التي قد تدل على عوائق تحت الماء أو على انهيار، مثل اضطراب معتبر.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · ص 37 · Keep Canals and Wasteways Clear",
+   "quote": "Notice the flow patterns. Watch for changes in flows that might signal underwater obstructions or failure, such as significant turbulence."
+  },
+  {
+   "id": "V13.9.013",
+   "type": "spec",
+   "title": "ماء خارج = ماء داخل ناقص التسليمات والفواقد",
+   "body": "ماء خارج يساوي ماء داخل ناقص التسليمات والفواقد. ويُعمل مع مسؤول الماء (watermaster) والمشرف لإدارة التدفقات وتخطيط التسليمات بحيث يبقى عمق الماء في أطوال القناة ثابتًا. وتُستخدم البوابات والمحابس والمصارف للتحكم في الماء الداخل والخارج لتحقيق: إبقاء عمق الماء ثابتًا نسبيًا في كل الأطوال · تقليل ماء الذيل أو الهدر · استخدام المحابس والمصارف عند الحاجة لتصريف الماء من الأطوال السفلية إذا زاد الماء في الأطوال العليا.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · ص 10 · Operating Canal Reaches: Controls",
+   "quote": "Water out equals water in minus deliveries and losses. Work with your watermaster and supervisor to manage inflows and plan deliveries so that water depth in canal reaches remain constant."
+  },
+  {
+   "id": "V13.9.014",
+   "type": "definition",
+   "title": "الخلوص الحر — أربع وظائف في القناة",
+   "body": "الخلوص الحر (freeboard) في القناة يسمح باستيعاب جريان ماء العاصفة داخل القناة، ويوفّر سعة إضافية لحمل التدفقات الزائدة عندما لا ينفّذ المشغّلون التسليمات المتوقعة، ويحمي من الموجات العرضية التي تولّدها الريح، ويتعامل مع الآثار المحتملة لأخطاء التشغيل.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · ص 10 · Operating Canal Reaches: Freeboard",
+   "quote": "Freeboard in a canal allows stormwater flow to be accommodated within the canal, provides additional capacity to handle extra flows (when operators do not make expected deliveries), protects from occasional wind-generated waves, and handles possible effects from misoperations."
+  },
+  {
+   "id": "V13.9.015",
+   "type": "spec",
+   "title": "ماء فوق الخلوص الحر ينحر الجسر وقد يطفح",
+   "body": "الماء الذي يعلو منسوب الخلوص الحر يمكن أن يسبب نحرًا في جسر القناة وطفحًا محتملًا لها. والصورة في الدليل تُظهر تصريفًا تجاوز أعلى التبطين الخرساني فنحر جسر القناة.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · ص 10 · Operating Canal Reaches: Freeboard",
+   "quote": "Water above the freeboard can cause embankment erosion and possible overtopping of the canal."
+  },
+  {
+   "id": "V13.9.016",
+   "type": "spec",
+   "title": "دورية فحوص RO&M: كل ٦ سنوات ريفيًا و١–٣ سنوات حضريًا",
+   "body": "الفحوص الدورية للقنوات ومنشآتها حاسمة لضمان تشغيل آمن وفعّال، ولتحديد الأعمال اللازمة لصيانة القنوات وإصلاحها. ويجري مكتب الاستصلاح فحوص العمليات والصيانة (RO&M) على الأقل: كل ٦ سنوات في القنوات الريفية · كل ١ إلى ٣ سنوات في القنوات الحضرية.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · ص 51 · RO&M Examinations",
+   "quote": "Reclamation conducts RO&M examinations at least: Every 6 years on rural canals · Every 1 to 3 years on urban canals"
+  },
+  {
+   "id": "V13.9.017",
+   "type": "spec",
+   "title": "فحص جاف وفحص مائي — كل واحد يكشف ما لا يكشفه الآخر",
+   "body": "يجري المكتب نوعين من الفحص: الفحص الجاف (Dewatered/Dry) لإظهار كثير من منشآت القناة التي تكون مغمورة في غير ذلك · والفحص المائي (Watered up/Wet) لتوفير معلومات قيّمة عن ظروف الرشح وعن تشغيل القناة. والفحص يشمل داخل مقطع القناة وقمة الجسر وخارجه والمنطقة على طول قدم الجسر والمصارف والترع ومنشآت السدّ والمنشآت المرتبطة بالقناة.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · ص 51 · RO&M Examinations",
+   "quote": "Dewatered/Dry Examinations to show many canal features that would otherwise be submerged. · Watered up/Wet Examinations to provide valuable information on seepage conditions and canal operations."
+  },
+  {
+   "id": "V13.9.018",
+   "type": "spec",
+   "title": "تصنيف التوصيات ثلاث فئات بحسب شدة العيب",
+   "body": "قد يضع المكتب توصيات رسمية للعمليات والصيانة توثّق الحاجة إلى الحفاظ على السلامة الإنشائية للقناة وإطالة عمرها الخدمي، وتُصنَّف التوصيات بحسب شدة العيب: الفئة ١ — تصحيح أوجه قصور شديدة يلزم لها إجراء فوري وسريع · الفئة ٢ — معالجة مسألة مهمة لأن الإجراء مطلوب أو لازم لمنع ضرر أكبر أو تقليله · الفئة ٣ — تحسين وتطوير تسليمات الماء والصيانة في النظام.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · ص 51 · RO&M Examinations",
+   "quote": "Category 1. Correct severe deficiencies where immediate and responsive action is required. · Category 2. Address an important matter because action is required or needed to prevent or reduce further damage. · Category 3. Improve and enhance water deliveries and maintenance for the system."
+  },
+  {
+   "id": "V13.9.019",
+   "type": "spec",
+   "title": "التفريغ السريع يشرّخ التبطين ويسقطه",
+   "body": "التفريغ السريع (dewatering) يمكن أن يسبب: تشريخ ألواح التبطين الخرساني أو إزاحتها · انهيار (sloughing) ونحر مقطع القناة في القنوات ذات الجسور الترابية.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · ص 12 · Drawing Down",
+   "quote": "Rapid dewatering can: Crack or displace concrete lining panels · Cause sloughing and erosion of the canal prism in earth lined canals"
+  },
+  {
+   "id": "V13.9.020",
+   "type": "spec",
+   "title": "لماذا يشرّخ التبطين: فرق ضغط بين القناة والتربة خلف البطانة",
+   "body": "إنزال منسوب الماء في قناة مبطنة بالخرسانة بسرعة كبيرة بينما لم ينزل منسوب الماء في التربة خلف البطانة يخلق فرق ضغط بين منسوب الماء في القناة ومنسوبه في التربة. وفرق الضغط هذا خلف البطانة يسبب تشريخًا أو إزاحة للتبطين الخرساني. ولذلك تُراقب أثناء التفريغ: الرشح · التشريخ · إزاحة التبطين الخرساني — وإذا ظهرت هذه الأعراض في ظروف تفريغ عادية يُوقَف إنزال المنسوب فورًا وتُعالَج المشكلة.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · ص 12 · Drawing Down",
+   "quote": "Dropping the water level in a concrete-lined canal too quickly while the water level in the soil behind the lining has not dropped can create pressure differences between the water level in the canal and the water level in the soil. This difference in pressure behind the lining causes cracks or displacement of the concrete lining."
+  },
+  {
+   "id": "V13.9.021",
+   "type": "spec",
+   "title": "حدّ التفريغ: قدم واحدة في اليوم و٦ بوصات في الساعة",
+   "body": "تُتبع معدلات التفريغ المحددة لكل قناة إن وُجدت في إجراءات التشغيل القياسية (SOP). وفي غير ذلك فالقاعدة العملية: حدّ معدل التفريغ بما لا يزيد على قدم واحدة في اليوم وبما لا يزيد على ٦ بوصات في الساعة.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · ص 12 · Drawing Down",
+   "quote": "Follow each canal's specified dewatering rates, if provided, in the Standing Operating Procedures (SOP). Otherwise, a good rule of thumb is to limit the dewatering rate to no more than 1 foot per day and no more than 6 inches per hour."
+  }
+ ],
  "14/ch01": [
   {
    "id": "V14.1.001",
