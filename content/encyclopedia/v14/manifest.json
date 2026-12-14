@@ -23,7 +23,7 @@
   "derived"
  ],
  "chapter_count": 12,
- "card_count": 449,
+ "card_count": 450,
  "figures_dir": "figures/",
  "note": "مصدر المجلد: USBR 75 — Linings for Irrigation Canals (1976) — الإزاحة: PDF = printed + 13 حتى PDF 98 · +11 من PDF 101",
  "chapters": [
@@ -57,7 +57,7 @@
    "file": "ch04/cards.json",
    "title_ar": "تبطين الخرسانة المصبوبة ومعايير التصميم العامة",
    "title_en": "",
-   "count": 59
+   "count": 60
   },
   {
    "order": 5,

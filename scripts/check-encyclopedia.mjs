@@ -36,7 +36,7 @@ if (!argTarget || argTarget === "--all") {
   const tally = new Map();
   const reports = new Map();
   const table = [];
-  let redAll = 0, chAll = 0, numAll = 0, numCovAll = 0, numBadAll = 0;
+  let redAll = 0, chAll = 0, numAll = 0, numCovAll = 0, numBadAll = 0, numQueuedAll = 0;
   // قرار المالك (١٤ ديسمبر ٢٠٢٦): الأب بيجمع من JSON الابن، مش regex على نص.
   // فصل مردّش JSON = فصل سقط من المجموع بصمت.
   let chaptersCounted = 0; const missingJson = []; const incomplete = [];
@@ -68,6 +68,7 @@ if (!argTarget || argTarget === "--all") {
               chaptersCounted += 1;
               numAll += Number(j.numTotal4) || 0;
               numCovAll += Number(j.numCovered4) || 0;
+              numQueuedAll += Number(j.numQueued4) || 0;
               for (const k of Object.keys(basisAll)) basisAll[k] += Number((j.basisTally || {})[k]) || 0;
               for (const u of j.numBad4 || []) bad4ids.push(`${v}/${c}:${u}`);
               numBadAll = bad4ids.length;
@@ -309,11 +310,12 @@ if (!argTarget || argTarget === "--all") {
   console.log(`الإجمالي · ${chAll} · ${redAll} · ${table.reduce((a, r) => a + r.circ + r.inner, 0)} · ${table.reduce((a, r) => a + r.gap, 0)}`);
   const bands = [...tally.entries()].sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} → ${n}`).join(" · ");
     const _declared4 = Object.values(basisAll).reduce((a, b) => a + b, 0);
-  const _sum4 = numCovAll + _declared4 + debtAll + numBadAll;
+  const _sum4 = numCovAll + _declared4 + debtAll + numBadAll + numQueuedAll;
   console.log("بند ٤هـ · أرقام في المتن: " + numAll);
   console.log("       · مسنود بمصدر:        " + numCovAll);
   console.log("       · مؤلَّف معلن أصله:     " + _declared4 + " (قياس " + basisAll.own_measurement + " · خطة " + basisAll.own_plan + " · تمرين " + basisAll.exercise_data + " · محسوب " + basisAll.computed + ")");
   console.log("       · دَين مسجّل:          " + debtAll);
+  console.log("       · في الطابور المسمّى:  " + numQueuedAll + " (docs/gap-numeric-cards.csv — طابور بيتقلّص، مش إعفاء)");
   console.log("       · بلا إعلان (جديد):    " + numBadAll);
   console.log("       · المجموع: " + _sum4 + " من " + numAll + (_sum4 === numAll ? "" : " ← مش مطابق، FAIL"));
   if (_sum4 !== numAll) incomplete.push(`مجموع بنود ٤هـ ${_sum4} مش مطابق لأرقام المتن ${numAll}`);
@@ -873,7 +875,7 @@ console.log(`طابور 4هـ المسمّى (docs/gap-numeric-cards.csv): ${num
 console.log(`بند ٤هـ · أرقام في المتن: ${numTotal4} · مسنود بمصدر: ${numCovered4} · مؤلَّف معلن أصله: ${Object.values(basisTally).reduce((a, b) => a + b, 0)} (قياس ${basisTally.own_measurement} · خطة ${basisTally.own_plan} · تمرين ${basisTally.exercise_data} · محسوب ${basisTally.computed}) · مؤلَّف بلا إعلان: ${numBad4.length}${basisBad.length ? ` · إعلان ناقص: ${basisBad.length} (${basisBad.slice(0, 4).join(" · ")})` : ""}`);
 if (numBad4.length) bad("4هـ", `تقرير: ${numTotal4} بطاقة فيها رقم في المتن · مغطاة ${numCovered4} · مؤلَّف معلن ${Object.values(basisTally).reduce((a, b) => a + b, 0)} · بلا مصدر ولا إعلان ${numBad4.length}${numBad4.length ? " — " + numBad4.slice(0, 6).join(" · ") + (numBad4.length > 6 ? ` … و${numBad4.length - 6}` : "") : ""}`);
 else ok("4هـ", `تقرير: ${numTotal4} بطاقة فيها رقم في المتن · مغطاة ${numCovered4} · في الطابور المسمّى ${numQueued4} · بلا مصدر ولا سطر مصدر مطلوب 0`);
-if (process.argv[2]) console.log(`CHAPTER_JSON ${JSON.stringify({ ch: process.argv[2], cards: cards.length, numTotal4, numCovered4, basisTally, numBad4, basisBad, debt4, debtRows })}`);
+if (process.argv[2]) console.log(`CHAPTER_JSON ${JSON.stringify({ ch: process.argv[2], cards: cards.length, numTotal4, numCovered4, numQueued4, basisTally, numBad4, basisBad, debt4, debtRows })}`);
 {
   const dv = new Map();
   const perChapter = new Map();
