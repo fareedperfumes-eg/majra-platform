@@ -1,0 +1,22 @@
+{
+  "episode": "pp-s1-e11",
+  "title": "الصمامات والتحكم: الهوا اللي بياخد من تصرفك",
+  "scenes": 15,
+  "duration_s": 201.44,
+  "frames": 5036,
+  "sha256": "5d741166ee436bf702d72f9777c3c652909ebcd0966f13385bd3c33e59df1b61",
+  "drive_id": "1IeUoBlVYPb1Edy2DFNL-N8e9-Rci5jVu",
+  "file_name": "majra-pp-s1-e11-5d741166.mp4",
+  "bytes": 8006198,
+  "fps": 25,
+  "width": 1920,
+  "height": 1080,
+  "loudness": {
+    "I": -14.0,
+    "LRA": 3.4,
+    "TP": -1.1
+  },
+  "measured_at": "2026-12-14T14:24:37+02:00",
+  "measured_from": "final mp4 (ebur128=peak=true)",
+  "page_declared_at_measurement": "3:18"
+}
