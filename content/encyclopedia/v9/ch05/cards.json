@@ -417,8 +417,9 @@
    "title": "التوصيلية من ميل الزمن",
    "body": "في مخطط الهبوط مقابل الزمن: T = ٢٫٣٠٣Q/(٤πΔs)، حيث Δs الفرق في الهبوط على دورة لوغاريتمية كاملة.",
    "source_ref": "كود 104 · ص 250، 251",
-   "quote": "the straight-line portion of this curve is projected to cover at least one log cycle and the zero drawdown axis … AS is the difference in draw down over one log cycle.",
-   "verified_by": "unverified"
+   "quote": "The straight-line portion of this curve is projected to cover at least one log cycle and the zero drawdown axis. Transmissivity is calculated by: T = 2.303Q / 2πΔs where: Δs is the difference in drawdown over one log cycle.",
+   "quote_verified_visual": {"page": "250", "image": "docs/quote-visual-evidence/v104-p250.jpg", "note": "كود ١٠٤ الجزء ٢ (إزاحة +207) ص ٢٥٠ (PDF ٤٣) مطبوعة ومقروءة بالعين. المعادلة مطبوعة كسرًا رأسيًا «T = 2.303Q على 2πΔs» وكتبتها سطرًا واحدًا بنفس الأرقام والرموز. وجملة «the straight-line portion…» من نفس الصفحة."},
+   "verified_by": "page_image"
   },
   {
    "unit_id": "V9.5.052",

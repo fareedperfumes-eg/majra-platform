@@ -299,7 +299,8 @@
    "source_ref": "كود 172 (ط.١ ١٩٩٥) · ص غير مرقّمة (PDF 5) — صندوق WATER TREATMENT COST ESTIMATION",
    "page_kind": "front_matter_unpaged",
    "quote": "One important item missing from this manual is cost information",
-   "verified_by": "unverified"
+   "quote_verified_visual": {"page": "PDF 5 (غير مرقّمة)", "image": "docs/quote-visual-evidence/v172-p005.png", "note": "صفحة PDF ٥ (غير مرقّمة) مطبوعة ومقروءة بالعين: عنوان «WATER TREATMENT COST ESTIMATION PROGRAM» ونص «One important item missing from this manual is cost information» و«is in progress at this time» — الصفحة بتعلن الفجوة ومفيش عليها رقم. رقما 2.1 و11.2 مش قيم: دول Figure 2.1 (أول شكل) وFigure 11.2 «Variables for module mass balance» ص118 (آخر شكل) — من قائمة FIGURES في PDF ١٠–١١ (v172-figures-p10.png · v172-figures-p11.png). الإحالة على أربع صفحات والاقتباس من صفحة واحدة."},
+   "verified_by": "page_image"
   },
   {
    "unit_id": "V4.4.038",

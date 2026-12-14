@@ -400,9 +400,10 @@
    "type": "rule",
    "title": "علاقة المصفاة بالحصى",
    "body": "الحصى يُصمم بمعامل انتظام صغير وحبيبات مختارة لمطابقة مادة الخزان، ثم تُختار المصفاة لتمرير ما لا يزيد على ٥% من مادة الحصى، وأقصى حبيبة ٩ مم إن صُبّ الحصى عبر أنبوب صب اسمي ١٠٠ مم.",
-   "source_ref": "كود 104 · ص 473",
-   "quote": "Screens should then be selected to pass not more than 5 percent of the pack material.",
-   "verified_by": "unverified"
+   "source_ref": "كود 104 ج٣ · ص 473",
+   "quote": "Gravel packs should be designed to have a small coefficient of uniformity, and grain sizes should be carefully selected to match the aquifer material. Screens should then be selected to pass not more than 5 percent of the pack material. Maximum grain size of a pack should be 9 millimeters (3/8 inch) if placed through a nominal 100-millimeter (4-inch) tremie pipe.",
+   "quote_verified_visual": {"page": "473", "image": "docs/quote-visual-evidence/v104-p473.jpg", "note": "كود ١٠٤ الجزء ٣ (إزاحة +447) ص ٤٧٣ (PDF ٢٦) مطبوعة ومقروءة بالعين. الجمل التلاتة متتالية: 5 percent و9 millimeters (3/8 inch) و100-millimeter (4-inch)."},
+   "verified_by": "page_image"
   },
   {
    "unit_id": "V9.6.048",
@@ -662,8 +663,9 @@
    "title": "سرعة الدخول وفواقد البئر",
    "body": "قاعدة مقبولة في تصميم الآبار: متوسط سرعة الدخول Q/A يجب ألا يزيد على ٠٫٠٣ متر (٠٫١ قدم) في الثانية. عند هذه السرعة المنخفضة يكون السريان صفحياً بالكامل، فالاضطراب لا يُسهم في فواقد البئر. وإذا تعذّر تحقيقها، تُعدَّل معايير أخرى للحفاظ عليها، وتُحصَّل بزيادة قطر المصفاة أو طولها، أي بزيادة المساحة المفتوحة الكلية.",
    "source_ref": "كود 104 · ص 171 إلى 172",
-   "quote": "The hydraulic theory behind this criteria holds that at such low velocities, flow is entirely laminar; thus, turbulence will not contribute to well loss. ... This velocity may be obtained by increasing the diameter or length of the screen or perforated casing used and, hence, the total open area for any pattern of perforations.",
-   "verified_by": "unverified"
+   "quote": "A generally acceptable principle of well design holds that the average entrance velocity, based on the percentage of open area of the screen and the desired yield, Q/A, should be 0.03 meter (0.1 foot) per second or less. The hydraulic theory behind this criteria holds that at such low velocities, flow is entirely laminar; thus, turbulence will not contribute to well loss.",
+   "quote_verified_visual": {"page": "171", "image": "docs/quote-visual-evidence/v104-p171.jpg", "note": "كود ١٠٤ (٣ أجزاء) — الجزء ١ إزاحة +33. ص ١٧١ (PDF ٢٠٤) مطبوعة ومقروءة بالعين: الجملتين متجاورتين وفيها 0.03 meter (0.1 foot). وجملة «This velocity may be obtained by increasing the diameter or length of the screen…» مطبوعة في ص ١٧٢ — الإحالة على الصفحتين والاقتباس من صفحة واحدة."},
+   "verified_by": "page_image"
   },
   {
    "unit_id": "V9.6.079",

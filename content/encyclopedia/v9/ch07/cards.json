@@ -67,8 +67,9 @@
    "title": "حجم شبكة نموذج ألبوكيركي",
    "body": "نموذج حوض ألبوكيركي بُني بـ ١١ طبقة وشبكة من ٢٤٤ صفًا و١٧٨ عمودًا. تباعد الخلايا يبدأ من ٦٥٦ قدمًا (٢٠٠ متر) في منطقة ألبوكيركي ويصل إلى ٣٢٨٠ قدمًا (١ كيلومتر) عند الأطراف.",
    "source_ref": "كود 63 · ص 16",
-   "quote": "Kernodle and others (1995) used 11 layers … and a finite difference grid of 244 rows and 178 columns to represent the Santa Fe Group aquifer",
-   "verified_by": "unverified"
+   "quote": "Kernodle and others (1995) used 11 layers … and a finite difference grid of 244 rows and 178 columns to represent the Santa Fe Group aquifer with the computer code MODFLOW. The grid spacing varies from 656 feet (200 meters) on a side in the Albuquerque area to a maximum of 3,280 feet (1 kilometer) on the side at the basin margins.",
+   "quote_verified_visual": {"page": "16", "image": "docs/quote-visual-evidence/v63-p16.jpg", "note": "USGS TWRI 3-B8 ص ١٦ (PDF ٢٤، إزاحة +٨) مطبوعة ومقروءة بالعين على رندر ١٥٠dpi. الجملة اللي فيها 656/200 و3280/1 كم هي اللي بعد جملة الاقتباس مباشرة — متجاورتين. الوحدتان (قدم ومتر) مطبوعتان مع بعض، مفيش تحويل مننا."},
+   "verified_by": "page_image"
   },
   {
    "unit_id": "V9.7.008",
@@ -100,7 +101,7 @@
    "unit_id": "V9.7.011",
    "type": "rule",
    "title": "ست صور رياضية للنهر",
-   "body": "النهر يُمثَّل بست صور: منسوب ثابت، أو تدفق ثابت، أو تدفق معتمد على المنسوب، أو مصرف لا يقبل ماءً من النهر (إذا نزل منسوب الخزان تحت قاعه توقف الدخل تمامًا)، أو تدفق ثابت يسمح بانفصال النهر عن المنطقة المشبعة (الفقد يُثبَّت على قيمة واحدة تحت قاع النهر)، أو نموذج نهر مقترن بنموذج المياه الجوفية يُحسب منسوبه داخل الحل. الشكل V9_F27 يرسم الخمس الأبسط؛ السادسة (النموذج المقترن) بلا رسم.",
+   "body": "النهر يُمثَّل بست صور: منسوب ثابت، أو تدفق ثابت، أو تدفق معتمد على المنسوب، أو مصرف لا يقبل ماءً من النهر (إذا نزل منسوب الخزان تحت قاعه توقف الدخل تمامًا)، أو تدفق ثابت يسمح بانفصال النهر عن المنطقة المشبعة (الفقد يُثبَّت على قيمة واحدة تحت قاع النهر)، أو نموذج نهر مقترن بنموذج المياه الجوفية يُحسب منسوبه داخل الحل. والرسم المقابل يرسم الخمس الأبسط؛ السادسة (النموذج المقترن) بلا رسم.",
    "figure": "V9_F27.svg",
    "source_ref": "كود 63 · ص 5",
    "quote": "The three remaining ways… are nonlinear variations",
@@ -378,9 +379,10 @@
    "type": "number",
    "title": "منسوبان ابتدائيان مختلفان يعطيان نتائج مختلفة",
    "body": "في نظام غير خطي بترحيل سطحي، بدء الحل من منسوب ابتدائي ٢٠ مترًا أعطى عند العقدة ٢ منسوبًا ١٫٩٣ متر، وبدؤه من ١٠٠ متر أعطى عند نفس العقدة ١٫٤٦ متر. الفرق سببه أن الحل التكراري في الحالة الثانية قطع خلايا من المنطقة النشطة قبل أوانها.",
-   "source_ref": "كود 63 · ص 8",
-   "quote": "an attempt is made to slow down the convergence of the matrix problem in order to approach the correct solution smoothly and not cause any cells to dry up prematurely.",
-   "verified_by": "unverified"
+   "source_ref": "كود 63 · ص 8, 9",
+   "quote": "The starting head for the equation solution is specified at 20 meters, which is above all the bottom elevations of the cells but yet close to the magnitude of the expected results. … Now consider figure 5B, which is the result of a simulation of the same problem, except the starting head for the matrix solution was set at 100 meters.",
+   "quote_verified_visual": {"page": "8", "image": "docs/quote-visual-evidence/v63-p08.jpg", "note": "USGS TWRI 3-B8: جملتا ٢٠ و١٠٠ متر مطبوعتان في ص ٨ (PDF ١٦، إزاحة +٨) ومقروءتان بالعين، وبينهم «…». والرقمان ١٫٩٣ و١٫٤٦ متر خلايا في «Table 2. Heads calculated…» المطبوعة في ص ٩ (PDF ١٧) — العمودين «initial head at 20. m» و«initial head at 100. m»، الصف «Node 2». فالإحالة على الصفحتين والاقتباس من صفحة واحدة زي القاعدة."},
+   "verified_by": "page_image"
   },
   {
    "unit_id": "V9.7.043",
@@ -751,8 +753,9 @@
    "title": "ميزانية حوض ألبوكيركي بوحدة acre-foot في السنة",
    "body": "تساقط جبهة الجبل: ٩٩٬١٠٠ قبل التطور و١٣١٬٠٠٠ في ١٩٩٤. التغذية من الأحواض المجاورة: ٢٨٬٤٠٠ في الحالتين. تسرب النهر والقنوات والخزانات: ١٤١٬٠٠٠ داخلًا و٨٬١٧٠ خارجًا قبل التطور، و٢٤٧٬٠٠٠ و٤٤٬٤٠٠ في ١٩٩٤.",
    "source_ref": "كود 63 · ص 19",
-   "quote": "Mountain-front and tributary recharge 99,100 0 99,100 131,000 0 131,000 · Ground-water inflow from adjacent basins 28,400 0 28,400 28,400 0 28,400",
-   "verified_by": "unverified"
+   "quote": "Predevelopment 1994 · Mountain-front and tributary recharge 99,100 0 99,100 131,000 0 131,000 · Ground-water inflow from adjacent basins 28,400 0 28,400 28,400 0 28,400 · River, canal, and reservoir leakage 141,000 8,170 133,000 247,000 44,400 203,000",
+   "quote_verified_visual": {"page": "19", "image": "docs/quote-visual-evidence/v63-p19.jpg", "note": "USGS TWRI 3-B8 ص ١٩ (PDF ٢٧، إزاحة +٨) — جدول ٣ «Simulated annual water budgets… for predevelopment and 1994» مطبوع ومقروء بالعين على رندر ١٥٠dpi. الأرقام كلها خلايا في الجدول: صف التسرب ١٤١٬٠٠٠ و٨٬١٧٠ (قبل التطور) و٢٤٧٬٠٠٠ و٤٤٬٤٠٠ (١٩٩٤)، والسنة ١٩٩٤ في رأس العمود. الاقتباس بيسرد صفوف الجدول حرفيًا بترتيبها."},
+   "verified_by": "page_image"
   },
   {
    "unit_id": "V9.7.084",
@@ -760,8 +763,9 @@
    "title": "ميزانية لونغ آيلاند بوحدة مليون غالون في اليوم",
    "body": "التغذية من التساقط والماء المرتجع: ١٬١٢٦ قبل التطور و١٬٢٩٣ في الفترة من ١٩٦٨ إلى ١٩٨٣. الضخ: صفر ثم ٤٠٧. تصريف الأنهار: ٤٦٠ ثم ٣٢٥. التصريف عند الشاطئ: ٥٨٥ ثم ٥٠٣.",
    "source_ref": "كود 63 · ص 23",
-   "quote": "Recharge from precipitation and returned water 1,126 0 1,126 1,293 0 1,293",
-   "verified_by": "unverified"
+   "quote": "Predevelopment 1968-1983 · Recharge from precipitation and returned water 1,126 0 1,126 1,293 0 1,293 · Pumpage 0 0 0 0 407 -407 · Stream discharge 0 460 -460 0 325 -325 · Discharge at the shore 0 585 -585 0 503 -503",
+   "quote_verified_visual": {"page": "23", "image": "docs/quote-visual-evidence/v63-p23.jpg", "note": "USGS TWRI 3-B8 ص ٢٣ (PDF ٣١، إزاحة +٨) — جدول ٤ «…for predevelopment and the period of 1968-1983» مطبوع ومقروء بالعين. الأرقام خلايا جدول: الضخ ٤٠٧ · تصريف الأنهار ٤٦٠ ثم ٣٢٥ · التصريف عند الشاطئ ٥٨٥ ثم ٥٠٣ · والفترة ١٩٦٨–١٩٨٣ في رأس العمود."},
+   "verified_by": "page_image"
   },
   {
    "unit_id": "V9.7.085",

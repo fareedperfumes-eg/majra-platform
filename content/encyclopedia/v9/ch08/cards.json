@@ -579,8 +579,9 @@
    "title": "حد صحي: النترات ٥٠ ملغم/لتر كـ NO3",
    "body": "قيمة النترات ٥٠ ملغم/لتر كـ NO3، من جدول المواد ذات الأصل الزراعي. القيمة مبنية على أثر قصير المدى وهي حامية للأثر طويل المدى، وأساسها دراسات لم تُظهر أثرًا صحيًّا عند الرضّع تحت هذا التركيز.",
    "source_ref": "كود 246 · ص 198 · الباب 8 — Chemical aspects",
-   "quote": "Based on short-term effects, but protective for long-term effects",
-   "verified_by": "unverified"
+   "quote": "Table 8.14 Guideline values for chemicals from agricultural activities that are of health significance in drinking-water · Nitrate (as NO3-) 50 000 50 Based on short-term effects, but protective for long-term effects",
+   "quote_verified_visual": {"page": "198", "image": "docs/quote-visual-evidence/v246-p198.jpg", "note": "كود ٢٤٦ ص ١٩٨ (إزاحة +28) مطبوعة ومقروءة بالعين. الرقم 50 خلية في جدول ٨.١٤ صف «Nitrate (as NO3-)»: عمود μg/l فيه 50 000 وعمود mg/l فيه 50، والملاحظة «Based on short-term effects, but protective for long-term effects» في نفس الصف. الاقتباس بيسرد الصف حرفيًا."},
+   "verified_by": "page_image"
   },
   {
    "unit_id": "V9.8.062",
@@ -801,8 +802,9 @@
    "title": "حد صحي: الكادميوم ٠٫٠٠٣ ملغم/لتر",
    "body": "قيمة الكادميوم ٣ ميكروغرام/لتر أي ٠٫٠٠٣ ملغم/لتر، وهي في جدول المواد الآتية من مصادر صناعية ومساكن بشرية (جدول ٨.١١)، لا في جدول المواد ذات المنشأ الطبيعي (جدول ٨.٩).",
    "source_ref": "كود 246 · ص 194 · الباب 8 — Chemical aspects",
-   "quote": "chemicals from industrial sources and human dwellings",
-   "verified_by": "unverified"
+   "quote": "Table 8.11 Guideline values for chemicals from industrial sources and human dwellings that are of health significance in drinking-water · Cadmium 3 0.003",
+   "quote_verified_visual": {"page": "194", "image": "docs/quote-visual-evidence/v246-p194.jpg", "note": "WHO Guidelines for Drinking-water Quality 4th ed (كود ٢٤٦) ص ١٩٤ (إزاحة +28) مطبوعة ومقروءة بالعين على مستخرج ٢٠٠dpi. الرقمان خلايا في جدول ٨.١١: صف «Cadmium» — عمود μg/l فيه 3 وعمود mg/l فيه 0.003. الاقتباس بيسرد عنوان الجدول وصف الكادميوم حرفيًا."},
+   "verified_by": "page_image"
   },
   {
    "unit_id": "V9.8.087",
