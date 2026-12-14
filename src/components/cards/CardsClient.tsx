@@ -44,7 +44,8 @@ export default function CardsClient() {
   }, [src, topic]);
 
   if (err) return <p className="text-sm text-warn">{err}</p>;
-  if (!data) return <p className="text-sm text-muted">جارٍ تحميل {ar(5752)} بطاقة…</p>;
+  // الرقم مش مكتوب بالإيد: بنقول «جارٍ التحميل» لحد ما البيانات توصل، والعدد يظهر منها.
+  if (!data) return <p className="text-sm text-muted">جارٍ تحميل البطاقات…</p>;
 
   const card = deck[at];
   const go = (d: number) => {

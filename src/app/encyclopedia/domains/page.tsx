@@ -35,15 +35,11 @@ type Printed =
   | { kind: "measured"; chapters: number; evidence: string }
   | { kind: "unrecorded"; source: string };
 
-/** الأبواب المنشورة اللي ليها باب مطبوع مقابل: نطاقات فصول لكل مجلد. */
-type Range = { v: number; from: number; to: number };
-
 type DomainSpec = {
   slug: string;
   titleAr: string;
   topic: string | null;
   printed: Printed;
-  published: Range[];
   platformOnly?: number[];
   missingNote?: string;
   note?: string;
@@ -56,12 +52,6 @@ const DOMAINS: DomainSpec[] = [
     titleAr: "السيول والفيضان",
     topic: "floods",
     printed: { kind: "toc", volumes: ["vol-floods-1", "vol-floods-2", "vol-floods-3", "vol-floods-5"] },
-    published: [
-      { v: 1, from: 1, to: 17 },
-      { v: 2, from: 1, to: 19 },
-      { v: 3, from: 1, to: 15 },
-      { v: 5, from: 1, to: 17 },
-    ],
     platformOnly: [6, 7, 8],
   },
   {
@@ -69,7 +59,6 @@ const DOMAINS: DomainSpec[] = [
     titleAr: "المياه الجوفية",
     topic: "groundwater",
     printed: { kind: "toc", volumes: ["vol-gw-1", "vol-gw-2", "vol-gw-3", "vol-gw-4", "vol-gw-5"] },
-    published: [{ v: 9, from: 1, to: 14 }],
   },
   {
     slug: "desalination",
@@ -80,43 +69,37 @@ const DOMAINS: DomainSpec[] = [
       chapters: 9,
       evidence: "المجلد الرابع المطبوع: ٩ أبواب في المتن (ص٩ · ١٥ · ٢١ · ٢٩ · ٣٩ · ٤٦ · ٥٢ · ٧١ · ١٠٣) + ملحقين. الغلاف بيقول ١١ لأنه بيعدّ الملحقين أبوابًا.",
     },
-    published: [{ v: 4, from: 1, to: 5 }],
   },
   {
     slug: "reuse",
     titleAr: "إعادة استخدام المياه",
     topic: "reuse",
     printed: { kind: "volume", v: 11 },
-    published: [{ v: 11, from: 1, to: 11 }],
   },
   {
     slug: "drinking-water",
     titleAr: "مياه الشرب",
     topic: "drinking-water",
     printed: { kind: "volume", v: 10 },
-    published: [{ v: 10, from: 1, to: 6 }],
   },
   {
     slug: "geotech",
     titleAr: "ميكانيكا التربة والأساسات",
     topic: "geotech",
     printed: { kind: "volume", v: 12 },
-    published: [{ v: 12, from: 1, to: 7 }],
   },
   {
     slug: "treatment",
     titleAr: "معالجة المياه",
     topic: "treatment",
     printed: { kind: "unrecorded", source: "كود ٠٧ (معالجة المياه الجوفية من الحديد والمنجنيز — ١٠٥ صفحة)" },
-    published: [{ v: 9, from: 15, to: 15 }],
     note: "الفصل المنشور جوه المجلد التاسع (v9/ch15)، ومحسوب في معالجة المياه مش في المياه الجوفية — عشان ما يتعدّش مرتين.",
   },
   {
     slug: "linings",
     titleAr: "التبطين",
-    topic: null,
+    topic: "canal-lining",
     printed: { kind: "unrecorded", source: "—" },
-    published: [],
     missingNote: "صفر فصل في الموسوعة. فيه بطاقات بتذكر التبطين جوه فصول مش بتاعته — ذكر، مش باب.",
   },
   {
@@ -124,7 +107,6 @@ const DOMAINS: DomainSpec[] = [
     titleAr: "أعمال الري والصرف",
     topic: "irrigation",
     printed: { kind: "unrecorded", source: "—" },
-    published: [{ v: 13, from: 1, to: 9 }],
   },
 ];
 
@@ -171,16 +153,30 @@ function printedChapters(p: Printed): number | null {
   return null;
 }
 
-/** الأبواب المنشورة اللي ليها مقابل مطبوع، وكم واحد منها فيه بطاقات. */
-function publishedChapters(ranges: Range[]) {
+/** الأبواب المنشورة اللي ليها مقابل مطبوع، وكم واحد منها فيه بطاقات.
+ *  بتتقرا من تجميع الموضوع نفسه (مخرَج topics.json) — مفيش نطاقات مكتوبة بالإيد.
+ *  المقابلة باب بباب: كل مجلد مطبوع بيقول كام باب، فبناخد نفس العدد من فصول الموضوع
+ *  في نفس المجلد بالترتيب. `ch00` (المقدمة) مش باب مطبوع فمش بيتعدّ، وأي فصل زيادة
+ *  عن عدد أبواب الفهرس المطبوع مالوش مقابل مطبوع فمش بيدخل المقارنة. */
+function publishedChapters(topic: EncTopic | undefined, printed: Printed) {
   const rows: { id: string; count: number }[] = [];
-  for (const r of ranges) {
-    const chs = VOLUME_CHAPTERS.get(r.v) ?? [];
-    for (const c of chs) {
-      const n = Number(c.key.replace(/^ch/, ""));
-      if (!/^ch\d+$/.test(c.key)) continue;
-      if (n >= r.from && n <= r.to) rows.push({ id: `v${r.v}/${c.key}`, count: c.count });
+  const caps = new Map<number, number>();
+  if (printed.kind === "toc") {
+    for (const id of printed.volumes) {
+      const m = /-(\d+)$/.exec(id);
+      if (m) caps.set(Number(m[1]), PRINTED_TOC[id]?.length ?? 0);
     }
+  } else if (printed.kind === "volume") {
+    caps.set(printed.v, VOLUME_CHAPTERS.get(printed.v)?.length ?? 0);
+  }
+  for (const v of topic?.volumes ?? []) {
+    const cap = caps.size ? caps.get(v.v) : undefined;
+    if (caps.size && cap === undefined) continue; // مجلد بره نطاق المصدر المطبوع
+    const chs = v.chapters
+      .filter((c) => /^ch\d+$/.test(c.key) && c.key !== "ch00")
+      .sort((a, b) => a.order - b.order);
+    const take = cap === undefined ? chs : chs.slice(0, cap);
+    for (const c of take) rows.push({ id: `v${v.v}/${c.key}`, count: c.count });
   }
   return { total: rows.length, withCards: rows.filter((x) => x.count > 0).length, rows };
 }
@@ -199,7 +195,7 @@ function measure(d: DomainSpec) {
   if (!topic) return null;
   const zero = topic.volumes.flatMap((v) => v.chapters).filter((c) => c.count === 0);
   const printed = printedChapters(d.printed);
-  const pub = publishedChapters(d.published);
+  const pub = publishedChapters(topic, d.printed);
   return { topic, cards: topic.cards, chapters: topic.chapters, zero, printed, pub };
 }
 
