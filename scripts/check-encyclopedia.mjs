@@ -507,9 +507,9 @@ if (fs.existsSync(typesPath)) {
     if (k && v) chapterTypes.set(k.trim(), v.trim());
   }
 }
-const CHAPTER_TYPE = chapterTypes.get(`${vol}/${ch}`) || "sourced";
+let CHAPTER_TYPE = chapterTypes.get(`${vol}/${ch}`) || "sourced";
 // بنود ٤ · ٤ب · ٤ج · ٦ · ٧ تُطبَّق على الفصول المسندة فقط.
-const SOURCED = CHAPTER_TYPE === "sourced";
+let SOURCED = CHAPTER_TYPE === "sourced";
 const cardsPath = path.join(root, "content/encyclopedia", vol, ch, "cards.json");
 const manifestPath = path.join(root, "content/encyclopedia", vol, "manifest.json");
 const srcManifest = parseCsv(path.join(root, "docs/source-manifest.csv"));
@@ -539,6 +539,14 @@ const offsets = offHead0.length ? [offsetsRaw[0], ...offsetsRaw.slice(1).filter(
 const cardsDoc = JSON.parse(fs.readFileSync(cardsPath, "utf8"));
 const volManifest = JSON.parse(fs.readFileSync(manifestPath, "utf8"));
 const cards = cardsDoc.cards || [];
+// نوع الفصل يتبع البطاقات مش موضعها: إعادة الترقيم بتنقل الفصل لاسم جديد فيسقط تعيينه
+// في docs/chapter-types.csv، والبطاقات نصّها ما اتغيّرش. لو السجل مش منصّص على الفصل
+// وكل بطاقاته معلنة «قياس داخلي» بنفسها، الفصل قياس داخلي — نفس الحكم في أي موضع.
+if (!chapterTypes.has(`${vol}/${ch}`) && cards.length && cards.every((c) => String(c.source_ref || "").replace(/\uFEFF/g, "").replace(/\s+/g, " ").trim().startsWith("قياس داخلي"))) {
+  CHAPTER_TYPE = "قياس داخلي";
+  SOURCED = false;
+  notes.push(`نوع الفصل مستنتج من البطاقات (${cards.length} بطاقة كلها «قياس داخلي») — docs/chapter-types.csv مالوش صف لـ${vol}/${ch}`);
+}
 
 // أكواد من إنتاج المنصة — مسودة لا مصدر (بند ٢)
 const INTERNAL_CODES = new Set(["82", "83", "84"]);
