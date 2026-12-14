@@ -52,6 +52,8 @@ const volumes = [];
 const admin = {};
 /** نص كل بطاقة (عنوان + جسم) لكل فصل — لحساب إشارات الموضوعات من غير قراءة الملفات تاني. */
 const chapterTexts = new Map();
+// الاقتباس الأصلي لكل بطاقة، عشان فهرس البحث يعرضه مفتوحًا (قرار المالك ١٤ ديسمبر ٢٠٢٦).
+const quoteById = new Map();
 let totalCards = 0;
 let totalChapters = 0;
 
@@ -147,6 +149,8 @@ for (const dir of vols) {
           ? `${c.source_ref} · طبعة مؤرشفة — استُبدلت بـHEC-22 الرابعة (فبراير ٢٠٢٤)`
           : c.source_ref;
       adm.push({ id: c.unit_id, type: c.type, title: c.title, body: applyTokens(c.body, TOKENS), figure: c.figure || undefined, source_ref: sourceRef, quote: c.quote || undefined, quote2: c.quote2 || undefined });
+      const _q = [c.quote, c.quote2].filter((x) => x && String(x).trim()).join("\n…\n");
+      if (_q) quoteById.set(`${man.volume}/${key}|${c.unit_id}`, _q);
     }
     const payload = { v: man.volume, key, titleAr: ch.title_ar ?? data.title_ar ?? "", titleEn: ch.title_en ?? data.title_en ?? "", count: pub.length, cards: pub };
     // بطاقات اتنقلت لفصل تاني: بتفضل معرّفاتها القديمة في إحالات صغيرة، ومش بتتحسب في عدّ الفصل.
@@ -379,7 +383,7 @@ for (const dir of vols) {
     const prefix = heads.length > 1 && heads.every((h) => h && h === heads[0]) ? heads[0] : "";
     for (const c of ch.cards) {
       const d = prefix && c.title.startsWith(prefix) ? c.title.slice(prefix.length).trim() : c.title;
-      searchIndex.push({ v, c: ch.key, id: c.id, y: c.type, t: c.title, d, b: (c.body || "").slice(0, 400) });
+      searchIndex.push({ v, c: ch.key, id: c.id, y: c.type, t: c.title, d, b: (c.body || "").slice(0, 400), q: quoteById.get(`${v}/${ch.key}|${c.id}`) || undefined });
     }
   }
 }

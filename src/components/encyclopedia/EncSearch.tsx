@@ -3,9 +3,10 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { ar } from "@/lib/ar";
+import { iso } from "@/lib/bidi";
 import counts from "@/data/counts.json";
 
-type Row = { v: number; c: string; id: string; y: string; t: string; d?: string; b: string };
+type Row = { v: number; c: string; id: string; y: string; t: string; d?: string; b: string; q?: string };
 
 const TYPE_WEIGHT: Record<string, number> = { concept: 60, rule: 40, number: 20, example: 10, mistake: 5, check: 0, absence: 5 };
 
@@ -155,6 +156,14 @@ export function EncSearch() {
                 </span>
               </div>
               {r.b ? <p className="mt-1 line-clamp-2 text-[12px] leading-7 text-muted">{r.b}</p> : null}
+              {r.q ? (
+                <div className="mt-2 rounded-lg border border-line bg-surface px-3 py-2" data-search-quote="1">
+                  <span className="block text-[10px] font-bold text-ink">الاقتباس الأصلي من المصدر</span>
+                  <p className="mt-1 whitespace-pre-line border-r-2 border-amber-300 pr-2 text-[12px] leading-7 text-ink">
+                    {iso(r.q)}
+                  </p>
+                </div>
+              ) : null}
             </Link>
           </li>
         ))}

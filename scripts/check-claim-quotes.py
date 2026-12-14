@@ -121,6 +121,11 @@ for path in chapter_files():
         if str(c.get("unit_id") or "").strip() in codes_only:
             exempt += 1
             continue
+        # فجوة معلنة (قرار المالك ١٤ ديسمبر ٢٠٢٦): البطاقة بتقول بنفسها إن مصدرها مطلوب ولم يوصل
+        # (`needs_source`) — مفيش اقتباس بحكم التعريف، ومش دين. الكود الغلط بيفضل FAIL في check-encyclopedia.
+        if str(c.get("needs_source") or "").strip():
+            exempt += 1
+            continue
         claims += 1
         has_q = any(QUOTE_KEY.match(k) and str(c.get(k) or "").strip() for k in c)
         # قرار المالك (١٠ ديسمبر ٢٠٢٦): `type=derived` = المفهوم من الوثيقة والصياغة مننا،

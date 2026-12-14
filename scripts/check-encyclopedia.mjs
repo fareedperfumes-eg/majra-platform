@@ -328,6 +328,39 @@ if (!argTarget || argTarget === "--all") {
 
   console.log(`البند · عدد الفصول: ${bands}`);
   for (const [k, n] of [...reports.entries()].sort()) console.log(`تقرير ${k}: ${n} بطاقة (كل المجلدات)`);
+  // فجوات معلنة: بطاقات بتقول بنفسها إن مصدرها مش موجود (`needs_source`) — العدّاد على الشجرة كلها،
+  // مرة واحدة في التشغيل الكامل. الزيادة عن التشغيل اللي قبله تحذير: الفجوة المعلنة مسموحة،
+  // وانتشارها مش مسموح بالصمت. البطاقات المخفية/المندمجة مش منشورة، فمش داخلة العدّ.
+  {
+    const GAPS_FILE = px.join(process.cwd(), "docs/declared-gaps.txt");
+    const gapCards = [];
+    const hasPrintedPage = (c) => /(^|[\s·])ص\s*[0-9\u0660-\u0669]/.test(String(c.source_ref || ""));
+    for (const dir of fsx.readdirSync(px.join(process.cwd(), "content/encyclopedia"))) {
+      if (!/^v\d+$/.test(dir)) continue;
+      for (const ch of fsx.readdirSync(px.join(process.cwd(), "content/encyclopedia", dir))) {
+        if (!/^ch\d+$/.test(ch)) continue;
+        const f = px.join(process.cwd(), "content/encyclopedia", dir, ch, "cards.json");
+        if (!fsx.existsSync(f)) continue;
+        for (const c of (JSON.parse(fsx.readFileSync(f, "utf8")).cards || [])) {
+          if (c.hidden === true || c.merged_into) continue;
+          if (String(c.needs_source || "").trim()) gapCards.push(c);
+        }
+      }
+    }
+    const gapNoPage = gapCards.filter((c) => !hasPrintedPage(c));
+    let prev = { count: null, ids: new Set() };
+    try {
+      const txt = fsx.readFileSync(GAPS_FILE, "utf8");
+      const m = /^#\s*prev_count:\s*(\d+)/m.exec(txt);
+      prev = { count: m ? Number(m[1]) : null, ids: new Set(txt.split("\n").map((l) => l.trim()).filter((l) => l && !l.startsWith("#"))) };
+    } catch {}
+    console.log(`فجوات معلنة: ${gapCards.length} (منها ${gapNoPage.length} بطاقة بلا رقم صفحة)`);
+    if (prev.count !== null && gapCards.length > prev.count) {
+      const fresh = gapCards.map((c) => c.unit_id).filter((u) => !prev.ids.has(u));
+      console.log(`WARN فجوات معلنة زادت: ${gapCards.length} بعد ${prev.count} — الجديد: ${fresh.slice(0, 12).join(" · ")}${fresh.length > 12 ? ` … و${fresh.length - 12}` : ""}`);
+    }
+    fsx.writeFileSync(GAPS_FILE, `# prev_count: ${gapCards.length}\n# فجوات معلنة (needs_source) — البوابة بتكتب الملف كل بناء\n` + gapCards.map((c) => c.unit_id).join("\n") + "\n");
+  }
   const oSha = crypto.createHash("sha256").update(fsx.readFileSync(self)).digest("hex");
   let oCommit = "غير معروف";
   try { oCommit = execFileSync("git", ["rev-parse", "HEAD"], { encoding: "utf8" }).trim(); } catch {}
@@ -716,6 +749,10 @@ if (givensBad.length) console.log(`تقرير معطيات-بلا-إعلان: ${
 // بطاقة تعلن فجوتها برقم مصدر مطلوب (needs: acquisition): مش «أحمر» — بتتعدّ في عمود «بطاقات فجوة».
 // الحكم على الحقل source_ref نفسه، مش على بحث في النص.
 function isGapAcq(c) { const r = String(c.source_ref || "").trim(); return /^فجوة/.test(r) && /needs:\s*acquisition/.test(r); }
+// قرار المالك (١٤ ديسمبر ٢٠٢٦): بطاقة عليها `needs_source` = فجوة معلنة بنفسها، مش FAIL.
+// البطاقة بتقول «المصدر المطلوب: <اسم الوثيقة>» بدل ما تخترع رقم صفحة.
+// الباب مش مفتوح: كود مش في المانيفست يفضل FAIL (البند ١)، وصفحة خارج المدى تفضل FAIL (check-offset-range).
+const hasNeedsSource = (c) => Boolean(String(c.needs_source || "").trim());
 const taggedBad = [];
 const gapNoFormula = [];
 const gapNumericQueued = [];
@@ -972,6 +1009,7 @@ const shapeBad = shapeCards.filter(c => {
   const ref = String(c.source_ref || "").trim();
   if (srcShape.test(ref) || sheetRe.test(ref) || pdfRefOk(ref)) return false;
   if (codesOnlySet.has(c.unit_id)) return false;
+  if (hasNeedsSource(c)) return false;
   const m = chapRe.exec(ref);
   // حكم المالك: «قسم الإحالة == قسم البطاقة ⇒ علامة موقع ⇒ شيل الصفحة».
   // كود متعدد الإزاحات الصفحة فيه تحتمل موضعين، فاسم القسم هو المُعرِّب — يقبل بلا صفحة.

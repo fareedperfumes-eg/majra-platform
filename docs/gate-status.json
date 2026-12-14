@@ -10,7 +10,7 @@
  "fail_chapters": [],
  "citation_only": 1,
  "origin_main_sha": "e297cdd9a28104a8e7809082c0853beac5b4d64d",
- "checker_sha256": "ae2eba62ed6cae62ffe4502aa00611ed705611b39ffac9ece1d63f59797724b1",
+ "checker_sha256": "8242315e79d1240f043b60dc1492c780932d4847b3161d6198f321211ea17567",
  "baselines": {
   "check-offsets": {
    "fail": 424,
