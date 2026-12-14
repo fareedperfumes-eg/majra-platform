@@ -7,10 +7,20 @@ import { parseCsvLine } from "./lib/csv.mjs";
 import fs from "node:fs";
 import { hasNumericRange } from "./lib/dash-rule.mjs";
 import { cardTypesFor } from "./lib/card-types.mjs";
+// سجل الدَين المسمّى لبند ٤هـ: كل بطاقة مؤلَّفة فيها رقم بلا إعلان أصل، بمعرّفها ونص رقمها.
+// البوابة بتقرا السجل (مش بتكتبه) — أي بطاقة جديدة بلا إعلان = «جديد» = FAIL.
+const DEBT_4H_FILE = "docs/needs-source-4h.txt";
+let DEBT_4H = new Set();
+try {
+  DEBT_4H = new Set(
+    fs.readFileSync(DEBT_4H_FILE, "utf8").split("\n").map((l) => l.split("|")[0].trim()).filter((x) => /^V\d/.test(x)),
+  );
+} catch { DEBT_4H = new Set(); }
+const WRITE_DEBT = process.argv.includes("--write-debt");
 import path from "node:path";
 import { governingClass, governingRaw, PUBLISH_SAFE } from "./lib/license-governance.mjs";
 
-const argTarget = process.argv[2];
+const argTarget = process.argv[2] && !process.argv[2].startsWith("--") ? process.argv[2] : undefined;
 if (argTarget && /^v\d+$/.test(argTarget)) {
   console.error(`«${argTarget}» مجلد مش فصل. مرّر فصلًا: ${argTarget}/ch01 — أو شغّل من غير وسيط لفحص كل المجلدات.`);
   process.exit(2);
@@ -31,6 +41,7 @@ if (!argTarget || argTarget === "--all") {
   // فصل مردّش JSON = فصل سقط من المجموع بصمت.
   let chaptersCounted = 0; const missingJson = []; const incomplete = [];
   const basisAll = { own_measurement: 0, own_plan: 0, exercise_data: 0, computed: 0 };
+  let debtAll = 0; const debtRowsAll = [];
   let nomesAll = 0; const nomesDetail = [];
   const redChapters = [];
   const redItemMap = new Map();
@@ -45,7 +56,7 @@ if (!argTarget || argTarget === "--all") {
     let red = 0, nomes = 0;
     for (const c of chs) {
       let out = "";
-      try { out = execFileSync(process.execPath, [self, `${v}/${c}`], { encoding: "utf8" }); }
+      try { out = execFileSync(process.execPath, WRITE_DEBT ? [self, `${v}/${c}`, "--write-debt"] : [self, `${v}/${c}`], { encoding: "utf8" }); }
       catch (e) { out = String(e.stdout || ""); }
       const chItems = new Set();
       const chMsgs = [];
@@ -60,6 +71,8 @@ if (!argTarget || argTarget === "--all") {
               for (const k of Object.keys(basisAll)) basisAll[k] += Number((j.basisTally || {})[k]) || 0;
               for (const u of j.numBad4 || []) bad4ids.push(`${v}/${c}:${u}`);
               numBadAll = bad4ids.length;
+            debtAll += (j.debt4 || []).length;
+            for (const r of j.debtRows || []) debtRowsAll.push(r);
             } catch (e) { missingJson.push(`${v}/${c} (JSON غلط: ${e.message})`); }
           } else missingJson.push(`${v}/${c} (مفيش CHAPTER_JSON)`);
       }
@@ -295,9 +308,14 @@ if (!argTarget || argTarget === "--all") {
   for (const r of table) console.log(`${r.vol} · ${r.chapters} · ${r.red} · ${r.circ + r.inner} · ${r.gap}`);
   console.log(`الإجمالي · ${chAll} · ${redAll} · ${table.reduce((a, r) => a + r.circ + r.inner, 0)} · ${table.reduce((a, r) => a + r.gap, 0)}`);
   const bands = [...tally.entries()].sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} → ${n}`).join(" · ");
-  console.log(`بند ٤هـ · أرقام في المتن: ${numAll} · مسنود بمصدر: ${numCovAll} · مؤلَّف معلن أصله: ${Object.values(basisAll).reduce((a, b) => a + b, 0)} (قياس ${basisAll.own_measurement} · خطة ${basisAll.own_plan} · تمرين ${basisAll.exercise_data} · محسوب ${basisAll.computed}) · مؤلَّف بلا إعلان (K): ${numBadAll}`);
+  console.log(`بند ٤هـ · أرقام في المتن: ${numAll} · مسنود بمصدر: ${numCovAll} · مؤلَّف معلن أصله: ${Object.values(basisAll).reduce((a, b) => a + b, 0)} (قياس ${basisAll.own_measurement} · خطة ${basisAll.own_plan} · تمرين ${basisAll.exercise_data} · محسوب ${basisAll.computed}) · مؤلَّف بلا إعلان: ${debtAll + numBadAll} (دَين مسجّل: ${debtAll} · جديد: ${numBadAll})`);
   console.log(`فصول اتعدّت: ${chaptersCounted} من ${chAll}${missingJson.length ? ` — مردّتش JSON: ${missingJson.length} (${missingJson.slice(0, 6).join(" · ")})` : ""}`);
   if (missingJson.length) incomplete.push(`${missingJson.length} فصل مردّش JSON`);
+  if (WRITE_DEBT) {
+    const uniq = [...new Set(debtRowsAll)].sort();
+    fs.writeFileSync(DEBT_4H_FILE, uniq.join("\n") + (uniq.length ? "\n" : ""), "utf8");
+    console.log(`سجل الدَين اتكتب: ${uniq.length} بطاقة في ${DEBT_4H_FILE} (ممنوع يزيد — أي زيادة = جديد = فشل)`);
+  }
   if (bad4ids.length) console.log(`بطاقات 4هـ: ${bad4ids.join(" · ")}`);
 
   console.log(`البند · عدد الفصول: ${bands}`);
@@ -392,7 +410,7 @@ if (!argTarget || argTarget === "--all") {
     const pd = path.join(process.cwd(), "public/data");
     if (fs.existsSync(pd)) fs.writeFileSync(path.join(pd, "encyclopedia-gate.json"), gj);
   } catch (e) { console.log("تحذير: public/data/encyclopedia-gate.json مش اتكتب — " + e.message); }
-  console.log(`RESULT: ${hardRed ? "FAIL" : incomplete.length ? "INCOMPLETE" : nomesAll ? "NOT_MEASURED" : "OK"} (known ${redChapters.length - newRed.length} · new ${newRed.length}${incomplete.length ? ` · incomplete: ${incomplete.join(" · ")}` : ""}) (checker ${oSha} on commit ${oCommit})`);
+  console.log(`RESULT: ${hardRed ? "FAIL" : incomplete.length ? "INCOMPLETE" : nomesAll ? "NOT_MEASURED" : "OK"} (known ${redChapters.length - newRed.length} · new ${newRed.length} · debt-4h ${debtAll}${incomplete.length ? ` · incomplete: ${incomplete.join(" · ")}` : ""}) (checker ${oSha} on commit ${oCommit})`);
   process.exit(hardRed || incomplete.length ? 1 : 0);
 }
 const target = argTarget;
@@ -775,6 +793,7 @@ if (pageKindBad.length && SOURCED) bad(4, `نوع صفحة مش معروف: ${pa
 // مفيش وسم بيعفي رقمًا: لا «مش ادعاء» ولا «سؤال مراجعة» ولا «مفهوم» ولا «قياس داخلي».
 let numTotal4 = 0, numCovered4 = 0, numQueued4 = 0; const numBad4 = [];
 const basisTally = { own_measurement: 0, own_plan: 0, exercise_data: 0, computed: 0 };
+const debt4 = []; const debtRows = [];
 const AUTHORED_BASIS = new Set(["own_measurement", "own_plan", "exercise_data", "computed"]);
 const basisBad = [];
 for (const c of cards) {
@@ -797,6 +816,10 @@ for (const c of cards) {
     const b = String(c.authored_basis).trim();
     if (b === "computed" && !(/[A-Za-z]\s*=\s*/.test(body) && /#?V\d+\.\d+\.\d+/.test(body))) { basisBad.push(`${c.unit_id} (computed بلا صيغة/معرّفات)`); numBad4.push(c.unit_id); }
     else basisTally[b] += 1;
+  } else if (DEBT_4H.has(c.unit_id) || WRITE_DEBT) {
+    debt4.push(c.unit_id);
+    const sent = stripIdentity(body).split(/[.\n]/).map((s) => s.trim()).find((s) => /[0-9\u0660-\u0669]/.test(s)) || "";
+    debtRows.push(`${c.unit_id} | ${sent.replace(/\s+/g, " ").slice(0, 140)}`);
   } else if (GAP_NUMERIC_QUEUE.has(c.unit_id)) numQueued4 += 1;
   else numBad4.push(c.unit_id);
 }
@@ -805,7 +828,7 @@ console.log(`طابور 4هـ المسمّى (docs/gap-numeric-cards.csv): ${num
 console.log(`بند ٤هـ · أرقام في المتن: ${numTotal4} · مسنود بمصدر: ${numCovered4} · مؤلَّف معلن أصله: ${Object.values(basisTally).reduce((a, b) => a + b, 0)} (قياس ${basisTally.own_measurement} · خطة ${basisTally.own_plan} · تمرين ${basisTally.exercise_data} · محسوب ${basisTally.computed}) · مؤلَّف بلا إعلان: ${numBad4.length}${basisBad.length ? ` · إعلان ناقص: ${basisBad.length} (${basisBad.slice(0, 4).join(" · ")})` : ""}`);
 if (numBad4.length) bad("4هـ", `تقرير: ${numTotal4} بطاقة فيها رقم في المتن · مغطاة ${numCovered4} · مؤلَّف معلن ${Object.values(basisTally).reduce((a, b) => a + b, 0)} · بلا مصدر ولا إعلان ${numBad4.length}${numBad4.length ? " — " + numBad4.slice(0, 6).join(" · ") + (numBad4.length > 6 ? ` … و${numBad4.length - 6}` : "") : ""}`);
 else ok("4هـ", `تقرير: ${numTotal4} بطاقة فيها رقم في المتن · مغطاة ${numCovered4} · في الطابور المسمّى ${numQueued4} · بلا مصدر ولا سطر مصدر مطلوب 0`);
-if (process.argv[2]) console.log(`CHAPTER_JSON ${JSON.stringify({ ch: process.argv[2], cards: cards.length, numTotal4, numCovered4, basisTally, numBad4, basisBad })}`);
+if (process.argv[2]) console.log(`CHAPTER_JSON ${JSON.stringify({ ch: process.argv[2], cards: cards.length, numTotal4, numCovered4, basisTally, numBad4, basisBad, debt4, debtRows })}`);
 {
   const dv = new Map();
   const perChapter = new Map();
