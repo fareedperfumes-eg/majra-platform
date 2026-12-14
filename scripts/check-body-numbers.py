@@ -111,9 +111,9 @@ def exempt(card):
 
 def _require_clean_tree():
     """قرار المالك ١٤ ديسمبر ٢٠٢٦: البوابة بتقيس مدى كوميتات، فمش مسموح تقيس على شجرة موسخة."""
-    dirty = subprocess.run(['git', 'status', '--porcelain'], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+    dirty = subprocess.run(['git', 'status', '--porcelain', '--', 'content/'], cwd=ROOT, capture_output=True, text=True).stdout.strip()
     if dirty:
-        print('RESULT: NOT_MEASURED — الشجرة مش نضيفة (%d ملف متغير) والبوابة بتقيس مدى كوميتات. كومت الأول.' % len(dirty.splitlines()))
+        print('RESULT: NOT_MEASURED — محتوى الشجرة مش نضيف (%d ملف متغير تحت content/) والبوابة بتقيس مدى كوميتات. كومت الأول.' % len(dirty.splitlines()))
         sys.exit(0)
 
 

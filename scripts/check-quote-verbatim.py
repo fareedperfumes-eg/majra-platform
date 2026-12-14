@@ -1113,6 +1113,10 @@ def main(selftest=False):
     coded = [(f, c) for f, c in cards if code_of(c)]
     with_quote = [(f, c) for f, c in coded if quote_fields(c)]
     debt = len(coded) - len(with_quote)
+    # قرار المالك ١٤ ديسمبر ٢٠٢٦: عدّادين منفصلين، لأن بطاقة دليلها ناقص مش اقتباسها غلط.
+    #   quote-debt   = بطاقة ليها كود ومفيش اقتباس مسجّل (السقف ٥٦٢٦ على ده بس)
+    #   evidence-debt = ادّعاء دليل بصري والدليل مش موجود (ده مش اقتباس غلط)
+    QUOTE_DEBT_CEILING = 5626
 
     if "--selftest-scheme" in sys.argv:
         return selftest_scheme(by_code)
@@ -1731,13 +1735,19 @@ def main(selftest=False):
     # البطاقة اللي معفية بدليل مسجّل لازم الصورة اللي استندت عليها تكون موجودة،
     # وإلا بعد شهر محدش يعرف ليه البطاقة دي مستثناة.
     evidence_missing = []
+    evidence_debt = 0  # بطاقة بتدّعي دليلًا بصريًا وهو مش متحقق (quote_verified_visual = false)
+    no_quote_field = 0  # بطاقة مفيهاش حقل quote خالص — مش مخالفة، بس لازم تتعد وتتطبع
     for _f in glob.glob(os.path.join(CARDS, "v*", "*", "cards.json")):
         try:
             _data = json.load(open(_f, encoding="utf-8"))
         except Exception:
             continue
         for _c in _data.get("cards") or []:
+            if "quote" not in _c:
+                no_quote_field += 1
             _v = _c.get("quote_verified_visual")
+            if _v is False:
+                evidence_debt += 1
             if isinstance(_v, dict) and _v:
                 _img = str(_v.get("image") or "").strip()
                 if not _img or not os.path.exists(os.path.join(ROOT, _img)):
@@ -1747,6 +1757,7 @@ def main(selftest=False):
     policy_hard.extend((u, "quote_verified_visual", "دليل بصري بلا صورة", i) for u, i in evidence_missing)
     if evidence_missing:
         print(f"حارس الدليل: {len(evidence_missing)} بطاقة معفاة بصريًا وصورتها مش في الشجرة")
+    print(f"بطاقات بلا حقل اقتباس: {no_quote_field}")
 
     _eye = {n[0] for n in needs_visual}
     # مخالفات القواعد (استشهاد داخل الاقتباس · دليل بلا صورة) مش بتتشال بإعفاء «محتاج عين»:
@@ -1855,12 +1866,12 @@ def main(selftest=False):
         for uid, key, state, detail in hard_bad[:20]:
             print(f"✗ {uid} · {key} · {state} — {detail}")
         print(f"اقتباسات: PDF-mismatch {len(bad)} · ref-text-only {len(ref_only)} · needs-eye {len(needs_visual)} · policy: استشهاد داخل الاقتباس {len(_cit_new)} · دليل بصري بلا صورة {len(evidence_missing)}")
-        print(f"RESULT: FAIL — {len(hard_bad)} اقتباس مش في صفحته (اتقاس {measured}) · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed={len(hard_bad)} · منها {len(needs_visual)} محتاج عين (text_layer_absent: الطبقة مش مرجع، مش اقتباس غلط) · الدين {debt} · مطابق على طبقة مساعدة: {helper_hits} · نهاية مش مثبتة (تسامح): {tail_notes} · حكم طول على طبقة مش مرجع: {len(len_on_layer)} · حكم أرقام على طبقة مش مرجع: {len(num_on_layer)}")
+        print(f"RESULT: FAIL — {len(hard_bad)} اقتباس مش في صفحته (اتقاس {measured}) · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed={len(hard_bad)} · منها {len(needs_visual)} محتاج عين (text_layer_absent: الطبقة مش مرجع، مش اقتباس غلط) · quote-debt {debt} (السقف {QUOTE_DEBT_CEILING}) · evidence-debt {evidence_debt} (إعفاء بلا صورة: {len(evidence_missing)}) · مطابق على طبقة مساعدة: {helper_hits} · نهاية مش مثبتة (تسامح): {tail_notes} · حكم طول على طبقة مش مرجع: {len(len_on_layer)} · حكم أرقام على طبقة مش مرجع: {len(num_on_layer)}")
         return 1
     if bad:
         print(f"WARN محتاج عين: {len(bad)} اقتباس · text_layer_absent — الطبقة مش مرجع، مش اقتباس غلط")
     if measured == 0:
-        print(f"RESULT: NOT_MEASURED — مفيش تغيير في نطاق البوابة (اتقاس ٠ · الدين {debt} · مش قابل للقياس {not_measured})")
+        print(f"RESULT: NOT_MEASURED — مفيش تغيير في نطاق البوابة (اتقاس ٠ · quote-debt {debt} (السقف {QUOTE_DEBT_CEILING}) · evidence-debt {evidence_debt} (إعفاء بلا صورة: {len(evidence_missing)}) · مش قابل للقياس {not_measured})")
         return 0
     # الحكم على الشجرة: الأرضية على القياس القابل لإعادة الإنتاج (نص مرجعي داخل الريبو).
     # الأرضية على الوثائق الموصولة بتحكم بس لو المكتبة معلنة موصولة بالبيئة.
@@ -1885,7 +1896,7 @@ def main(selftest=False):
     if _floor_fail:
         print(f"RESULT: FAIL — الأرضية: reproducible {measured_repo} (المسجّل {_rf}) · reachable {measured_file} (المسجّل {_fl}) — نزول مش مبرَّر")
         sys.exit(1)
-    print(f"RESULT: OK — الدين {debt} · محتاج عين {len(needs_visual)} · اتقاس {measured} · مش قابل للقياس {not_measured} · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} latin={latin_hits} failed=0 · مطابق على طبقة مساعدة (مش طبقة PDF): {helper_hits} · نهاية مش مثبتة (تسامح): {tail_notes} · حكم طول على طبقة مش مرجع: {len(len_on_layer)} · حكم أرقام على طبقة مش مرجع: {len(num_on_layer)}")
+    print(f"RESULT: OK — quote-debt {debt} (السقف {QUOTE_DEBT_CEILING}) · evidence-debt {evidence_debt} (إعفاء بلا صورة: {len(evidence_missing)}) · محتاج عين {len(needs_visual)} · اتقاس {measured} · مش قابل للقياس {not_measured} · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} latin={latin_hits} failed=0 · مطابق على طبقة مساعدة (مش طبقة PDF): {helper_hits} · نهاية مش مثبتة (تسامح): {tail_notes} · حكم طول على طبقة مش مرجع: {len(len_on_layer)} · حكم أرقام على طبقة مش مرجع: {len(num_on_layer)}")
     return 0
 
 

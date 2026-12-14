@@ -21,9 +21,9 @@ import { execSync } from "node:child_process";
 const base = process.env.GATE_BASE_REF || "HEAD~1";
 // قرار المالك ١٤ ديسمبر ٢٠٢٦: البوابة بتقيس مدى كوميتات، فمش مسموح تقيس على شجرة موسخة.
 {
-  const dirty = execSync("git status --porcelain", { encoding: "utf8" }).trim();
+  const dirty = execSync("git status --porcelain -- content/", { encoding: "utf8" }).trim();
   if (dirty) {
-    console.log(`RESULT: NOT_MEASURED — الشجرة مش نضيفة (${dirty.split("\n").length} ملف متغير) والبوابة بتقيس مدى كوميتات. كومت الأول.`);
+    console.log(`RESULT: NOT_MEASURED — محتوى الشجرة مش نضيف (${dirty.split("\n").length} ملف متغير تحت content/) والبوابة بتقيس مدى كوميتات. كومت الأول.`);
     process.exit(0);
   }
 }
