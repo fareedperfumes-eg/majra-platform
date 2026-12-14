@@ -12,6 +12,7 @@ needs_eye · source_error. البطاقات اللي مالهاش اقتباس �
 """
 import importlib.util
 import os
+import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -24,6 +25,13 @@ QUOTE_COVERAGE_MAX = 228  # مقيس: V13.3.002 + V13.3.004 اتقفلوا با�
 
 
 def main():
+    # رقم بلا sha مش قابل للمقارنة: البوابة بتقيس كوميت، فلازم تقول أين قاست.
+    sha = m.git(['rev-parse', '--short=10', 'HEAD']).strip()
+    branch = m.git(['rev-parse', '--abbrev-ref', 'HEAD']).strip()
+    dirty = subprocess.run(['git', 'status', '--porcelain'], cwd=m.ROOT, capture_output=True, text=True).stdout.strip()
+    print('measured_at: %s  head_of: %s' % (sha, branch))
+    if dirty:
+        print('DIRTY_TREE — numbers may be stale (%d ملف متغير غير كومتت)' % len(dirty.splitlines()))
     head = m.cards_at('HEAD')
     gap = []
     for key, c in head.items():
@@ -43,7 +51,7 @@ def main():
         un = sorted(n for n in nums if n not in q)
         if un:
             gap.append((key, un))
-    print('بطاقات فيها أرقام ولها اقتباس: مقيسة')
+    print('cards: %d' % len(head))
     print('فجوة تغطية: %d (السقف %d)' % (len(gap), QUOTE_COVERAGE_MAX))
     for key, un in gap[:40]:
         print('✗ %s · أرقام في المتن بلا تغطية: %s' % (key, ' · '.join(un)))
