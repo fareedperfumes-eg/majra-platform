@@ -1,0 +1,99 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""تعداد أشكال أرقام الصفحات في الموسوعة.
+
+بيقرا content/encyclopedia/v*/ch*/cards.json و apx*، بيستثني البطاقات المخفية والمندمجة
+(يعني بيعدّ المنشور)، وبيصنّف رمز الصفحة اللي بعد «· ص» على أشكال مغلقة.
+الاستخدام: python3 scripts/page-format-census.py
+"""
+import collections
+import glob
+import json
+import os
+import re
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+AR = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
+
+SHAPES = [
+    (r'\d+', 'رقم مجرد (ص 29)'),
+    (r'\d+[-–]\d+', 'رقم-رقم (ص 3-1)'),
+    (r'\d+[-–]\d+\.\d+', 'رقم-رقم.رقم (ص 630-4.25)'),
+    (r'\d+(\.\d+)+-\d+', 'قسم.قسم-صفحة (ص 7.1-1)'),
+    (r'\d+[A-Za-z]?[-–]\d+', 'رقم+حرف-رقم (ص 15A-1)'),
+    (r'[IVXLC]+\.\d+-\d+', 'روماني.رقم-صفحة (ص II.5-36)'),
+    (r'[IVXLC]+-\d+-\d+', 'روماني-رقم-رقم (ص II-2-1)'),
+    (r'[A-Za-z]+\d*[-–]\d+', 'حرف-صفحة (ص B-1 · F-5)'),
+    (r'\d+(\.\d+)+', 'قسم.قسم بلا صفحة (ص 3.2)'),
+    (r'[A-Za-z]+', 'كلمة لاتينية (ص xxiii)'),
+]
+
+NO_PAGE = [
+    ('مؤلَّف', r'^مؤلَّ?ف'),
+    ('مش ادعاء', r'^مش ادعاء'),
+    ('فجوة معلنة', r'^فجوة'),
+    ('قياس داخلي', r'^قياس داخلي|^فحص كود'),
+    ('مفهوم', r'^مفهوم'),
+    ('إرشاد', r'^إرشاد'),
+    ('كود · فصل/قسم/Section (بلا صفحة)', r'^كود\s*\d+\s*·\s*(?:الفصل|القسم|Section)'),
+    ('كود · ورقة', r'^كود\s*\d+\s*·\s*ورقة'),
+    ('كود بلا ص ولا فصل', r'^كود\s*\d+'),
+    ('إحالة داخلية', r'^إحالة داخلية|^المجلد'),
+    ('فاضي', r'^$'),
+]
+
+
+def main():
+    files = sorted(glob.glob(os.path.join(ROOT, 'content/encyclopedia/v*/ch*/cards.json'))) + \
+            sorted(glob.glob(os.path.join(ROOT, 'content/encyclopedia/v*/apx*/cards.json')))
+    cards = []
+    for f in files:
+        for c in json.load(open(f, encoding='utf-8')).get('cards') or []:
+            if c.get('hidden') is True or c.get('merged_into'):
+                continue
+            cards.append(c)
+
+    shapes = collections.Counter()
+    no_page = collections.Counter()
+    with_page = 0
+    unknown = collections.Counter()
+    for c in cards:
+        ref = str(c.get('source_ref') or '').strip()
+        m = re.search(r'·\s*ص(?:فحة)?\s*([^\s·,)]+)', ref.translate(AR))
+        if m:
+            with_page += 1
+            tok = m.group(1).translate(AR)
+            for pat, label in SHAPES:
+                if re.fullmatch(pat, tok):
+                    shapes[label] += 1
+                    break
+            else:
+                unknown[tok[:20]] += 1
+        else:
+            for label, pat in NO_PAGE:
+                if re.match(pat, ref):
+                    no_page[label] += 1
+                    break
+            else:
+                no_page['وسوم أخرى'] += 1
+
+    print('بطاقات منشورة: %d · فيها رقم صفحة: %d · بلا رقم صفحة: %d' % (len(cards), with_page, len(cards) - with_page))
+    print('\nأشكال أرقام الصفحات:')
+    for _pat, label in SHAPES:
+        if shapes[label]:
+            print('%6d  %s' % (shapes[label], label))
+    if unknown:
+        print('%6d  أشكال مش في القايمة: %s' % (sum(unknown.values()), dict(unknown.most_common(5))))
+    print('\nبلا رقم صفحة:')
+    for label, _pat in NO_PAGE:
+        if no_page[label]:
+            print('%6d  %s' % (no_page[label], label))
+    if no_page['وسوم أخرى']:
+        print('%6d  وسوم أخرى' % no_page['وسوم أخرى'])
+    print('\nمجموع بلا رقم صفحة: %d' % sum(no_page.values()))
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
