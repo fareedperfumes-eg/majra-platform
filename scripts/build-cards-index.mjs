@@ -109,6 +109,9 @@ function loadFileEvidence() {
     const cur = out.get(code) || { absent: false, present: false, unrecorded: false };
     if (st === "on_disk") cur.present = true;
     else if (st === "not_on_disk" || st === "no_file") cur.absent = true;
+    // `not_measured`: الحالة مش مقيسة — مش غياب ومش حضور. بتتعامل زي الصف الساكت،
+    // عشان ما تتحولش لـ`source_not_held` بحكم مش عندنا عليه دليل (قرار ١٤ ديسمبر ٢٠٢٦).
+    else if (st === "not_measured") cur.unrecorded = true;
     else cur.unrecorded = true;
     if (sha === "verified_on_disk") cur.present = true;
     if (meas) cur.measured = true;

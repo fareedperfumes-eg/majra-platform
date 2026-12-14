@@ -73,10 +73,12 @@ if (noSha.length) fail += 1;
 const offNoShaAll = OFFSETS ? OFFSETS.filter((r) => r.file && !r.file_sha256) : [];
 const offNoSha = offNoShaAll.filter((r) => {
   const st = (r.file_state || "").trim();
-  return st !== "not_on_disk" && st !== "no_file";
+  // `not_measured` (قرار ١٤ ديسمبر ٢٠٢٦): الحالة مش مقيسة، فمفيش دليل إن الملف على الديسك.
+  // طلب بصمة لملف مش مثبت وجوده بيحوّل «مش مقيس» لـ«فشل» — وهو نفس الغلط اللي بنصلحه.
+  return st !== "not_on_disk" && st !== "no_file" && st !== "not_measured";
 });
 const offNoShaAbsent = offNoShaAll.length - offNoSha.length;
-line(offNoSha.length ? `FAIL ٢. ${offNoSha.length} صف إزاحات بملف على الديسك وبلا file_sha256 — ${[...new Set(offNoSha.map((r) => r.code))].slice(0, 6).join(" · ")}` : `OK ٢. كل صف إزاحات ملفه على الديسك له بصمة${offNoShaAbsent ? ` · ${offNoShaAbsent} صف ملفه مش على الديسك وبلا بصمة (sha_from_log)` : ""}`);
+line(offNoSha.length ? `FAIL ٢. ${offNoSha.length} صف إزاحات بملف على الديسك وبلا file_sha256 — ${[...new Set(offNoSha.map((r) => r.code))].slice(0, 6).join(" · ")}` : `OK ٢. كل صف إزاحات ملفه على الديسك له بصمة${offNoShaAbsent ? ` · ${offNoShaAbsent} صف حالته مش مقيسة وبلا بصمة` : ""}`);
 if (offNoSha.length) fail += 1;
 
 // ٣. المطابقة على (code, doc) مش على code لوحده.
