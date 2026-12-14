@@ -1713,6 +1713,7 @@ def main(selftest=False):
     # source_ref الخام لكل بطاقة: وكيل المكتبة بيحوّل المطبوع لـPDF بنفسه، فإحنا
     # بنسلّم الصفحة المطبوعة زي ما هي مكتوبة، مش صفحة الـPDF ومش إزاحة محسوبة.
     _sr_by_uid = {}
+    _quote_by_uid = {}
     try:
         for _v in sorted(os.listdir(os.path.join(ROOT, "content/encyclopedia"))):
             if not _v.startswith("v"):
@@ -1730,6 +1731,13 @@ def main(selftest=False):
                 for _cc in (_dd.get("cards") or []):
                     if _cc.get("unit_id"):
                         _sr_by_uid[_cc["unit_id"]] = str(_cc.get("source_ref") or "")
+                        _q = str(_cc.get("quote") or "").strip() or str(_cc.get("quote2") or "").strip()
+                        if not _q:
+                            # بطاقة بلا حقل اقتباس: عمود الاقتباس بيفضل مليان بمتنها،
+                            # ومفيش صف فاضي في الورك‌ليست (شرط المالك ١٤ ديسمبر ٢٠٢٦).
+                            _q = str(_cc.get("body") or "").strip()[:300]
+                        if _q:
+                            _quote_by_uid[_cc["unit_id"]] = _q
     except Exception:
         pass
     import re as _re2
@@ -1741,11 +1749,26 @@ def main(selftest=False):
         _uid, _key, _code, _pg, _q, _st, _rs = _n
         _doc = f"{_doc_by_code.get(str(_code), 'وثيقة غير مسماة')} (كود {_code})"
         _wl_rows.append((_uid, _q, _doc, _printed_page(_uid), _sr_by_uid.get(_uid, ""), "text_layer_absent", _rs))
+    # السبب وصف، مش مسار: المسار بيوهم إن فيه ملف يتفتح، وده مش صحيح دايمًا.
+    _path_re = _re2.compile(r"(/[\w./-]+)+")
+    def _clean_reason(txt):
+        return " ".join(_path_re.sub("ملف صورة غير موجود", str(txt)).split())
     for _b in hard_bad:
         _uid, _key, _st, _dt = _b
         _code = str(_key).split("/")[0]
         _doc = _doc_by_code.get(_code, "")
-        _wl_rows.append((_uid, "", _doc, _printed_page(_uid), _sr_by_uid.get(_uid, ""), "suspect_mismatch", f"{_st} · {_dt}"))
+        _wl_rows.append((_uid, _quote_by_uid.get(_uid, ""), _doc, _printed_page(_uid),
+                         _sr_by_uid.get(_uid, ""), "suspect_mismatch",
+                         _clean_reason(f"{_st} · {_dt}")))
+    _seen = set()
+    _deduped = []
+    for _r in _wl_rows:
+        _k = (_r[0], _r[1], _r[3], _r[5])
+        if _k in _seen:
+            continue
+        _seen.add(_k)
+        _deduped.append(_r)
+    _wl_rows = _deduped
     if _wl_rows:
         with open(os.path.join(ROOT, "docs/quote-eyes-worklist.csv"), "w", encoding="utf-8-sig") as _wf:
             _wf.write("card_id,quote,document,page_printed,source_ref,verdict,reason\n")
@@ -1754,7 +1777,7 @@ def main(selftest=False):
                                     '"' + str(_d).replace('"', "'") + '"', '"' + str(_pg) + '"',
                                     '"' + str(_sr).replace('"', "'") + '"', _vd,
                                     '"' + str(_rs).replace('"', "'") + '"']) + "\n")
-        print(f"worklist محتاج عين: docs/quote-eyes-worklist.csv ({len(_wl_rows)} صف)")
+        print(f"worklist محتاج عين: docs/quote-eyes-worklist.csv ({len(_wl_rows)} صف · {len({r[0] for r in _wl_rows})} بطاقة فريدة)")
     # اختبار الفشل المقصود: البوابة لازم تفشّل «SELFTEST.BAD» وتعدّي «SELFTEST.OK».
     # المقارنة على الفشل الحقيقي (hard_bad) مش على bad: بطاقات text_layer_absent
     # محتاجة عين، مش فاشلة — وكانت بتخلّي الـselftest أحمر على طول، فماكانش بيثبت حاجة.
