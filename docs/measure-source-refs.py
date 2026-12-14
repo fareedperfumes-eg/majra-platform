@@ -25,15 +25,18 @@ PAGE = re.compile(
     r")")
 
 def kind(sr):
+    """تصنيف من نص source_ref. كل صيغة ظهرت في الشجرة لها سطر هنا — واللي مالهاش
+    سطر بيطلع unknown والسكربت بيفشل، عشان صيغة جديدة تبان بدل ما تتحسب غلط."""
     s = str(sr or "").strip()
     if not s: return "none"
     if s.startswith("إحالة داخلية"): return "internal"   # إحالة البطاقة على نفسها = مفيش مصدر خارجي
     if s.startswith("مش ادعاء") or s.startswith("مفهوم"): return "noclaim"
     if s.startswith("فجوة"): return "gap"
     if s.startswith("قياس داخلي"): return "measure"
+    if (s.startswith("مؤلَّف") or s.startswith("مؤلف") or s.startswith("إرشاد")
+            or "بلا إسناد" in s or s == "بلا مصدر"): return "authored"
     # موضع مسمّى بغير صفحة، ومكتوب على البطاقة: ورقة محطة CSV، أو وثيقة بلا ترقيم مطبوع.
     if "بلا ترقيم" in s or "غير مرقّمة" in s or "غير مرقمة" in s or "ورقة CSV" in s: return "sheet"
-    if "بلا إسناد" in s or s == "بلا مصدر" or s.startswith("إرشاد"): return "authored"
     if PAGE.search(s): return "page"
     if re.match(r"^(?:كود|الوثيقة|دليل|تقرير)\b", s): return "doc_nopage"
     return "unknown"
@@ -52,3 +55,12 @@ for v in sorted(vols, key=lambda x: int(x[1:])):
     print(f"| {v} | {n} | " + " | ".join(str(c[k]) for k in cols) + f" | {100*c['page']/n:.0f}% | {100*c['internal']/n:.0f}% |")
 n = sum(tot.values())
 print(f"| الكل | {n} | " + " | ".join(str(tot[k]) for k in cols) + f" | {100*tot['page']/n:.0f}% | {100*tot['internal']/n:.0f}%")
+if tot["unknown"]:
+    print(f"\nFAIL — {tot['unknown']} بطاقة بصيغة source_ref مش معروفة للفاحص. الصيغ:")
+    seen = collections.Counter()
+    for f in sorted(glob.glob(os.path.join(a.root, "content/encyclopedia/v*/*/cards.json"))):
+        for c in json.load(open(f, encoding="utf-8"))["cards"]:
+            if kind(c.get("source_ref")) == "unknown":
+                seen[str(c.get("source_ref"))[:60]] += 1
+    for t, k in seen.most_common(12): print(f"  {k} | {t}")
+    raise SystemExit(1)

@@ -609,6 +609,7 @@ const tagOf = (c) => {
   if (r.startsWith("مخالف")) return "مخالف";
   if (r.startsWith("مش ادعاء")) return "مش ادعاء";
   if (r.startsWith("قيمة قياسية")) return "قيمة قياسية";
+  if (/^مؤلَّ?ف/.test(r)) return "مؤلف";
   if (declaredGap.test(r)) return "فجوة";
   if (r.startsWith("كود")) return "مسند";
   // صيغة v9: «Freeze & Cherry (كود 41) · ص 4» — الكود في قوس بعد اسم المصدر، وده استشهاد كامل.
@@ -641,7 +642,7 @@ const tagOf = (c) => {
   if (r.startsWith("مرجع خارجي")) return "مرجع خارجي";
   return "غير معروف";
 };
-const byTag = { مسند: [], فجوة: [], إرشاد: [], "إحالة داخلية": [], انتقال: [], "دائري": [], "قياس داخلي": [], "معطيات تمرين": [], "غير معروف": [],
+const byTag = { مسند: [], مؤلف: [], فجوة: [], إرشاد: [], "إحالة داخلية": [], انتقال: [], "دائري": [], "قياس داخلي": [], "معطيات تمرين": [], "غير معروف": [],
   "مش ادعاء": [], "قيمة قياسية": [], "مفهوم": [], "مخالف": [], "مرجع خارجي": [] };
 // أي وسم جديد يبقى مفتاحًا جاهزًا: الوسم اللي مالوش خانة بيوقّع الفاحص، والفاحص الواقع بيخلّي الكاتب يشك في شغله مش في الأداة.
 for (const c of cards) (byTag[tagOf(c)] ||= []).push(c);
@@ -675,6 +676,8 @@ if (givensBad.length) console.log(`تقرير معطيات-بلا-إعلان: ${
 // الحكم على الحقل source_ref نفسه، مش على بحث في النص.
 function isGapAcq(c) { const r = String(c.source_ref || "").trim(); return /^فجوة/.test(r) && /needs:\s*acquisition/.test(r); }
 const taggedBad = [];
+const gapNoFormula = [];
+const GAP_ABSENCE = /لم يُ?ذكر|لم يَ?ذكر|مفيش قيمة|مفيش رقم|فجوة معلنة|المصدر مش بيحدد|المصدر لا يحدد|بلا رقم في المصدر|غير متوفر|لا يوجد في المصدر|لم أجد/;
 // هوية الوثيقة (إصدار · طبعة · سنة) مش قياس: رقم بيوصف الوثيقة نفسها يجوز في الفجوة،
 // ورقم بيوصف العالم لازم مصدر. التمييز على شكل الرقم ومكانه، مش على وجوده.
 const stripIdentity = (t) => String(t || "")
@@ -688,8 +691,16 @@ for (const t of ["فجوة", "إرشاد", "انتقال"]) {
     // بدون سطر «المصدر المطلوب:» الرقم يفضل ممنوع — مفيش فجوة بلا اسم.
     const declaresNeed = /المصدر المطلوب\s*:/.test(String(c.body || ""));
     if (t === "فجوة" && declaresNeed) continue;
+    if (t === "فجوة") {
+      if (String(c.quote || "").trim()) { taggedBad.push(`${c.unit_id}: وسم «فجوة» ومعاها اقتباس — تناقض`); continue; }
+      if (!GAP_ABSENCE.test(String(c.body || ""))) { gapNoFormula.push(c.unit_id); continue; }
+    }
     if (hasNumber(stripIdentity(c.body))) taggedBad.push(`${c.unit_id}: وسم «${t}» وفيه رقم`);
   }
+}
+if (gapNoFormula.length) {
+  console.log(`طابور فجوة-بلا-صيغة-غياب: ${gapNoFormula.length} بطاقة موسومة «فجوة» ومتنها مفيهوش صيغة غياب صريحة — محتاجة صياغة، مش إعفاء`);
+  fs.writeFileSync("docs/gap-no-formula.txt", "# بطاقات موسومة «فجوة» ومتنها مفيهوش صيغة غياب صريحة — البوابة بتكتب الملف كل بناء.\n" + gapNoFormula.join("\n") + "\n");
 }
 const gapAcqCards = cards.filter(isGapAcq).map(c => c.unit_id);
 if (gapAcqCards.length) console.log(`تقرير بطاقات-فجوة: ${gapAcqCards.length} بطاقة — ${gapAcqCards.join(" · ")}`);
