@@ -155,6 +155,7 @@ if os.path.exists(DEBT_FILE):
 dups = {}
 samples = []
 pair_layer = {}
+pair_detail = {}
 LAYERS = (("exact", lambda x: x), ("normalised", lam_norm), ("diacritics", dia_norm))
 for path in chapter_files():
     cards = load(path)
@@ -193,6 +194,7 @@ for path in chapter_files():
                 continue
             pairs.add(pr)
             pair_layer[(chapter_key(path), pr)] = lname
+            pair_detail.setdefault(chapter_key(path), []).append((texts[pr[0]][2][:90], texts[pr[1]][2][:90], lname))
     if pairs:
         dups[chapter_key(path)] = len(pairs)
 
@@ -235,6 +237,8 @@ for k, n in sorted(dups.items()):
     base = baseline.get(k, 0)
     if n > base:
         new_dups.append("%s %d/%d" % (k, n, base))
+        for a, b, lay in pair_detail.get(k, [])[:n]:
+            print("    · %s [%s] %s  ≈  %s" % (k, lay, a, b))
 _lay = collections.Counter(pair_layer.values())
 print("طبقات التكرار: exact=%d normalised=%d diacritics=%d failed=%d"
       % (_lay.get("exact", 0), _lay.get("normalised", 0), _lay.get("diacritics", 0), len(new_dups)))
