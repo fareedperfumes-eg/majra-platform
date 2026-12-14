@@ -285,6 +285,7 @@ if (!argTarget || argTarget === "--all") {
   const bands = [...tally.entries()].sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} → ${n}`).join(" · ");
   console.log(`تقرير 4هـ · بطاقات فيها رقم في المتن: ${numAll} · مغطاة: ${numCovAll} · بلا مصدر ولا سطر مصدر مطلوب: ${numBadAll}`);
   if (bad4ids.length) console.log(`بطاقات 4هـ: ${bad4ids.join(" · ")}`);
+
   console.log(`البند · عدد الفصول: ${bands}`);
   for (const [k, n] of [...reports.entries()].sort()) console.log(`تقرير ${k}: ${n} بطاقة (كل المجلدات)`);
   const oSha = crypto.createHash("sha256").update(fsx.readFileSync(self)).digest("hex");
@@ -677,6 +678,12 @@ if (givensBad.length) console.log(`تقرير معطيات-بلا-إعلان: ${
 function isGapAcq(c) { const r = String(c.source_ref || "").trim(); return /^فجوة/.test(r) && /needs:\s*acquisition/.test(r); }
 const taggedBad = [];
 const gapNoFormula = [];
+const gapNumericQueued = [];
+let GAP_NUMERIC_QUEUE = new Set();
+try {
+  const csvTxt = fs.readFileSync("docs/gap-numeric-cards.csv", "utf8").split("\n").slice(1);
+  GAP_NUMERIC_QUEUE = new Set(csvTxt.map((l) => l.split(",")[0].trim()).filter(Boolean));
+} catch { GAP_NUMERIC_QUEUE = new Set(); }
 const GAP_ABSENCE = /لم يُ?ذكر|لم يَ?ذكر|مفيش قيمة|مفيش رقم|فجوة معلنة|المصدر مش بيحدد|المصدر لا يحدد|بلا رقم في المصدر|غير متوفر|لا يوجد في المصدر|لم أجد/;
 // هوية الوثيقة (إصدار · طبعة · سنة) مش قياس: رقم بيوصف الوثيقة نفسها يجوز في الفجوة،
 // ورقم بيوصف العالم لازم مصدر. التمييز على شكل الرقم ومكانه، مش على وجوده.
@@ -693,11 +700,20 @@ for (const t of ["فجوة", "إرشاد", "انتقال"]) {
     if (t === "فجوة" && declaresNeed) continue;
     if (t === "فجوة") {
       if (String(c.quote || "").trim()) { taggedBad.push(`${c.unit_id}: وسم «فجوة» ومعاها اقتباس — تناقض`); continue; }
+      // قرار المالك ١٤ ديسمبر ٢٠٢٦: الشرط مركّب — صيغة غياب + مفيش قيمة مقيسة.
+      // البطاقات المصنّفة في docs/gap-numeric-cards.csv (قياس وكيل التدقيق) = طابور مسمّى،
+      // وأي بطاقة فجوة فيها رقم ومش في الملف = FAIL. الطابور بيتقلّص، والجديد بيوقف البناء.
+      if (hasNumber(stripIdentity(c.body))) {
+        if (GAP_NUMERIC_QUEUE.has(c.unit_id)) { gapNumericQueued.push(c.unit_id); continue; }
+        taggedBad.push(`${c.unit_id}: وسم «فجوة» وفيه رقم مقيس ومش في docs/gap-numeric-cards.csv`);
+        continue;
+      }
       if (!GAP_ABSENCE.test(String(c.body || ""))) { gapNoFormula.push(c.unit_id); continue; }
     }
     if (hasNumber(stripIdentity(c.body))) taggedBad.push(`${c.unit_id}: وسم «${t}» وفيه رقم`);
   }
 }
+if (gapNumericQueued.length) console.log(`طابور فجوة-فيها-رقم: ${gapNumericQueued.length} بطاقة مصنّفة في docs/gap-numeric-cards.csv (طابور مسمّى، مش إعفاء صامت)`);
 if (gapNoFormula.length) {
   console.log(`طابور فجوة-بلا-صيغة-غياب: ${gapNoFormula.length} بطاقة موسومة «فجوة» ومتنها مفيهوش صيغة غياب صريحة — محتاجة صياغة، مش إعفاء`);
   fs.writeFileSync("docs/gap-no-formula.txt", "# بطاقات موسومة «فجوة» ومتنها مفيهوش صيغة غياب صريحة — البوابة بتكتب الملف كل بناء.\n" + gapNoFormula.join("\n") + "\n");
@@ -743,7 +759,7 @@ if (pageKindBad.length && SOURCED) bad(4, `نوع صفحة مش معروف: ${pa
 
 // 4د — تقرير: كل رقم في متن أي بطاقة لازم يكون مغطى بمصدر بصفحة، أو جنبه سطر «المصدر المطلوب:».
 // مفيش وسم بيعفي رقمًا: لا «مش ادعاء» ولا «سؤال مراجعة» ولا «مفهوم» ولا «قياس داخلي».
-let numTotal4 = 0, numCovered4 = 0; const numBad4 = [];
+let numTotal4 = 0, numCovered4 = 0, numQueued4 = 0; const numBad4 = [];
 for (const c of cards) {
   const body = String(c.body || "");
   if (!hasNumber(stripIdentity(body))) continue;
@@ -757,10 +773,14 @@ for (const c of cards) {
     || pdfRefOk(ref)
     || (codesOnlyEarly().has(c.unit_id) && Object.keys(c).some((k) => /^(quote\d*|verify_quote)$/.test(k) && String(c[k] || "").trim()))
     || /المصدر المطلوب\s*:/.test(body);
-  if (covered) numCovered4 += 1; else numBad4.push(c.unit_id);
+  if (covered) numCovered4 += 1;
+  else if (GAP_NUMERIC_QUEUE.has(c.unit_id)) numQueued4 += 1;
+  else numBad4.push(c.unit_id);
 }
+try { if (numBad4.length && process.argv[2]) fs.appendFileSync("docs/needs-source-4h.txt", numBad4.map((u) => `${process.argv[2]}:${u}`).join("\n") + "\n", "utf8"); } catch {}
+console.log(`طابور 4هـ المسمّى (docs/gap-numeric-cards.csv): ${numQueued4} بطاقة — طابور بيتقلّص، مش إعفاء: أي بطاقة فجوة فيها رقم ومش في الملف = FAIL`);
 if (numBad4.length) bad("4هـ", `تقرير: ${numTotal4} بطاقة فيها رقم في المتن · مغطاة ${numCovered4} · بلا مصدر ولا سطر مصدر مطلوب ${numBad4.length}${numBad4.length ? " — " + numBad4.slice(0, 6).join(" · ") + (numBad4.length > 6 ? ` … و${numBad4.length - 6}` : "") : ""}`);
-else ok("4هـ", `تقرير: ${numTotal4} بطاقة فيها رقم في المتن · مغطاة ${numCovered4} · بلا مصدر ولا سطر مصدر مطلوب 0`);
+else ok("4هـ", `تقرير: ${numTotal4} بطاقة فيها رقم في المتن · مغطاة ${numCovered4} · في الطابور المسمّى ${numQueued4} · بلا مصدر ولا سطر مصدر مطلوب 0`);
 {
   const dv = new Map();
   const perChapter = new Map();
