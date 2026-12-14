@@ -109,6 +109,12 @@ export interface Claim {
   pages?: string;
   /** true لو الرقم افتراضي إحنا حاطينه — لازم يبان على الشاشة جنبه. */
   assumption?: boolean;
+  /** الاقتباس الحرفي من الصفحة المطبوعة. غيابه = ادعاء بلا دليل. */
+  quote?: string;
+  /** verified = الرقم مكتوب في الصفحة · derived = محسوب · none = بلا رقم */
+  numberStatus?: "verified" | "derived" | "none";
+  /** كود/إصدار أحدث لو المصدر مُلغى — بيمنع تقديم مواصفة ملغاة كأنها نافذة. */
+  supersededBy?: string;
 }
 
 export interface QuizQuestion {
