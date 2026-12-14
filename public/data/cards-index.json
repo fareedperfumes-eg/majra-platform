@@ -1,12 +1,12 @@
 {
  "generated_from": "content/encyclopedia/*/*/cards.json",
  "total": 9877,
- "parsed": 7073,
+ "parsed": 7074,
  "not_document": 2789,
- "unresolved": 15,
+ "unresolved": 14,
  "malformed": 0,
  "by_scheme": {
-  "section_page": 1756,
+  "section_page": 1757,
   "book_page": 5123,
   "composite": 91,
   "appendix_page": 48,
@@ -26,7 +26,6 @@
   "absence": 10
  },
  "by_reason": {
-  "unrecognized-shape:A.#-#-A.#-#": 1,
   "unrecognized-shape:A": 1,
   "no-page-field": 13
  },
@@ -38370,9 +38369,11 @@
    "printed_page_kind": "page",
    "code": "174",
    "printed_page": "II.5-4-II.5-6",
-   "page_scheme": "",
-   "parse_status": "unresolved",
-   "unresolved_reason": "unrecognized-shape:A.#-#-A.#-#"
+   "page_scheme": "section_page",
+   "parse_status": "parsed",
+   "unresolved_reason": "",
+   "page_range_start": "II.5-4",
+   "page_range_end": "II.5-6"
   },
   {
    "card_id": "V3.5.053",

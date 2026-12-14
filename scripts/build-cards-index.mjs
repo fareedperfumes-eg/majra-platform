@@ -226,6 +226,10 @@ function classify(ref, type) {
       };
     }
   }
+  // مدى بين صفحتين مركّبتين ببادئة رومانية: «II.5-4–II.5-6» يعني من II.5-4 إلى II.5-6.
+  // الصفحة الأولى هي موضع السند، والمدى كله يتسجّل في printed_page عشان يفضل مقروء.
+  const romRange = /^([IVX]+\.\d+-\d+)\s*[–—-]\s*([IVX]+\.\d+-\d+)$/i.exec(tok);
+  if (romRange) return { code, printed_page: tok, page_scheme: "section_page", parse_status: "parsed", unresolved_reason: "", page_range_start: romRange[1], page_range_end: romRange[2] };
   for (const x of COMPOUND) if (x.re.test(tok)) return { code, printed_page: tok, page_scheme: "", parse_status: "unresolved", unresolved_reason: x.reason };
   for (const x of RULES) if (x.re.test(tok)) return { code, printed_page: tok, page_scheme: x.scheme, parse_status: "parsed", unresolved_reason: "" };
   return { code, printed_page: tok, page_scheme: "", parse_status: "unresolved", unresolved_reason: `unrecognized-shape:${shapeOf(tok)}` };
