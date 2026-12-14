@@ -1,9 +1,9 @@
 {
  "generated_by": "scripts/build-review-cards.mjs",
  "rule": "كل بطاقة مراجعة أصلها بطاقة موسوعة عندها دليل (اقتباس أو مراجعة بصرية) ومرجع صفحة في source_ref",
- "total_cards": 1560,
+ "total_cards": 1547,
  "skipped": {
-  "no_evidence": 8383,
+  "no_evidence": 8396,
   "no_page": 4
  },
  "items": [
@@ -8648,66 +8648,6 @@
    "href": "/encyclopedia/v10/ch01/"
   },
   {
-   "id": "V10.1.119",
-   "vol": "v10",
-   "chapter": "ch01",
-   "type": "figure",
-   "front": "شكل (٢): الطلمبة اليدوية الهندية وحوضها",
-   "back": "صفحة 7 كلها صور تحت رقم شكل واحد (2): الصورة العليا «الطلمبة اليدوية الهندية» — طلمبة يدوية على قاعدة خرسانية أمام بيت قروي بسقف قش، ونساء وأطفال يملأون أوعية ماء من الحوض؛ والصورة السفلى «حوض الطلمبة اليدوية» — حوض خرساني دائري حول طلمبة يدوية خضراء في ساحة ترابية، ورجال يجرّبون الماء ويتحدثون، وعليها كلمة Site Image. (التعليقان بلا جملة تامة، فلذلك لا اقتباس.)",
-   "evidence_kind": "visual",
-   "evidence": "تحقق بصري من الرندر 200dpi",
-   "source_ref": "كود 02 · ص 7",
-   "href": "/encyclopedia/v10/ch01/"
-  },
-  {
-   "id": "V10.1.120",
-   "vol": "v10",
-   "chapter": "ch01",
-   "type": "figure",
-   "front": "شكل (٦): ري المزروعات من المياه الجوفية",
-   "back": "شكل (6) «ري المزروعات من المياه الجوفية» على ص 21، بصورتين كلتاهما معنونة بالإنجليزية Solar Steam Irrigation Pump: العليا طبق شمسي مقعّر أخضر يوجّه البخار إلى مضخة على بئر في أرض جافة وبجوارها دلوان أزرقان وأنبوب ممدود؛ والسفلى تصوير تخيّلي لطبق شمسي كبير فوق صفوف نباتات على أرض رملية، وعليها عبارة Water is Life. (التعليق بلا جملة تامة، فلذلك لا اقتباس.)",
-   "evidence_kind": "visual",
-   "evidence": "تحقق بصري من الرندر 200dpi",
-   "source_ref": "كود 02 · ص 21",
-   "href": "/encyclopedia/v10/ch01/"
-  },
-  {
-   "id": "V10.1.121",
-   "vol": "v10",
-   "chapter": "ch01",
-   "type": "figure",
-   "front": "شكل (١٧): خطوات تنقية المياه على مستوى المنزل",
-   "back": "صفحة 48 تحمل شكل (17) مرتين بتعليق واحد «خطوات تنقية المياه»: المخطط العلوي يسرد بالترتيب Straining ثم Storage/Settlement ثم Filtration ثم Disinfection تحت عبارة General steps in the water treatment processes undertaken at household level؛ والمخطط السفلي «Aerator trays» يوضح صبّ Raw water على صواني تهوية مثقوبة يتقاطر منها الماء إلى وعاء ماء مهوّى Aereated water. (التعليق بلا جملة تامة، فلذلك لا اقتباس.)",
-   "evidence_kind": "visual",
-   "evidence": "تحقق بصري من الرندر 200dpi",
-   "source_ref": "كود 02 · ص 48",
-   "href": "/encyclopedia/v10/ch01/"
-  },
-  {
-   "id": "V10.1.122",
-   "vol": "v10",
-   "chapter": "ch01",
-   "type": "figure",
-   "front": "شكل (١٧) مكرر: مبدأ الترشيح الرملي البطيء",
-   "back": "صفحة 52 تحمل شكل (17) مرتين أيضًا: المخطط العلوي «Schematic diagram of sand filter setup» بسبعة أجزاء مرقّمة (1 Water reservoir، 2 Influent regulating tap، 3 Gravel، 4 Sand media، 5 Constant water layer، 6 Effluent pipe، 7 Overflow pipe)؛ والسفلى مقطع لمرشح رملي بطيء بالحبيبات والحصى وصمامات الدخول والخروج وماسورة الفائض، وتحته «المصدر: منظمة الصحة العالمية (n.y)» ثم تعليق «مبدأ الترشيح الرملي البطىء». رقم الشكل (17) مكرر بين ص 48 وص 52.",
-   "evidence_kind": "visual",
-   "evidence": "تحقق بصري من الرندر 200dpi",
-   "source_ref": "كود 02 · ص 52",
-   "href": "/encyclopedia/v10/ch01/"
-  },
-  {
-   "id": "V10.1.123",
-   "vol": "v10",
-   "chapter": "ch01",
-   "type": "figure",
-   "front": "شكل (١٨): محطات تنقية مياه سطحية مدمجة صغيرة",
-   "back": "صفحة 53 تحمل عنوان «- 14 التغذية بالمياه العذبة بواسطة محطات مدمجة:» ثم «نماذج لمحطات مياه مدمجة للمياه السطحية:» وشكل (18) مرتين: الأولى مخطط تفصيلي لمنظومة مدمجة على قاعدة معدنية بثمانية عشر جزءًا مرقّمًا (1 Upper Service Hole، 2 Upper Water Diffuser، 3 Drain، 4 Membrane Valve، 5 Flocculent Dosing Pump، 6 Water Meter Electric Output Signal، 7 Chlorine Dosing Pump، 8 SA500 Semi-Automatic Filter، 9 Sand Separator، 10 Raw Water Inlet Pump، 11 Filter Element، 12 Flush Water Pump، 13 Gravel من 3.1 إلى 5.6mm، 14 Sand من 0.8 إلى 1.2mm، 15 Sand من 0.5 إلى 0.8mm، 16 Control Unit، 17 Filter Body، 18 Air Valve)؛ والثانية صورة منظومة مدمجة كاملة داخل هيكل معدني بلوحة تحكم وخزانات جرعات، وتعليقها «محطات تنقية مياه سطحية مدمجة صغيرة».",
-   "evidence_kind": "visual",
-   "evidence": "لا جملة تامة في الصفحة، كلها عناوين وتسميات أجزاء",
-   "source_ref": "كود 02 · ص 53",
-   "href": "/encyclopedia/v10/ch01/"
-  },
-  {
    "id": "V10.2.001",
    "vol": "v10",
    "chapter": "ch02",
@@ -8921,18 +8861,6 @@
    "evidence_kind": "quote",
    "evidence": "طريقة مثبتة وسهلة الاستخدام لإزالة الصلابة الكبيرة.",
    "source_ref": "كود 02 · ص 61",
-   "href": "/encyclopedia/v10/ch03/"
-  },
-  {
-   "id": "V10.3.006",
-   "vol": "v10",
-   "chapter": "ch03",
-   "type": "figure",
-   "front": "شكل (٢٠): مخططات معالجة المياه العسرة بإضافة الجير",
-   "back": "شكل (20) «مخطط معالجة المياه العسرة بإضافة الجير» على ص 60، وفيه ثلاثة مخططات من American Water College: (أ) Single-Stage Process «تليين المياه العسرة على مرحلة واحدة» — Alum ثم Rapid Mix ثم Flocculation ثم Settling ثم Solids-Contact Basin مع Lime أو Excess Lime and Soda Ash ثم pH = 8.6 ثم Recarbonation ثم Carbon Dioxide ثم Filters، ومكتوب أعلى المخطط Ca precipitates at pH 9.4 وMagnesium precipitates at pH 10.6؛ (ب) Double-Stage Process «تليين المياه العسرة على مرحلتين» — First Stage بـــ pH = 10.8 ثم pH > 9.5، وSecond Stage بـــ pH = 8.6، ومكتوب تحته Designed to achieve greater Magnesium removal than the single stage process؛ (ج) Split Treatment «تليين المياه العسرة - المعالجة المنقسمة» — Wells ثم Flow Splitter يتفرع منه Bypass Flow، ثم Rapid Mix مع Polymer Addition، ثم Solids-Contact Basin مع Lime أو Excess Lime، ثم pH = 8.6 ثم Recarbonation ثم Filters مع Flow Control Valve.",
-   "evidence_kind": "visual",
-   "evidence": "تحقق بصري من الرندر 200dpi",
-   "source_ref": "كود 02 · ص 60",
    "href": "/encyclopedia/v10/ch03/"
   },
   {
@@ -10568,54 +10496,6 @@
    "href": "/encyclopedia/v10/ch04/"
   },
   {
-   "id": "V10.4.179",
-   "vol": "v10",
-   "chapter": "ch04",
-   "type": "figure",
-   "front": "شكل (٣١): مُليّن الماء Water Softener Systems",
-   "back": "شكل (31) «مُليّن الماء Water Softener Systems» على ص 79: صورة منتجات مجمّعة — أسطوانتان راتنجيتان سوداوان طويلتان إحداهما برأس تحكم رقمي، وخزان محلول ملح أسود كبير، وخزان ضغط أبيض صغير، ووحدة تناضح عكسي منزلية بثلاث خراطيش بيضاء وحنفية، وكيس أزرق صغير مكتوب عليه 602abcWATER، وتحتها اسم Frankfort. (التعليق بلا جملة تامة، فلذلك لا اقتباس.)",
-   "evidence_kind": "visual",
-   "evidence": "تحقق بصري من الرندر 200dpi",
-   "source_ref": "كود 02 · ص 79",
-   "href": "/encyclopedia/v10/ch04/"
-  },
-  {
-   "id": "V10.4.180",
-   "vol": "v10",
-   "chapter": "ch04",
-   "type": "figure",
-   "front": "شكل (٣٣): نظام تليين بواسطة رماد الصودا",
-   "back": "شكل (33) «نظام تليين بواسطة رماد الصودا Soda Ash Systems» على ص 82: مخطط لمنظومة على بئر Well Head بمضخة حقن Injection Check Valve وعداد ضغط، ثم خزان محلول Solution Tank مع مضخة كلورة Chlorinator Pump موصولة بمأخذ 115v or 230v، ثم خزان خلط Contact Mixing Tank اختياري عليه Drain/Flush Valve، ثم مخزن ماء نقي Clean Water Store ومخرج Treated Water Out. (التعليق بلا جملة تامة، فلذلك لا اقتباس.)",
-   "evidence_kind": "visual",
-   "evidence": "تحقق بصري من الرندر 200dpi",
-   "source_ref": "كود 02 · ص 82",
-   "href": "/encyclopedia/v10/ch04/"
-  },
-  {
-   "id": "V10.4.181",
-   "vol": "v10",
-   "chapter": "ch04",
-   "type": "figure",
-   "front": "شكل (٣٦): حاويات التبادل الأيوني — مبادلات كاتيونية",
-   "back": "شكل (36) «حاويات التبادل الأيوني – مبادلات كاتيونية Ion Exchange Plant - Cation Exchanger» على ص 90: منظومة على إطار ستانلس بأسطوانتين زرقاوين كبيرتين مع صمامات حمراء ومقاييس ضغط وعدادات تدفق ولوحة تحكم كهربائية، وتحتها اسم IndiaMART. (التعليق بلا جملة تامة، فلذلك لا اقتباس.)",
-   "evidence_kind": "visual",
-   "evidence": "تحقق بصري من الرندر 200dpi",
-   "source_ref": "كود 02 · ص 90",
-   "href": "/encyclopedia/v10/ch04/"
-  },
-  {
-   "id": "V10.4.182",
-   "vol": "v10",
-   "chapter": "ch04",
-   "type": "figure",
-   "front": "شكل (٣٧): مبادل أنيون",
-   "back": "شكل (37) «مبادل أنيون Anion Exchanger» على ص 90: صف طويل من أسطوانات التبادل الأيوني الرمادية (أكثر من عشر) على قاعدة خرسانية بأنابيب وصمامات حمراء، في ساحة محطة، وتحتها اسم Kede وشعار QUALITY. (التعليق بلا جملة تامة، فلذلك لا اقتباس.)",
-   "evidence_kind": "visual",
-   "evidence": "تحقق بصري من الرندر 200dpi",
-   "source_ref": "كود 02 · ص 90",
-   "href": "/encyclopedia/v10/ch04/"
-  },
-  {
    "id": "V10.5.039",
    "vol": "v10",
    "chapter": "ch05",
@@ -10928,30 +10808,6 @@
    "href": "/encyclopedia/v10/ch05/"
   },
   {
-   "id": "V10.5.026",
-   "vol": "v10",
-   "chapter": "ch05",
-   "type": "figure",
-   "front": "شكل (٦٦): مرشح الضغط الرملي الرأسي",
-   "back": "شكل (66) «مرشح الضغط الرملي الرأسي Sand Filter Plant, Two Lines, Fully Automated Backwash With Air and Water.» على ص 133: رسم لمنظومة من مرشحَين رمليين ضغطيين أخضرين رأسيين على إطار، بأنابيب رمادية وصمامات زرقاء وعدّاد ولوحة تحكم صغيرة، وتحتها رابط gwtechengineering. (التعليق اسم منتج إنجليزي لا جملة عربية، فلذلك لا اقتباس.)",
-   "evidence_kind": "visual",
-   "evidence": "تحقق بصري من الرندر 200dpi",
-   "source_ref": "كود 02 · ص 133",
-   "href": "/encyclopedia/v10/ch05/"
-  },
-  {
-   "id": "V10.5.027",
-   "vol": "v10",
-   "chapter": "ch05",
-   "type": "figure",
-   "front": "شكل (٦٧): مخطط تليين المياه بالجير ومرشح الكربون",
-   "back": "النموذج الثاني على ص 133: «تليين المياه باستخدام الجير و مرشح الكربون:» ويحمل شكل (67) مرتين. المخطط يسير من Well (intake) إلى Softening (lime) ثم pH adjusted ثم Chlorination ثم Filtration (coal, sand and gravel) ثم Reservoir ثم To distribution system، ومكتوب تحته Water treatment process at the treatment plant ,GAC, granular activated carbon. وبعد المخطط: «وحدات مطلوبة لمحطة التنقية السابقة – شكل(67):» ثم «** التليين بالجير Lime Softening:». (العناوين تنتهي بنقطتين، فلذلك لا اقتباس.)",
-   "evidence_kind": "visual",
-   "evidence": "تحقق بصري من الرندر 200dpi",
-   "source_ref": "كود 02 · ص 133",
-   "href": "/encyclopedia/v10/ch05/"
-  },
-  {
    "id": "V10.5.028",
    "vol": "v10",
    "chapter": "ch05",
@@ -11057,18 +10913,6 @@
    "evidence_kind": "quote",
    "evidence": "يعمل الترشيح على إزالة الجسيمات والكتل التي لا تستقر بالجانبية في عملية الترسيب .",
    "source_ref": "كود 02 · ص 135",
-   "href": "/encyclopedia/v10/ch05/"
-  },
-  {
-   "id": "V10.5.037",
-   "vol": "v10",
-   "chapter": "ch05",
-   "type": "figure",
-   "front": "شكل (٦٧) مرة أخرى: مرشح الجاذبية",
-   "back": "شكل (67) يظهر مرة أخرى على ص 136 بمخطط Filter Example: ماء قادم من حوض الترسيب Water coming from sedimentation basin يدخل من أعلى، وطبقات الوسائط Anthracite ثم Sand ثم Gravel (support media)، والحركة من أعلى لأسفل حتى «Water going to disinfection»، والتعليق العربي «مرشح الجاذبية». رقم (67) صار مكررًا على ص 133 (مرتين) وص 136.",
-   "evidence_kind": "visual",
-   "evidence": "التعليق اسم لا جملة تامة",
-   "source_ref": "كود 02 · ص 136",
    "href": "/encyclopedia/v10/ch05/"
   },
   {
