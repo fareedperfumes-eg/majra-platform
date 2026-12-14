@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ar } from "@/lib/ar";
 import { iso } from "@/lib/bidi";
 import counts from "@/data/counts.json";
+import indexVersion from "@/data/search-index-version.json";
 
 type Row = { v: number; c: string; id: string; y: string; t: string; d?: string; b: string; q?: string };
 
@@ -40,7 +41,7 @@ export function EncSearch() {
   const [type, setType] = useState("all");
 
   useEffect(() => {
-    fetch(`${BASE}/data/encyclopedia/search-index.json`)
+    fetch(`${BASE}/data/encyclopedia/search-index.json?v=${indexVersion.v}`)
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
       .then(setRows)
       .catch((e) => setErr(`تعذّر تحميل فهرس البحث (${e.message})`));

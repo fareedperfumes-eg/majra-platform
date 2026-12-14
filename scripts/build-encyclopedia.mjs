@@ -14,6 +14,7 @@
  *   src/data/encyclopedia-admin.json               → البطاقات + source_ref (للأدمن فقط)
  */
 import fs from "node:fs";
+import crypto from "node:crypto";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildTokens, applyTokens, unknownTokens } from "./lib/manifest-tokens.mjs";
@@ -388,6 +389,10 @@ for (const dir of vols) {
   }
 }
 fs.writeFileSync(path.join(OUT_DATA, "search-index.json"), JSON.stringify(searchIndex));
+// رقم إصدار الفهرس: كاش المتصفح ممكن يخلي زائر قديم يشوف نسخة قديمة بلا اقتباسات،
+// فيقراها غلط. الرقم من محتوى الملف نفسه، فالرابط بيتغير مع كل بناء.
+const searchIndexSha = crypto.createHash("sha256").update(JSON.stringify(searchIndex)).digest("hex").slice(0, 12);
+fs.writeFileSync(path.join(ROOT, "src/data/search-index-version.json"), JSON.stringify({ v: searchIndexSha }) + "\n");
 console.log(`بحث: ${searchIndex.length} بطاقة في الفهرس`);
 console.log(`encyclopedia: ${volumes.length} مجلد · ${totalChapters} فصل · ${totalCards} بطاقة · ملفات ${fs.readdirSync(OUT_DATA).length} مجلد في public/data/encyclopedia`);
 console.log(`ℹ ممارسة: ${practiceCount} من ${PRACTICE_CEILING}`);
