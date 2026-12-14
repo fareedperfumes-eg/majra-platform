@@ -104,9 +104,10 @@
    "title": "الرص والاحتفاظ بالماء",
    "body": "الرشح الزائد سببه غالباً موقع سيئ: تربة منطقة الحجز منفذة زيادة، والسبب في كتير من الحالات دراسات موقع ناقصة. لو مفيش موقع مناسب تماماً والحاجة للماء كبيرة، التصميم لازم يشمل خطة تقليل الرشح بالإحكام. الرص وحده بيعمل إحكام لو التربة فيها مدى واسع من مقاسات الحبيبات وطين ١٠٪ أو أكثر وسلت كافيين، وهي أرخص طريقة في الكتيب، لكنها محدودة بظروف التربة وبعمق الماء. التنفيذ: تنظيف الموقع من الشجر، ردم جحور الجذور والشقوق بتربة غير منفذة، تخفيف التربة ١٦–١٨ بوصة، إزالة الصخور والجذور، ورصها رطبة بأربع لست تمريرات مدحلة أرجل غنم. سماكة الإحكام ١٢ بوصة على الأقل لماء أقل من ١٠ أقدام، وتزيد بنسبة العمق، وتحسب من معادلة السماكة لو المطلوب أكبر.",
    "source_ref": "كود 282 · ص 62",
-   "quote": "Some pond areas can be made relatively impervious by compaction alone if the material contains a wide range of particle sizes (small gravel or coarse sand to fine sand) and enough clay (10 percent or more) and silt to effect a seal.",
+   "quote": "Some pond areas can be made relatively impervious by compaction alone if the material contains a wide range of particle sizes (small gravel or coarse sand to fine sand) and enough clay (10 percent or more) and silt to effect a seal. … Scarify the soil to a depth of 16 to 18 inches with a disk, rototiller, pulverizer, or similar equipment. … Roll the loosened soil under optimum moisture conditions in a dense, tight layer with four to six passes of a sheepsfoot roller in the same manner as for compacting earth embankments. … Make the compacted seal no less than 12 inches thick where less than 10 feet of water is to be impounded.",
    "quote_form": "long_sentence",
-   "verified_by": "unverified",
+   "quote_verified_visual": {"page": "62", "image": "docs/quote-visual-evidence/v282-p062.jpg", "note": "AH-590 ص ٦٢ (PDF ٧٣، إزاحة +١١) مطبوعة ومقروءة بالعين. الأرقام (١٠٪ · ١٦–١٨ بوصة · أربع لست تمريرات · ١٢ بوصة · ١٠ أقدام) في تلات فقرات متتالية تحت عنوان Compaction — الفقرات متجاورة والاقتباس بيمشي بترتيب الصفحة."},
+   "verified_by": "page_image",
    "moved_from": "v10/ch04",
    "moved_to": "v4/ch10",
    "moved_on": "2026-12-12"
