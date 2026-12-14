@@ -15,7 +15,8 @@ export const CORE_CARD_TYPES = ["concept", "rule", "number", "example", "mistake
 // advisory        — تعليق من فريق المنصة، مش مقتبس من الوثيقة.
 // derived         — بطاقة مشتقة باقتباس فاضي، بتشاور على أصلها.
 // printed_caption — تعليق شكل/جدول مطبوع: مش جملة، ومعفى من شرط آخر محرف.
-export const EXTENDED_CARD_TYPES = ["absence", "advisory", "derived", "printed_caption", "spec"];
+export const EXTENDED_CARD_TYPES = ["absence", "advisory", "derived", "printed_caption", "spec",
+  "definition", "formula", "procedure", "checklist", "table", "worked-example"];
 
 export const CARD_TYPES = [...CORE_CARD_TYPES, ...EXTENDED_CARD_TYPES];
 export const CARD_TYPES_SET = new Set(CARD_TYPES);
