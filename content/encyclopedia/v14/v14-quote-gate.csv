@@ -1,0 +1,450 @@
+unit_id,chapter,page,type,source_ref,seq_gate,corrected_this_run,quote
+V14.1.001,ch01,1,concept,كود 75 · §I.1 · ص 1,pass,,"However, the costs of accepted and dependable methods of seepage control in general use in the past are prohibitive for many irrigation systems."
+V14.1.002,ch01,1,history,كود 75 · §I.1 · ص 1,pass,,the Bureau of Reclamation inaugurated a lower cost canal lining program in June 1946
+V14.1.003,ch01,1,history,كود 75 · §I.1 · ص 1,pass,,"In March 1949, a lower cost canal lining committee was formed to direct the program activities."
+V14.1.004,ch01,1,method,كود 75 · §I.1 · ص 1,pass,,"Composed now of one member from each of the Bureau's seven regional offices, and three from the Office of Chief Engineer"
+V14.1.005,ch01,1,status,كود 75 · §I.1 · ص 1,pass,,This publication is intended to summarize all information obtained to date and to supersede all previous Bureau publications on lower cost canal lining
+V14.1.006,ch01,1,number,كود 75 · §I.2 · ص 1,pass,,"more than 2,570 miles of lower cost type lining has been installed as shown in table 1"
+V14.1.007,ch01,1,unit,كود 75 · §I.2 · ص 1,pass,,"The total of 2,993.8 miles shown in table 1 includes 419.9 miles of reinforced concrete lining, which is not considered a lower cost type."
+V14.1.008,ch01,2,table,كود 75 · §I.2 · ص 2,eye_verified,,TABLE 1.—Quantities of canal linings placed on Bureau-operated projects
+V14.1.009,ch01,2,finding,كود 75 · §I.2 · ص 2,pass,,have encouraged greater mechanization of placing equipment and resulted in lower construction costs
+V14.1.010,ch01,2,number,كود 75 · §I.2 · ص 2,pass,,Savings of 10 to 15 percent in total cost have resulted from the elimination of reinforcement steel in concrete linings.
+V14.1.011,ch01,2,method,كود 75 · §I.2 · ص 2,pass,,"within a base width of 2 to 6 feet, has aided in the standardization of slip-form equipment"
+V14.1.012,ch01,2,method,كود 75 · §I.2 · ص 2,eye_verified,,has made it economically feasible to line small canals and laterals with hard-surface type linings which theretofore have been prohibitive in cost
+V14.1.013,ch01,3,number,كود 75 · §I.3 · ص 3,pass,yes,at a cost of less than one-half that of most hard-surface linings
+V14.1.014,ch01,3,table,كود 75 · §I.2 · ص 3,pass,,Construction costs of canal linings based on bid prices
+V14.1.015,ch01,3,unit,كود 75 · §I.3 · ص 3,eye_verified,,Costs are for contract construction over period 1956-1960
+V14.1.016,ch01,4,number,كود 75 · §I.2 · ص 4,pass,,"the immediate reduction in seepage losses averaged 67 percent, the benefits decreasing with time"
+V14.1.017,ch01,4,finding,كود 75 · §I.2 · ص 4,pass,,pipe having a diameter of 24 to 48 inches has been constructed for little more than it would have cost to construct concrete lining for a canal of equal capacity
+V14.1.018,ch01,4,finding,كود 75 · §I.2 · ص 4,pass,,in many instances linings have been placed in much longer reaches than necessary because it was not possible to isolate the more permeable sections
+V14.1.019,ch01,4,case,كود 75 · §I.3 · ص 4,pass,,"some 2,100 acres of cultivated land had become so waterlogged by seepage from canals and laterals that it had to be abandoned"
+V14.1.020,ch01,5,case,كود 75 · §I.3 · ص 5,pass,,the placement of a lining eliminated a serious seepage problem—one that was endangering a rail line
+V14.1.021,ch01,5,finding,كود 75 · §I.3 · ص 5,pass,,thereby stimulating a reduction of contract bid prices
+V14.1.022,ch01,5,criterion,كود 75 · §I.4 · ص 5,pass,,Search will be continued for improved sealants as the most economical means of providing more universal linings and watertight canals and laterals
+V14.1.023,ch01,5,criterion,كود 75 · §I.4 · ص 5,pass,,"The ideal sealant would be one which is low in cost, effective, durable, and easily applied"
+V14.2.001,ch02,7,criterion,كود 75 · §II.5 · ص 7,pass,,"One presently existing intangible factor is the ultimate cost, which is the sum of the original cost and the cost of maintaining the lining in a serviceable condition."
+V14.2.002,ch02,7,criterion,كود 75 · §II.6 · ص 7,pass,,No single type of lining can be recommended for all conditions
+V14.2.003,ch02,7,method,كود 75 · §II.6 · ص 7,pass,,Many presently constructed unlined conveyance channels would probably have been lined or constructed as closed conduit systems had proper determination been made of future water and land values.
+V14.2.004,ch02,7,method,كود 75 · §II.6 · ص 7,pass,,"Permeable soils and soils which may expand or settle upon becoming wet or saturated, or those through which piping may occur, should specifically be indicated during preconstruction and closely observed during construction."
+V14.2.005,ch02,7,finding,كود 75 · §II.6 · ص 7,pass,,"The resultant savings would pay, in part at least, for lining of the smaller irrigation system which would deliver the same amount of water"
+V14.2.006,ch02,7,criterion,كود 75 · §II.6 · ص 7,pass,,"the designer must anticipate (1) the service requirements, including the capacity to meet the peak flow demands; (2) provision of facilities which will permit satisfactory delivery of water to adjacent lands; (3) safety to property below the canal, including protection against damage by seepage losses; and (4) most important, conservation of the water supply."
+V14.2.007,ch02,8,definition,كود 75 · §II.8 · ص 8,pass,,"Hard-surface linings have been constructed of portland cement concrete and mortar, asphaltic concrete and mortar, prefabricated asphaltic blocks, brick, stone, and soil-cement."
+V14.2.008,ch02,8,criterion,كود 75 · §II.8 · ص 8,pass,,"Portland cement concrete is more resistant to erosion than most other lining materials; therefore, it is preferable for higher water velocities."
+V14.2.009,ch02,8,criterion,كود 75 · §II.8 · ص 8,pass,,Unreinforced concrete linings have been constructed at a significant reduction in cost as compared with reinforced concrete linings. Velocities up to 8 feet per second are permissible with adequate water depth.
+V14.2.010,ch02,8,finding,كود 75 · §II.8 · ص 8,pass,yes,an entirely satisfactory material for filling and sealing such cracks has not been developed to date
+V14.2.011,ch02,8,criterion,كود 75 · §II.8 · ص 8,pass,,"Shotcrete linings have the principal advantage of being more easily placed over a rougher subgrade than concrete linings, and therefore, are particularly adapted to use in existing rock cuts where trimming to exact line and grade would be very expensive."
+V14.2.012,ch02,8,criterion,كود 75 · §II.8 · ص 8,pass,,"Since it is seldom economical to place shotcrete linings thicker than about 2 inches, their use should be limited to small canals or to mild climates where service requirements will not be severe."
+V14.2.013,ch02,9,criterion,كود 75 · §II.8 · ص 9,pass,,"In mild climates, very good service has been obtained with canal linings made of a mixture of portland cement and a natural sandy soil available at the site"
+V14.2.014,ch02,9,criterion,كود 75 · §II.8 · ص 9,pass,,Asphaltic concrete may be an economical substitute for unreinforced portland cement concrete in small canals where the cost of asphalt is sufficiently low to offset a possible shorter total life expectancy
+V14.2.015,ch02,9,history,كود 75 · §II.8 · ص 9,pass,,"Brick, stone, and rubble masonry linings have never been used widely by the Bureau."
+V14.2.016,ch02,9,finding,كود 75 · §II.8 · ص 9,pass,,"Thin sprayed-in-place asphalt cements; and prefabricated sheets and rolls of asphaltic materials have been tried experimentally but with limited success, as they are very subject to injury."
+V14.2.017,ch02,9,criterion,كود 75 · §II.8 · ص 9,pass,,"Many of the plastics tested and installed experimentally as exposed-membrane linings have shown low resistance to puncture, and some types disintegrate rapidly upon exposure."
+V14.2.018,ch02,9,criterion,كود 75 · §II.9 · ص 9,pass,,in new construction a decision to line a canal or lateral can be deferred until the excavation is in progress and the need for the lining has been definitely established
+V14.2.019,ch02,10,criterion,كود 75 · §II.9 · ص 10,eye_verified,,"Additional advantages of these asphaltic membranes are low first cost, from one-third to one-half that of hard-surface linings"
+V14.2.020,ch02,10,number,كود 75 · §II.9 · ص 10,pass,,"Some bentonite membranes have been in service 22 years, the first linings of this type being installed in 1940. Buried hot-applied and prefabricated asphaltic membranes have only been in service 13 to 15 years and plastics only 9 years."
+V14.2.021,ch02,10,criterion,كود 75 · §II.9 · ص 10,eye_verified,,"The plastic film is an essentially watertight material, even at a thickness of only 1 1/2 mils (0.0015 inch), and it has a high resistance to rupture and rot."
+V14.2.022,ch02,10,criterion,كود 75 · §II.9 · ص 10,pass,yes,The success of a bentonite membrane appears to be directly related to the quality of the bentonite
+V14.2.023,ch02,11,definition,كود 75 · §II.10 · ص 11,pass,,Sediment sealants have been and are continually used in the silting of leaking channels
+V14.2.024,ch02,11,criterion,كود 75 · §II.10 · ص 11,pass,,this is likely the lowest cost permanent type of lining with respect to both first and ultimate costs for use on large canals
+V14.2.025,ch02,11,criterion,كود 75 · §II.10 · ص 11,pass,,The earth lining blends in with the unlined earth sections.
+V14.2.026,ch02,11,criterion,كود 75 · §II.10 · ص 11,pass,,"The soil must be homogeneous when placed, of proper thickness, and compacted at proper moisture content to the prescribed density."
+V14.2.027,ch02,11,criterion,كود 75 · §II.10 · ص 11,pass,,it is recommended that frost-susceptible soils be avoided in the colder climates
+V14.2.028,ch02,11,criterion,كود 75 · §II.10 · ص 11,pass,,some caution should be used in setting maximum velocities and the maximum degree of curvature to avoid scour
+V14.2.029,ch02,11,criterion,كود 75 · §II.10 · ص 11,pass,,The Bureau has not used this thinner type of compacted-earth lining to any appreciable extent in recent years
+V14.2.030,ch02,11,criterion,كود 75 · §II.10 · ص 11,eye_verified,,Most frequent use is made of this type of lining
+V14.2.031,ch02,12,criterion,كود 75 · §II.10 · ص 12,pass,,"Few linings of this type have been placed, except on an experimental basis."
+V14.2.032,ch02,12,definition,كود 75 · §II.11 · ص 12,pass,,as yet the designers of our irrigation systems cannot plan on their use
+V14.2.033,ch02,12,method,كود 75 · §II.12 · ص 12,pass,,"These and other measures have been taken primarily to correct individual problems and are not widely used because of their high cost, temporary benefit, narrow field of application, or lack of development"
+V14.2.034,ch02,12,criterion,كود 75 · §II.12 · ص 12,pass,,"where the hydrostatic head does not exceed about 15 feet and where stresses due to fill load, vibration caused by heavy traffic, etc., are not excessive"
+V14.3.001,ch03,13,concept,كود 75 · §III.13 · ص 13,pass,,The primary function of most canal linings is to control seepage.
+V14.3.002,ch03,13,rule,كود 75 · §III.13 · ص 13,pass,,there will be considerable economic advantage to the project if the decision to line the canal sections is made in the preconstruction planning stage rather than at some later date when the need becomes apparent during operation.
+V14.3.003,ch03,13,rule,كود 75 · §III.14 · ص 13,pass,,"When the permeability of the canal subgrade materials is in doubt, however, inplace field permeability tests provide a basis for estimating potential seepage losses and deciding the necessity for lining."
+V14.3.004,ch03,13,concept,كود 75 · §III.14 · ص 13,pass,,The test consists of determining the steady-state outflow of water from an uncased well in which the water surface is maintained at constant elevation.
+V14.3.005,ch03,13,concept,كود 75 · §III.14 · ص 13,pass,,"the float actuates a valve on a 50-gallon drum reservoir; thus, a constant water level in the well can be maintained."
+V14.3.006,ch03,15,check,كود 75 · §III.15 · ص 15,pass,,"During a test the volumes of water discharged into the well in measured time intervals are recorded, and a rate of discharge is calculated when the inflow becomes constant."
+V14.3.007,ch03,15,rule,كود 75 · §III.15 · ص 15,pass,,The ponding method is the most accurate and dependable method of determining seepage now known.
+V14.3.008,ch03,15,concept,كود 75 · §III.15 · ص 15,pass,,the seepage loss in cubic feet per square foot of wetted area per 24 hours
+V14.3.009,ch03,15,concept,كود 75 · §III.15 · ص 15,eye_verified,,A modification of the ponding method consists of adding water to the pond to maintain a constant water surface elevation.
+V14.3.010,ch03,15,rule,كود 75 · §III.15 · ص 15,pass,,The inflow-outflow method utilizes measurements at the upstream and downstream ends of the reach being studied and is no more accurate than these measurements.
+V14.3.011,ch03,15,number,كود 75 · §III.15 · ص 15,pass,,less than one-fourth of one percent of the flow
+V14.3.012,ch03,16,concept,كود 75 · §III.15 · ص 16,pass,,It consists of a watertight seepage cup connected by a plastic tube to a flexible water bag.
+V14.3.013,ch03,16,rule,كود 75 · §III.15 · ص 16,pass,,The seepage meter is not considered an accurate means of measuring seepage loss. Its main value lies in determining approximate locations of relatively high seepage losses.
+V14.3.014,ch03,16,rule,كود 75 · §III.15 · ص 16,pass,,"their use is restricted to unlined or earth-lined canals, whereas ponding and inflow-outflow methods can be used in either lined or unlined canals"
+V14.3.015,ch03,16,rule,كود 75 · §III.15 · ص 16,pass,,"Since the ponding method of determining seepage requires that the canal be taken out of operation during the tests, this method is best adapted to localities where irrigation is seasonal in nature."
+V14.3.016,ch03,16,concept,كود 75 · §III.16 · ص 16,pass,,Interpretation of the results of tests of seepage from a canal requires a knowledge of the factors affecting it.
+V14.3.017,ch03,23,number,كود 75 · §III.17 · ص 23,pass,,"all seepage losses measured on the North Platte system were relatively low (maximum by ponding 0.86 cfd), although many areas adjacent to the canal were water-logged"
+V14.3.018,ch03,23,number,كود 75 · §III.17 · ص 23,pass,,The seepage rates were about 0.07 cfd for both earth and concrete.
+V14.3.019,ch03,23,number,كود 75 · §III.17 · ص 23,eye_verified,,"Ponding tests are more commonly made in canals with bottom widths from 6 to 16 feet, for which size range the cost may vary from $1,250 to $2,500 including analysis of data and report."
+V14.3.020,ch03,23,example,كود 75 · §III.17 · ص 23,pass,,The seepage rate before compaction as measured with seepage meters was 0.69 cfd and after compaction less than 0.01 cfd.
+V14.3.021,ch03,26,number,كود 75 · §III.17 · ص 26,pass,,Ponding rates range from 0.03 to 0.09 cfd. These rates do not indicate that any deterioration of the lining had taken place.
+V14.3.022,ch03,26,concept,كود 75 · §III.17 · ص 26,pass,,Four possible methods of using tracers in the detection and measurement of seepage loss have been considered
+V14.3.023,ch03,27,rule,كود 75 · §III.18 · ص 27,pass,,The chloride ion was found superior to many other tracers in laboratory studies if no density current was induced.
+V14.3.024,ch03,27,rule,كود 75 · §III.18 · ص 27,pass,,"Among the geophysical methods the gravitational method, the magnetic method, and the seismic refraction method were not believed applicable; and the electrical resistivity method presented problems of interpretation."
+V14.3.025,ch03,28,concept,كود 75 · §III.18 · ص 28,pass,,"If these materials are wet gravel and sand or wet silt and clay, they will have a lower electrical resistance than when they are dry. Low-resistance zones may thus indicate seepage."
+V14.3.026,ch03,28,number,كود 75 · §III.18 · ص 28,pass,,Sixteen miles of canal can be logged in an 8-hour day.
+V14.4.001,ch04,29,concept,كود 75 · §IV.19 · ص 29,pass,,"Exposed linings are considered herein to include all linings except earth linings (defined in chapter VI) that expose the water barrier to the wear, erosion, and deterioration of the flowing water, the elements, operation and maintenance equipment, and other hazards such as stock."
+V14.4.002,ch04,29,rule,كود 75 · §IV.20 · ص 29,pass,,the section with the least perimeter for a given area is the most economical.
+V14.4.003,ch04,29,rule,كود 75 · §IV.20 · ص 29,pass,,A semicircle has the smallest perimeter for a given area but is not practical because the top portions of the sides are too steep.
+V14.4.004,ch04,29,number,كود 75 · §IV.20 · ص 29,pass,,"the steepest satisfactory side slopes for most large canals, from both construction and maintenance considerations, is 1½ to 1."
+V14.4.005,ch04,29,number,كود 75 · §IV.20 · ص 29,pass,,Canals provided with a hard-surface lining are usually designed with a base-width to water-depth ratio of from 1 to 2.
+V14.4.006,ch04,29,rule,كود 75 · §IV.20(a) · ص 29,pass,,"A primary prerequisite to the success of most hard-surface (rigid type) linings is a firm foundation which will reduce, as far as possible, the amount of cracking and the danger of failure due to settlement of the subgrade."
+V14.4.007,ch04,30,rule,كود 75 · §IV.20(a) · ص 30,eye_verified,,Natural inplace soils of low density should be thoroughly compacted or removed and replaced with suitable material.
+V14.4.008,ch04,30,rule,كود 75 · §IV.20(a) · ص 30,pass,,Expansive clays are usually an extreme hazard to rigid type lining because of their tendency to buckle the lining.
+V14.4.009,ch04,30,number,كود 75 · §IV.20(a) · ص 30,pass,,the pressure required to prevent expansion may be less than 1 pound per square inch in some types and as much as 150 pounds per square inch in others.
+V14.4.010,ch04,30,number,كود 75 · §IV.20(a) · ص 30,pass,,Excavation to a depth of at least 24 inches has been the practice to date
+V14.4.011,ch04,30,number,كود 75 · §IV.20(a) · ص 30,pass,,"A minimum distance of 3 inches is usually stipulated between bottom of lining and closest rock point, and an average of 5 inches of overbreak is assumed."
+V14.4.012,ch04,30,number,كود 75 · §IV.20(b) · ص 30,eye_verified,,The dry density of the soil fraction in the compacted material should not be less than 95 percent of the laboratory maximum density as determined by the Proctor method
+V14.4.013,ch04,31,number,كود 75 · §IV.20(b) · ص 31,pass,,is usually 2 to 4 feet for canals having a maximum capacity of 100 second-feet and 6 to 8 feet for larger canals.
+V14.4.014,ch04,31,number,كود 75 · §IV.20(b) · ص 31,pass,,The outside slope of the compacted embankment is normally specified as 1 to 1.
+V14.4.015,ch04,31,rule,كود 75 · §IV.20(d) · ص 31,pass,,"In cold climates, the canal bottom must be at least 3 feet above the water table to prevent heaving from freezing and thawing"
+V14.4.016,ch04,31,concept,كود 75 · §IV.20(d) · ص 31,pass,,One type consists of 4- or 6-inch tile placed in gravel-filled trenches along one or both toes of the inside slopes.
+V14.4.017,ch04,33,number,كود 75 · §IV.20(f) · ص 33,pass,,"Usually, these velocities in unreinforced lining should be less than 8 feet per second to avoid the possibility of lifting the lining"
+V14.4.018,ch04,33,number,كود 75 · §IV.20(g) · ص 33,pass,,Portland cement concrete lining
+V14.4.019,ch04,33,rule,كود 75 · §IV.20(g) · ص 33,pass,,"this coefficient of roughness should not be based on the degree of original surface finish applied to the lining, but rather on the surface that will exist after a few years of operation."
+V14.4.020,ch04,34,concept,كود 75 · §IV.20(h) · ص 34,eye_verified,,Determination of thickness of hard-surface lining based on canal capacity.
+V14.4.021,ch04,35,rule,كود 75 · §IV.20(i) · ص 35,pass,,Both transverse and longitudinal grooves are advisable in concrete canals having lined perimeters of 30 feet or more.
+V14.4.022,ch04,35,number,كود 75 · §IV.20(i) · ص 35,pass,,"The recommended spacing of transverse grooves in unreinforced concrete varies from 10 to 15 feet, depending on the size of canal and the thickness of lining."
+V14.4.023,ch04,35,number,كود 75 · §IV.20(j) · ص 35,pass,,The normal freeboard ranges from 6 inches for small canals to over 2 feet for large ones.
+V14.4.024,ch04,35,number,كود 75 · §IV.20(j) · ص 35,pass,,A 2- to 6-foot berm is usually provided at the top of the lining for convenience of construction
+V14.4.025,ch04,33,number,كود 75 · §IV.20(e) · ص 33,pass,,"Bureau specifications for portland cement concrete linings permit departure from established line of 4 inches on curves and 2 inches on tangents, and 1 inch from established grade."
+V14.4.026,ch04,47,number,كود 75 · §IV.28(a) · ص 47,pass,,"it is concluded that such a lining, if properly designed, constructed, and maintained, will have an average serviceable life of over 40 years."
+V14.4.027,ch04,48,rule,كود 75 · §IV.28(b) · ص 48,pass,,"There have been failures of portland cement concrete lining due to adverse subgrade conditions, such as loss of support through piping action and bulging of expansive clays."
+V14.4.028,ch04,49,rule,كود 75 · §IV.28(b) · ص 49,pass,,"In northern climates where considerable sub-freezing weather is encountered, frost heaving is undoubtedly the greatest factor in the destruction of concrete linings."
+V14.4.029,ch04,49,rule,كود 75 · §IV.28(c) · ص 49,pass,,Short lengths of large canals often do not justify the use of slip-form machines; these may be lined by use of winch-drawn screeds operating transversely up each side slope (fig. 23).
+V14.4.030,ch04,51,number,كود 75 · §IV.28(c) · ص 51,pass,,"having a minimum frequency of 4,000 cycles per minute, mounted parallel to and a few inches ahead of the leading edge of the slip-form."
+V14.4.031,ch04,51,number,كود 75 · §IV.28(c) · ص 51,pass,,"The rate of lining placement in large canals requiring 10 to 12 square yards of lining per linear foot of canal often exceeds 1,000 linear feet per day."
+V14.4.032,ch04,51,number,كود 75 · §IV.28(d) · ص 51,pass,,"The subgrade-guided slip-form is believed to have been first used on the Umatilla project, Oregon, in 1915."
+V14.4.033,ch04,52,rule,كود 75 · §IV.28(d) · ص 52,eye_verified,,It appears that this type of equipment becomes less practical for use in placing lining as the lined perimeter of a canal approaches 40 feet.
+V14.4.034,ch04,52,number,كود 75 · §IV.28(d) · ص 52,pass,,"The use of a traveling plant mixer increased the speed of placement on the Gila project from an average rate of about 600 square yards of lining per day to better than 4,000 square yards per day"
+V14.4.035,ch04,52,rule,كود 75 · §IV.28(e) · ص 52,eye_verified,,Concrete for lining a canal should be plastic enough for thorough consolidation and stiff enough to stay in place on the side slopes.
+V14.4.036,ch04,53,number,كود 75 · §IV.28(e) · ص 53,pass,,because a variation of as little as 1 inch in slump can seriously interfere with the progress and quality of the work.
+V14.4.037,ch04,53,rule,كود 75 · §IV.28(f) · ص 53,eye_verified,,"Since a majority of irrigation canals carry water which contains a certain amount of sand or silt and many are subject to the growth of moss or algae, a reasonably smooth surface without voids should be adequate for a concrete lining."
+V14.4.038,ch04,54,rule,كود 75 · §IV.28(g) · ص 54,pass,,"To assure that the lining does not dry out rapidly, the subgrade should be well moistened immediately prior to placing of the concrete."
+V14.4.039,ch04,54,rule,كود 75 · §IV.28(h) · ص 54,pass,,"Expansion joints are not ordinarily required in a concrete lining, except where fixed structures intersect the canal."
+V14.4.040,ch04,54,number,كود 75 · §IV.28(i) · ص 54,pass,,Several hundred feet of the random cracks in the older concrete were enlarged to ¾ inch or more in width and 1 inch in depth with a concrete router.
+V14.4.041,ch04,54,rule,كود 75 · §IV.28(i) · ص 54,pass,,"After 3 years of exposure, it was found that four different brands of ready-mixed rubber asphalt base mastic sealers were in good condition."
+V14.4.042,ch04,54,rule,كود 75 · §IV.28(j) · ص 54,pass,,"Costs are expressed in dollars per square yard of lining placed, rather than per cubic yard of concrete, for convenience in comparing costs of other types of lining."
+V14.4.043,ch04,54,rule,كود 75 · §IV.28(j) · ص 54,pass,,"Therefore, it appears that bid prices are as good an indication of costs as is available"
+V14.4.044,ch04,55,rule,كود 75 · §IV.28(j) · ص 55,pass,,"Of late years, reinforced concrete linings have only been built where water velocities were high or safety was an important factor."
+V14.4.045,ch04,55,rule,كود 75 · §IV.28(k) · ص 55,pass,,"Although the results generally were negative, some details of the tests are given here as a matter of record."
+V14.4.046,ch04,58,number,كود 75 · §IV.28(k) · ص 58,pass,,"Restrained shrinkage tests of concrete containing 10 and 20 percent hydraulic lime indicated less resistance to cracking than the control specimens, which had 100 percent portland cement as the binding agent."
+V14.4.047,ch04,58,number,كود 75 · §IV.28(k) · ص 58,pass,,"However, no mechanized equipment for placing dry-tamped concrete is available, and until labor saving methods are developed, the high cost of hand placement would far overshadow any benefits"
+V14.4.048,ch04,58,rule,كود 75 · §IV.29 · ص 58,pass,,"Also, because water delivery is necessary for the growing crops during the summer months, resurfacing and repairs must usually be made during the nonirrigation season"
+V14.4.049,ch04,58,example,كود 75 · §IV.29(a) · ص 58,pass,,Inspection in 1958 (fig. 25) showed that the asphalt “half-sole” was still in good condition after having been in service for 14 years.
+V14.4.050,ch04,58,number,كود 75 · §IV.29(a) · ص 58,eye_verified,,The temperature of the mix as delivered at the site of the work was about 300° F.
+V14.4.051,ch04,58,number,كود 75 · §IV.29(a) · ص 58,eye_verified,,"A prime coat of SS-1 asphalt emulsion applied at a rate of 0.05 to 0.1 gallon per square yard, followed by a tack coat of hot 50-60 penetration asphalt cement applied at a rate of 0.15 to 0.25 gallon per square yard, was found to be superior"
+V14.4.052,ch04,59,number,كود 75 · §IV.29(a) · ص 59,eye_verified,,"More than 100,000 square yards of the hot-mixed asphalt concrete now have been placed as a repair for portland cement concrete linings."
+V14.4.053,ch04,59,rule,كود 75 · §IV.29(a) · ص 59,pass,,"On another project, some distress and removal of the resurfacing has occurred (fig. 26) due to a poor bond caused by the cold, wet weather during installation or because of hydrostatic uplift pressures."
+V14.4.054,ch04,60,number,كود 75 · §IV.29(a) · ص 60,pass,,"From 8 to 10 percent of a 50-60 penetration asphalt cement, based on the dry weight of the aggregate, is used to obtain a rich workable mix."
+V14.4.055,ch04,61,rule,كود 75 · §IV.29(b) · ص 61,pass,,"Examination of the above repairs in 1956, 1 year after installation, indicated that the experimental lining had been displaced from two of the three sections, and by the fall of 1958 all the prefabricated lining material had been lost."
+V14.4.056,ch04,61,example,كود 75 · §IV.29(c) · ص 61,pass,,"All of the resurfacing materials became badly eroded by 1955, and, except for the two asphaltic concretes, were replaced by hand-applied portland cement mortar in 1956."
+V14.4.057,ch04,61,number,كود 75 · §IV.29(d) · ص 61,pass,,"Since 1956, about 100,000 square yards of the older concrete linings have been rehabilitated in this manner, the resurfacing layer being 2 to 4 inches in thickness."
+V14.4.058,ch04,61,rule,كود 75 · §IV.29(e) · ص 61,pass,,"Generally, thin layers of resurfacing have not withstood severe service such as alternate freezing and thawing and high external hydrostatic head where it exists outside the lined canal."
+V14.4.059,ch04,61,example,كود 75 · §IV.29(e) · ص 61,eye_verified,,"About 500 square yards of the 37-year-old lining on the Boise project, described previously, were repaired with a thin (one-half inch) cover of shotcrete in March 1947."
+V14.5.001,ch05,62,concept,كود 75 · §IV.30(b) · ص 62,pass,,Shotcrete is a term adopted to designate pneumatically applied portland cement mortar (mortar which is shot into place by pneumatic pressure).
+V14.5.002,ch05,61,number,كود 75 · §IV.30(a) · ص 61,pass,yes,Some linings of thin portland cement mortar in mild climates are known to have been in service for 60 years or more
+V14.5.003,ch05,62,number,كود 75 · §IV.30(a) · ص 62,pass,,"a total of 37 miles of mortar lining was placed in canals of the Okanogan project, Washington, between the years 1912 and 1917."
+V14.5.004,ch05,62,rule,كود 75 · §IV.30(a) · ص 62,pass,,"after more than 40 years most of the 37 miles of canal and lateral lining is in good, serviceable condition."
+V14.5.005,ch05,62,rule,كود 75 · §IV.30(b) · ص 62,pass,,"Because of the small amount of construction equipment required and its mobility, this process is well suited to construction or repair work on small or widely scattered canal lining jobs"
+V14.5.006,ch05,62,rule,كود 75 · §IV.30(b) · ص 62,pass,,"This type of construction permits placement of lining immediately adjacent to existing structures, in contrast to slip-form-placed concrete"
+V14.5.007,ch05,62,number,كود 75 · §IV.30(c) · ص 62,eye_verified,,Shotcrete linings placed by the Bureau are usually 1½ inches or more in thickness.
+V14.5.008,ch05,62,concept,كود 75 · §IV.30(c) · ص 62,pass,,The reinforcement may be 4- by 4-inch or 6- by 6-inch wire mesh of No. 9 or 10 gage.
+V14.5.009,ch05,63,rule,كود 75 · §IV.30(c) · ص 63,eye_verified,,"the lining thickness, as well as design details, cannot be arbitrarily set but must be established from engineering considerations on each job."
+V14.5.010,ch05,63,example,كود 75 · §IV.30(c) · ص 63,pass,yes,"Shotcrete lining of similar thickness (1 inch) on the Gila project, Arizona, has not been as successful."
+V14.5.011,ch05,63,number,كود 75 · §IV.30(d) · ص 63,pass,,"A minimum air pressure of 45 pounds per square inch is required for hose lengths of less than 100 feet, and it should be increased by 5 pounds per square inch for each additional 50 feet of length exceeding 100 feet."
+V14.5.012,ch05,63,number,كود 75 · §IV.30(d) · ص 63,pass,,"Shotcrete is usually applied to the canal section by holding the nozzle about 3 feet from, and normal to, the surface being covered."
+V14.5.013,ch05,64,number,كود 75 · §IV.30(e) · ص 64,pass,,Sand should contain 3 to 5 percent moisture for efficient operation of the equipment.
+V14.5.014,ch05,64,number,كود 75 · §IV.30(e) · ص 64,pass,,Initial proportions of cement to sand usually approximate 1:4.5 by weight.
+V14.5.015,ch05,64,rule,كود 75 · §IV.30(e) · ص 64,pass,,the rebound has a greater percentage of coarse sand particles and a much smaller cement content than the mortar leaving the nozzle.
+V14.5.016,ch05,65,rule,كود 75 · §IV.30(g) · ص 65,pass,,"Current Bureau specifications require not only expansion joints adjacent to structures, but also transverse grooves for contraction cracking"
+V14.5.017,ch05,65,number,كود 75 · §IV.30(h) · ص 65,eye_verified,yes,"the average cost, including triming of the subgrade, for 1½-inch unreinforced shotcrete lining placed since 1945 is just over $2 per square yard, with reinforcement adding about $0.13 per square yard."
+V14.5.018,ch05,62,rule,كود 75 · §IV.30(b) · ص 62,pass,,"This type of lining, in general, is not as economical as slip-form-placed concrete for large jobs."
+V14.5.019,ch05,63,example,كود 75 · §IV.30(c) · ص 63,eye_verified,,"In 1947, about 3.5 miles of experimental, unreinforced shotcrete lining, 1½ and 2 inches thick, were placed on the Columbia Basin project."
+V14.5.020,ch05,63,rule,كود 75 · §IV.30(e) · ص 63,pass,,Latest specifications of the Bureau require that this rebound be removed.
+V14.6.001,ch06,37,concept,كود 75 · §IV.21 · ص 37,pass,yes,Hot-mixed asphaltic concrete is a carefully controlled mixture of asphalt cement and graded aggregate which is mixed and placed under elevated temperature.
+V14.6.002,ch06,37,rule,كود 75 · §IV.21 · ص 37,pass,,"As a resurfacing, the material is usually placed to a minimum thickness of 2 inches."
+V14.6.003,ch06,37,rule,كود 75 · §IV.21 · ص 37,pass,,This type of lining appears to be particularly well adapted to smaller canals which permit the use of the less expensive subgrade-guided slip-forms.
+V14.6.004,ch06,37,number,كود 75 · §IV.21 · ص 37,pass,yes,"More than 330,000 square yards of hot-mixed asphaltic concrete have been placed by the Bureau on various projects."
+V14.6.005,ch06,37,example,كود 75 · §IV.21 · ص 37,pass,yes,This was the first time that a lining machine especially designed for placing asphaltic concrete (fig. 8) was used in Bureau construction.
+V14.6.006,ch06,37,rule,كود 75 · §IV.21(a) · ص 37,pass,yes,"Also, asphaltic concrete should be used with care when lining canals in heavy clay type soils which may expand upon saturation."
+V14.6.007,ch06,37,rule,كود 75 · §IV.21(b) · ص 37,pass,yes,Conditions favorable for weed growth are: (1) subgrade contamination with weed seeds or rhyzomes of perennial plants at the time the lining is placed
+V14.6.008,ch06,38,number,كود 75 · §IV.21(b) · ص 38,pass,,the additional expense of material and application usually approximates only 10 cents per square yard.
+V14.6.009,ch06,38,rule,كود 75 · §IV.21(c) · ص 38,pass,,"Steel reinforcement is believed to be of no value, or may even be detrimental, so it is not recommended for asphaltic concrete lining."
+V14.6.010,ch06,38,example,كود 75 · §IV.21(d) · ص 38,pass,,"After 15 years of service (fig. 9), little difference is discernible in the appearance of the surface of the various thickness sections"
+V14.6.011,ch06,39,example,كود 75 · §IV.21(d) · ص 39,pass,,pronounced checking or “alligator cracking” has occurred throughout both sections of the lining.
+V14.6.012,ch06,39,example,كود 75 · §IV.21(e) · ص 39,pass,,"Considerable transverse cracking, believed to have been aggravated by extremely low temperatures (-30° F.) during the winter of 1948-49, is shown in figure 10."
+V14.6.013,ch06,39,rule,كود 75 · §IV.21(e) · ص 39,pass,,"Heaving of the bottom and bulging of the side slopes due to hydrostatic head and frost action under or behind the lining is another deficiency, but it appears no more serious than that found in portland cement concrete linings under similar conditions."
+V14.6.014,ch06,40,example,كود 75 · §IV.21(e) · ص 40,pass,,the chlorate sterilant had evidently been leached from the soil during the 7-year period since construction.
+V14.6.015,ch06,40,number,كود 75 · §IV.21(e) · ص 40,pass,,Later studies have shown that an asphalt-cement having a penetration of 50-60 is more satisfactory.
+V14.6.016,ch06,40,number,كود 75 · §IV.21(f) · ص 40,pass,,Mixes for canal linings are higher in asphalt content (7 to 10 percent) than those used in highway construction.
+V14.6.017,ch06,40,number,كود 75 · §IV.21(f) · ص 40,pass,,it appears reasonable to specify 94-96 percent density without increasing construction costs.
+V14.6.018,ch06,40,number,كود 75 · §IV.21(g) · ص 40,eye_verified,,"The carefully proportioned mixtures of sand, gravel, and asphalt-cement, mixed hot in a central plant (usually at about 325° F. in batches of 1,000 to 2,000 pounds)"
+V14.6.019,ch06,41,rule,كود 75 · §IV.21(g) · ص 41,pass,,"Since no curing, sealing, or other treatment is required, the lining is ready for use immediately after cooling."
+V14.6.020,ch06,41,number,كود 75 · §IV.21(g) · ص 41,pass,,"An efficient crew with adequate equipment can place 1,000 to 1,800 linear feet of lining on 18- to 20-foot-long slopes in 1 day."
+V14.6.021,ch06,41,number,كود 75 · §IV.21(h) · ص 41,pass,,The cost of $2.30 per square yard for 2-inch-thick linings placed by contract during the period 1953-1958 is about equal to the cost of slip-form-placed portland cement concrete linings of the same thickness
+V14.6.022,ch06,42,number,كود 75 · §IV.21(h) · ص 42,exempt_eye,,"Of this total, lining maintenance has been estimated at about $31.58."
+V14.6.023,ch06,42,rule,كود 75 · §IV.21(i) · ص 42,pass,yes,"Repairs of asphaltic concrete linings have been accomplished primarily by using portland cement concrete or mortar, because of a lack of suitable available asphaltic materials."
+V14.6.024,ch06,42,rule,كود 75 · §IV.22 · ص 42,pass,,"some cold mixes tend to remain soft indefinitely while others (emulsions) contract in curing, thereby creating cracks which must then be filled in some manner."
+V14.6.025,ch06,43,rule,كود 75 · §IV.22 · ص 43,pass,,"In general, hot mixes are preferred to cold mixes where construction conditions may involve unfavorable weather"
+V14.6.026,ch06,43,example,كود 75 · §IV.23 · ص 43,eye_verified,,The lining on the Central Valley project is in good condition after 6½ years of service.
+V14.6.027,ch06,44,number,كود 75 · §IV.23 · ص 44,pass,,"A total of 775 square yards, 1 inch thick, was completed in 1 day as a resurfacing material for deteriorated portland cement concrete lining."
+V14.6.028,ch06,44,example,كود 75 · §IV.23 · ص 44,pass,,"This lining was still very soft when examined a year after construction, and had suffered some damage from turbulent water adjacent to check structures."
+V14.6.029,ch06,44,concept,كود 75 · §IV.24 · ص 44,pass,,An asphalt macadam lining consists of a layer of relatively coarse graded aggregate penetrated with an asphalt to form an erosion-resistant yet flexible surface.
+V14.6.030,ch06,44,number,كود 75 · §IV.24 · ص 44,pass,,"The first installations were made in the channels on the Bureau's Experimental Canal Farm at the Denver Federal Center, Denver, Colo., in 1950."
+V14.6.031,ch06,44,rule,كود 75 · §IV.24 · ص 44,pass,,"Catalytically blown asphalt cements appear to provide a more permanent and superior macadam than other asphalts, and coarser gravels appear to be more easily penetrated by the asphalt."
+V14.6.032,ch06,45,rule,كود 75 · §IV.24 · ص 45,eye_verified,,"in general, macadam should not be considered for use as a lining but can be used for stabilization and as a cover for an underlying seepage control membrane."
+V14.6.033,ch06,45,concept,كود 75 · §IV.25 · ص 45,pass,,"Under favorable conditions, penetration depths up to 3 or 4 inches were obtained."
+V14.6.034,ch06,45,rule,كود 75 · §IV.25 · ص 45,pass,,"Furthermore, these linings require extended periods of construction and costs usually exceed $1 per square yard."
+V14.6.035,ch06,45,number,كود 75 · §IV.25 · ص 45,pass,,"Approximately 13,500 square yards of similar lining have been constructed on several projects."
+V14.6.036,ch06,45,concept,كود 75 · §IV.26 · ص 45,pass,,Prefabricated asphaltic materials were developed to permit use of an asphalt membrane but avoid the use of hot materials requiring skilled personnel and special equipment.
+V14.6.037,ch06,45,example,كود 75 · §IV.26 · ص 45,pass,,The blocks and slabs (figs. 16 and 17) were in good condition when examined in the fall of 1961; but the asphaltic filler in the joints above waterline had deteriorated
+V14.6.038,ch06,46,number,كود 75 · §IV.26 · ص 46,pass,,The cost of this newer type of prefabricated asphalt canal lining material is about $0.80 to $0.90 per square yard fob the factory.
+V14.6.039,ch06,46,example,كود 75 · §IV.26 · ص 46,pass,,Underwater lining of canals with prefabricated asphaltic materials was tried on the Yuma project in March 1956.
+V14.6.040,ch06,47,number,كود 75 · §IV.27 · ص 47,pass,,"Field costs of the five-ply lining installed by project forces, including the cost of a soil sterilant applied to the subgrade before placement of the first layer of asphalt, are reported to be about $1 per square yard."
+V14.7.001,ch07,68,number,كود 75 · §IV.31 · ص 68,pass,,"The blocks were delivered to the jobsite for 17 cents each, and the total cost of the finished lining including the cost of subgrade preparation was $3.05 per square yard."
+V14.7.002,ch07,68,rule,كود 75 · §IV.31 · ص 68,pass,,the lining was sealed by water-borne silt deposited over the surface during the first irrigation season
+V14.7.003,ch07,67,concept,كود 75 · §IV.31 · ص 67,eye_verified,,The slabs were used to line tangent sections only. Curves were lined later with shotcrete.
+V14.7.004,ch07,68,number,كود 75 · §IV.32 · ص 68,pass,,plastics placed as exposed membranes at a cost of about $2.00 per square yard were in very poor condition after about 2 to 4 years.
+V14.7.005,ch07,68,rule,كود 75 · §IV.32 · ص 68,pass,,the use of plastics for a canal lining must be confined to those of the buried type unless periodic replacement can be justified
+V14.7.006,ch07,68,example,كود 75 · §IV.32 · ص 68,pass,,An installation of the coated fiberglass made on a small lateral in Utah is still in a serviceable condition after 12 years.
+V14.7.007,ch07,68,example,كود 75 · §IV.33 · ص 68,eye_verified,,The first extensive use of clay brick for canal lining purposes in the United States for which information is available in the Bureau was on a private irrigation district in Texas in 1933.
+V14.7.008,ch07,68,concept,كود 75 · §IV.33 · ص 68,eye_verified,,This brick was 1½ by 5½ by 11½ inches in size with longitudinal cylindrical holes which decreased the weight and permitted the mortar between the ends of the bricks to enter the holes and serve as dowel pins.
+V14.7.009,ch07,69,number,كود 75 · §IV.33 · ص 69,pass,,"However, it is extremely unlikely that linings of this type could be economically placed in the United States today."
+V14.7.010,ch07,69,example,كود 75 · §IV.33 · ص 69,eye_verified,,The Havelli Canal in India was lined in 1937 with a double layer of 12- by 5¾- by 2½-inch tile brick.
+V14.7.011,ch07,70,example,كود 75 · §IV.34 · ص 70,pass,,the typical installation consisted of natural rock slabs 2 to 4 inches thick butted together with cement-mortar joints.
+V14.7.012,ch07,70,concept,كود 75 · §IV.35 · ص 70,pass,,soil-cement canal linings are made up of a mixture of portland cement and natural soil
+V14.7.013,ch07,70,rule,كود 75 · §IV.35 · ص 70,pass,,except that the cement content is arbitrarily increased a minimum of 2 percentage points to insure adequate resistance to the flow of water
+V14.7.014,ch07,70,method,كود 75 · §IV.35 · ص 70,eye_verified,,Mixing in place in the canal invert and on side slopes of 4 to 1 or flatter has been found satisfactory.
+V14.7.015,ch07,70,concept,كود 75 · §IV.35(b) · ص 70,exempt_eye,yes,"Plastic soil-cement has higher water and cement contents than standard soil-cement, and a consistency comparable to that of portland cement concrete"
+V14.7.016,ch07,71,number,كود 75 · §IV.35 · ص 71,pass,,The subgrade soils used in the mix had an average gradation of 100 percent passing the No. 4 sieve and 60 percent passing the No. 200.
+V14.7.017,ch07,72,number,كود 75 · §IV.35 · ص 72,pass,,"The 3-inch-thick lining was placed in different sections containing 3, 3.9, 4.5, and 6 sacks of cement per cubic yard, or 11.1, 14.5, 16.7, and 22.2 percent by volume, respectively"
+V14.7.018,ch07,72,number,كود 75 · §IV.35 · ص 72,pass,,"The average cost of this plastic soil-cement lining was 76 cents per square yard, which included labor, equipment rental, and all materials, but not trimming or contractor profit."
+V14.7.019,ch07,72,finding,كود 75 · §IV.35 · ص 72,pass,,"The section using the 11.1 percent mixture, which was 3.4 percent below the normally recommended cement content, was badly deteriorated."
+V14.7.020,ch07,72,number,كود 75 · §IV.35 · ص 72,pass,,The average seepage measured in 1950 was only 0.12 cubic foot per square foot of wetted area per 24 hours
+V14.7.021,ch07,72,example,كود 75 · §IV.35 · ص 72,pass,,"The 300-foot-long reach was constructed using 4.7 sacks of cement per cubic yard, or 14.3 percent cement by volume."
+V14.7.022,ch07,73,finding,كود 75 · §IV.35 · ص 73,pass,,"The estimated cost of the later installation, which was performed under contract, was about $1.60 per square yard."
+V14.7.023,ch07,72,concept,كود 75 · §IV.35 · ص 72,eye_verified,,those portions with higher cement contents can be made serviceable for many years with reasonable maintenance
+V14.8.001,ch08,75,concept,كود 75 · §V.36 · ص 75,pass,,A buried membrane canal lining consists of a relatively thin and impervious water barrier covered by a protective layer which forms the water-carrying prism.
+V14.8.002,ch08,75,finding,كود 75 · §V.36 · ص 75,pass,,The need for the protective cover became apparent after early trial installations showed that the membranes had little resistance to field hazards.
+V14.8.003,ch08,75,rule,كود 75 · §V.37 · ص 75,eye_verified,,"their life expectancy is dependent primarily on the adequacy of the cover material to protect them from weather, erosion, and mechanical damage."
+V14.8.004,ch08,75,rule,كود 75 · §V.37 · ص 75,pass,,but a side slope of 2 to 1 has been found satisfactory in most cases. This is the maximum slope recommended for asphalt or plastic membranes
+V14.8.005,ch08,75,rule,كود 75 · §V.37 · ص 75,pass,,This requirement usually results in a base width to depth ratio of about 4 to 1 in most materials.
+V14.8.006,ch08,76,formula,كود 75 · §V.37(b) · ص 76,pass,,T = W sin a = W tan a = Ws = wds
+V14.8.007,ch08,77,concept,كود 75 · §V.37(b) · ص 77,eye_verified,,the combined effect of this action with the tractive force may result in a greater tendency to scour on the side slopes than on the bottom.
+V14.8.008,ch08,77,rule,كود 75 · §V.37(c) · ص 77,pass,,Figure 35 shows the recommended minimum to be one-twelfth the water depth expressed in inches plus 10 inches.
+V14.8.009,ch08,77,finding,كود 75 · §V.37(c) · ص 77,pass,,"This has occurred where the side slopes are 2 to 1 and when two layers of cover material, a gravel layer over an earth layer, have been used."
+V14.8.010,ch08,78,rule,كود 75 · §V.37(c) · ص 78,pass,,Any rapid drawdown of the water surface in a membrane-lined canal will tend to cause the cover to slide down the slope.
+V14.8.011,ch08,79,rule,كود 75 · §V.37(c) · ص 79,pass,,Crushed rock or gravel cover material should never be placed directly on the membrane because of the danger of puncture.
+V14.8.012,ch08,80,number,كود 75 · §V.38 · ص 80,pass,,"Since that date, nearly 6,000,000 square yards have been placed by the Bureau."
+V14.8.013,ch08,80,number,كود 75 · §V.38 · ص 80,pass,,"The average contract cost of buried asphalt-membrane linings with an earth or gravel cover has been approximately $1 per square yard, with a maximum of about $1.50 per square yard."
+V14.8.014,ch08,80,number,كود 75 · §V.38(c) · ص 80,pass,,"The average minimum thickness now used, however, has been increased to 0.225 inch, or 1.25 gallons per square yard."
+V14.8.015,ch08,81,rule,كود 75 · §V.38(c) · ص 81,pass,,Specifications now provide that asphalts blown with catalysts of ferric chloride or other salts of iron will not be accepted.
+V14.8.016,ch08,81,method,كود 75 · §V.38(c) · ص 81,pass,,it is applied to the subgrade at a pressure of 50 pounds per square inch through slot type spray nozzles
+V14.8.017,ch08,82,finding,كود 75 · §V.38(c) · ص 82,pass,,Most instances in which leakage has been noted in completed membrane linings have probably been due to failure to correct holidays in the membrane before placement of the cover.
+V14.8.018,ch08,83,concept,كود 75 · §V.39 · ص 83,eye_verified,,"The thinner (1/8- to 1/4-inch thick) prefabricated linings are designed to be handled and placed much in the same manner as rolled roofing, with lapped and cemented joints."
+V14.8.019,ch08,83,example,كود 75 · §V.39 · ص 83,pass,,"This lining was of the paper-backed type and involved some 5,000 square yards."
+V14.8.020,ch08,83,finding,كود 75 · §V.39 · ص 83,pass,,"Untreated paper was used so that it would decay rapidly after placing, leaving the asphalt membrane in place."
+V14.8.021,ch08,83,number,كود 75 · §V.39 · ص 83,pass,,"it is somewhat high in cost ($0.50 to $0.60 per square yard, fob factory)"
+V14.8.022,ch08,84,number,كود 75 · §V.39 · ص 84,pass,,a prefabricated material weighing about 90 pounds per roll and using an inorganic reinforcing is preferred for general use as a canal lining.
+V14.8.023,ch08,84,rule,كود 75 · §V.39(a) · ص 84,exempt_eye,,"When the cost of the prefabricated material exceeds about $0.35 per square yard, the hot-applied, sprayed-in-place type membrane becomes competitive with the prefabricated material"
+V14.8.024,ch08,86,number,كود 75 · §V.39 · ص 86,pass,,"The contract costs reported for these installations were $2.17 and $3.04 per square yard for the hot-applied and prefabricated membranes, respectively."
+V14.8.025,ch08,86,method,كود 75 · §V.40(a) · ص 86,eye_verified,,it was found advisable to apply a tack coat of RC-O asphalt cutback to the membrane just prior to application of the shotcrete to obtain a better bond between the two materials.
+V14.8.026,ch08,86,example,كود 75 · §V.40(a) · ص 86,eye_verified,,"Approximately 4,000 square yards of shotcrete were placed over asphalt membrane in a lateral on the Riverton project in April 1951"
+V14.8.027,ch08,87,number,كود 75 · §V.40(b) · ص 87,pass,,the asphalt requirement including that necessary for the membrane will total about 3½ to 5 gallons per square yard
+V14.8.028,ch08,87,rule,كود 75 · §V.40(b) · ص 87,eye_verified,,Satisfactory results have been obtained by grading the aggregate from approximately 95 to 100 percent retained on the ¾-inch screen
+V14.8.029,ch08,87,finding,كود 75 · §V.41 · ص 87,pass,,the plastics installed as buried membranes are performing very satisfactorily
+V14.8.030,ch08,91,finding,كود 75 · §V.41 · ص 91,pass,,the tensile strength and flexibility of plastics exposed to 10-year composted soil burial were virtually unaffected.
+V14.8.031,ch08,91,rule,كود 75 · §V.41 · ص 91,pass,,film less than 6 to 8 mils in thickness has low puncture resistance and would be easily damaged when placed over rough subgrade
+V14.8.032,ch08,91,concept,كود 75 · §V.42 · ص 91,pass,,Bentonite spread as a membrane 1 to 2 inches or more in thickness over the canal subgrade and covered with a 6- to 12-inch protective blanket of stable earth or gravel has been used as a canal lining on some projects for many years.
+V14.8.033,ch08,91,finding,كود 75 · §V.42 · ص 91,pass,,"bentonites have been divided into two groups, based primarily on their swelling characteristics"
+V14.8.034,ch08,92,number,كود 75 · §V.42 · ص 92,pass,,"After 7 years of operation, seepage losses from the canal were just as high as they had been before the canal was lined."
+V14.8.035,ch08,92,number,كود 75 · §V.42 · ص 92,pass,,Average costs for the 2-inch bentonite membrane placed by project forces on the Huntley project in 1940 and 1941 were slightly over 30 cents per square yard.
+V14.8.036,ch08,92,number,كود 75 · §V.42 · ص 92,eye_verified,,"The cost of 157,628 square yards of pit-run bentonite-membrane lining (1½ to 2 inches thick) placed on the Angostura unit, Missouri River Basin project, South Dakota, by contract in 1954, 1955, and 1956 averaged about $1.24 per square yard."
+V14.8.037,ch08,92,rule,كود 75 · §V.42 · ص 92,pass,,Bentonite finer than the No. 30 sieve can be used without regard to gradation.
+V14.8.038,ch08,88,rule,كود 75 · §V.42 · ص 88,exempt_eye,,"these films hold more promise as a lining material if used as a buried membrane, and most of the more recent installations have been made in that manner"
+V14.8.039,ch08,88,advantage,كود 75 · §V.42 · ص 88,exempt_eye,,"One advantage in the use of the plastic film is the light weight per unit area, permitting shipment of a lining material long distances without excessive transportation charges."
+V14.8.040,ch08,88,dimension,كود 75 · §V.42 · ص 88,exempt_eye,,"The film, originally available in sheets or rolls 1 to 5 feet in width, can now be obtained in almost any width and length. Film has been furnished in 60-foot widths several thousand feet in length."
+V14.8.041,ch08,88,number,كود 75 · §V.42 · ص 88,exempt_eye,,The 8-mil-thick black vinyl plastic film can be furnished to most jobsites at a cost of $0.40 per square yard
+V14.8.042,ch08,88,application,كود 75 · §V.42 · ص 88,exempt_eye,,"plastic film may be installed as a curtain wall along the canal bank to seal off a pervious stratum, and thus prevent seepage from the canal (fig. 45)"
+V14.8.043,ch08,88,figure,كود 75 · §V.42 · ص 88,exempt_eye,,"Note top edges being anchored in trenches along the side slopes, prior to placement of protective cover."
+V14.8.044,ch08,89,case,كود 75 · §V.42 · ص 89,exempt_eye,,"One Bureau installation consisted of the placement of neoprene (a synthetic rubber) coated nylon fabric, in a short reach of a canal on the Huntley project, Montana, as a buried membrane in 1953. The lining has performed well."
+V14.8.045,ch08,89,case,كود 75 · §V.42 · ص 89,exempt_eye,,"The rubber had a thickness of 1/32 inch (approximately 30 mils) and was supplied in single pieces 35 feet wide and 205 feet long for the Tucumcari project installation, where 1,000 linear feet of lining was placed."
+V14.8.046,ch08,89,dimension,كود 75 · §V.42 · ص 89,exempt_eye,,Material of the same thickness but in pieces 33½ feet in width and 255 feet long was furnished for placement in 500 feet of buried membrane lining on the Altus project.
+V14.8.047,ch08,89,number,كود 75 · §V.42 · ص 89,exempt_eye,,Material of the thickness used can be purchased for about $1.35 per square yard fob the factory.
+V14.8.048,ch08,89,method,كود 75 · §V.42 · ص 89,exempt_eye,,"Approximately 60 samples of assorted plastics and plastic-coated materials, obtained from 15 manufacturers, have been under test in the Bureau's"
+V14.9.001,ch09,93,definition,كود 75 · §VI.43 · ص 93,pass,,"Included in the category of earth linings are those composed of compacted earth, loosely placed earth, clay or bentonite-soil mixtures, and soils to which admixtures have been added."
+V14.9.002,ch09,93,dimension,كود 75 · §VI.43 · ص 93,pass,,normally having a 3- to 8-foot thickness measured horizontally on the side slopes and a 12- to 24-inch thickness in the bottom
+V14.9.003,ch09,93,dimension,كود 75 · §VI.43 · ص 93,pass,,"consisting of a 6- to 12-inch layer of compacted cohesive soil on the slopes and bottom, preferably protected with 6 to 12 inches of coarser soil or gravel"
+V14.9.004,ch09,93,dimension,كود 75 · §VI.43 · ص 93,pass,,placed on the sides and bottom of the canal and spread to a thickness of up to 12 inches
+V14.9.005,ch09,93,rule,كود 75 · §VI.43 · ص 93,pass,,"Expansive clays, otherwise, are not recommended for earth linings."
+V14.9.006,ch09,93,status,كود 75 · §VI.43 · ص 93,pass,,the use of chemically stabilized soils for canal linings is now only in the experimental stage
+V14.9.007,ch09,93,rule,كود 75 · §VI.43 · ص 93,pass,,"often prove economical for the reduction of seepage and stabilization of sections, if suitable materials are available from the canal excavation or from nearby borrow areas"
+V14.9.008,ch09,93,dimension,كود 75 · §VI.44 · ص 93,pass,,The bottom width of an earth-lined canal is usually about three times the depth for small laterals and up to about eight times the depth for large canals.
+V14.9.009,ch09,93,dimension,كود 75 · §VI.44 · ص 93,pass,,"Side slopes in earth canals are 1½ to 1, or flatter, depending on the size of canal and materials available for lining as well as the type of lining to be used."
+V14.9.010,ch09,93,dimension,كود 75 · §VI.44 · ص 93,pass,,usually range from 1 to 4 feet per second
+V14.9.011,ch09,93,dimension,كود 75 · §VI.44 · ص 93,pass,,"A Manning's roughness coefficient, n, of 0.025 is used for canals with capacities less than 100 second-feet, and 0.0225 or 0.020 for larger canals."
+V14.9.012,ch09,93,rule,كود 75 · §VI.44 · ص 93,pass,,"In canals with a capacity of 1,000 second-feet or larger, the lining freeboard should be selected to meet site conditions and will usually be one-half of the total freeboard."
+V14.9.013,ch09,93,rule,كود 75 · §VI.44 · ص 93,eye_verified,,"It can also withstand considerable external hydrostatic pressure (uplift) without loss of effectiveness, so underdrains are less frequently required."
+V14.9.014,ch09,93,rule,كود 75 · §VI.44 · ص 93,pass,,"the cost of reducing the velocity by use of a larger section, as compared with the cost of maintaining a smaller section with its higher velocity and protecting the lining with a gravel cover, should be included in the evaluation"
+V14.9.015,ch09,94,figure,كود 75 · §VI.44 · ص 94,eye_verified,,Typical compacted-earth-lined canal sections.
+V14.9.016,ch09,95,table,كود 75 · §VI.44 · ص 95,eye_verified,,Numbers above indicate relative suitability (1 = best)
+V14.9.017,ch09,95,table,كود 75 · §VI.44 · ص 95,eye_verified,yes,"Inorganic clays of high plasticity, fat clays"
+V14.9.018,ch09,95,table,كود 75 · §VI.44 · ص 95,eye_verified,,"Inorganic silts and very fine sands, rock flour, silty or clayey fine sands with slight plasticity"
+V14.9.019,ch09,96,rule,كود 75 · §VI.44 · ص 96,pass,,it is advisable to flatten the slopes to 2 to 1 or flatter because of loss in stability when these soils become saturated
+V14.9.020,ch09,96,rule,كود 75 · §VI.44 · ص 96,pass,,Some fine-grained soils such as loess can frequently be used for linings if they are worked and compacted.
+V14.9.021,ch09,96,rule,كود 75 · §VI.44 · ص 96,pass,,"if the subgrade contains open voids, as may occur in gravel or fractured rock, it may be necessary to overexcavate and place a sandy gravel filter layer before placing the lining"
+V14.9.022,ch09,96,warning,كود 75 · §VI.44 · ص 96,pass,,Silty subgrade soils which are dry and of low density are subject to subsidence and the development of cavities when wetted.
+V14.9.023,ch09,96,dimension,كود 75 · §VI.45 · ص 96,pass,,both the bottom and side slopes being compacted in successive horizontal layers not more than 6 inches thick after compaction
+V14.9.024,ch09,96,dimension,كود 75 · §VI.45 · ص 96,pass,,the actual thickness of the lining is usually about 2 to 3 feet measured normal to the slope
+V14.9.025,ch09,96,criterion,كود 75 · §VI.45 · ص 96,pass,,"test samples will not be taken in the outer 2 feet, measured horizontally, of the exposed sloping surfaces of thick compacted-earth linings"
+V14.9.026,ch09,96,number,كود 75 · §VI.45 · ص 96,pass,,"Properly constructed thick compacted-earth linings have been found by field tests to be highly impermeable (table 4, sec. 17), with losses in the order of 0.07 cfd."
+V14.9.027,ch09,96,rule,كود 75 · §VI.45 · ص 96,eye_verified,,The silt or clay that is added to the coarse excavated soils should exceed the percentage determined by laboratory testing to compensate for the less thorough mixing obtainable in the field
+V14.9.028,ch09,96,rule,كود 75 · §VI.44 · ص 96,pass,,the underdrains should empty into the canal through flap valves or into some natural outlet
+V14.9.029,ch09,97,criterion,كود 75 · §VI.45 · ص 97,pass,,"This construction requirement, which is usually 95 percent of Proctor laboratory maximum density"
+V14.9.030,ch09,97,rule,كود 75 · §VI.45 · ص 97,eye_verified,,Laboratory tests have demonstrated that the permeability of soil generally decreases with increase in placement moisture.
+V14.9.031,ch09,97,criterion,كود 75 · §VI.45 · ص 97,pass,,"The most important factors influencing the unit cost of thick compacted-earth linings are size of the job, source of materials, weather conditions, mixing requirements, subgrade preparation, and cover materials."
+V14.9.032,ch09,97,figure,كود 75 · §VI.45 · ص 97,pass,,"Installation of thick compacted-earth lining in a canal on the Gila project, Arizona."
+V14.9.033,ch09,98,table,كود 75 · §VI.45 · ص 98,eye_verified,,Some representative costs of compacted-earth canal linings based on contract prices and specifications quantities
+V14.9.034,ch09,100,number,كود 75 · §VI.45 · ص 100,eye_verified,,"Bottom,24 inches thick Sides,8 feet thick(horizontal)"
+V14.9.035,ch09,98,number,كود 75 · §VI.45 · ص 98,eye_verified,,"Bottom,18 inches thick Sides,4 feet thick(horizontal)"
+V14.9.036,ch09,101,rule,كود 75 · §VI.45 · ص 101,pass,,The least expensive linings will be those for which materials removed in the required canal excavation can be used in the lining.
+V14.9.037,ch09,101,rule,كود 75 · §VI.45 · ص 101,pass,,This is usually done by sprinkling in borrow pits with supplemental sprinkling during placement.
+V14.9.038,ch09,101,method,كود 75 · §VI.45 · ص 101,eye_verified,,Narrower linings on the side slopes are built up with the same successive thin layers but only 3 to 4 feet in horizontal width.
+V14.9.039,ch09,101,method,كود 75 · §VI.45 · ص 101,pass,,The reported cost of these installations ranged between 20 and 40 cents per square yard.
+V14.9.040,ch09,101,rule,كود 75 · §VI.45 · ص 101,pass,,"The success and economy of this type of lining depends on a supply of material which is inherently impermeable at low density, and is obtainable in the immediate vicinity."
+V14.9.041,ch09,102,dimension,كود 75 · §VI.46 · ص 102,pass,,ordinarily consist of a 6- to 12-inch layer of cohesive soil thoroughly compacted and often protected by a 6- to 12-inch cover of coarse soil or gravel
+V14.9.042,ch09,102,table,كود 75 · §VI.46 · ص 102,pass,,"Fat clays may not be suitable for canals which are subject to wetting and drying because of swelling and shrinking, unless the lining is protected by a gravel-sand cover."
+V14.9.043,ch09,102,criterion,كود 75 · §VI.46 · ص 102,pass,,"the maximum density, optimum moisture, and permeability should be determined in the laboratory"
+V14.9.044,ch09,102,method,كود 75 · §VI.46 · ص 102,eye_verified,yes,Compaction of thin earth lining is best accomplished with sheepfoot rollers with a final rolling by smooth rollers
+V14.9.045,ch09,103,rule,كود 75 · §VI.46 · ص 103,pass,,"This is particularly true when the soils have a fractured or ""root hole"" structure."
+V14.9.046,ch09,103,number,كود 75 · §VI.46 · ص 103,pass,,The average percentage of the laboratory maximum density for the soil of this lining in 1954 was 92 to 94 percent. Corresponding laboratory coefficients of permeability at these densities were about 0.9 foot per year per foot of head.
+V14.9.047,ch09,103,number,كود 75 · §VI.46 · ص 103,pass,,The cost of the thin compacted-earth lining described in the preceding paragraph was $0.39 per square yard.
+V14.9.048,ch09,103,decision,كود 75 · §VI.46 · ص 103,pass,,the excess cost of maintenance of the thin lining may be greater than the difference in initial costs of a thin and a thick compacted-earth lining
+V14.9.049,ch09,104,finding,كود 75 · §VI.47 · ص 104,eye_verified,,"The overall average decrease in density of the lining has been about 7 percent, with the greatest decrease being near the lining surface and the least near the bottom."
+V14.9.050,ch09,104,number,كود 75 · §VI.47 · ص 104,pass,,two ponding tests in the lining of this same canal showed low seepage losses (0.03 and 0.09 cfd)
+V14.9.051,ch09,104,number,كود 75 · §VI.47 · ص 104,eye_verified,,retained a dry density of near 92 percent or greater after considerable freezing and thawing
+V14.9.052,ch09,104,dimension,كود 75 · §VI.48 · ص 104,eye_verified,,"a loose, uncompacted earth blanket of selected clay soils dumped into the canal and spread over the bottom and banks to approximate line and grade in layers up to about 12 inches in thickness"
+V14.9.053,ch09,104,warning,كود 75 · §VI.48 · ص 104,pass,,"if unprotected, may be effective for only a few seasons"
+V14.9.054,ch09,105,number,كود 75 · §VI.48 · ص 105,pass,,"The average life of the full lining for these installations was about 5 years, although some seepage reduction benefits are still apparent (1962)."
+V14.9.055,ch09,104,rule,كود 75 · §VI.48 · ص 104,pass,,"Although loose-earth linings do reduce seepage loss, they are not as effective or as permanent as compacted-earth linings."
+V14.9.056,ch09,105,dimension,كود 75 · §VI.49 · ص 105,pass,,"The optimum amount of bentonite for the soil-mix type of lining usually ranges from 5 to 25 percent, but should be predetermined by laboratory test."
+V14.9.057,ch09,105,case,كود 75 · §VI.49 · ص 105,pass,,"a 4,000-foot section of this canal was lined with an earth-bentonite mixture in 1943"
+V14.9.058,ch09,105,rule,كود 75 · §VI.50 · ص 105,pass,,Many substances have been used to stabilize or seal canal and lateral subgrade materials.
+V14.9.059,ch09,106,finding,كود 75 · §VI.50 · ص 106,pass,,"The surfaces of these test sections were badly deteriorated in 1950, after only 5 years of use, indicating unsatisfactory serviceability."
+V14.9.060,ch09,106,finding,كود 75 · §VI.50 · ص 106,pass,,this method is not believed adaptable to canal use because of the high cost of the chemicals
+V14.9.061,ch09,106,method,كود 75 · §VI.50 · ص 106,pass,,"Sodium chloride has been used to seal ponds and reservoirs, but no record of similar treatment of canals is available."
+V14.9.062,ch09,106,rule,كود 75 · §VI.50 · ص 106,pass,,"When 2 to 6 percent, by volume, of cement is used with plastic fine-grained soils, the soil particles become flocculated"
+V14.9.063,ch09,107,number,كود 75 · §VI.50 · ص 107,pass,,The recommended amount of lime or cement admixture for this type of field installation is 4 percent.
+V14.9.064,ch09,107,finding,كود 75 · §VI.50 · ص 107,pass,,"Both of these admixtures, when used in concentrations of 2 to 6 percent by weight, drastically improved the plasticity and stability characteristics of the clay."
+V14.9.065,ch09,107,case,كود 75 · §VI.50 · ص 107,pass,,"The center 2 feet of the 6-foot width was stabilized with cement; for one test section, the proportion of cement was 2.5 percent by volume, and for another section, 4.5 percent."
+V14.9.066,ch09,107,method,كود 75 · §VI.50 · ص 107,pass,,"After a 7-day curing period for the cement-modified soil, the canal section was trimmed to expose the cement-modified soil in the canal perimeter."
+V14.9.067,ch09,107,method,كود 75 · §VI.50 · ص 107,pass,,"one test section, sufficient diluted emulsion (Federal Specification SS-A-674b) was applied to provide 1 percent, by weight, of the emulsion in its original strength to the soil"
+V14.9.068,ch09,108,finding,كود 75 · §VI.50 · ص 108,eye_verified,,there are indications that the test sections having the higher concentrations of cement and asphalt are showing less erosion than the other treated sections and the untreated soil lining used as a control
+V14.9.069,ch09,108,figure,كود 75 · §VI.50 · ص 108,pass,,Wetting and mixing soil containing cement in preparation for compaction. Only small amounts of cement are used in this soil stabilization method as contrasted with that used for a soil-cement lining.
+V14.9.070,ch09,109,figure,كود 75 · §VI.50 · ص 109,eye_verified,yes,Sheepsfoot roller compacting asphalt-emulsion-treated soil after mixing was completed with rotary tiller
+V14.10.001,ch10,111,concept,كود 75 · §VII.51 · ص 111,pass,,"It is not always practicable to utilize even the lower cost conventional types of linings on some projects, because of economic considerations"
+V14.10.002,ch10,111,method,كود 75 · §VII.51 · ص 111,pass,,"The puddling and priming of new unlined canals with silt, or sediment, is an accepted practice for reducing seepage losses from canal systems."
+V14.10.003,ch10,111,status,كود 75 · §VII.51 · ص 111,pass,,One of the more promising fields of investigation at the present time (1962) is that of chemical sealants.
+V14.10.004,ch10,111,decision,كود 75 · §VII.51 · ص 111,pass,,it is likely that more water may be saved at less cost over a long period of time by the use of a more conventional lining than by sediment-sealing
+V14.10.005,ch10,111,method,كود 75 · §VII.52 · ص 111,pass,,Placing of a gravel blanket on the canal subgrade has provided a harbor for the sediment and thus reduced seepage from canals on several projects.
+V14.10.006,ch10,111,method,كود 75 · §VII.52 · ص 111,eye_verified,,mixing dry commercial bentonite with and without dispersants in sumps and then dumping it into the flowing canal
+V14.10.007,ch10,111,finding,كود 75 · §VII.52 · ص 111,pass,,none have provided a permanent lining comparable in effectiveness of seepage control to the usual constructed linings
+V14.10.008,ch10,111,rule,كود 75 · §VII.52 · ص 111,pass,,"The relatively thin layer of sediment that is usually deposited is highly susceptible to attrition by erosion, puncture, deterioration by weathering, and destruction by cleaning operations."
+V14.10.009,ch10,111,method,كود 75 · §VII.53 · ص 111,pass,,The theory was that the small bentonite particles would be carried to a con
+V14.10.010,ch10,112,case,كود 75 · §VII.53 · ص 112,pass,,the bentonite formed a surface coating on the soil which contracted upon drying and did not reform to produce an effective seal after once having dried
+V14.10.011,ch10,112,case,كود 75 · §VII.53 · ص 112,pass,,"About 1 percent bentonite, by weight of water, was used."
+V14.10.012,ch10,113,finding,كود 75 · §VII.53 · ص 113,pass,,showed that the bentonite was not effective in reducing seepage for more than a few months under the particular conditions imposed on it
+V14.10.013,ch10,113,finding,كود 75 · §VII.53 · ص 113,pass,,the bentonite particles in a sedimenting operation fall flatwise on the surface of soil and bridge over small soil voids without penetrating into them
+V14.10.014,ch10,113,definition,كود 75 · §VII.54 · ص 113,pass,,"may react chemically to form solid or semisolid gels, may deposit precipitates in the soil voids, or may otherwise render the subgrade impervious to water"
+V14.10.015,ch10,113,criterion,كود 75 · §VII.54 · ص 113,pass,,It must reduce leakage to 0.1 to 0.3 cubic foot per square foot per day.
+V14.10.016,ch10,113,finding,كود 75 · §VII.54 · ص 113,pass,,the Bureau is unaware of any material that will completely fulfill all of the requirements satisfactorily
+V14.10.017,ch10,114,method,كود 75 · §VII.54 · ص 114,pass,,usually in the range of 0.05 to 1.0 percent by volume of canal water
+V14.10.018,ch10,114,method,كود 75 · §VII.54 · ص 114,eye_verified,,"The ponding method is more costly, but experience to date has indicated that the resulting sealing effects are somewhat better than for the flowing water method."
+V14.10.019,ch10,114,number,كود 75 · §VII.54 · ص 114,pass,,The seepage reduction obtained by the waterborne sealants has been in the range of 25 to 99 percent
+V14.10.020,ch10,116,table,كود 75 · §VII.54 · ص 116,eye_verified,,"Results of the treatment of canals and laterals with waterborne chemical sealants, as of June 1962"
+V14.10.021,ch10,115,method,كود 75 · §VII.54 · ص 115,pass,,A cationic asphalt emulsion (designated CA in table 12)
+V14.10.022,ch10,115,case,كود 75 · §VII.54 · ص 115,pass,,"Prior to the treatment with the asphalt, water pumped into the lagoon at a rate of about 100,000 gallons per day was soon lost by seepage."
+V14.10.023,ch10,115,number,كود 75 · §VII.54 · ص 115,pass,,"The cost for sealing 18,267 square yards was slightly more than 7 cents per square yard"
+V14.10.024,ch10,115,finding,كود 75 · §VII.54 · ص 115,pass,,Observations of the higher portions of the reservoir which have been exposed above the waterline show that the treatment in these areas has deteriorated.
+V14.10.025,ch10,115,method,كود 75 · §VII.54 · ص 115,eye_verified,,"the placement of a continuous layer of asphalt 6 to 8 inches below the perimeter of the unlined canal is attempted, rather than a cutoff in the banks"
+V14.10.026,ch10,115,case,كود 75 · §VII.54 · ص 115,pass,,"The first such field trial injection of asphalt emulsion was performed at Yuma, Ariz., in 1951."
+V14.10.027,ch10,118,method,كود 75 · §VII.54 · ص 118,pass,,"A continuous membrane of asphalt emulsion one-half inch in thickness was injected at about a 6-inch depth, with encouraging results."
+V14.10.028,ch10,118,figure,كود 75 · §VII.54 · ص 118,pass,,Excavated trench in the bottom photograph shows continuous membrane of minimum ½-inch thickness formed at about 6 inches depth
+V14.10.029,ch10,116,case,كود 75 · §VII.54 · ص 116,eye_verified,,"Operational records show saving of about 18,000 acre-feet per year since treatment"
+V14.10.030,ch10,116,case,كود 75 · §VII.54 · ص 116,eye_verified,,Deteriorated shotcrete lining on sand
+V14.10.031,ch10,116,case,كود 75 · §VII.54 · ص 116,pass,,Silty fine sand
+V14.10.032,ch10,116,case,كود 75 · §VII.54 · ص 116,eye_verified,,Data on all ponds based on a 2-foot operating depth
+V14.10.033,ch10,116,finding,كود 75 · §VII.54 · ص 116,eye_verified,,Silt deposited on wetted perimeter removed before evaluation
+V14.10.034,ch10,117,unit,كود 75 · §VII.54 · ص 117,eye_verified,,cfd = cubic foot per square foot of wetted area per 24 hours
+V14.10.035,ch10,117,case,كود 75 · §VII.54 · ص 117,eye_verified,,Well-graded fine to medium sand
+V14.10.036,ch10,117,case,كود 75 · §VII.54 · ص 117,pass,,Surface seal only which was badly deteriorated by Spring of 1962
+V14.10.037,ch10,117,case,كود 75 · §VII.54 · ص 117,eye_verified,,Ponds 1 and 2 were untreated control ponds. Ponds 3 and 4 were treated.
+V14.10.038,ch10,117,case,كود 75 · §VII.54 · ص 117,eye_verified,,Loss reported is average of 10 ponds
+V14.10.039,ch10,117,criterion,كود 75 · §VII.54 · ص 117,exempt_eye,,Reported successful from evident reduction in water table adjacent to canal and in nearby town
+V14.11.001,ch11,119,concept,كود 75 · §VIII.55 · ص 119,pass,,"These methods and procedures have not become widely used because of some disadvantages such as high cost, short life, narrow field application, or lack of development."
+V14.11.002,ch11,119,method,كود 75 · §VIII.56(a) · ص 119,pass,,Introduced under pressures as high as 100 pounds per square inch through pipes drilled or driven into the permeable area
+V14.11.003,ch11,119,case,كود 75 · §VIII.56(a) · ص 119,pass,,some seepage reduction was accomplished but that migration of the asphalt with time has limited the effectiveness of the operation
+V14.11.004,ch11,119,finding,كود 75 · §VIII.56(a) · ص 119,pass,,"In general, however, asphalt injection in this manner is costly and appears to be impractical for the large scale control of seepage in canals."
+V14.11.005,ch11,119,method,كود 75 · §VIII.56(b) · ص 119,pass,,"Apparently the process successfully filled these voids and cavities, because settlement of the surface above the tunnel, which had long been a problem, stopped."
+V14.11.006,ch11,119,finding,كود 75 · §VIII.56(b) · ص 119,pass,,the effectiveness of bentonite and soil slurries in plugging finer voids and reducing seepage has been limited
+V14.11.007,ch11,119,case,كود 75 · §VIII.56(b) · ص 119,pass,,the thick drilling mud used in drilling the grout holes greatly restricted the lateral movement of the bentonite slurry
+V14.11.008,ch11,119,case,كود 75 · §VIII.56(b) · ص 119,pass,,"appeared to have reduced seepage immediately after the injection, but some sections of the canal bank remained wet"
+V14.11.009,ch11,119,case,كود 75 · §VIII.56(b) · ص 119,pass,,a large portion of the seepage appeared to have stopped; later observations have not been made
+V14.11.010,ch11,120,case,كود 75 · §VIII.56(b) · ص 120,eye_verified,,This much of this increase in seepage after the first year was attributed to the chemical action between the bentonite and the gypsum in the soil.
+V14.11.011,ch11,120,rule,كود 75 · §VIII.56(b) · ص 120,pass,,"bentonite cannot easily be forced into a fine-grained soil mass to develop an effective grout curtain, unless large, connected voids or cracks are present"
+V14.11.012,ch11,120,method,كود 75 · §VIII.57 · ص 120,eye_verified,,"holes, usually 1½ inches in diameter on 6- or 8-foot centers and adjusted to crack and joint patterns, are drilled through the concrete lining"
+V14.11.013,ch11,120,method,كود 75 · §VIII.57(a) · ص 120,pass,,to fill all joints and water channels under the lining and to minimize leakage by the injection of asphalt under moderate pressure through most of the drill holes without appreciable lifting of the lining
+V14.11.014,ch11,121,case,كود 75 · §VIII.57(a) · ص 121,eye_verified,yes,"Possibly the length of section treated at Yakima did not include all the leaking areas, and subsequent leakage may be occurring beyond the end of the underscaled section."
+V14.11.015,ch11,121,number,كود 75 · §VIII.57(a) · ص 121,pass,,"the usual cost of this treatment varies from $1 to $2 per square yard of lining for drilling, asphalt, and application"
+V14.11.016,ch11,121,finding,كود 75 · §VIII.57(a) · ص 121,pass,,since many linings are close to available sources of asphalt and the repair may frequently be started and completed within a matter of a few hours
+V14.11.017,ch11,121,method,كود 75 · §VIII.57(b) · ص 121,pass,,The slurries should not be placed under hydraulic pressure great enough to lift the lining and create additional cracks.
+V14.11.018,ch11,122,method,كود 75 · §VIII.58 · ص 122,pass,,These walls are constructed by trenching through the leakage area.
+V14.11.019,ch11,122,finding,كود 75 · §VIII.58 · ص 122,pass,,the Bureau has not availed itself of the asphalt cutoff method of seepage control because it is more expensive and less adaptable to various conditions
+V14.11.020,ch11,122,case,كود 75 · §VIII.58 · ص 122,pass,,A trench about 400 feet long was excavated by dragline to a depth of 28 feet to intercept an impervious clay stratum.
+V14.11.021,ch11,122,concept,كود 75 · §VIII.59 · ص 122,pass,,The pipe is generally used in lieu of lined or unlined canals for farm deliveries up to about 15 second-feet
+V14.11.022,ch11,122,number,كود 75 · §VIII.59 · ص 122,pass,,The average pressure heads used in the pipe range from 5 to 8 feet.
+V14.11.023,ch11,123,method,كود 75 · §VIII.59(a) · ص 123,pass,,the invert formed by a “boat” or semicircular steel form towed by suitable winches or tractors
+V14.11.024,ch11,124,method,كود 75 · §VIII.59(a) · ص 124,pass,,"These forms, usually 3- or 4-foot lengths of 20-gage or heavier sheet steel or aluminum, circular in section"
+V14.11.025,ch11,124,method,كود 75 · §VIII.59(b) · ص 124,pass,,"The Bureau first experimented with this type of pipe on the Orland project, California, in 1954, constructing 36- and 48-inch-diameter concrete conduit."
+V14.11.026,ch11,125,machine,كود 75 · §VIII.59(b) · ص 125,pass,,On the sled are mounted an inside form; an outside top form; a hopper; and the necessary operating machinery
+V14.11.027,ch11,125,number,كود 75 · §VIII.59(b) · ص 125,eye_verified,,The arc of the forms is approximately two-thirds of the circumference of the circle
+V14.11.028,ch11,125,method,كود 75 · §VIII.59(b) · ص 125,pass,,utilizes a tube of balloon cloth inflated pneumatically with about 4 pounds per square inch of pressure
+V14.11.029,ch11,125,finding,كود 75 · §VIII.59(b) · ص 125,pass,,avoids the possible formation of cold joints between the invert and upper sections of the pipe
+V14.11.030,ch11,126,limit,كود 75 · §VIII.59(b) · ص 126,pass,,"It is not recommended for use under higher hydraulic pressure nor as a replacement for conventional precast reinforced concrete pipe where external loading will be high, and shock, such as that from heavy traffic, is likely to be encountered."
+V14.11.031,ch11,123,figure,كود 75 · §VIII.59(a) · ص 123,pass,,shaping of the bottom of the trench to a semicircular shape
+V14.11.032,ch11,122,figure,كود 75 · §VIII.58 · ص 122,pass,,"An experimental installation of a plastic cutoff curtain in an excavated trench along a canal of the Boise project, Idaho."
+V14.11.033,ch11,125,figure,كود 75 · §VIII.59(b) · ص 125,eye_verified,yes,A monolithic unreinforced concrete pipe machine.
+V14.11.034,ch11,127,limit,كود 75 · §VIII.59(c) · ص 127,pass,,The minimum size of cast-in-place pipe that can be constructed with the steel forms is controlled by the necessity for a workman inside the pipe to set and remove the supports for the interior forms.
+V14.11.035,ch11,127,limit,كود 75 · §VIII.59(c) · ص 127,pass,,Cast-in-place pipe is not economical to construct in soils such as sand that are not stable enough to retain a firm vertical-sided trench section.
+V14.11.036,ch11,127,finding,كود 75 · §VIII.59(d) · ص 127,pass,,lands formerly occupied by open canals and laterals can be placed in crops
+V14.11.037,ch11,127,number,كود 75 · §VIII.59(e) · ص 127,pass,,Construction cost data supplied in 1960 by the Salt River Valley Water Users' Association
+V14.11.038,ch11,127,table,كود 75 · §VIII.59(e) · ص 127,pass,,Slip-form portland cement concrete lining by contract
+V14.12.001,ch12,129,concept,كود 75 · §IX.60 · ص 129,pass,,a lined canal may cost twice as much as an equivalent unlined earth canal
+V14.12.002,ch12,129,criterion,كود 75 · §IX.60 · ص 129,pass,,"(1) a saving in water, (2) reduced damage to lowlands from seepage or reduced drainage cost, (3) greater safety, and (4) reduced operation and maintenance costs"
+V14.12.003,ch12,129,rule,كود 75 · §IX.61 · ص 129,pass,yes,"the present worth of the annual tangible and intangible benefits resulting from the installation of lining must be equal to, or greater than, the cost of the lining"
+V14.12.004,ch12,129,rule,كود 75 · §IX.61 · ص 129,pass,yes,"because this, in effect, doubles the cost of the lining for the first period of useful life"
+V14.12.005,ch12,129,finding,كود 75 · §IX.62 · ص 129,pass,,It is only during the planning and designing stages that full advantage can be taken of the many benefits of the installation of a canal lining.
+V14.12.006,ch12,130,finding,كود 75 · §IX.62 · ص 130,pass,,Storage reservoirs and dams must be constructed of sufficient size to impound not only the useful water but also the water that will be diverted in transit by seepage from the canals.
+V14.12.007,ch12,130,number,كود 75 · §IX.62 · ص 130,pass,,the land area required for canal and lateral right-of-way may often be 1 percent of the total irrigable acreage
+V14.12.008,ch12,130,finding,كود 75 · §IX.62 · ص 130,pass,,"A more permanent, hard-surface lining, because of its higher permissible velocities and steeper gradients, might eliminate the need for many of these structures."
+V14.12.009,ch12,130,finding,كود 75 · §IX.62 · ص 130,pass,,"Where the lining is included in the original planning, both plant size and standby capacity charges are reduced."
+V14.12.010,ch12,130,finding,كود 75 · §IX.63 · ص 130,pass,,it may not be economically feasible to install canal lining even though the need is evident and great
+V14.12.011,ch12,130,rule,كود 75 · §IX.64 · ص 130,pass,,"Seepage water often travels long distances, emerging far from where it escaped."
+V14.12.012,ch12,130,method,كود 75 · §IX.64 · ص 130,pass,,"electrical logging and the use of tracers, discussed in chapter III, may prove of value in locating reaches that are in the greatest need of lining"
+V14.12.013,ch12,130,concept,كود 75 · §IX.65 · ص 130,pass,,Reduction of the loss of water from a canal may be economically important when the water supply available at the head of the canal is limited or when all of the water has to be pumped.
+V14.12.014,ch12,131,rule,كود 75 · §IX.65 · ص 131,pass,,the only water which is certain not to be recoverable somewhere would be that which evaporates or escapes to the sea
+V14.12.015,ch12,131,finding,كود 75 · §IX.65 · ص 131,pass,,the per acre annual assessment for the project is not usually a fair indication of the value of the water
+V14.12.016,ch12,131,finding,كود 75 · §IX.65 · ص 131,eye_verified,,"If there is an area of land which can be brought under cultivation with the water saved by the lining, the cost of the lining could possibly be met by the newly developed acreage"
+V14.12.017,ch12,131,concept,كود 75 · §IX.66 · ص 131,pass,,"Moreover, the water-logging of land may be the result of both canal seepage and deep percolation from irrigation operations on higher terrain."
+V14.12.018,ch12,132,rule,كود 75 · §IX.66 · ص 132,pass,,"exceeds the cost of lining the canal, the lining is economically justified"
+V14.12.019,ch12,132,finding,كود 75 · §IX.66 · ص 132,pass,,"may be materially greater than the cost of lining the canal to prevent those water losses, even if the value of the water lost were disregarded"
+V14.12.020,ch12,132,criterion,كود 75 · §IX.67 · ص 132,pass,,"(1) loss of life, (2) damage to improvements"
+V14.12.021,ch12,132,criterion,كود 75 · §IX.68 · ص 132,pass,,might provide the increased capacity needed at a lesser cost than enlarging the canal section
+V14.12.022,ch12,132,finding,كود 75 · §IX.68 · ص 132,pass,,it may be necessary either to place it in a closed conduit or to line the canal in order to reduce the section to the minimum practicable
+V14.12.023,ch12,132,finding,كود 75 · §IX.69 · ص 132,pass,,"The type of lining, therefore, determines some of the factors which may be considered in the economic analysis."
+V14.12.024,ch12,133,number,كود 75 · §IX.69 · ص 133,pass,yes,"being practically impenetrable by weeds and water-loving plants, would greatly reduce the cost of weed control and removal from the canals"
+V14.12.025,ch12,133,finding,كود 75 · §IX.69 · ص 133,pass,,could reduce maintenance costs by preventing both deposition of silt in the canal and erosion of the canal during the operating season
+V14.12.026,ch12,133,finding,كود 75 · §IX.69 · ص 133,pass,,"The gravel blanket will also discourage the burrowing of gophers, muskrats, and crayfish"
+V14.12.027,ch12,134,finding,كود 75 · §IX.70 · ص 134,pass,,"One project justified lining and the use of buried concrete pipe in lieu of lining on the basis of just such a study, proving that weed control costs, primarily, would justify the use of linings and buried pipe."
+V14.12.028,ch12,134,finding,كود 75 · §IX.70 · ص 134,pass,,having been in service only since 1948-50
+V14.12.029,ch12,134,decision,كود 75 · §IX.71 · ص 134,pass,,"the formulas have generally proved of doubtful value, and proof of feasibility by the use of formulas is not attempted by the Bureau"

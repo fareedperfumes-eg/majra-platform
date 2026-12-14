@@ -1,0 +1,114 @@
+{
+ "volume": 14,
+ "title_ar": "التبطين",
+ "source": {
+  "code": "75",
+  "file": "75b USBR Linings for Irrigation Canals (1976) — نسخة كاملة-2bb9ee47.pdf",
+  "sha256": "eb18bb2e2f4e77ef8a7ea65ff335bce033d5fa306f10d4b5a42cd11ddc08ecd6",
+  "pages": 162,
+  "offset": "printed+13"
+ },
+ "totals": {
+  "cards": 449,
+  "chapters": 12,
+  "pages_with_quotes": 112,
+  "documents": 1,
+  "authored": 0,
+  "without_quote": 0
+ },
+ "gate": {
+  "metric": "تسلسل الكلمات (substring بعد تطبيع المسافات)",
+  "pass": 361,
+  "eye_verified": 73,
+  "exempt_eye": 15,
+  "unresolved": 0
+ },
+ "files": [
+  {
+   "name": "v14-quote-gate.csv",
+   "sha256": "128e759e04d97084630f580defafb63037b83bb527bf64ea311c9cf6743266cd",
+   "bytes": 88514
+  },
+  {
+   "name": "v14-page-eye-log.csv",
+   "sha256": "c684539e22071f8b889cea8ca5918ddd1dc476e9c91d2ed6077bead05f1ec484",
+   "bytes": 16629
+  },
+  {
+   "name": "v14-ocr-notes.json",
+   "sha256": "caada9d82d9128381f1a25a40ee46463f3167037998d464a76e0b26456b55901",
+   "bytes": 6673
+  },
+  {
+   "name": "v14-source-integrity.md",
+   "sha256": "99120ff4a6fd7c8cabc22e7c5e7ffd111b15618c5b71db77ceb03c404f328b0a",
+   "bytes": 3217
+  },
+  {
+   "name": "v14-chapter-map.json",
+   "sha256": "b60b4e01548c1b4fe7a756781fb45c03fdc16898d458396ae26d7e329d74010b",
+   "bytes": 3752,
+   "note": "بصمة الخريطة اتعادت لأن الزيب جاب خريطة محدّثة والبصمة القديمة — المحتوى متحقق استقلاليًا (449 = total_cards، وكل فصل مطابق لرقم الخريطة)"
+  },
+  {
+   "name": "v14-ch01-cards.json",
+   "sha256": "199c652a7a02a33c1a383a699f3ad89bbd5570a773390b4217ad6e6540426aab",
+   "bytes": 30319
+  },
+  {
+   "name": "v14-ch02-cards.json",
+   "sha256": "b4f73005956a142a37dbbf7c95889dbdca3e00293eefd6034bf9e79ee07b8afe",
+   "bytes": 47065
+  },
+  {
+   "name": "v14-ch03-cards.json",
+   "sha256": "bd29dd6f97bb12bb32a3e62f6fa86a3542bc49ef0939ea75003665f02abdf834",
+   "bytes": 30334
+  },
+  {
+   "name": "v14-ch04-cards.json",
+   "sha256": "01ae915bee6dfc15ccd700a5818e048d17d534abae9748f0ff78a871b2001c67",
+   "bytes": 74146
+  },
+  {
+   "name": "v14-ch05-cards.json",
+   "sha256": "9e31a11a155bba7420aded366f976b3691f2804c2cabe6881a73df11c0dcc980",
+   "bytes": 22676
+  },
+  {
+   "name": "v14-ch06-cards.json",
+   "sha256": "46eee1c76296bb0985923b5ef5985166bdaf2002b44bbd28c47dffe07eee4727",
+   "bytes": 54937
+  },
+  {
+   "name": "v14-ch07-cards.json",
+   "sha256": "40afb86c832b0985dfba3407bf8a6b8cfb868f12f808c36c290be32d5e8956ef",
+   "bytes": 33379
+  },
+  {
+   "name": "v14-ch08-cards.json",
+   "sha256": "dbe3558116b719118ab302198fa4ed6b68bf8b828d85bb6817a03d13328aafd5",
+   "bytes": 65684
+  },
+  {
+   "name": "v14-ch09-cards.json",
+   "sha256": "797f9ba4883b2c24cf9446a3d81e2a8f43199342b205c2a1364b661f0e35f435",
+   "bytes": 86642
+  },
+  {
+   "name": "v14-ch10-cards.json",
+   "sha256": "160a876dc935b9d8639aa1974f9db2cde9b3551f6be360b2dbdace054b7ce7ae",
+   "bytes": 51389
+  },
+  {
+   "name": "v14-ch11-cards.json",
+   "sha256": "7ca942707168606c5dd1228080335783a0c84f6b9bcac21786356d7b9c624725",
+   "bytes": 49848
+  },
+  {
+   "name": "v14-ch12-cards.json",
+   "sha256": "18ff92b005f1e430be30a9c79dc3d223bce4772c4a4efa4c38a506a97edc3ac6",
+   "bytes": 44107
+  }
+ ]
+}

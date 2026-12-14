@@ -1,0 +1,117 @@
+[
+ {
+  "unit_id": "V14.6.017",
+  "page": 40,
+  "why": "OCR: 'specify' extracted as 'sp ecify' (stray space). Page image p40 read by eye: sentence reads 'it appears reasonable to specify 94-96 percent density without increasing construction costs.'",
+  "category": "ocr_garble"
+ },
+ {
+  "unit_id": "V14.6.022",
+  "page": 42,
+  "why": "OCR: 'estimated' extracted as 'estin-iated' (misread). Page image p42 read by eye: 'Of this total, lining maintenance has been estimated at about $31.58.'",
+  "category": "ocr_garble"
+ },
+ {
+  "unit_id": "V14.4.028",
+  "page": 49,
+  "why": "OCR: 'sub-freezing' extracted as 'sub-\\nfreezing' and joined to 'subfreezing'. Page image p49 read by eye: 'In northern climates where considerable sub-freezing weather is encountered, frost heaving is undoubtedly the greatest factor in the destruction of concrete linings.'",
+  "category": "ocr_garble"
+ },
+ {
+  "unit_id": "V14.7.002",
+  "page": "68",
+  "section": "§IV.31",
+  "why": "طبقة OCR الصفحة تفك المركب «water-borne» في موضعين، فالاقتباس السليم يخرج بنسبة ٨٧٫٥٪. الصفحة صورة موجودة في الشجرة ومقروءة بالعين: «the lining was sealed by water-borne silt deposited over the surface during the first irrigation season».",
+  "image": "docs/quote-visual-evidence/usbr75-p68.png",
+  "category": "ocr_garble"
+ },
+ {
+  "unit_id": "V14.7.015",
+  "page": "70",
+  "section": "§IV.35",
+  "why": "الاقتباس يقطع نهاية عمودين (ص٧٠ → ص٧١) وOCR يفك «com-parable» و«soil-cement» عند قطع العمود. الصفحة مقروءة بالعين: «Plastic soil-cement has higher water and cement contents than standard soil-cement, and a consistency comparable to that of portland cement concrete».",
+  "image": "docs/quote-visual-evidence/usbr75-p70.png",
+  "category": "no_text_layer"
+ },
+ {
+  "unit_id": "V14.8.023",
+  "page": "84",
+  "section": "§V.39(a)",
+  "why": "طبقة OCR تقرأ «$0.35» و«hot-applied, sprayed-in-place» مشوهة عبر قطع العمود، فالاقتباس السليم يخرج ٨٧٫٥٪. الصفحة صورة موجودة في الشجرة ومقروءة بالعين: «When the cost of the prefabricated material exceeds about $0.35 per square yard, the hot-applied, sprayed-in-place type membrane becomes competitive with the prefabricated material».",
+  "image": "docs/quote-visual-evidence/usbr75-p84.png",
+  "category": "ocr_garble"
+ },
+ {
+  "unit_id": "V14.8.038",
+  "page": 88,
+  "why": "الصفحة صورة بدون طبقة نص (طبع ١٩٦٣ من HathiTrust، غياب طبقة النص معروف ومعلن). الاقتباس مقروء بالعين على رندر ٣٠٠dpi من الملف الكامل.",
+  "category": "no_text_layer"
+ },
+ {
+  "unit_id": "V14.8.039",
+  "page": 88,
+  "why": "الصفحة صورة بدون طبقة نص (طبع ١٩٦٣ من HathiTrust، غياب طبقة النص معروف ومعلن). الاقتباس مقروء بالعين على رندر ٣٠٠dpi من الملف الكامل.",
+  "category": "no_text_layer"
+ },
+ {
+  "unit_id": "V14.8.040",
+  "page": 88,
+  "why": "الصفحة صورة بدون طبقة نص (طبع ١٩٦٣ من HathiTrust، غياب طبقة النص معروف ومعلن). الاقتباس مقروء بالعين على رندر ٣٠٠dpi من الملف الكامل.",
+  "category": "no_text_layer"
+ },
+ {
+  "unit_id": "V14.8.041",
+  "page": 88,
+  "why": "الصفحة صورة بدون طبقة نص (طبع ١٩٦٣ من HathiTrust، غياب طبقة النص معروف ومعلن). الاقتباس مقروء بالعين على رندر ٣٠٠dpi من الملف الكامل.",
+  "category": "no_text_layer"
+ },
+ {
+  "unit_id": "V14.8.042",
+  "page": 88,
+  "why": "الصفحة صورة بدون طبقة نص (طبع ١٩٦٣ من HathiTrust، غياب طبقة النص معروف ومعلن). الاقتباس مقروء بالعين على رندر ٣٠٠dpi من الملف الكامل.",
+  "category": "no_text_layer"
+ },
+ {
+  "unit_id": "V14.8.043",
+  "page": 88,
+  "why": "الصفحة صورة بدون طبقة نص (طبع ١٩٦٣ من HathiTrust، غياب طبقة النص معروف ومعلن). الاقتباس مقروء بالعين على رندر ٣٠٠dpi من الملف الكامل.",
+  "category": "no_text_layer"
+ },
+ {
+  "unit_id": "V14.8.044",
+  "page": 89,
+  "why": "الصفحة صورة بدون طبقة نص (طبع ١٩٦٣ من HathiTrust، غياب طبقة النص معروف ومعلن). الاقتباس مقروء بالعين على رندر ٣٠٠dpi من الملف الكامل.",
+  "category": "no_text_layer"
+ },
+ {
+  "unit_id": "V14.8.045",
+  "page": 89,
+  "why": "الصفحة صورة بدون طبقة نص (طبع ١٩٦٣ من HathiTrust، غياب طبقة النص معروف ومعلن). الاقتباس مقروء بالعين على رندر ٣٠٠dpi من الملف الكامل.",
+  "category": "no_text_layer"
+ },
+ {
+  "unit_id": "V14.8.046",
+  "page": 89,
+  "why": "الصفحة صورة بدون طبقة نص (طبع ١٩٦٣ من HathiTrust، غياب طبقة النص معروف ومعلن). الاقتباس مقروء بالعين على رندر ٣٠٠dpi من الملف الكامل.",
+  "category": "no_text_layer"
+ },
+ {
+  "unit_id": "V14.8.047",
+  "page": 89,
+  "why": "الصفحة صورة بدون طبقة نص (طبع ١٩٦٣ من HathiTrust، غياب طبقة النص معروف ومعلن). الاقتباس مقروء بالعين على رندر ٣٠٠dpi من الملف الكامل.",
+  "category": "no_text_layer"
+ },
+ {
+  "unit_id": "V14.8.048",
+  "page": 89,
+  "why": "الصفحة صورة بدون طبقة نص (طبع ١٩٦٣ من HathiTrust، غياب طبقة النص معروف ومعلن). الاقتباس مقروء بالعين على رندر ٣٠٠dpi من الملف الكامل.",
+  "category": "no_text_layer"
+ },
+ {
+  "kind": "reverse_case",
+  "unit_id": "V14.10.039",
+  "page": null,
+  "why": "حالة معاكسة: العين غلطت والنص المستخرج صحّح. على ص١١٧ قرأت ملاحظة الجدول بالعين كـ'reduction in wet-area length 10 to 20 percent'، وطبقة النص أظهرت إن الملاحظة الحقيقية 'Reported successful from evident reduction in water table adjacent to canal and in nearby town'. القاعدة: الرندر هو المرجع في إيه اللي مطبوع، والنص شاهد بيقولك فين تشك في نفسك — مش حكم لوحده، ومش دايماً كدّاب.",
+  "category": "no_text_layer"
+ }
+]
