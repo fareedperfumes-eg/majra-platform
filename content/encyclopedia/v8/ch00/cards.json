@@ -25,7 +25,8 @@
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
    "verified_by": "none",
    "derivation": "authored",
-   "legacy_source_ref": "إحالة داخلية · V8.0.002"
+   "legacy_source_ref": "إحالة داخلية · V8.0.002",
+   "authored_basis": "exercise_data"
   },
   {
    "unit_id": "V8.0.003",

@@ -305,7 +305,8 @@
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
    "verified_by": "none",
    "derivation": "authored",
-   "legacy_source_ref": "إحالة داخلية · V2.14.031"
+   "legacy_source_ref": "إحالة داخلية · V2.14.031",
+   "authored_basis": "exercise_data"
   },
   {
    "unit_id": "V2.14.032",

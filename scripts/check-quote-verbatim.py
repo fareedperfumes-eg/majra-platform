@@ -1114,9 +1114,10 @@ def main(selftest=False):
     with_quote = [(f, c) for f, c in coded if quote_fields(c)]
     debt = len(coded) - len(with_quote)
     # قرار المالك ١٤ ديسمبر ٢٠٢٦: عدّادين منفصلين، لأن بطاقة دليلها ناقص مش اقتباسها غلط.
-    #   quote-debt   = بطاقة ليها كود ومفيش اقتباس مسجّل (السقف ٥٦٢٦ على ده بس)
+    #   quote-debt    = بطاقة ليها كود ومفيش اقتباس مسجّل — عدّاد البوابة دي
     #   evidence-debt = ادّعاء دليل بصري والدليل مش موجود (ده مش اقتباس غلط)
-    QUOTE_DEBT_CEILING = 5626
+    # تحذير: السقف ٥٦٢٦ مفروض في scripts/check-claim-quotes.py على عدّاد مختلف (٥٦٩٠)،
+    # مش على الرقم اللي هنا (٥٧٢١). الرقمين بيقيسوا سؤالين مختلفين، فمينفعش واحد يحمل سقف التاني.
 
     if "--selftest-scheme" in sys.argv:
         return selftest_scheme(by_code)
@@ -1866,12 +1867,12 @@ def main(selftest=False):
         for uid, key, state, detail in hard_bad[:20]:
             print(f"✗ {uid} · {key} · {state} — {detail}")
         print(f"اقتباسات: PDF-mismatch {len(bad)} · ref-text-only {len(ref_only)} · needs-eye {len(needs_visual)} · policy: استشهاد داخل الاقتباس {len(_cit_new)} · دليل بصري بلا صورة {len(evidence_missing)}")
-        print(f"RESULT: FAIL — {len(hard_bad)} اقتباس مش في صفحته (اتقاس {measured}) · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed={len(hard_bad)} · منها {len(needs_visual)} محتاج عين (text_layer_absent: الطبقة مش مرجع، مش اقتباس غلط) · quote-debt {debt} (السقف {QUOTE_DEBT_CEILING}) · evidence-debt {evidence_debt} (إعفاء بلا صورة: {len(evidence_missing)}) · مطابق على طبقة مساعدة: {helper_hits} · نهاية مش مثبتة (تسامح): {tail_notes} · حكم طول على طبقة مش مرجع: {len(len_on_layer)} · حكم أرقام على طبقة مش مرجع: {len(num_on_layer)}")
+        print(f"RESULT: FAIL — {len(hard_bad)} اقتباس مش في صفحته (اتقاس {measured}) · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed={len(hard_bad)} · منها {len(needs_visual)} محتاج عين (text_layer_absent: الطبقة مش مرجع، مش اقتباس غلط) · quote-debt {debt} · evidence-debt {evidence_debt} (إعفاء بلا صورة: {len(evidence_missing)}) · مطابق على طبقة مساعدة: {helper_hits} · نهاية مش مثبتة (تسامح): {tail_notes} · حكم طول على طبقة مش مرجع: {len(len_on_layer)} · حكم أرقام على طبقة مش مرجع: {len(num_on_layer)}")
         return 1
     if bad:
         print(f"WARN محتاج عين: {len(bad)} اقتباس · text_layer_absent — الطبقة مش مرجع، مش اقتباس غلط")
     if measured == 0:
-        print(f"RESULT: NOT_MEASURED — مفيش تغيير في نطاق البوابة (اتقاس ٠ · quote-debt {debt} (السقف {QUOTE_DEBT_CEILING}) · evidence-debt {evidence_debt} (إعفاء بلا صورة: {len(evidence_missing)}) · مش قابل للقياس {not_measured})")
+        print(f"RESULT: NOT_MEASURED — مفيش تغيير في نطاق البوابة (اتقاس ٠ · quote-debt {debt} · evidence-debt {evidence_debt} (إعفاء بلا صورة: {len(evidence_missing)}) · مش قابل للقياس {not_measured})")
         return 0
     # الحكم على الشجرة: الأرضية على القياس القابل لإعادة الإنتاج (نص مرجعي داخل الريبو).
     # الأرضية على الوثائق الموصولة بتحكم بس لو المكتبة معلنة موصولة بالبيئة.
@@ -1896,7 +1897,7 @@ def main(selftest=False):
     if _floor_fail:
         print(f"RESULT: FAIL — الأرضية: reproducible {measured_repo} (المسجّل {_rf}) · reachable {measured_file} (المسجّل {_fl}) — نزول مش مبرَّر")
         sys.exit(1)
-    print(f"RESULT: OK — quote-debt {debt} (السقف {QUOTE_DEBT_CEILING}) · evidence-debt {evidence_debt} (إعفاء بلا صورة: {len(evidence_missing)}) · محتاج عين {len(needs_visual)} · اتقاس {measured} · مش قابل للقياس {not_measured} · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} latin={latin_hits} failed=0 · مطابق على طبقة مساعدة (مش طبقة PDF): {helper_hits} · نهاية مش مثبتة (تسامح): {tail_notes} · حكم طول على طبقة مش مرجع: {len(len_on_layer)} · حكم أرقام على طبقة مش مرجع: {len(num_on_layer)}")
+    print(f"RESULT: OK — quote-debt {debt} · evidence-debt {evidence_debt} (إعفاء بلا صورة: {len(evidence_missing)}) · محتاج عين {len(needs_visual)} · اتقاس {measured} · مش قابل للقياس {not_measured} · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} latin={latin_hits} failed=0 · مطابق على طبقة مساعدة (مش طبقة PDF): {helper_hits} · نهاية مش مثبتة (تسامح): {tail_notes} · حكم طول على طبقة مش مرجع: {len(len_on_layer)} · حكم أرقام على طبقة مش مرجع: {len(num_on_layer)}")
     return 0
 
 
