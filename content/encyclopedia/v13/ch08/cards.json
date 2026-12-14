@@ -15,9 +15,12 @@
       "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-46(a) · ص 229 · الباب V — DESIGN AND CONSTRUCTION",
       "quote": "The loads are based on Marston's formula as shown on figure 5-29. Note that trench widths are measured at the top of the pipe, and these values are used whether the trench sides are vertical or sloping. A nomograph for solving the Marston formula for rigid pipe is given on figure 5-28. A safety factor of 1.5 should be used to determine the strength of concrete or clay pipe required when strengths are determined by physical testing.",
       "quote_form": "prose",
-      "quote_verified_visual": {"page": "229", "image": "docs/quote-visual-evidence/v78-p229.jpg", "note": "USBR Drainage Manual (كود ٧٨) ص ٢٢٩ (إزاحة +19) مطبوعة ومقروءة بالعين على مستخرج ٢٠٠dpi. الاقتباس موجود حرفيًا في §5-46(a). الرقم «27» اللي المسح شافه هو «figure 5-27» — إحالة شكل مش قيمة."},
-      "verified_by": "page_image",
-      "quote_verified_visual": false
+      "quote_verified_visual": {
+        "page": "229",
+        "image": "docs/quote-visual-evidence/v78-p229.jpg",
+        "note": "USBR Drainage Manual (كود ٧٨) ص ٢٢٩ (إزاحة +19) مطبوعة ومقروءة بالعين على مستخرج ٢٠٠dpi. الاقتباس موجود حرفيًا في §5-46(a). الرقم «27» اللي المسح شافه هو «figure 5-27» — إحالة شكل مش قيمة."
+      },
+      "verified_by": "page_image"
     },
     {
       "id": "V13.8.002",
@@ -48,9 +51,12 @@
       "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-46 · ص 229 · الباب V — DESIGN AND CONSTRUCTION",
       "quote": "Example: Assume the preliminary design indicates a 250-millimeter (10-inch) diameter concrete pipe is required and the depth of backfill over the pipe will be 2.6 meters (8.6 feet). For a 250-millimeter (10-inch) pipe with a 100-millimeter (4-inch) gravel envelope, a 610-millimeter (24-inch) wide ditch should be satisfactory; however, this ground is not expected to be stable, so a ditch width of 0.8 meter (2.5 feet) at top of the pipe is estimated. The backfill material will be saturated topsoil weighing 1,760 kilograms per cubic meter (110 pounds per cubic foot). From figure 5-27, for a 2.6-meter (8.5-foot) cover, the load is: (1990)(1.1) = 2,189 kilograms per linear meter (1,472 pounds per linear foot)",
       "quote_form": "worked-example",
-      "quote_verified_visual": {"page": "229", "image": "docs/quote-visual-evidence/v78-p229.jpg", "note": "كود ٧٨ ص ٢٢٩ مطبوعة ومقروءة بالعين. الاقتباس القديم كان سطر الحمل الأخير بس؛ اتوسّع ليشمل كتلة «Example» كاملة اللي فيها 250 · 10 · 2.6 · 8.6 · 100 · 4 · 610 · 24 · 0.8 · 2.5 · 1,760 · 110. الوحدتان (متري وأنجليزي) مطبوعتان مع بعض في كل رقم."},
-      "verified_by": "page_image",
-      "quote_verified_visual": false
+      "quote_verified_visual": {
+        "page": "229",
+        "image": "docs/quote-visual-evidence/v78-p229.jpg",
+        "note": "كود ٧٨ ص ٢٢٩ مطبوعة ومقروءة بالعين. الاقتباس القديم كان سطر الحمل الأخير بس؛ اتوسّع ليشمل كتلة «Example» كاملة اللي فيها 250 · 10 · 2.6 · 8.6 · 100 · 4 · 610 · 24 · 0.8 · 2.5 · 1,760 · 110. الوحدتان (متري وأنجليزي) مطبوعتان مع بعض في كل رقم."
+      },
+      "verified_by": "page_image"
     },
     {
       "id": "V13.8.004",
@@ -81,9 +87,12 @@
       "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-42 · ص 226 · الباب V — DESIGN AND CONSTRUCTION",
       "quote": "Special compaction of the backfill is not required except where pipe drains cross below irrigation or surface water drainage ditches or roads. At these locations, earth backfill should be compacted to a depth of 1 meter (3 feet) below the bottom of the ditch or roadbed being crossed. The compaction should be carried for such lengths along the trench that settlement or erosion under the road or ditch will not occur. The top 0.6 meter (2 feet) of a trench in a field should be backfilled with topsoil that has been laid aside during the excavation of the trench.",
       "quote_form": "prose",
-      "quote_verified_visual": {"page": "226", "image": "docs/quote-visual-evidence/v78-p226.jpg", "note": "كود ٧٨ ص ٢٢٦ مطبوعة ومقروءة بالعين. جملة «The top 0.6 meter (2 feet)…» هي اللي بعد جملة الاقتباس مباشرة على نفس الصفحة — اتضمّت (متجاورتين)."},
-      "verified_by": "page_image",
-      "quote_verified_visual": false
+      "quote_verified_visual": {
+        "page": "226",
+        "image": "docs/quote-visual-evidence/v78-p226.jpg",
+        "note": "كود ٧٨ ص ٢٢٦ مطبوعة ومقروءة بالعين. جملة «The top 0.6 meter (2 feet)…» هي اللي بعد جملة الاقتباس مباشرة على نفس الصفحة — اتضمّت (متجاورتين)."
+      },
+      "verified_by": "page_image"
     },
     {
       "id": "V13.8.006",
@@ -226,9 +235,12 @@
       "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-47 · ص 237 · الباب V — DESIGN AND CONSTRUCTION",
       "quote": "The above loadings assume that the pipe is laid without any stretching of the corrugations. Fifteen percent stretch has been observed to cause collapse of the pipe when the stiffness was more than double that specified by Reclamation specifications. Reclamation specifications limit stretching of pipe upon installation to less than 5 percent.",
       "quote_form": "prose",
-      "quote_verified_visual": {"page": "237", "image": "docs/quote-visual-evidence/v78-p237.jpg", "note": "كود ٧٨ ص ٢٣٧ (إزاحة +19) مطبوعة ومقروءة بالعين. الاقتباس موجود حرفيًا. الرقم «15» مطبوع **بالكلمات** «Fifteen percent» مش بالأرقام — فالمقارنة الآلية ما لقتوش، والرقم موجود."},
-      "verified_by": "page_image",
-      "quote_verified_visual": false
+      "quote_verified_visual": {
+        "page": "237",
+        "image": "docs/quote-visual-evidence/v78-p237.jpg",
+        "note": "كود ٧٨ ص ٢٣٧ (إزاحة +19) مطبوعة ومقروءة بالعين. الاقتباس موجود حرفيًا. الرقم «15» مطبوع **بالكلمات** «Fifteen percent» مش بالأرقام — فالمقارنة الآلية ما لقتوش، والرقم موجود."
+      },
+      "verified_by": "page_image"
     },
     {
       "id": "V13.8.015",
@@ -243,9 +255,12 @@
       "source_ref": "كود 78 · USBR Drainage Manual (1978) · جدول 5-10 · ص 238 · الباب V — DESIGN AND CONSTRUCTION",
       "quote": "Table 5-10.--Sample pipe-sizing computation. Project Upper John Day - Drain System Member 26-13-34 D. Date May 11, 1992 - Computed by GDS · Col. 1 Col. 2 Col. 3 Col. 4 Col. 5 Col. 6 Col. 7 Sta. to sta. Length q Q Qf Slope Pipe size · 19+00-14.90 410 .000379 .155 .155 .001 6 · 14+90-10+100 490 .000095 .047 .202 .002 6 · 7+50-0+00 750 .000189 .142 .142 .001 6 · 5+25-0+00 525 .000189 .099 .099 .001 6 · 10+00-5+00 500 .000095 .048 .491 .003 8 · 5+00-0+00 500 .000095 .048 .539 .002 10",
       "quote_form": "table",
-      "quote_verified_visual": {"page": "238", "image": "docs/quote-visual-evidence/v78-p238.jpg", "note": "كود ٧٨ ص ٢٣٨ مطبوعة ومقروءة بالعين. الاقتباس بيسرد عنوان الجدول ٥-١٠ ورأس أعمدته وصفوفه حرفيًا؛ مقاسات المواسير (6 · 8 · 10) في العمود السابع. الرقم «31» اللي المسح شافه هو «figure 5-31b» في المتن — إحالة شكل مش قيمة."},
-      "verified_by": "page_image",
-      "quote_verified_visual": false
+      "quote_verified_visual": {
+        "page": "238",
+        "image": "docs/quote-visual-evidence/v78-p238.jpg",
+        "note": "كود ٧٨ ص ٢٣٨ مطبوعة ومقروءة بالعين. الاقتباس بيسرد عنوان الجدول ٥-١٠ ورأس أعمدته وصفوفه حرفيًا؛ مقاسات المواسير (6 · 8 · 10) في العمود السابع. الرقم «31» اللي المسح شافه هو «figure 5-31b» في المتن — إحالة شكل مش قيمة."
+      },
+      "verified_by": "page_image"
     },
     {
       "id": "V13.8.016",
