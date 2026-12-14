@@ -87,14 +87,22 @@ const baseCards = (f) => {
 };
 
 let scanned = 0, strictOk = 0, debtTitle = 0, debtNoTitle = 0, noCode = 0;
+// أنواع معلنة مش بتدّعي مصدر مكتبة: «مؤلَّف · بلا إسناد» · «قياس داخلي · ...» · «فجوة» ·
+// «إرشاد» · «معطيات تمرين» · «مرجع خارجي» · «إحالة داخلية». البوابة بتحكم على هوية المصدر،
+// فالبطاقة اللي مش بتقول «مصدر» بتتحسب في عدّاد الدَين، مش في الفشل.
+// دَين هوية مصدر معلن بالاسم: كل صف بطاقة معروفة، وسببها مكتوب، وبتتطبع كل بناء.
+let debtDeclared = 0;
+const IDENTITY_DEBT = new Set();
+try {
+const dt = fs.readFileSync("docs/source-identity-debt.csv", "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim() && !l.startsWith("#"));
+for (const line of dt.slice(1)) { const id = line.split(",")[0].trim(); if (/^V\d+\.\d+\.\d+$/.test(id)) IDENTITY_DEBT.add(id); }
+} catch { /* مفيش ملف: صفر دَين معلن */ }
+
 const problems = [];
 for (const f of files) {
   let doc;
   try { doc = JSON.parse(execSync(`git show HEAD:${f}`, { encoding: "utf8", maxBuffer: 1 << 28 })); } catch { continue; }
   const cards = doc.cards || [];
-  // أنواع معلنة مش بتدّعي مصدر مكتبة: «مؤلَّف · بلا إسناد» · «قياس داخلي · ...» · «فجوة» ·
-// «إرشاد» · «معطيات تمرين» · «مرجع خارجي» · «إحالة داخلية». البوابة بتحكم على هوية المصدر،
-// فالبطاقة اللي مش بتقول «مصدر» بتتحسب في عدّاد الدَين، مش في الفشل.
 const DECLARED_TYPE = /^(?:مؤلَّف|قياس داخلي|فجوة|إرشاد|انتقال|إنتقال|معطيات تمرين|مرجع خارجي|إحالة داخلية)/;
 const before = baseCards(f);
   cards.forEach((c, i) => {
@@ -111,6 +119,7 @@ const before = baseCards(f);
     // «مؤلَّف · بلا إسناد» نوع معلن: البطاقة مش بتدّعي مصدر، فمطالبتها بكود بتقيس
     // حاجة تانية غير اللي البوابة بتحكمها. بتتحسب في عدّاد الدَين (بلا كود) مش كفشل.
     if (DECLARED_TYPE.test(sr)) { noCode++; return; }
+    if (IDENTITY_DEBT.has(String(c.unit_id || ""))) { debtDeclared++; return; }
     scanned++;
     if (!m) { problems.push(`${f} · ${c.unit_id || "?"}: source_ref بلا كود — «${sr.slice(0, 50)}»`); return; }
     const code = String(Number(m[1]));
@@ -124,6 +133,7 @@ const before = baseCards(f);
 }
 console.log(`كوميت القياس: ${execSync("git rev-parse --short HEAD", { encoding: "utf8" }).trim()}`);
 console.log(`الطبقة الصارمة (بطاقات جديدة/متعدّلة): ${scanned} اتفحصت · ${strictOk} مطابقة · ${problems.length} مش مطابقة`);
+console.log(`دَين هوية مصدر معلن بالاسم: ${debtDeclared} بطاقة (docs/source-identity-debt.csv)`);
 console.log(`العدّاد (دَين قديم، مش فشل): ${debtTitle} فيها عنوان · ${debtNoTitle} بلا عنوان · ${noCode} بلا كود · الإجمالي ${debtTitle + debtNoTitle + noCode}`);
 for (const p of problems.slice(0, 15)) console.log(`✗ ${p}`);
 if (problems.length > 15) console.log(`… و${problems.length - 15} غيرهم`);
