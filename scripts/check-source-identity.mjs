@@ -12,6 +12,7 @@
  *   ٢) عدّاد: البطاقات القديمة تتعدّ وتتطبع كدَين، مش تفشل — بوابة بتفشل ٦٢٤٧ مرة محدش يقراها.
  */
 import fs from "node:fs";
+import { contentFp } from "./lib/content-fp.mjs";
 import { execSync } from "node:child_process";
 
 const base = process.env.GATE_BASE_REF || "HEAD~1";
