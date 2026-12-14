@@ -43,6 +43,7 @@
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
    "verified_by": "none",
    "derivation": "authored",
+   "authored_basis": "own_plan",
    "legacy_source_ref": "إحالة داخلية · V2.0.004"
   },
   {
@@ -89,6 +90,7 @@
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
    "verified_by": "none",
    "derivation": "authored",
+   "authored_basis": "own_measurement",
    "legacy_source_ref": "إحالة داخلية · V2.0.009"
   },
   {
@@ -107,6 +109,7 @@
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
    "verified_by": "none",
    "derivation": "authored",
+   "authored_basis": "own_measurement",
    "legacy_source_ref": "إحالة داخلية · V2.0.011"
   },
   {
