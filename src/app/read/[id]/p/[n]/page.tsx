@@ -6,9 +6,14 @@ import { readers, readerById } from "@/data/readers";
 import { canServeVolume } from "@/lib/rights";
 
 export function generateStaticParams() {
-  return readers
-    .filter((r) => canServeVolume(r.volumeId))
-    .flatMap((r) => Array.from({ length: r.pages }, (_, i) => ({ id: r.id, n: String(i + 1) })));
+  // بناء مقسوم (قرار المالك ١٤ ديسمبر ٢٠٢٦): BUILD_SHARD="i/n" بيقلّم التوليد على شريحة.
+  // من غير التقسيم البناء بيعدّي حد الأمر الواحدة (٤٨٨٥ صفحة). التقسيم بيحافظ على HTML ستاتيك
+  // وكل الـURLs زي ما هي؛ البوابة اللي تحمي إن صفحة ما تضيعش هي عدّ الصفحات بعد الدمج.
+  const shard = String(process.env.BUILD_SHARD || "").trim();
+  const m = /^(\d+)\/(\d+)$/.exec(shard);
+  const rs = readers.filter((r) => canServeVolume(r.volumeId));
+  const mine = m ? rs.filter((_, i) => i % Number(m[2]) === Number(m[1]) - 1) : rs;
+  return mine.flatMap((r) => Array.from({ length: r.pages }, (_, i) => ({ id: r.id, n: String(i + 1) })));
 }
 
 export const metadata: Metadata = { title: "قارئ المجلدات" };

@@ -13,7 +13,10 @@ import { richText } from "@/components/series/RichText";
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 export function generateStaticParams() {
-  return allEpisodes.map((ep) => ({ episode: ep.id }));
+  // نفس تقسيم البناء: BUILD_SHARD="i/n" بيقلّم على شريحة، والـURLs ما بتتغيّرش.
+  const m = /^(\d+)\/(\d+)$/.exec(String(process.env.BUILD_SHARD || "").trim());
+  const eps = m ? allEpisodes.filter((_, i) => i % Number(m[2]) === Number(m[1]) - 1) : allEpisodes;
+  return eps.map((ep) => ({ episode: ep.id }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ episode: string }> }): Promise<Metadata> {
