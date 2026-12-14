@@ -122,7 +122,9 @@ def numbers_in(text):
         if re.fullmatch(r'(19|20)[0-9][0-9]', v) and not UNIT_AFTER.search(text[m.end():m.end() + 15]):
             continue
         found.add(v)
-    for w in WORDS:
+    # نصف/ثلث/ربع مش أرقام بيانات: الاقتباس بيقول one-half/one-third، والتحويل
+    # بيخلق فجوة وهمية. القيمة الحقيقية بتظهر برقم مطبوع في الاقتباس.
+    for w in [x for x in WORDS if x not in ('نصف', 'ثلث', 'ربع')]:
         for m in re.finditer(r'(^|\s)' + w + r'(?=\s|$|[،.,:؛])', text):
             if UNIT_AFTER.search(text[m.end():m.end() + 15]):
                 found.add(w)
