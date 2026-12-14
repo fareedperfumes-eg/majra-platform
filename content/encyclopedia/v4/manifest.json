@@ -130,7 +130,8 @@
    "file": "ch10/cards.json",
    "title_ar": "حصاد المطر والبرك والتغذية الجوفية المعززة",
    "title_en": "",
-   "count": 13
+   "count": 13,
+   "printed_index": false
   },
   {
    "order": 11,
