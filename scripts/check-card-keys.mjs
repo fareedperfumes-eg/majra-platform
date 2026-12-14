@@ -1,0 +1,147 @@
+#!/usr/bin/env node
+/**
+ * check-card-keys.mjs — بوابة مفاتيح بطاقات الموسوعة.
+ *
+ * السبب: `quote_visual_verified` (مفتاح مكتوب غلط) عاش على ٧ بطاقات، شايل رقم صفحة،
+ * ومفيش ولا سطر في scripts/ بيعرفه. يعني إعفاء بصري غير مرئي للبوابات: مش بيتعدّ،
+ * ومش بيتفتح عليه حارس صورة الدليل. مفتاح غلط في الإملاء = إعفاء بلا دليل وبلا عدّاد.
+ *
+ * الحكم: أي مفتاح في أي cards.json مش في المخطط = FAIL. والحقول الإلزامية لازم تكون موجودة.
+ * `unknown` مش حالة مقبولة — المكان اللي الغلط بيتخبى فيه.
+ */
+import fs from "node:fs";
+import path from "node:path";
+
+const ROOT = process.cwd();
+const ENC = path.join(ROOT, "content/encyclopedia");
+
+/* المخطط: كل مفتاح مسموح ووظيفته. مفتاح جديد يدخل هنا بقرار، مش يظهر في البيانات بالغلط. */
+const SCHEMA = {
+  // إلزامية في كل بطاقة
+  unit_id: "المعرّف",
+  type: "نوع البطاقة",
+  title: "العنوان",
+  body: "المتن",
+  verified_by: "حالة التحقق",
+  source_ref: "الإسناد",
+  // الاقتباس والتحقق
+  quote: "نص الاقتباس",
+  quote2: "اقتباس ثانٍ",
+  quote_form: "صيغة الاقتباس",
+  verify_quote: "اقتباس للتحقق",
+  quote_verified_visual: "الإعفاء البصري {note, page, image}",
+  ref: "المرجع المختصر",
+  // العرض
+  figure: "الشكل",
+  figure_publishable: "الشكل قابل للنشر",
+  // التصنيف والقياس
+  derivation: "منشأ المضمون",
+  numbers_covered_by: "الأرقام مشمولة بـ",
+  needs_eye: "محتاج عين",
+  // شريط أصل البطاقة على الصفحة (قرار المالك ١٤ ديسمبر ٢٠٢٦): تلات حالات، كل واحدة شكلها ولونها وعدّادها.
+  needs_source: "اسم الوثيقة المطلوبة (شريط «فجوة معلنة»، حدود متقطعة)",
+  computed_value: "الصيغة المحسوبة عندنا (شريط «محسوب»، حدود مصمتة)",
+  chat_source: "من الشات {date, href} (شريط «من الشات» + لينك الأصل)",
+  legacy_source_ref: "الإسناد القديم محفوظ بعد تحويل الإحالة الداخلية (قرار المالك ١٤ ديسمبر ٢٠٢٦)",
+  needs_eye_reason: "سبب الحاجة لعين",
+  authored_addendum: "إضافة مؤلَّفة",
+  scope: "نطاق إثبات الغياب",
+  scanned: "المفحوص",
+  terms: "المصطلحات المفحوصة",
+  method: "الطريقة",
+  section: "القسم",
+  source_kind: "نوع المصدر",
+  page_kind: "نوع الصفحة",
+  source_error: "خطأ في المصدر",
+  source_practice: "مصدر الممارسة",
+  supporting_evidence: "دليل مساند",
+  scanned_source: "المصدر المفحوص",
+  support: "درجة السند",
+  status: "حالة",
+  note: "ملاحظة",
+  // حركة البطاقات
+  moved_from: "نُقلت من",
+  moved_to: "نُقلت إلى",
+  moved_on: "تاريخ النقل",
+  merged_into: "مدموجة في",
+  hidden: "مخفية من النشر",
+  // قديمة
+  visual_verified: "⚠ اسم قديم للإعفاء البصري — يُستبدل بـquote_verified_visual",
+};
+
+const REQUIRED = ["unit_id", "type", "title", "body", "verified_by"];
+/* source_ref إلزامي إلا في `advisory`: بطاقة إرشاد مالهاش إسناد بحكم النوع،
+   وbuild-encyclopedia بيرفض أي advisory معاها source_ref. */
+const REQUIRES_SOURCE = (c) => c.type !== "advisory";
+
+const unknown = new Map();
+const missing = new Map();
+const counts = new Map();
+let files = 0, cards = 0;
+
+for (const vol of fs.readdirSync(ENC).filter((d) => /^v\d+$/.test(d))) {
+  const vdir = path.join(ENC, vol);
+  // كل مجلد فيه cards.json — مش ch\d+ بس: v4 فيه apxA وapxB، والبوابة اللي بتفوّتهم
+  // بتقول «كل المفاتيح سليمة» وهي شايفاها ٩١٦٩ من ٩٢٢٦.
+  for (const ch of fs.readdirSync(vdir).filter((d) => fs.existsSync(path.join(vdir, d, "cards.json")))) {
+    const f = path.join(vdir, ch, "cards.json");
+    if (!fs.existsSync(f)) continue;
+    files += 1;
+    const doc = JSON.parse(fs.readFileSync(f, "utf8"));
+    if (!doc || !Array.isArray(doc.cards)) { console.log(`✗ ${vol}/${ch}: مش فيه cards[]`); continue; }
+    for (const c of doc.cards) {
+      cards += 1;
+      for (const k of Object.keys(c)) {
+        counts.set(k, (counts.get(k) || 0) + 1);
+        if (!(k in SCHEMA)) {
+          if (!unknown.has(k)) unknown.set(k, []);
+          if (unknown.get(k).length < 8) unknown.get(k).push(c.unit_id);
+        }
+      }
+      const req = REQUIRES_SOURCE(c) ? [...REQUIRED, "source_ref"] : REQUIRED;
+      for (const k of req) {
+        if (!(k in c)) {
+          if (!missing.has(k)) missing.set(k, []);
+          if (missing.get(k).length < 8) missing.get(k).push(c.unit_id);
+        }
+      }
+    }
+  }
+}
+
+/* المفتاح القديم `visual_verified`: دَين مسجّل بسقف اتجاه واحد.
+   مسجّل = WARN مطبوع بسببه. مش مسجّل = FAIL. مسجّل ومش موجود = FAIL (لازم ينزل من الملف). */
+const LEGACY_FILE = path.join(ROOT, "docs/legacy-visual-verified.txt");
+const legacyReg = fs.existsSync(LEGACY_FILE)
+  ? fs.readFileSync(LEGACY_FILE, "utf8").split("\n").map((l) => l.trim()).filter((l) => l && !l.startsWith("#")).map((l) => l.split("|")[0].trim())
+  : [];
+const legacyRegSet = new Set(legacyReg);
+const legacyCards = [];
+for (const vol of fs.readdirSync(ENC).filter((d) => /^v\d+$/.test(d))) {
+  const vdir = path.join(ENC, vol);
+  for (const ch of fs.readdirSync(vdir).filter((d) => fs.existsSync(path.join(vdir, d, "cards.json")))) {
+    for (const c of JSON.parse(fs.readFileSync(path.join(vdir, ch, "cards.json"), "utf8")).cards) {
+      if ("visual_verified" in c) legacyCards.push(c.unit_id);
+    }
+  }
+}
+const legacyUnregistered = legacyCards.filter((u) => !legacyRegSet.has(u));
+const legacyStale = legacyReg.filter((u) => !legacyCards.includes(u));
+for (const u of legacyCards) {
+  const line = fs.existsSync(LEGACY_FILE) ? fs.readFileSync(LEGACY_FILE, "utf8").split("\n").find((l) => l.trim().startsWith(u + " |")) : null;
+  console.log(`WARN اسم قديم: ${u} — ${line ? line.split("|").slice(1).join("|").trim() : "غير مسجّل"}`);
+}
+
+if (legacyUnregistered.length) {
+  console.log(`✗ مفتاح قديم مش مسجّل: ${legacyUnregistered.join(" · ")} — سجّله في docs/legacy-visual-verified.txt بسبب، أو حوّله`);
+}
+if (legacyStale.length) {
+  console.log(`✗ سطر مسجّل ومش موجود: ${legacyStale.join(" · ")} — لازم ينزل من docs/legacy-visual-verified.txt`);
+}
+if (unknown.size || missing.size || legacyUnregistered.length || legacyStale.length) {
+  for (const [k, ids] of unknown) console.log(`✗ مفتاح مش في المخطط: ${k} — ${ids.join(" · ")}`);
+  for (const [k, ids] of missing) console.log(`✗ حقل إلزامي غايب: ${k} — ${ids.join(" · ")}`);
+  console.log(`RESULT: FAIL — ${unknown.size} مفتاح مش معروف · ${missing.size} حقل إلزامي غايب · ${legacyUnregistered.length} قديم مش مسجّل · ${legacyStale.length} سطر مش مطابق · ${cards} بطاقة في ${files} ملف`);
+  process.exit(1);
+}
+console.log(`RESULT: OK — ${cards} بطاقة في ${files} ملف · كل المفاتيح في المخطط (${Object.keys(SCHEMA).length} مفتاح) · صفر مفتاح مش معروف · دَين قديم مسجّل: ${legacyCards.length} من ${legacyReg.length}`);

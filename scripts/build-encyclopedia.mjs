@@ -109,6 +109,11 @@ for (const dir of vols) {
       // قرار المالك (٩ ديسمبر ٢٠٢٦): البطاقة اللي مضمونها مش نص الوثيقة بتتعلّم على المنصة، مش بتتشال.
       // و«إسناد لصفحة» على بطاقة استنتاج أو إرشاد تناقض: الصفحة مش مصدر المضمون.
       if (c.derivation !== undefined && !DERIVATIONS.has(c.derivation)) fail(`${where}: derivation غير معروف ${c.derivation}`);
+      for (const k of ["needs_source", "computed_value"]) if (c[k] !== undefined && !String(c[k]).trim()) fail(`${where}: ${k} فاضي — امسحه أو اكتب الاسم`);
+      if (c.chat_source !== undefined) {
+        if (!c.chat_source || !String(c.chat_source.date || "").trim()) fail(`${where}: chat_source بلا تاريخ`);
+        if (!/^https?:/.test(String(c.chat_source.href || ""))) fail(`${where}: chat_source بلا لينك أصل`);
+      }
       // المحتوى المؤلَّف داخليًا (من حساب فريق المنصة/المحادثة) مالوش صفحة مطبوعة:
       // إسناد صفحة عليه بيكدب على القارئ، والبوابة بتفشّل البناء لو حصل.
       if (c.derivation === "authored" && /^كود\s+\d+\s*·\s*ص\s+/.test(String(c.source_ref || ""))) {
@@ -126,7 +131,10 @@ for (const dir of vols) {
       if (c.hidden === true || c.merged_into) continue;
       const unk = unknownTokens(c.body);
       if (unk.length) fail(`${where}: توكن مش معروف ${unk.join(" · ")} — الرقم المحسوب بيتكتب {{…}}، والتوكن الغلط ميطلعش حرفيًا على الصفحة`);
-      pub.push({ id: c.unit_id, type: c.type, title: c.title, body: applyTokens(c.body, TOKENS), figure: c.figure || undefined, derivation: c.derivation || undefined, duplicate_of: c.duplicate_of ? String(c.duplicate_of).trim() : undefined });
+      pub.push({ id: c.unit_id, type: c.type, title: c.title, body: applyTokens(c.body, TOKENS), figure: c.figure || undefined, derivation: c.derivation || undefined, duplicate_of: c.duplicate_of ? String(c.duplicate_of).trim() : undefined,
+        needs_source: c.needs_source ? String(c.needs_source).trim() : undefined,
+        computed_value: c.computed_value ? String(c.computed_value).trim() : undefined,
+        chat_source: c.chat_source ? { date: String(c.chat_source.date || "").trim(), href: String(c.chat_source.href || "").trim() } : undefined });
       // كود 39 = AASHTO MBE طبعة 2011 (مؤرشفة): HEC-22 الرابعة (فبراير ٢٠٢٤) استبدلتها.
       // العبارة بتتضاف على مستوى سطر المصدر، مرة واحدة هنا، فبتغطي كل المجلدات.
       const srcCode = (/^كود\s+([0-9]+)/.exec(String(c.source_ref).trim()) || [])[1] || "";
@@ -292,7 +300,7 @@ export type EncCardType = "concept" | "rule" | "number" | "example" | "mistake" 
 export type EncCardDerivation = "source" | "inference" | "advisory" | "authored";
 /** derivation: من أين جاء مضمون البطاقة — نص الوثيقة، أو استنتاج فريق المنصة، أو إرشاد منه.
  *  duplicate_of: معرّف البطاقة اللي نفس المضمون بيتكرر معاها في فصل تاني. */
-export type EncCard = { id: string; type: EncCardType; title: string; body: string; figure?: string; derivation?: EncCardDerivation; duplicate_of?: string };
+export type EncCard = { id: string; type: EncCardType; title: string; body: string; figure?: string; derivation?: EncCardDerivation; duplicate_of?: string; needs_source?: string; computed_value?: string; chat_source?: { date: string; href: string } };
 export type EncChapterMeta = { key: string; order: number; titleAr: string; titleEn: string; count: number };
 export type EncVolume = { v: number; titleAr: string; titleEn: string; chapters: EncChapterMeta[] };
 

@@ -682,7 +682,7 @@ const gapNumericQueued = [];
 let GAP_NUMERIC_QUEUE = new Set();
 try {
   const csvTxt = fs.readFileSync("docs/gap-numeric-cards.csv", "utf8").split("\n").slice(1);
-  GAP_NUMERIC_QUEUE = new Set(csvTxt.map((l) => l.split(",")[0].trim()).filter(Boolean));
+  GAP_NUMERIC_QUEUE = new Set(csvTxt.map((l) => (parseCsvLine(l)[0] || "").trim()).filter(Boolean));
 } catch { GAP_NUMERIC_QUEUE = new Set(); }
 const GAP_ABSENCE = /لم يُ?ذكر|لم يَ?ذكر|مفيش قيمة|مفيش رقم|فجوة معلنة|المصدر مش بيحدد|المصدر لا يحدد|بلا رقم في المصدر|غير متوفر|لا يوجد في المصدر|لم أجد/;
 // هوية الوثيقة (إصدار · طبعة · سنة) مش قياس: رقم بيوصف الوثيقة نفسها يجوز في الفجوة،

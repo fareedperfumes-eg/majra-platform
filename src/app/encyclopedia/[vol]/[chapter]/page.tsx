@@ -229,6 +229,13 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
         <h1 className="section-title mt-1">{ch.titleAr}</h1>
         <p className="mt-2 text-[12px] text-muted">
           <span className="num font-mono" dir="ltr">{ch.key}</span> · {ar(ch.cards.length)} بطاقة
+          {(() => {
+            const g = ch.cards.filter((c) => c.needs_source).length;
+            const m = ch.cards.filter((c) => c.computed_value).length;
+            const k = ch.cards.filter((c) => c.chat_source && c.chat_source.date).length;
+            if (!g && !m && !k) return null;
+            return <> · فجوات معلنة: {ar(g)} · محسوب: {ar(m)} · من الشات: {ar(k)}</>;
+          })()}
           {ch.titleEn ? <> · <span dir="ltr">{ch.titleEn}</span></> : null}
         </p>
       </header>
@@ -275,6 +282,32 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
             <h2 className="mt-2 font-display text-[15px] font-extrabold leading-8 text-ink">{iso(title(c.title))}</h2>
             {c.body ? (
               <p className="mt-2 whitespace-pre-line text-[15px] leading-[1.9] text-ink">{iso(c.body)}</p>
+            ) : null}
+            {c.needs_source ? (
+              <p className="mt-2 rounded-lg border border-dashed border-amber-400 bg-amber-50/60 px-3 py-2 text-[12px] leading-6 text-amber-900" data-origin-note="needs_source">
+                <span className="font-bold">فجوة معلنة · المصدر المطلوب: </span>
+                <span className="font-extrabold">{iso(c.needs_source)}</span>
+              </p>
+            ) : null}
+            {c.computed_value ? (
+              <p className="mt-2 rounded-lg border border-amber-300 bg-amber-50 px-3 py-2 text-[12px] leading-6 text-amber-900" data-origin-note="computed_value">
+                <span className="font-bold">محسوب · </span>
+                <span className="num font-extrabold" dir="ltr">{c.computed_value}</span>
+              </p>
+            ) : null}
+            {c.chat_source && c.chat_source.date ? (
+              <p className="mt-2 rounded-lg border border-amber-300 bg-amber-50 px-3 py-2 text-[12px] leading-6 text-amber-900" data-origin-note="chat_source">
+                <span className="font-bold">من الشات · </span>
+                <span className="font-extrabold">{c.chat_source.date}</span>
+                {c.chat_source.href ? (
+                  <>
+                    {" · "}
+                    <a className="underline" href={c.chat_source.href} target="_blank" rel="noreferrer">
+                      الأصل
+                    </a>
+                  </>
+                ) : null}
+              </p>
             ) : null}
             {c.derivation === "inference" || c.derivation === "advisory" || c.derivation === "authored" ? (
               <p

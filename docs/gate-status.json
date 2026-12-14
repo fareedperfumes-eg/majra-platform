@@ -41,7 +41,7 @@
  ],
  "citation_only": 1,
  "origin_main_sha": "e297cdd9a28104a8e7809082c0853beac5b4d64d",
- "checker_sha256": "64e06ec47637e773b083b2db19be1d20d9b86f802a57f6f1d5a2aae847554556",
+ "checker_sha256": "585374d6a840275ec233a6059e8443c1e92a18cc6fa056a60bba2d332ef46ee9",
  "baselines": {
   "check-offsets": {
    "fail": 424,

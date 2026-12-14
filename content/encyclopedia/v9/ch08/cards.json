@@ -205,7 +205,6 @@
    "title": "علاقة المواد الذائبة بالتوصيل الكهربائي",
    "body": "المواد الذائبة الكلية والتوصيل الكهربائي يقيسان الشيء نفسه من زاويتين: الأول كتلة، والثاني قدرة المحلول على تمرير التيار. والعلاقة مذكورة نوعيًّا فقط، بلا معامل تحويل رقمي، وهي في الماء الطبيعي تقريبية لأن التوصيل يعتمد على نوع الأيونات لا على كتلتها وحدها.",
    "source_ref": "كود 65 · ص 9",
-   "quote_visual_verified": 9,
    "quote": "Specific conductance, which is a measure of the ionized salts, gives an indication of the concentration of dissolved solids in the water",
    "figure": "V9_F31.svg",
    "verified_by": "unverified"
@@ -310,7 +309,6 @@
    "title": "تصنيف الري ليس حدًّا للشرب",
    "body": "التوصيل يُستخدم في الزراعة لتصنيف مياه الري وحساب متطلب الغسل. وهذا تصنيف لمياه صرف زراعي وريّ، وليس حدًّا لمياه الشرب، ولا يُنقل رقمه من سياقه.",
    "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA",
-   "quote_visual_verified": 30,
    "quote": "LR = leaching requirement in percent · ECiw = electrical conductivity of irrigation water … in millimhos per centimeter · ECdw = electrical conductivity of drainage water in mmho/cm",
    "verified_by": "unverified",
    "quote_verified_visual": {
@@ -492,7 +490,6 @@
    "title": "ما هو متطلب الغسل",
    "body": "متطلب الغسل نسبة من ماء الري يجب أن تُمرَّر أسفل منطقة الجذور لتبقى أملاح التربة عند مستوى محدد. يُحسب للتخطيط من توصيل ماء الري وتوصيل ماء الصرف.",
    "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA",
-   "quote_visual_verified": 30,
    "quote": "leaching requirement may be determined from the equation… LR = ECiw/ECdw × 100",
    "verified_by": "unverified"
   },
