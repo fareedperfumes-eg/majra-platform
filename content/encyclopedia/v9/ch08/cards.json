@@ -415,14 +415,19 @@
    "verified_by": "unverified"
   },
   {
-   "unit_id": "V9.8.045",
-   "type": "example",
-   "title": "مثال · عسرة ٢٥٠ ملغم/لتر",
-   "body": "تحليل بئر يعطي عسرة ٢٥٠ ملغم/لتر. الرقم أعلى من ٢٠٠، فيُتوقع ترسيب في السخانات والمواسير. التصنيف: حد قبول. لا يُكتب في التقرير أنه تجاوز حدًّا صحيًّا.",
-   "source_ref": "كود 246 · ص 243 · الباب 10 — Acceptability aspects",
-   "quote": "hardness above approximately 200 mg/l may cause scale deposition",
-   "verified_by": "unverified"
-  },
+ "unit_id": "V9.8.045",
+ "type": "example",
+ "title": "عسرة أعلى من ٢٠٠ ملغم/لتر: ترسّبات",
+ "body": "عسرة أعلى من ٢٠٠ ملغم/لتر تسبب ترسّبات في السخانات والمواسير. التصنيف: حد قبول. لا يُكتب في التقرير أنه تجاوز حدًّا صحيًّا.",
+ "source_ref": "كود 246 · ص 243 · الباب 10 — Acceptability aspects",
+ "quote": "Depending on the interaction of other factors, such as pH and alkalinity, water with a hardness above approximately 200 mg/l may cause scale deposition in the treatment works, distribution system and pipework and tanks within buildings.",
+ "verified_by": "page_image",
+ "quote_verified_visual": {
+  "page": "243",
+  "image": "docs/quote-visual-evidence/v246-p243.jpg",
+  "note": "كود ٢٤٦ (WHO 2022) ص٢٤٣ (PDF ٢٧١) مطبوعة ومقروءة بالعين. الصفحة فيها 100 · 200 · 500 للعسرة — الرقم 250 كان مثالًا من عندنا واتشال؛ الاقتباس بيغطي 200 حرفيًا."
+ }
+},
   {
    "unit_id": "V9.8.046",
    "type": "number",
