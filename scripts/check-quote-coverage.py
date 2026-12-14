@@ -20,7 +20,7 @@ m = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(m)
 
 # السقف باتجاه واحد: ينقص، وممنوع يزيد. الرقم مقيس بالبوابة نفسها.
-QUOTE_COVERAGE_MAX = 271  # مقيس ١٤ ديسمبر ٢٠٢٦ — باتجاه واحد: ينقص، ممنوع يزيد
+QUOTE_COVERAGE_MAX = 245  # مقيس ١٤ ديسمبر ٢٠٢٦ بعد إخراج نصف/ثلث/ربع من التطبيع (كان ٢٧١)
 
 
 def main():
