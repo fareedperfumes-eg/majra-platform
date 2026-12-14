@@ -172,10 +172,10 @@
   "episodes": 418,
   "video_s": 69709.5,
   "cards": 9874,
-  "words": 381246,
-  "reading_s": 152498.4,
+  "words": 381245,
+  "reading_s": 152498,
   "quiz_n": 1593,
   "quiz_s": 47790,
-  "total_s": 269997.9
+  "total_s": 269997.5
  }
 }
