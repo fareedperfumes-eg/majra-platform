@@ -627,9 +627,10 @@
    "title": "مضاعفة التوصيلية تنصّف الهبوط المحسوب",
    "body": "الهبوط المحسوب يتناسب عكسيًا مع التوصيلية، ومضاعفة قيمة التوصيلية أو أنصافها — وهي احتمال واقعي جدًا في الرواسب النهرية — تنصّف الهبوط المحسوب أو تضاعفه. وفي خزان الماء الحر تنقص التوصيلية مع انخفاض المنسوب لأن سمك الخزان ينقص، فيستحسن الحساب على مدى من القيم لا على قيمة واحدة. كذلك خطأ بمرتبة كاملة في معامل المخزون قد يغيّر الهبوط المحسوب بنحو ٥٠٪. الغلط أن تُقدَّم نتيجة واحدة كأنها رقم تصميم نهائي.",
    "source_ref": "كود 104 · ص 573، 575",
-   "quote": "Because the calculated value for drawdown is inversely proportional to T, it is important to remember that the value of T in the well array can be significantly different from the value used in the calculation … Also, in water-table aquifers, T decreases as the water-table declines because of the decreased aquifer thickness. … A doubling or halving of the T value, which is a very real possibility in alluvial aquifers, would approximately halve or double the calculated drawdown.",
+   "quote": "Errors in coefficient of storage also affect the computation. An order of magnitude difference in S, which is quite possible in artesian aquifers and also possible in water-table aquifers where a pronounced change in lithology exists, could affect the drawdown computation by as much as 50 percent.",
    "quote2": "Errors in coefficient of storage also affect the computation. An order of magnitude difference in S, which is quite possible in artesian aquifers and also possible in water-table aquifers where a pronounced change in lithology exists, could affect the drawdown computation by as much as 50 percent.",
-   "verified_by": "unverified"
+   "quote_verified_visual": {"page": "575", "image": "docs/quote-visual-evidence/v104-p575.jpg", "note": "كود ١٠٤ الجزء ٣ (إزاحة +447) ص ٥٧٥ (PDF ١٢٨) مطبوعة ومقروءة بالعين: «as much as 50 percent». جملة التناسب العكسي مع التوصيلية مطبوعة في ص ٥٧٣ (PDF ١٢٦) — صفحتان في الإحالة، والاقتباس من صفحة واحدة."},
+   "verified_by": "page_image"
   },
   {
    "unit_id": "V9.10.073",
