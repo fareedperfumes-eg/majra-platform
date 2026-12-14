@@ -1,0 +1,19 @@
+{
+  "episode": "pp-s1-e12",
+  "scenes": 15,
+  "duration_s": 218.84,
+  "frames": 5471,
+  "sha256": "0a3b7cc8b2410d9bcc9e114ab195a32576d1ace5cb3883275c30f73d33d9fa24",
+  "drive_id": "19gnVEYxP3OxlARv7SivrJ0WAeej9IS93",
+  "measured_at": "2026-12-14T14:45:40+02:00",
+  "spec": {
+    "fps": 25,
+    "integrated_lufs": -14.0,
+    "true_peak_dbtp": -1.3,
+    "lra_lu": 4.1,
+    "size_bytes": 7179459,
+    "video": "h264 1920x1080 yuv420p",
+    "audio": "aac 192k 48kHz mono"
+  },
+  "page_declared_at_measurement": "3:17"
+}

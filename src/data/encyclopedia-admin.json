@@ -68051,6 +68051,14 @@
    "body": "من الاعتبارات القانونية الشائعة لمشروعات EAR وASR بالماء المعاد حقوق الماء، ولكل ولاية نظامها في تحديد من له الحق في الماء السطحي وكم له أن يستخدم.\nوفي الشرق (شرق خط الطول ١٠٠) تُطبق عمومًا قاعدة riparian، أي أن الماء لمن تلامس أرضه جسم الماء.\nوفي الغرب تُطبق عمومًا قاعدة prior appropriation، وتلخصها عبارة «الأسبق زمنًا أسبق حقًا».\nوبعض الولايات مثل كاليفورنيا وأوكلاهوما تبنت مزيجًا من القاعدتين، وقد يلزم استشارة خبراء قانون الماء في كل ولاية.\nوالقاعدة أن حق الماء يُفحص قبل التصميم، لأنه قد يمنع المشروع كله.",
    "source_ref": "كود 273 · EPA-2023-Water-Recycling-Climate-Resilience-Enhanced-Aquifer-Recharge-ASR · ص 26",
    "quote": "In the West (e.g., west of the 100th meridian), the prior appropriation doctrine is generally used."
+  },
+  {
+   "id": "V11.9.010",
+   "type": "concept",
+   "title": "سحب المياه الجوفية تنظّمه الولايات، والإفراط في الضخ له ثمن معروف",
+   "body": "سحب المياه الجوفية في الولايات المتحدة تنظّمه الولايات، لا سلطة اتحادية.\nومع تزايد الطلب على المياه الجوفية زاد الانتباه إلى احتمال الإفراط في ضخ بعض الأحواض، وما ينتج عنه من ارتفاع تكاليف الضخ، والحاجة إلى آبار أعمق، وهبوط الأرض، وتداخل ماء البحر.\nوهذا هو سياق الفصل الذي تُقرأ فيه اللوائح: القاعدة الاتحادية غائبة، والحوض هو وحدة القرار، وثمن الإفراط يُدفع في الضخ والأرض معًا.",
+   "source_ref": "كود 273 · ص 24 · الفصل 9 · Regulatory Environment",
+   "quote": "Groundwater withdrawal in the United States is regulated by the states. As groundwater demand has increased over time, more attention has been given to the potential for certain groundwater basins to be over-pumped, leading to increased pumping costs, the need for deeper wells, land subsidence, and seawater intrusion."
   }
  ],
  "11/ch10": [
