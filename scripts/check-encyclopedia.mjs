@@ -616,8 +616,12 @@ const internalMeasure = new Set(
     ? fs.readFileSync(path.join(root, "docs/internal-measure.txt"), "utf8").split("\n").map(l => l.trim()).filter(l => l && !l.startsWith("#"))
     : []
 );
-const isInternalMeasure = (c) => String(c.source_ref || "").trim().startsWith("قياس داخلي")
-  || internalMeasure.has(c.unit_id) || internalMeasure.has(target);
+// الإعفاء بيتقيّم بنوع البطاقة، مش بموضع الفصل: نقل الفصل (ch09 -> ch10) مش المفروض
+// يغيّر حكم بطاقة نصّها ما اتغيّرش. البادئة «قياس داخلي» هي العلامة، والتطبيع بيشيل
+// BOM والمسافات الزايدة عشان اختلاف التنسيق ميسقّطش الإعفاء.
+const normRef = (c) => String(c.source_ref || "").replace(/\uFEFF/g, "").replace(/\s+/g, " ").trim();
+const isInternalMeasure = (c) => normRef(c).startsWith("قياس داخلي")
+  || internalMeasure.has(c.unit_id) || internalMeasure.has(target) || internalMeasure.has(vol + "/*");
 for (const c of cards) {
   if (isInternalMeasure(c)) continue; // فصل بيوصف المكتبة مش مطالب يحيل نفسه لصفحة
   for (const m of (c.source_ref || "").matchAll(codeRe)) usedCodes.add(normCode(m[1]));
