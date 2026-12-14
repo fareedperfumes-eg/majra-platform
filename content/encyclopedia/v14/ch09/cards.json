@@ -1,0 +1,1061 @@
+{
+ "volume": 14,
+ "chapter": "ch09",
+ "order": 9,
+ "kicker": "",
+ "title_ar": "التبطينات الترابية",
+ "title_en": "",
+ "count": 70,
+ "cards": [
+  {
+   "unit_id": "V14.9.001",
+   "type": "concept",
+   "title": "أنواع التبطينات الترابية الأربعة",
+   "body": "الباب السادس يعرّف التبطين الترابي بأربع عائلات: تراب مدموك · تراب مفروش سائب · مخاليط طين أو بنتونيت مع تراب · وتربة مضاف إليها محسّنات. وتثبيت التربة بالوسائل الفيزيائية أو بالإضافة داخل نفس القسم، ما عدا تربة-أسمنت فلها بندها المستقل.",
+   "source_ref": "كود 75 · §VI.43 · ص 93",
+   "quote": "Included in the category of earth linings are those composed of compacted earth, loosely placed earth, clay or bentonite-soil mixtures, and soils to which admixtures have been added.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "93",
+    "image": "docs/quote-visual-evidence/usbr75-p93.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.002",
+   "type": "number",
+   "title": "التبطين الترابي السميك: ٣–٨ أقدام على الميول و١٢–٢٤ بوصة في القاع",
+   "body": "السميك يقاس أفقياً على الميول بسمك ٣ إلى ٨ أقدام، وفي القاع بسمك ١٢ إلى ٢٤ بوصة. السبب إن السمك الأفقي على الميل هو اللي بيحدد المسافة اللي المياه تقطعها جوه التربة، مش السمك العمودي على السطح.",
+   "source_ref": "كود 75 · §VI.43 · ص 93",
+   "quote": "normally having a 3- to 8-foot thickness measured horizontally on the side slopes and a 12- to 24-inch thickness in the bottom",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "93",
+    "image": "docs/quote-visual-evidence/usbr75-p93.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.003",
+   "type": "number",
+   "title": "التبطين الترابي الرقيق: طبقة ٦–١٢ بوصة + غطاء ٦–١٢ بوصة",
+   "body": "الرقيق طبقة من تراب متماسك مدموك بسمك ٦ إلى ١٢ بوصة على الميول والقاع، ويُفضّل حمايتها بغطاء من تراب أخشن أو حصى بسمك ٦ إلى ١٢ بوصة. الغطاء جزء من التصميم مش زيادة، لأنه هو اللي بيحمي الطبقة من النحر.",
+   "source_ref": "كود 75 · §VI.43 · ص 93",
+   "quote": "consisting of a 6- to 12-inch layer of compacted cohesive soil on the slopes and bottom, preferably protected with 6 to 12 inches of coarser soil or gravel",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "93",
+    "image": "docs/quote-visual-evidence/usbr75-p93.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.004",
+   "type": "number",
+   "title": "التبطين السائب: فرشة تراب مختار تُفرد بسماكة تصل إلى ١٢ بوصة",
+   "body": "التبطين السائب فرشة ترابية غير مدموكة من تراب ناعم مختار، تُفرش على الجوانب والقاع وتُفرد بسماكة تصل إلى ١٢ بوصة.",
+   "source_ref": "كود 75 · §VI.43 · ص 93",
+   "quote": "placed on the sides and bottom of the canal and spread to a thickness of up to 12 inches",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "93",
+    "image": "docs/quote-visual-evidence/usbr75-p93.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.005",
+   "type": "concept",
+   "title": "الطين المنتفخ غير موصى به في التبطينات الترابية",
+   "body": "مخاليط الطين والتراب تُستخدم عادةً مدموكة وفي طبقات رقيقة نسبياً بحسب الظروف المحلية. أما الطين المنتفخ (expansive clays) فغير موصى به. السبب هندسي: التمدد والانكماش مع البلل والجفاف بيكسر الطبقة نفسها.",
+   "source_ref": "كود 75 · §VI.43 · ص 93",
+   "quote": "Expansive clays, otherwise, are not recommended for earth linings.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "93",
+    "image": "docs/quote-visual-evidence/usbr75-p93.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.006",
+   "type": "concept",
+   "title": "التثبيت الكيميائي للتربة لسه في مرحلة تجريبية",
+   "body": "الراتنجات والكيماويات والأسفلت والبتروكيماويات والأسمنت البورتلاندي والجير كلها استُخدمت في تثبيت التربة، وبعض الترب تبان مناسبة لطرق كيميائية بعينها. لكن استخدام التربة المثبَّتة كيميائياً في تبطين القنوات لسه في المرحلة التجريبية، وفيه أطوال تجريبية صغيرة وكبيرة من تربة مثبَّتة بالأسمنت والأسفلت اتبنت وبتُراقب للتحقق من صلاحيتها.",
+   "source_ref": "كود 75 · §VI.43 · ص 93",
+   "quote": "the use of chemically stabilized soils for canal linings is now only in the experimental stage",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "93",
+    "image": "docs/quote-visual-evidence/usbr75-p93.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.007",
+   "type": "rule",
+   "title": "قاعدة الاقتصاد: التبطين الترابي مجدي لو المواد من الحفر نفسه",
+   "body": "تبطينات التربة الطبيعية أو المعالَجة بتبان اقتصادية لتقليل التسرب وتثبيت المقاطع بشرط توفر مواد مناسبة من حفر القناة نفسها أو من مناطق استعارة قريبة. القاعدة دي هي اللي بتحكم الاختيار بين الترابي والصناعي في الباب التاسع.",
+   "source_ref": "كود 75 · §VI.43 · ص 93",
+   "quote": "often prove economical for the reduction of seepage and stabilization of sections, if suitable materials are available from the canal excavation or from nearby borrow areas",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "93",
+    "image": "docs/quote-visual-evidence/usbr75-p93.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.008",
+   "type": "number",
+   "title": "نسبة العرض للعمق في القناة المبطَّنة بالتراب: ٣ أضعاف للترع الصغيرة و٨ أضعاف للكبيرة",
+   "body": "عرض القاع في القناة المبطَّنة بالتراب عادةً حوالي ثلاثة أضعاف العمق في الترع الصغيرة، ويصل إلى حوالي ثمانية أضعاف العمق في القنوات الكبيرة.",
+   "source_ref": "كود 75 · §VI.44 · ص 93",
+   "quote": "The bottom width of an earth-lined canal is usually about three times the depth for small laterals and up to about eight times the depth for large canals.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "93",
+    "image": "docs/quote-visual-evidence/usbr75-p93.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.009",
+   "type": "number",
+   "title": "ميول الجانب في القنوات الترابية ١٫٥:١ أو أقل انحداراً",
+   "body": "ميول الجانب ١½ إلى ١ أو أقل انحداراً، والاختيار بيعتمد على حجم القناة والمواد المتاحة للتبطين ونوع التبطين نفسه.",
+   "source_ref": "كود 75 · §VI.44 · ص 93",
+   "quote": "Side slopes in earth canals are 1½ to 1, or flatter, depending on the size of canal and materials available for lining as well as the type of lining to be used.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "93",
+    "image": "docs/quote-visual-evidence/usbr75-p93.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.010",
+   "type": "number",
+   "title": "السرعات المسموحة في التبطين الترابي: ١–٤ قدم/ثانية",
+   "body": "السرعات المسموحة بتختلف بنوع مادة التبطين، وعادةً بين ١ و٤ أقدام في الثانية. الحد الأعلى ده هو اللي بيحدد إذا كان الغطاء الحصوي مطلوب ولا لأ.",
+   "source_ref": "كود 75 · §VI.44 · ص 93",
+   "quote": "usually range from 1 to 4 feet per second",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "93",
+    "image": "docs/quote-visual-evidence/usbr75-p93.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.011",
+   "type": "number",
+   "title": "معامل مانينج للتبطين الترابي: ٠٫٠٢٥ تحت ١٠٠ قدم مكعب/ثانية، و٠٫٠٢٢٥ أو ٠٫٠٢٠ فوقها",
+   "body": "يُستخدم n = 0.025 للقنوات بسعة أقل من ١٠٠ قدم مكعبة في الثانية، و0.0225 أو 0.020 للقنوات الأكبر. الرقم بيقل مع كبر القناة لأن خشونة السطح بتبقى نسبة أصغر من عمق المياه.",
+   "source_ref": "كود 75 · §VI.44 · ص 93",
+   "quote": "A Manning's roughness coefficient, n, of 0.025 is used for canals with capacities less than 100 second-feet, and 0.0225 or 0.020 for larger canals.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "93",
+    "image": "docs/quote-visual-evidence/usbr75-p93.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.012",
+   "type": "concept",
+   "title": "المسافة الحرة في القنوات الكبيرة: نصف المسافة الحرة الكلية",
+   "body": "في القنوات بسعة ١٠٠٠ قدم مكعبة في الثانية أو أكبر، المسافة الحرة للتبطين تُختار بحسب ظروف الموقع وعادةً تكون نصف المسافة الحرة الكلية. ومادة الجسر أعلى منسوب المياه لازم تكون كافية لعدم النفاذية ومقاومة النحر، لأن القناة ممكن تشتغل فوق سعتها التصميمية.",
+   "source_ref": "كود 75 · §VI.44 · ص 93",
+   "quote": "In canals with a capacity of 1,000 second-feet or larger, the lining freeboard should be selected to meet site conditions and will usually be one-half of the total freeboard.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "93",
+    "image": "docs/quote-visual-evidence/usbr75-p93.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.013",
+   "type": "concept",
+   "title": "التبطين الترابي السميك من أرخص التبطينات الدائمة — ويتحمل ضغط الماء الخارجي بدون مصارف",
+   "body": "التبطين الترابي السميك عادةً من أقل التبطينات الدائمة تكلفة لما تكون المواد المناسبة متاحة قرب الموقع، ويتحمل ضغطاً هيدروستاتيكياً خارجياً (رفع) كبيراً بدون فقد كفاءة، فالمصارف السفلية أقل احتياجاً. لكن مقاومة النحر بالحصى أو الردم لازم تتحسب، لأن الترب الغرينية والرملية بقليل من الحصى الخشن شديدة القابلية للنحر.",
+   "source_ref": "كود 75 · §VI.44 · ص 93",
+   "quote": "It can also withstand considerable external hydrostatic pressure (uplift) without loss of effectiveness, so underdrains are less frequently required.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "93",
+    "image": "docs/quote-visual-evidence/usbr75-p93.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.014",
+   "type": "concept",
+   "title": "المقارنة الصح: تقليل السرعة بمقطع أكبر مقابل تكلفة صيانة مقطع أصغر أسرع",
+   "body": "لما تُستخدم مواد غرينية ورملية قليلة الحصى، لازم تدخل المقارنة تكلفة تقليل السرعة بمقطع أكبر مقابل تكلفة صيانة مقطع أصغر بسرعة أعلى مع حماية غطاء حصوي. المعايير في الجدول ١٠ هي اللي بتحكم اختيار المواد والغطاء.",
+   "source_ref": "كود 75 · §VI.44 · ص 93",
+   "quote": "the cost of reducing the velocity by use of a larger section, as compared with the cost of maintaining a smaller section with its higher velocity and protecting the lining with a gravel cover, should be included in the evaluation",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "93",
+    "image": "docs/quote-visual-evidence/usbr75-p93.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.015",
+   "type": "printed_caption",
+   "title": "الشكل ٤٨: ثلاث حالات نمطية لمقطع مبطَّن بالتراب المدموك",
+   "body": "الشكل ٤٨ يعرض ثلاثة أنواع من المقاطع: النوع ١ تبطين في القاع والجوانب مع ردم أو حفر، والنوع ٢ تبطين في الجوانب فقط مع منطقة نفاذة ومادة غير منفذة تحت القاع، والنوع ٣ تبطين في القاع فقط مع مادة غير منفذة ومنطقة نفاذة على الجانبين. الشكل بيحدد خطوط الدفع للحفر وللردم لكل نوع، وكذلك 0.6 قدم فوق منسوب المياه في الجانبين.",
+   "source_ref": "كود 75 · §VI.44 · ص 94",
+   "quote": "Typical compacted-earth-lined canal sections.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "94",
+    "image": "docs/quote-visual-evidence/usbr75-p94.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.016",
+   "type": "printed_caption",
+   "title": "الجدول ١٠: خصائص التربة وصلاحيتها لبطانات القنوات — الترتيب بالرقم الأصغر أفضل",
+   "body": "الجدول ١٠ يرتب مجموعات تصنيف التربة الموحَّد بخمسة أرقام: النفاذية ومقاومة القص والكثافة المدموكة ومقاومة النحر والصلاحية للبطانات الترابية المدموكة، والرقم الأصغر يعني أفضل. أفضل خمس مجموعات للبطانات الترابية: خليط حصى-رمل-طين GW-GC = ١ · طين حصوي GC = ٢ · رمل مع رابط طيني SW-SC = ٣ · رمل طيني SC = ٤ · طين غير عضوي منخفض إلى متوسط اللدونة CL = ٥.",
+   "source_ref": "كود 75 · §VI.44 · ص 95",
+   "quote": "Numbers above indicate relative suitability (1 = best)",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "95",
+    "image": "docs/quote-visual-evidence/usbr75-p95.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.017",
+   "type": "printed_caption",
+   "title": "الجدول ١٠: الطين غير العضوي عالي اللدونة CH — خطر تغيّر الحجم",
+   "body": "الطين غير العضوي عالي اللدونة «fat clays» (الرمز CH) في الجدول ١٠: النفاذية ١ · مقاومة القص ٤ · الكثافة المدكوكة ٤ · **مقاومة النحر ١٢** · **الصلاحية للتبطين الترابي ١٠**، وبيتوسم «Volume Change Critical» — أي إن تغيّر الحجم هو القيد الحاكم. وعلى الطرف التاني الحصى النظيف المتدرج جيداً GW: النفاذية ١٤ ومقاومة النحر ٢، لكنه غير صالح للتبطين الترابي أصلاً (شرطة في عمود الصلاحية). تصحيح: الاقتباس السابق كان «Organic clays of high plasticity, CH» وهي **خلطة من صفّين مش موجودة في الجدول**؛ الصف المطبوع هو «Inorganic clays of high plasticity, fat clays» والصف العضوي منفصل «Organic clays of medium to high plasticity OH».",
+   "source_ref": "كود 75 · §VI.44 · ص 95",
+   "quote": "Inorganic clays of high plasticity, fat clays",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "95",
+    "image": "docs/quote-visual-evidence/usbr75-p95.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.018",
+   "type": "printed_caption",
+   "title": "الجدول ١٠: الغريني والطيني العضوي «Erosion Critical»",
+   "body": "الترب الغرينية ML وOL والطينية العضوية OH تتوسم Erosion Critical، ورقم صلاحيتها ٨ و٩ — أي إن النحر هو القيد اللي لازم يتحل بغطاء حصوي أو بسرعة منخفضة قبل أي كلام عن النفاذية.",
+   "source_ref": "كود 75 · §VI.44 · ص 95",
+   "quote": "Inorganic silts and very fine sands, rock flour, silty or clayey fine sands with slight plasticity",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "95",
+    "image": "docs/quote-visual-evidence/usbr75-p95.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.019",
+   "type": "concept",
+   "title": "التربة عالية اللدونة تُسطَّح الميول لـ٢:١ أو أقل",
+   "body": "لو هتُستخدم ترب عالية اللدونة في التبطين، يُنصح بتسطيح الميول إلى ٢ إلى ١ أو أقل، بسبب فقد الاستقرار لما التربة تتشبع. وسطح التربة البلاستيكية، لو كانت من النوع المنتفخ، بيتنحر بسهولة والتبطين بيروح إلا لو محمي بحصى أو بسرعة مياه منخفضة.",
+   "source_ref": "كود 75 · §VI.44 · ص 96",
+   "quote": "it is advisable to flatten the slopes to 2 to 1 or flatter because of loss in stability when these soils become saturated",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "96",
+    "image": "docs/quote-visual-evidence/usbr75-p96.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.020",
+   "type": "concept",
+   "title": "معالجة ما تحت التبطين: من استخدام التربة نفسها إلى الحفر الزائد وطبقة حماية",
+   "body": "معالجة ما تحت التبطين متغيّرة: ممكن تُستخدم تربة ما تحت التبطين كجزء من التبطين نفسه، أو يُحفر زائد لتُوضع طبقة حماية بين ما تحت التبطين والتبطين. الترب الناعمة مثل اللويس ممكن تُستخدم لو دُكمت، وفي الحالة دي الطبقة الأفقية السفلية ما بتُحفرش لكن بتُحرث وتُدكم، والجوانب تُقطع خشناً لاستقبال التبطين المدموك.",
+   "source_ref": "كود 75 · §VI.44 · ص 96",
+   "quote": "Some fine-grained soils such as loess can frequently be used for linings if they are worked and compacted.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "96",
+    "image": "docs/quote-visual-evidence/usbr75-p96.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.021",
+   "type": "rule",
+   "title": "الحصى والرمل: لا حاجة لمعالجة — إلا لو فيه فراغات مفتوحة",
+   "body": "في الرمل والحصى الرملي لا حاجة لمعالجة ما تحت التبطين لأن مواد التبطين مش هتتسرّب إلى ما تحته. لكن لو ما تحت التبطين فيه فراغات مفتوحة، زي ما يحدث في الحصى أو الصخر المكسَّر، فقد يلزم حفر زائد ووضع طبقة رمل حصوي مرشِّحة قبل التبطين.",
+   "source_ref": "كود 75 · §VI.44 · ص 96",
+   "quote": "if the subgrade contains open voids, as may occur in gravel or fractured rock, it may be necessary to overexcavate and place a sandy gravel filter layer before placing the lining",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "96",
+    "image": "docs/quote-visual-evidence/usbr75-p96.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.022",
+   "type": "mistake",
+   "title": "التربة الغرينية الجافة قليلة الكثافة تُهبط وتُكوِّن تجاويف لما تتبلل",
+   "body": "التربة الغرينية الجافة قليلة الكثافة معرَّضة للهبوط وتكوين تجاويف لما تتبلل، وده ممكن يعمل تسريب (piping) وهبوط للجسر والمنشآت. ولذلك يُلزم الحذر الشديد من التسريب لو استُخدمت مواد ناعمة غير متماسكة في التبطين.",
+   "source_ref": "كود 75 · §VI.44 · ص 96",
+   "quote": "Silty subgrade soils which are dry and of low density are subject to subsidence and the development of cavities when wetted.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "96",
+    "image": "docs/quote-visual-evidence/usbr75-p96.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.023",
+   "type": "number",
+   "title": "التبطين السميك: طبقات أفقية لا تزيد عن ٦ بوصات بعد الدمك",
+   "body": "التبطين السميك يُبنى من ترب غير منفذة مختارة، والقاع والميول تُدك في طبقات أفقية متتالية لا يزيد سمكها عن ٦ بوصات بعد الدمك.",
+   "source_ref": "كود 75 · §VI.45 · ص 96",
+   "quote": "both the bottom and side slopes being compacted in successive horizontal layers not more than 6 inches thick after compaction",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "96",
+    "image": "docs/quote-visual-evidence/usbr75-p96.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.024",
+   "type": "number",
+   "title": "السمك الحقيقي ٢–٣ أقدام عمودياً على الميل، والقاع ١–٢ قدم",
+   "body": "شرائح العمل بعرض ٣ إلى ٨ أقدام على الميول، وتُبنى زائداً عن الحاجة لحد ما تستوعب معدات الحفر والدمك الكبيرة ثم تُقطع للخطوط المطلوبة. فالنتيجة إن السمك الحقيقي للتبطين عادةً ٢ إلى ٣ أقدام مقيساً عمودياً على الميل، والقاع عادةً ١ إلى ٢ قدم ويتغير بحسب متطلبات العمل.",
+   "source_ref": "كود 75 · §VI.45 · ص 96",
+   "quote": "the actual thickness of the lining is usually about 2 to 3 feet measured normal to the slope",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "96",
+    "image": "docs/quote-visual-evidence/usbr75-p96.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.025",
+   "type": "concept",
+   "title": "لا تُؤخذ عينات اختبار في الـ٢ قدم الخارجية من السطح المكشوف",
+   "body": "مواصفات المكتب لا تسمح بأخذ عينات اختبار في الـ٢ قدم الخارجية، مقيسة أفقياً، من الأسطح المائلة المكشوفة للتبطين السميك. السبب: الطبقة الخارجية صعب دمكها للكثافة المطلوبة إلا ببناء زائد ثم قطع، والتجوية هتقلل كثافتها على أي حال، فتكلفة الحصول على الدمك ده ابتداءً غير مبرَّرة.",
+   "source_ref": "كود 75 · §VI.45 · ص 96",
+   "quote": "test samples will not be taken in the outer 2 feet, measured horizontally, of the exposed sloping surfaces of thick compacted-earth linings",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "96",
+    "image": "docs/quote-visual-evidence/usbr75-p96.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.026",
+   "type": "number",
+   "title": "الفقد المقيس في التبطين السميك المنفَّذ صح: ٠٫٠٧ قدم مكعب/قدم مربع/يوم",
+   "body": "اختبارات حقلية أثبتت إن التبطين السميك المبني صح عالي عدم النفاذية، بفواقد في حدود ٠٫٠٧ cfd (قدم مكعب لكل قدم مربع في اليوم). الرقم ده هو مرجع التصميم، وأي تبطين ترابي بيقارن بيه.",
+   "source_ref": "كود 75 · §VI.45 · ص 96",
+   "quote": "Properly constructed thick compacted-earth linings have been found by field tests to be highly impermeable (table 4, sec. 17), with losses in the order of 0.07 cfd.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "96",
+    "image": "docs/quote-visual-evidence/usbr75-p96.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.027",
+   "type": "concept",
+   "title": "أفضل ترب للتبطين السميك: حصى ورمل برابط طيني ومخاليط حصى-رمل-طين سيئة التدرج",
+   "body": "الترب الأنسب للتبطين السميك هي الحصى والرمل برابط طيني ومخاليط حصى-رمل-طين سيئة التدرج، لأنها قليلة النفاذية وعالية الاستقرار ومقاومة للنحر. وكثيراً ما يكون مجدياً خلط ترب خشنة تحت السطح بترب ناعمة من منطقة استعارة لعمل تبطين منفذ ومستقر — ونسبة الطمي أو الطين المضافة لازم تزيد عن النسبة اللي يحددها الاختبار المعملي لتعويض الخلط الأقل تماماً في الموقع.",
+   "source_ref": "كود 75 · §VI.45 · ص 96",
+   "quote": "The silt or clay that is added to the coarse excavated soils should exceed the percentage determined by laboratory testing to compensate for the less thorough mixing obtainable in the field",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "96",
+    "image": "docs/quote-visual-evidence/usbr75-p96.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.028",
+   "type": "concept",
+   "title": "المصارف السفلية تُصرَّف في القناة عبر بوابات قلابة أو مخرج طبيعي",
+   "body": "لو احتاج العمل نظام مصارف سفلية بسبب مياه جوفية قائمة أو متوقعة، فالمصارف تُصرَّف في القناة عبر بوابات قلابة أو إلى مخرج طبيعي، ومادة ترشيح المصرف لازم تحمي مادة التبطين وكذلك تربة ما تحت التبطين من التسريب.",
+   "source_ref": "كود 75 · §VI.44 · ص 96",
+   "quote": "the underdrains should empty into the canal through flap valves or into some natural outlet",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "96",
+    "image": "docs/quote-visual-evidence/usbr75-p96.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.029",
+   "type": "rule",
+   "title": "شرط الكثافة: ٩٥٪ من الكثافة العظمى المعملية (بروكتور)",
+   "body": "شرط الكثافة في الموقع عادةً ٩٥٪ من الكثافة العظمى المعملية بجهاز بروكتور، ويُشتق من خصائص التربة ومن معدات التنفيذ. وبديلاً، ممكن يُبنى على اختبارات حقلية أولية للتربة مدموكة بالمعدات اللي هتُستخدم فعلاً. والترب الحدّية من ناحية النفاذية كثيراً ما تكون مقبولة لو دُكمت لكثافات أعلى.",
+   "source_ref": "كود 75 · §VI.45 · ص 97",
+   "quote": "This construction requirement, which is usually 95 percent of Proctor laboratory maximum density",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "97",
+    "image": "docs/quote-visual-evidence/usbr75-p97.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.030",
+   "type": "concept",
+   "title": "النفاذية تقل بزيادة رطوبة الرصف — والدمك بالأرجل الغنم",
+   "body": "اختبارات معملية أثبتت إن نفاذية التربة عموماً بتقل مع زيادة رطوبة الرصف. والميول المستقرة المستخدمة عادةً بتسمح بالرصف برطوبة أعلى شوية من الرطوبة المثلى. والدمك الأفضل بيتم بمداحل الأرجل الغنم (sheepfoot rollers).",
+   "source_ref": "كود 75 · §VI.45 · ص 97",
+   "quote": "Laboratory tests have demonstrated that the permeability of soil generally decreases with increase in placement moisture.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "97",
+    "image": "docs/quote-visual-evidence/usbr75-p97.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.031",
+   "type": "concept",
+   "title": "عوامل التكلفة في التبطين السميك: حجم العمل ومصدر المواد والطقس",
+   "body": "أهم العوامل المؤثرة في تكلفة الوحدة للتبطين السميك: حجم العمل · مصدر المواد · ظروف الطقس · متطلبات الخلط · تجهيز ما تحت التبطين · مواد الغطاء. والعمل الكبير في القنوات الكبيرة بيسمح باستخدام معدات ثقيلة بفاعلية، فتقل تكلفة مناولة المواد وتقل تكلفة المتر المربع.",
+   "source_ref": "كود 75 · §VI.45 · ص 97",
+   "quote": "The most important factors influencing the unit cost of thick compacted-earth linings are size of the job, source of materials, weather conditions, mixing requirements, subgrade preparation, and cover materials.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "97",
+    "image": "docs/quote-visual-evidence/usbr75-p97.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.032",
+   "type": "printed_caption",
+   "title": "الشكل ٤٩: تركيب تبطين سميك في قناة مشروع جيلا، أريزونا",
+   "body": "الشكل ٤٩ يوضح تركيب تبطين ترابي سميك في قناة على مشروع جيلا في أريزونا، بمعدات دمك ثقيلة تعمل على الميول.",
+   "source_ref": "كود 75 · §VI.45 · ص 97",
+   "quote": "Installation of thick compacted-earth lining in a canal on the Gila project, Arizona.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "97",
+    "image": "docs/quote-visual-evidence/usbr75-p97.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.033",
+   "type": "printed_caption",
+   "title": "الجدول ١١: تكاليف تمثيلية لتبطينات ترابية مدموكة من أسعار عقود وكميات مواصفات",
+   "body": "الجدول ١١ (ص٩٨–١٠١) يجمع ٣٠+ عقداً بين ١٩٥٦ و١٩٦١: رقم المواصفات · الشهر والسنة · المشروع · السعة بالقدم المكعب/ثانية · عرض القاع · عمق المياه · ميل الجانب · وصف التبطين (سمك القاع والجوانب) · الكمية بالياردة المكعبة · تكلفة التبطين بالدولار للياردة المربعة. الأرقام دي هي مادة الباب التاسع (الاقتصاديات).",
+   "source_ref": "كود 75 · §VI.45 · ص 98",
+   "quote": "Some representative costs of compacted-earth canal linings based on contract prices and specifications quantities",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "98",
+    "image": "docs/quote-visual-evidence/usbr75-p98.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.034",
+   "type": "number",
+   "title": "أرخص بند في الجدول ١١: ٠٫٤٦ دولار/ياردة مربعة (شيرمان فيدر، ١٩٦٠)",
+   "body": "أرخص بند في الجدول ١١ هو المواصفات 5368 لشيرمان فيدر كتشن، شعبة ميدل لووب، مشروع حوض ميزوري: أغسطس ١٩٦٠ · سعة ٨٥٠ قدماً مكعبة/ثانية · عرض القاع ٢٨ قدماً · عمق المياه ٨٫٥ قدم · ميل الجانب ٢:١ · قاع ٢٤ بوصة وجوانب ٨ أقدام سمك أفقي · ٣٢٨٠٠٠ ياردة مكعبة · ٠٫٤٦ دولار للياردة المربعة. الكمية الكبيرة هي سبب الرخص.",
+   "source_ref": "كود 75 · §VI.45 · ص 100",
+   "quote": "Bottom,24 inches thick Sides,8 feet thick(horizontal)",
+   "quote_form": "table_cell",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "100",
+    "image": "docs/quote-visual-evidence/usbr75-p100.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.035",
+   "type": "number",
+   "title": "أغلى بند في الجدول ١١: ٢٫٥٧ دولار/ياردة مربعة (ساوث فورك، ١٩٥٩)",
+   "body": "أغلى بند في الجدول ١١ هو المواصفات 5198 لقناة تجميع ساوث فورك، قسم تالنت، مشروع حوض روج: يونيو ١٩٥٩ · سعة ٦٥ قدماً مكعبة/ثانية · عرض القاع ٦ أقدام · عمق المياه ٣٫٤ قدم · ميل الجانب ٢:١ · قاع ١٨ بوصة وجوانب ٤ أقدام · ٦٧٠٠ ياردة مكعبة · ٢٫٥٧ دولار للياردة المربعة. الفرق عن الأرخص ٥٫٦ أضعاف لنفس نوع التبطين.",
+   "source_ref": "كود 75 · §VI.45 · ص 98",
+   "quote": "Bottom,18 inches thick Sides,4 feet thick(horizontal)",
+   "quote_form": "table_cell",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "98",
+    "image": "docs/quote-visual-evidence/usbr75-p98.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.036",
+   "type": "concept",
+   "title": "أرخص تبطين هو اللي مواد حفره تدخل فيه — والفرق بين بندين متشابهين هو مسافة النقل",
+   "body": "التبطينات الأرخص هي اللي المواد المستخرجة من حفر القناة المطلوب تُستخدم في التبطين. ومقارنة المواصفات 4934 و4938 في الجدول ١١ بتوضح الفكرة: التباعد بين البندين مش في التصميم بل في إن مواد الأخير كانت بتحتاج نقل عدة أميال، ومواد الأول من حفر القناة نفسه.",
+   "source_ref": "كود 75 · §VI.45 · ص 101",
+   "quote": "The least expensive linings will be those for which materials removed in the required canal excavation can be used in the lining.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "101",
+    "image": "docs/quote-visual-evidence/usbr75-p101.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.037",
+   "type": "concept",
+   "title": "الطقس بيدخل التكلفة من باب رطوبة الرصف",
+   "body": "ظروف الطقس بتأثر على التكلفة من خلال ضرورة رصف المواد بالرطوبة الصحيحة: لو التربة جافة زيادة لازم تُضاف مياه بطريقة تعطي توزيعاً متساوياً للدمك، وعادةً يتم ذلك بالرش في مناطق الاستعارة مع رش تكميلي أثناء الرصف. ولو مبتلة زيادة لازم تُفرد لتجف أو يتأجل العمل.",
+   "source_ref": "كود 75 · §VI.45 · ص 101",
+   "quote": "This is usually done by sprinkling in borrow pits with supplemental sprinkling during placement.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "101",
+    "image": "docs/quote-visual-evidence/usbr75-p101.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.038",
+   "type": "concept",
+   "title": "الشرائح الضيقة على الميول: ٣–٤ أقدام أفقية بمدحلة أرجل غنم بجرّار زراعي",
+   "body": "الشرائح الأضيق على الميول تُبنى بنفس الطبقات الرقيقة المتتالية لكن بعرض ٣ إلى ٤ أقدام أفقية فقط، والدمك في الحالة دي بمدحلة أرجل غنم أحادية الأسطوانة يجرّها جرّار زراعي، أو بالبناء للداخل للسماح بمعدات أكبر ثم إزالة العرض الزائد. وطريقة أخرى استُخدمت: بناء مقاطع ردم صلبة ومدموكة ثم حفر الوسط بجرّافات من نوع المحراث لعمل مقطع القناة.",
+   "source_ref": "كود 75 · §VI.45 · ص 101",
+   "quote": "Narrower linings on the side slopes are built up with the same successive thin layers but only 3 to 4 feet in horizontal width.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "101",
+    "image": "docs/quote-visual-evidence/usbr75-p101.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.039",
+   "type": "concept",
+   "title": "تبطين الصيانة الرخيص: حفر زائد ١٢–٢٤ بوصة وإعادة ردم بتربة طينية مختارة",
+   "body": "التبطينات السميكة اللي مش مستوفية شروط الدمك أو السمك الكاملة، لكنها نجحت في التحكم في التسرب، اتنفذت اقتصادياً بفرق التشغيل والصيانة: المقطع يُحفر زائداً من ١٢ إلى ٢٤ بوصة، عادةً أكثر في القاع، ويُعاد ردمه بتربة طينية مختارة، ودرجة دمك متوسطة تُحصَّل من مرور المعدات أثناء الرصف. التكلفة المُبلَّغة لهذه المنشآت بين ٢٠ و٤٠ سنتاً للياردة المربعة.",
+   "source_ref": "كود 75 · §VI.45 · ص 101",
+   "quote": "The reported cost of these installations ranged between 20 and 40 cents per square yard.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "101",
+    "image": "docs/quote-visual-evidence/usbr75-p101.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.040",
+   "type": "concept",
+   "title": "نجاح التبطين الرخيص مشروط بمادة غير منفذة بطبيعتها وقريبة",
+   "body": "نجاح واقتصاد هذا النوع من التبطين يعتمد على توفر مادة غير منفذة بطبيعتها عند كثافة منخفضة، ومتاحة في الجوار المباشر. لو المادة محتاجة نقل، الحساب بيتقلب.",
+   "source_ref": "كود 75 · §VI.45 · ص 101",
+   "quote": "The success and economy of this type of lining depends on a supply of material which is inherently impermeable at low density, and is obtainable in the immediate vicinity.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "101",
+    "image": "docs/quote-visual-evidence/usbr75-p101.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.041",
+   "type": "number",
+   "title": "التبطين الرقيق: ٦–١٢ بوصة تراب متماسك + ٦–١٢ بوصة غطاء خشن",
+   "body": "التبطين الرقيق عادةً طبقة ٦ إلى ١٢ بوصة من تراب متماسك مدموك تماماً ومحمية بغطاء ٦ إلى ١٢ بوصة من تراب خشن أو حصى. لكن متطلبات الغطاء والسمك بتختلف بنوع التربة وسرعة المياه وظروف العمل. مثال: حصى طيني ممكن يُستخدم بلا غطاء لو قوى النحر منخفضة، بينما الترب الغرينية قليلة اللدونة محتاجة غطاء لمقاومة النحر.",
+   "source_ref": "كود 75 · §VI.46 · ص 102",
+   "quote": "ordinarily consist of a 6- to 12-inch layer of cohesive soil thoroughly compacted and often protected by a 6- to 12-inch cover of coarse soil or gravel",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "102",
+    "image": "docs/quote-visual-evidence/usbr75-p102.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.042",
+   "type": "printed_caption",
+   "title": "ترب التبطين الرقيق: ست مجموعات من الجدول ١٠",
+   "body": "الترب المناسبة للتبطين الرقيق حسب الجدول ١٠: (١) حصى برابط رمل-طين GW-GC · (٢) حصى طيني GC · (٣) رمل برابط طيني SW-SC · (٤) رمل طيني SC · (٥) طين قليل اللدونة CL · (٦) طين عالي اللدونة CH. الطين عالي اللدونة قد لا يكون مناسباً للقنوات المعرَّضة للبلل والجفاف بسبب الانتفاخ والانكماش، إلا لو محمي بغطاء رمل-حصى.",
+   "source_ref": "كود 75 · §VI.46 · ص 102",
+   "quote": "Fat clays may not be suitable for canals which are subject to wetting and drying because of swelling and shrinking, unless the lining is protected by a gravel-sand cover.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "102",
+    "image": "docs/quote-visual-evidence/usbr75-p102.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.043",
+   "type": "concept",
+   "title": "قبل الاستخدام: كثافة عظمى ورطوبة مثلى ونفاذية بالمعمل",
+   "body": "قبل استخدام أي تربة متاحة للتبطين الرقيق، لازم تُحدَّد في المعمل: الكثافة العظمى · الرطوبة المثلى · النفاذية. الرقم اللي بيتكتب في البطاقة هو نتيجة اختبار، مش تقدير.",
+   "source_ref": "كود 75 · §VI.46 · ص 102",
+   "quote": "the maximum density, optimum moisture, and permeability should be determined in the laboratory",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "102",
+    "image": "docs/quote-visual-evidence/usbr75-p102.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.044",
+   "type": "concept",
+   "title": "الدمك: أرجل غنم ثم مدحلة ملساء نهائية — والعمل الطولي على الجسر",
+   "body": "دمك التبطين الرقيق بيتم بمداحل أرجل غنم مع رصفة نهائية بمداحل ملساء، ومعدات أخرى استُخدمت بنجاح كذلك. وإحدى الطرق إن المعدات بتعمل طولياً على الجسر، والميول تُدك بالعمل الطولي لمعدات الدمك المربوطة بمعدات نقل ثقيلة على الجسر.",
+   "source_ref": "كود 75 · §VI.46 · ص 102",
+   "quote": "Compaction of thin earth lining is best accomplished with sheepfoot rollers with a final rolling by smooth rollers",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "102",
+    "image": "docs/quote-visual-evidence/usbr75-p102.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.045",
+   "type": "concept",
+   "title": "دمك ما تحت التبطين في الترب الناعمة يقلل التسرب — خصوصاً في التربة المشققة",
+   "body": "في القنوات غير المبطَّنة المبنية في ترب ناعمة جيدة وترب خشنة متدرجة جيداً فيها نواعم، فواقد التسرب بتقل بدرجة معتبرة بدمك ما تحت التبطين الطبيعي لكثافة أعلى — وده بيصح خصوصاً لو التربة فيها بنية مشققة أو «جحور جذور». إجراء التنفيذ عادةً: خدش السطح وإضافة رطوبة والدمك للكثافة المطلوبة بأرجل غنم أو مداحل مسطحة أو غيرها.",
+   "source_ref": "كود 75 · §VI.46 · ص 103",
+   "quote": "This is particularly true when the soils have a fractured or \"root hole\" structure.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "103",
+    "image": "docs/quote-visual-evidence/usbr75-p103.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.046",
+   "type": "number",
+   "title": "وحدات بوست فولز: كثافة ٩٢–٩٤٪ من العظمى المعملية ونفاذية ٠٫٩ قدم/سنة/قدم رأس",
+   "body": "تبطين رقيق بسمك ٦ بوصات مع غطاء حصوي ٦ بوصات في وحدة بوست فولز بمشروع راذدروم بريري، أيداهو، اتنفذ سنة ١٩٤٥ ونجح جداً تحت ظروف تجميد وذوبان قاسية. متوسط نسبة الكثافة العظمى المعملية لتربة التبطين سنة ١٩٥٤ كان ٩٢ إلى ٩٤٪، ومعاملات النفاذية المعملية المقابلة لهذه الكثافات حوالي ٠٫٩ قدم في السنة لكل قدم رأس.",
+   "source_ref": "كود 75 · §VI.46 · ص 103",
+   "quote": "The average percentage of the laboratory maximum density for the soil of this lining in 1954 was 92 to 94 percent. Corresponding laboratory coefficients of permeability at these densities were about 0.9 foot per year per foot of head.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "103",
+    "image": "docs/quote-visual-evidence/usbr75-p103.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.047",
+   "type": "number",
+   "title": "تكلفة التبطين الرقيق: ٠٫٣٩ دولار/ياردة مربعة، و٠٫٥٠ في منشأة أكبر",
+   "body": "تكلفة التبطين الرقيق الموصوف كانت ٠٫٣٩ دولار للياردة المربعة. ومنشأة أكبر بتبطين رقيق ٦ بوصات مع غطاء حصوي ١٢ بوصة في مشروع دبليو سي أوستن، أوكلاهوما، كلفت ٠٫٥٠ دولار للياردة المربعة سنة ١٩٤٥.",
+   "source_ref": "كود 75 · §VI.46 · ص 103",
+   "quote": "The cost of the thin compacted-earth lining described in the preceding paragraph was $0.39 per square yard.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "103",
+    "image": "docs/quote-visual-evidence/usbr75-p103.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.048",
+   "type": "concept",
+   "title": "المكتب لم يستخدم التبطين الرقيق على نطاق واسع — والمقارنة مع السميك",
+   "body": "المكتب لم يستخدم التبطين الرقيق على نطاق واسع، بسبب خطر الضرر الشديد اللي ممكن ينتج عن النحر أو أعمال التنظيف. والتكلفة الزائدة لصيانة التبطين الرقيق ممكن تكون أكبر من فرق التكلفة الأولية بين الرقيق والسميك. القرار ده هو اللي بيوجه الاختيار: الرقيق لا يُختار لمجرد إنه أرخص في العقد.",
+   "source_ref": "كود 75 · §VI.46 · ص 103",
+   "quote": "the excess cost of maintenance of the thin lining may be greater than the difference in initial costs of a thin and a thick compacted-earth lining",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "103",
+    "image": "docs/quote-visual-evidence/usbr75-p103.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.049",
+   "type": "number",
+   "title": "أداء التبطين المدموك: ١٧ مقطع اختبار من ١٩٥٤، وانخفاض كثافة ٧٪ في المتوسط",
+   "body": "من سنة ١٩٥٤ بدأ المكتب جمع معلومات عن تبطينات ترابية مدموكة من مقاطع اختبار موزعة من نيومكسيكو إلى مونتانا، وكان عددها حتى ١٩٦٢ حوالي ١٧ مقطع اختبار، أغلبها تبطين سميك. اختبارات الكثافة اتعملت على فترات، وفي حالتين اتعملت اختبارات برك للتسرب. النتيجة: بعض التبطينات ما حصلش فيها تغير معتبر في الكثافة حتى تحت تجميد وذوبان قاسٍ إلى حد متوسط. وأكبر انخفاض في الكثافة كان في قناة اتبنت سنة ١٩٥٥ في نبراسكا بتبطين من تربة لويسية غرينية: متوسط الانخفاض الكلي حوالي ٧٪، وأكبر انخفاض قرب سطح التبطين وأقله قرب القاع.",
+   "source_ref": "كود 75 · §VI.47 · ص 104",
+   "quote": "The overall average decrease in density of the lining has been about 7 percent, with the greatest decrease being near the lining surface and the least near the bottom.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "104",
+    "image": "docs/quote-visual-evidence/usbr75-p104.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.050",
+   "type": "number",
+   "title": "اختبارا برك سنة ١٩٥٨: فواقد ٠٫٠٣ و٠٫٠٩ cfd",
+   "body": "في ١٩٥٨، اختبارا برك في تبطين نفس القناة (تبطين لويسي غريني في نبراسكا) أظهرا فواقد تسرب منخفضة: ٠٫٠٣ و٠٫٠٩ قدم مكعب لكل قدم مربع في اليوم. الرقم ده بيتقارن بمرجع ٠٫٠٧ cfd للتبطين السميك.",
+   "source_ref": "كود 75 · §VI.47 · ص 104",
+   "quote": "two ponding tests in the lining of this same canal showed low seepage losses (0.03 and 0.09 cfd)",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "104",
+    "image": "docs/quote-visual-evidence/usbr75-p104.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.051",
+   "type": "number",
+   "title": "حمل فوقي ١ و٢ رطل/بوصة مربعة: كثافة ٩٢٪ أو أكثر بعد التجميد والذوبان",
+   "body": "اختبارات معملية على تربة لويسية غرينية: عينات مدموكة لـ٩٥٪ من الكثافة العظمى المعملية ومعرَّضة لأحمال فوقية ١ و٢ رطل لكل بوصة مربعة لتمثيل الأجزاء السفلية من التبطين السميك، حافظت على كثافة جافة قريبة من ٩٢٪ أو أكثر بعد تجميد وذوبان معتبر، وبالتالي فإن فقد التسرب الناتج يُحسب بحوالي ٠٫٠١ cfd أو أقل.",
+   "source_ref": "كود 75 · §VI.47 · ص 104",
+   "quote": "retained a dry density of near 92 percent or greater after considerable freezing and thawing",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "104",
+    "image": "docs/quote-visual-evidence/usbr75-p104.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.052",
+   "type": "number",
+   "title": "التبطين السائب: فرشة طينية مختارة سماكة تصل إلى ١٢ بوصة",
+   "body": "التبطين السائب فرشة ترابية سائبة غير مدموكة من ترب طينية مختارة، تُلقى في القناة وتُفرش على القاع والجوانب لتقريب الخط والمنسوب، بطبقات تصل إلى حوالي ١٢ بوصة سماكة. الترب تُختار لعدم النفاذية في الحالة السائبة وللمقاومة ضد تسريب نواعم التربة إلى ما تحت التبطين. والتشطيب قليل جداً، ومتطلبات المعدات بسيطة.",
+   "source_ref": "كود 75 · §VI.48 · ص 104",
+   "quote": "a loose, uncompacted earth blanket of selected clay soils dumped into the canal and spread over the bottom and banks to approximate line and grade in layers up to about 12 inches in thickness",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "104",
+    "image": "docs/quote-visual-evidence/usbr75-p104.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.053",
+   "type": "mistake",
+   "title": "التبطين السائب غير المحمي بينجرف — وممكن يعيش مواسم قليلة",
+   "body": "التبطين السائب غير المحمي معرَّض للنحر الزائد والضرر الشديد من أعمال الصيانة، وممكن يكون فعّالاً لمواسم قليلة فقط تحت الظروف الأقل ملاءمة. لكن بعض التحكم الدائم في التسرب ممكن ينتج من التبطين السائب غير المحمي لو كانت التربة تحته فيها فراغات تدخل فيها النواعم وتُحتجز. ولذلك لازم يُتحقق إن النواعم مش هتتسرب عبر ترب تحتية فيها فراغات كبيرة، زي الحصى الخشن جداً والمواد المشققة.",
+   "source_ref": "كود 75 · §VI.48 · ص 104",
+   "quote": "if unprotected, may be effective for only a few seasons",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "104",
+    "image": "docs/quote-visual-evidence/usbr75-p104.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.054",
+   "type": "number",
+   "title": "تكلفة التبطين السائب: ٢٨ سنتاً/ياردة مربعة (١٩٤٤–٤٥) و٢٤ سنتاً (١٩٥٠)",
+   "body": "تكاليف عقود التبطين السائب بسماكة ١٢ بوصة في قناتي كوتشيلا وياكيما ريدج كانت ٢٨ سنتاً للياردة المربعة (١٩٤٤–٤٥). وفي قناة فاير ماونتن، مشروع باونيا (١٩٥٠)، كانت ٢٤ سنتاً للياردة المربعة على أساس أسعار بنود الوحدة، لستة بوصات من التراب السائب مع غطاء حصوي ٦ بوصات في المناطق المعرَّضة لاضطراب مياه عالٍ. ومتوسط عمر التبطين الكامل لهذه المنشآت حوالي ٥ سنوات، مع بقاء بعض فائدة تقليل التسرب ظاهرة حتى ١٩٦٢.",
+   "source_ref": "كود 75 · §VI.48 · ص 105",
+   "quote": "The average life of the full lining for these installations was about 5 years, although some seepage reduction benefits are still apparent (1962).",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "105",
+    "image": "docs/quote-visual-evidence/usbr75-p105.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.055",
+   "type": "concept",
+   "title": "التبطين السائب أقل فاعلية ودواماً من المدموك — لكنه أرخص بكتير",
+   "body": "التبطين السائب يقلل فقد التسرب، لكنه ليس بنفس فاعلية أو دوام التبطين المدموك. وفي المقابل تكلفته أقل بكثير من التبطين المدموك. القاعدة العملية: السائب حل مؤقت أو اقتصادي في ترب طينية غير منفذة بطبيعتها وقريبة، مش بديل دائم.",
+   "source_ref": "كود 75 · §VI.48 · ص 104",
+   "quote": "Although loose-earth linings do reduce seepage loss, they are not as effective or as permanent as compacted-earth linings.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "104",
+    "image": "docs/quote-visual-evidence/usbr75-p104.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.056",
+   "type": "number",
+   "title": "بنتونيت-تراب: طبقة نهائية ٢–٣ بوصات ونسبة بنتونيت ٥–٢٥٪",
+   "body": "الطين أو البنتونيت-تراب: البنتونيت طين بخصائص نوقشت في قسم الأغشية المدفونة (٤٢)، ويُخلط مسبقاً مع ترب رملية ويُفرش على محيط القناة أو يُخلط في الموقع ويُدك لعمل تبطين نهائي ٢ إلى ٣ بوصات وأحياناً أسمك. النسبة المثلى للبنتونيت في هذا النوع عادةً من ٥ إلى ٢٥٪، لكنها تُحدَّد بالاختبار المعملي، ويُنصح بغطاء حماية من تراب مستقر أو حصى فوق التبطينات الرقيقة أو المركّبة.",
+   "source_ref": "كود 75 · §VI.49 · ص 105",
+   "quote": "The optimum amount of bentonite for the soil-mix type of lining usually ranges from 5 to 25 percent, but should be predetermined by laboratory test.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "105",
+    "image": "docs/quote-visual-evidence/usbr75-p105.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.057",
+   "type": "example",
+   "title": "مشروع شوشون، وايومنج: ٤٠٠٠ قدم بتبطين بنتونيت-تراب سنة ١٩٤٣",
+   "body": "البنتونيت أثبت فاعلية في تبطين قناة على مشروع شوشون، وايومنج، حيث بُطّن مقطع طوله ٤٠٠٠ قدم بخليط بنتونيت-تراب سنة ١٩٤٣. كان فيه تسرب معتبر عبر تربة حصوية مسامية تحت التبطين قبل التبطين، وبعد التبطين لم يُلاحظ أي تسرب على طول المقطع المبطَّن. ويشترط الاختيار بنتونيت جيد الجودة وتحكماً كافياً أثناء الرصف.",
+   "source_ref": "كود 75 · §VI.49 · ص 105",
+   "quote": "a 4,000-foot section of this canal was lined with an earth-bentonite mixture in 1943",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "105",
+    "image": "docs/quote-visual-evidence/usbr75-p105.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.058",
+   "type": "concept",
+   "title": "تثبيت التربة: الراتنجات والكيماويات والفيزيائي والأسمنت والجير والأسفلت",
+   "body": "قسم تثبيت التربة يجمع أربع عائلات: (أ) الراتنجات — مساحيق راتنج معالَجة تُضاف لترب فيها طين، بتبلّي الماء، ونسبتها عادةً ١ إلى ٣٪، وماء الخلط يُضاف قبل الراتنج، وتُخلط وتُدك مثل تربة-أسمنت قياسي لكن بدون معالجة رطبة. (ب) الكيماويات — سيليكات الصوديوم مع كلوريد الصوديوم والكالسيوم، وتبادل قاعدي بأملاح صوديوم ذائبة. (ج) التثبيت الفيزيائي — خلط الترب بنسب مناسبة. (د) الأسمنت البورتلاندي والأسفلت والجير.",
+   "source_ref": "كود 75 · §VI.50 · ص 105",
+   "quote": "Many substances have been used to stabilize or seal canal and lateral subgrade materials.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "105",
+    "image": "docs/quote-visual-evidence/usbr75-p105.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.059",
+   "type": "number",
+   "title": "مقاطع أوستن ١٩٤٥ بالراتنج: تدهورت بعد ٥ سنوات",
+   "body": "عدة مقاطع اختبار قصيرة في قناة مشروع دبليو سي أوستن، أوكلاهوما، ثُبِّتت سنة ١٩٤٥ بخلط ١½ إلى ٢½٪ من منتج راتنج-أسمنت تجاري مع التربة تحتية. أسطح هذه المقاطع تدهورت بشدة سنة ١٩٥٠، بعد ٥ سنوات فقط، فكانت غير مُرضية من ناحية الصلاحية للخدمة.",
+   "source_ref": "كود 75 · §VI.50 · ص 106",
+   "quote": "The surfaces of these test sections were badly deteriorated in 1950, after only 5 years of use, indicating unsatisfactory serviceability.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "106",
+    "image": "docs/quote-visual-evidence/usbr75-p106.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.060",
+   "type": "concept",
+   "title": "السيليكات غير قابلة للتطبيق في القنوات: التكلفة والمقاومة",
+   "body": "سيليكات الصوديوم مع كلوريد الصوديوم والكالسيوم استُخدمت لتثبيت ترب رملية في حفر عميقة وتحسين قدرة التحمل، والتربة المعالَجة بتبقى كتلة صلبة قاسية وغير منفذة. لكن الطريقة غير قابلة للتطبيق في القنوات بسبب التكلفة العالية ولأن التربة المُسمنتة بهذه الطريقة لم تثبت مقاومة كافية للبلل والجفاف أو التجميد والذوبان، فلم يُعمل أي عمل في هذا الاتجاه في أبحاث التبطين الجارية.",
+   "source_ref": "كود 75 · §VI.50 · ص 106",
+   "quote": "this method is not believed adaptable to canal use because of the high cost of the chemicals",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "106",
+    "image": "docs/quote-visual-evidence/usbr75-p106.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.061",
+   "type": "concept",
+   "title": "التبادل القاعدي: أملاح صوديوم ذائبة تقلل نفاذية التربة الكلسية",
+   "body": "مبدأ التبادل القاعدي: تربة تحتية فيها زيادة من أيونات الكالسيوم المتبادلة ممكن تُصبح أقل نفاذية بإضافة أملاح صوديوم ذائبة مثل كلوريد الصوديوم أو كربونات الصوديوم، لأن أيونات الصوديوم تحل محل الكالسيوم وتكوّن ترباً صودية أقل نفاذية بكثير من الترب الكلسية الأصلية. كلوريد الصوديوم استُخدم لإحكام البرك والخزانات، لكن لا يوجد سجل لمعالجة مماثلة للقنوات. وتجارب جارية على نطاق محدود بالسيليكونات واللجنينات والأكريلاميدات.",
+   "source_ref": "كود 75 · §VI.50 · ص 106",
+   "quote": "Sodium chloride has been used to seal ponds and reservoirs, but no record of similar treatment of canals is available.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "106",
+    "image": "docs/quote-visual-evidence/usbr75-p106.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.062",
+   "type": "concept",
+   "title": "الأسمنت المعدِّل: ٢–٦٪ بالحجم، مقابل تربة-أسمنت في القسم ٣٥",
+   "body": "الأسمنت البورتلاندي في كميات صغيرة مع التربة يُسمى «تربة معدَّلة بالأسمنت»، في مقابل تربة-أسمنت (قسم ٣٥) اللي فيها أسمنت بكميات أكبر. لما يُستخدم ٢ إلى ٦٪ بالحجم من الأسمنت مع ترب ناعمة بلاستيكية، حبيبات التربة بتتجمّع (flocculate) — نتيجة تبادل قاعدي وفعل إسمنتي معاً — وتتكوّن كتل صغيرة من تربة جديدة بتغير حجم أقل. ولما يُطبَّق على ترب ناعمة غير منفذة أصلاً، الاستقرار هو اللي بيتحسن مش النفاذية.",
+   "source_ref": "كود 75 · §VI.50 · ص 106",
+   "quote": "When 2 to 6 percent, by volume, of cement is used with plastic fine-grained soils, the soil particles become flocculated",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "106",
+    "image": "docs/quote-visual-evidence/usbr75-p106.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.063",
+   "type": "number",
+   "title": "الجير أو الأسمنت: ٤٪ هي النسبة الموصى بها في هذا النوع من التركيب",
+   "body": "الجير أو الأسمنت بيقلل لدونة التربة وانكماشها وتمددها وبيزيد استقرارها، عادةً بنسبة طردية مع كمية المادة المضافة. الأسمنت بيقلل انكماش التربة تحت التجفيف بالهواء أكثر شوية من كمية مساوية من الجير (بسبب فعل إسمنتي أقوى)، لكن خصائص التربة المعالَجة بالجير أفضل في نواحٍ أخرى، خصوصاً تقليل اللدونة وزيادة المقاومة غير المحصورة بعد البلل والجفاف. الكمية الموصى بها في هذا النوع من التركيب الحقلي ٤٪.",
+   "source_ref": "كود 75 · §VI.50 · ص 107",
+   "quote": "The recommended amount of lime or cement admixture for this type of field installation is 4 percent.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "107",
+    "image": "docs/quote-visual-evidence/usbr75-p107.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.064",
+   "type": "number",
+   "title": "الطين المنتفخ في وادي كاليفورنيا المركزي: ٢–٦٪ بالوزن حسّنت اللدونة والاستقرار بشدة",
+   "body": "المكتب جرّب في المعمل تثبيت طين منتفح من النوع الموجود في مشروع وادي كاليفورنيا المركزي، بالجير المطفأ والأسمنت البورتلاندي. كلتا المادتين، بتركيزات ٢ إلى ٦٪ بالوزن، حسّنت اللدونة وخصائص الاستقرار بشكل حاد. الاختبارات المعملية كانت لابتكار طريقة لتثبيت جسور قنوات منهارة في مناطق طينية منتفخة. اختبارات حقلية لم تُجرَ لأن الانهيار في القناة كان بيقل كل سنة وإجراءات إصلاح أخرى كانت أرخص، لكن التثبيت ممكن يكون اقتصادياً أثناء التنفيذ الأصلي في مناطق الطين المنتفخ.",
+   "source_ref": "كود 75 · §VI.50 · ص 107",
+   "quote": "Both of these admixtures, when used in concentrations of 2 to 6 percent by weight, drastically improved the plasticity and stability characteristics of the clay.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "107",
+    "image": "docs/quote-visual-evidence/usbr75-p107.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.065",
+   "type": "example",
+   "title": "مقطع اختبار ١٩٥٨ في فرنشمان-كامبريدج: أسمنت ٢٫٥٪ و٤٫٥٪ في وسط الشريحة",
+   "body": "سنة ١٩٥٨ اتعمل مقطع اختبار حقلي لتربة معدَّلة بالأسمنت في قناة على شعبة فرنشمان-كامبريدج من مشروع حوض نهر ميزوري في نبراسكا، وقت ما كان التبطين السميك بينفذ. المواد المتاحة كانت ترب لويسية غرينية بمؤشر لدونة منخفض، والحصى المناسب للغطاء كان غالي. التبطينات المدموكة على الميول كانت بتتنفذ بشرائح عرضها ٦ أقدام وعمق مدموك ٦ بوصات، والـ٢ قدم الوسطى من عرض الـ٦ أقدام ثُبِّتت بالأسمنت: مقطع بنسبة ٢٫٥٪ بالحجم وآخر ٤٫٥٪.",
+   "source_ref": "كود 75 · §VI.50 · ص 107",
+   "quote": "The center 2 feet of the 6-foot width was stabilized with cement; for one test section, the proportion of cement was 2.5 percent by volume, and for another section, 4.5 percent.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "107",
+    "image": "docs/quote-visual-evidence/usbr75-p107.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.066",
+   "type": "concept",
+   "title": "خطوات التربة المعدَّلة بالأسمنت: نثر · خلط رطب · دمك · معالجة ٧ أيام · تشطيب",
+   "body": "الكميات المطلوبة من الأسمنت تُنثر على كل طبقة ترابية سائبة بموزِّع من صناعة الورش، من نوع موزِّع السماد. ثم تُخلط بالتربة السائبة في رطوبة محددة بخلاطة دوّارة متحركة، ثم يُدك التبطين بمداحل أرجل غنم بالطريقة العادية. وبعد فترة معالجة ٧ أيام للتربة المعدَّلة بالأسمنت، يُقطع مقطع القناة ليكشف التربة المعدَّلة في محيط القناة.",
+   "source_ref": "كود 75 · §VI.50 · ص 107",
+   "quote": "After a 7-day curing period for the cement-modified soil, the canal section was trimmed to expose the cement-modified soil in the canal perimeter.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "107",
+    "image": "docs/quote-visual-evidence/usbr75-p107.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.067",
+   "type": "concept",
+   "title": "مقاطع الأسفلت المجاور: مستحلب مخفف ١٪ و٢٪ بالوزن في شريط ٥ أقدام",
+   "body": "في نفس الوقت، ومقاطع مجاورة لنفس القناة، تم تثبيت بكميات صغيرة من مستحلب أسفلت. كل طبقة ترابية سائبة عُولجت بمستحلب أسفلت مخفف يُطبَّق بموزِّع أسفلت في شريط عرضه ٥ أقدام. في مقطع اختبار استُخدم مستحلب مخفف (المواصفة الفيدرالية SS-A-674b) بنسبة ١٪ بالوزن من المستحلب بقوته الأصلية إلى التربة، وفي مقطع آخر أُضيفت مادة كافية لإعطاء ٢٪ مستحلب. ثم خُلط الخليط جيداً بنفس الخلاطة الدوّارة المستخدمة للتربة المثبتة بالأسمنت.",
+   "source_ref": "كود 75 · §VI.50 · ص 107",
+   "quote": "one test section, sufficient diluted emulsion (Federal Specification SS-A-674b) was applied to provide 1 percent, by weight, of the emulsion in its original strength to the soil",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "107",
+    "image": "docs/quote-visual-evidence/usbr75-p107.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.068",
+   "type": "number",
+   "title": "النتيجة سنة ١٩٦٢: النسب الأعلى أسمنت وأسفلت بتنحر أقل — لكن الحكم بدري",
+   "body": "في ١٩٦٢ كان الحكم على نتائج التربة المعدَّلة بالأسمنت والأسفلت بدري جداً، لكن فيه مؤشرات إن مقاطع الاختبار بالنسب الأعلى من الأسمنت والأسفلت بتبان أقل نحراً من المقاطع المعالَجة الأخرى ومن تبطين التربة غير المعالَجة المستخدم كشاهد.",
+   "source_ref": "كود 75 · §VI.50 · ص 108",
+   "quote": "there are indications that the test sections having the higher concentrations of cement and asphalt are showing less erosion than the other treated sections and the untreated soil lining used as a control",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "108",
+    "image": "docs/quote-visual-evidence/usbr75-p108.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.069",
+   "type": "printed_caption",
+   "title": "الأشكال ٥٣–٥٦: نثر الأسمنت والخلط الرطب ورش المستحلب والدمك",
+   "body": "الشكل ٥٣ يوضح معدة نثر أسمنت مربوطة بمؤخرة جرّار، والشكل ٥٤ يوضح ترطيب وخلط تربة فيها أسمنت تحضيراً للدمك — وفيه يُذكر صراحةً إن كميات الأسمنت الصغيرة في هذا النوع من التثبيت مقارنةً بتربة-أسمنت، والشكل ٥٥ يوضح رش مستحلب أسفلت بموزِّع سعة ١٠٠٠ جالون، والشكل ٥٦ يوضح الدمك.",
+   "source_ref": "كود 75 · §VI.50 · ص 108",
+   "quote": "Wetting and mixing soil containing cement in preparation for compaction. Only small amounts of cement are used in this soil stabilization method as contrasted with that used for a soil-cement lining.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "108",
+    "image": "docs/quote-visual-evidence/usbr75-p108.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+   }
+  },
+  {
+   "unit_id": "V14.9.070",
+   "type": "printed_caption",
+   "title": "الشكل ٥٦: هرّاسة قدم الغنم ترصّ التربة المعالَجة بمستحلب الأسفلت",
+   "body": "الشكل ٥٦ يوضح عملية رصّ تربة معالَجة بمستحلب أسفلت: هرّاسة قدم الغنم (sheepfoot roller) بترصّ التربة بعد ما خلطها بالحرّاثة الدوّارة. الصفحة ١٠٩ هي آخر صفحات الباب السادس، وبعدها صفحة ١١٠ بيضاء تماماً في الأصل، وبعدها يبدأ الباب السابع.",
+   "source_ref": "كود 75 · §VI.50 · ص 109",
+   "quote": "Sheepsfoot roller compacting asphalt-emulsion-treated soil after mixing was completed with rotary tiller",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "109",
+    "image": "docs/quote-visual-evidence/usbr75-p109.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  }
+ ]
+}

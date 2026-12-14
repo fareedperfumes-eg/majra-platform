@@ -1,0 +1,356 @@
+{
+ "volume": 14,
+ "chapter": "ch01",
+ "order": 1,
+ "kicker": "",
+ "title_ar": "برنامج خفض تكلفة التبطين",
+ "title_en": "",
+ "count": 23,
+ "cards": [
+  {
+   "unit_id": "V14.1.001",
+   "type": "concept",
+   "title": "الغرض من البرنامج: تكلفة طرق منع التسرب المعتمدة كانت حاجزاً",
+   "body": "فواقد المياه في القنوات والترع من التسرب كانت بتُقلَّل بشكل مُرضٍ بتركيب تبطينات شبه غير منفذة، أو بمعالجة خاصة لمقطع القناة، أو باستخدام conduits مغلقة. لكن تكاليف طرق منع التسرب المقبولة والموثوقة المستخدمة عموماً في الماضي كانت حاجزاً أمام كثير من أنظمة الري. والتكاليف زادت بدرجة معتبرة مع كل تكاليف الإنشاء بعد الحرب العالمية الثانية، في وقت كانت الحاجة لحفظ المياه في الولايات المُروية بتزيد كذلك.",
+   "source_ref": "كود 75 · §I.1 · ص 1",
+   "quote": "However, the costs of accepted and dependable methods of seepage control in general use in the past are prohibitive for many irrigation systems.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "1",
+    "image": "docs/quote-visual-evidence/usbr75-p1.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.1.002",
+   "type": "concept",
+   "title": "برنامج تبطين القنوات منخفض التكلفة بدأ في يونيو ١٩٤٦",
+   "body": "قبل ١٩٤٦ اتبذل قدر معتبر من جهد فردي غير منسَّق لتقليل تكلفة تبطين القنوات، لكنه كان قصير الأجل في العادة ونتج عنه تقدُّم محدود جداً. وإدراكاً للحاجة العاجلة لجهد منظَّم ومستمر، أنشأ مكتب الاستصلاح برنامج تبطين قنوات منخفض التكلفة في يونيو ١٩٤٦. والبرنامج طالب ببحث معملي ومكتبي، ومسوحات للتركيبات القائمة، وتحديدات للتسرب، وتجارب حقلية، وتطويرات في المعدات، كلها موجَّهة لتقليل تكلفة منع التسرب.",
+   "source_ref": "كود 75 · §I.1 · ص 1",
+   "quote": "the Bureau of Reclamation inaugurated a lower cost canal lining program in June 1946",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "1",
+    "image": "docs/quote-visual-evidence/usbr75-p1.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.1.003",
+   "type": "concept",
+   "title": "خط زمني للبرنامج: ١٩٤٦ تقرير مؤقت · ١٩٤٧ نداء للمهنة · ١٩٤٨ تقرير · ١٩٤٩ لجنة",
+   "body": "تقرير مؤقت صدر سنة ١٩٤٦ حدد النطاق العريض للبرنامج وقدّم المعلومات المتاحة وقتها عن أنواع التبطين القائمة وسجلات خدمتها. وأهداف البرنامج وبعض المشاكل المتعلقة به اتُعرضت على المهنة الهندسية في فبراير ١٩٤٧، واتعمل نداء للمقاولين ومصنّعي المعدات للمساعدة في تطوير طرق إنشاء أقل تكلفة وميكنة أكبر للمعدات. والتقدم خلال أول سنتين اتغطى في تقرير معلومات عام بتاريخ يونيو ١٩٤٨. وفي مارس ١٩٤٩ تشكّلت لجنة تبطين القنوات منخفض التكلفة لتوجيه أنشطة البرنامج.",
+   "source_ref": "كود 75 · §I.1 · ص 1",
+   "quote": "In March 1949, a lower cost canal lining committee was formed to direct the program activities.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "1",
+    "image": "docs/quote-visual-evidence/usbr75-p1.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.1.004",
+   "type": "concept",
+   "title": "هيكل اللجنة والشركاء العلميون",
+   "body": "اللجنة بتتكون من عضو من كل واحد من المكاتب الإقليمية السبعة للمكتب، وتلاتة من مكتب كبير المهندسين، وبتجتمع سنوياً لتحديد برامج السنة المالية وترتيب تمويل العمل. والكفاءات العلمية لعدة جامعات وكليات، وهئية حفظ التربة، وهئية البحوث الزراعية، وهيئة المساحة الجيولوجية، وغيرهم، اتجُنِّدت لمراحل مختلفة من أبحاث المختبر والتركيبات الحقلية والدراسات. والنتائج بتُبلَّغ في مراجعات ربع سنوية وتقارير خاصة عند اللزوم، مع تقرير سنوي عن إنجازات البرنامج.",
+   "source_ref": "كود 75 · §I.1 · ص 1",
+   "quote": "Composed now of one member from each of the Bureau's seven regional offices, and three from the Office of Chief Engineer",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "1",
+    "image": "docs/quote-visual-evidence/usbr75-p1.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.1.005",
+   "type": "concept",
+   "title": "الكتاب نفسه: ملخِّص نهائي بيُلغي ما قبله من منشورات المكتب",
+   "body": "الكتاب ده مقصود إنه يلخّص كل المعلومات المتحصلة حتى تاريخه، وإنه **يُلغي كل منشورات المكتب السابقة** عن تبطين القنوات منخفض التكلفة، وكذلك يغطي آخر التطورات في الموضوع. يعني أي بطاقة في المجلد ده مبنية على الكتاب ده بتحل محل أي رقم قديم من منشور سابق.",
+   "source_ref": "كود 75 · §I.1 · ص 1",
+   "quote": "This publication is intended to summarize all information obtained to date and to supersede all previous Bureau publications on lower cost canal lining",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "1",
+    "image": "docs/quote-visual-evidence/usbr75-p1.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.1.006",
+   "type": "number",
+   "title": "حَصيلة ١٦ سنة: أكثر من ٢٥٧٠ ميلاً من تبطين منخفض التكلفة",
+   "body": "بعد ١٦ سنة من الجهد المنظَّم تحت برنامج التبطين منخفض التكلفة، اتطوّرت طرق إنشاء محسَّنة وأقل تكلفة للأنواع الأقدم من التبطين وغيرها من وسائل منع التسرب؛ ومواد أخرى اتكيّفت أو اتطوّرت للاستخدام في التبطين؛ واتركّب **أكثر من ٢٥٧٠ ميلاً** من التبطين من نوع التكلفة المنخفضة كما في الجدول ١. والرقم ده ما بيشملش أميال القنوات والترع المبطَّنة بواسطة جهات تشغيل وصيانة من خارج المكتب.",
+   "source_ref": "كود 75 · §I.2 · ص 1",
+   "quote": "more than 2,570 miles of lower cost type lining has been installed as shown in table 1",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "1",
+    "image": "docs/quote-visual-evidence/usbr75-p1.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.1.007",
+   "type": "number",
+   "title": "فرق ٤٢٠ ميلاً: الجدول ١ فيه تبطين مسلَّح مش من نوع التكلفة المنخفضة",
+   "body": "حاشية الجدول ١ بتوضح إن الإجمالي **٢٩٩٣٫٨ ميل** في الجدول بيشمل **٤١٩٫٩ ميل** من التبطين الخرساني المسلَّح، اللي **مش بيتحسب** من نوع التكلفة المنخفضة. فالرقمين لازم يتقروا مع بعض: ٢٩٩٣٫٨ هو إجمالي ما رُصد، و٢٥٧٠+ هو اللي بيتحقق فيه شرط «منخفض التكلفة».",
+   "source_ref": "كود 75 · §I.2 · ص 1",
+   "quote": "The total of 2,993.8 miles shown in table 1 includes 419.9 miles of reinforced concrete lining, which is not considered a lower cost type.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "1",
+    "image": "docs/quote-visual-evidence/usbr75-p1.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.1.008",
+   "type": "printed_caption",
+   "title": "الجدول ١: كميات التبطين على مشاريع المكتب بالياردة المربعة والميل",
+   "body": "الجدول ١ (ص٢) بيرصد الكميات لكل نوع. الأرقام الكبيرة: خرسانة أسمنت بورتلاندي غير مسلَّحة ٢٣٦٩٠٠٠٠ ياردة مربعة = ١٠٧٧٫٥ ميل · تراب سميك مدكوك ١٢١٥٢٠٠٠ = ٥٦٦٫٢ ميل · أسفلت مدفون مطبَّق ساخناً ٥٨٣٩٠٠٠ = ٣٣٣٫١ ميل · خرسانة مسلَّحة ٩٧٣٨٠٠٠ = ٤١٩٫٩ ميل · مونة أسمنت بورتلاندي (شوتكريت) ١٩١٥٠٠٠ = ١٦٧٫٦ ميل. والإجمالي **٥٩٩٨٠٠٠٠ ياردة مربعة = ٢٩٩٣٫٨ ميل**.",
+   "source_ref": "كود 75 · §I.2 · ص 2",
+   "quote": "TABLE 1.—Quantities of canal linings placed on Bureau-operated projects",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "2",
+    "image": "docs/quote-visual-evidence/usbr75-p2.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.1.009",
+   "type": "concept",
+   "title": "تحرير المواصفات: خفّض التكلفة عن طريق الميكنة",
+   "body": "تحرير وتبسيط متطلبات مواصفات التبطين بالنسبة للخط والميل والتشطيب للتبطينات الصلبة شجّع ميكنة أكبر لمعدات التركيب، ونتج عنه تكاليف إنشاء أقل، وبالتالي عطاءات أقل. وبالطبع حصلت زيادة عامة في الأسعار تماشياً مع تكاليف الإنشاء الأخرى، لكن المقارنة بتفضل قائمة.",
+   "source_ref": "كود 75 · §I.2 · ص 2",
+   "quote": "have encouraged greater mechanization of placing equipment and resulted in lower construction costs",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "2",
+    "image": "docs/quote-visual-evidence/usbr75-p2.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.1.010",
+   "type": "number",
+   "title": "إلغاء حديد التسليح: توفير ١٠ إلى ١٥٪ من التكلفة الكلية",
+   "body": "توفير من ١٠ إلى ١٥ بالمئة في التكلفة الكلية نتج عن إلغاء حديد التسليح في التبطينات الخرسانية. واستثناءً في حالات محددة تكون فيها السلامة الإنشائية حتمية، حديد التسليح ما بقاش يُستخدم. وده قرار تصميمي له أثر اقتصادي مباشر على كل بطاقة خرسانة في المجلد.",
+   "source_ref": "كود 75 · §I.2 · ص 2",
+   "quote": "Savings of 10 to 15 percent in total cost have resulted from the elimination of reinforcement steel in concrete linings.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "2",
+    "image": "docs/quote-visual-evidence/usbr75-p2.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.1.011",
+   "type": "concept",
+   "title": "توحيد أشكال وأحجام القنوات: عرض قاعدة ٢ إلى ٦ أقدام",
+   "body": "توحيد أشكال وأحجام مقاطع القنوات، في حدود عرض قاعدة من ٢ إلى ٦ أقدام، ساعد في توحيد معدات القوالب المنزلقة اللي بتتطلب استثماراً رأسمالياً أقل، وده ساهم في تكاليف إنشاء أقل. وتوحيد تصميم القناة نتج عنه كذلك تكاليف تصميم أقل وإنجاز أسرع للتفاصيل الهندسية.",
+   "source_ref": "كود 75 · §I.2 · ص 2",
+   "quote": "within a base width of 2 to 6 feet, has aided in the standardization of slip-form equipment",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "2",
+    "image": "docs/quote-visual-evidence/usbr75-p2.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.1.012",
+   "type": "concept",
+   "title": "القوالب المنزلقة الموجَّهة بسطح ما تحت التبطين",
+   "body": "تطوير القوالب المنزلقة الموجَّهة بسطح ما تحت التبطين (subgrade-guided slip-forms) خلّى تبطين القنوات والترع الصغيرة بأنواع صلبة السطح — اللي كانت قبل كده محظورة اقتصادياً — مجدياً من ناحية التكلفة. والقوالب دي اتعمّدت بعد كده في تركيب تبطينات أسفلتية وخرسانة أسمنت بورتلاندي ومونة.",
+   "source_ref": "كود 75 · §I.2 · ص 2",
+   "quote": "has made it economically feasible to line small canals and laterals with hard-surface type linings which theretofore have been prohibitive in cost",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "2",
+    "image": "docs/quote-visual-evidence/usbr75-p2.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.1.013",
+   "type": "number",
+   "title": "الأغشية الأسفلتية المدفونة: أقل من نصف تكلفة أغلب التبطينات الصلبة",
+   "body": "أغشية الأسفلت المدفونة اتطوّرت وممكن تُنشأ من شرائح سابقة التصنيع، أو من أسفلت مستحلب ساخن يُرش في الموقع ويُغطى بطبقة حماية من تراب أو حصى، **بتكلفة أقل من نصف** تكلفة أغلب التبطينات صلبة السطح. وده الرقم اللي بيفسّر ليه الأغشية المدفونة بقت الخيار الشائع في مشاريع كتير.",
+   "source_ref": "كود 75 · §I.3 · ص 3",
+   "quote": "at a cost of less than one-half that of most hard-surface linings",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "3",
+    "image": "docs/quote-visual-evidence/usbr75-p3.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.1.014",
+   "type": "printed_caption",
+   "title": "الجدول ٢: تكلفة الإنشاء بالدولار للياردة المربعة",
+   "body": "الجدول ٢ (ص٣) بيدي تكلفة الإنشاء بالدولار للياردة المربعة حسب النوع. أمثلة: خرسانة أسمنت بورتلاندي غير مسلَّحة ٢ بوصة = ٢٫١١ · مسلَّحة ٤ بوصة = ٣٫١١ · خرسانة أسفلتية ٢ بوصة = ٢٫٣٠ · شوتكريت ½ بوصة غير مسلَّحة = ١٫٩٧ · بلوكات خرسانية سابقة التصنيع = ٣٫١٠ · تربة-أسمنت (نوع بلاستيكي ¾ إلى ٤ بوصة) = ١٫١٠ · تراب سميك مدكوك ١٢ بوصة = ٠٫٨٤ · بنتونيت-تربة مخلوط في الموقع = ٠٫٤٠ · بولي فينيل كلوريد ٨ ميل = ٠٫٦٧ · مواد إحكام محمولة بالمياه = ٠٫٢٥.",
+   "source_ref": "كود 75 · §I.2 · ص 3",
+   "quote": "Construction costs of canal linings based on bid prices",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "3",
+    "image": "docs/quote-visual-evidence/usbr75-p3.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.1.015",
+   "type": "number",
+   "title": "أساس أرقام الجدول ٢: عقد إنشاءات ١٩٥٦–١٩٦٠",
+   "body": "حواشي الجدول ٢ محدِّدة بدقة: التكاليف لعقد إنشاءات في الفترة ١٩٥٦–١٩٦٠، وما كانش فيه بيانات تكلفة عقود متاحة قبل ١٩٥٦–١٩٦٠. والتكلفة المعطاة لأعمال اتعملت قبل ١٩٥٦ كانت عموماً بقوى المشروع، وممكن ما تشملش إهلاك المعدات. وفيه تكلفة لتركيبات تجريبية بتعكس بحثاً حقلياً، وتكلفة مبنية على مقاطع قصيرة في محيط المنشآت. يعني أرقام الجدول مش كلها على نفس الأساس — ولازم ده يتقال مع أي رقم.",
+   "source_ref": "كود 75 · §I.3 · ص 3",
+   "quote": "Costs are for contract construction over period 1956-1960",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "3",
+    "image": "docs/quote-visual-evidence/usbr75-p3.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.1.016",
+   "type": "number",
+   "title": "مواد الإحكام المحمولة بالمياه: تقليل فوري متوسطه ٦٧٪ ويتضاءل بالوقت",
+   "body": "استخدام مواد الإحكام الكيميائية المحمولة بالمياه — اللي مادة الإحكام فيها بتنتقل بالمياه الجارية — بيبدو إنه بيفتح إمكانية وسيلة اقتصادية لتبطين المجاري المائية، وهو ملائم خصوصاً في الجنوب الغربي حيث القنوات والترع في استخدام مستمر. واتعمل عدد من التركيبات التجريبية، والتقليل الفوري في فواقد التسرب **متوسطه ٦٧ بالمئة**، والفوائد بتتضاءل بمرور الوقت. والتقييم الكامل ما اكتملش، لكن اتثبت إنه ممكن توفير مياه بمواد الإحكام دي بتكلفة معقولة.",
+   "source_ref": "كود 75 · §I.2 · ص 4",
+   "quote": "the immediate reduction in seepage losses averaged 67 percent, the benefits decreasing with time",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "4",
+    "image": "docs/quote-visual-evidence/usbr75-p4.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.1.017",
+   "type": "number",
+   "title": "أنابيب مصبوبة في الموقع بقطر ٢٤–٤٨ بوصة بتكلفة قريبة من التبطين",
+   "body": "استخدام أنبوب خرساني غير مسلَّح مصبوب في الموقع بدل التبطين لقي اهتماماً معتبراً في السنين الأخيرة. والنوعان: أنبوب يُبنى على جزأين (القاع أولاً ثم باقي الأنبوب)، وأنبوب يُبنى متجانساً في عملية واحدة بآلات مسجَّلة بتسير في خندق محفور مسبقاً. وبإحدى الطريقتين، اتبنى أنبوب بقطر ٢٤ إلى ٤٨ بوصة بتكلفة **أكثر قليلاً** من تكلفة إنشاء تبطين خرساني لقناة بنفس السعة.",
+   "source_ref": "كود 75 · §I.2 · ص 4",
+   "quote": "pipe having a diameter of 24 to 48 inches has been constructed for little more than it would have cost to construct concrete lining for a canal of equal capacity",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "4",
+    "image": "docs/quote-visual-evidence/usbr75-p4.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.1.018",
+   "type": "concept",
+   "title": "قياس الفواقد: التبطين اتحط في مقاطع أطول من اللازم",
+   "body": "تطوير مادة تبطين رخيصة بما يكفي لتبطين كل القنوات والترع على الأرجح مش هيتحقق أبداً. والاقتصاديات عادةً بتملي إن جهود التبطين تتركز على المجاري أو المقاطع الأكثر نفاذية، واللي بتستفيد أكتر من الجهد. لكن تحديد المقاطع الأكثر نفاذية كان دايماً مشكلة صعبة، وفي حالات كثيرة التبطينات اتحطت في مقاطع **أطول بكتير** من اللازم لأنه ما كانش ممكن عزل المقاطع الأكثر نفاذية. وتوفيرات معتبرة في تكلفة التبطين كانت ممكن تتحقق لو أمكن تحديد كمية ومصدر فواقد التسرب بدقة.",
+   "source_ref": "كود 75 · §I.2 · ص 4",
+   "quote": "in many instances linings have been placed in much longer reaches than necessary because it was not possible to isolate the more permeable sections",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "4",
+    "image": "docs/quote-visual-evidence/usbr75-p4.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.1.019",
+   "type": "example",
+   "title": "٢١٠٠ فدان غدقة اتهجرت ثم رجعت للزراعة بعد التبطين",
+   "body": "من التجارب المباشرة: في مشروع واحد، حوالي **٢١٠٠ فدان** من الأرض المزروعة بقت مغدقة بدرجة كبيرة بسبب التسرب من القنوات والترع لدرجة إنها اتهجرت. واتعملت مصارف مفتوحة كثيرة لكنها ما كانتش فعّالة بما يكفي، وظل كثير من الأرض الزراعية الجيدة مغدقاً، ومزارع كاملة — بما فيها الأقبية في بيوت المزارع — اتبهدلت بالتدريج بالغمر. وبعد التبطين في القنوات والترع الرئيسية، التسرب قل لدرجة إن الزراعة بقت ممكنة تاني في كثير من الحقول، والمصارف بتتردم والأرض اللي كانت مشغولة بيها بترجع للزراعة.",
+   "source_ref": "كود 75 · §I.3 · ص 4",
+   "quote": "some 2,100 acres of cultivated land had become so waterlogged by seepage from canals and laterals that it had to be abandoned",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "4",
+    "image": "docs/quote-visual-evidence/usbr75-p4.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.1.020",
+   "type": "example",
+   "title": "Fort Sumner وMilk River: السعة والسكة الحديد",
+   "body": "في مشروع Fort Sumner في نيو مكسيكو، السعة المحدودة لقناة واحدة خلّت توصيل مياه كافية عبر قنوات رملية غير مبطَّنة لخدمة مساحة المشروع مستحيلاً. وفي مشروع Milk River في مونتانا، تركيب التبطين ألغى مشكلة تسرب خطيرة كانت **بتهدد خط سكة حديد** بتشبُّع ما تحت التبطين لدرجة إن جسور النهر المجاور كانت بتنهار وتتساقط بشدة. المثالان بيوضحوا إن التبطين أحياناً مش توفير مياه، لكن حماية منشأة تالتة.",
+   "source_ref": "كود 75 · §I.3 · ص 5",
+   "quote": "the placement of a lining eliminated a serious seepage problem—one that was endangering a rail line",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "5",
+    "image": "docs/quote-visual-evidence/usbr75-p5.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.1.021",
+   "type": "concept",
+   "title": "المنافسة بين المواد خفّضت أسعار العطاءات",
+   "body": "تطوير أنواع جديدة من التبطين زوّد عدد المواد المتنافسة، وده حفّز تقليلاً في أسعار عطاءات العقود. يعني الفايدة مش بس في المادة الجديدة، لكن في إن وجود بدائل بيرفع قدرة الجهة على التفاوض.",
+   "source_ref": "كود 75 · §I.3 · ص 5",
+   "quote": "thereby stimulating a reduction of contract bid prices",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "5",
+    "image": "docs/quote-visual-evidence/usbr75-p5.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.1.022",
+   "type": "concept",
+   "title": "الدراسات المستقبلية: خمسة اتجاهات",
+   "body": "جهود المكتب المستمرة في برنامج التبطين منخفض التكلفة اتوجهت لخمسة اتجاهات: (١) تطوير أجهزة وإجراءات اختبار لتحديد وقياس فواقد التسرب بشكل اقتصادي أكتر ودقة أكبر · (٢) إجراءات إنشاء مبسَّطة ومواصفات لإنشاء أنواع معروفة من التبطين · (٣) تقييم حقلي على مدى سنين لتحديد الخدمة اللي بتقدمها الأنواع المختلفة · (٤) متابعة التطورات الجديدة في الأسفلتات والبوليمرات والمواد المرتبطة · (٥) البحث عن مواد إحكام محسَّنة كأكثر وسيلة اقتصادية لتوفير تبطينات أعم وأكثر إحكاماً.",
+   "source_ref": "كود 75 · §I.4 · ص 5",
+   "quote": "Search will be continued for improved sealants as the most economical means of providing more universal linings and watertight canals and laterals",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "5",
+    "image": "docs/quote-visual-evidence/usbr75-p5.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.1.023",
+   "type": "concept",
+   "title": "مواصفات مادة الإحكام المثالية في صياغة ١٩٦٢",
+   "body": "الصياغة المبكرة لمواصفات مادة الإحكام المثالية: مادة **منخفضة التكلفة، وفعّالة، ودائمة، وسهلة التطبيق**. ومن الأنواع المختلفة، مواد الإحكام الكيميائية بتبان الأكثر وعْداً. والمكتب التمس مساعدة المحققين التقنيين والعلميين في العالم في أبحاث استكشافية لتطوير مواد إحكام محمولة بالمياه محسَّنة، وكجزء من الجهد ده اتجمّعت كل البيانات المعروفة عن الموضوع في مجلد مرجعي واحد اتوزّع على نطاق واسع.",
+   "source_ref": "كود 75 · §I.4 · ص 5",
+   "quote": "The ideal sealant would be one which is low in cost, effective, durable, and easily applied",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "5",
+    "image": "docs/quote-visual-evidence/usbr75-p5.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  }
+ ]
+}

@@ -1,0 +1,581 @@
+{
+ "volume": 14,
+ "chapter": "ch11",
+ "order": 11,
+ "kicker": "",
+ "title_ar": "وسائل أخرى للتحكم في التسرب",
+ "title_en": "",
+ "count": 38,
+ "cards": [
+  {
+   "unit_id": "V14.11.001",
+   "type": "concept",
+   "title": "الباب الثامن: وسائل أخرى للتحكم في التسرب",
+   "body": "بالإضافة للوسائل والطرق والمواد اللي اتشرحت في الأبواب السابقة، المكتب استخدم مواد وإجراءات أخرى، منفردة أو مجتمعة، لتقليل التسرب من أنظمة الري، ولتثبيت تبطين قائم، أو كبديل عن التبطين. الوسائل دي ما انتشرتش على نطاق واسع بسبب عيوب زي التكلفة العالية، وقصر العمر، وضيق مجال التطبيق، أو نقص التطوير. ومع ذلك اُعتُبرت واستُخدمت تجريبياً، وبتُعرض باختصار.",
+   "source_ref": "كود 75 · §VIII.55 · ص 119",
+   "quote": "These methods and procedures have not become widely used because of some disadvantages such as high cost, short life, narrow field application, or lack of development.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "119",
+    "image": "docs/quote-visual-evidence/usbr75-p119.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.002",
+   "type": "concept",
+   "title": "حقن الأسفلت: شقوق ووصلات وقنوات مسامية في الصخر والحصى والرمل",
+   "body": "في حقن الأسفلت، يُحقن أسفلت مستحلب أو سائل ساخن في شقوق ووصلات وقنوات مسامية موجودة في تكوينات صخرية، أو شيل مفتَّت، أو حصى، أو رمل، أو مواد أخرى منفذة للماء. ويُدخَل بضغوط تصل إلى ١٠٠ رطل لكل بوصة مربعة عبر مواسير تُحفَر أو تُدَقّ في المنطقة المنفذة، والأسفلت بيتدفع للانتقال لمسافات طويلة نسبياً.",
+   "source_ref": "كود 75 · §VIII.56(a) · ص 119",
+   "quote": "Introduced under pressures as high as 100 pounds per square inch through pipes drilled or driven into the permeable area",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "119",
+    "image": "docs/quote-visual-evidence/usbr75-p119.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.003",
+   "type": "example",
+   "title": "تجربة يوما ١٩٤٧: تقليل جزئي وتحجُّر الأسفلت بمرور الوقت",
+   "body": "تجربة واحدة لوسائل الحقن للتحكم في التسرب عبر جسر رملي منفذ اتعملت على قناة في مشروع يوما، أريزونا، سنة ١٩٤٧. اتحفرت فتحات في الجسر على مسافات حوالي ٥ أقدام، ودُفِع زيت من نوع أسفلتي في مادة الجسر. البيانات غير المكتملة من التجربة بتشير إلى إنه اتحقق بعض تقليل التسرب، لكن هجرة الأسفلت بمرور الوقت حدّت من فاعلية العملية.",
+   "source_ref": "كود 75 · §VIII.56(a) · ص 119",
+   "quote": "some seepage reduction was accomplished but that migration of the asphalt with time has limited the effectiveness of the operation",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "119",
+    "image": "docs/quote-visual-evidence/usbr75-p119.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.004",
+   "type": "concept",
+   "title": "حقن الأسفلت في الجسور عموماً مكلف وغير عملي على نطاق واسع",
+   "body": "طريقة مسجَّلة ببراءة اختراع طوّرها منتج بترول من الساحل الغربي، باستخدام مستحلبات أسفلت خاصة وعوامل تكسير، يُقال إنها استُخدمت بنجاح في حقن مجاري مائية حصوية تحت سطح الأرض لمنع التدفقات تحت السطحية، ويُقال إنها أرخص وأكثر فاعلية من جدران الخوازيق المعدنية المستخدمة عادةً. لكن عموماً حقن الأسفلت بالطريقة دي مكلف، ويبدو غير عملي للتحكم الواسع في التسرب من القنوات.",
+   "source_ref": "كود 75 · §VIII.56(a) · ص 119",
+   "quote": "In general, however, asphalt injection in this manner is costly and appears to be impractical for the large scale control of seepage in canals.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "119",
+    "image": "docs/quote-visual-evidence/usbr75-p119.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.005",
+   "type": "concept",
+   "title": "حقن رواسب الطين والبنتونيت: ملء الفراغات والشقوق",
+   "body": "المكتب وجهات أخرى حقنت رواسب ترابية ورواسب بنتونيت في القنوات والخزانات في محاولة لملء الفراغات والشقوق في المواد المفككة وتقليل التسرب. وفي ١٩٥٣ حقن المكتب رواسب طين رملي في فراغات وبحيرات صخرية كبيرة حول وفوق نفق رقم ٥ على قناة Conchas، مشروع Tucumcari، نيو مكسيكو. ويبدو إن العملية ملأت الفراغات والتجاويف بنجاح، لأن هبوط السطح فوق النفق — اللي كان مشكلة قديمة — توقف.",
+   "source_ref": "كود 75 · §VIII.56(b) · ص 119",
+   "quote": "Apparently the process successfully filled these voids and cavities, because settlement of the surface above the tunnel, which had long been a problem, stopped.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "119",
+    "image": "docs/quote-visual-evidence/usbr75-p119.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.006",
+   "type": "concept",
+   "title": "رواسب الطين تنفع في التجاويف الكبيرة وتفشل في المسامية الدقيقة",
+   "body": "خبرة المكتب بتشير إلى إن رواسب الطين فعّالة في ملء التجاويف الكبيرة، مع احتمال بعض التماسك البسيط للمواد المفككة. لكن فاعلية البنتونيت ورواسب الطين في سدّ الفراغات الأدق وتقليل التسرب كانت محدودة. وده الفرق الجوهري بين وسيلة تُغلق تجويفاً ووسيلة تُغلق مسامية.",
+   "source_ref": "كود 75 · §VIII.56(b) · ص 119",
+   "quote": "the effectiveness of bentonite and soil slurries in plugging finer voids and reducing seepage has been limited",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "119",
+    "image": "docs/quote-visual-evidence/usbr75-p119.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.007",
+   "type": "example",
+   "title": "قناة Madera ١٩٥٦–٧: طين الحفر الغليظ منع انتشار البنتونيت",
+   "body": "في ١٩٥٦ و١٩٥٧ حقن المكتب بنتونيت ورواسب طينية أخرى في جسر ترابي على قناة Madera في مشروع Central Valley، كاليفورنيا، بنجاح ظاهري ضعيف. طين الحفر الغليظ المستخدم في حفر فتحات الحقن قيّد بشدة الحركة الجانبية لرواسب البنتونيت، والفتحات ما كانتش متقاربة بما يكفي لإنتاج ستارة حقن مستمرة.",
+   "source_ref": "كود 75 · §VIII.56(b) · ص 119",
+   "quote": "the thick drilling mud used in drilling the grout holes greatly restricted the lateral movement of the bentonite slurry",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "119",
+    "image": "docs/quote-visual-evidence/usbr75-p119.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.008",
+   "type": "example",
+   "title": "Kittitas (ياكيما): تقليل فوري لكن أجزاء ظلت مبتلة",
+   "body": "في تجربة أخرى، رواسب بنتونيت محقونة في جسور القناة الجنوبية لشعبة Kittitas قرب ياكيما، واشنطن، بدت إنها قللت التسرب فوراً بعد الحقن، لكن بعض قطاعات القناة ظلت مبتلة. ويُعتقد إن ستارة الحقن غالباً ما امتدتش بعمق كافٍ في المناطق المبتلة دي.",
+   "source_ref": "كود 75 · §VIII.56(b) · ص 119",
+   "quote": "appeared to have reduced seepage immediately after the injection, but some sections of the canal bank remained wet",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "119",
+    "image": "docs/quote-visual-evidence/usbr75-p119.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.009",
+   "type": "example",
+   "title": "Altus، أوكلاهوما ١٩٤٢: توقف أغلب التسرب لسنتين على الأقل",
+   "body": "المكتب حقن رواسب بنتونيت في جسر خزان وأساس حصوي في مشروع Altus في أوكلاهوما سنة ١٩٤٢. فوراً بعد الحقن ولمدة سنتين على الأقل، بدا إن جزءاً كبيراً من التسرب توقف؛ وما اتعملتش مشاهدات لاحقة. وفي الحالات دي كان جلخ البنتونيت يُضخ في فراغات مفتوحة كبيرة في الجسر وفي حصى مفتوح في الأساس.",
+   "source_ref": "كود 75 · §VIII.56(b) · ص 119",
+   "quote": "a large portion of the seepage appeared to have stopped; later observations have not been made",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "119",
+    "image": "docs/quote-visual-evidence/usbr75-p119.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.010",
+   "type": "example",
+   "title": "قناة Casper ١٩٥٢: التحسن رجع بعد سنة بسبب الجبس في التربة",
+   "body": "في ١٩٥٢ حقن المكتب رواسب بنتونيت في جسور قناة Casper على مشروع Kendrick في وايومينغ. ورغم إن التسرب قل بدرجة معتبرة بعد سنة من الحقن، فإنه رجع إلى حد كبير. وكثير من الزيادة دي بعد السنة الأولى اُنسب إلى التفاعل الكيميائي بين البنتونيت والجبس في التربة.",
+   "source_ref": "كود 75 · §VIII.56(b) · ص 120",
+   "quote": "This much of this increase in seepage after the first year was attributed to the chemical action between the bentonite and the gypsum in the soil.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "120",
+    "image": "docs/quote-visual-evidence/usbr75-p120.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.011",
+   "type": "concept",
+   "title": "حد البنتونيت: ما ينفعش يُدفع في تربة ناعمة الحبيبات",
+   "body": "الخبرات اللي اتشرحت بتشير إلى إنه صعب جداً الحقن بالبنتونيت بفاعلية إلا لو فراغات التربة كبيرة بما يكفي لحركة جزيئات البنتونيت. وبالتالي، البنتونيت ما ينفعش يُدفع قسراً في كتلة تربة ناعمة الحبيبات لتطوير ستارة حقن فعّالة، إلا لو فيه فراغات أو شقوق كبيرة متصلة.",
+   "source_ref": "كود 75 · §VIII.56(b) · ص 120",
+   "quote": "bentonite cannot easily be forced into a fine-grained soil mass to develop an effective grout curtain, unless large, connected voids or cracks are present",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "120",
+    "image": "docs/quote-visual-evidence/usbr75-p120.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.012",
+   "type": "concept",
+   "title": "حقن تحت التبطين الخرساني: فتحات ١½ بوصة على مسافات ٦ أو ٨ أقدام",
+   "body": "حقن تبطين القنوات الخرساني القديم بملاط أسمنت بورتلاندي أو أسفلت — رغم إنه مش إجراء تبطين بالمعنى الحرفي — مهم كوسيلة اقتصادية لإعادة تأهيل التبطين. والطريقة شبيهة بحقن تحت رصف الطرق والمطارات: فتحات قطرها ١½ بوصة عادةً، على مسافات ٦ أو ٨ أقدام، تُعدَّل حسب نمط الشقوق والوصلات، تُحفَر خلال التبطين الخرساني في المنطقة المطلوب حقنها.",
+   "source_ref": "كود 75 · §VIII.57 · ص 120",
+   "quote": "holes, usually 1½ inches in diameter on 6- or 8-foot centers and adjusted to crack and joint patterns, are drilled through the concrete lining",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "120",
+    "image": "docs/quote-visual-evidence/usbr75-p120.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.013",
+   "type": "concept",
+   "title": "حقن الأسفلت تحت التبطين: أهداف وأسلوب التشغيل",
+   "body": "لما يُستخدم أسمنت أسفلت ساخن كحاقن، بيتضخ بضغط متوسط من موزِّعات عبر خرطوم معدني مرن ومسدس أسفلت داخل فتحات الحفر. وبهذه الطريقة الأسفلت بيتدفع لمسافة ٥ إلى ٩ أو أكثر من ٤٠ قدماً تحت التبطين من نقطة الحقن. وأهداف النظام: ملء كل الوصلات وقنوات المياه تحت التبطين، وتقليل التسرب بحقن الأسفلت تحت ضغط متوسط عبر أغلب فتحات الحفر بدون رفع التبطين بدرجة ملحوظة.",
+   "source_ref": "كود 75 · §VIII.57(a) · ص 120",
+   "quote": "to fill all joints and water channels under the lining and to minimize leakage by the injection of asphalt under moderate pressure through most of the drill holes without appreciable lifting of the lining",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "120",
+    "image": "docs/quote-visual-evidence/usbr75-p120.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.014",
+   "type": "example",
+   "title": "Riverton وYakima Ridge ١٩٤٩–٥٠: تحسن واضح لكن تسرب باقٍ",
+   "body": "منطقتان بتبطين خرساني قديم متشقق وضعيف الإسناد على قناة في مشروع Riverton، وايومينغ، وامتداد ١٠٠٠ قدم من قناة Yakima Ridge في واشنطن، اتعملهما حقن أسفلتي في ١٩٤٩ و١٩٥٠. الفوائد المؤكدة ظاهرة، خصوصاً في مشروع Riverton، لكن بعض التسرب بيفضل مستمراً من تبطين Yakima Ridge. ويُحتمل إن طول القطاع المعالَج في ياكيما ما شملش كل مناطق التسرب، وإن تسرباً لاحقاً ممكن يكون بيحصل بعد نهاية القطاع المحقون.",
+   "source_ref": "كود 75 · §VIII.57(a) · ص 121",
+   "quote": "Possibly the length of section treated at Yakima did not include all the leaking areas, and subsequent leakage may be occurring beyond the end of the underscaled section.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "121",
+    "image": "docs/quote-visual-evidence/usbr75-p121.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.015",
+   "type": "number",
+   "title": "تكلفة حقن الأسفلت: ١–٥ جالون/ياردة مربعة و١–٢ دولار/ياردة مربعة",
+   "body": "من ١ إلى ٥ جالونات أسفلت مطلوبة عادةً لكل ياردة مربعة، والتكلفة المعتادة للعملية تتراوح من ١ إلى ٢ دولار لكل ياردة مربعة من التبطين شاملة الحفر والأسفلت والتطبيق. والأسفلت السائب المناسب للاستخدام ده تكلفته حوالي ٠٫٠٨٥ دولار للجالون. الرقمان لازم يتقروا مع بعض: الجالونات هي الكمية، والدولار هو تكلفة العملية كاملة.",
+   "source_ref": "كود 75 · §VIII.57(a) · ص 121",
+   "quote": "the usual cost of this treatment varies from $1 to $2 per square yard of lining for drilling, asphalt, and application",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "121",
+    "image": "docs/quote-visual-evidence/usbr75-p121.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.016",
+   "type": "concept",
+   "title": "ميزة الحقن الأسفلتي: إصلاح في ساعات في حالات الطوارئ",
+   "body": "حقن الأسفلت تحت التبطين وجد إنه ذو ميزة خاصة في التحكم في التسرب في حالات الطوارئ، لأن كثير من التبطينات قريبة من مصادر أسفلت متاحة، والإصلاح ممكن يبدأ ويكتمل في غضون ساعات قليلة. وكمان اتحقق إنه مجدٍ لتصحيح التسرب في القنوات اللي بتحمل مياه لأغراض توليد الطاقة، حيث فترات انقطاع التوليد الطويلة ما يمكنش تحمّلها.",
+   "source_ref": "كود 75 · §VIII.57(a) · ص 121",
+   "quote": "since many linings are close to available sources of asphalt and the repair may frequently be started and completed within a matter of a few hours",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "121",
+    "image": "docs/quote-visual-evidence/usbr75-p121.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.017",
+   "type": "concept",
+   "title": "ملاط الأسمنت البورتلاندي: خلطات وحذر من رفع التبطين",
+   "body": "ملاط الأسمنت البورتلاندي اُستخدم كذلك في الحقن تحت التبطين. الخلطات عموماً بتتكون من جزء أسمنت بورتلاندي إلى ٥ أو ٦ أجزاء رمل ناعم، أو إلى ٣ أو ٤ أجزاء تربة طميية تُغرَبل فوق شبكة سلكية. و٢٪ بنتونيت اُستخدم في بعض الملاطات. والملاطات ما ينفعش تُوضع تحت ضغط هيدروليكي كبير كفاية لرفع التبطين وخلق شقوق إضافية. ولضمان تغطية كاملة تحت التبطين وتخفيف ضغوط الضخ، تُحفَر فتحات قطرها ١½ بوصة تقريباً على مسافات ٥ إلى ١٠ أقدام.",
+   "source_ref": "كود 75 · §VIII.57(b) · ص 121",
+   "quote": "The slurries should not be placed under hydraulic pressure great enough to lift the lining and create additional cracks.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "121",
+    "image": "docs/quote-visual-evidence/usbr75-p121.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.018",
+   "type": "concept",
+   "title": "جدران القطع: أسفلت أو خرسانة أو فيلم بلاستيك في خندق عبر منطقة التسرب",
+   "body": "جدران القطع (cutoff walls) بأَسفلت أو خرسانة أسمنت بورتلاندي أو فيلم بلاستيك استُخدمت بنجاح في اعتراض والتحكم في التسرب عبر قنوات هروب، زي اللي بينتج عن جذور أشجار متحللة في الجسور أو طبقات صخرية أفقية منفذة موجودة في أو أسفل حفر القناة. والجدران دي بتتبني بالحفر عبر منطقة التسرب.",
+   "source_ref": "كود 75 · §VIII.58 · ص 122",
+   "quote": "These walls are constructed by trenching through the leakage area.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "122",
+    "image": "docs/quote-visual-evidence/usbr75-p122.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.019",
+   "type": "concept",
+   "title": "جدار قطع الأسفلت: ناجح عند الآخرين ومرفوض داخلياً لأنه أغلى وأقل مرونة",
+   "body": "لما يُستخدم الأسفلت، عادةً يكون قطراناً، ويُخلط بالتربة المستخرجة من الخندق أو بمادة مختارة، ثم يُردَم الخندق بالمادة المخلوطة ويُرص جيداً. ورغم إن الطريقة دي استُخدمت خارج المكتب بنتائج مُرضية تماماً، فإن المكتب ما استخدمش طريقة جدار القطع الأسفلتي لأنه أغلى وأقل قابلية للتكيف مع الظروف المختلفة من الوسائل الأخرى. لكن جدران القطع ممكن تخدم احتياجات حالات غير عادية في التحكم في التسرب.",
+   "source_ref": "كود 75 · §VIII.58 · ص 122",
+   "quote": "the Bureau has not availed itself of the asphalt cutoff method of seepage control because it is more expensive and less adaptable to various conditions",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "122",
+    "image": "docs/quote-visual-evidence/usbr75-p122.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.020",
+   "type": "example",
+   "title": "جدار قطع بلاستيكي في Boise: فيلم ٨ ميل و٢٨ قدم عمق",
+   "body": "تركيب ناجح باستخدام فيلم بولي فينيل أسود سماكة ٨ ميل اتعمل على الجانب المنحدر من قناة في مشروع Boise، أيداهو. اتحفر خندق طوله حوالي ٤٠٠ قدم بعمق ٢٨ قدم لاعتراض طبقة طينية غير منفذة. الفيلم — اللي اتصنع وسُلّم في قطعة واحدة طولها ٤٠٠ قدم وعرضها ٣٠ قدم — اتحط في الخندق واتثبَّت من أعلى ومن أسفل، وبعدين اتغطى بردم الخندق. الطريقة أثبتت نجاحها في إيقاف التسرب في المنطقة الموضعية دي، والتكلفة المقارنة للتبطينات هي العامل اللي يحكم.",
+   "source_ref": "كود 75 · §VIII.58 · ص 122",
+   "quote": "A trench about 400 feet long was excavated by dragline to a depth of 28 feet to intercept an impervious clay stratum.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "122",
+    "image": "docs/quote-visual-evidence/usbr75-p122.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.021",
+   "type": "concept",
+   "title": "أنابيب خرسانية مصبوبة في الموقع بديل عن القناة المبطَّنة",
+   "body": "عدة أحياء ري خاصة في وادي San Joaquin بكاليفورنيا بتبني أنابيب خرسانية مصبوبة في الموقع من سنين. والأنبوب يُستخدم عموماً بدل القنوات المبطَّنة أو غير المبطَّنة لتوصيلات المزارع حتى حوالي ١٥ قدم مكعب/ثانية، لما تكون تكلفة إنشاء الأنبوب مساوية أو أقل من تكلفة القناة المبطَّنة.",
+   "source_ref": "كود 75 · §VIII.59 · ص 122",
+   "quote": "The pipe is generally used in lieu of lined or unlined canals for farm deliveries up to about 15 second-feet",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "122",
+    "image": "docs/quote-visual-evidence/usbr75-p122.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.022",
+   "type": "number",
+   "title": "أقطار الأنابيب: ٢٤ إلى ٤٨ بوصة، وضغوط ٥ إلى ٨ أقدام",
+   "body": "ضغوط التشغيل المتوسطة المستخدمة في الأنبوب بتتراوح من ٥ إلى ٨ أقدام. وأقطار الأنابيب الداخلية المستخدمة ٢٤ و٣٠ و٣٦ و٤٢ و٤٨ بوصة، ومشروع Salt River في أريزونا اقترح إنشاء أنبوب بقطر ٥٤ بوصة. والأنابيب بقطر ٤٢ بوصة أو أكثر أصعب في الإنشاء، وده بيرفع التكلفة. والأنابيب بقطر ٢٤ إلى ٤٢ بوصة هي الأكثر استخداماً.",
+   "source_ref": "كود 75 · §VIII.59 · ص 122",
+   "quote": "The average pressure heads used in the pipe range from 5 to 8 feet.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "122",
+    "image": "docs/quote-visual-evidence/usbr75-p122.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.023",
+   "type": "concept",
+   "title": "إنشاء على جزئين: قاع نصف دائري بقوالب ثم النصف العلوي",
+   "body": "طريقة الإنشاء على جزأين: تثبيت الخط والميل، حفر خندق بباكور أو آلة حفر، وتشكيل قاع الخندق على شكل نصف دائري. بعدين تُصبّ الخرسانة في قاع الخندق، ويُشكَّل القاع بقارب أو قالب صلب نصف دائري مسحوب برافعات أو تراكتورات، ويُعطى سطحه تشطيباً بمالج صلب. وبعد إكمال القاع، يُركَّب النصف العلوي، ويفضَّل قبل تصلُّد خرسانة القاع: ألواح خشبية ضيقة (عادةً ١×٤ بوصة) تُوضَع طولياً على القاع كمسار تحمُّل وقاعدة لخشب الدعم.",
+   "source_ref": "كود 75 · §VIII.59(a) · ص 123",
+   "quote": "the invert formed by a “boat” or semicircular steel form towed by suitable winches or tractors",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "123",
+    "image": "docs/quote-visual-evidence/usbr75-p123.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.024",
+   "type": "concept",
+   "title": "قوالب النصف العلوي: ألواح فولاذ أو ألومنيوم ٣ أو ٤ أقدام",
+   "body": "القوالب المستخدمة للنصف العلوي عادةً أطوال ٣ أو ٤ أقدام من صاج فولاذي ٢٠ جيج أو أتقل، أو ألومنيوم، مقطعية دائرية. والجزء الخارجي من النصف العلوي بيتشطّب يدوياً بشكل خشن. وفي الشكل ٦٣: القالب في وضعه لصبّ القطاع العلوي ٢١٠°، وبعد حوالي ساعة من تثبيت القاع تُوضَع أطوال ٣ أقدام من صاج ١٦ جيج مع ناشر ودعامات.",
+   "source_ref": "كود 75 · §VIII.59(a) · ص 124",
+   "quote": "These forms, usually 3- or 4-foot lengths of 20-gage or heavier sheet steel or aluminum, circular in section",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "124",
+    "image": "docs/quote-visual-evidence/usbr75-p124.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.025",
+   "type": "concept",
+   "title": "الأنبوب المتجانس: قالب متحرك في عملية واحدة",
+   "body": "طريقة إنشاء أنبوب خرساني غير مسلَّح مصبوب في الموقع بشكل متجانس، باستخدام قالب متحرك يمكن بيه إنشاء الأنبوب في عملية واحدة، طوّرها مقاول في كاليفورنيا. والمكتب جرّب أول مرة النوع ده من الأنابيب على مشروع Orland، كاليفورنيا، سنة ١٩٥٤، منشئاً conduit خرساني بقطر ٣٦ و٤٨ بوصة. وتابع كذلك التركيبات على مشروع Salt River، أريزونا، حيث الاستخدام الواسع مستمر للأنبوب المتجانس لأنظمة الترع بواسطة Salt River Valley Water Users' Association.",
+   "source_ref": "كود 75 · §VIII.59(b) · ص 124",
+   "quote": "The Bureau first experimented with this type of pipe on the Orland project, California, in 1954, constructing 36- and 48-inch-diameter concrete conduit.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "124",
+    "image": "docs/quote-visual-evidence/usbr75-p124.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.026",
+   "type": "concept",
+   "title": "آلة الأنبوب المتجانس: زحافة فولاذية تحمل القوالب والهزّاز",
+   "body": "إنشاء الأنبوب بيتم بزحافة فولاذية بتلائم الخندق المحفور بدقة. وعلى الزحافة: قالب داخلي، وقالب علوي خارجي، وقادوس، والمعدات التشغيلية اللازمة بما فيها محرك بنزين ومضخة هيدروليكية ومعدات تبطيط واهتزاز وأسطوانة كابل. ومحرك البنزين بيدير المضخة الهيدروليكية اللي بتشغّل هزّازاً هيدروليكياً ورافعة هيدروليكية لتحريك الزحافة. والقالب الداخلي والقالب العلوي والقادوس مجموعة واحدة مثبَّتة على الزحافة بمفصلات للسماح للقوالب بمناورة المنحنيات في الاستقامة.",
+   "source_ref": "كود 75 · §VIII.59(b) · ص 125",
+   "quote": "On the sled are mounted an inside form; an outside top form; a hopper; and the necessary operating machinery",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "125",
+    "image": "docs/quote-visual-evidence/usbr75-p125.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.027",
+   "type": "number",
+   "title": "قوس القالب ثلثا المحيط، وتفاصيل الشكل ٦٣",
+   "body": "قوس القوالب حوالي ثلثي محيط الدائرة، وقوالب متحركة بأحجام مختلفة مطلوبة لكل قطر أنبوب مقابل. والقوالب القابلة للطي تُغذّى في مقدمة مجموعة القادوس، وتُربَط معاً بخطافات في أعلى القالب وتُدعَم بعلامات استناد على القاع. وفي الشكل ٦٣: أول دفعة خرسانة على القوالب رطبة، بانهيار يصل إلى ٦ أو ٨ بوصات، وتُدَكّ جيداً فوق خرسانة القاع على جانبي الأنبوب لمنع وصلة باردة راشحة، وباقي الخرسانة بانهيار ٢ إلى ٣ بوصات، وكل الخرسانة تحتوي ٦٠٪ رمل و٦ أكياس أسمنت لكل ياردة مكعبة.",
+   "source_ref": "كود 75 · §VIII.59(b) · ص 125",
+   "quote": "The arc of the forms is approximately two-thirds of the circumference of the circle",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "125",
+    "image": "docs/quote-visual-evidence/usbr75-p125.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.028",
+   "type": "concept",
+   "title": "قالب من قماش البالون: أنبوب هوائي بضغط ٤ أرطال/بوصة مربعة",
+   "body": "تطوير أحدث في إنشاء الأنابيب الخرسانية غير المسلَّحة المصبوبة في الموقع: مصنِّع آخر قدّم آلة لتصنيع الأنبوب مشابهة لما اتوصف فوق، لكن بدل قوالب الفولاذ لدعم الجزء العلوي من الأنبوب، التطوير الجديد بيستخدم أنبوباً من قماش بالون يُنفَخ هوائياً بضغط حوالي ٤ أرطال لكل بوصة مربعة. والطريقة دي اتعرضت كذلك على مشروع Salt River (الشكل ٦٧).",
+   "source_ref": "كود 75 · §VIII.59(b) · ص 125",
+   "quote": "utilizes a tube of balloon cloth inflated pneumatically with about 4 pounds per square inch of pressure",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "125",
+    "image": "docs/quote-visual-evidence/usbr75-p125.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.029",
+   "type": "concept",
+   "title": "ميزة الأنبوب المتجانس: إلغاء الوصلة الباردة",
+   "body": "الأنبوب المتجانس، اللي بيتصب في عملية واحدة، بيتجنب التكوين المحتمل لوصلات باردة بين القاع والقطاعات العلوية للأنبوب حيث تُوضَع على جزأين. وده مكسب إنشائي حقيقي، لأن الوصلة الباردة هي مستوى الضعف في الأنبوب المصبوب على جزأين.",
+   "source_ref": "كود 75 · §VIII.59(b) · ص 125",
+   "quote": "avoids the possible formation of cold joints between the invert and upper sections of the pipe",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "125",
+    "image": "docs/quote-visual-evidence/usbr75-p125.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.030",
+   "type": "number",
+   "title": "حدود الأنبوب المصبوب في الموقع: ١٥ قدم ضغط ولا يُوصى به فوق كده",
+   "body": "كل الأنابيب الخرسانية غير المسلَّحة المصبوبة في الموقع لها حدودها، والكلام ده ينطبق على الأنبوب المتجانس كذلك. فهو مش منافس في نواحٍ كثيرة للأنبوب سابق التصنيع. وحتى الآن، الأنبوب المصبوب في الموقع اُعتُبر أساساً كبديل لتبطين القنوات في الترع الصغيرة حيث الضغط الهيدروليكي لا يتجاوز ١٥ قدماً. وهو غير موصى به للاستخدام تحت ضغط هيدروليكي أعلى، ولا كبديل للأنبوب الخرساني المسلَّح سابق التصنيع حيث التحميل الخارجي عالي والصدمات — زي صدمات المرور الثقيل — متوقعة.",
+   "source_ref": "كود 75 · §VIII.59(b) · ص 126",
+   "quote": "It is not recommended for use under higher hydraulic pressure nor as a replacement for conventional precast reinforced concrete pipe where external loading will be high, and shock, such as that from heavy traffic, is likely to be encountered.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "126",
+    "image": "docs/quote-visual-evidence/usbr75-p126.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.031",
+   "type": "printed_caption",
+   "title": "الشكل ٦٢: حفر ٣٦ بوصة في تربة رملية طميية وتركيب القاع",
+   "body": "الشكل ٦٢ يعرض ثلاث مراحل لتركيب الجزء السفلي من أنبوب خرساني غير مسلَّح مصبوب في الموقع بقطر ٣٦ بوصة: (أ) حفر الخندق في تربة رملية طميية على مرورين بحفّار بشفرات دوّارة صنعه مقاول محلي · (ب) تركيب وتشكيل قطاع القاع بزاوية ١٥٠°، رجل واحدة بتشد «القارب» ورجل تانية بتشكّل الصخر من جنب لجنب بأقدامها · (ج) مُنهٍّ بيشتغل على عيوب الرصّ في خرسانة القاع وبيماكس السطح.",
+   "source_ref": "كود 75 · §VIII.59(a) · ص 123",
+   "quote": "shaping of the bottom of the trench to a semicircular shape",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "123",
+    "image": "docs/quote-visual-evidence/usbr75-p123.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.032",
+   "type": "printed_caption",
+   "title": "الشكل ٦١: ستارة قطع بلاستيكية تجريبية في قناة Boise",
+   "body": "الشكل ٦١ رسم تخطيطي لتركيب تجريبي لستارة قطع بلاستيكية في خندق محفور على قناة في مشروع Boise، أيداهو (Lower Cost Canal Lining Program، المنطقة ١). الرسم بيوضح منسوب المياه الطبيعي، والقناة الشرقية عند محطة ٧٥ تقريباً بتصميمها الأصلي، والحفارة بكابل بقادوس ياردة مكعبة، والستارة البلاستيكية القاطعة، والطبقة الطينية، والمسافة ٢٨ قدماً تقريباً لعمق الخندق.",
+   "source_ref": "كود 75 · §VIII.58 · ص 122",
+   "quote": "An experimental installation of a plastic cutoff curtain in an excavated trench along a canal of the Boise project, Idaho.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "122",
+    "image": "docs/quote-visual-evidence/usbr75-p122.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.033",
+   "type": "printed_caption",
+   "title": "الشكل ٦٤: آلة أنبوب خرساني متجانس غير مسلَّح",
+   "body": "الشكل ٦٤ عنوانه المطبوع «A monolithic unreinforced concrete pipe machine» — آلة أنبوب خرساني متجعل غير مسلَّح. والنص على نفس الصفحة (ص١٢٥) بيقول إن إنشاء الأنبوب بيتم بـ«steel sled» (الشكلان ٦٤ و٦٥)، وإن قوس القوالب حوالي **تلتين محيط الدائرة**، وإن قوالب متحركة بأحجام مختلفة مطلوبة لكل قطر أنبوب. تصحيح: الاقتباس السابق كان مضيفاً «in operation in an excavated trench» وهي عبارة مش مطبوعة في العنوان — اتشالت.",
+   "source_ref": "كود 75 · §VIII.59(b) · ص 125",
+   "quote": "A monolithic unreinforced concrete pipe machine.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "125",
+    "image": "docs/quote-visual-evidence/usbr75-p125.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.034",
+   "type": "number",
+   "title": "حدود الأنبوب المصبوب: الحد الأدنى بسبب عامل جوّه الأنبوب",
+   "body": "الحد الأدنى لحجم الأنبوب المصبوب في الموقع بالقوالب الفولاذية محكوم بضرورة وجود عامل جوّه الأنبوب لتثبيت وفك دعامات القوالب الداخلية. والحد الأقصى العملي لحجم الأنبوب هيعتمد بلا شك على الأداء وكذلك على القدرة التنافسية مع أنواع أخرى من الأنابيب أو تبطين القنوات. ومصنِّع واحد للآلة المسجَّلة بيقول إن أنبوب بقطر ٦٠ بوصة أو أكبر عملي من ناحية المعدات والإجراءات.",
+   "source_ref": "كود 75 · §VIII.59(c) · ص 127",
+   "quote": "The minimum size of cast-in-place pipe that can be constructed with the steel forms is controlled by the necessity for a workman inside the pipe to set and remove the supports for the interior forms.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "127",
+    "image": "docs/quote-visual-evidence/usbr75-p127.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.035",
+   "type": "number",
+   "title": "الأنبوب مش اقتصادي في رمل غير متماسك: خندق بجوانب رأسية",
+   "body": "الأنبوب المصبوب في الموقع مش اقتصادي في تربة زي الرمل اللي مش مستقرة بما يكفي لتحافظ على خندق بجوانب رأسية ثابتة. والمقاطع القصيرة من مادة غير مستقرة ممكن تعدّيها بحفر خندق واسع وإعادة ردمه بمادة مستقرة ثم حفر خندق بحجم الآلة.",
+   "source_ref": "كود 75 · §VIII.59(c) · ص 127",
+   "quote": "Cast-in-place pipe is not economical to construct in soils such as sand that are not stable enough to retain a firm vertical-sided trench section.",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "127",
+    "image": "docs/quote-visual-evidence/usbr75-p127.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.036",
+   "type": "concept",
+   "title": "مزايا الأنبوب المدفون: أقل حرم طريق ومشاكل صيانة أقل",
+   "body": "أي نظام نقل أو توزيع مياه تحت سطح الأرض له مزايا متعددة: حرم طريق أقل مطلوباً · اختفاء مشاكل صيانة شائعة في القنوات والترع المكشوفة زي إزالة الحشائش والطمي · تقليل مشكلة الطحالب · إلغاء خطر الغرق خصوصاً في المناطق المأهولة بكثافة · الأرض اللي كانت مشغولة بقنوات وترع مكشوفة ممكن تتحول محاصيل · ومشكلة الحشائش العامة في المواقع دي يمكن التحكم فيها أحسن.",
+   "source_ref": "كود 75 · §VIII.59(d) · ص 127",
+   "quote": "lands formerly occupied by open canals and laterals can be placed in crops",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "127",
+    "image": "docs/quote-visual-evidence/usbr75-p127.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.037",
+   "type": "number",
+   "title": "تكلفة الأنبوب مقابل التبطين: بيانات ١٩٦٠ من Salt River Valley",
+   "body": "بيانات تكلفة إنشاء قُدِّمت سنة ١٩٦٠ من جمعية مستخدمي مياه Salt River Valley — أكبر مستخدم للأنبوب المتجانس في مشروع تابع للمكتب — بتتقارن في جدول بتكلفة الأنبوب سابق التصنيع وتبطين خرسانة أسمنت بورتلاندي غير مسلَّحة لقناة أو ترعة بسعة مكافئة. والتكلفة بالدولار لكل قدم طولي.",
+   "source_ref": "كود 75 · §VIII.59(e) · ص 127",
+   "quote": "Construction cost data supplied in 1960 by the Salt River Valley Water Users' Association",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "127",
+    "image": "docs/quote-visual-evidence/usbr75-p127.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  },
+  {
+   "unit_id": "V14.11.038",
+   "type": "printed_caption",
+   "title": "الجدول: ٤٨ بوصة — ٦٫٠٦ بالعمالة المباشرة مقابل ١٦٫١٤ للأنبوب سابق التصنيع",
+   "body": "الجدول بيقارن أربعة أقطار (٣٠ و٣٣ و٤٢ و٤٨ بوصة) بأربع طرق. عند ٤٨ بوصة وسماكة جدار ٤½ بوصة: الأنبوب المتجانس بقوى المشروع ٦٫٠٦ دولار/قدم، وبالعقد ٩٫٧٥ · الأنبوب سابق التصنيع بالعقد ١٦٫١٤ · تبطين خرساني غير مسلَّح بقوالب منزلقة بالعقد ٥٫٦١. وعند ٣٠ بوصة: ٤٫٠٣ و٦٫٢٥ و٨٫٦٢ و٣٫٣٥. يعني التبطين المنزلق أرخص من الأنبوب المتجانس في كل الأقطار، والأنبوب سابق التصنيع أغلى ٢٫٧ مرة تقريباً عند ٤٨ بوصة.",
+   "source_ref": "كود 75 · §VIII.59(e) · ص 127",
+   "quote": "Slip-form portland cement concrete lining by contract",
+   "quote_form": "verbatim",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "page": "127",
+    "image": "docs/quote-visual-evidence/usbr75-p127.png",
+    "note": "الصفحة مطبوعة ومقروءة بالعين على النسخة الكاملة"
+   }
+  }
+ ]
+}
