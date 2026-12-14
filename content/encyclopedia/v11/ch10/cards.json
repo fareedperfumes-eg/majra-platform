@@ -5,7 +5,140 @@
  "kicker": "الباب ١١.10",
  "title_ar": "Costs and Benefits",
  "title_en": "Costs and Benefits",
- "count": 0,
+ "count": 11,
  "source_pages": "27-29",
- "cards": []
+ "cards": [
+  {
+   "unit_id": "V11.10.001",
+   "ref": "C-0123",
+   "type": "rule",
+   "title": "التكلفة تتبع مستوى المعالجة: أحواض الترشيح أرخص من الحقن",
+   "body": "رغم تنوع ممارسات EAR وASR في المصدر والاستخدام النهائي وظروف الموقع والجيولوجيا، توجد خطوط عامة للتكاليف والفوائد.\nفتغذية خزان غير محصور بأحواض ترشيح وماء قليل المعالجة (الاعتماد على SAT لمعالجة إضافية فقط) تكلّف أقل من التغذية بالحقن بماء يحتاج مستويات أعلى من المعالجة الهندسية.\nوالقاعدة أن الفرق في التكلفة هو ثمن المعالجة الهندسية، لا ثمن طريقة الإدخال وحدها.",
+   "source_ref": "كود 273 · ص 27",
+   "quote": "recharge of unconfined aquifers using infiltration basins and minimally treated water (e.g., relying only on SAT for additional treatment) will cost less than recharge through injection using water that requires higher levels of engineered treatment",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "agent-text"
+  },
+  {
+   "unit_id": "V11.10.002",
+   "ref": "C-0124",
+   "type": "concept",
+   "title": "تقييم الفوائد بإطار التكاليف الثلاثي (TBL)",
+   "body": "الفوائد تقابل إلى حد كبير دوافع المشروع، ويمكن تقييمها وتقديرها كميًا باستخدام إطار التكاليف والفوائد الثلاثي (TBL) أو ما يشبهه.\nويضاف إلى ذلك اعتبارات تكلفة أخرى، منها اقتناء الأرض للبنية التحتية، بما في ذلك الأرض اللازمة لأحواض الترشيح.\nوالقاعدة أن الأرض بند تكلفة صريح في الترشيح، لا افتراض مجاني.",
+   "source_ref": "كود 273 · ص 27",
+   "quote": "can be evaluated and quantified using a triple-bottom-line (TBL) framework or similar approach",
+   "quote_form": "sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "agent-text"
+  },
+  {
+   "unit_id": "V11.10.003",
+   "ref": "C-0125",
+   "type": "number",
+   "title": "GWRS: معالجة بنحو ٧٠٠ دولار للفدان-قدم (٢٠١٤)",
+   "body": "لتكلفة معالجة مياه الصرف البلدي المستخدمة في EAR وASR لتكميل إمداد مياه الشرب بإعادة استخدام غير مباشرة لمياه الشرب، قد تتاح معلومات خاصة بالموقع.\nففي ٢٠١٤ قُدّرت معالجة نظام تعويض المياه الجوفية (GWRS) بمنطقة أورانج كاونتي المائية بنحو ٧٠٠ دولار للفدان-قدم.\nوالتقدير مبني على مصاريف التشغيل الفعلية لسلسلة المعالجة، وهي تشمل التناضح العكسي، وهو عملية عالية الاستهلاك للطاقة.\nوالقاعدة أن الرقم مرتبط بسلسلة معالجة بعينها، فلا يُنقل إلى سلسلة أخرى بلا تعديل.",
+   "source_ref": "كود 273 · ص 27",
+   "quote": "in 2014 treatment for the Orange County Water District's (OCWD's) Groundwater Replenishment System (GWRS) was estimated to cost about $700 per acre-foot",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "agent-text"
+  },
+  {
+   "unit_id": "V11.10.004",
+   "ref": "C-0126",
+   "type": "rule",
+   "title": "الأوزون والترشيح الحيوي أرخص من التناضح العكسي",
+   "body": "في المشروعات التي تستخدم مقاربات معالجة مختلفة عن التناضح العكسي، قد تختلف تكلفة المعالجة اختلافًا جوهريًا، والسبب الأكبر هو فرق الطلب على الطاقة.\nفتقييمات تكاليف خيارات المعالجة لإعادة الاستخدام المباشر أظهرت أن سلاسل المعالجة بالأوزون والترشيح الحيوي أقل تكلفة من المعالجة القائمة على التناضح العكسي.\nوالقاعدة أن الطاقة هي المتغير الحاكم في التكلفة، فيُكتب استهلاكها في المقارنة.",
+   "source_ref": "كود 273 · ص 27",
+   "quote": "Evaluations of the costs of different treatment options for potable reuse have shown that treatment trains using ozonation and biofiltration are less costly than reverse osmosis-based treatment",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "agent-text"
+  },
+  {
+   "unit_id": "V11.10.005",
+   "ref": "C-0127",
+   "type": "number",
+   "title": "GWRS: ١٣ ميلًا و١٢٠ دولارًا للفدان-قدم نقلًا (٢٠١٤)",
+   "body": "مع مياه الصرف البلدي، قد تكون منشأة المعالجة على بُعد أميال من نقطة التغذية.\nفنظام GWRS يبعد نحو ١٣ ميلًا عن أحواض الترشيح الجوفية، وهو ما أنتج تكاليف نقل قدرها ١٢٠ دولارًا للفدان-قدم حتى ٢٠١٤.\nوالقاعدة أن تكلفة النقل تُحسب على المسافة الفعلية، وقد تنقلب بها المقارنة بين موقعين.",
+   "source_ref": "كود 273 · ص 28",
+   "quote": "OCWD's GWRS is about 13 miles from groundwater infiltration basins, resulting in conveyance costs of $120 per acre-foot as of 2014",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "agent-text"
+  },
+  {
+   "unit_id": "V11.10.006",
+   "ref": "C-0128",
+   "type": "example",
+   "title": "حالة Hampton Roads: حقن في خزان بوتوماك بدوافع غير الإمداد",
+   "body": "ضمن مبادرة المياه المستدامة للغد (SWIFT)، تعتزم هيئة صرف Hampton Roads حقن مياه معالجة من سبع من محطات معالجة مياه الصرف في خزان بوتوماك، وهو المصدر الرئيسي للمياه الجوفية في شرق فرجينيا.\nوخلافًا لمجتمعات أخرى، فالدوافع الرئيسية للمشروع هي تحسين جودة الماء السطحي، ومنع تداخل ماء البحر، ومعالجة السحب الجائر في السهل الساحلي.\nوالقاعدة أن الدافع قد يكون بيئيًا لا إمداديًا، فتُقاس الفوائد على أساسه.",
+   "source_ref": "كود 273 · ص 28",
+   "quote": "the Hampton Roads Sanitation District (HRSD) plans to inject treated effluent from seven of its wastewater treatment plants into the Potomac Aquifer, which is the primary source of groundwater in eastern Virginia",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "agent-text"
+  },
+  {
+   "unit_id": "V11.10.007",
+   "ref": "C-0129",
+   "type": "number",
+   "title": "SWIFT: ١٠٠ مليون جالون يوميًا و١٫١ مليار دولار رأسمال",
+   "body": "عند تنفيذ SWIFT بالكامل، يُتوقع أن تُغذي الهيئة ١٠٠ مليون جالون يوميًا من خمس محطات معالجة.\nولدى الهيئة حاليًا منشأة بحثية تعمل في محطة نانسموند، تعالج وتحقن مليون جالون يوميًا.\nوالتكلفة المتوقعة للتنفيذ الكامل ١٫١ مليار دولار تكاليف رأسمالية، مع تكاليف تشغيل سنوية بين ٢١ و٤٣ مليون دولار في السنة.\nوالقاعدة أن أرقام المشروع تُكتب مع سنة مصدرها، فالمقياس هنا من ٢٠٢١.",
+   "source_ref": "كود 273 · ص 28",
+   "quote": "The projected cost of the full-scale SWIFT implementation is $1.1 billion in capital costs, with annual operating costs estimated at between $21 million and $43 million per year",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "agent-text"
+  },
+  {
+   "unit_id": "V11.10.008",
+   "ref": "C-0130",
+   "type": "number",
+   "title": "خفض ٩٠٪ من المغذيات يوفر ٢ مليار دولار على ١١ بلدية",
+   "body": "تتوقع الهيئة أن يحقق التنفيذ الكامل خفضًا بنسبة ٩٠ في المئة في حمل المغذيات من كل محطة مجهزة بـSWIFT.\nويولّد ذلك أرصدة مغذيات كافية لتمكين ١١ بلدية داخل نطاق خدمة الهيئة من تجنب إنفاق ٢ مليار دولار على تحسينات كانت لازمة.\nوالمستفيد الأول من هذه الأرصدة هم دافعو الرسوم الذين يموّلون المشروع، فلا تُفرض عليهم رسوم.\nوالقاعدة أن العائد البيئي قابل للتحويل إلى بند مالي في التقييم.",
+   "source_ref": "كود 273 · ص 28",
+   "quote": "HRSD expects that full implementation will bring a 90 percent reduction in nutrient load from each of the SWIFT-equipped treatment plants, generating enough nutrient credits to enable 11 of the municipalities within the HRSD service area to avoid spending $2 billion on otherwise-necessary improvements.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "agent-text"
+  },
+  {
+   "unit_id": "V11.10.009",
+   "ref": "C-0131",
+   "type": "concept",
+   "title": "فوائد الفعل مقابل تكاليف التقاعس",
+   "body": "عند تقييم فوائد مرونة المناخ لمشروعات EAR وASR، يجب اعتبار «فوائد الفعل» مقابل «تكاليف التقاعس».\nفمع وجود تكاليف مقدمة لأي مشروع تخفيف جفاف، فإنها غالبًا أصغر من التكاليف المرتبطة بآثار الجفاف.\nوالقاعدة أن مدير المياه ينظر إلى التكاليف والفوائد المباشرة وإلى التكاليف المتجنبة من جفاف يسببه تغيّر المناخ.",
+   "source_ref": "كود 273 · ص 29",
+   "quote": "An important concept to consider when evaluating the climate resilience benefits of EAR and ASR projects is the benefits of action, compared to the costs of inaction.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "agent-text"
+  },
+  {
+   "unit_id": "V11.10.010",
+   "ref": "C-0132",
+   "type": "number",
+   "title": "جفاف تكساس ٢٠١١: ٧٫٦ مليار دولار خسائر زراعية",
+   "body": "جفاف ٢٠١١ في تكساس أنتج خسائر زراعية مقدّرة بنحو ٧٫٦ مليار دولار على مستوى الولاية، بما فيها خسائر الثروة الحيوانية وإنتاج المحاصيل.\nوالرقم يُستخدم مرجعًا لتكلفة التقاعس في مقارنة مشروعات التغذية.\nوالقاعدة أن خسائر الجفاف تُقاس على مستوى الولاية والقطاع، لا على مستوى المشروع.",
+   "source_ref": "كود 273 · ص 29",
+   "quote": "the 2011 drought in Texas resulted in an estimated $7.6 billion in agricultural losses throughout the state, including livestock and crop production losses",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "agent-text"
+  },
+  {
+   "unit_id": "V11.10.011",
+   "ref": "C-0133",
+   "type": "number",
+   "title": "الجفاف الألفي في أستراليا: ٤٫٥ مليار دولار مساعدات طارئة",
+   "body": "الجفاف الألفي في أستراليا، الذي انتهى رسميًا في ٢٠١٢، أنتج ٤٫٥ مليار دولار أسترالي من مصاريف المساعدة الحكومية الطارئة بين ٢٠٠١ و٢٠٠٨.\nوالرقم يغطي المساعدات الطارئة فقط، ولا يعكس الأثر الاقتصادي الأوسع للجفاف.\nوالقاعدة أن الرقم حد أدنى لتكلفة التقاعس، لا تقديرًا كاملًا له.",
+   "source_ref": "كود 273 · ص 29",
+   "quote": "the Millennium Drought in Australia that officially ended in 2012 resulted in $AUD 4.5 billion in government emergency assistance expenditures from 2001 to 2008",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "agent-text"
+  }
+ ]
 }

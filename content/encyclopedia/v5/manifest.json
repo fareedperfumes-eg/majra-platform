@@ -21,7 +21,7 @@
   "check"
  ],
  "chapter_count": 19,
- "card_count": 1303,
+ "card_count": 1310,
  "figures_dir": "figures/",
  "chapters": [
   {
@@ -54,7 +54,7 @@
    "file": "ch03/cards.json",
    "title_ar": "قنوات التحويل والتجاوز وقنوات الأودية",
    "title_en": "Diversion, Bypass and Wadi Channels",
-   "count": 40
+   "count": 42
   },
   {
    "order": 4,
@@ -86,7 +86,7 @@
    "file": "ch07/cards.json",
    "title_ar": "المسيلات: الأنواع والتصميم",
    "title_en": "Spillways: Types and Design",
-   "count": 76
+   "count": 77
   },
   {
    "order": 8,
@@ -102,7 +102,7 @@
    "file": "ch09/cards.json",
    "title_ar": "العبارات: التصميم والانسداد",
    "title_en": "Culverts: Design and Blockage",
-   "count": 98
+   "count": 99
   },
   {
    "order": 10,
@@ -142,7 +142,7 @@
    "file": "ch14/cards.json",
    "title_ar": "شبكات تصريف الأمطار: المزاريب والمداخل والمواسير والغرف",
    "title_en": "Stormwater Networks: Gutters, Inlets, Pipes and Manholes",
-   "count": 117
+   "count": 118
   },
   {
    "order": 15,
@@ -174,7 +174,7 @@
    "file": "ch18/cards.json",
    "title_ar": "النزح Dewatering",
    "title_en": "Dewatering",
-   "count": 11
+   "count": 13
   }
  ],
  "figure_count": 33

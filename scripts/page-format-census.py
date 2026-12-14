@@ -104,19 +104,37 @@ def main():
             continue
         tail = ref.translate(AR).split('· ص', 1)[-1].split('·')[0]
         pages = [p.strip() for p in re.split(r'[،,]', tail) if p.strip()]
-        nums = []
+        # كل صفحة بتتحوّل لـ(نظام, مفتاح القسم, رقم الصفحة):
+        #   «29» → رقم مجرد · «8-5» أو «6.14» → قسم-صفحة (المفتاح 8 أو 6).
+        keys = []
         for p in pages:
-            mm = re.fullmatch(r'(\d+)(?:[-–](\d+))?', p)
+            mm = re.fullmatch(r'(\d+)', p)
             if mm:
-                nums.append(int(mm.group(2) or mm.group(1)))
-        span = (max(nums) - min(nums)) if len(nums) >= 2 else 0
+                keys.append(('plain', None, int(mm.group(1))))
+                continue
+            mm = re.fullmatch(r'(\d+)[-–](\d+)', p)
+            if mm:
+                keys.append(('section', mm.group(1), int(mm.group(2))))
+                continue
+            mm = re.fullmatch(r'(\d+)\.(\d+)', p)
+            if mm:
+                keys.append(('section', mm.group(1), int(mm.group(2))))
+                continue
+            keys.append(('unknown', None, None))
+        # المدى يتحسب جوه نفس نظام الترقيم ونفس القسم بس (قرار المالك ١٤ ديسمبر ٢٠٢٦):
+        # «1–7 · 2–1» قسمين مختلفين، فمقارنتهم بتطلع مدى وهمي.
+        systems = {(k[0], k[1]) for k in keys}
+        comparable = len(systems) == 1 and 'unknown' not in {k[0] for k in keys}
+        nums = [k[2] for k in keys if k[2] is not None]
+        span = (max(nums) - min(nums)) if comparable and len(nums) >= 2 else None
         lists.append((c.get('unit_id'), len(pages), span, ref))
     print('\nقوايم صفحات: %d' % len(lists))
     print('  أكتر من ٣ صفحات: %d' % sum(1 for _u, n, _s, _r in lists if n > 3))
-    print('  مدى أكتر من ٥ صفحات: %d' % sum(1 for _u, _n, s, _r in lists if s > 5))
+    print('  مدى أكتر من ٥ صفحات: %d' % sum(1 for _u, _n, s, _r in lists if s is not None and s > 5))
+    print('  مقارنة مش ممكنة (أنظمة ترقيم مختلفة): %d' % sum(1 for _u, _n, s, _r in lists if s is None))
     for u, n, s, r in lists:
-        if n > 3 or s > 5:
-            print('    %s · %d صفحات · مدى %d · %s' % (u, n, s, r[:60]))
+        if n > 3 or (s is not None and s > 5) or s is None:
+            print('    %s · %d صفحات · %s · %s' % (u, n, ('مدى %d' % s) if s is not None else 'مقارنة مش ممكنة', r[:60]))
     return 0
 
 

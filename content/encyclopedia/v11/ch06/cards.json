@@ -5,7 +5,7 @@
  "kicker": "الباب ١١.6",
  "title_ar": "Subsurface Water Quality Changes and Technical Considerations",
  "title_en": "Subsurface Water Quality Changes and Technical Considerations",
- "count": 3,
+ "count": 9,
  "source_pages": "15-18",
  "cards": [
   {
@@ -43,6 +43,78 @@
    "quote_form": "long_sentence",
    "quote_verified_visual": null,
    "verified_by": "none"
+  },
+  {
+   "unit_id": "V11.6.004",
+   "ref": "C-0121",
+   "type": "concept",
+   "title": "الماء الجوفي في توازن، وإضافة ماء جديد تُطلق تفاعلات",
+   "body": "أنظمة EAR وASR قد تغيّر كيمياء ماء التغذية وماء الخزان بعمليات كيميائية وبيوجيوكيميائية تتبع خواص ماء التغذية كما تحددها المعالجة قبله، وكيمياء الماء الجوفي، ومعدن الطبقة الحاملة، وخواص المنطقة غير المشبعة.\nفقد يكون الماء الجوفي قد بلغ توازنًا مع مصفوفة الطبقة، وإضافة ماء جديد يُتوقع أن تُطلق تفاعلات جيوكيميائية.\nوالقاعدة أن التفاعل متوقع لا استثناء، ويُدرس قبل التغذية.",
+   "source_ref": "كود 273 · ص 15",
+   "quote": "the groundwater may have achieved equilibrium with the aquifer matrix, and the addition of new water can be expected to trigger geochemical reactions",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "agent-text"
+  },
+  {
+   "unit_id": "V11.6.005",
+   "ref": "C-0122",
+   "type": "rule",
+   "title": "انتفاخ الطين reversible، وتشتت الطين غير قابل للعكس",
+   "body": "عندما يكون ماء التغذية أقل ملوحة من الماء الجوفي، وفي مصفوفة الطبقة جزيئات طين ناعم، فإن بعض معادن الطين مثل المونتموريلونيت تنتفخ.\nوالانتفاخ يسد المسام لكنه قابل للعكس إذا عادت الملوحة للارتفاع.\nأما تدفق الماء العذب فقد يُحرّك (يشتت) الطين من المصفوفة، فيُحمل في الماء ويقلل نفاذية الطبقة عند احتباسه في المسام، وهذا النوع من الانسداد غير قابل للعكس.\nوالقاعدة أن فقد النفاذية بالانتفاخ مؤقت، وبالتشتت دائم — والفرق هو ما يحدد قرار التصميم.",
+   "source_ref": "كود 273 · ص 16",
+   "quote": "The influx of fresh water can also mobilize (disperse) clays from the aquifer matrix. They will then be transported in the water and can reduce aquifer permeability when they become trapped in pore spaces. This type of clogging is not reversible.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "agent-text"
+  },
+  {
+   "unit_id": "V11.6.006",
+   "ref": "C-0123",
+   "type": "concept",
+   "title": "خلط المياه يُذيب الكالسيت ويُرسّب أكاسيد الحديد",
+   "body": "خلط المياه قد يغيّر الظروف الجيوكيميائية في الخزان بحيث تذوب معادن (مثل الكالسيت) أو تترسب (مثل أكاسيد/هيدروكسيدات الحديد)، وهو ما يؤثر في نفاذية الطبقة ومساميتها.\nوتغيّرات أخرى، مثل انخفاض الكالسيوم والمغنيسيوم في الماء الجوفي بالتخفيف، قد تجعل الطين ينتفخ ويتشتت فيُحدث انسدادًا.\nوالقاعدة أن الترسيب والانحلال وجهان لخلط غير متوافق، ويُقاسان بالتحليل لا بالتقدير.",
+   "source_ref": "كود 273 · ص 16",
+   "quote": "Mixing of waters may also alter the geochemical conditions in the aquifer such that minerals can dissolve (e.g., calcite) or precipitate (e.g., iron [hydr]oxides), which can affect the permeability and porosity of the aquifer",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "agent-text"
+  },
+  {
+   "unit_id": "V11.6.007",
+   "ref": "C-0124",
+   "type": "rule",
+   "title": "دورات الغمر والتجفيف تضبط الأكسدة والاختزال لأهداف المعالجة",
+   "body": "ظروف الأكسدة والاختزال، مثل الأس الهيدروجيني، تمارس تحكمًا كبيرًا في الجيوكيمياء والجيوكيمياء الحيوية في المنطقتين غير المشبعة والمشبعة.\nوآثارها قد تكون نافعة (إدارة المغذيات) أو مشكلة (تحرك المعادن أو ملوثات أخرى).\nومن مقاربات إدارة معالجة ماء التغذية في SAT تعزيز ظروف أكسدة واختزال مختلفة بدورات الغمر والتجفيف، لتحقيق أهداف مثل إزالة المركبات العضوية الأثرية أو النيتروجين.\nوالقاعدة أن الدورة التشغيلية أداة معالجة، تُصمم وتُسجل.",
+   "source_ref": "كود 273 · ص 17",
+   "quote": "An approach to managing recharge water treatment during SAT is to promote different redox conditions via flooding and drying cycles to achieve treatment goals such as the removal of trace organic compounds or nitrogen",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "agent-text"
+  },
+  {
+   "unit_id": "V11.6.008",
+   "ref": "C-0125",
+   "type": "concept",
+   "title": "رشح الأملاح من التربة يضيف إلى تركيز الماء",
+   "body": "ماء التغذية قد يرشح أملاحًا ومكونات أخرى من التربة أثناء الترشيح، فتُضاف إلى التركيزات الموجودة أصلًا في الماء المعاد.\nوالقلق خاص بجودة المياه الجوفية في المناطق الزراعية، لأن أيونات معينة مثل البورون والكلوريد والصوديوم تتراكم في محاصيل حساسة فتضرها وتخفض غلتها.\nوالقاعدة أن ماء التغذية ليس المصدر الوحيد للأملاح، فالتربة مصدر ثانٍ يُحسب.",
+   "source_ref": "كود 273 · ص 17",
+   "quote": "recharge water may leach salts and other constituents from the soil during infiltration, adding to the concentrations already in the recycled water used for recharge",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "agent-text"
+  },
+  {
+   "unit_id": "V11.6.009",
+   "ref": "C-0126",
+   "type": "rule",
+   "title": "الأمونيوم إلى نترات هوائيًا، وإزالة النترات لاهوائيًا",
+   "body": "إزالة الأمونيوم محكومة بالتبادل الكاتيوني وظروف الأكسدة والاختزال في التربة، وكذلك التحولات بين صور النيتروجين.\nوفي الظروف الهوائية يتحول الأمونيوم إلى نترات.\nوإذا لزمت إزالة النترات، فيجب أن تكون الظروف تحت السطحية لاهوائية، حيث يتحول النترات إلى غاز نيتروجين بإزالة النترات ويخرج من النظام.\nوالقاعدة أن إزالة النيتروجين تحتاج مرحلتين متضادتين، فلا تُصمم بحالة واحدة.",
+   "source_ref": "كود 273 · ص 18",
+   "quote": "Under oxic conditions, ammonium is converted to nitrate. If nitrate removal is needed, subsurface conditions must be anaerobic",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "agent-text"
   }
  ]
 }

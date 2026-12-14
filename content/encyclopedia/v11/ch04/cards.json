@@ -5,7 +5,7 @@
  "kicker": "الباب ١١.4",
  "title_ar": "Current Practice of EAR and ASR in the United States",
  "title_en": "Current Practice of EAR and ASR in the United States",
- "count": 2,
+ "count": 8,
  "source_pages": "7-9",
  "cards": [
   {
@@ -31,6 +31,78 @@
    "quote_form": "long_sentence",
    "quote_verified_visual": null,
    "verified_by": "none"
+  },
+  {
+   "unit_id": "V11.4.003",
+   "ref": "C-0115",
+   "type": "concept",
+   "title": "التغذية العرضية غير المُدارة: ما كان يحدث قبل EAR",
+   "body": "قبل تطور ممارسات EAR وASR المتعمدة، كانت التغذية تحدث تلقائيًا في أماكن كثيرة عبر آبار التصريف لإدارة الفيضان، وأنظمة الصرف الصحي المنزلية، والترشيح والرشح أثناء الري.\nوهذه المسارات العرضية كانت غير مُدارة من حيث جودة الماء أو الاعتبارات الصحية والبيئية الأخرى.\nوالقاعدة أن التغذية العرضية قد تكون موجودة ولا تُحسب إنجازًا، لأنها بلا إدارة.",
+   "source_ref": "كود 273 · ص 7",
+   "quote": "Before the evolution of intentional EAR and ASR practices, recharge occurred passively in many places via drainage wells for flood management, septic systems, and infiltration and percolation during irrigation.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "agent-text"
+  },
+  {
+   "unit_id": "V11.4.004",
+   "ref": "C-0116",
+   "type": "concept",
+   "title": "أريزونا: مشروعات تجريبية في الستينيات والسبعينيات",
+   "body": "الممارسات المبكرة لـEAR في الولايات المتحدة تطورت من الري بإنشاء أحواض النشر، خصوصًا في أريزونا التي شهدت عدة مشروعات تجريبية في الستينيات والسبعينيات.\nومنها مشروع فلاشينج ميدوز التجريبي في وادي نهر الملح.\nوالقاعدة أن أصل الممارسة ري لا شرب، فالتقنية انتقلت من حقل إلى آخر.",
+   "source_ref": "كود 273 · ص 7",
+   "quote": "Early EAR practices in the United States evolved from irrigation with the implementation of recharge basins for spreading—particularly in Arizona, which saw several pilot projects in in the 1960s and 1970s",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "agent-text"
+  },
+  {
+   "unit_id": "V11.4.005",
+   "ref": "C-0117",
+   "type": "number",
+   "title": "نمو سنوي ٥٪ بالحجم، والرقم قد يكون أقل من الحقيقة",
+   "body": "في الولايات المتحدة، قُدّر النمو العام لـEAR وASR على مدى العقود القليلة الماضية بنسبة ٥ في المئة سنويًا بالحجم.\nلكن الرقم قد يكون أقل من الحقيقة بسبب عدم اكتمال توافر البيانات.\nوالقاعدة أن رقم النمو يُكتب مع تحفظه، لأن نقص البيانات يخفض التقدير لا يرفعه.",
+   "source_ref": "كود 273 · ص 8",
+   "quote": "general growth of EAR and ASR over the last few decades has been estimated at 5 percent per year (by volume) but may in fact be underreported due to incomplete data availability",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "agent-text"
+  },
+  {
+   "unit_id": "V11.4.006",
+   "ref": "C-0118",
+   "type": "number",
+   "title": "من ٣٠٢ إلى ٢٥٦٩ مليون م³ سنويًا",
+   "body": "متوسط حجم الماء المستخدم في EAR نما من ٣٠٢ مليون متر مكعب (نحو ٢٥٠ ألف فدان-قدم) سنويًا في ١٩٦٠–١٩٧٠ إلى ٢٥٦٩ مليون متر مكعب (نحو ٢٫١ مليون فدان-قدم) سنويًا في ٢٠١١–٢٠١٥.\nوالقاعدة أن المضاعفة هنا تقارب ثمانية أضعاف، فالمقارنة تُكتب بالنسبتين معًا.",
+   "source_ref": "كود 273 · ص 8",
+   "quote": "The average volume of water used for EAR grew from 302 million m3 (about 250,000 acre-feet) per year in 1960–1970 to 2,569 million m3 (about 2.1 million acre-feet) per year in 2011–2015",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "agent-text"
+  },
+  {
+   "unit_id": "V11.4.007",
+   "ref": "C-0119",
+   "type": "number",
+   "title": "خارج الولايات المتحدة: من ١٠٢٩ إلى ٩٩٤٥ مليون م³",
+   "body": "الاتجاه نفسه في ٣٣ دولة أخرى، حيث زادت أحجام EAR من ١٠٢٩ مليون متر مكعب (نحو ٨٣٥ ألف فدان-قدم) سنويًا إلى ٩٩٤٥ مليون متر مكعب (نحو ٨٫١ مليون فدان-قدم) سنويًا في الفترة نفسها.\nوالقاعدة أن الرقم العالمي أكبر من الأمريكي، فلا تُبنى قاعدة عامة على بيانات دولة واحدة.",
+   "source_ref": "كود 273 · ص 8",
+   "quote": "where EAR volumes have increased from 1,029 million m3 (about 835,000 acre-feet) per year to 9,945 million m3 (about 8.1 million acre-feet) per year during the same timeframe",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "agent-text"
+  },
+  {
+   "unit_id": "V11.4.008",
+   "ref": "C-0120",
+   "type": "rule",
+   "title": "الحقن في فلوريدا والشمال الغربي، والترشيح في الجنوب الغربي الجاف",
+   "body": "حتى ٢٠١٨، كان الحقن بالآبار أكثر استخدامًا من الترشيح في فلوريدا وولايتي أوريجون وواشنطن شمال غرب البلاد.\nوفي المقابل، مشروعات الترشيح أكثر شيوعًا في الجنوب الغربي الجاف (يوتا وأريزونا وكاليفورنيا).\nوالسبب قلة الأمطار هناك وقلة المجاري المائية الدائمة، وارتفاع الحرارة وانخفاض الرطوبة وزيادة التبخر-النتح، وعمق منسوب الماء الأكبر.\nوالقاعدة أن اختيار الطريقة يتبع المناخ والهيدرولوجيا، لا التفضيل.",
+   "source_ref": "كود 273 · ص 9",
+   "quote": "injection wells appeared to be used more often than infiltration in Florida and the northwest states of Oregon and Washington",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": "text-layer+page",
+   "verified_by": "agent-text"
   }
  ]
 }
