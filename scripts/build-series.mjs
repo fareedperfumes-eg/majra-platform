@@ -34,7 +34,17 @@ const seasons = readSeasons();
 /* مدة الحلقة = مدة فيديوها المقيسة، مش رقم مكتوب بإيد. مفيش قيمة احتياطية:
    حلقة بلا قياس بتوقّف البناء، عشان المنصة ما تعرضش مدة مش مقيسة. */
 function durOf(ep) {
-  const d = ep.duration_s;
+  // قرار المالك ١٤ ديسمبر ٢٠٢٦: الحقيقة الواحدة في مكان واحد.
+  // eNN.video.json هو مصدر المدة وعدد المشاهد (المقيسة على الملف المنشور).
+  // eNN.json يفضل للمحتوى بس. لو الملف موجود، هو اللي بيتكلم.
+  const vp = path.join(ROOT, "content/series", String(ep.id || "").split("-e")[0], `e${ep.n}.video.json`);
+  let d = ep.duration_s;
+  if (fs.existsSync(vp)) {
+    try {
+      const v = JSON.parse(fs.readFileSync(vp, "utf8"));
+      if (typeof v.duration_s === "number" && v.duration_s > 0) d = v.duration_s;
+    } catch { /* ملف تالف: البوابة هتفشل عليه */ }
+  }
   if (typeof d !== "number" || !(d > 0)) throw new Error(`${ep.id}: مدة الفيديو المقيسة ناقصة (duration_s)`);
   return Math.round(d * 10) / 10;
 }

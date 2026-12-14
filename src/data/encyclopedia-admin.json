@@ -63707,7 +63707,7 @@
    "title": "محطة كبري جورجيا: تصميم على تحليل خام",
    "body": "الصفحة تعرض تصميم وحدة على تحليل الماء الخام، والاقتباس هو جملة التصميم المطبوعة كاملة: تحليل الخام، ومعايير وكالة حماية البيئة الأمريكية التي يتجاوزها، وقطر الاسطوانتين وتوازيهما، والتصرف المصمم له. والشكل (50) صورة الوحدة: اسطوانتان أفقيتان زرقاوان على قاعدة معدنية مع المشعب والمضخات ولوحة تحكم، وتعليقه «وحدة ازالة الحديد و المنجنيز – جورجيا».",
    "source_ref": "كود 07 · معالجة المياه الجوفية من الحديد والمنجنيز · ص 70",
-   "quote": "يحتوي الماء الخام على تركيز حديد أكبر من 0.8 مجم / لتر وتركيز منجنيز أكبر من 0.1 مجم / لتر ، وهو ما يتجاوز معايير وكالة حماية البيئة الأمريكية البالغة 0.3 مجم / لتر حديد و 0.05 مجم / لتر منجنيز للمدينة لإزالة الحديد والمنجنيز على نطاق واسع في جورجيا باستخدام وحدة تحتوي اسطوانتين من الصلب الكربوني بقطر 72 بوصة بالتوازي لمعالجة ما يصل إلى 400 جالون في الدقيقة ."
+   "quote": "يحتوي الماء الخام على تركيز حديد أكبر من 0.8 مجم / لتر وتركيز منجنيز أكبر من 0.1 مجم / لتر ، وهو ما يتجاوز معايير وكالة حماية البيئة الأمريكية البالغة 0.3 مجم / لتر حديد و 0.05 مجم / لتر منجنيز وبناء محطة معالجة الحديد والمنغنيز للمدينة لإزالة الحديد والمنجنيز على نطاق واسع في جورجيا باستخدام وحدتين اسطوانيتين من الصلب الكربوني بقطر 72 بوصة بالتوازي لمعالجة ما يصل إلى 400 جالون في الدقيقة ."
   },
   {
    "id": "V9.15.073",
@@ -64953,7 +64953,7 @@
    "type": "concept",
    "type_original": "figure",
    "title": "شكل (١٧) مكرر: مبدأ الترشيح الرملي البطيء",
-   "body": "صفحة 52 تحمل شكل (17) مرتين أيضًا: المخطط العلوي «Schematic diagram of sand filter setup» بسبعة أجزاء مرقّمة (1 Water reservoir، 2 Influent regulating tap، 3 Gravel، 4 Sand media، 5 Constant water layer، 6 Effluent pipe، 7 Overflow pipe)؛ والسفلى مقطع لمرشح رملي بطيء بالحبيبات والحصى وصمامات الدخول والخروج وماسورة الفائض، وتحته «المصدر: منظمة الصحة العالمية (n.y)» ثم تعليق «مبدأ الترشيح الرملي البطىء». رقم الشكل (17) مكرر بين ص 48 وص 52.",
+   "body": "صفحة 52 تحمل شكل (17) مرة واحدة أيضًا: المخطط العلوي «Schematic diagram of sand filter setup» بسبعة أجزاء مرقّمة (1 Water reservoir، 2 Influent regulating tap، 3 Gravel، 4 Sand media، 5 Constant water layer، 6 Effluent pipe، 7 Overflow pipe)؛ والسفلى مقطع لمرشح رملي بطيء بالحبيبات والحصى وصمامات الدخول والخروج وماسورة الفائض، وتحته «المصدر: منظمة الصحة العالمية (n.y)» ثم تعليق «مبدأ الترشيح الرملي البطىء». رقم الشكل (17) مكرر بين ص 48 وص 52.",
    "source_ref": "كود 02 · التغذية بمياه الشرب في القرى والمجتمعات المنعزلة (وإزالة العسر) · ص 52"
   },
   {
@@ -65961,7 +65961,7 @@
    "title": "لماذا UF هو الخيار الأفضل",
    "body": "أغشية الترشيح الفائق UF هي الخيار الأفضل للحفاظ على الكائنات الدقيقة والخميرة والجزيئات المعلقة، بينما الملاح والبروتينات والجزيئات العضوية الأصغر يمكن أن تمر عبر الغشاء.",
    "source_ref": "كود 02 · التغذية بمياه الشرب في القرى والمجتمعات المنعزلة (وإزالة العسر) · ص 107",
-   "quote": "تعد أغشية الترشيح الفائق (UF) هي الخيار الأفضل للحفاظ بالكائنات الدقيقة والخميرة والجزيئات المعلقة ، بينما يمكن للملاح والبروتينات والجزيئات العضوية الأصغر أن تمر عبر الغشاء."
+   "quote": "تعد أغشية الترشيح الفائق (UF) هي الخيار الأفضل للحفاظ بالكائنات الدقيقة والخميرة والجزيئات المعلقة ، بينما يمكن للأملاح والبروتينات والجزيئات العضوية الأصغر أن تمر عبر الغشاء."
   },
   {
    "id": "V10.4.108",
@@ -66557,7 +66557,7 @@
    "type": "concept",
    "type_original": "figure",
    "title": "شكل (٣٧): مبادل أنيون",
-   "body": "شكل (37) «مبادل أنيون Anion Exchanger» على ص 90: صف طويل من أسطوانات التبادل الأيوني الرمادية (أكثر من عشر) على قاعدة خرسانية بأنابيب وصمامات حمراء، في ساحة محطة، وتحتها اسم Kede وشعار QUALITY. (التعليق بلا جملة تامة، فلذلك لا اقتباس.)",
+   "body": "شكل (37) «مبادل أنيون Anion Exchanger» على ص 90: صف طويل من أسطوانات التبادل الأيوني الرمادية (نحو عشر) على قاعدة خرسانية بأنابيب وصمامات حمراء، في ساحة محطة، وتحتها اسم Kede وشعار QUALITY. (التعليق بلا جملة تامة، فلذلك لا اقتباس.)",
    "source_ref": "كود 02 · التغذية بمياه الشرب في القرى والمجتمعات المنعزلة (وإزالة العسر) · ص 90"
   }
  ],
@@ -66832,7 +66832,7 @@
    "title": "نظرة عامة على تصميم ACTIFLO Softening",
    "body": "تم تصميم ACTIFLO Softening لزيادة تحسين جودة المياه، وهو يجمع في وحدة معالجة واحدة مدمجة بين عمليات التصفية والتليين لتقليل قلوية المياه وصلابتها. في الوقت نفسه تزيل العملية مكونات الماء الأخرى مثل السيليكا والمعادن الثقيلة والفلوريدات والفوسفات وكذلك المواد الصلبة العالقة الكلية TSS. وهو سريع وفعال وينتج مياه عالية الجودة.",
    "source_ref": "كود 02 · التغذية بمياه الشرب في القرى والمجتمعات المنعزلة (وإزالة العسر) · ص 83",
-   "quote": "تتم تصميم ACTIFLO Softening لزيادة تحسين جودة المياه ، وهو يجمع في وحدة معالجة واحدة مدمجة بين عمليات التصفية والتليين لتقليل قلوية المياه وصلابتها."
+   "quote": "تم تصميم ACTIFLO Softening لزيادة تحسين جودة المياه ، وهو يجمع في وحدة معالجة واحدة مدمجة بين عمليات التصفية والتليين لتقليل قلوية المياه وصلابتها."
   },
   {
    "id": "V10.5.034",
@@ -66872,7 +66872,7 @@
    "title": "التعريف بفوائد الفلاتر المختلفة",
    "body": "قائمة الفلاتر وفوائدها كما يسردها الكتاب: مرشح التعادل Calcite Neutralizer Filter لعلاج المياه الحامضية؛ مرشح الكربون Carbon Filter أكسدة الحديد والمنجنيز في الماء بالكلور وتحويلهما إلى هيدروكسيد الحديديك وثاني أكسيد المنجنيز؛ مرشحات الرمل الأخضر Greensand Filter أكسدة وإزالة الحديد والمنجنيز الذائب وكبريتيد الهيدروجين والزرنيخ والراديوم والملوثات عند التلامس؛ مرشح الرواسب Sediment Filter إزالة الرواسب والجزيئات الصلبة؛ مرشح إزالة الحديد Iron Filter؛ مرشح Pro-OX Iron Filter إزالة الحديد والمنجنيز والرواسب؛ مليّن الماء Water Softener؛ مرشح النترات Nitrate Filter إزالة النترات من المياه؛ مرشح بيرم Birm Filter من الفلاتر المؤكسدة (Oxidizing Filters) لتقليل مركبات الحديد والمنجنيز الذائبة.",
    "source_ref": "كود 02 · التغذية بمياه الشرب في القرى والمجتمعات المنعزلة (وإزالة العسر) · ص 102",
-   "quote": "يعمل مليّن الماء على معالجة الماء العسر عن طريق إزالة الكالسيوم والمغنيسموم وبعض الكاتيونات المعدنية الأخرى في الماء العسر . يتم حجز الأيونات المعدنية التي تسبب صلابة وتلقًا بواسطة الراتنج داخل النظام ويتم استبدالها بأيونات الصوديوم والبوتاسيوم ."
+   "quote": "يعمل مليّن الماء على معالجة الماء العسر عن طريق إزالة الكالسيوم والمغنيسموم وبعض الكاتيونات المعدنية الأخرى في الماء العسر . يتم حجز الأيونات المعدنية التي تسبب صلابة وتلقًا لمنزلك بواسطة الراتنج داخل النظام ويتم استبدالها بأيونات الصوديوم والبوتاسيوم ."
   }
  ],
  "10/ch06": [
@@ -67389,8 +67389,8 @@
   {
    "id": "V10.6.052",
    "type": "number",
-   "title": "٢٦٥٠ منشأة شمسية في سبعة عشر دولة وقصة كيونجا",
-   "body": "قامت شركة GivePower بتركيب 2650 منشأة للطاقة الشمسية في القرى عبر سبعة عشر دولة مختلفة لمؤسسات مثل المدارس الابتدائية والعيادات الطبية، وتنقل GivePower صيانتها وتشغيلها إلى المجتمعات المحلية. وإحدى هذه المجتمعات كانت كيونجا في كينيا، وهي بلدة ساحلية بالقرب من الحدود مع الصومال؛ ولكن بينما كان يجري تركيب نظام الطاقة الشمسية لاحظ المهندسون أن الناس لديهم حاجة أكثر إلحاحًا من الكهرباء: بعد 5 سنوات من الجفاف لم يكن لديهم مياه نظيفة للشرب أو الاستحمام فيها، وكانت المياه قليلة الملوحة التي كانوا يستخدمونها تسبب المرض وأمراضًا أخرى. لذلك اخترع فريق GivePower محطة تحلية تعمل بالطاقة الشمسية يمكن وضعها داخل حاويات شحن قياسية بطول 20 قدمًا. وصفحة 155 تحمل شكل (83) مرة ثانية بصورة لخزانات ماء أسطوانية تحت مظلة ألواح شمسية، وتعليق «محطة تحلية المياه بالطاقة الشمسية».",
+   "title": "٢٦٥٠ منشأة شمسية في سبعة عشر دولة",
+   "body": "قامت شركة GivePower بتركيب 2650 منشأة للطاقة الشمسية في القرى عبر سبعة عشر دولة مختلفة لمؤسسات مثل المدارس الابتدائية والعيادات الطبية، وتنقل GivePower صيانتها وتشغيلها إلى المجتمعات المحلية. وصفحة 155 تحمل شكل (83) مرة ثانية بصورة لخزانات ماء أسطوانية تحت مظلة ألواح شمسية، وتعليق «محطة تحلية المياه بالطاقة الشمسية».",
    "source_ref": "كود 02 · التغذية بمياه الشرب في القرى والمجتمعات المنعزلة (وإزالة العسر) · ص 155",
    "quote": "قامت شركة GivePower بتركيب 2650 منشأة للطاقة الشمسية في القرى عبر سبعة عشر دولة مختلفة لمؤسسات مثل المدارس الابتدائية والعيادات الطبية."
   },
@@ -69529,7 +69529,7 @@
    "type": "definition",
    "title": "تصنيف مجاري الصرف: سطحي أو تحت سطحي · مفتوح أو ماسورة · مؤجَّل",
    "body": "تسمية الصرف معقّدة وتطوّرت من ظروف مثل مصدر الماء المطلوب نقله، ومتى وأين تُنشأ المجاري، ووظيفتها. فالمجاري قد تكون سطحية أو تحت سطحية، مفتوحة أو من المواسير، وتُنشأ مع تطوير المشروع أو مؤجَّلة. وقد تتكون أحيانًا من آبار (تغذية أو تخفيف أو ضخّ) وقد تقع تحت تصنيفات وظيفية مختلفة.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7 · ص 8",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7 · ص 8 · الباب I — INTRODUCTION",
    "quote": "Drains may be either surface or subsurface, open or pipe, constructed concurrently with project development or deferred. They sometimes consist of wells (recharge, relief, or pumped) and may fall within various functional classifications:"
   },
   {
@@ -69537,7 +69537,7 @@
    "type": "definition",
    "title": "الصرف السطحي — إزالة الماء من سطح الأرض",
    "body": "الصرف السطحي هو إزالة الماء من سطح الأرض. والمواقف التي قد تُوجب الحاجة إليه: هطول زائد، أو ماء يُطبَّق في الري، أو فواقد من قنوات النقل ومنشآت التخزين، أو ماء تسرَّب من مياه جوفية على منسوب أعلى. والتحكم في الماء السطحي يتم عادةً بتوفير قنوات تُسهّل إزالته.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7(a) · ص 8",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7(a) · ص 8 · الباب I — INTRODUCTION",
    "quote": "Surface drainage is the removal of water from the surface of the land. Situations which may produce the need for surface drainage include excess precipitation, water applied in irrigation, losses from conveyance channels and storage facilities, or water which has seeped from ground water at a higher elevation. Control of surface water is normally accomplished by providing channels to facilitate removal."
   },
   {
@@ -69545,7 +69545,7 @@
    "type": "definition",
    "title": "الصرف تحت السطحي — تصريف الماء والأملاح معًا",
    "body": "الصرف تحت السطحي هو إزالة أو التحكم في الماء الجوفي، وإزالة أو التحكم في الأملاح، باستخدام الماء كوسيلة نقل. والمواقف التي قد تُوجب الحاجة إليه: رشح من الهطول أو الري، أو تسرّب من قنوات أو مجاري أو مسطحات مائية على منسوب أعلى، أو تسرّب من خزانات حاملة تحت ضغط (artesian). وعمومًا يُعدّ صرفًا تحت سطحي أيّ مجرى أو بئر يُصمَّم للتحكم في الماء الجوفي أو خفضه.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7(b) · ص 8",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7(b) · ص 8 · الباب I — INTRODUCTION",
    "quote": "Subsurface drainage is the removal or control of ground water and the removal or control of salts, using water as the vehicle."
   },
   {
@@ -69553,7 +69553,7 @@
    "type": "definition",
    "title": "المجاري المفتوحة والمواسير — والتعريف الذي يحكم الاختيار بينهما",
    "body": "المجاري المفتوحة قنوات سطح الماء فيها مكشوف. ومجاري المواسير هي مواسير مدفونة أيًّا كانت مادتها أو مقاسها أو شكلها. وتنطبق عمومًا كل تسميات أنواع المجاري الأخرى على المفتوحة وعلى مواسير الصرف. ومقاس المجرى وغرضه وحالة التربة الفيزيائية والطبوغرافيا وتباعد المجاري المطلوب وتكاليف التشغيل والصيانة السنوية هي ما يحكم بدرجة كبيرة اختيار المفتوح أو الماسورة.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7(c) · ص 8",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7(c) · ص 8 · الباب I — INTRODUCTION",
    "quote": "Open drains are channels with an exposed water surface. Pipe drains are buried pipe regardless of material, size, or shape."
   },
   {
@@ -69561,7 +69561,7 @@
    "type": "definition",
    "title": "الصرف المؤجَّل — يُنشأ بعد بدء الري لأن التصميم قبل الري غير موثوق",
    "body": "الصرف المؤجَّل هو ما يُوفَّر بعد إنشاء أعمال المشروع وبدء الري. وتأجيل إنشاء هذه المجاري ضروري عادةً لصعوبة تحديدها وتصميمها بدقة قبل ري الأراضي وظهور مشكلة الصرف. ويُستخدم المصطلح أكثر في الصرف تحت السطحي، لأن الحاجة إلى مجاري سطحية تُنشأ كجزء من أعمال المشروع الأولية أكثر وضوحًا.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7(d) · ص 8",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §1-7(d) · ص 8 · الباب I — INTRODUCTION",
    "quote": "Deferred drainage is that which is provided after project works have been constructed and the irrigation has begun. The deferral of construction of such drains usually is necessary because of the difficulty of locating and designing them accurately before the lands are irrigated and the drainage problem becomes evident."
   },
   {
@@ -69569,7 +69569,7 @@
    "type": "formula",
    "title": "معادلة مانينج لسرعة الجريان في مجرى الصرف",
    "body": "تُحسب سرعة الجريان في مجرى الصرف بمعادلة مانينج: v = (1.486/n)·r^(2/3)·s^(1/2)، حيث v السرعة بالقدم في الثانية، وr نصف القطر الهيدروليكي بالقدم، وs ميل المجرى بالقدم لكل قدم، وn معامل الخشونة. وللسرعة بالمتر في الثانية تُحذف 1.486 من المعادلة، وتصبح v = (1/n)·r^(2/3)·s^(1/2) بصيغة القياس المتري، حيث r بالمتر وs بالمتر لكل متر.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-18 · ص 190",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-18 · ص 190 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "v = (1.486/n) r^(2/3) s^(1/2) ... (metric form) v = (r^(2/3) s^(1/2))/n"
   },
   {
@@ -69577,7 +69577,7 @@
    "type": "table",
    "title": "أقصى سرعة مسموحة في المجاري المفتوحة بحسب قوام التربة",
    "body": "أقصى السرعات المسموحة في المجاري المفتوحة بحسب قوام التربة: الطين ١٫٢ م/ث (٤٫٠ قدم/ث) · الطمي الرملي ٠٫٨ م/ث (٢٫٥ قدم/ث) · الرمال الناعمة ٠٫٥ م/ث (١٫٥ قدم/ث).",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-19 · ص 190",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-19 · ص 190 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "Clay 1.2 (4.0) / Sandy loam 0.8 (2.5) / Fine sands 0.5 (1.5)"
   },
   {
@@ -69585,7 +69585,7 @@
    "type": "spec",
    "title": "تحليل قوة السحب — قناة لا تنحر ولا ترسّب طميًا",
    "body": "في بعض الترب قد يلزم تحليل لقوة السحب (tractive force) لتحديد استقرار قناة الصرف. والهدف إنشاء قناة مستقرة نسبيًا لا تنحر ولا تكون عرضة لترسيب كميات غير مرغوبة من الطمي. ويجب دائمًا استخدام أقصى ميل مسموح في ظروف التضاريس والتربة القائمة، بشرط أن تبقى السرعة تحت الحد الذي يسبب نحرًا معتبرًا من عاصفة مدتها ٥ سنوات. وحيث تكون ميول السطح شديدة يجب توفير منشآت للتحكم في السرعات.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-19 · ص 190",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-19 · ص 190 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "In some soils, a tractive force analysis may be necessary to determine the stability of the drainage channel. The objective is to construct a relatively stable channel which will neither erode nor be subject to deposition of objectionable amounts of sediment. The maximum permissible gradient under given topographic and soil conditions should always be used, provided the velocity is kept below that which would cause significant erosion from a 5-year storm."
   },
   {
@@ -69593,7 +69593,7 @@
    "type": "table",
    "title": "جدول جاهز: المساحة ونصف القطر الهيدروليكي لخنادق V صغيرة",
    "body": "الجدول ٥-٦أ يعطي المساحة المقطعية A ونصف القطر الهيدروليكي r لخنادق صغيرة على شكل V، في أربعة ميول جانبية: ١٫٥:١ و٢:١ و٢٫٥:١ و٣:١، وعمق من ٠ إلى ١ متر، وعرض قاع من ٠٫٠ إلى ٠٫٤ متر. الجدول يُقرأ مباشرة من صورته، ولم تُنقل خلاياه هنا. والنسخة الإنجليزية المقابلة هي الجدول ٥-٦ب.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · جدول 5-6a · ص 191",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · جدول 5-6a · ص 191 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "Table 5-6a.--Cross-sectional area and hydraulic radius for small V-shaped ditches (metric units)."
   },
   {
@@ -69601,7 +69601,7 @@
    "type": "spec",
    "title": "عوامل تباعد المجاري — قائمة التصميم الكاملة",
    "body": "كل الأراضي المروية تقريبًا تحتاج في النهاية إلى مجارٍ متباعدة. والتباعد الصحيح مهم لكنه صعب حيث الخبرة الحقلية غير كافية أو معدومة. والتباعد الذي يكون كفئًا وفعّالًا واقتصاديًا يعتمد على النظر الكامل في: عمق المجرى · العمق إلى طبقة حاجزة قليلة النفاذية · التوصيل الهيدروليكي والمردود النوعي للتربة · عمق التهوية المطلوب لنمو النبات · أثر ممارسات الري على الرشح العميق · طول موسم الري · عدد الريات · كمية الرشح العميق · الظروف المناخية · جودة ماء الري.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-1 · ص 147",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-1 · ص 147 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "Spacing of drains that will be efficient, effective, and economical depends upon the full consideration of such factors as: depth of drain, depth to a slowly permeable barrier, hydraulic conductivity and specific yield of the soil, required depth of soil aeration for plant growth, effects of irrigation practices on deep percolation, length of irrigation season, number of irrigations, amount of deep percolation, climatic conditions, and irrigation water quality."
   },
   {
@@ -69609,7 +69609,7 @@
    "type": "spec",
    "title": "طرق التباعد تجريبية — والحالة الحقيقية غير مستقرة",
    "body": "معظم طرق تقدير تباعد المجاري تجريبية وطُوِّرت لخصائص منطقة بعينها. وبعضها مبني على افتراض جريان في حالة استقرار حيث لا يتغير العمود الهيدروليكي مع الزمن، وبعضها يفترض جريانًا عابرًا يتغير فيه العمود مع الزمن. وطبيعة الهطول وممارسات الري تقتضي أن يتبع تخزين الماء الجوفي وتصريفه نظامًا عابرًا غير مستقر.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-1 · ص 147",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-1 · ص 147 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "Most methods for estimating drain spacing are empirical and were developed to meet specific characteristics of a particular area. Some methods are based on assumptions of steady-state flow conditions where the hydraulic head does not vary with time. Other methods assume transient flow conditions where the hydraulic head changes with time. The very nature of precipitation and irrigation practices dictates that storage and discharge of ground water follow a transient or nonsteady-state flow regimen."
   },
   {
@@ -69617,7 +69617,7 @@
    "type": "spec",
    "title": "طريقة الجريان العابر — تطوير مكتب الاستصلاح في الخمسينيات",
    "body": "في الخمسينيات طوّر مكتب الاستصلاح طريقة لتقدير تباعد المجاري مبنية على ظروف الجريان العابر، تربط سلوك منسوب الماء الجوفي بالزمن وبتباعد المجاري. وصحة الطريقة يبيّنها التقارب الوثيق بين التباعد وقيم الهبوط الفعلية وبين القيم المتوقعة.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-2 · ص 147",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-2 · ص 147 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "In the 1950's, the Bureau of Reclamation developed a method for estimating drain spacing based on transient flow conditions that relates the behavior of the water table to time and drain spacing. The validity of this method is demonstrated by the close correlation between actual spacing and drawdown values, and the corresponding predicted values."
   },
   {
@@ -69625,7 +69625,7 @@
    "type": "formula",
    "title": "عمق الجريان D = d + y₀/2",
    "body": "عمق الجريان هو متوسط عمق الجريان الذي ينقل الماء إلى المجرى. وكما في الشكل ٥-٤، فإن D يساوي المسافة من الطبقة الحاجزة إلى المجرى، زائد نصف المسافة من المجرى إلى منتصف منسوب الماء الجوفي في بداية أي فترة تصريف: D = d + y₀/2.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-4(f) · ص 154",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-4(f) · ص 154 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "The flow depth is the average flow depth transmitting water to the drain. As shown on figure 5-4, D is equal to the distance from the barrier to the drain, plus one-half the distance from the drain to the midpoint water table at the beginning of any drainout period, D = d + y0/2."
   },
   {
@@ -69633,7 +69633,7 @@
    "type": "spec",
    "title": "حدود استخدام منحنى الشكل ٥-٤: d/y₀ ≤ ٠٫١٠ و≥ ٠٫٨٠",
    "body": "الاشتقاق النظري لحالة وجود المجاري أعلى الطبقة الحاجزة بُني على افتراض أن المسافة من المجرى إلى الحاجز d كبيرة بالمقارنة بارتفاع منتصف منسوب الماء الجوفي y₀. وفي التحقق من صلاحية الشكل ٥-٤ دلت الدراسات على أنه عندما d/y₀ ≤ ٠٫١٠ تُجرى حسابات التباعد كأن المجاري على الحاجز، وعندما d/y₀ ≥ ٠٫٨٠ تُجرى كأن المجاري أعلى الحاجز. ويمكن رسم عائلة منحنيات بين المنحنيين أو استخدام برنامج حاسب لقيم d/y₀ بين ٠٫١٠ و٠٫٨٠، لكن الحاجة إلى أي من هذين التحسينين في التطبيق العملي غير ضرورية.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-4(f) · ص 154",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-4(f) · ص 154 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "In verifying the applicability of figure 5-4, studies have indicated when d/y0 ≤ 0.10, the spacing computations should be made as if the drains were located on the barrier, and when d/y0 ≥ 0.80, the computations should be made as if the drains were located above the barrier."
   },
   {
@@ -69641,7 +69641,7 @@
    "type": "spec",
    "title": "تباعد المجاري L يُحلّ بالمحاولة حتى الاتزان الديناميكي",
    "body": "تباعد المجاري L هو المسافة بين مجاري متوازية، لكنه لا يُحسب مباشرة بهذه الطريقة: قيم L يجب أن تُفرَض حتى يُسفِر الحل بالمحاولة والخطأ عن تراكم سنوي لمنسوب الماء الجوفي وانحدار يتعادلان في حدود مقبولة. وهذه الحالة الناتجة تُعرَّف بأنها حالة اتزان ديناميكي.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-4(g) · ص 154",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-4(g) · ص 154 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "Values of L must be assumed until a solution by trial and error results in annual water table buildup and decline that will offset each other within acceptable limits. This resulting condition is defined as a state of dynamic equilibrium."
   },
   {
@@ -69649,7 +69649,7 @@
    "type": "spec",
    "title": "تصحيح التقارب لهوخود — العمق المكافئ d′",
    "body": "عندما يتجه الماء الجوفي نحو المجرى يتقارب قرب المجرى، وهذا التقارب يسبب فقدًا في العمود في نظام الماء الجوفي ويجب حسابه في تباعد المجاري؛ فالشكل ٥-٤ لا يحسب فقد التقارب عندما يكون المجرى أعلى الحاجز، والتباعد المستخرج منه يكون أكبر من اللازم. وطريقة حساب فقد التقارب التي طوّرها المهندس الهولندي هوخود تعتبر الفقد في العمود اللازم للتغلب على التقارب داخل حساب التباعد الأساسي، ب استخدام عمق مكافئ d′ بدل العمق المقيس d في حساب D = d + y₀/2.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-5 · ص 154",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-5 · ص 154 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "A method of accounting for convergence loss, developed by the Dutch engineer Hooghoudt, considers the loss in head required to overcome convergence in the primary spacing calculation. His method accounts for this head loss by using an equivalent depth, d', to replace the measured depth, d, in the calculation of D = d + y0/2."
   },
   {
@@ -69657,7 +69657,7 @@
    "type": "worked-example",
    "title": "مثال محلول: ١٤٢ مترًا بالحالة المستقرّة مقابل ١٢٥ مترًا بالجريان العابر",
    "body": "بمعادلة دونان: L² = (4)(3.05)(1.49)/0.0009 = ٢٠٢٠٠ م² (٢١٧٠٠٠ قدم²)، ومنها L = ١٤٢ مترًا (٤٦٦ قدمًا)، مقابل ١٢٥ مترًا (٤١٠ أقدام) بطريقة الجريان العابر في القسم ٥-٩. والمثال يبيّن أن الطريقتين لا تعطيان نفس التباعد.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-11 · ص 171",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-11 · ص 171 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "L2 = (4)(3.05)(1.49)/0.0009 = 20,200 m2 (217,000 ft2) and L = 142 meters (466 feet) as compared to 125 meters (410 feet) by the transient flow method in section 5-9."
   },
   {
@@ -69665,7 +69665,7 @@
    "type": "spec",
    "title": "الحالة المستقرّة للتقدير السريع فقط — والتباعد الضيق غير صالح",
    "body": "الطريقة المستقرّة لا تعطي بالضرورة نفس تباعد طرق الجريان العابر، وهذا متوقع لأن Qd قيمة تجريبية. لكنها تعطي تباعدًا قريبًا بدرجة معقولة للاستخدام في التقديرات السريعة أو كتقريب أول جيد لطريقة الجريان العابر. والتباعدات الضيقة جدًا المحسوبة بالطريقة المستقرّة وُجدت غير صالحة بسبب مشكلات في الافتراض الأساسي لظروف الاستقرار. والتباعدات الناتجة عنها يجب تصحيحها للتقارب بالطرق الموصوفة في القسم ٥-٥.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-11 · ص 171",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-11 · ص 171 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "The previous examples show that the steady-state method does not necessarily result in the same drain spacings as the transient flow methods. Because Qd is an empirical value, this result is expected. The steady-state method does, however, give spacings which are reasonably close for use where quick estimates are needed or as good first approximations for the transient flow method. Very narrow spacings calculated by the steady-state method have been found invalid because of problems with the basic assumption of steady-state conditions. The drain spacings obtained using the steady-state method should be corrected for convergence, using the methods previously described in section 5-5."
   },
   {
@@ -69673,7 +69673,7 @@
    "type": "formula",
    "title": "تصريف المجاري المتباعدة — معادلتان: أعلى الحاجز وعلى الحاجز",
    "body": "تصريف المجاري المتباعدة يُحسب بمعادلتين: للمجاري أعلى الطبقة الحاجزة qp = 2πK·y₀·D / (86400·L)، وللمجاري على الحاجز qp = 4K·H² / (86400·L). وqp تصريف الجانبين لكل وحدة طول من المجرى بالمتر المكعب في الثانية لكل متر (أو القدم المكعبة في الثانية لكل قدم)؛ وy₀ أو H أقصى ارتفاع لمنسوب الماء الجوفي فوق بطن المجرى بالمتر (أو القدم)؛ وK متوسط التوصيل الهيدروليكي الموزون لقطاع التربة بين أقصى منسوب وبين الحاجز أو المجرى بالمتر (أو القدم) في اليوم؛ وD متوسط عمق الجريان.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-12 · ص 171",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-12 · ص 171 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "qp = 2πKy0D / 86,400L (for drains above a barrier) ... qp = 4KH2 / 86,400L (for drains on a barrier)"
   },
   {
@@ -69681,7 +69681,7 @@
    "type": "spec",
    "title": "تبطين القناة يقلل متطلبات الصرف ولا يلغي الرشح",
    "body": "في مرحلة تخطيط مشروع الري يجب النظر في أثر الرشح من القنوات والترع غير المبطنة على متطلبات الصرف؛ فإذا كانت البطانة لازمة ولم تُنفَّذ فقد تُحتاج مجارٍ إضافية لحماية المحاصيل المجاورة. ولتقييم فوائد تقليل الرشح إلى الماء الجوفي يجب معرفة مقدار هذا الرشح، ويمكن تحديد أثر التبطين على متطلبات الصرف وعمل مقارنة تكلفة بين تبطين القناة وإنشاء المجاري. ومتطلبات الصرف قد تنقص بالتبطين وقد تُلغى في بعض الحالات. لكن التبطين لا يسمح بافتراض أن الرشح انتهى، لأن أفضل بطانة تسمح عادةً ببعض الرشح؛ وأثر التبطين يعتمد على قدرة التكوين على توصيل الماء بالنسبة لمعدلات الرشح.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-13 · ص 173",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-13 · ص 173 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "The drainage requirement may be reduced by lining the canals and in some instances may be eliminated. Lining of a canal does not permit the assumption that seepage is eliminated because even the best lining usually permits some seepage. The effect of canal lining on the drainage requirement will depend upon the capability of the formation to convey water in relation to the seepage rates."
   },
   {
@@ -69689,7 +69689,7 @@
    "type": "formula",
    "title": "التصريف الكلي للمجرى = رشح عميق + تدفق من الخارج",
    "body": "تُصمَّم المجاري على مجموع الإضافات: q = qp + qu، حيث q وحدات التصريف الحجمية لكل وحدة زمن لكل وحدة طول من المجرى، وqp التدفق الناتج عن الرشح العميق، وqu التدفق الناتج عن تدفق باطني من خارج المنطقة أو عن رشح من مسطحات مائية سطحية.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-13 · ص 173",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-13 · ص 173 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "q = qp + qu (5) ... q = cubic units of flow per unit of time per unit length of drain; qp = flow in above units due to deep percolation; and qu = flow in above units due to underflow from outside the area or due to seepage from surface water bodies."
   },
   {
@@ -69697,7 +69697,7 @@
    "type": "formula",
    "title": "تصريف مجرى التجميع Q = q·L وصلاحيته لمساحة تُروى في يومين",
    "body": "تصريف q في المعادلة ٥، المحدَّد لكل وحدة طول من الماسورة، يُستخدم في المعادلة Q = q·L حيث Q التصريف بوحدات حجمية في الثانية عند نهاية ماسورة طولها L. وهذه المعادلة صالحة لطول ماسورة L يخدم مساحة يمكن ريّها في نحو يومين. وإذا كانت q أقصى معدل تصريف لكل وحدة طول، فالمعادلة تعطي التصريف لفترة ارتفاع المنسوب فقط، وفي أي وقت آخر يكون معدل التصريف أقل من الأقصى.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-13 · ص 173",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-13 · ص 173 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "The discharge q in equation 5, determined for each unit length of pipe, can be used in the formula Q = qL, where Q is the discharge in cubic units per second at the end of a pipe L units long. This formula for Q is applicable for a length of pipe, L, which serves an area that can be irrigated within about 2 days."
   }
  ],
@@ -69707,7 +69707,7 @@
    "type": "spec",
    "title": "مقاومة مواسير الصرف — معامل أمان ١٫٥ والأحمال بمعادلة مارستون",
    "body": "بما أن المجاري المغلقة في الأراضي المروية تُوضع عادةً على عمق معتبر تحت سطح الأرض، فقدرة الماسورة على حمل حمل الردم اعتبار مهم. والخرسانة والطين يُصنعان بعدة مقاوميات، فتصميم المقاومية الصحيحة ضروري لضمان دوام المجرى وللاستخدام الاقتصادي للماسورة. والأحمال في الشكل ٥-٢٧ مبنية على معادلة مارستون كما في الشكل ٥-٢٩، وعروض الخنادق تُقاس عند أعلى الماسورة وتُستخدم سواء كانت جوانب الخندق رأسية أو مائلة. ويُستخدم معامل أمان ١٫٥ لتحديد مقاومية ماسورة الخرسانة أو الطين المطلوبة عندما تُحدَّد المقاوميات بالاختبار الفيزيائي.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-46(a) · ص 229",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-46(a) · ص 229 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "The loads are based on Marston's formula as shown on figure 5-29. Note that trench widths are measured at the top of the pipe, and these values are used whether the trench sides are vertical or sloping. A nomograph for solving the Marston formula for rigid pipe is given on figure 5-28. A safety factor of 1.5 should be used to determine the strength of concrete or clay pipe required when strengths are determined by physical testing."
   },
   {
@@ -69715,7 +69715,7 @@
    "type": "spec",
    "title": "ماسورة بغير غلاف حصوي = ٧٥٪ من قيم الجدول فقط",
    "body": "الجدول ٥-٩ يعطي مقاومة السحق المسموحة لمختلف المواسير الموضوعة في غلاف حصوي. أما الماسورة غير الموضوعة في غلاف حصوي فيُستخدم ٧٥ بالمئة فقط من هذه القيم. والقيم الجدولية تفترض أن ينتج عن الغلاف الحصوي فراش من الدرجة C، وهو فراش مشكَّل ملائم للجزء السفلي من الماسورة؛ وإذا توفّر فراش من درجة أخرى يمكن تعديل القيم الجدولية وفقًا لذلك.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-46(b) · ص 229",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-46(b) · ص 229 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "Table 5-9 shows the allowable crushing strength of various pipe laid in a gravel envelope. For pipe not laid in a gravel envelope, only 75 percent of these values should be used. The tabular values shown in table 5-9 assume that a class C bedding will result when using a gravel envelope."
   },
   {
@@ -69723,7 +69723,7 @@
    "type": "worked-example",
    "title": "مثال محلول: ماسورة ٢٥٠ مم تحت ردب ٢٫٦ م — الحمل ٢١٨٩ كجم/م",
    "body": "مثال من الدليل: ماسورة خرسانية بقطر ٢٥٠ مم (١٠ بوصات) وعمق ردم فوقها ٢٫٦ م (٨٫٦ قدم). ولماسورة ٢٥٠ مم بغلاف حصوي ١٠٠ مم (٤ بوصات) يكفي خندق بعرض ٦١٠ مم (٢٤ بوصة)، لكن الأرض غير مستقرة، فقُدِّر عرض خندق ٠٫٨ م (٢٫٥ قدم) عند أعلى الماسورة، ومادة الردم تربة سطحية مشبعة بوزن ١٧٦٠ كجم/م³ (١١٠ رطل/قدم³). ومن الشكل ٥-٢٧، لغطاء ٢٫٦ م (٨٫٥ قدم) يكون الحمل: (1990)(1.1) = ٢١٨٩ كجم لكل متر طولي (١٤٧٢ رطل لكل قدم طولي).",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-46 · ص 229",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-46 · ص 229 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "From figure 5-27, for a 2.6-meter (8.5-foot) cover, the load is: (1990)(1.1) = 2,189 kilograms per linear meter (1,472 pounds per linear foot)"
   },
   {
@@ -69731,7 +69731,7 @@
    "type": "spec",
    "title": "الردم: ٠٫٣ م فوق الغلاف · خندق مفتوح ≤٣٠٠ م · صخور >١٣٠ مم ممنوعة",
    "body": "يُوضع نحو ٠٫٣ متر (قدم واحد) من الردم بعناية فوق الغلاف قبل بدء أعمال الردم العامة، لضمان ألا يسقط الردم مباشرة على الغلاف الحصوي فيسبب إزاحة الماسورة أو انهيارها. ولا يجوز أن يكون مفتوحًا أكثر من نحو ٣٠٠ متر (١٠٠٠ قدم) من الخندق في أي وقت، ويُقلَّل هذا الطول في الترب غير المستقرة إلى ٨ أمتار (٢٥ قدمًا) أو أقل. ولا تُسمح صخور أكبر من ١٣٠ مم (٥ بوصات) في القطر داخل ٠٫٣ متر (قدم) فوق الماسورة، ولا كتل تراب متجمدة داخل ١٫٢ متر (٤ أقدام) فوقها.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-42 · ص 226",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-42 · ص 226 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "About 0.3 meter (1 foot) of fill should be carefully placed over the envelope before starting the general backfilling operations. This procedure ensures that backfill material does not drop directly onto the gravel envelope causing pipe displacement or failure. No more than about 300 meters (1,000 feet) of trench should be open at any one time. In unstable soils, this open trench length should be reduced to 8 meters (25 feet) or less. Rocks larger than 130 millimeters (5 inches) in diameter should not be permitted within 0.3 meter (1 foot) above the pipe, and frozen earth clods should not be permitted within 1.2 meters (4 feet) above the pipe."
   },
   {
@@ -69739,7 +69739,7 @@
    "type": "spec",
    "title": "الدمك تحت الطرق والمجاري — ١ متر أسفل القاع",
    "body": "الدمك الخاص للردم غير مطلوب إلا حيث تعبر مواسير الصرف أسفل مجاري ري أو صرف سطحي أو طرق. وفي هذه المواضع يُدمك ردم التراب إلى عمق ١ متر (٣ أقدام) أسفل قاع المجرى أو جسم الطريق المعبور، ويستمر الدمك على أطوال من الخندق بحيث لا يحدث هبوط أو نحر تحت الطريق أو المجرى. وأعلى ٠٫٦ متر (قدمان) من الخندق في الحقل يُردم بتربة سطحية كانت قد عُزلت أثناء الحفر.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-42 · ص 226",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-42 · ص 226 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "Special compaction of the backfill is not required except where pipe drains cross below irrigation or surface water drainage ditches or roads. At these locations, earth backfill should be compacted to a depth of 1 meter (3 feet) below the bottom of the ditch or roadbed being crossed. The compaction should be carried for such lengths along the trench that settlement or erosion under the road or ditch will not occur."
   },
   {
@@ -69747,7 +69747,7 @@
    "type": "spec",
    "title": "المناهل — وظائفها ولا معيار ثابت لتباعدها",
    "body": "تُوضع المناهل في مواسير الصرف لتكون صناديق وصل، ومصائد طمي ورمال، وآبار مشاهدة، ومنشآت قياس تصريف، ومداخل للمجرى لأعمال الصيانة، ولتسهيل تحديد موقع المجرى. ولا توجد معايير محددة لتباعد المناهل؛ وعمومًا تُستخدم عند نقاط الوصل في المجرى أو عند التغييرات الكبيرة في الاتجاه في مجاري التجميع والفروع. ولا تُشترط المناهل عند كل وصلة من مجاري التخفيف أو الاعتراض المتقاربة (أقل من ٢١٠ أمتار / ٧٠٠ قدم)، ولا تُستخدم عادةً عند تغيّر الميل إذا صار الميل أشد.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-43 · ص 226",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-43 · ص 226 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "Manholes are located in pipe drains to serve as junction boxes, silt and sand traps, observation wells, discharge measurement facilities, entrances to the drain for maintenance, and to permit easy location of the drain. There are no set criteria for the spacing of manholes. In general, a manhole should be used at junction points on a drain or at major changes in alignment on collector and suboutlet drains. Manholes are not required at every junction of closely spaced [less than 210 meters (700 feet)] relief or interceptor drains or collector drains."
   },
   {
@@ -69755,7 +69755,7 @@
    "type": "spec",
    "title": "منسوب غطاء المنهل: ٣٠٠ مم إلى ٦٠٠ مم فوق سطح الأرض",
    "body": "تمتد المناهل بحد أدنى ٣٠٠ مم (١٢ بوصة) وحد أقصى ٦٠٠ مم (٢٤ بوصة) فوق سطح الأرض الطبيعية لتسهيل التعرف عليها، وتُوضع في صفوف الأسوار أو في مواضع بعيدة عن الطريق إن أمكن. ولا يُشترط منهل أو فتحة تنظيف عند الطرف الأعلى من الخط، لكن يجب سدّ هذا الطرف، ويُسجَّل موضع الطرف المسدود في دفاتر الحقل وفي المخططات التنفيذية.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-43 · ص 226",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-43 · ص 226 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "Manholes should extend a minimum of 300 millimeters (12 inches) and a maximum of 600 millimeters (24 inches) above the natural ground surface for easy recognition. They should be placed in fence rows or at other out-of-the-way locations if at all possible. Neither a manhole nor a cleanout is required at the upper end of a line, but this end of the line must be plugged."
   },
   {
@@ -69763,7 +69763,7 @@
    "type": "spec",
    "title": "قاع المنهل ٤٥٠ مم أسفل ماسورة الصرف — مصيدة الرواسب",
    "body": "يجب أن يكون قاع المنهل نحو ٤٥٠ مم (١٨ بوصة) أسفل قاع ماسورة التصريف، لتكوين مصيدة تلتقط أي مخلفات قد تدخل الخط. وعند إتمام مجرى جديد تُنظَّف كل المصائد وتُركَّب أغطية المناهل، وتُنظَّف المصائد دوريًا كبند صيانة.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-43 · ص 227",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-43 · ص 227 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "The base of the manhole should be about 450 millimeters (18 inches) below the bottom of the effluent pipe to form a trap that will catch any debris that may enter the line. Upon completion of a new drain, all traps should be cleaned out and the manhole covers set. Traps should also be cleaned periodically as a maintenance item."
   },
   {
@@ -69771,7 +69771,7 @@
    "type": "spec",
    "title": "تعويض فواقد العمود في المنهل — وأرض المستوية تكسر القاعدة",
    "body": "لتعويض فواقد العمود داخل المنهل، جرت العادة على توفير هبوط في منسوب البطن بين ماسورتي الدخول والخروج. والممارسة مُرضية لكنها غير لازمة تمامًا، وأحيانًا تخلق مشكلات في الأراضي المستوية حيث يجب أن تكون خطوط الميل أكبر من ميول سطح الأرض. وفي هذه الحالة يمكن وضع أعلى ماسورتي الدخول والخروج على نفس المنسوب: فإذا أظهرت بيانات التصميم أن ماسورة الدخول على سعتها الكاملة عند المنهل، يُزاد مقاس ماسورة الخروج فيتوفر الهبوط اللازم في الماسورة الأكبر. وإذا لم يكن تغيير المقاس لازمًا عند المنهل، فلا ماسورة منهما على سعتها الكاملة، ويبقى فقد العمود القليل المطلوب متاحًا في السعة غير المستخدمة.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-43 · ص 227",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-43 · ص 227 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "To compensate for the head losses within a manhole, the general practice has been to provide a drop at the invert elevation between the inlet and outlet pipes. This practice is satisfactory but not absolutely necessary and sometimes creates problems on level lands where the gradelines have to be greater than the gradients of the land surface. For this condition, the top of the inlet and outlet pipes can be placed at the same elevation."
   },
   {
@@ -69779,7 +69779,7 @@
    "type": "spec",
    "title": "المداخل السطحية — مصب شبكي ذاتي التنظيف وأحواض ترسيب",
    "body": "عمومًا لا يُسمح للماء السطحي بدخول مجرى مغلق، لكن في بعض الحالات قد يلزم التخلص من كميات صغيرة من الماء السطحي بهذه الطريقة، وحتى حينها تُتخذ احتياطات خاصة لإزالة حمل الحشائش والطمي. وقد يسمح الوضع الطبوغرافي بأن يصب مجرى مفتوح مباشرة في المجرى المغلق، لكن الأكثر شيوعًا أن يصب في منهل. وفي الحالتين تُتخذ كل احتياطة ممكنة لمنع دخول مادة قد تسدّ المجرى المغلق؛ والحد الأدنى أن يُركَّب مصب شبكي ذاتي التنظيف في المجرى المفتوح يمنع دخول الصخور الكبيرة والأخشاب والمخلفات، ويُوفَّر حوض ترسيب إذا كان الماء يحمل كميات معتبرة من الطمي.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-44 · ص 227",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-44 · ص 227 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "In general, surface water should not be allowed to enter a closed drain. In some instances, however, it may be necessary to dispose of small amounts of surface water in this manner. Even then, special precautions should be taken to remove weed and silt load from the surface water."
   },
   {
@@ -69787,7 +69787,7 @@
    "type": "spec",
    "title": "منشأ المخرج — ٣٫٦ إلى ٤٫٦ م مواسير CMP وشبكة ضد القوارض",
    "body": "طرف المخرج للمجرى المغلق، إن لم يُحمَ جيدًا، يُنحَر بفعل ماء التصريف؛ وهذا النحر يجعل المجرى يخرج عن المنسوب والاتجاه الصحيحين ويخلق مشكلات صيانة مكلفة، وقد يحدث انسداد كامل للمخرج أيضًا. ولمنع الخروج عن الاتجاه يُوضع ٣٫٦ إلى ٤٫٦ متر (١٢ إلى ١٥ قدمًا) من مواسير CMP ثقيلة الجدار مغطاة بالأسفلت أو بالبوليمر عند طرف المخرج، وتُستخدم أيضًا مواسير البولي إيثيلين عالي الكثافة المضلعة لمخارج أنظمة الصرف. وتُركَّب شبكة على الماسورة لمنع دخول القوارض، وبعض المخارج تحتاج صمامات قلابية لمنع دخول التصريفات العالية من المجرى المفتوح إلى ماسورة الصرف.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-45 · ص 227",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-45 · ص 227 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "To prevent misalignment, 3.6 to 4.6 meters (12 to 15 feet) of heavy-gauge, asphalt-dipped, or polymer-coated CMP should be placed at the outlet end of closed drains. Corrugated, high-density polyethylene pipe is also used for drain system outlets. A screen should be placed on the pipe to keep rodents from entering. Some drain outlets require flap valves to keep high flows in the open drain from entering the pipe drain."
   },
   {
@@ -69795,7 +69795,7 @@
    "type": "spec",
    "title": "أقل قطر مسموح ١٠٠ مم — ولا يُستخدم إلا في أعالي الخط",
    "body": "تُصمَّم ماسورة الصرف على الجريان ممتلئة، باستخدام معادلات الإضافة الجوفية في القسمين ٥-١٢ و٥-١٣. ولا يُنصح بماسورة قطرها الداخلي أقل من ١٠٠ مم (٤ بوصات)، ومقاس ١٠٠ مم يُستخدم فقط في الأعالي العليا من المجرى التي لن تكون لها متطلبات مستقبلية للتوسعة أو التفرعات.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-47 · ص 237",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-47 · ص 237 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "Using the formulas for ground-water accretion given in sections 5-12 and 5-13, the pipe drain is designed to run full. Pipe with less than a 100-millimeter (4-inch) inside diameter is not recommended. The 100-millimeter (4-inch) size should be used only in the upper reaches of a drain that will not have future requirements for extensions or branches."
   },
   {
@@ -69803,7 +69803,7 @@
    "type": "spec",
    "title": "معامل مانينج n يتغير بالقطر: ٠٫٠١٥ حتى ٣٠٠ مم · ٠٫٠١٨ · ٠٫٠٢٠",
    "body": "تُحدَّد مقاسات المواسير بحسابات تشمل التصريف المطلوب والميل الهيدروليكي، وبمعرفة التصريف المطلوب وميل الخط يُستخرج المقاس من منحنيات الشكل ٥-٣١ المبنية على معادلة مانينج بالمعادلة ١٤ في القسم ٥-١٨ بمعامل n = ٠٫٠١٥. وهذه القيمة مُرضية للمجاري المنشأة من الخرسانة والطين والبلاستيك المضلع حتى قطر نحو ٣٠٠ مم (١٢ بوصة). وتزداد قيم n للمواسير البلاستيكية المضلعة الأكبر: ٠٫٠١٨ لمقاسي ٣٠٠ و٣٧٥ مم (١٢ و١٥ بوصة)، و٠٫٠٢٠ لمقاسي ٤٥٠ و٦٠٠ مم (١٨ و٢٤ بوصة).",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-47 · ص 237",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-47 · ص 237 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "These curves are based on Manning's formula, equation (14) in section 5-18, using n = 0.015. This value has been found satisfactory for drains constructed with concrete, clay, and corrugated plastic pipe up to about 300-millimeter (12-inch) diameter. Manning's n values should be increased for larger diameter corrugated plastic pipe. An n value of 0.018 is recommended for 300- and 375-millimeter (12- and 15-inch) pipe and an n value of 0.020 for 450- and 600-millimeter (18- and 24-inch) pipe."
   },
   {
@@ -69811,7 +69811,7 @@
    "type": "spec",
    "title": "شدّ المواسير المضلعة ١٥٪ يسبب الانهيار والمواصفات تحدّه بـ٥٪",
    "body": "الأحمال الواردة تفترض وضع الماسورة دون أي شدّ للتضليع. وقد لوحظ أن شدًّا بنسبة ١٥ بالمئة يسبب انهيار الماسورة عندما تكون الجساءة أكثر من ضعف ما تحدده مواصفات مكتب الاستصلاح. ومواصفات المكتب تحدّ شدّ الماسورة عند التركيب بأقل من ٥ بالمئة.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-47 · ص 237",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-47 · ص 237 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "The above loadings assume that the pipe is laid without any stretching of the corrugations. Fifteen percent stretch has been observed to cause collapse of the pipe when the stiffness was more than double that specified by Reclamation specifications. Reclamation specifications limit stretching of pipe upon installation to less than 5 percent."
   },
   {
@@ -69819,7 +69819,7 @@
    "type": "table",
    "title": "مثال حساب مقاسات المواسير — من ٦ بوصات إلى ١٠ بوصات",
    "body": "الجدول ٥-١٠ مثال حساب مقاسات مواسير لمشروع Upper John Day، نظام الصرف Member 26-13-34 D، بتاريخ ١١ مايو ١٩٩٢. أعمدة الجدول: المحطات · الطول · معدل الإضافة · الإضافات للطول المحدد · مجموع الإضافات حتى الطرف السفلي · الميل · مقاس الماسورة بالبوصة من الشكل ٥-٣١ب. ومقاسات المواسير في المثال: ٦ بوصات في أربعة أطوال، ثم ٨ بوصات، ثم ١٠ بوصات عند الطرف السفلي.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · جدول 5-10 · ص 238",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · جدول 5-10 · ص 238 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "Table 5-10.--Sample pipe-sizing computation. Project Upper John Day - Drain System Member 26-13-34 D. Date May 11, 1992 - Computed by GDS"
   },
   {
@@ -69827,7 +69827,7 @@
    "type": "spec",
    "title": "سعة المواسير — نصف ممتلئة إذا صبّ فيها مجرى مفتوح",
    "body": "سعة مواسير الصرف يجب أن تكون عادةً كافية لحمل الإضافة الجوفية فقط. أما مواسير التجميع والمخارج فيجب أن تحمل أيضًا التصريفات الواصلة إليها من مجارٍ أخرى. وفي الحالة النادرة التي تصبّ فيها مجارٍ مفتوحة في مواسير صرف، تُصمَّم المواسير على الجريان نصف ممتلئ فقط، شاملًا التصريف القادم من المجاري المفتوحة.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-48 · ص 238",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-48 · ص 238 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "The capacity of pipe drains usually has to be sufficient to carry ground-water accretion only. Collector and outlet pipe drains must, of course, also carry the flows delivered to them by other drains. In the rare case where open drains discharge into pipe drains, the pipe drains should be designed to run only half full, including the flow from the open drains."
   },
   {
@@ -69835,7 +69835,7 @@
    "type": "spec",
    "title": "حوض التجميع ومحطة الضخ — حفر ٢٫٧ إلى ٣ م ورفع ١٫٢–١٫٥ م",
    "body": "مناطق كثيرة تحتاج صرفًا ولا يوجد لها مخرج بالجاذبية، ويمكن صرفها بمحطات ضخ بتكلفة معقولة، كما تُستخدم محطات الضخ لتوفير ميل كافٍ في أنظمة المواسير. والمجاري تُحفر بعمق ٢٫٧ إلى ٣ أمتار (٩ إلى ١٠ أقدام) بتكلفة اقتصادية، لكن التكلفة تزيد بسرعة للأعماق الأكبر؛ وبحفر المجاري إلى نحو ٣ أمتار (١٠ أقدام) ثم رفع الماء ١٫٢ أو ١٫٥ متر (٤ أو ٥ أقدام) تتوفر ميول كافية في المساحات الكبيرة المستوية. وخطوات تصميم حوض التجميع ومحطة الضخ: (أ) تحديد أقصى تدفق داخل إلى الحوض · (ب) تحديد مقدار التخزين المطلوب · (ج) تحديد معدل الضخ · (د) تحديد مناسيب البدء والتوقف والتصريف · (هـ) تحديد نوع التخزين المطلوب · (و) اختيار المضخة ووحدة الطاقة.",
-   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-49 · ص 238",
+   "source_ref": "كود 78 · USBR Drainage Manual (1978) · §5-49 · ص 238 · الباب V — DESIGN AND CONSTRUCTION",
    "quote": "Drains can be excavated 2.7 to 3 meters (9 to 10 feet) deep at an economical cost, but the cost increases rapidly for greater depths. By excavating drains to about 3 meters (10 feet) and then pumping the water up 1.2 or 1.5 meters (4 or 5 feet), adequate grades can be obtained in large, flat areas."
   }
  ],

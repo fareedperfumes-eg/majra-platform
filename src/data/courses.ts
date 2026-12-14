@@ -338,7 +338,7 @@ export const courses: Course[] = [
     "n": "02",
     "ar": "هيدروليكا الأنابيب والشبكات",
     "videoSeconds": 2333,
-    "quizSeconds": 1800,
+    "quizSeconds": 1770,
     "units": 18,
     "prereq": "السلسلة 01.",
     "level": "B1 – C2",
@@ -546,7 +546,7 @@ export const courses: Course[] = [
    }
   ],
   "videoSeconds": 10429.5,
-  "quizSeconds": 6480,
+  "quizSeconds": 6450,
   "units": 76,
   "linkedUnits": 0,
   "topics": 17

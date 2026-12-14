@@ -115,8 +115,8 @@
    "id": "pp-s1",
    "episodes": 15,
    "video_s": 2333,
-   "quiz_n": 60,
-   "quiz_s": 1800
+   "quiz_n": 59,
+   "quiz_s": 1770
   },
   "03": {
    "id": "oc-s1",
@@ -172,10 +172,10 @@
   "episodes": 418,
   "video_s": 69709.5,
   "cards": 10191,
-  "words": 399435,
-  "reading_s": 159774,
-  "quiz_n": 1593,
-  "quiz_s": 47790,
-  "total_s": 277273.5
+  "words": 399357,
+  "reading_s": 159742.8,
+  "quiz_n": 1592,
+  "quiz_s": 47760,
+  "total_s": 277212.3
  }
 }
