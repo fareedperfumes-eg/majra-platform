@@ -996,11 +996,22 @@ const multiFileCodes = new Set();
   }
   for (const [c, n] of cnt) if (n > 1) multiFileCodes.add(c);
 }
+// استثناء مسمّى بعدده: كود إزاحته مش قابلة للتمثيل في صف واحد (أكتر من ملف).
+// السجل بيتطبع في كل تشغيلة، وأي كود جديد مش مسجّل يفضل NOT_MEASURED.
+const OFFSET_EXC_FILE = "docs/offset-unrepresentable.txt";
+let OFFSET_EXC = new Set();
+try {
+  OFFSET_EXC = new Set(fs.readFileSync(OFFSET_EXC_FILE, "utf8").split("\n")
+    .map((l) => l.split("|")[0].trim()).filter((x) => /^\d+$/.test(x)));
+} catch { OFFSET_EXC = new Set(); }
 const offsetUnrepresentable = [...usedCodes].filter((x) =>
   !offsetVerified.has(x) && !offsetPartial.has(x) && !offsetUnmeasured.has(x) && !offsetContradicted.has(x)
   && (offCodesAny.has(x) || multiFileCodes.has(x)));
-if (offsetUnrepresentable.length) {
-  nm(4, `إزاحة مش قابلة للتمثيل في صف واحد: ${offsetUnrepresentable.length} كود (${offsetUnrepresentable.slice(0, 6).join(" · ")}) — الكود ليه أكتر من ملف أو صفه «جزئي»، فالصف مش بيمثل الكود. محتاج صف لكل ملف بالبصمة.`);
+const offsetExempt = offsetUnrepresentable.filter((x) => OFFSET_EXC.has(x));
+const offsetUnrepresentableNew = offsetUnrepresentable.filter((x) => !OFFSET_EXC.has(x));
+if (offsetExempt.length) console.log(`ℹ إزاحة غير قابلة للتمثيل — استثناء مسمّى: ${offsetExempt.length} كود (${offsetExempt.join(" · ")}) من ${OFFSET_EXC_FILE}`);
+if (offsetUnrepresentableNew.length) {
+  nm(4, `إزاحة مش قابلة للتمثيل في صف واحد: ${offsetUnrepresentableNew.length} كود (${offsetUnrepresentableNew.slice(0, 6).join(" · ")}) — الكود ليه أكتر من ملف أو صفه «جزئي»، فالصف مش بيمثل الكود. محتاج صف لكل ملف بالبصمة.`);
 }
 const noOffset = [...usedCodes].filter(x => !offsetVerified.has(x) && !offsetPartial.has(x) && !offsetUnmeasured.has(x) && !offsetContradicted.has(x) && !offsetUnrepresentable.includes(x));
 const softOffset = [...usedCodes].filter(x => !offsetVerified.has(x) && (offsetPartial.has(x) || offsetUnmeasured.has(x)));

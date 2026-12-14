@@ -1,18 +1,16 @@
 {
  "chapters": {
   "total": 175,
-  "ok": 174,
-  "not_measured": 1,
+  "ok": 175,
+  "not_measured": 0,
   "fail": 0,
   "known_fail": 0
  },
- "not_measured_detail": [
-  "v1/ch03 · 4. إزاحة مش قابلة للتمثيل في صف واحد: 1 كود (43) — الكود ليه أكتر من ملف أو صفه «جزئي»، فالصف مش بيمثل الكود. محتاج صف لكل ملف بالبصمة."
- ],
+ "not_measured_detail": [],
  "fail_chapters": [],
  "citation_only": 1,
  "origin_main_sha": "e297cdd9a28104a8e7809082c0853beac5b4d64d",
- "checker_sha256": "bb6df0dfffbe0ee800a8af29dff3abce024c98c375e448af935b9eec912cf5a5",
+ "checker_sha256": "91d448046d48340ed76e8dcb8d2b17d67d5391de92a13d3a7cb0185d6e661b8c",
  "baselines": {
   "check-offsets": {
    "fail": 424,
