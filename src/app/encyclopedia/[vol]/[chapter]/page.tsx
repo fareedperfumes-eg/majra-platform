@@ -139,7 +139,17 @@ function sourceRef(v: number, key: string, id: string): string | undefined {
   const head = kind ? KIND_HEAD[kind] : undefined;
   const label = kind ? KIND_LABEL[kind] : undefined;
   const labelled = head && label && ref.startsWith(head) ? ref.replace(head, label) : ref;
-  return asciiPage(labelled);
+  // قرار المالك (١٤ ديسمبر ٢٠٢٦): حالة سير العمل جوانا مش معلومة للقارئ.
+  // «needs: acquisition» و«لم يُعتمد بعد» و«نوع مصدر:» بتتشال من الوجه، والمعنى يفضل («مصدر مقترح»).
+  const clean = labelled
+    .replace(/\s*·?\s*needs:\s*[a-z_]+/gi, "")
+    .replace(/\s*·?\s*لم يُعتمد بعد/g, "")
+    .replace(/\s*·?\s*نوع مصدر:\s*/g, " · ")
+    .replace(/\s{2,}/g, " ")
+    .replace(/\s*·\s*·\s*/g, " · ")
+    .replace(/^\s*·\s*|\s*·\s*$/g, "")
+    .trim();
+  return asciiPage(clean);
   // قرار المالك (٨ ديسمبر ٢٠٢٦): كل بطاقة عندها source_ref بتعرض سطرها.
   // الشكل الصارم بقى علمًا للمراجعة (data-ref-format="loose") مش بوابة بتخفي السطر.
   return ref;
@@ -233,8 +243,9 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
             const g = ch.cards.filter((c) => c.needs_source).length;
             const m = ch.cards.filter((c) => c.computed_value).length;
             const k = ch.cards.filter((c) => c.chat_source && c.chat_source.date).length;
-            if (!g && !m && !k) return null;
-            return <> · فجوات معلنة: {ar(g)} · محسوب: {ar(m)} · من الشات: {ar(k)}</>;
+            const a = ch.cards.filter((c) => c.derivation === "authored").length;
+            if (!g && !m && !k && !a) return null;
+            return <> · فجوات معلنة: {ar(g)} · محسوب: {ar(m)} · من الشات: {ar(k)} · مؤلَّف: {ar(a)} من {ar(ch.cards.length)}</>;
           })()}
           {ch.titleEn ? <> · <span dir="ltr">{ch.titleEn}</span></> : null}
         </p>
@@ -309,16 +320,14 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
                 ) : null}
               </p>
             ) : null}
-            {c.derivation === "inference" || c.derivation === "advisory" || c.derivation === "authored" ? (
+            {c.derivation === "inference" || c.derivation === "advisory" ? (
               <p
                 className="mt-2 rounded-lg border border-amber-300 bg-amber-50 px-3 py-2 text-[12px] leading-6 text-amber-900"
                 data-derivation={c.derivation}
               >
                 {c.derivation === "inference"
                   ? "استنتاج من فريق المنصة، مش من الوثيقة."
-                  : c.derivation === "authored"
-                    ? "مؤلَّف داخليًا: مكتوب من حساب فريق المنصة، مش مقتبس من صفحة مطبوعة."
-                    : "إرشاد من فريق المنصة، مش نص الوثيقة."}
+                  : "إرشاد من فريق المنصة، مش نص الوثيقة."}
               </p>
             ) : null}
             {c.duplicate_of ? (
