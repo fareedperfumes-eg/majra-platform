@@ -121,11 +121,10 @@ const DOMAINS: DomainSpec[] = [
   },
   {
     slug: "irrigation",
-    titleAr: "أعمال الري",
-    topic: null,
+    titleAr: "أعمال الري والصرف",
+    topic: "irrigation",
     printed: { kind: "unrecorded", source: "—" },
-    published: [],
-    missingNote: "صفر فصل وصفر مجلد ري. فيه بطاقات بتذكر الري جوه فصول تانية — ذكر، مش باب.",
+    published: [{ v: 13, from: 1, to: 9 }],
   },
 ];
 
