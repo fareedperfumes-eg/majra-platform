@@ -54471,6 +54471,15 @@
    "source_ref": "Freeze & Cherry (كود 41) · §2.7 · ص 47"
   },
   {
+   "id": "V9.1.069",
+   "type": "rule",
+   "title": "نوعا الخزانات",
+   "body": "خزان حر سطحه منسوب الماء، وخزان محصور يقع بين طبقتين أقل نفاذية.",
+   "figure": "V9_F03.svg",
+   "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 8",
+   "quote": "An unconfined aquifer (figure 1-2) does not have an overlying confining layer. The water table, or upper surface of the saturated ground-water body, is in direct contact with the atmosphere through the open pores of the material above and is in balance with atmospheric pressure at all times."
+  },
+  {
    "id": "V9.1.071",
    "type": "concept",
    "title": "الخزان المحصور",

@@ -22,7 +22,7 @@ const VOLUME_CHAPTERS = new Map(encVolumes.map((v) => [v.v, v.chapters]));
 
 /** البطاقات المعلّمة للتدقيق: موجودة على القرص، مش بتنشر.
  *  العدّ بيتحسب من القايمة دي — مفيش رقم مكتوب بالإيد في الشاشة. */
-const AUDIT_ONLY_CARDS = ["V9.1.069", "V9.1.070", "V9.2.060"] as const;
+const AUDIT_ONLY_CARDS = ["V9.1.070", "V9.2.060"] as const;
 
 /** من أين تُقرأ «أبواب المصدر المطبوع»:
  *  toc      — فهرس المجلدات المطبوعة مسجّل في src/data/volume-chapters*.json
@@ -372,8 +372,7 @@ export default function DomainsPage() {
             <span data-count="audit-only">{ar(AUDIT_ONLY_CARDS.length)}</span> بطاقات معلّمة للتدقيق ومش بتنشر —{" "}
             <code className="num">V9.1.070</code> نصه حرفيًا في <code className="num">V9.1.062</code>،
             و<code className="num">V9.2.060</code> نصه حرفيًا في <code className="num">V9.2.053</code>{" "}
-            (الاتنين تكرار اتشال، المحتوى موجود)، و<code className="num">V9.1.069</code>{" "}
-            <strong className="text-ink">نصه مش موجود في أي بطاقة تانية</strong> — محتواه مش منشور ومحتاج قرار.
+            — الاتنين تكرار اتشال والمحتوى موجود في مكانه.
           </li>
         </ul>
         <p className="pt-1">
