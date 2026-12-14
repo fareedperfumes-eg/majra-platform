@@ -94,6 +94,29 @@ def main():
     if no_page['وسوم أخرى']:
         print('%6d  وسوم أخرى' % no_page['وسوم أخرى'])
     print('\nمجموع بلا رقم صفحة: %d' % sum(no_page.values()))
+
+    # قوايم الصفحات: قرار المالك ١٤ ديسمبر ٢٠٢٦ — الشكل معتمد بشرطين: ٣ صفحات كتير،
+    # والمدى بين أول صفحة وآخرها ≤ ٥ صفحات مطبوعة. الفلتر ده إبلاغ مش حكم.
+    lists = []
+    for c in cards:
+        ref = str(c.get('source_ref') or '').strip()
+        if not re.search(r'·\s*ص(?:فحة)?\s*[^\s·,)]+،', ref.translate(AR)):
+            continue
+        tail = ref.translate(AR).split('· ص', 1)[-1].split('·')[0]
+        pages = [p.strip() for p in re.split(r'[،,]', tail) if p.strip()]
+        nums = []
+        for p in pages:
+            mm = re.fullmatch(r'(\d+)(?:[-–](\d+))?', p)
+            if mm:
+                nums.append(int(mm.group(2) or mm.group(1)))
+        span = (max(nums) - min(nums)) if len(nums) >= 2 else 0
+        lists.append((c.get('unit_id'), len(pages), span, ref))
+    print('\nقوايم صفحات: %d' % len(lists))
+    print('  أكتر من ٣ صفحات: %d' % sum(1 for _u, n, _s, _r in lists if n > 3))
+    print('  مدى أكتر من ٥ صفحات: %d' % sum(1 for _u, _n, s, _r in lists if s > 5))
+    for u, n, s, r in lists:
+        if n > 3 or s > 5:
+            print('    %s · %d صفحات · مدى %d · %s' % (u, n, s, r[:60]))
     return 0
 
 
