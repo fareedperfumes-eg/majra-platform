@@ -1,0 +1,28 @@
+unit,title,state,primary_code,primary_title,other_codes,source_string
+02-08,الأنابيب المكافئة,جزئي,177,,,١٧٧ NRCS NEH Part 634 Ch.4 «Pipe Flow» (ط١ ٢٠٢٢) — §634.0407 «Pipelines and Networks» (مفيش بند «طول مكافئ» بالاسم) · إس
+07-19,التشغيل ومراقبة الأداء,جزئي,171,171-USBR-Desalting-Handbook-for-Planners-3rd-ed-2003.pdf,,١٧١ Ch.7 §7.7–7.10 ص 155–168 (مؤشرات الأداء والتكلفة التشغيلية) · ١٧٢ §8 Cleaning and storage · إسناد محدَّد: ١٧١ §7.7–7
+07-22,التنفيذ والتشغيل والصيانة وتشخيص الأعطال,جزئي,172,172-USBR-Desalting-and-Water-Treatment-Membrane-Manual.pdf,,١٧٢ §8 Cleaning and storage · ١٧١ Ch.6 ص 123–134 · ١٧٨ §634.05 · إسناد محدَّد: ١٧٢ §8 PDF 56–76 · ١٧١ Ch.6 ص123–134 = PD
+09-16,المياه الجوفية والضغط الرفعي Uplift,جزئي,75,,,٧٥ USBR Linings (١٩٧٦) · ٨١ Caltrans Geosynthetics · ١٥٥ EPA QA/QC
+09-24,الحصر والمواصفات والرسومات ومستندات التنفيذ,جزئي,75,,,٧٥ USBR «Linings for Irrigation Canals» (1976) · ١٥٣ USACE Contractor’s Guide to Contract Administration ص 2-14…2-27 · ٩
+10-03,اختيار المسار والمحاور,جزئي,89,,,٨٩ — §4 Layout of a surface irrigation scheme (§4.1–4.3) · FAO w1037e Guidelines for Planning Irrigation and Drainage In
+10-16,Aqueducts وSuperpassages,جزئي,72,,,٧٢ — §2-14 Purpose and description (bench flumes · elevated flumes) · §2-15 Flume section · §2-17 Flume section
+10-21,التطوير والتأهيل,جزئي,89,,,٨٩ — §10.2 Maintenance of the irrigation system (special · deferred · routine) · FAO w1037e Guidelines for Planning Irri
+10-22,الرسومات والتصميم المتكامل والتنفيذ,جزئي,89,,,٨٩ — §9 Bill of quantities (§9.1.1–9.1.4 · §9.2) · ٧٢ — أمثلة تصميمية (§2-13 Design example · §2-18 Design example)
+11-15,تحديث أنظمة الري,جزئي,89,,,٨٩ — §10.2 Maintenance (special · deferred · routine)
+13-21,تصميم محطة رفع تعليمية متكاملة,جزئي,169,169-USBR-EM40-Selecting-Large-Pumping-Units-1978.pdf,,١٦٩ USBR EM40 «Selecting Large Pumping Units» (1978، 44ص) — اختيار الوحدات · معايير من Ten States Ch.6 ص101–106 · EM 111
+14-16,Superpassages,جزئي,72,,74,USBR Small Canal Structures (1978) — ملف ٧٢ داخل المكتبة — §2-14–2-17 Elevated flumes (التصريف فوق مصرف أو وادي) · USBR 
+17-05,تصميم الشبكات المتفرعة والحلقية,مصدر بره المكتبة,40,,,Hardy Cross — «Analysis of Flow in Networks of Conduits or Conductors»، University of Illinois Engineering Experiment St
+20-09,تركيب خطوط الأنابيب,جزئي,177,,,١٧٧ NRCS NEH Part 634 Ch.4 «Pipe Flow» (ط1 فبراير 2022) — §634.0402 «Manning's Equation for Pipelines» وأمثلة 4-1…4-4 وا
+20-14,المواصفات الفنية,جزئي,153,,,١٥٣ USACE Contractor’s Guide to Contract Administration (متطلبات المستندات التعاقدية) · ٩٩ FHWA Construction Program Man
+20-15,Method Statements,جزئي,99,,,٩٩ FHWA «Construction Program Management and Inspection Guide» Ch.3 · ١٥٣ USACE Contractor’s Guide ص 2‑14 … 2‑49 (الإرسا
+21-01,التفكير الحسابي والرقمي,جزئي,136,136-Python-for-Everybody-PY4E.pdf,,١٣٦ Python for Everybody (PY4E) — ملف ١٣٦ داخل المكتبة — Ch.1 «Why should you learn to write programs?» (الحاسوب والبرمج
+21-03,AutoCAD,جزئي,212,,,٢١٢ ERDC SR-24-3 A/E/C CAD Standard (يوليو ٢٠٢٤) — ملف ٢١٢ داخل المكتبة — §2.2 محتوى الملف · §2.3 أنواع الملفات (موديل ·
+21-05,GIS وQGIS وArcGIS,جزئي,53,53 QGIS 3.44 - Desktop User Guide.pdf,,٥٣ QGIS 3.44 Desktop User Guide — ملف ٥٣ داخل المكتبة — Getting Started · QGIS GUI · Working with Project Files · Workin
+21-11,HY-8 وأدوات العبارات المناسبة,جزئي,141,,,١٤١ Aquaveo HY-8 Quick Start Guide — ملف ١٤١ داخل المكتبة — §Technical Methods · §Installation · §HY-8 Quick Start Tutor
+21-14,Revit وBIM,جزئي,213,,,٢١٣ VA BIM Standard Manual v2.2 (نوفمبر ٢٠٢٣) — ملف ٢١٣ داخل المكتبة — §1.1 رؤية دورة حياة المنشأة وأهداف استخدام BIM · 
+21-16,MATLAB والحسابات العددية,جزئي,222,,,٢٢٢ SciPy Reference — integrate · interpolate · linalg · optimize (ملف ٢٢٢ داخل المكتبة) — §scipy.integrate (التكامل الع
+21-19,إعداد التقارير الآلية,جزئي,53,53 QGIS 3.44 - Desktop User Guide.pdf,51,QGIS 3.44 Desktop User Guide — ملف ٥٣ داخل المكتبة — Ch.18 Laying out the maps (ص747) · EPA SWMM 5.2 User's Manual (EPA-
+21-20,تنسيق CAD وGIS والنماذج الهندسية,جزئي,53,53 QGIS 3.44 - Desktop User Guide.pdf,50,QGIS 3.44 Desktop User Guide — ملف ٥٣ داخل المكتبة — Ch.11 Managing Data Source (ص421) · Ch.12 Vector (ص495) · Ch.13 Ras
+21-21,التحقق المستقل من نتائج البرامج,جزئي,51,51 SWMM 5.2 - User's Manual (EPA-600-R-22-030).pdf,48,EPA SWMM 5.2 User's Manual (EPA-600/R-22/030) — ملف ٥١ داخل المكتبة — App.E Error and Warning Messages (ص411) · HEC-HMS 
+22-18,تصميم التجارب والتحقق,جزئي,66,66 USGS TWRI 5-A6 - Quality Assurance Practices for Chemical and Biological Analyses of Water (Friedman and Erdmann 1982).pdf,,USGS TWRI 5-A6 Quality Assurance Practices — ملف ٦٦ داخل المكتبة — Single Operator Precision (ص5) · Bias (ص9) · Chemical
+22-20,إعادة إنتاج النتائج العلمية,جزئي,66,66 USGS TWRI 5-A6 - Quality Assurance Practices for Chemical and Biological Analyses of Water (Friedman and Erdmann 1982).pdf,125,USGS TWRI 5-A6 Quality Assurance Practices — ملف ٦٦ داخل المكتبة — Standard Quantitative Analysis Techniques (ص21) · Sta

@@ -1,0 +1,32 @@
+code,source,scheme,units,units_zero,cards,cards_unmapped,zero_units,unlinked_sections,not_analyzable_sections,status,measured_on
+07,extracted,page,9,0,107,0,,0,0,ok,9c68f41
+19,page-offsets,section_page,2,2,0,0,1 2,0,0,ok,9c68f41
+27,page-offsets,chapter_page,2,0,22,0,,0,0,ok,9c68f41
+52,page-offsets,chapter_page,10,8,9,0,3 4 5 6 7 8 A B,0,0,ok,9c68f41
+63,extracted,page,30,7,36,0,1 2 22 23 24 25 30,0,0,ok,9c68f41
+78,extracted,page,8,4,224,0,IV VI VII APPENDIX,0,0,ok,9c68f41
+79,page-offsets,chapter_page,15,11,7,0,1 4 5 7 8 10 A B C D E,0,0,ok,9c68f41
+93,page-offsets,chapter_page,10,10,0,0,1 2 3 4 5 6 7 8 9 C,0,0,ok,9c68f41
+104,extracted,page,16,1,439,0,XVI,0,0,ok,9c68f41
+108,page-offsets,chapter_page,14,14,0,0,1 2 3 4 5 6 7 8 9 10 11 A B C,0,0,ok,9c68f41
+111,page-offsets,section_page,10,10,0,0,1 2 3 4 5 6 7 8 9 10,0,0,ok,9c68f41
+186,extracted,page,48,38,33,0,1 2 4 10 11 12 13 14 15 16 17 18 20 21 23 24 25 26 27 28 29 30 31 32 33 35 36 37 40 41 42 43 44 45 46 47 48 49,0,1,ok,9c68f41
+190,extracted,chapter_page,9,9,0,0,1 2 3 4 5 6 7 8 9,0,0,ok,9c68f41
+191,page-offsets,chapter_page,7,0,60,0,,0,0,ok,9c68f41
+192,page-offsets,chapter_page,7,7,0,0,1 2 3 4 5 6 7,0,0,ok,9c68f41
+233,page-offsets,chapter_page,8,4,25,0,1 5 6 8,0,0,ok,9c68f41
+245,page-offsets,appendix_page,2,2,0,0,D E,0,0,ok,9c68f41
+246,extracted,page,19,12,87,0,1 5 6 7 9 11 1 2 4 5 6 7,0,0,ok,9c68f41
+261,page-offsets,chapter_page,16,11,54,0,2 3 4 5 7 10 12 A B C D,0,0,ok,9c68f41
+267,page-offsets,chapter_page,8,7,7,0,3 4 5 6 7 8 9,0,0,ok,9c68f41
+275,page-offsets,chapter_page,18,11,21,0,8 9 A B C D E F G H I,0,0,ok,9c68f41
+278,page-offsets,composite,29,19,58,0,14.1 14.2 14.3 14.5 15.1 15.2 15.3 15.5 15.6 33.1 36.1 36.3 36.4 36.5 36.7 49.2 49.3 49.5 49.6,0,0,ok,9c68f41
+281,page-offsets,chapter_page,8,7,4,0,1 2 3 5 6 7 8,0,0,ok,9c68f41
+291,page-offsets,chapter_page,24,21,14,0,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 A C D F H,0,0,ok,9c68f41
+303,page-offsets,chapter_page,17,10,20,0,8 9 10 B C D E F H O,0,0,ok,9c68f41
+308,page-offsets,chapter_page,16,13,10,0,1 3 5 6 8 9 10 A B C D E F,0,0,ok,9c68f41
+315,page-offsets,chapter_page,12,7,34,0,A B C D E G I,0,0,ok,9c68f41
+373,extracted,page,11,11,0,0,2 3 4 5 6 7 8 9 10 11 12,11,0,ok,9c68f41
+410,page-offsets,chapter_page,2,2,0,0,5 6,0,0,ok,9c68f41
+41,page-offsets,unparsed,,,,7,,,,not_analyzable: 7 بطاقة، استشهاد مش بيتحلّل (كود 41 · ص 292),9c68f41
+264,page-offsets,unparsed,,,,18,,,,not_analyzable: 49 بطاقة، استشهاد مش بيتحلّل (كود 264 · ص 3.2 · Ch 3 Culvert Hydraulic),9c68f41
