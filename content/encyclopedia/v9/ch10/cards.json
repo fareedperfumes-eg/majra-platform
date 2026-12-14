@@ -341,7 +341,7 @@
       "type": "rule",
       "title": "منسوب الماء أثناء التنفيذ يبقى تحت القاع بمسافة كافية",
       "body": "منسوب الماء الجوفي أثناء التنفيذ يجب أن يبقى على مسافة لا تقل عن من ٢ إلى ٣ أقدام (من ٠٫٦ إلى ٠٫٩ م)، تحت المنحدرات وقاع الحفر في معظم التربة الحبيبية، حتى تتحقق ظروف العمل الجافة. ومذكرة النزح العربية تحدد المسافة من زاوية أخرى: لا تقل عن ٠٫٥ م تحت قاع الحفر عند العمل بلا معدات ثقيلة، ومتر كامل عند وجود معدات ثقيلة تعمل في القاع. والفرق بين الرقمين ليس خلافًا، بل فرق في الغرض: الأول ثبات المنحدرات، والثاني ظروف تشغيل.",
-      "source_ref": "كود 191",
+      "source_ref": "كود 191 · ص 1-1",
       "quote": "the groundwater table during construction should be maintained at least 2 to 3 feet below the slopes and bottom of an excavation in order to ensure dry working conditions.",
       "quote_verified_visual": {
         "page": "1-1",
@@ -349,7 +349,7 @@
         "note": "TM 5-818-5 ص ١-١ (PDF ٧) مطبوعة ومقروءة بالعين على رندر ١٥٠dpi: السطر المطبوع «maintained at least 2 to 3 feet below the slopes and bottom of an excavation in order to ensure “dry” working conditions» — الأقدام مطبوعة، والتحويل «٠٫٦ إلى ٠٫٩ م» حسابنا إحنا (authored_basis: computed). والرقم ٠٫٥ م مش من الكتاب: جاي من مذكرة النزح العربية (لا تقل عن ٠٫٥ م تحت قاع الحفر عند العمل بلا معدات ثقيلة) — اسم المذكرة مسجّل هنا لحد ما يضاف second_source_ref للمخطط."
       },
       "verified_by": "page_image",
-      "derivation": "authored",
+      "derivation": "source",
       "authored_basis": "computed"
     },
     {
@@ -464,7 +464,7 @@
       "type": "rule",
       "title": "متى تُفضَّل الآبار العميقة على الإبر",
       "body": "معياران للاختيار: الإبر أنسب عندما تكون المساحة المتاحة لغمر المناخل صغيرة ويكون التقارب الشديد مطلوبًا لاعتراض التسرب؛ والآبار العميقة أنسب للحفر الكبيرة أو العميقة التي يزيد عمقها على ٣٠ أو ٤٠ قدمًا (من ٩ إلى ١٢ م)، أو عندما يلزم تخفيض ضغط ارتوازي في طبقة عميقة. وللآبار العميقة ميزة إضافية: تُركّب حول محيط الحفرة فتبقى مساحة العمل خالية من معدات النزح، ويمكن تجفيف الحفرة لكل عمقها قبل الحفر.",
-      "source_ref": "كود 191",
+      "source_ref": "كود 191 · ص 2-2, 2-4",
       "quote": "For large or deep excavations where the depth of excavation is more than 30 or 40 feet, or where artesian pressure in a deep aquifer must be reduced, it may be more practical to use eductor-type wellpoints or deep wells (discussed subsequently) with turbine or submersible pumps, using wellpoints as a supplementary method of dewatering if needed.",
       "quote_verified_visual": {
         "page": "2-2",
@@ -472,7 +472,7 @@
         "note": "الاقتباس من ص ٢-٢ (PDF ١١) مطبوعة ومقروءة بالعين: فيها «more than 30 or 40 feet». التحويل «من ٩ إلى ١٢ م» مش مطبوع، ده حسابنا (authored_basis: computed). وجملة ص ٢-٤ المطبوعة هي «Wellpoints are more suitable than deep wells where the submergence available for the well screens is small (fig. 2-3) and close spacing is required to intercept seepage.» — الإحالة بقت على الصفحتين، والاقتباس من صفحة واحدة زي القاعدة."
       },
       "verified_by": "page_image",
-      "derivation": "authored",
+      "derivation": "source",
       "authored_basis": "computed"
     },
     {
