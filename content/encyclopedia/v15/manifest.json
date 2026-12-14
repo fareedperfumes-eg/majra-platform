@@ -1,127 +1,127 @@
 {
- "volume": 15,
- "title_ar": "التحلية — الطبعة الكاملة",
- "title_en": "Desalination",
- "language": "ar",
- "direction": "rtl",
- "base_path": "/encyclopedia/v15/",
- "schema": [
-  "unit_id",
-  "type",
-  "title",
-  "body",
-  "figure?",
-  "source_ref"
- ],
- "types": [
-  "concept",
-  "rule",
-  "number",
-  "check",
-  "example",
-  "mistake",
-  "derived"
- ],
- "chapter_count": 12,
- "card_count": 639,
- "figures_dir": "figures/",
- "note": "الطبعة الكاملة للتحلية — بطاقات مسنَدة لصفحات مطبوعة، والأرقام الحسابية معلنة كحساب.",
- "chapters": [
-  {
-   "order": 1,
-   "path": "ch01/",
-   "file": "ch01/cards.json",
-   "title_ar": "التناضح العكسي: الاسترجاع والتصميم",
-   "title_en": "",
-   "count": 13
-  },
-  {
-   "order": 2,
-   "path": "ch02/",
-   "file": "ch02/cards.json",
-   "title_ar": "التشغيل: الترسيب والاتساخ والمعالجة المسبقة",
-   "title_en": "",
-   "count": 4
-  },
-  {
-   "order": 3,
-   "path": "ch03/",
-   "file": "ch03/cards.json",
-   "title_ar": "استرجاع الطاقة",
-   "title_en": "",
-   "count": 3
-  },
-  {
-   "order": 4,
-   "path": "ch04/",
-   "file": "ch04/cards.json",
-   "title_ar": "التقطير الوميضي متعدد المراحل MSF",
-   "title_en": "",
-   "count": 3
-  },
-  {
-   "order": 5,
-   "path": "ch05/",
-   "file": "ch05/cards.json",
-   "title_ar": "التقطير متعدد التأثير MED",
-   "title_en": "",
-   "count": 2
-  },
-  {
-   "order": 6,
-   "path": "ch06/",
-   "file": "ch06/cards.json",
-   "title_ar": "الكهربائي EDR وسعة الوحدات",
-   "title_en": "",
-   "count": 2
-  },
-  {
-   "order": 7,
-   "path": "ch07/",
-   "file": "ch07/cards.json",
-   "title_ar": "المحلول الملحي: الملوحة والتصرف",
-   "title_en": "",
-   "count": 4
-  },
-  {
-   "order": 8,
-   "path": "ch08/",
-   "file": "ch08/cards.json",
-   "title_ar": "الاقتصاد: kWh/m³ و$/m³ بسنة التكلفة",
-   "title_en": "",
-   "count": 6
-  },
-  {
-   "order": 9,
-   "path": "ch09/",
-   "file": "ch09/cards.json",
-   "title_ar": "قرار التحلية: الحجم والبدائل",
-   "title_en": "",
-   "count": 10
-  },
-  {
-   "order": 10,
-   "path": "ch10/",
-   "file": "ch10/cards.json",
-   "title_ar": "كيمياء المياه: الأساس اللي بيحدد المعالجة",
-   "title_en": "",
-   "count": 3
-  },
-  {
-   "order": 11,
-   "path": "ch11/",
-   "file": "ch11/cards.json",
-   "title_ar": "المعالجة المسبقة: العوالق والغرويات والأكسدة",
-   "title_en": "",
-   "count": 585
-  },
-  {
-   "order": 12,
-   "path": "ch12/",
-   "file": "ch12/cards.json",
-   "title_ar": "الكهربائي ED/EDR: الحدود والقيود",
-   "title_en": "",
-   "count": 4
-  }
- ]
+  "volume": 15,
+  "title_ar": "التحلية — الطبعة الكاملة",
+  "title_en": "Desalination",
+  "language": "ar",
+  "direction": "rtl",
+  "base_path": "/encyclopedia/v15/",
+  "schema": [
+    "unit_id",
+    "type",
+    "title",
+    "body",
+    "figure?",
+    "source_ref"
+  ],
+  "types": [
+    "concept",
+    "rule",
+    "number",
+    "check",
+    "example",
+    "mistake",
+    "derived"
+  ],
+  "chapter_count": 12,
+  "card_count": 636,
+  "figures_dir": "figures/",
+  "note": "الطبعة الكاملة للتحلية — بطاقات مسنَدة لصفحات مطبوعة، والأرقام الحسابية معلنة كحساب.",
+  "chapters": [
+    {
+      "order": 1,
+      "path": "ch01/",
+      "file": "ch01/cards.json",
+      "title_ar": "التناضح العكسي: الاسترجاع والتصميم",
+      "title_en": "",
+      "count": 13
+    },
+    {
+      "order": 2,
+      "path": "ch02/",
+      "file": "ch02/cards.json",
+      "title_ar": "التشغيل: الترسيب والاتساخ والمعالجة المسبقة",
+      "title_en": "",
+      "count": 4
+    },
+    {
+      "order": 3,
+      "path": "ch03/",
+      "file": "ch03/cards.json",
+      "title_ar": "استرجاع الطاقة",
+      "title_en": "",
+      "count": 3
+    },
+    {
+      "order": 4,
+      "path": "ch04/",
+      "file": "ch04/cards.json",
+      "title_ar": "التقطير الوميضي متعدد المراحل MSF",
+      "title_en": "",
+      "count": 3
+    },
+    {
+      "order": 5,
+      "path": "ch05/",
+      "file": "ch05/cards.json",
+      "title_ar": "التقطير متعدد التأثير MED",
+      "title_en": "",
+      "count": 2
+    },
+    {
+      "order": 6,
+      "path": "ch06/",
+      "file": "ch06/cards.json",
+      "title_ar": "الكهربائي EDR وسعة الوحدات",
+      "title_en": "",
+      "count": 2
+    },
+    {
+      "order": 7,
+      "path": "ch07/",
+      "file": "ch07/cards.json",
+      "title_ar": "المحلول الملحي: الملوحة والتصرف",
+      "title_en": "",
+      "count": 4
+    },
+    {
+      "order": 8,
+      "path": "ch08/",
+      "file": "ch08/cards.json",
+      "title_ar": "الاقتصاد: kWh/m³ و$/m³ بسنة التكلفة",
+      "title_en": "",
+      "count": 6
+    },
+    {
+      "order": 9,
+      "path": "ch09/",
+      "file": "ch09/cards.json",
+      "title_ar": "قرار التحلية: الحجم والبدائل",
+      "title_en": "",
+      "count": 10
+    },
+    {
+      "order": 10,
+      "path": "ch10/",
+      "file": "ch10/cards.json",
+      "title_ar": "كيمياء المياه: الأساس اللي بيحدد المعالجة",
+      "title_en": "",
+      "count": 0
+    },
+    {
+      "order": 11,
+      "path": "ch11/",
+      "file": "ch11/cards.json",
+      "title_ar": "المعالجة المسبقة: العوالق والغرويات والأكسدة",
+      "title_en": "",
+      "count": 585
+    },
+    {
+      "order": 12,
+      "path": "ch12/",
+      "file": "ch12/cards.json",
+      "title_ar": "الكهربائي ED/EDR: الحدود والقيود",
+      "title_en": "",
+      "count": 4
+    }
+  ]
 }

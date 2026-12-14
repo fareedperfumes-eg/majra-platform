@@ -9,6 +9,7 @@ import { ar } from "@/lib/ar";
 import Link from "next/link";
 import { iso } from "@/lib/bidi";
 import { readers } from "@/data/readers";
+import { libraryCards } from "@/data/library-cards";
 import { ACCESS_LABEL, STATUS_HINT, STATUS_LABEL, TIER_LABEL, type ContentStatus } from "@/lib/types";
 
 export const metadata: Metadata = {
@@ -50,6 +51,11 @@ export default function LibraryPage() {
             <span data-count="volumes">{ar(libraryCounts.volumes)}</span> مجلدًا في {ar(seriesGroups.length)} سلاسل · كل رقم صفحة هنا مقيس من
             الملف نفسه بـpdfinfo، مفيش رقم مخمّن · الحالة المكتوبة هي الحالة الحقيقية، واللي ملفه مش
             عندنا مكتوب كده صريح
+          </p>
+          <p className="mt-2 text-[12px]">
+            <Link href={`/library/cards/`} className="font-bold text-accent-strong hover:underline">
+              بطاقات المصادر الهندسية — {ar(libraryCards.length)} بطاقة مقتبسة من وثائق مفهرسة
+            </Link>
           </p>
         </div>
         {seriesGroups.map((g) => (
