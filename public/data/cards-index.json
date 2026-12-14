@@ -1,9 +1,9 @@
 {
  "generated_from": "content/encyclopedia/*/*/cards.json",
- "total": 9868,
+ "total": 9877,
  "parsed": 7073,
- "not_document": 2774,
- "unresolved": 21,
+ "not_document": 2789,
+ "unresolved": 15,
  "malformed": 0,
  "by_scheme": {
   "section_page": 1756,
@@ -16,8 +16,9 @@
  },
  "by_source_kind": {
   "authored": 1336,
-  "gap": 406,
+  "gap": 411,
   "guidance": 45,
+  "self-reference-placeholder": 10,
   "not-a-claim": 555,
   "internal-measurement": 274,
   "advisory": 2,
@@ -25,7 +26,6 @@
   "absence": 10
  },
  "by_reason": {
-  "no-code": 6,
   "unrecognized-shape:A.#-#-A.#-#": 1,
   "unrecognized-shape:A": 1,
   "no-page-field": 13
@@ -8613,6 +8613,21 @@
    "unresolved_reason": ""
   },
   {
+   "card_id": "V1.12.043",
+   "volume": "v1",
+   "chapter": "ch12",
+   "source_ref": "بلا مصدر",
+   "printed_page_raw": "",
+   "printed_page_kind": "",
+   "code": "",
+   "printed_page": "",
+   "page_scheme": "",
+   "parse_status": "not_document",
+   "unresolved_reason": "",
+   "source_kind": "self-reference-placeholder",
+   "source_ref_raw": "إحالة داخلية · V1.12.043"
+  },
+  {
    "card_id": "V1.13.001",
    "volume": "v1",
    "chapter": "ch13",
@@ -13050,14 +13065,44 @@
    "card_id": "V10.5.028",
    "volume": "v10",
    "chapter": "ch05",
-   "source_ref": "البند 2-6 · ص 2-10",
-   "printed_page_raw": "2-10",
+   "source_ref": "كود 02 · ص 71",
+   "printed_page_raw": "71",
    "printed_page_kind": "page",
+   "code": "02",
+   "printed_page": "71",
+   "page_scheme": "book_page",
+   "parse_status": "parsed",
+   "unresolved_reason": ""
+  },
+  {
+   "card_id": "V10.5.026",
+   "volume": "v10",
+   "chapter": "ch05",
+   "source_ref": "بلا مصدر",
+   "printed_page_raw": "",
+   "printed_page_kind": "",
    "code": "",
-   "printed_page": "2-10",
+   "printed_page": "",
    "page_scheme": "",
-   "parse_status": "unresolved",
-   "unresolved_reason": "no-code"
+   "parse_status": "not_document",
+   "unresolved_reason": "",
+   "source_kind": "self-reference-placeholder",
+   "source_ref_raw": "إحالة داخلية · V10.5.026"
+  },
+  {
+   "card_id": "V10.5.027",
+   "volume": "v10",
+   "chapter": "ch05",
+   "source_ref": "بلا مصدر",
+   "printed_page_raw": "",
+   "printed_page_kind": "",
+   "code": "",
+   "printed_page": "",
+   "page_scheme": "",
+   "parse_status": "not_document",
+   "unresolved_reason": "",
+   "source_kind": "self-reference-placeholder",
+   "source_ref_raw": "إحالة داخلية · V10.5.027"
   },
   {
    "card_id": "V10.6.001",
@@ -14779,11 +14824,11 @@
    "card_id": "V11.9.004",
    "volume": "v11",
    "chapter": "ch09",
-   "source_ref": "كود 273 · ص 24",
-   "printed_page_raw": "24",
+   "source_ref": "كود 273 · ص 25",
+   "printed_page_raw": "25",
    "printed_page_kind": "page",
    "code": "273",
-   "printed_page": "24",
+   "printed_page": "25",
    "page_scheme": "book_page",
    "parse_status": "parsed",
    "unresolved_reason": ""
@@ -14842,19 +14887,6 @@
   },
   {
    "card_id": "V11.9.009",
-   "volume": "v11",
-   "chapter": "ch09",
-   "source_ref": "كود 273 · ص 25",
-   "printed_page_raw": "25",
-   "printed_page_kind": "page",
-   "code": "273",
-   "printed_page": "25",
-   "page_scheme": "book_page",
-   "parse_status": "parsed",
-   "unresolved_reason": ""
-  },
-  {
-   "card_id": "V11.9.010",
    "volume": "v11",
    "chapter": "ch09",
    "source_ref": "كود 273 · ص 26",
@@ -46195,6 +46227,21 @@
    "unresolved_reason": ""
   },
   {
+   "card_id": "V4.A.040",
+   "volume": "v4",
+   "chapter": "apxA",
+   "source_ref": "بلا مصدر",
+   "printed_page_raw": "",
+   "printed_page_kind": "",
+   "code": "",
+   "printed_page": "",
+   "page_scheme": "",
+   "parse_status": "not_document",
+   "unresolved_reason": "",
+   "source_kind": "self-reference-placeholder",
+   "source_ref_raw": "إحالة داخلية · V4.A.040"
+  },
+  {
    "card_id": "V4.B.001",
    "volume": "v4",
    "chapter": "apxB",
@@ -54394,27 +54441,29 @@
    "card_id": "V5.3.041",
    "volume": "v5",
    "chapter": "ch03",
-   "source_ref": "فاروق القنيتي · الباب الثالث · نظم التحكم · ص 105",
-   "printed_page_raw": "105",
-   "printed_page_kind": "page",
-   "code": "",
-   "printed_page": "105",
-   "page_scheme": "",
-   "parse_status": "unresolved",
-   "unresolved_reason": "no-code"
-  },
-  {
-   "card_id": "V5.3.042",
-   "volume": "v5",
-   "chapter": "ch03",
-   "source_ref": "كتاب شبكات الري والصرف · مثال محلول لقنطرة المأخذ",
+   "source_ref": "فجوة · لا نص في المصادر المقروءة · فتحات المواسير: القطر النظري والدرجات في مرجع مش في المكتبة",
    "printed_page_raw": "",
    "printed_page_kind": "page",
    "code": "",
    "printed_page": "",
    "page_scheme": "",
-   "parse_status": "unresolved",
-   "unresolved_reason": "no-code"
+   "parse_status": "not_document",
+   "unresolved_reason": "",
+   "source_kind": "gap"
+  },
+  {
+   "card_id": "V5.3.042",
+   "volume": "v5",
+   "chapter": "ch03",
+   "source_ref": "فجوة · لا نص في المصادر المقروءة · مثال قنطرة المأخذ في مرجع مش في المكتبة",
+   "printed_page_raw": "",
+   "printed_page_kind": "page",
+   "code": "",
+   "printed_page": "",
+   "page_scheme": "",
+   "parse_status": "not_document",
+   "unresolved_reason": "",
+   "source_kind": "gap"
   },
   {
    "card_id": "V5.4.001",
@@ -56956,14 +57005,15 @@
    "card_id": "V5.7.077",
    "volume": "v5",
    "chapter": "ch07",
-   "source_ref": "كتاب شبكات الري والصرف · الباب الثالث · ص 117",
-   "printed_page_raw": "117",
+   "source_ref": "فجوة · لا نص في المصادر المقروءة · معادلة الهدار المغمور وحدود الغمر في مرجع مش في المكتبة",
+   "printed_page_raw": "",
    "printed_page_kind": "page",
    "code": "",
-   "printed_page": "117",
+   "printed_page": "",
    "page_scheme": "",
-   "parse_status": "unresolved",
-   "unresolved_reason": "no-code"
+   "parse_status": "not_document",
+   "unresolved_reason": "",
+   "source_kind": "gap"
   },
   {
    "card_id": "V5.8.001",
@@ -59739,14 +59789,15 @@
    "card_id": "V5.9.099",
    "volume": "v5",
    "chapter": "ch09",
-   "source_ref": "FHWA-HI-95-038 · جدول 5-4",
+   "source_ref": "فجوة · لا نص في المصادر المقروءة · جدول تراكب العبارة حسب CBR مش مقروء بالعين",
    "printed_page_raw": "",
    "printed_page_kind": "page",
    "code": "",
    "printed_page": "",
    "page_scheme": "",
-   "parse_status": "unresolved",
-   "unresolved_reason": "no-code"
+   "parse_status": "not_document",
+   "unresolved_reason": "",
+   "source_kind": "gap"
   },
   {
    "card_id": "V5.10.001",
@@ -65950,14 +66001,45 @@
    "card_id": "V5.14.120",
    "volume": "v5",
    "chapter": "ch14",
-   "source_ref": "الكود المصري · البند 2-16",
+   "source_ref": "فجوة · لا نص في المصادر المقروءة · أقصى سرعة اقتراب في الكود المصري (البند مطلوب)",
    "printed_page_raw": "",
    "printed_page_kind": "page",
    "code": "",
    "printed_page": "",
    "page_scheme": "",
-   "parse_status": "unresolved",
-   "unresolved_reason": "no-code"
+   "parse_status": "not_document",
+   "unresolved_reason": "",
+   "source_kind": "gap"
+  },
+  {
+   "card_id": "V5.14.118",
+   "volume": "v5",
+   "chapter": "ch14",
+   "source_ref": "بلا مصدر",
+   "printed_page_raw": "",
+   "printed_page_kind": "",
+   "code": "",
+   "printed_page": "",
+   "page_scheme": "",
+   "parse_status": "not_document",
+   "unresolved_reason": "",
+   "source_kind": "self-reference-placeholder",
+   "source_ref_raw": "إحالة داخلية · V5.14.118"
+  },
+  {
+   "card_id": "V5.14.119",
+   "volume": "v5",
+   "chapter": "ch14",
+   "source_ref": "بلا مصدر",
+   "printed_page_raw": "",
+   "printed_page_kind": "",
+   "code": "",
+   "printed_page": "",
+   "page_scheme": "",
+   "parse_status": "not_document",
+   "unresolved_reason": "",
+   "source_kind": "self-reference-placeholder",
+   "source_ref_raw": "إحالة داخلية · V5.14.119"
   },
   {
    "card_id": "V5.15.001",
@@ -70338,6 +70420,21 @@
    "page_scheme": "section_page",
    "parse_status": "parsed",
    "unresolved_reason": ""
+  },
+  {
+   "card_id": "V5.18.012",
+   "volume": "v5",
+   "chapter": "ch18",
+   "source_ref": "بلا مصدر",
+   "printed_page_raw": "",
+   "printed_page_kind": "",
+   "code": "",
+   "printed_page": "",
+   "page_scheme": "",
+   "parse_status": "not_document",
+   "unresolved_reason": "",
+   "source_kind": "self-reference-placeholder",
+   "source_ref_raw": "إحالة داخلية · V5.18.012"
   },
   {
    "card_id": "V6.0.001",
@@ -118319,6 +118416,21 @@
    "unresolved_reason": ""
   },
   {
+   "card_id": "V9.3.104",
+   "volume": "v9",
+   "chapter": "ch03",
+   "source_ref": "بلا مصدر",
+   "printed_page_raw": "",
+   "printed_page_kind": "",
+   "code": "",
+   "printed_page": "",
+   "page_scheme": "",
+   "parse_status": "not_document",
+   "unresolved_reason": "",
+   "source_kind": "self-reference-placeholder",
+   "source_ref_raw": "إحالة داخلية · V9.3.104"
+  },
+  {
    "card_id": "V9.4.001",
    "volume": "v9",
    "chapter": "ch04",
@@ -129455,6 +129567,21 @@
    "unresolved_reason": ""
   },
   {
+   "card_id": "V9.10.175",
+   "volume": "v9",
+   "chapter": "ch10",
+   "source_ref": "بلا مصدر",
+   "printed_page_raw": "",
+   "printed_page_kind": "",
+   "code": "",
+   "printed_page": "",
+   "page_scheme": "",
+   "parse_status": "not_document",
+   "unresolved_reason": "",
+   "source_kind": "self-reference-placeholder",
+   "source_ref_raw": "إحالة داخلية · V9.10.175"
+  },
+  {
    "card_id": "V9.11.001",
    "volume": "v9",
    "chapter": "ch11",
@@ -132020,6 +132147,21 @@
    "page_scheme": "book_page",
    "parse_status": "parsed",
    "unresolved_reason": ""
+  },
+  {
+   "card_id": "V9.15.108",
+   "volume": "v9",
+   "chapter": "ch15",
+   "source_ref": "بلا مصدر",
+   "printed_page_raw": "",
+   "printed_page_kind": "",
+   "code": "",
+   "printed_page": "",
+   "page_scheme": "",
+   "parse_status": "not_document",
+   "unresolved_reason": "",
+   "source_kind": "self-reference-placeholder",
+   "source_ref_raw": "إحالة داخلية · V9.15.108"
   }
  ]
 }

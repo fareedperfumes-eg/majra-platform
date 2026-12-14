@@ -10,7 +10,7 @@
  "cards": [
   {
    "unit_id": "V12.6.001",
-   "ref": "C-0089",
+   "ref": "C-1133",
    "type": "rule",
    "title": "المرشح: الخطر أن يغسل الناعم في فراغات الخشن",
    "body": "إذا سرى الماء من سلت إلى حصى، غسل السلت في فراغات الحصى، وهذا يمكن أن يؤدي إلى نتائج يجب منعها.\nوالقاعدة أن تصميم المرشح يبدأ من منع انتقال الحبيبات الناعمة، لا من نفاذية المرشح وحده.",
@@ -18,11 +18,11 @@
    "quote": "If water flows from a silt to a gravel, the silt will wash into the interstices of the gravel.",
    "quote_form": "sentence",
    "quote_verified_visual": null,
-   "verified_by": "agent-text-layer"
+   "verified_by": "pdf_layer"
   },
   {
    "unit_id": "V12.6.002",
-   "ref": "C-0090",
+   "ref": "C-1134",
    "type": "concept",
    "title": "البطانات: تقليل الفقد ومنع عدم الاستقرار وحجز الملوثات",
    "body": "تُستخدم البطانات لتقليل فقد الماء، ولتقليل التسرب الذي يمكن أن يسبب عدم استقرار في الجسور الترابية، ولحجز الملوثات من التسرب إلى الخارج.\nوالقاعدة أن البطانة تؤدي ثلاث وظائف في وقت واحد، وتصميمها يجب أن يفي بأشدها.",
@@ -30,11 +30,11 @@
    "quote": "Linings are used to reduce water loss, to minimize seepage which can cause instability in embankments, and to keep pollutants from",
    "quote_form": "long_sentence",
    "quote_verified_visual": null,
-   "verified_by": "agent-text-layer"
+   "verified_by": "pdf_layer"
   },
   {
    "unit_id": "V12.6.003",
-   "ref": "C-0091",
+   "ref": "C-1135",
    "type": "rule",
    "title": "تصميم مقاومة الانجراف يحتاج ثلاثة أرقام",
    "body": "تصميم وسائل مقاومة الانجراف يجب أن ينظر في حجم الجريان السطحي من الأمطار، وسرعة الجريان، ومقدار فقد التربة.\nوالقاعدة أن الحجم والسرعة والفقد تُحسب معًا؛ سرعة وحدها لا تحدد الانجراف.",
@@ -42,11 +42,11 @@
    "quote": "The design of erosion controls must consider the volume of runoff from precipitation, the runoff velocity, and the amount of soil loss.",
    "quote_form": "long_sentence",
    "quote_verified_visual": null,
-   "verified_by": "agent-text-layer"
+   "verified_by": "pdf_layer"
   },
   {
    "unit_id": "V12.6.004",
-   "ref": "C-0092",
+   "ref": "C-1136",
    "type": "concept",
    "title": "القطع والتخفيف: نوعان من ضبط التسرب",
    "body": "إجراءات ضبط التسرب تشمل جدران القطع لتقليل كمية التسرب وتخفيض تدرجات الخروج، والصرف لتخفيف الضغط.\nوالقاعدة أن جدار القطع يقلل الكمية، والصرف يعالج الضغط؛ والحاجة إلى الاثنين تُحدد من شبكة السريان.",
@@ -54,11 +54,11 @@
    "quote": "Procedures for seepage control include cutoff walls for decreasing the seepage quantity and reducing the exit gradients, and drainage",
    "quote_form": "long_sentence",
    "quote_verified_visual": null,
-   "verified_by": "agent-text-layer"
+   "verified_by": "pdf_layer"
   },
   {
    "unit_id": "V12.6.005",
-   "ref": "C-0093",
+   "ref": "C-1137",
    "type": "concept",
    "title": "شبكة السريان تقدير لكمية التسرب وتوزيع ضغط المسام",
    "body": "يُستخدم إنشاء شبكة السريان لتقدير كمية التسرب وتوزيع ضغوط ماء المسام في السريان ثنائي الأبعاد.\nوشبكات السريان تنطبق على جدران القطع ونقاط الآبار أو منشآت الصرف السطحي الموضوعة في تخطيط مستطيل طوله في المسقط أضعاف عرضه، ويمكن استخدامها أيضًا لتقييم تركّز خطوط السريان.\nوالقاعدة أن شبكة السريان المرسومة بعناية شرط لازم لتحديد المناسيب البييزومترية داخل حقل السريان.",
@@ -66,11 +66,11 @@
    "quote": "Use this procedure to estimate seepage quantity and distribution of pore water",
    "quote_form": "sentence",
    "quote_verified_visual": null,
-   "verified_by": "agent-text-layer"
+   "verified_by": "pdf_layer"
   },
   {
    "unit_id": "V12.6.006",
-   "ref": "C-0094",
+   "ref": "C-1138",
    "type": "rule",
    "title": "نفاذية أعلى من 10⁻³ قدم/دقيقة تستلزم نزحًا",
    "body": "الحفر تحت منسوب الماء الأرضي في تربة نفاذيتها أكبر من 10⁻³ قدم في الدقيقة يستلزم عمومًا نزح الماء لتمكين التنفيذ.\nوالقاعدة أن النزح قرار نفاذية: تحت هذا الحد يمكن التعامل بوسائل أخرى، وفوقه يصبح النزح شرطًا للتنفيذ.",
@@ -78,7 +78,7 @@
    "quote": "Excavation below groundwater in soils having a permeability greater than",
    "quote_form": "sentence",
    "quote_verified_visual": null,
-   "verified_by": "agent-text-layer"
+   "verified_by": "pdf_layer"
   }
  ]
 }

@@ -93,12 +93,19 @@ let oldNoQuote = 0;
 let oldNoQuoteQuant = 0;
 const problems = [];
 let exemptGuidance = 0;
+let exemptGap = 0;
 const isGuidance = (c) => String(c.type || '').trim() === 'advisory' ||
   String(c.source_ref || '').trim().startsWith('إرشاد · تعليق فريق المنصة');
 
 // قرار المالك ١٤ ديسمبر ٢٠٢٦: بطاقة إسنادها «إحالة داخلية» بتلخص فصلها، ومفيش صفحة
 // مطبوعة تتقتبس منها. طلب اقتباس منها بيخلّي الناس تخترع اقتباس. فالسؤال بيتغيّر مكانه:
 // كلمة الكمية في الملخص لازم تطابق عددًا في متن الفصل نفسه.
+// قرار المالك ١٤ ديسمبر ٢٠٢٦: بطاقة الفجوة المعلنة بطبيعتها مالهاش اقتباس — المصدر مش عندنا.
+// طلب اقتباس منها بيخلّي كل بطاقة فجوة فيها كلمة عادية تفشل، والمخرج الوحيد هو شيل الكلمات
+// عشان تعدّي. الإعفاء ده **إعفاء من الاقتباس مش إعفاء من الإعلان**: الحقل نفسه هو الإعلان.
+// القياس على الشجرة (١٤/١٢): ١٠٦٤ بطاقة كمية بلا quote كلهم فجوة · ٢٨٨ اتجاه بلا quote كلهم فجوة · صفر غير فجوة.
+const isDeclaredGap = (c) => ['none', 'unverified'].includes(String(c.verified_by || '').trim()) ||
+  ['absence', 'advisory'].includes(String(c.type || '').trim());
 const isInternalRef = (c) => String(c.source_ref || '').trim().startsWith('إحالة داخلية');
 const NUM_WORDS = { 'واحدة': 1, 'واحد': 1, 'اثنان': 2, 'اثنتان': 2, 'اثنين': 2, 'ثلاث': 3, 'ثلاثة': 3,
   'أربع': 4, 'أربعة': 4, 'خمس': 5, 'خمسة': 5, 'ست': 6, 'ستة': 6, 'سبع': 7, 'سبعة': 7,
@@ -169,6 +176,7 @@ for (const f of changed) {
     // لأن مفيش وثيقة تتقتبس منها. بوابة بتطلب اقتباس من وثيقة على بطاقة مصدرها إحنا
     // = بوابة مستحيلة النجاح، والطريق الوحيد لعدّيها هو تأليف اقتباس — وده أسوأ من الفشل.
     if (isGuidance(c)) { exemptGuidance++; return; }
+    if (isDeclaredGap(c)) { exemptGap++; return; }
     if (isInternalRef(c)) {
       const claims = quantityClaims(body);
       for (const cl of claims) {
@@ -233,6 +241,7 @@ console.log(`كلمة كمية بإحالة داخلية: ${internalQuant} · م
 for (const p of internalNeedsEye.slice(0, 10)) console.log(`· ${p}`);
 for (const e of scopeErrors.slice(0, 10)) console.log(`✗ نطاق المقارنة: ${e}`);
 console.log(`\nبطاقات اتفحصت (اتغيرت): ${scanned} في ${changed.length} ملف اتغير`);
+console.log(`معفيون (بطاقة فجوة معلنة: verified_by none/unverified أو type absence/advisory): ${exemptGap} · إعفاء الإرشاد: ${exemptGuidance}`);
 console.log(`سطر معلوماتي: دَين قديم بلا quote مش محكوم — اتجاه ${allDirection - allWithQuote} · كمية ${allQuant - allQuantQuote} على الشجرة كلها · منهم في الملفات اللي اتفحصت: اتجاه ${oldNoQuote} · كمية ${oldNoQuoteQuant}`);
 if (!changed.length) {
   console.log("RESULT: NOT_MEASURED — مفيش تغيير في نطاق البوابة (صفر ملف كاردات اتغير)");
@@ -250,4 +259,4 @@ if (problems.length || quantProblems.length) {
   process.exit(1);
 }
 if (!scanned) { console.log("RESULT: NOT_MEASURED — مفيش تغيير في نطاق البوابة (ملفات اتغيرت بس مفيش بطاقة اتغيرت)"); process.exit(0); }
-console.log(`RESULT: OK — ${scanned} بطاقة متغيرة اتفحصت · صفر اتجاه بلا quote · صفر كلمة كمية بلا quote`);
+console.log(`RESULT: OK — ${scanned} بطاقة متغيرة اتفحصت · صفر اتجاه بلا quote · صفر كلمة كمية بلا quote · معفيون كفجوة معلنة: ${exemptGap}`);

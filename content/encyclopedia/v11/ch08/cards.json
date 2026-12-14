@@ -10,19 +10,19 @@
  "cards": [
   {
    "unit_id": "V11.8.001",
-   "ref": "C-0111",
+   "ref": "C-1081",
    "type": "rule",
    "title": "اختيار طريقة التنفيذ يتبع الهيدرولوجيا وجودة الماء المحيطة",
-   "body": "تنفيذ EAR وASR له أكثر من طريقة، والاختيار بينها يتبع عوامل مثل الهيدرولوجيا المحلية والهيدروجيولوجيا وجودة الماء المحيطة.\nويُعرض في الوثيقة أسلوبان أساسيان: الترشيح أو الحقن، وكلاهما قد يصلح لتغذية الخزان بمياه الصرف المعاد تبعًا لظروف الموقع.\nوالقاعدة أن الطريقة تتبع الموقع، لا العكس.",
+   "body": "تنفيذ EAR وASR له أكثر من طريقة، والاختيار بينها يتبع عوامل مثل الهيدرولوجيا المحلية والهيدروجيولوجيا وجودة الماء المحيطة.\nويُعرض في الوثيقة أسلوبان أساسيان: الترشيح أو الحقن، وكلاهما قد يصلح لتغذية الخزان بمياه الصرف المعاد تبعًا لظروف الموقع.\nوالقاعدة: يجب أن تتبع الطريقة الموقع، لا العكس.",
    "source_ref": "كود 273 · ص 21",
    "quote": "There are different ways to implement EAR and ASR, and the choice of which one to use depends on factors such as local hydrology, hydrogeology, and ambient water quality",
    "quote_form": "long_sentence",
    "quote_verified_visual": "text-layer+page",
-   "verified_by": "agent-text"
+   "verified_by": "pdf_layer"
   },
   {
    "unit_id": "V11.8.002",
-   "ref": "C-0112",
+   "ref": "C-1082",
    "type": "concept",
    "title": "معرض الترشيح: خنادق مدفونة في تربة نافذة",
    "body": "من طرق الترشيح الشائعة معرض الترشيح، وهو تحويل الماء إلى خنادق مدفونة تُحفر في تربة نافذة ليترشح إلى خزان غير محصور.\nوقد يُعد معرض الترشيح بئرًا من الفئة الخامسة تحت برنامج UIC إذا كان أعمق من أكبر بُعد سطحي له، أو إذا ضم مجموعة مواسير مثقبة أو أنابيب صرف أو آليات مشابهة لتوزيع السوائل تحت سطح الأرض.\nوالقاعدة أن العمق النسبي هو ما يغيّر التصنيف التنظيمي للطريقة.",
@@ -30,11 +30,11 @@
    "quote": "Infiltration galleries—diversion of water into buried trenches dug in permeable soils for percolation into an unconfined aquifer.",
    "quote_form": "long_sentence",
    "quote_verified_visual": "text-layer+page",
-   "verified_by": "agent-text"
+   "verified_by": "pdf_layer"
   },
   {
    "unit_id": "V11.8.003",
-   "ref": "C-0113",
+   "ref": "C-1083",
    "type": "concept",
    "title": "أحواض الترشيح ومساحات النشر",
    "body": "من طرق الترشيح كذلك أحواض الترشيح ومساحات النشر، وهي تحويل ماء التغذية إلى مساحات خارج القناة غير متصلة بالأنهار أو غيرها من المسطحات المائية.\nوالغرض إتاحة الترشح إلى خزان غير محصور.\nوالقاعدة أن اختيار مساحة غير متصلة بالمجاري المائية مقصود، حتى لا يتحول الماء إلى تصريف سطحي.",
@@ -42,11 +42,11 @@
    "quote": "Infiltration ponds and spreading grounds—diversion of recharge water to off-channel areas not connected to rivers or other waterbodies to allow for infiltration into an unconfined aquifer.",
    "quote_form": "long_sentence",
    "quote_verified_visual": "text-layer+page",
-   "verified_by": "agent-text"
+   "verified_by": "pdf_layer"
   },
   {
    "unit_id": "V11.8.004",
-   "ref": "C-0114",
+   "ref": "C-1084",
    "type": "number",
    "title": "زمن المكوث المتوقع: من شهور إلى سنوات",
    "body": "أزمنة المكوث المتوقعة في طرق الترشيح تقع عمومًا في مدى الشهور إلى السنوات.\nوهي تتبع خواص الخزان ومعدل السحب.\nوالقاعدة أن زمن المكوث هو ما يمنح SAT وقته للمعالجة، فأي تصميم يفترض زمنًا أقصر يجب أن يعوّضه بمعالجة هندسية.",
@@ -54,11 +54,11 @@
    "quote": "Expected residence times are generally in the range of months to years",
    "quote_form": "sentence",
    "quote_verified_visual": "text-layer+page",
-   "verified_by": "agent-text"
+   "verified_by": "pdf_layer"
   },
   {
    "unit_id": "V11.8.005",
-   "ref": "C-0115",
+   "ref": "C-1085",
    "type": "concept",
    "title": "بئر الحقن: التعريف النظامي (40 CFR 144.3)",
    "body": "الوثيقة تعرّف بئر الحقن بأنه عمود محفور أو محفور بالحفر الدوار أو مدقوق، عمقه أكبر من أكبر بُعد سطحي له؛ أو حفرة مكشوفة عمقها أكبر من أكبر بُعد سطحي؛ أو بالوعة محسّنة؛ أو نظام توزيع سوائل تحت سطحي.\nوالمرجع هو اللائحة 40 CFR 144.3.\nوالقاعدة أن تعريف البئر هنا نظامي لا هيدرولوجي، فيشمل ما لا يبدو بئرًا في العرف.",
@@ -66,11 +66,11 @@
    "quote": "Injection well—a bored, drilled, or driven shaft whose depth is greater than the largest surface dimension, a dug hole whose depth is greater than the largest surface dimension, an improved sinkhole, or a subsurface fluid distribution system (40 CFR 144.3).",
    "quote_form": "long_sentence",
    "quote_verified_visual": "text-layer+page",
-   "verified_by": "agent-text"
+   "verified_by": "pdf_layer"
   },
   {
    "unit_id": "V11.8.006",
-   "ref": "C-0116",
+   "ref": "C-1086",
    "type": "concept",
    "title": "البئر الجاف: بئر حقن فوق منسوب الماء",
    "body": "البئر الجاف بئر حقن، غير البالوعة المحسّنة أو نظام توزيع السوائل تحت السطحي، يُنجز فوق منسوب الماء الأرضي.\nفقاعته وجوانبه تبقى جافة عادة إلا عند استقبال السوائل.\nوالقاعدة أن جفاف البئر وصف تشغيلي لا يغيّر تصنيفه كبئر حقن.",
@@ -78,11 +78,11 @@
    "quote": "Dry well—an injection well, other than an improved sinkhole or subsurface fluid distribution system, completed above the water table so that its bottom and sides are typically dry except when receiving fluids (EPA, 2000).",
    "quote_form": "long_sentence",
    "quote_verified_visual": "text-layer+page",
-   "verified_by": "agent-text"
+   "verified_by": "pdf_layer"
   },
   {
    "unit_id": "V11.8.007",
-   "ref": "C-0117",
+   "ref": "C-1087",
    "type": "check",
    "title": "عوامل اختيار الموقع الأربعة",
    "body": "عوامل اختيار الموقع الحرجة لمشروع EAR وASR بالترشيح تشمل اعتبارات طبوغرافية وجيولوجية/هيدروجيولوجية وبيئية واجتماعية.\nوالاعتبارات البيئية تشمل قدرة التربة على الترشيح، وندرة الماء، وتوافر ماء المصدر، ومسائل جودة الماء.\nوالقاعدة أن فهم «البنية الجيولوجية الكاملة للطبقة تحت السطحية» شرط، أي أنواع التربة الناعمة والخشنة وامتدادها واتصالها.",
@@ -90,11 +90,11 @@
    "quote": "The critical site selection factors for an EAR and ASR infiltration project include topographic, geologic/hydrogeologic, environmental, and social considerations",
    "quote_form": "long_sentence",
    "quote_verified_visual": "text-layer+page",
-   "verified_by": "agent-text"
+   "verified_by": "pdf_layer"
   },
   {
    "unit_id": "V11.8.008",
-   "ref": "C-0118",
+   "ref": "C-1088",
    "type": "rule",
    "title": "عمق منسوب الماء: سماكة المنطقة غير المشبعة تحدد إزالة الملوثات",
    "body": "إذا كان النظام يعتمد على SAT، فيجب أن تكون المنطقة غير المشبعة سميكة بما يكفي لإتاحة إزالة الملوثات.\nوالقاعدة أن العمق المتاح هو ما يحدد زمن التلامس، وزمن التلامس هو ما يحدد الإزالة.\nومن ثمّ، موقع بمنسوب ماء ضحل لا يُصمم على SAT إلا بمعالجة تعوّض.",
@@ -102,11 +102,11 @@
    "quote": "Depth to water table—if the system involves SAT, the vadose zone should be thick enough to allow for pollutant removal.",
    "quote_form": "sentence",
    "quote_verified_visual": "text-layer+page",
-   "verified_by": "agent-text"
+   "verified_by": "pdf_layer"
   },
   {
    "unit_id": "V11.8.009",
-   "ref": "C-0119",
+   "ref": "C-1089",
    "type": "rule",
    "title": "نوع التربة المطلوب لـSAT: رمل طميي أو رمل ناعم",
    "body": "إذا كان النظام يستخدم الترشيح لأجل SAT، فيُشترط أن تكون التربة رملية طميية أو رملية طينية أو رملًا ناعمًا.\nوالشرط المزدوج أن تكون نافذة بما يكفي لمعدلات ترشيح عالية، وأن تزيل في الوقت نفسه المواد العضوية الأثرية والمغذيات والمعادن الثقيلة ومسببات المرض.\nوالقاعدة أن النفاذية وحدها ليست كافية، فالإزالة شرط ثانٍ لا يقل عنها.",
@@ -114,11 +114,11 @@
    "quote": "Soil type—if the system uses infiltration for SAT, soils should be sandy loam, loamy sand, or fine sand soils that are permeable enough to allow high infiltration rates and also provide removal of trace organics, nutrients, heavy metals, and pathogens.",
    "quote_form": "long_sentence",
    "quote_verified_visual": "text-layer+page",
-   "verified_by": "agent-text"
+   "verified_by": "pdf_layer"
   },
   {
    "unit_id": "V11.8.010",
-   "ref": "C-0120",
+   "ref": "C-1090",
    "type": "concept",
    "title": "الانسداد: الجزيئات الدقيقة والترسيب المعدني والأغشية الحيوية",
    "body": "الانسداد بالجزيئات الدقيقة و/أو المترسبات المعدنية و/أو الأغشية الحيوية مصدر قلق متكرر في مشروعات EAR وASR القائمة على الحقن والترشيح معًا.\nوالنتيجة انخفاض المسامية والنفاذية، وهو ما يهدد الحفاظ على معدلات الحقن أو الترشيح.\nوالقاعدة أن الانسداد يُعالج بتصميم المعالجة المسبقة وتشغيل دورات البلل والجفاف، لا بزيادة الضغط.",
@@ -126,11 +126,11 @@
    "quote": "Clogging with fine particulates, mineral precipitates, and/or biofilms is a frequent concern for both injection- and infiltration-based EAR and ASR projects.",
    "quote_form": "long_sentence",
    "quote_verified_visual": "text-layer+page",
-   "verified_by": "agent-text"
+   "verified_by": "pdf_layer"
   },
   {
    "unit_id": "V11.8.011",
-   "ref": "C-0121",
+   "ref": "C-1091",
    "type": "example",
    "title": "حالة مونتيبيلو فورباي: تغذية جوفية منذ ١٩٦٢",
    "body": "منذ ١٩٦٢ تُجرى التغذية الجوفية في مساحات النشر بمونتيبيلو فورباي في لوس أنجلوس.\nوالمصادر ثلاثة مجتمعة: ماء سطحي محوَّل، ومياه صرف بلدي معالجة معالجةً ثلاثية، ومياه أمطار.\nوالمشروع يُعد الأول من نوعه في الولايات المتحدة، ولا يحتاج مستويات المعالجة الهندسية العالية المستخدمة في بعض مشروعات الحقن، بسبب استخدام SAT.\nوالقاعدة أن دمج مصادر متعددة في مشروع واحد هو ما يجعل الطريقة اقتصادية.",
@@ -138,11 +138,11 @@
    "quote": "Since 1962, groundwater replenishment has been conducted at the Montebello Forebay Spreading Grounds in Los Angeles using diverted surface water, tertiary treated municipal wastewater, and stormwater.",
    "quote_form": "long_sentence",
    "quote_verified_visual": "text-layer+page",
-   "verified_by": "agent-text"
+   "verified_by": "pdf_layer"
   },
   {
    "unit_id": "V11.8.012",
-   "ref": "C-0122",
+   "ref": "C-1092",
    "type": "number",
    "title": "دراسة وبائية خمس سنوات: لا آثار صحية قابلة للقياس",
    "body": "لدراسة الآثار الصحية للمشروع وإعادة استخدام مياه الصرف المعالجة في التغذية الجوفية، بدأت دراسة وبائية مدتها خمس سنوات في ١٩٧٨.\nوخلصت الدراسة إلى عدم وجود آثار صحية ضارة قابلة للقياس على المجتمع المحيط.\nوالقاعدة أن مدة المتابعة تُكتب مع النتيجة، فالخمس سنوات هي نصف الحجة.",
@@ -150,7 +150,7 @@
    "quote": "a five-year epidemiological study was initiated in 1978. This study concluded that there were no measurable adverse health effects on the surrounding community",
    "quote_form": "long_sentence",
    "quote_verified_visual": "text-layer+page",
-   "verified_by": "agent-text"
+   "verified_by": "pdf_layer"
   }
  ]
 }

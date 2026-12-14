@@ -21,7 +21,7 @@
   "check"
  ],
  "chapter_count": 19,
- "card_count": 1310,
+ "card_count": 1313,
  "figures_dir": "figures/",
  "chapters": [
   {
@@ -142,7 +142,7 @@
    "file": "ch14/cards.json",
    "title_ar": "شبكات تصريف الأمطار: المزاريب والمداخل والمواسير والغرف",
    "title_en": "Stormwater Networks: Gutters, Inlets, Pipes and Manholes",
-   "count": 118
+   "count": 120
   },
   {
    "order": 15,
@@ -174,7 +174,7 @@
    "file": "ch18/cards.json",
    "title_ar": "النزح Dewatering",
    "title_en": "Dewatering",
-   "count": 13
+   "count": 14
   }
  ],
  "figure_count": 33

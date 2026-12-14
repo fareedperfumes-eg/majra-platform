@@ -22,19 +22,19 @@
   },
   {
    "unit_id": "V11.3.002",
-   "ref": "C-0111",
+   "ref": "C-1044",
    "type": "rule",
    "title": "دوافع التنفيذ: السحب الجائر نتيجة طلب متزايد",
-   "body": "EAR وASR ملائمان لطائفة واسعة من سياقات إدارة المياه، لكن تنفيذهما كان في الغالب مدفوعًا بعوامل مرتبطة بالاستخدام الجائر للمياه الجوفية بسبب زيادة الطلب في النصف الثاني من القرن العشرين.\nوهذه العوامل تتصل بموثوقية الإمداد، والآثار البيئية والإيكولوجية للاستغلال الجائر، والاعتبارات الاقتصادية، والحاجة إلى حزمة خيارات للإدارة المتكاملة للموارد المائية.\nوالقاعدة أن المشروع يُبرَّر بأحد هذه العوامل صريحًا، لا بوصف عام للحاجة إلى الماء.",
+   "body": "EAR وASR ملائمان لطائفة واسعة من سياقات إدارة المياه، لكن تنفيذهما كان في الغالب مدفوعًا بعوامل مرتبطة بالاستخدام الجائر للمياه الجوفية بسبب زيادة الطلب في النصف الثاني من القرن العشرين.\nوهذه العوامل تتصل بموثوقية الإمداد، والآثار البيئية والإيكولوجية للاستغلال الجائر، والاعتبارات الاقتصادية، والحاجة إلى حزمة خيارات للإدارة المتكاملة للموارد المائية.\nوالقاعدة: يجب تبرير المشروع بأحد هذه العوامل صريحًا، لا بوصف عام للحاجة إلى الماء.",
    "source_ref": "كود 273 · ص 3",
    "quote": "the implementation of EAR and ASR has generally been prompted by several factors associated with the overuse of groundwater due to increased demand over the last half of the 20th century",
    "quote_form": "long_sentence",
    "quote_verified_visual": "text-layer+page",
-   "verified_by": "agent-text"
+   "verified_by": "pdf_layer"
   },
   {
    "unit_id": "V11.3.003",
-   "ref": "C-0112",
+   "ref": "C-1045",
    "type": "number",
    "title": "نضوب عالمي ٤٥٠٠ كم³ بين ١٩٠٠ و٢٠٠٨",
    "body": "نحو ٤٥٠٠ كيلومتر مكعب (أكثر من ٣٫٥ مليار فدان-قدم) من نضوب المياه الجوفية حدث عالميًا بين ١٩٠٠ و٢٠٠٨.\nوالرقم يضع حجم المشكلة قبل أي حديث عن حلولها.\nوالقاعدة أن الرقم يُكتب بوحدتيه كما ورد، لأن الفدان-قدم هو ما يُقارن به في تقارير التكلفة.",
@@ -42,11 +42,11 @@
    "quote": "Approximately 4,500 km3 (over 3.5 billion acre-feet) of groundwater depletion occurred globally between 1900 and 2008.",
    "quote_form": "sentence",
    "quote_verified_visual": "text-layer+page",
-   "verified_by": "agent-text"
+   "verified_by": "pdf_layer"
   },
   {
    "unit_id": "V11.3.004",
-   "ref": "C-0113",
+   "ref": "C-1046",
    "type": "number",
    "title": "أعلى معدلات النضوب بين ٢٠٠٠ و٢٠٠٨",
    "body": "داخل الفترة ١٩٠٠–٢٠٠٨، زادت معدلات النضوب زيادة معتبرة بدءًا من ١٩٥٠.\nوأعلى المعدلات كانت بين ٢٠٠٠ و٢٠٠٨، وهي آخر سنة تتوافر لها بيانات.\nوالقاعدة أن المنحنى متسارع لا ثابت، فأي إسقاط خطي يقلل الخطر.",
@@ -54,11 +54,11 @@
    "quote": "depletion rates significantly increased starting in 1950, with the highest rates occurring from 2000 to 2008—the most recent year with available data",
    "quote_form": "long_sentence",
    "quote_verified_visual": "text-layer+page",
-   "verified_by": "agent-text"
+   "verified_by": "pdf_layer"
   },
   {
    "unit_id": "V11.3.005",
-   "ref": "C-0114",
+   "ref": "C-1047",
    "type": "concept",
    "title": "تعريف السحب الجائر: التغذية الطبيعية أبطأ من السحب",
    "body": "من منظور هيدروجيولوجي، يحدث الاستغلال الجائر للخزان لأن التغذية الطبيعية أبطأ من معدل السحب الجوفي.\nوالقاعدة أن المشكلة نسبة لا مقدار: خزان كبير يُسحب أسرع من تغذيته يجور مثل خزان صغير.",
@@ -66,11 +66,11 @@
    "quote": "overexploitation of an aquifer occurs because natural recharge is slower than the rate of groundwater withdrawals",
    "quote_form": "sentence",
    "quote_verified_visual": "text-layer+page",
-   "verified_by": "agent-text"
+   "verified_by": "pdf_layer"
   },
   {
    "unit_id": "V11.3.006",
-   "ref": "C-0115",
+   "ref": "C-1048",
    "type": "concept",
    "title": "الخزان كجسر بين المعالجة ومياه الشرب",
    "body": "الماء في سياق تغذية الخزان قد يوفّر إمدادًا ثابتًا بحجم متوقع نسبيًا أثناء الجفاف أو حين يكون الإمداد الطبيعي غير مؤكد أو متغيرًا.\nوهو خيار جاذب خصوصًا حيث لا يتوافر الماء من المصادر التقليدية كافيةً لتغطية احتياجات مياه الشرب.\nوفي هذا السياق يكون الخزان المستخدم للتخزين جسرًا فعليًا بين منشآت معالجة مياه الصرف وبنية مياه الشرب.\nوالقاعدة أن الخزان هنا مخزن وسيط، لا مصدرًا جديدًا.",
@@ -78,11 +78,11 @@
    "quote": "the aquifer used for storage is effectively a bridge between wastewater treatment facilities and drinking water infrastructure",
    "quote_form": "long_sentence",
    "quote_verified_visual": "text-layer+page",
-   "verified_by": "agent-text"
+   "verified_by": "pdf_layer"
   },
   {
    "unit_id": "V11.3.007",
-   "ref": "C-0116",
+   "ref": "C-1049",
    "type": "example",
    "title": "أورانج كاونتي: ١٠٠ مليون جالون يوميًا منها ٣٥ لحاجز الملح",
    "body": "نظام تعويض المياه الجوفية بمنطقة أورانج كاونتي المائية في جنوب كاليفورنيا منشأة معالجة متقدمة لمياه الصرف تُغذي حوض أورانج كاونتي الجوفي.\nوسعته الحالية ١٠٠ مليون جالون يوميًا؛ منها نحو ٣٥ مليونًا تُستخدم حاجزًا لتداخل ماء البحر، والباقي يُغذى بأحواض الترشيح.\nوالقاعدة أن جزءًا من الماء لا يُخزَّن بل يُستخدم حاجزًا هيدروليكيًا، وهذا يُحسب في الميزان.",
@@ -90,11 +90,11 @@
    "quote": "Its current capacity is 100 MGD; of this amount, approximately 35 MGD is used for a seawater intrusion barrier, with the rest recharged through infiltration basins",
    "quote_form": "long_sentence",
    "quote_verified_visual": "text-layer+page",
-   "verified_by": "agent-text"
+   "verified_by": "pdf_layer"
   },
   {
    "unit_id": "V11.3.008",
-   "ref": "C-0117",
+   "ref": "C-1050",
    "type": "concept",
    "title": "حقن الخزانات الساحلية يمنع تداخل الملح",
    "body": "تغذية الخزانات الساحلية بالحقن توفّر ضغطًا هيدروليكيًا إضافيًا يمنع أو يخفف هجرة الملح إلى الداخل، ويحمي جودة ماء الخزانات العذبة الداخلية.\nوقد كان تداخل ماء البحر مقلقًا بما يكفي لدفع تركيب آبار حقن كحواجز في كاليفورنيا وفلوريدا.\nوالقاعدة أن الحاجز يُصمم على الضغط لا على النوعية، فالمطلوب منع الحركة أولًا.",
@@ -102,11 +102,11 @@
    "quote": "Recharge of coastal aquifers with the injection of water can provide additional hydraulic pressure to prevent or mitigate the inward migration of saltwater and protect the water quality of inland freshwater aquifers",
    "quote_form": "long_sentence",
    "quote_verified_visual": "text-layer+page",
-   "verified_by": "agent-text"
+   "verified_by": "pdf_layer"
   },
   {
    "unit_id": "V11.3.009",
-   "ref": "C-0118",
+   "ref": "C-1051",
    "type": "concept",
    "title": "EAR مكمّل للتخزين السطحي لا بديل عنه",
    "body": "تتزايد الحاجة إلى إدارة متكاملة للموارد المائية تلبي الاحتياجات المحلية والإقليمية، وEAR وASR يمكن أن يؤديا دورًا قيّمًا فيها.\nفهما مكمّلان مفيدان للتخزين السطحي، لأنهما يحميان الإمداد من مؤثرات سطحية مثل الفقد بالتبخر، وتكاثر الطحالب، والترسيب الجوي للملوثات.\nوالقاعدة أن موضع المقارنة هو المؤثرات السطحية، وهي ما يبرر التكلفة الإضافية.",
@@ -114,11 +114,11 @@
    "quote": "EAR and ASR are useful complements to surface water storage, as these approaches can help protect the water supply against surface influences such as evaporative loss, algal blooms, atmospheric deposition of contaminants, etc.",
    "quote_form": "long_sentence",
    "quote_verified_visual": "text-layer+page",
-   "verified_by": "agent-text"
+   "verified_by": "pdf_layer"
   },
   {
    "unit_id": "V11.3.010",
-   "ref": "C-0119",
+   "ref": "C-1052",
    "type": "rule",
    "title": "EAR خيار أقل تكلفة للتخلص من مياه الصرف المعالجة",
    "body": "إلى جانب الفوائد المائية، قد يكون EAR خيارًا أقل تكلفة للتخلص من مياه الصرف المعالجة من طرق أخرى.\nوالقاعدة أن المشروع قد يُبرَّر ببند التخلص لا ببند الإمداد، ويجب أن يُقال أي البندين هو الدافع.",
@@ -126,7 +126,7 @@
    "quote": "EAR can also be a lower-cost option for treated wastewater disposal than other methods",
    "quote_form": "sentence",
    "quote_verified_visual": "text-layer+page",
-   "verified_by": "agent-text"
+   "verified_by": "pdf_layer"
   }
  ]
 }

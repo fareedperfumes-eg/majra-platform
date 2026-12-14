@@ -1622,6 +1622,23 @@ const numOf = (id) => {
   return m ? parseInt(m[1], 10) : null;
 };
 const declaredHoles = new Set((Array.isArray(cardsDoc.moved_out) ? cardsDoc.moved_out : []).map(m => numOf(m.unit_id)).filter(n => n !== null));
+// قرار المالك (١٤ ديسمبر ٢٠٢٦): ثغرة ترقيم ليها سبب مكتوب في docs/card-number-gaps.md مش عيب.
+// `numOf` مقصور على مجلد الفصل الحالي، فثغرة مسجّلة لفصل تاني مش بتنفع تعفي هذا الفصل.
+{
+  const GAPS_DOC = path.join(process.cwd(), "docs/card-number-gaps.md");
+  const excused = [];
+  try {
+    for (const line of fs.readFileSync(GAPS_DOC, "utf8").split("\n")) {
+      if (!line.trim().startsWith("|")) continue;
+      const cell = (line.split("|")[2] || "").trim();
+      const m = /^V\d+\.\d+\.\d+$/.exec(cell);
+      if (!m) continue;
+      const n = numOf(cell);
+      if (n !== null && !declaredHoles.has(n)) { declaredHoles.add(n); excused.push(cell); }
+    }
+  } catch {}
+  if (excused.length) console.log(`ثغرات ترقيم معلنة (docs/card-number-gaps.md): ${excused.length} — ${excused.join(" · ")}`);
+}
 const locals = cards.filter(c => !c.moved_from);
 const seqBad = [];
 const seenNum = new Set();

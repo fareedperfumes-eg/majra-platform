@@ -10,7 +10,7 @@
  "cards": [
   {
    "unit_id": "V12.7.001",
-   "ref": "C-0095",
+   "ref": "C-1139",
    "type": "concept",
    "title": "أنماط فشل المنحدرات ثلاثة أساسية",
    "body": "أنماط الفشل الرئيسية في التربة أو الصخر هي: الدوران على سطح انزلاق منحنٍ يُقارب بقوس دائري، والانتقال على سطح مستوٍ طوله كبير مقارنة بعمقه تحت السطح، وإزاحة كتلة على شكل إسفين على مستوى ضعف واحد أو أكثر.\nومن الأنماط الأخرى انقلاب منحدرات الصخر، والسقوط، وانزلاق الكتل، والانتشار الجانبي، وسريان الطين والغرين في التربة الطينية والسلتية، وسريان الحطام في التربة الخشنة.",
@@ -18,47 +18,47 @@
    "quote": "Principal modes of failure in soil or rock are (i) rotation on a curved slip surface approximated by a circular arc, (ii) translation on a planar surface whose length is large compared to depth below ground, and (iii) displacement of a wedge-shaped mass along one or more planes of weakness.",
    "quote_form": "long_sentence",
    "quote_verified_visual": null,
-   "verified_by": "agent-text-layer"
+   "verified_by": "pdf_layer"
   },
   {
    "unit_id": "V12.7.002",
-   "ref": "C-0096",
+   "ref": "C-1140",
    "type": "rule",
    "title": "معامل الأمان نسبة قوى المقاومة إلى قوى الفشل",
-   "body": "يمكن تقييم استقرار المنحدرات بمقارنة القوى المقاومة للفشل مع القوى التي تدفع إلى التمزق على سطح الانزلاق المفترض.\nونسبة هذه القوى هي معامل الأمان.\nوالقاعدة أن معامل الأمان يُحسب لسطح انزلاق مفترض؛ اختيار السطح هو جزء من التحليل لا مقدمة له.",
+   "body": "يمكن تقييم استقرار المنحدرات بمقارنة القوى المقاومة للفشل مع القوى التي تدفع إلى التمزق على سطح الانزلاق المفترض.\nونسبة هذه القوى هي معامل الأمان.\nوالقاعدة: يجب أن يُحسب معامل الأمان لسطح انزلاق مفترض معلن، فاختيار السطح جزء من التحليل لا مقدمة له.",
    "source_ref": "كود 106 · ص 7.1-309 · الفصل 7 · Section 1",
    "quote": "The stability of slopes may be evaluated by comparison of the forces resisting failure with those tending to cause rupture along the assumed slip surface.",
    "quote_form": "long_sentence",
    "quote_verified_visual": null,
-   "verified_by": "agent-text-layer"
+   "verified_by": "pdf_layer"
   },
   {
    "unit_id": "V12.7.003",
-   "ref": "C-0097",
+   "ref": "C-1141",
    "type": "rule",
    "title": "الفشل يحدث عندما تتجاوز القوة الممزقة المقاومة",
-   "body": "فشل المنحدرات يحدث عندما تتجاوز القوة الممزقة القوة المقاومة.\nوالقاعدة أن اختلال القوى قد يأتي من زيادة الحمل في الأعلى أو نقص المقاومة في الأسفل، وكلا الطريقين يؤدي إلى النتيجة نفسها.",
+   "body": "فشل المنحدرات يحدث عندما تتجاوز القوة الممزقة القوة المقاومة.\nوالقاعدة: يجب تتبع مصدر اختلال القوى، زيادة حمل في الأعلى أو نقص مقاومة في الأسفل، لأن كلا الطريقين يؤدي إلى الفشل نفسه.",
    "source_ref": "كود 106 · ص 7.1-309 · الفصل 7 · Section 2",
    "quote": "Slope failures occur when the rupturing force exceeds resisting force.",
    "quote_form": "sentence",
    "quote_verified_visual": null,
-   "verified_by": "agent-text-layer"
+   "verified_by": "pdf_layer"
   },
   {
    "unit_id": "V12.7.004",
-   "ref": "C-0098",
+   "ref": "C-1142",
    "type": "rule",
    "title": "ارتفاع ضغط الماء الأرضي يقلل الاحتكاك أو ينفخ الطين",
-   "body": "زيادة ضغط الماء الأرضي تؤدي إلى نقص المقاومة الاحتكاكية في التربة العديمة التماسك أو إلى انتفاخ في المادة المتماسكة.\nوضغوط الماء الأرضي قد تزيد بتشبع المنحدر من الأمطار أو ذوبان الثلوج، أو التسرب من مصدر صناعي، أو ارتفاع منسوب الماء الأرضي.\nوالقاعدة أن المطر ليس سببًا للفشل بحد ذاته؛ السبب هو ما يفعله بضغط الماء.",
+   "body": "زيادة ضغط الماء الأرضي تؤدي إلى نقص المقاومة الاحتكاكية في التربة العديمة التماسك أو إلى انتفاخ في المادة المتماسكة.\nوضغوط الماء الأرضي قد تزيد بتشبع المنحدر من الأمطار أو ذوبان الثلوج، أو التسرب من مصدر صناعي، أو ارتفاع منسوب الماء الأرضي.\nوالقاعدة: يجب أن يُقرأ المطر كمتغير ضغط ماء؛ فالمطر ليس سببًا للفشل بحد ذاته، والسبب هو ما يفعله بضغط الماء.",
    "source_ref": "كود 106 · ص 7.1-309 · الفصل 7 · Section 2",
    "quote": "An increase of groundwater pressure, resulting in a decrease of frictional resistance in cohesionless soil or swell in cohesive material.",
    "quote_form": "long_sentence",
    "quote_verified_visual": null,
-   "verified_by": "agent-text-layer"
+   "verified_by": "pdf_layer"
   },
   {
    "unit_id": "V12.7.005",
-   "ref": "C-0099",
+   "ref": "C-1143",
    "type": "concept",
    "title": "تثبيت المنحدرات: جدول طرق لا وصفة واحدة",
    "body": "الطرق الشائعة لتثبيت المنحدرات مجموعة في جدول ملخص، ويُشرح بعضها بعد ذلك تفصيلًا.\nوالقاعدة أن اختيار طريقة التثبيت يتبع سبب عدم الاستقرار: زيادة حمل، أو ارتفاع ضغط ماء، أو نقص مقاومة.",
@@ -66,11 +66,11 @@
    "quote": "See Table 4, for a summary of slope stabilization methods.",
    "quote_form": "sentence",
    "quote_verified_visual": null,
-   "verified_by": "agent-text-layer"
+   "verified_by": "pdf_layer"
   },
   {
    "unit_id": "V12.7.006",
-   "ref": "C-0100",
+   "ref": "C-1144",
    "type": "concept",
    "title": "تحليل المنحدر المتجانس: سطح الفشل قوس دائري",
    "body": "في المنحدرات ذات التربة المتجانسة نسبيًا، يُقارب سطح الفشل بقوس دائري تُقارن عليه القوى المقاومة والمحركة.\nوالقاعدة أن تقريب القوس مقبول في التجانس، ويُستبدل بسطوح مستوية أو أسفينية عند وجود طبقات ضعف.",
@@ -78,7 +78,7 @@
    "quote": "For slopes in relatively homogeneous soil",
    "quote_form": "sentence",
    "quote_verified_visual": null,
-   "verified_by": "agent-text-layer"
+   "verified_by": "pdf_layer"
   }
  ]
 }
