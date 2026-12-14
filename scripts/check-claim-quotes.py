@@ -242,6 +242,9 @@ for k, n in sorted(dups.items()):
 _lay = collections.Counter(pair_layer.values())
 print("طبقات التكرار: exact=%d normalised=%d diacritics=%d failed=%d"
       % (_lay.get("exact", 0), _lay.get("normalised", 0), _lay.get("diacritics", 0), len(new_dups)))
+import os as _os
+if _os.environ.get("MAJRA_DUMP_DEBT"):
+    open(_os.environ["MAJRA_DUMP_DEBT"],"w",encoding="utf-8").write("\n".join(sorted(map(str,no_quote))))
 print("فصول فيها تكرار: %d · أزواج: %d · سقف مسجّل لـ%d فصل" % (len(dups), sum(dups.values()), len(baseline)))
 if new_dups:
     fails.append("تكرار ادعاء فوق السقف في %d فصل: %s" % (len(new_dups), " · ".join(new_dups[:6])))
