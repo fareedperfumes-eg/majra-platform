@@ -5,7 +5,7 @@
  "kicker": "الباب ١١.9",
  "title_ar": "Regulatory Environment",
  "title_en": "Regulatory Environment",
- "count": 9,
+ "count": 10,
  "source_pages": "24-26",
  "cards": [
   {
@@ -114,6 +114,18 @@
    "quote": "In the West (e.g., west of the 100th meridian), the prior appropriation doctrine is generally used.",
    "quote_form": "sentence",
    "quote_verified_visual": "text-layer+page",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V11.9.010",
+   "ref": "C-1413",
+   "type": "concept",
+   "title": "سحب المياه الجوفية تنظّمه الولايات، والإفراط في الضخ له ثمن معروف",
+   "body": "سحب المياه الجوفية في الولايات المتحدة تنظّمه الولايات، لا سلطة اتحادية.\nومع تزايد الطلب على المياه الجوفية زاد الانتباه إلى احتمال الإفراط في ضخ بعض الأحواض، وما ينتج عنه من ارتفاع تكاليف الضخ، والحاجة إلى آبار أعمق، وهبوط الأرض، وتداخل ماء البحر.\nوهذا هو سياق الفصل الذي تُقرأ فيه اللوائح: القاعدة الاتحادية غائبة، والحوض هو وحدة القرار، وثمن الإفراط يُدفع في الضخ والأرض معًا.",
+   "source_ref": "كود 273 · ص 24 · الفصل 9 · Regulatory Environment",
+   "quote": "Groundwater withdrawal in the United States is regulated by the states. As groundwater demand has increased over time, more attention has been given to the potential for certain groundwater basins to be over-pumped, leading to increased pumping costs, the need for deeper wells, land subsidence, and seawater intrusion.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": null,
    "verified_by": "pdf_layer"
   }
  ]
