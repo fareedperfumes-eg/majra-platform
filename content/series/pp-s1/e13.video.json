@@ -1,19 +1,8 @@
 {
-  "episode": "pp-s1-e13",
   "scenes": 15,
   "duration_s": 200.24,
   "frames": 5006,
   "sha256": "c61ec8c94d16d60e732218b2c6f92ac365dd37aa559f948483fba2a09d578a20",
   "drive_id": "1hFLMv-U2b1wejaxmCZZaDNJskkzUtuq-",
-  "measured_at": "2026-12-14T14:56:45+02:00",
-  "spec": {
-    "fps": 25,
-    "integrated_lufs": -14.0,
-    "true_peak_dbtp": -1.3,
-    "lra_lu": 4.5,
-    "size_bytes": 6851520,
-    "video": "h264 1920x1080 yuv420p",
-    "audio": "aac 192k 48kHz mono"
-  },
-  "page_declared_at_measurement": "3:19"
+  "measured_at": "2026-12-14T15:35:16+02:00"
 }

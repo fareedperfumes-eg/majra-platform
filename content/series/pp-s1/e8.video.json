@@ -1,22 +1,8 @@
 {
-  "episode": "pp-s1-e8",
-  "title": "الشبكة مش ماسورة واحدة",
   "scenes": 7,
   "duration_s": 95.36,
   "frames": 2384,
   "sha256": "afb441fe92fd7c3e5e9c0248b95c7ccade86fa9ef9021bcf8cabfcf4ed72bb15",
   "drive_id": "1pXYp5QN1pCRLGMMQ9SVJKgPALeL9LvpJ",
-  "file_name": "majra-pp-s1-e8-afb441fe.mp4",
-  "bytes": 3072864,
-  "fps": 25,
-  "width": 1920,
-  "height": 1080,
-  "loudness": {
-    "I": -14.0,
-    "LRA": 3.1,
-    "TP": -1.3
-  },
-  "measured_at": "2026-12-14T14:30:18+02:00",
-  "measured_from": "final mp4 (ebur128=peak=true)",
-  "page_declared_at_measurement": "1:30"
+  "measured_at": "2026-12-14T15:35:16+02:00"
 }
