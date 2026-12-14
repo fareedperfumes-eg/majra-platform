@@ -697,6 +697,13 @@ const FAILS_CEILING_MAX = 172; // أدنى سقف مسجّل تاريخيًا �
     if (argS || !argWB) console.log(`ℹ السقف مش متأسس — شغّل من غير --series مع --write-baseline`);
     else { write(); console.log(`ℹ السقف اتأسس على ${cur.length}`); }
   } else if (cur.length > FAILS_CEILING_MAX) {
+    // ترتيب الإبلاغ: القايمة الجديدة بتتطبع قبل الخروج، وإلا البوابة بتقول «السقف اتزوّد»
+    // من غير ما تسمّي الملاحظة اللي زوّدته — وده كان بيخلّي التشخيص تخمين.
+    if (fresh.length) {
+      console.error(`✗ ${fresh.length} ملاحظة جديدة فوق السقف ${base.length} في ${scope}:`);
+      for (const f of fresh.slice(0, 40)) console.error(" -", f);
+      if (fresh.length > 40) console.error(` - … و${fresh.length - 40} كمان`);
+    }
     console.error(`✗ السقف اتزوّد: ${cur.length} فوق أدنى سقف مسجّل ${FAILS_CEILING_MAX} — السقف ممنوع يزيد، ينزل بس`);
     process.exit(1);
   } else if (fresh.length) {
