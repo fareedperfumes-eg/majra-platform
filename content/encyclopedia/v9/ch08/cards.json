@@ -513,8 +513,9 @@
    "title": "مثال عددي: متطلب غسل ٢٤٪",
    "body": "مع متطلب غسل ٢٤٪ واستهلاك ٨٠ ملليمترًا بين الرية والأخرى، يكون إجمالي الرشح ١٠٥ ملليمتر، والرشح العميق ٢٥ ملليمترًا. الرقم الأخير هو ما يغسل الأملاح أسفل الجذور.",
    "source_ref": "كود 78 · ص 34 · الباب II — BASIC DATA",
-   "quote": "deep percolation per irrigation = 105 - 80 = 25 millimeters",
-   "verified_by": "unverified"
+   "quote": "INF = 80 / (1 - 0.24) = 105 millimeters (rounded). Therefore, deep percolation per irrigation = 105 - 80 = 25 millimeters.",
+   "verified_by": "page_image",
+   "quote_verified_visual": {"page": "34", "image": "docs/quote-visual-evidence/v9-p034.jpg", "note": "ص ٣٤ المطبوعة (PDF ٥٣) من كود ٧٨ (USBR Drainage Manual 1978, M-0325) مقروءة بالعين على رندر ١٥٠dpi. المعادلة المطبوعة سطر واحد فيه الـ24٪ والـ105، والسطر اللي بعده فيه 105-80=25 — متجاورين، مفيش «…»."}
   },
   {
    "unit_id": "V9.8.056",
