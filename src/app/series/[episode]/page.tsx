@@ -353,7 +353,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
               <li key={s.n} className="rounded-lg border border-line/70 p-3">
                 <div className="flex flex-wrap items-baseline gap-2">
                   <span className="num rounded bg-majra-navy px-1.5 py-0.5 font-mono text-[10px] font-bold text-majra-aqua">{ar(s.n)}</span>
-                  <span className="text-[11px] text-muted">{ar(s.dur)} ثانية</span>
+                  {/* رقم المشهد كان معروضًا كـ«ثانية» وهو مش ثواني: مجموع مشاهد gw-s1-e1 = 420 والمدة المقيسة 85.4 ث. مش ثواني ومش كلمات (النسبة ~2.5 كلمة/وحدة). الرقم غير المقيس بيتشال بدل ما يتعرض بلقب غلط؛ المدة الكلية من video.json. */}
                 </div>
                 <p className="mt-1.5 text-[12.5px] leading-8 text-ink">{iso(s.vo)}</p>
                 <p className="mt-1 text-[11.5px] leading-7 text-muted">
