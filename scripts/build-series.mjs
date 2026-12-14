@@ -33,6 +33,26 @@ const seasons = readSeasons();
 
 /* مدة الحلقة = مدة فيديوها المقيسة، مش رقم مكتوب بإيد. مفيش قيمة احتياطية:
    حلقة بلا قياس بتوقّف البناء، عشان المنصة ما تعرضش مدة مش مقيسة. */
+/* كارت «الحلقة الجاية»: العنوان مش بيتكتب بالإيد — بيتحلّ من مرجع `next` وقت البناء.
+   قرار المالك ١٤ ديسمبر ٢٠٢٦: المرجع بيفضل صح لو الحلقة اللي بعدها اتغيّر عنوانها،
+   والعنوان المكتوب بيكدب. المشهد بيتضاف للحلقة اللي ملفها بيقول `next` بس — مش لكل حلقة،
+   وإلا عدد مشاهد فيديوهات مسلّمة يتغيّر. */
+function withNextCard(ep, scenes) {
+  if (!ep.next) return scenes;
+  const [series, eid] = String(ep.next).split("-e");
+  const p = path.join(ROOT, "content/series", series, `e${eid}.json`);
+  let title = "";
+  try { title = JSON.parse(fs.readFileSync(p, "utf8"))?.title?.ar ?? ""; } catch { /* مفيش ملف: البوابة تحمر */ }
+  if (!title) return scenes;
+  const last = scenes.reduce((m, sc) => Math.max(m, Number(sc.n) || 0), 0);
+  return [...scenes, {
+    n: last + 1,
+    dur: 25,
+    vo: `والحلقة الجاية بنكمّل على نفس الطريق: ${title}`,
+    screen: "كارت الحلقة القادمة",
+  }];
+}
+
 function durOf(ep) {
   // قرار المالك ١٤ ديسمبر ٢٠٢٦: الحقيقة الواحدة في مكان واحد.
   // eNN.video.json هو مصدر المدة وعدد المشاهد (المقيسة على الملف المنشور).
@@ -230,7 +250,7 @@ const tsSeason = (s) => ({
       ...(x.phrasing ? { phrasing: x.phrasing } : {}),
       ...(x.basis ? { basis: x.basis } : {}),
     })),
-    script: { scenes: (ep.script?.scenes ?? []).map((sc) => ({ n: sc.n, dur: sc.dur, vo: sc.vo, screen: sc.screen })) },
+    script: { scenes: withNextCard(ep, (ep.script?.scenes ?? []).map((sc) => ({ n: sc.n, dur: sc.dur, vo: sc.vo, screen: sc.screen }))) },
     quiz: (ep.quiz ?? []).map((q) => ({ q: q.q, options: q.options ?? [], a: q.a ?? 0, why: q.why ?? "" })),
   })),
 });
