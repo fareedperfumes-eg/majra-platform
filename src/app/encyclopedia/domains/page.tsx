@@ -32,7 +32,7 @@ const AUDIT_ONLY_CARDS = ["V9.1.070", "V9.2.060"] as const;
 type Printed =
   | { kind: "toc"; volumes: string[] }
   | { kind: "volume"; v: number }
-  | { kind: "measured"; chapters: number; evidence: string }
+  | { kind: "measured"; chapters: number; evidence: string; extraVolumes?: number[] }
   | { kind: "unrecorded"; source: string };
 
 type DomainSpec = {
@@ -66,8 +66,9 @@ const DOMAINS: DomainSpec[] = [
     topic: "desalination",
     printed: {
       kind: "measured",
-      chapters: 21,
-      evidence: "مصدرين مطبوعين: (١) المجلد الرابع المطبوع: ٩ أبواب في المتن (ص٩ · ١٥ · ٢١ · ٢٩ · ٣٩ · ٤٦ · ٥٢ · ٧١ · ١٠٣) + ملحقين — الغلاف بيقول ١١ لأنه بيعدّ الملحقين أبوابًا. (٢) v15 «التحلية — الطبعة الكاملة»: ١٢ فصل في مانيفست المجلد نفسه (content/encyclopedia/v15/manifest.json · chapter_count 12).",
+      chapters: 9,
+      extraVolumes: [15],
+      evidence: "(١) المجلد الرابع المطبوع: ٩ أبواب في المتن (ص٩ · ١٥ · ٢١ · ٢٩ · ٣٩ · ٤٦ · ٥٢ · ٧١ · ١٠٣) + ملحقين — الغلاف بيقول ١١ لأنه بيعدّ الملحقين أبوابًا. (٢) أي مجلد تحلية تاني بيتضاف عدد فصوله من مانيفسته وقت البناء — مفيش رقم مكتوب بالإيد.",
     },
   },
   {
@@ -149,7 +150,8 @@ function card(n: number): string {
 function printedChapters(p: Printed): number | null {
   if (p.kind === "toc") return p.volumes.reduce((a, id) => a + (PRINTED_TOC[id]?.length ?? 0), 0);
   if (p.kind === "volume") return VOLUME_CHAPTERS.get(p.v)?.length ?? 0;
-  if (p.kind === "measured") return p.chapters;
+  if (p.kind === "measured")
+    return p.chapters + (p.extraVolumes ?? []).reduce((a, v) => a + (VOLUME_CHAPTERS.get(v)?.length ?? 0), 0);
   return null;
 }
 

@@ -1,4 +1,4 @@
-﻿value,bucket
+value,bucket
 غير مؤكد,uncertain
 غير مذكور في الوثيقة,uncertain
 ,uncertain
@@ -16,3 +16,4 @@ gnu-fdl,free_license
 مسموح بشروط,free_license
 cc-by-sa,free_license
 no_file,uncertain
+مفتوح (مجاني),uncertain
