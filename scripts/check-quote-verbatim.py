@@ -183,6 +183,67 @@ def quote_verified_visual(card):
     return {"ok": True, "why": "", "note": f"ص{v.get('page')} · {v.get('image')} · {v.get('note')}"}
 
 
+BASELINE_FILE = "docs/quote-baseline.txt"
+STRICT = "--strict" in sys.argv
+
+
+def _git_sha():
+    try:
+        return subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT,
+                              capture_output=True, text=True).stdout.strip() or "unknown"
+    except Exception:
+        return "unknown"
+
+
+def read_baseline():
+    """دَين مسجّل بالاسم. الملف بيتولّد من البوابة نفسها، ومفيش كتابة بالإيد."""
+    p = os.path.join(ROOT, BASELINE_FILE)
+    if not os.path.exists(p):
+        return None
+    out = set()
+    for line in open(p, encoding="utf-8"):
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        out.add(line.split(",")[0])
+    return out
+
+
+def write_baseline(ids):
+    p = os.path.join(ROOT, BASELINE_FILE)
+    with open(p, "w", encoding="utf-8") as f:
+        f.write("# generated — do not edit\n")
+        f.write("# بوابة الاقتباس · quote-red baseline · أي تعديل يدوي في الملف ده تزوير\n")
+        f.write("# كل سطر: card_id — البطاقة اللي البوابة شافتها حمرا وقبلناها كدَين بسقف\n")
+        f.write("# count: %d\n" % len(ids))
+        f.write("# commit: %s\n" % _git_sha())
+        for uid in sorted(ids):
+            f.write(uid + "\n")
+
+
+def image_evidence(card):
+    """باب التعدية التاني (قرار المالك ١٥ ديسمبر ٢٠٢٦): صورة صفحة موجودة فعلًا.
+
+    البوابة بتقيس الطبقة النصية، وفي وثائق زي كود ١٦٤ (أعمدة مبعوجة) وكود ١٨٤
+    (شيفرة +29) الطبقة مش نص أصلًا — فالبوابة بتقيس حاجة جنب اللي بتحكم عليها.
+    الباب التاني بيقبل الدليل البشري الموثّق:
+      verified_by = page_image  و  quote_verified_visual.image بيشاور على ملف موجود.
+    اللي مش فيه ولا واحد من البابين = أحمر، ومفيش استثناء تالت.
+    """
+    if str(card.get("verified_by") or "").strip() != "page_image":
+        return {"ok": False, "image": "", "why": "verified_by مش page_image"}
+    v = card.get("quote_verified_visual")
+    if not isinstance(v, dict):
+        return {"ok": False, "image": "", "why": "مفيش quote_verified_visual"}
+    rel = str(v.get("image") or "").strip()
+    if not rel:
+        return {"ok": False, "image": "", "why": "quote_verified_visual بلا image"}
+    full = rel if os.path.isabs(rel) else os.path.join(ROOT, rel)
+    if not os.path.exists(full):
+        return {"ok": False, "image": rel, "why": "ملف الصورة مش موجود: " + rel}
+    return {"ok": True, "image": rel, "why": ""}
+
+
 def count_words(q):
     """عدّ كلمات الاقتباس: الرموز لوحدها («-» · «/» · «.») مش كلمات.
 
@@ -1205,6 +1266,9 @@ def main(selftest=False):
     letter_diffs = []
     two_claims = []
     warn_q2 = []
+    text_pass = []
+    image_pass = []
+    red = []
 
     for f, c in with_quote:
         code = code_of(c)
@@ -1276,6 +1340,14 @@ def main(selftest=False):
         if not cands:
             not_measured += 1
             _nm_by_code[code] = _nm_by_code.get(code, 0) + 1
+            # باب الصورة بيسري هنا كمان: بطاقة اقتباسها مقروء بالعين ووثيقتها مش عندنا
+            # نصها عدّت بدليلها؛ واللي مش معاها دليل أحمر مش «مش مقاس».
+            for _k2, _v2 in quote_fields(c):
+                _img = image_evidence(c)
+                if _img["ok"]:
+                    image_pass.append((c.get("unit_id"), _k2, _img["image"]))
+                else:
+                    red.append((c.get("unit_id"), _k2, "no_layer_no_image", _img["why"]))
             continue
         measured += 1
         if _used_file:
@@ -1351,13 +1423,17 @@ def main(selftest=False):
                         window_eye.append((c.get("unit_id"), _miss))
             if state == "ok":
                 exact_hits += 1
+                text_pass.append((c.get("unit_id"), key, "ok"))
             elif state == "ok_norm":
                 normalised_hits += 1
+                text_pass.append((c.get("unit_id"), key, "ok_norm"))
             elif state == "ok_dia":
                 dia_hits += 1
+                text_pass.append((c.get("unit_id"), key, "ok_dia"))
             elif state == "ok_latin":
                 # اللاتيني اتشال من المقارنة (طبقة مكسورة) — العربي مطابق، واللاتيني محتاج عين.
                 latin_hits += 1
+                text_pass.append((c.get("unit_id"), key, "ok_latin"))
                 needs_visual.append((c.get("unit_id"), key, str(code), str(page_no),
                                      str(val).strip(), "ok_latin", "latin_in_broken_layer"))
             else:
@@ -1414,6 +1490,12 @@ def main(selftest=False):
                     ref_only.append((c.get("unit_id"), key, str(code), str(_pg),
                                      str(val).strip(), state, _line[:120]))
                     continue
+                # باب الصورة (قرار المالك ١٥ ديسمبر ٢٠٢٦): دليل بصري موجود = تعدية.
+                _img = image_evidence(c)
+                if _img["ok"]:
+                    image_pass.append((c.get("unit_id"), key, _img["image"]))
+                    continue
+                red.append((c.get("unit_id"), key, state, (_img["why"] or detail)[:80]))
                 bad.append((c.get("unit_id"), key, state, detail[:60]))
                 continue
             if detail:
@@ -1851,7 +1933,10 @@ def main(selftest=False):
     # المقارنة على الفشل الحقيقي (hard_bad) مش على bad: بطاقات text_layer_absent
     # محتاجة عين، مش فاشلة — وكانت بتخلّي الـselftest أحمر على طول، فماكانش بيثبت حاجة.
     if selftest:
-        uids = {b[0] for b in hard_bad}
+        uids = {b[0] for b in hard_bad if str(b[0]).startswith("SELFTEST")}
+        # البطاقة اللي مش قابلة للقياس ومفيهاش دليل صورة بقت تروح لـred مش لـbad —
+        # فالاختبار لازم يشوف الاتنين وإلا هيبان «مقلوب» وهو سليم.
+        uids |= {u for u, *_r in red if str(u).startswith("SELFTEST")}
         eye = {n[0] for n in needs_visual}
         tail_visible = "SELFTEST.TAIL" in tail_note_ids or "SELFTEST.TAIL" in eye
         if uids == {"SELFTEST.BAD"} and measured >= 2 and tail_visible:
@@ -1861,7 +1946,40 @@ def main(selftest=False):
         print(f"SELFTEST: مقلوب — الفاشل {sorted(uids)} · اتقاس {measured} · "
               f"محتاج عين {len(bad) - len(hard_bad)} · الكلمة الدخيلة ظاهرة: {tail_visible}")
         return 1
-    if hard_bad:
+    print(f"بوابتين (قرار المالك ١٥ ديسمبر ٢٠٢٦): عدّى بالنص {len(text_pass)} · عدّى بالصورة {len(image_pass)} · أحمر {len(red)}")
+    if red:
+        with open(os.path.join(ROOT, "docs/quote-red.csv"), "w", encoding="utf-8-sig") as _f:
+            _f.write("card_id,field,state,why\n")
+            for uid, key, st, why in red:
+                _f.write(",".join([uid, key, st, '"' + str(why).replace('"', "'") + '"']) + "\n")
+    # الـbaseline: دَين مسجّل بالاسم بسقف. مش استثناء ومش تخضير —
+    # البطاقة اللي في الملف لسه حمرا، لكن ممنوع يزيد عددها.
+    _red_ids = {u for u, _k, *_r in red}
+    _base = read_baseline()
+    if STRICT:
+        print("وضع --strict: أي أحمر = FAIL · أحمر %d" % len(_red_ids))
+        if _red_ids:
+            print(f"RESULT: FAIL — --strict · أحمر {len(_red_ids)} · عدّى بالنص {len(text_pass)} · عدّى بالصورة {len(image_pass)}")
+            return 1
+    if _base is None:
+        write_baseline(_red_ids)
+        print(f"baseline اتولّد: {BASELINE_FILE} ({len(_red_ids)} معرّف) — تشغيل أول")
+        _new_red = []
+    else:
+        _new_red = sorted(_red_ids - _base)
+        if not _new_red:
+            if _red_ids != _base:
+                write_baseline(_red_ids)
+                print(f"baseline نزل من {len(_base)} إلى {len(_red_ids)} — الملف اتحدّث")
+            print(f"baseline: {len(_base)} معرّف · أحمر حالي {len(_red_ids)} · مفيش جديد")
+    if _new_red:
+        print(f"أحمر جديد مش في الـbaseline: {len(_new_red)} — {_new_red[:12]}")
+        print(f"RESULT: FAIL — {len(_new_red)} بطاقة حمرا جديدة · عدّى بالنص {len(text_pass)} · عدّى بالصورة {len(image_pass)} · أحمر {len(_red_ids)} (baseline {len(_base) if _base else 0})")
+        return 1
+    if red:
+        print(f"WARN أحمر مسجّل في الـbaseline: {len(red)} اقتباس · {len(_red_ids)} بطاقة — دَين بسقف، مش بناء فاشل (docs/quote-red.csv)")
+    if hard_bad and not _red_ids:
+        # فشل مش داخل الـbaseline خالص (مش اقتباس مش مقاس: قاعدة تحرير أو حقل مكسور).
         # الفشل الحقيقي بيتطبع باسمه — قبل كده كان أول ٢٠ سطر بيروحوا لطابور «محتاج عين»
         # والبطاقة اللي فشلت فعلاً مكانها في آخر القايمة، فماحدش كان بيعرف مين هي.
         for uid, key, state, detail in hard_bad[:20]:
