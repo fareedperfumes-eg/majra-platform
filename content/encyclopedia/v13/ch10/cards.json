@@ -63,7 +63,7 @@
       "source_ref": "كود 336 · USBR Water Measurement Manual (ط ٣ · ١٩٩٧ · طبع ٢٠٠١) · §3 · Pressure and head · ص 2-3 · Water Measurement Manual",
       "quote": "For example, 30 lb/in2 is produced by 69.3 feet of water.",
       "quote_form": "prose",
-      "verified_by": "derived",
+      "verified_by": "none",
       "quote_verified_visual": false,
       "derivation": "unit_conversion",
       "derivation_inputs": "١ رطل/بوصة² = ٢٫٣١ قدم ماء — USBR Water Measurement Manual ص 2-3"

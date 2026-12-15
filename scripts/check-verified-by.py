@@ -21,7 +21,11 @@ import sys
 from collections import Counter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ALLOWED = ('pdf_layer', 'decoded_text', 'page_image', 'none', 'unverified')
+# ١٥ ديسمبر ٢٠٢٦ (قرار المالك): official_web طريقة تحقق حقيقية ومختلفة — الوثيقة نفسها
+# بتتغير أو بتتلغي، فالسؤال «هل دي النسخة النافذة؟» بيتجاوب من موقع الجهة مش من النص.
+# والقاعدة المكتوبة في السكربت: verified_by بتتكتب من نتيجة فحص، مش من نية المؤلف؛
+# اللي مفيش عليه فحص قيمته unverified — وهي قيمة محترمة مش عار.
+ALLOWED = ('pdf_layer', 'decoded_text', 'page_image', 'none', 'unverified', 'official_web')
 
 
 def main():
