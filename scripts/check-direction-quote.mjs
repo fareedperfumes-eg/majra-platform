@@ -184,7 +184,10 @@ for (const f of changed) {
     const declaredParaphrase = String(c.quote_removed || "").trim() !== "";
     const fullRef = /كود\s*[0-9\u0660-\u0669]+/.test(String(c.source_ref || ""))
       && /ص\s*[0-9\u0660-\u0669]/.test(String(c.source_ref || ""));
-    if (declaredParaphrase && fullRef) { paraphrasedWithRef++; return; }
+    // شرط المالك: الإسناد بيثبت إن الصفحة موجودة، مش إن المعلومة عليها. فالباب ده مقفول
+    // على بطاقة معاها `info_on_page` — إقرار المراجع إنه قرا الصفحة المطبوعة ولقى المعلومة عليها.
+    const reviewed = /بالعين|بالعَين|قرأتها|قرأت الصفحة/.test(String(c.info_on_page || ""));
+    if (declaredParaphrase && fullRef && reviewed) { paraphrasedWithRef++; return; }
     // قرار المالك (١٠ ديسمبر ٢٠٢٦): بطاقة `hidden` أو `merged_into` مش بتنشر،
     // فادعاء الاتجاه فيها مش بيوصل لطالب. البوابة بتحكم على المنشور.
     if (c.hidden === true || c.merged_into) { exemptHidden++; return; }
