@@ -164,72 +164,61 @@ if os.path.exists(DEBT_FILE):
     with open(DEBT_FILE, encoding="utf-8") as f:
         ceiling = int(re.search(r"\d+", f.read()).group(0))
 
-# ── ٢) تكرار الادعاء داخل الفصل ────────────────────────────────────────────
+# ── ٢) تكرار الادعاء داخل الفصل — تطابق تام، مش تشابه ──────────────────────
+# قرار المالك (١٥ ديسمبر ٢٠٢٦): التشابه النصي مش تكرار.
+#   · مثالان محسوبان بيتفرقوا في رقم واحد → تشابه ٠٫٩٧ وهما بطاقتين صح.
+#   · جملة تعريف واحدة بتخدم قاعدتين → تشابه عالي وهم مش تكرار.
+# فالبوابة بتقيس حاجتين موضوعيتين بس، بمقارنة تطابق تام بعد التطبيع:
+#   ١) نفس الاقتباس الحرفي في بطاقتين داخل نفس الفصل.
+#   ٢) نفس الـbody حرفيًا في بطاقتين داخل نفس الفصل (نسخ ولصق).
+# الأزواج المعروفة والمقبولة تتسجل بالاسم في docs/claim-dup-baseline.csv،
+# وأي زوج جديد (أو أي زوج مش مسجّل باسمه) = FAIL. السقف بينزل بس.
 dups = {}
-samples = []
-pair_layer = {}
+pair_keys = set()
 pair_detail = {}
-LAYERS = (("exact", lambda x: x), ("normalised", lam_norm), ("diacritics", dia_norm))
 for path in chapter_files():
+    ch = chapter_key(path)
     cards = load(path)
-    sents = []
-    for c in cards:
-        for field in CLAIM_FIELDS:
-            for s in sentences(c.get(field)):
-                sents.append((c.get("unit_id"), field, s))
-    found = {}
-    for lname, fn in LAYERS:
-        texts = [(u, f, fn(t)) for u, f, t in sents]
-        words = [set(t.split()) for _, _, t in texts]
-        index = collections.defaultdict(list)
-        for i, w in enumerate(words):
-            for t in w:
-                index[t].append(i)
-        pairs = set()
-        for i, w in enumerate(words):
-            shared_count = collections.Counter()
-            for t in w:
-                for j in index[t]:
-                    if j > i:
-                        shared_count[j] += 1
-            for j, shared in shared_count.items():
-                if shared < MIN_SHARED or texts[i][0] == texts[j][0]:
-                    continue
-                if shared / len(w | words[j]) >= JACCARD:
-                    pairs.add((i, j))
-                    if lname != "exact" and len(samples) < 5:
-                        samples.append((chapter_key(path) + " [" + lname + "]", texts[i][0], texts[j][0], texts[i][2][:70]))
-        found[lname] = pairs
-    pairs = set()
-    for lname, _fn in LAYERS:
-        for pr in found[lname]:
-            if pr in pairs:
+    for kind, field, minw in (("quote", "quote", 5), ("body", "body", 10)):
+        bucket = collections.defaultdict(list)
+        for c in cards:
+            t = norm(c.get(field) or "")
+            if len(t.split()) >= minw:
+                bucket[t].append(str(c.get("unit_id") or ""))
+        for t, ids in bucket.items():
+            if len(ids) < 2:
                 continue
-            pairs.add(pr)
-            pair_layer[(chapter_key(path), pr)] = lname
-            pair_detail.setdefault(chapter_key(path), []).append((texts[pr[0]][2][:90], texts[pr[1]][2][:90], lname))
-    if pairs:
-        dups[chapter_key(path)] = len(pairs)
+            ids = sorted(ids)
+            for i in range(1, len(ids)):
+                key = (ch, kind, (ids[0], ids[i]))
+                pair_keys.add(key)
+                pair_detail.setdefault(ch, []).append((kind, ids[0], ids[i], t[:80]))
+                dups[ch] = dups.get(ch, 0) + 1
 
-baseline = {}
+baseline = set()
 if os.path.exists(BASE_FILE):
     with open(BASE_FILE, encoding="utf-8") as f:
         for line in f.read().splitlines()[1:]:
             if not line.strip():
                 continue
-            k, v = line.split(",")[:2]
-            baseline[k] = int(v)
+            parts = line.split(",")
+            if len(parts) >= 3 and parts[1] in ("quote", "body") and "|" in parts[2]:
+                a, b = parts[2].split("|")[:2]
+                baseline.add((parts[0], parts[1], (a, b)))
 
 if write_baseline:
     with open(BASE_FILE, "w", encoding="utf-8") as f:
-        f.write("chapter,duplicate_pairs\n")
-        for k in sorted(dups):
-            f.write("%s,%d\n" % (k, dups[k]))
+        f.write("chapter,kind,ids\n")
+        for ch, kind, ids in sorted(pair_keys):
+            f.write("%s,%s,%s|%s\n" % (ch, kind, ids[0], ids[1]))
     with open(DEBT_FILE, "w", encoding="utf-8") as f:
         f.write("# سقف دين الاقتباس: بطاقات بتشير لوثيقة ومفيش عليها اقتباس حرفي.\n")
         f.write("# البوابة بتفشل على أي زيادة فوق الرقم ده، والرقم بينزل لما حد يصلّح.\n")
         f.write("%d\n" % debt)
-    print("اتكتب السقف: دين الاقتباس %d · فصول فيها تكرار %d · أزواج %d" % (debt, len(dups), sum(dups.values())))
+    print("اتكتب السقف: دين الاقتباس %d · أزواج متطابقة مسجّلة بالاسم %d في %d فصل"
+          % (debt, len(pair_keys), len(dups)))
+
+
     sys.exit(0)
 
 fails = []
@@ -273,23 +262,20 @@ elif debt < ceiling:
     print("ℹ العدّاد نزل %d → %d (معلوماتي) — السقف التاريخي %d" % (ceiling, debt, ceiling))
 
 new_dups = []
-for k, n in sorted(dups.items()):
-    base = baseline.get(k, 0)
-    if n > base:
-        new_dups.append("%s %d/%d" % (k, n, base))
-        for a, b, lay in pair_detail.get(k, [])[:n]:
-            print("    · %s [%s] %s  ≈  %s" % (k, lay, a, b))
-_lay = collections.Counter(pair_layer.values())
-print("طبقات التكرار: exact=%d normalised=%d diacritics=%d failed=%d"
-      % (_lay.get("exact", 0), _lay.get("normalised", 0), _lay.get("diacritics", 0), len(new_dups)))
+for ch, kind, ids in sorted(pair_keys):
+    if (ch, kind, ids) in baseline:
+        continue
+    new_dups.append("%s %s %s|%s" % (ch, kind, ids[0], ids[1]))
+    for d in pair_detail.get(ch, []):
+        if d[0] == kind and d[1] == ids[0] and d[2] == ids[1]:
+            print("    · %s [%s] %s = %s" % (ch, kind, ids[0], ids[1]))
 import os as _os
 if _os.environ.get("MAJRA_DUMP_DEBT"):
     open(_os.environ["MAJRA_DUMP_DEBT"],"w",encoding="utf-8").write("\n".join(sorted(map(str,no_quote))))
-print("فصول فيها تكرار: %d · أزواج: %d · سقف مسجّل لـ%d فصل" % (len(dups), sum(dups.values()), len(baseline)))
+print("أزواج متطابقة تمامًا: %d في %d فصل · مسجّلة بالاسم: %d · جديدة: %d"
+      % (len(pair_keys), len(dups), len(baseline), len(new_dups)))
 if new_dups:
-    fails.append("تكرار ادعاء فوق السقف في %d فصل: %s" % (len(new_dups), " · ".join(new_dups[:6])))
-    for s in samples[:4]:
-        print("   مثال: %s %s ~ %s — %s" % s)
+    fails.append("تكرار حرفي جديد في %d زوج: %s" % (len(new_dups), " · ".join(new_dups[:6])))
 
 print("")
 if fails:
