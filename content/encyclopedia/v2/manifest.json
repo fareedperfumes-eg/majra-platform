@@ -21,7 +21,7 @@
     "check"
   ],
   "chapter_count": 20,
-  "card_count": 933,
+  "card_count": 937,
   "figures_dir": "figures/",
   "chapters": [
     {
@@ -110,7 +110,7 @@
       "file": "ch10/cards.json",
       "title_ar": "Earth Engine: الحساب في السحابة",
       "title_en": "Earth Engine: Computing in the Cloud",
-      "count": 62
+      "count": 63
     },
     {
       "order": 11,
@@ -134,7 +134,7 @@
       "file": "ch13/cards.json",
       "title_ar": "الاستشعار عن بعد: العين التي ترى الحوض قبل المطر",
       "title_en": "Remote Sensing: Seeing the Basin Before the Rain",
-      "count": 62
+      "count": 63
     },
     {
       "order": 14,
@@ -142,7 +142,7 @@
       "file": "ch14/cards.json",
       "title_ar": "أمطار الأقمار: مطر مُقدَّر لا مطر مقيس",
       "title_en": "Satellite Rainfall: An Estimate, Not a Measurement",
-      "count": 60
+      "count": 61
     },
     {
       "order": 15,
@@ -174,7 +174,7 @@
       "file": "ch18/cards.json",
       "title_ar": "تمرين شامل: من رقم المطر إلى ورقة تُسلَّم",
       "title_en": "A Comprehensive Exercise: From Rainfall to a Delivered Map",
-      "count": 57
+      "count": 58
     },
     {
       "order": 19,

@@ -23,7 +23,7 @@
     "derived"
   ],
   "chapter_count": 12,
-  "card_count": 636,
+  "card_count": 637,
   "figures_dir": "figures/",
   "note": "الطبعة الكاملة للتحلية — بطاقات مسنَدة لصفحات مطبوعة، والأرقام الحسابية معلنة كحساب.",
   "chapters": [
@@ -97,7 +97,7 @@
       "file": "ch09/cards.json",
       "title_ar": "قرار التحلية: الحجم والبدائل",
       "title_en": "",
-      "count": 10
+      "count": 11
     },
     {
       "order": 10,

@@ -5,7 +5,7 @@
  "kicker": "الموديول السادس",
  "title_ar": "تصميم الآبار",
  "title_en": "Well Engineering",
- "count": 96,
+ "count": 97,
  "cards": [
   {
    "unit_id": "V9.6.001",
@@ -823,6 +823,14 @@
    "quote": "Incidental benefits are stabilization of the structure, minimization of sand pumping, and reduction in the potential for future corrosion and encrustation conditions.",
    "quote2": "The primary purpose of well development or stimulation is to obtain maximum production efficiency from the well.",
    "verified_by": "unverified"
+  },
+  {
+   "unit_id": "V9.6.097",
+   "type": "concept",
+   "title": "فجوة معلنة: تكاليف حفر الآبار",
+   "body": "لا يوجد مصدر لتكاليف حفر الآبار. بحث «تكاليف حفر» و«تكلفة حفر» في الفهرس ودرايف لم يرجّع شيئًا.\nالمصدر المطلوب: تكاليف حفر الآبار — لرفع الإسناد.",
+   "source_ref": "فجوة · needs: acquisition · نوع مصدر: تكاليف حفر الآبار — غير موجود في المكتبة",
+   "verified_by": "none"
   }
  ]
 }
