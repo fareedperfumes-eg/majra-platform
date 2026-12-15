@@ -205,6 +205,7 @@ for (const dir of vols) {
 // مفيش بطاقة بتتحرك، والمجلدات وروابط /encyclopedia/v<N>/<chapter>/ ما تتغيّرش.
 // الحارس: كل فصل لازم يكون تحت موضوع واحد بالضبط — فصل ساقط أو مكرر = فشل البناء.
 const topics = [];
+const kickerDrift = [];
 const AR_DIGITS = "٠١٢٣٤٥٦٧٨٩";
 const arD = (n) => String(n).replace(/\d/g, (d) => AR_DIGITS[Number(d)]);
 const topicOf = {};
@@ -217,6 +218,10 @@ if (!fs.existsSync(topicSpecPath)) {
   if (!list.length) fail("topics.json: مفيش موضوعات");
   const byV = new Map(volumes.map((v) => [v.v, v]));
   const seenSlug = new Set();
+  // الترقيم يتولّد من الترتيب، مش من نص محفوظ: «الموضوع الثالث» كان مكتوب مرتين و«الرابع»
+  // غايب لأن الترقيم اتكتب بالإيد واتأخر عن إضافة موضوعات. الترتيب في topics.json هو المصدر.
+  const AR_ORD = ["الأول","الثاني","الثالث","الرابع","الخامس","السادس","السابع","الثامن","التاسع","العاشر","الحادي عشر","الثاني عشر","الثالث عشر","الرابع عشر","الخامس عشر"];
+  let coreIndex = 0;
   for (const t of list) {
     const where = `topics.json/${t.slug ?? "?"}`;
     if (!t.slug || !/^[a-z0-9-]+$/.test(t.slug)) fail(`${where}: slug لازم حروف لاتينية صغيرة وأرقام وشرطات`);
@@ -291,9 +296,14 @@ if (!fs.existsSync(topicSpecPath)) {
       hitCards = hits.reduce((a, h) => a + h.hits, 0);
     }
 
+    const isCore = (t.status ?? "core") === "core";
+    const computedKicker = isCore ? `الموضوع ${AR_ORD[coreIndex] ?? arD(coreIndex + 1)}` : t.status === "appendix" ? "ملاحق" : (t.kicker ?? "");
+    if (isCore) coreIndex++;
+    if ((t.kicker ?? "") !== computedKicker) kickerDrift.push(`${t.slug}: المحفوظ «${t.kicker ?? ""}» → المحسوب «${computedKicker}»`);
+
     topics.push({
       slug: t.slug,
-      kicker: t.kicker ?? "",
+      kicker: computedKicker,
       titleAr: t.titleAr,
       titleEn: t.titleEn ?? "",
       status: t.status ?? "core",
@@ -426,3 +436,5 @@ if (practiceCount > PRACTICE_CEILING) {
   process.exit(1);
 }
 console.log(`موضوعات: ${topics.length} · ${topics.reduce((a, t) => a + t.chapters, 0)} فصل مُجمَّع · ${topics.reduce((a, t) => a + t.cards, 0)} بطاقة`);
+console.log(`ترقيم الموضوعات (محسوب من الترتيب): ${topics.map((t) => `${t.slug}=${t.kicker}`).join(" · ")}`);
+for (const d of kickerDrift) console.log(`ℹ ترقيم محفوظ اتصلّح تلقائيًا — ${d}`);

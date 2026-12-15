@@ -282,7 +282,7 @@
     },
     {
       "slug": "treatment",
-      "kicker": "الموضوع الخامس",
+      "kicker": "الموضوع الرابع",
       "titleAr": "معالجة المياه",
       "titleEn": "Water Treatment",
       "status": "core",
@@ -306,7 +306,7 @@
     },
     {
       "slug": "reuse",
-      "kicker": "الموضوع السادس",
+      "kicker": "الموضوع الخامس",
       "titleAr": "إعادة استخدام المياه والتغذية المعززة للخزانات الجوفية",
       "titleEn": "Water Reuse and Enhanced Aquifer Recharge (ASR)",
       "status": "core",
@@ -333,7 +333,7 @@
     },
     {
       "slug": "geotech",
-      "kicker": "الموضوع السابع",
+      "kicker": "الموضوع السادس",
       "titleAr": "ميكانيكا التربة والاستكشاف الحقلي",
       "titleEn": "Soil Mechanics and Field Exploration",
       "status": "core",
@@ -356,7 +356,7 @@
     },
     {
       "slug": "drinking-water",
-      "kicker": "الموضوع الثامن",
+      "kicker": "الموضوع السابع",
       "titleAr": "مياه الشرب",
       "titleEn": "Drinking Water",
       "status": "core",
@@ -378,7 +378,7 @@
     },
     {
       "slug": "canal-lining",
-      "kicker": "الموضوع التاسع",
+      "kicker": "الموضوع الثامن",
       "titleAr": "تبطين القنوات",
       "titleEn": "Canal Lining",
       "status": "core",
@@ -405,7 +405,7 @@
     },
     {
       "slug": "irrigation",
-      "kicker": "الموضوع الثالث",
+      "kicker": "الموضوع التاسع",
       "titleAr": "أعمال الري والصرف",
       "titleEn": "Irrigation and Drainage Works",
       "status": "core",
@@ -430,7 +430,7 @@
     },
     {
       "slug": "ports",
-      "kicker": "الموضوع الحادي عشر",
+      "kicker": "الموضوع العاشر",
       "titleAr": "الموانئ والمنشآت البحرية",
       "titleEn": "Ports and Marine Structures",
       "status": "core",
