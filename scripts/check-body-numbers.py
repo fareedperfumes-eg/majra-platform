@@ -175,6 +175,7 @@ def main():
         return 0
 
     bad = []
+    covered_by_page = [0]
     with_nums = 0
     for key, c in changed:
         nums = numbers_in(norm(c.get('body')))
@@ -188,11 +189,17 @@ def main():
         # اقتباسًا مش موجود. أي قيمة تانية لازم يكون الرقم مغطّى في الاقتباس.
         if str(c.get('numbers_covered_by') or '').strip() == 'figure':
             continue
+        # ١٥ ديسمبر ٢٠٢٦ (قرار المالك: المعلومة بصياغتنا، مفيش اقتباس حرفي): البطاقة اللي
+        # مراجعها قرا الصفحة المطبوعة ولقى المعلومة عليها (info_on_page) أرقامها مسنَدة
+        # للصفحة نفسها. البوابة بتعدّهم في سطر منفصل — مش بيسيبوها ساكتة.
+        if 'بالعين' in str(c.get('info_on_page') or ''):
+            covered_by_page[0] += 1
+            continue
         q = norm(c.get('quote'))
         uncovered = sorted(n for n in nums if n not in q)
         if uncovered:
             bad.append((key, str(c.get('ref') or ''), uncovered, bool(q)))
-    print('منهم فيهم أرقام في المتن: %d' % with_nums)
+    print('منهم فيهم أرقام في المتن: %d · أرقامها مسنَدة بمراجعة الصفحة بالعين: %d' % (with_nums, covered_by_page[0]))
     for key, ref, nums, hasq in bad[:25]:
         print('✗ %s %s · أرقام في المتن بلا تغطية: %s · %s'
               % (key, ref, ' · '.join(nums), 'الاقتباس موجود ومش مغطّي' if hasq else 'مفيش اقتباس خالص'))
