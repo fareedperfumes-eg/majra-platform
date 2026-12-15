@@ -6,7 +6,7 @@ import { formatDateAr, formatNum } from "@/lib/format";
 import {
   DAYS_PER_MONTH,
   LITERS_PER_CUBIC_METRE,
-  RESIDENTIAL_TIERS,
+  OFFICIAL_35_BREAKDOWN,
   SECONDS_PER_DAY,
   leakAtPressure,
   leakVolumes,
@@ -16,21 +16,17 @@ import {
 export const metadata: Metadata = {
   title: "حاسبة الفاتورة والتسريب",
   description:
-    "من قراية العداد للاستهلاك، ومن الاستهلاك لقيمة المياه بالشرائح المنشورة، وكام لتر وكام جنيه بتاكلهم الحنفية اللي بتنقط في الشهر.",
+    "من قراية العداد للاستهلاك، ومن الاستهلاك لقيمة المياه على سعرك، وكام لتر وكام جنيه بتاكلهم الحنفية اللي بتنقط في الشهر.",
 };
+
+const OFFICIAL_URL = "https://dsp.hcww.com.eg/calcBill";
 
 const SOURCES = [
   {
-    title: "الوطن — أسعار شرائح المياه 2026 في مصر.. جدول الاستهلاك المنزلي وطريقة حساب الفاتورة",
-    date: formatDateAr("2026-11-08"),
-    url: "https://www.elwatannews.com/news/details/8392602",
-    what: `جدول الشرائح الأربعة (${ar(10)} · ${ar(20)} · ${ar(30)} · أكثر من ${ar(30)} متر مكعب) وأسعار المتر، والمثال المحسوب لـ${ar(35)} متر مكعب.`,
-  },
-  {
-    title: "المصري اليوم — أسعار شرائح المياه في القاهرة والمحافظات.. كيفية حساب الفاتورة الجديدة",
-    date: formatDateAr("2026-06-03"),
-    url: "https://www.almasryalyoum.com/news/details/4284311",
-    what: `نفس جدول الشرائح، منسوبًا للشركة القابضة لمياه الشرب والصرف الصحي، وبنود الفاتورة: الصرف على ${ar(80)}٪ من حجم المياه، ورسوم ثابتة، وضريبة قيمة مضافة.`,
+    title: "الحاسبة الرسمية للشركة القابضة لمياه الشرب والصرف الصحي",
+    date: formatDateAr("2026-12-15"),
+    url: OFFICIAL_URL,
+    what: `أرقام قسم (${ar(2)}) اتقرأت من الحاسبة دي بنفس المدخلات، وتنويه الحاسبة نفسها إن الأرقام مش شاملة ضرائب ولا دمغات ولا أقساط مديونية.`,
   },
   {
     title: "حلقة مجرى ٢٥ — الرقم اللي بيوصلك في الفاتورة",
@@ -44,15 +40,27 @@ const SOURCES = [
     url: "",
     what: `دقة العداد نسبة من المدى الكامل مش من القراية: عداد ${ar(80)} لتر/ث بدقة ${ar(formatNum(1.5, 1))}٪ يبقى خطؤه ${ar(formatNum(1.2, 1))} لتر/ث، وده ${ar(15)}٪ من قراية ${ar(8)} لتر/ث.`,
   },
+  {
+    title: "الوطن — أسعار شرائح المياه 2026 في مصر",
+    date: formatDateAr("2026-11-08"),
+    url: "https://www.elwatannews.com/news/details/8392602",
+    what: `جدول شرائح منشور في الصحافة (${ar(2)} · ${ar(3)} · ${ar(4)} · ${ar(formatNum(4.5, 1))} جنيه للمتر). الجدول ده مش مطابق للحاسبة الرسمية، فالصفحة مش بتستخدمه في الحساب.`,
+  },
+  {
+    title: "المصري اليوم — أسعار شرائح المياه وطريقة حساب الفاتورة",
+    date: formatDateAr("2026-06-03"),
+    url: "https://www.almasryalyoum.com/news/details/4284311",
+    what: `نفس الجدول الصحفي، وبنود الفاتورة: الصرف الصحي على ${ar(80)}٪ من حجم المياه، ورسوم ثابتة، وضريبة قيمة مضافة.`,
+  },
 ];
 
 export default function BillPage() {
-  // الأرقام المنشورة بتتحسب هنا بنفس دوال الحاسبة، عشان اللي على الصفحة واللي في الحساب رقم واحد.
   const pressure = leakAtPressure(0.3, 4, 3.2);
   const afterDrop = pressure.ok ? leakVolumes(pressure.data.litresPerSecond) : null;
   const beforeDrop = leakVolumes(0.3);
   const meter = meterError(1.5, 80, 8);
   const afterDropMonth = afterDrop?.ok ? afterDrop.data.cubicMetresPerMonth : 0;
+  const breakdownTotal = OFFICIAL_35_BREAKDOWN.reduce((sum, line) => sum + line.amount, 0);
 
   return (
     <div className="space-y-6">
@@ -61,12 +69,57 @@ export default function BillPage() {
         <h1 className="section-title mt-1">فاتورتك وتسريبك — بالحساب</h1>
         <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
           العداد بيقيس ميّة، والشركة بتحوّل الميّة لفلوس. الصفحة دي بتعمل الخطوتين قدامك: من القراية
-          للاستهلاك، ومن الاستهلاك لقيمة المياه بالشرائح المنشورة. وبعدها حنفية واحدة بتنقط: كام لتر
-          وكام جنيه بتاخد منك في الشهر. مفيش رقم هنا من غير معادلة ظاهرة ومصدر مكتوب.
+          للاستهلاك، ومن الاستهلاك لفلوس على سعرك إنت. وبعدها حنفية واحدة بتنقط: كام لتر وكام متر
+          مكعب بتاخد منك في الشهر. مفيش سعر ميه مزروع في الصفحة، ومفيش رقم من غير معادلة ظاهرة.
         </p>
       </header>
 
       <BillCalculator />
+
+      {/* ── شاهد من الحاسبة الرسمية ─────────────────────────────── */}
+      <section className="card p-4 md:p-5">
+        <h2 className="font-display text-lg font-bold text-ink">
+          فاتورة {ar(35)} متر مكعب زي ما الحاسبة الرسمية بتعرضها
+        </h2>
+        <p className="mt-1 text-[12px] leading-6 text-muted">
+          نفس المدخلات: منزلي سكني · عداد {ar(formatNum(0.5, 1))} بوصة · وحدة واحدة · مخدوم بالصرف.
+          التفصيل ده بيوريك ليه قيمة المياه لوحدها مش الفاتورة:
+        </p>
+        <div className="mt-3 overflow-x-auto">
+          <table className="w-full min-w-[420px] text-right text-sm" data-mobile="cards">
+            <thead>
+              <tr className="border-b border-line text-[11px] font-bold text-muted">
+                <th className="px-3 py-2">البند</th>
+                <th className="px-3 py-2">المبلغ</th>
+              </tr>
+            </thead>
+            <tbody>
+              {OFFICIAL_35_BREAKDOWN.map((line) => (
+                <tr key={line.label} className="border-b border-line/70">
+                  <td data-label="البند" className="px-3 py-2.5 text-[12px] text-ink">{line.label}</td>
+                  <td data-label="المبلغ" className="num px-3 py-2.5 font-mono text-[12px] text-muted" dir="ltr">
+                    {formatNum(line.amount, 2)} EGP
+                  </td>
+                </tr>
+              ))}
+              <tr>
+                <td data-label="البند" className="px-3 py-2.5 text-[12px] font-bold text-ink">الإجمالي</td>
+                <td data-label="المبلغ" className="num px-3 py-2.5 font-mono text-[12px] font-bold text-ink" dir="ltr">
+                  {formatNum(breakdownTotal, 2)} EGP
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-3 text-[12px] leading-6 text-muted">
+          الحاسبة الرسمية نفسها بتقول إن الأرقام دي مش شاملة ضرائب أو دمغات أو أقساط مديونية، والشركة
+          بتحدّثها. للحساب النهائي استخدم{" "}
+          <a href={OFFICIAL_URL} target="_blank" rel="noopener noreferrer" className="text-accent-strong hover:underline">
+            حاسبة الشركة القابضة
+          </a>
+          .
+        </p>
+      </section>
 
       {/* ── دقة العداد ─────────────────────────────────────────── */}
       <section className="card p-4 md:p-5">
@@ -117,9 +170,9 @@ export default function BillPage() {
         </p>
       </section>
 
-      {/* ── الثوابت والمعادلات ──────────────────────────────────── */}
+      {/* ── الثوابت ─────────────────────────────────────────────── */}
       <section className="card p-4 md:p-5">
-        <h2 className="font-display text-lg font-bold text-ink">كل معادلة وكل ثابت في الصفحة</h2>
+        <h2 className="font-display text-lg font-bold text-ink">كل ثابت في الصفحة ومنين</h2>
         <div className="mt-3 overflow-x-auto">
           <table className="w-full min-w-[560px] text-right text-sm" data-mobile="cards">
             <thead>
@@ -130,19 +183,6 @@ export default function BillPage() {
               </tr>
             </thead>
             <tbody>
-              {RESIDENTIAL_TIERS.map((tier, index) => (
-                <tr key={`tier-${index}`} className="border-b border-line/70">
-                  <td data-label="الحاجة" className="px-3 py-2.5 text-[12px] text-ink">
-                    شريحة {ar(index + 1)}
-                  </td>
-                  <td data-label="القيمة" className="num px-3 py-2.5 font-mono text-[12px] text-muted" dir="ltr">
-                    {formatNum(tier.price, 2)} EGP/m³
-                  </td>
-                  <td data-label="منين" className="px-3 py-2.5 text-[11px] text-muted">
-                    جدول الشركة القابضة المنشور
-                  </td>
-                </tr>
-              ))}
               <tr className="border-b border-line/70">
                 <td data-label="الحاجة" className="px-3 py-2.5 text-[12px] text-ink">ثواني اليوم</td>
                 <td data-label="القيمة" className="num px-3 py-2.5 font-mono text-[12px] text-muted" dir="ltr">
@@ -173,17 +213,20 @@ export default function BillPage() {
                 <td data-label="القيمة" className="px-3 py-2.5 font-mono text-[11px] text-muted" dir="ltr">
                   Q₂ = Q₁ × √(P₂ ÷ P₁)
                 </td>
-                <td data-label="منين" className="px-3 py-2.5 text-[11px] text-muted">
-                  حلقة {ar(25)}
-                </td>
+                <td data-label="منين" className="px-3 py-2.5 text-[11px] text-muted">حلقة {ar(25)}</td>
               </tr>
-              <tr>
+              <tr className="border-b border-line/70">
                 <td data-label="الحاجة" className="px-3 py-2.5 text-[12px] text-ink">دقة العداد</td>
                 <td data-label="القيمة" className="px-3 py-2.5 font-mono text-[11px] text-muted" dir="ltr">
                   error = accuracy% × full scale
                 </td>
+                <td data-label="منين" className="px-3 py-2.5 text-[11px] text-muted">حلقة {ar(23)}</td>
+              </tr>
+              <tr>
+                <td data-label="الحاجة" className="px-3 py-2.5 text-[12px] text-ink">سعر المتر</td>
+                <td data-label="القيمة" className="px-3 py-2.5 text-[12px] text-muted">من المستخدم</td>
                 <td data-label="منين" className="px-3 py-2.5 text-[11px] text-muted">
-                  حلقة {ar(23)}
+                  مفيش سعر افتراضي في الصفحة
                 </td>
               </tr>
             </tbody>
@@ -235,8 +278,9 @@ export default function BillPage() {
       <section className="rounded-lg border border-majra-gold/40 bg-majra-gold/10 p-5">
         <h2 className="font-display text-base font-bold text-ink">اللي الصفحة دي مش بتحسبه</h2>
         <ul className="mt-2 space-y-1.5 text-[12px] leading-6 text-ink">
+          <li>• سعر المتر الرسمي: بيتغيّر بالشرائح ونوع النشاط وقطر العداد وعدد الوحدات، وبيتحدّث بقرارات. الحاسبة الرسمية هي المرجع.</li>
           <li>• الصرف الصحي والرسوم الثابتة والضريبة: الشركة بتضيفها، والفاتورة النهائية أعلى من قيمة المياه المحسوبة هنا.</li>
-          <li>• التعريفة بتتحدّث بقرارات، والصفحة مبنية على المنشور في ٢٠٢٦. لو فاتورتك مختلفة، راجع شركة المياه عندك.</li>
+          <li>• لو التسريب بيعدّي بيك لشريحة أعلى، زيادته على الفاتورة أكبر من «المتر × سعره».</li>
           <li>• التسريب اللي جوه الحيطة أو تحت البلاط مش بيتقاس بالكوب؛ ده محتاج فحص.</li>
           <li>• الحاسبة بتفترض شهر {ar(30)} يوم عشان تقارن. لو دورتك {ar(28)} أو {ar(31)}، غيّر عدد الأيام فوق.</li>
         </ul>
@@ -266,10 +310,10 @@ export default function BillPage() {
           ))}
         </ul>
         <p className="mt-3 text-[11px] leading-6 text-muted">
-          ملاحظة على الدقة: المصدرين المنشورين بيدوا نفس الشرائح، لكن مثال الحاسبة الرسمي عندهم بيعرض
-          قيمة مياه {ar(175)} جنيه لـ{ar(35)} متر مكعب، وحساب الشرائح بيدّي{" "}
-          {ar(formatNum(112.5, 1))}. الصفحة بتحسب الشرائح نفسها، فخد رقمها كحد أدنى لقيمة المياه، مش
-          كفاتورة نهائية.
+          ملاحظة على الدقة: الجدول اللي نشرته الصحافة ({ar(2)} · {ar(3)} · {ar(4)} ·{" "}
+          {ar(formatNum(4.5, 1))} جنيه للمتر) بيدّي {ar(formatNum(112.5, 1))} جنيه قيمة مياه
+          لـ{ar(35)} متر مكعب، والحاسبة الرسمية بتدّي {ar(formatNum(175, 2))}. الصفحة بتاخد الرسمي
+          وبتسيب الجدول الصحفي كمرجع مكتوب، ومش بتستخدمه في أي حساب.
         </p>
       </section>
 

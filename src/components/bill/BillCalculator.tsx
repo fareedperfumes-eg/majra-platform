@@ -4,12 +4,11 @@ import { useMemo, useState } from "react";
 import { NumberField } from "@/components/ui/NumberField";
 import { ResultStat } from "@/components/ui/ResultStat";
 import {
-  RESIDENTIAL_TIERS,
+  OFFICIAL_POINTS,
   consumptionFromReadings,
   leakRateFromVolume,
   leakVolumes,
-  waterBill,
-  type Bill,
+  waterValue,
   type Consumption,
 } from "@/lib/bill";
 import { formatNum } from "@/lib/format";
@@ -27,12 +26,11 @@ const EXAMPLE = {
 
 const toNumber = (raw: string) => (raw.trim() === "" ? Number.NaN : Number(raw));
 
-const tierLabel = (to: number | null) => (to === null ? `أكثر من ${ar(30)}` : `حتى ${ar(to)}`);
-
 export function BillCalculator() {
   const [previous, setPrevious] = useState("");
   const [current, setCurrent] = useState("");
   const [days, setDays] = useState("30");
+  const [price, setPrice] = useState("");
 
   const [leakMode, setLeakMode] = useState<LeakMode>("cup");
   const [volumeMl, setVolumeMl] = useState("");
@@ -44,11 +42,16 @@ export function BillCalculator() {
     return result.ok ? result.data : null;
   }, [previous, current, days]);
 
-  const bill = useMemo<Bill | null>(() => {
-    if (!consumption) return null;
-    const result = waterBill(consumption.cubicMetres);
-    return result.ok ? result.data : null;
-  }, [consumption]);
+  const priceValue = useMemo<number | null>(() => {
+    const value = toNumber(price);
+    return Number.isFinite(value) && value >= 0 ? value : null;
+  }, [price]);
+
+  const waterCost = useMemo<number | null>(() => {
+    if (!consumption || priceValue === null) return null;
+    const result = waterValue(consumption.cubicMetres, priceValue);
+    return result.ok ? result.data.cost : null;
+  }, [consumption, priceValue]);
 
   const leakRate = useMemo<number | null>(() => {
     if (leakMode === "rate") {
@@ -64,22 +67,10 @@ export function BillCalculator() {
     const volumes = leakVolumes(leakRate);
     if (!volumes.ok) return null;
 
-    const base = consumption ? consumption.cubicMetres : 0;
-    const before = waterBill(base);
-    const after = waterBill(base + volumes.data.cubicMetresPerMonth);
-    if (!before.ok || !after.ok) return null;
+    const money = priceValue === null ? null : volumes.data.cubicMetresPerMonth * priceValue;
 
-    return {
-      rate: leakRate,
-      ...volumes.data,
-      monthlyCost: after.data.total - before.data.total,
-      afterCubicMetres: base + volumes.data.cubicMetresPerMonth,
-      afterTier: after.data.tierNumber,
-      afterBill: after.data,
-    };
-  }, [leakRate, consumption]);
-
-  const hasConsumption = consumption !== null;
+    return { rate: leakRate, ...volumes.data, money };
+  }, [leakRate, priceValue]);
 
   return (
     <div className="space-y-6">
@@ -158,70 +149,94 @@ export function BillCalculator() {
         </p>
       </section>
 
-      {/* ── ٢) الفاتورة ─────────────────────────────────────────── */}
+      {/* ── ٢) الفلوس ───────────────────────────────────────────── */}
       <section className="card p-4 md:p-5">
-        <h2 className="font-display text-lg font-bold text-ink">{ar(2)}) الاستهلاك ← قيمة المياه</h2>
+        <h2 className="font-display text-lg font-bold text-ink">{ar(2)}) الاستهلاك ← فلوس</h2>
         <p className="mt-1 text-[12px] leading-6 text-muted">
-          الشرائح تصاعدية: كل شريحة بتحاسب أمتارها بس. أول {ar(10)} أمتار بسعر، واللي بعدهم بسعر أعلى.
-          الحساب ده بيوريك كل شريحة لوحدها، عشان تشوف المتر الزيادة بيكلفك كام.
+          مفيش سعر ميه ثابت في الصفحة دي، لأن سعر المتر بيتغيّر بالشرائح ونوع النشاط وقطر العداد
+          وعدد الوحدات. اكتب سعر المتر اللي إنت بتدفعه من فاتورتك، والقيمة بتتحسب عليه — والرقم ده
+          تقديري على سعرك، مش فاتورة الشركة.
         </p>
 
-        {bill && bill.slices.length > 0 ? (
-          <>
-            <div className="mt-4 overflow-x-auto">
-              <table className="w-full min-w-[520px] text-right text-sm" data-mobile="cards">
-                <thead>
-                  <tr className="border-b border-line text-[11px] font-bold text-muted">
-                    <th className="px-3 py-2">الشريحة</th>
-                    <th className="px-3 py-2">كام متر فيها</th>
-                    <th className="px-3 py-2">سعر المتر</th>
-                    <th className="px-3 py-2">التكلفة</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {bill.slices.map((slice) => (
-                    <tr key={`${slice.from}-${slice.to}`} className="border-b border-line/70 last:border-0">
-                      <td data-label="الشريحة" className="px-3 py-2.5 text-[12px] text-ink">
-                        {tierLabel(slice.to)}
-                      </td>
-                      <td data-label="كام متر" className="num px-3 py-2.5 font-mono text-[12px] text-muted" dir="ltr">
-                        {formatNum(slice.cubicMetres, 2)}
-                      </td>
-                      <td data-label="سعر المتر" className="num px-3 py-2.5 font-mono text-[12px] text-muted" dir="ltr">
-                        {formatNum(slice.price, 2)} EGP
-                      </td>
-                      <td data-label="التكلفة" className="num px-3 py-2.5 font-mono text-[12px] text-ink" dir="ltr">
-                        {formatNum(slice.cost, 2)} EGP
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          <NumberField
+            id="bill-price"
+            label="سعر المتر عندك"
+            unit="جنيه/م³"
+            value={price}
+            onChange={setPrice}
+            min="0"
+            step="0.01"
+            hint="من فاتورتك: المبلغ ÷ عدد الأمتار. سيبه فاضي لو مش عارفه."
+          />
+          <ResultStat
+            label="قيمة المياه على سعرك"
+            value={waterCost === null ? "—" : formatNum(waterCost, 2)}
+            unit="جنيه"
+            emphasis
+          />
+        </div>
 
-            <div className="mt-4 grid gap-3 sm:grid-cols-3">
-              <ResultStat label="قيمة استهلاك المياه" value={formatNum(bill.total, 2)} unit="جنيه" emphasis />
-              <ResultStat label="سعر المتر الزيادة" value={formatNum(bill.marginalPrice, 2)} unit="جنيه/م³" />
-              <ResultStat label="واقف في الشريحة" value={ar(bill.tierNumber)} unit={`من ${ar(RESIDENTIAL_TIERS.length)}`} />
-            </div>
-
-            <p className="mt-3 rounded-md border border-line bg-surface-2 px-3 py-2 text-[11px] leading-6 text-muted">
-          المعادلة: أمتار كل شريحة مضروبة في سعر مترها، ومجموع الشرائح هو قيمة المياه. الجدول فوق
-          بيوريك الضرب ده سطر سطر.
-        </p>
-          </>
-        ) : (
-          <p className="mt-4 rounded-md border border-dashed border-line bg-surface-2 px-4 py-6 text-center text-[12px] text-muted">
-            اكتب القرايتين فوق، وهتلاقي هنا كل شريحة وكام جنيه.
+        {waterCost === null ? (
+          <p className="mt-3 rounded-md border border-dashed border-line bg-surface-2 px-4 py-4 text-[12px] leading-6 text-muted">
+            اكتب سعر المتر فوق، وهتلاقي هنا قيمة المياه. ولو مش عارف سعرك، تحت فيه أرقام الحاسبة
+            الرسمية للشركة، وفي آخر الصفحة رابطها تحسب عليه استهلاكك بالظبط.
           </p>
-        )}
+        ) : null}
+
+        <p className="mt-3 rounded-md border border-line bg-surface-2 px-3 py-2 text-[11px] leading-6 text-muted">
+          المعادلة: قيمة المياه = الاستهلاك بالمتر المكعب × سعر المتر اللي إنت كتبته.
+        </p>
+
+        <div className="mt-5">
+          <h3 className="font-display text-[13px] font-bold text-ink">
+            أرقام مقاسة من حاسبة الشركة القابضة الرسمية
+          </h3>
+          <p className="mt-1 text-[11px] leading-6 text-muted">
+            المدخلات في كل سطر: منزلي سكني · عداد {ar(formatNum(0.5, 1))} بوصة · وحدة واحدة · مخدوم
+            بالصرف. القراءة يوم {ar(15)} ديسمبر {ar(2026)}، نسخة الحاسبة{" "}
+            <span dir="ltr" className="font-mono">1.2.8</span>. دي نقاط اتقرأت من الحاسبة، مش جدول
+            شرائح.
+          </p>
+          <div className="mt-3 overflow-x-auto">
+            <table className="w-full min-w-[420px] text-right text-sm" data-mobile="cards">
+              <thead>
+                <tr className="border-b border-line text-[11px] font-bold text-muted">
+                  <th className="px-3 py-2">الاستهلاك</th>
+                  <th className="px-3 py-2">قيمة المياه</th>
+                  <th className="px-3 py-2">إجمالي الفاتورة</th>
+                </tr>
+              </thead>
+              <tbody>
+                {OFFICIAL_POINTS.map((point) => (
+                  <tr key={point.cubicMetres} className="border-b border-line/70 last:border-0">
+                    <td data-label="الاستهلاك" className="num px-3 py-2.5 font-mono text-[12px] text-ink" dir="ltr">
+                      {formatNum(point.cubicMetres, 0)} m³
+                    </td>
+                    <td data-label="قيمة المياه" className="num px-3 py-2.5 font-mono text-[12px] text-muted" dir="ltr">
+                      {formatNum(point.water, 2)} EGP
+                    </td>
+                    <td data-label="إجمالي الفاتورة" className="num px-3 py-2.5 font-mono text-[12px] text-muted" dir="ltr">
+                      {point.total === null ? "—" : `${formatNum(point.total, 2)} EGP`}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-2 text-[11px] leading-6 text-muted">
+            لاحظ إن الرقم بيقفز بعد {ar(30)} متر: {ar(30)} متر = {formatNum(102.25, 2)} جنيه، و
+            {ar(35)} متر = {formatNum(175, 2)} جنيه. الشرائح مش خط مستقيم، ومحاولة تخمينها من برّه
+            بتدّي رقم غلط.
+          </p>
+        </div>
 
         <div className="mt-4 rounded-lg border border-majra-gold/40 bg-majra-gold/10 p-4">
-          <h3 className="font-display text-[13px] font-bold text-ink">الرقم ده قيمة المياه بس، مش الفاتورة اللي بتوصل</h3>
+          <h3 className="font-display text-[13px] font-bold text-ink">الرقم ده قيمة المياه، مش الفاتورة</h3>
           <p className="mt-1 text-[12px] leading-6 text-ink">
-            الفاتورة النهائية بتضيف الصرف الصحي، والشركة بتحسبه على {ar(80)}٪ من حجم المياه في مثالها المنشور،
-            وكمان رسوم ثابتة وضريبة قيمة مضافة. الحاسبة دي مش بتخترع نسب الإضافات: بتحسب قيمة المياه
-            بالشرائح المنشورة بس، والفاتورة الحقيقية أعلى منها. رقمك النهائي من الشركة.
+            الفاتورة فيها كمان الصرف الصحي، ومقابل استدامة الخدمة، والرسم التنظيمي، والضريبة، وأحيانًا
+            فرق تقريب. في مثال الحاسبة الرسمية لـ{ar(35)} متر، المياه {formatNum(175, 2)} جنيه
+            والإجمالي {formatNum(332.5, 2)} جنيه. رقمك النهائي من الشركة.
           </p>
         </div>
       </section>
@@ -312,10 +327,10 @@ export function BillCalculator() {
           <ResultStat label="في اليوم" value={leak ? formatNum(leak.litresPerDay, 0) : "—"} unit="لتر" />
           <ResultStat label="في الشهر" value={leak ? formatNum(leak.cubicMetresPerMonth, 2) : "—"} unit="m³" emphasis />
           <ResultStat
-            label={hasConsumption ? "بيضيف على فاتورتك" : "قيمة المياه لوحده"}
-            value={leak ? formatNum(leak.monthlyCost, 2) : "—"}
+            label="على سعرك"
+            value={leak && leak.money !== null ? formatNum(leak.money, 2) : "—"}
             unit="جنيه/شهر"
-            emphasis
+            emphasis={leak !== null && leak.money !== null}
           />
         </div>
 
@@ -326,28 +341,23 @@ export function BillCalculator() {
               <span className="font-mono" dir="ltr">{formatNum(leak.cubicMetresPerMonth, 2)}</span> متر مكعب في الشهر،
               يعني <span className="font-mono" dir="ltr">{formatNum(leak.cubicMetresPerYear, 1)}</span> متر في السنة.
             </p>
-            {hasConsumption ? (
+            {leak.money !== null ? (
               <p>
-                • استهلاكك بعد التسريب بقى{" "}
-                <span className="font-mono" dir="ltr">{formatNum(leak.afterCubicMetres, 2)}</span> متر مكعب،
-                وواقف في الشريحة {ar(leak.afterTier)} — يعني المتر الجاي بيكلفك{" "}
-                <span className="font-mono" dir="ltr">{formatNum(leak.afterBill.marginalPrice, 2)}</span> جنيه.
+                • على سعر المتر اللي كتبته ({formatNum(priceValue ?? 0, 2)} جنيه)، التسريب بيكلفك{" "}
+                <span className="font-mono" dir="ltr">{formatNum(leak.money, 2)}</span> جنيه في الشهر، يعني{" "}
+                <span className="font-mono" dir="ltr">{formatNum(leak.money * 12, 2)}</span> جنيه في السنة.
+                وده تقديري: لو التسريب بيعدّي بيك لشريحة أعلى، الزيادة الحقيقية أكبر.
               </p>
             ) : (
               <p>
-                • من غير قراية العداد، الرقم ده قيمة المياه اللي التسريب بياكلها لوحده. اكتب قرايتك فوق
-                عشان تعرف هو بيضيف كام على فاتورتك إنت.
+                • الفلوس محتاجة سعر المتر بتاعك. اكتبه في القسم التاني فوق، وهتلاقي هنا كام جنيه في
+                الشهر بيسيل من الحنفية.
               </p>
             )}
-            <p>
-              • لو نفس الشهر اتكرر {ar(12)} مرة:{" "}
-              <span className="font-mono" dir="ltr">{formatNum(leak.monthlyCost * 12, 2)}</span> جنيه في السنة من
-              حنفية واحدة.
-            </p>
           </div>
         ) : (
           <p className="mt-4 rounded-md border border-dashed border-line bg-surface-2 px-4 py-6 text-center text-[12px] text-muted">
-            قِس الكوباية، وهتلاقي هنا كام لتر وكام جنيه في الشهر.
+            قِس الكوباية، وهتلاقي هنا كام لتر وكام متر مكعب في الشهر.
           </p>
         )}
 

@@ -1,11 +1,9 @@
 /**
  * حاسبة الفاتورة والتسريب — دوال نقية، بلا React وبلا DOM.
  *
- * كل ثابت في الملف ده له مصدر مكتوب على الصفحة (src/app/bill/page.tsx):
- *  - الشرائح: الشركة القابضة لمياه الشرب والصرف الصحي، جدول الاستهلاك المنزلي ٢٠٢٦.
- *  - 86400 و1000 و30: ثوابت تحويل معلنة، ومستخدمة في ح٢٥ على المنصة نفسها.
- *  - نسبة التصريف مع الضغط (الجذر التربيعي): ح٢٥.
- *  - دقة العداد نسبة من المدى الكامل: ح٢٣.
+ * الملف بيحسب حاجتين بيقين: الاستهلاك من قرايتين، والتسريب من قياس بالكوب.
+ * أما الفلوس: مفيش سعر ميه مزروع في الكود. السعر بييجي من المستخدم (سعر المتر
+ * من فاتورته)، والقيمة بتتحسب على سعره. نقاط الحاسبة الرسمية تحت مرجع مش معادلة.
  */
 
 export const LITERS_PER_CUBIC_METRE = 1000;
@@ -39,96 +37,12 @@ function check(value: number, field: string, label: string, rule: Rule, errors: 
 }
 
 /* ------------------------------------------------------------------ */
-/* ١) شرائح الاستهلاك المنزلي                                            */
-/* ------------------------------------------------------------------ */
-
-export interface WaterTier {
-  /** آخر متر في الشريحة؛ null يعني مفتوحة. */
-  upTo: number | null;
-  /** جنيه للمتر المكعب. */
-  price: number;
-}
-
-/**
- * جدول الاستهلاك المنزلي المنشور (٢٠٢٦): 0–10 · 11–20 · 21–30 · أكثر من 30.
- * المصدر على الصفحة، والأرقام هنا هي نفسها اللي في الجدول المنشور.
- */
-export const RESIDENTIAL_TIERS: readonly WaterTier[] = [
-  { upTo: 10, price: 2 },
-  { upTo: 20, price: 3 },
-  { upTo: 30, price: 4 },
-  { upTo: null, price: 4.5 },
-];
-
-export interface BillSlice {
-  /** أول متر في الشريحة (يبدأ من 1 للعرض). */
-  from: number;
-  to: number | null;
-  /** كام متر وقع في الشريحة دي. */
-  cubicMetres: number;
-  price: number;
-  cost: number;
-}
-
-export interface Bill {
-  slices: BillSlice[];
-  /** قيمة استهلاك المياه بالجنيه، قبل الصرف والرسوم والضريبة. */
-  total: number;
-  /** سعر المتر الزيادة (الشريحة اللي واقف عليها الاستهلاك). */
-  marginalPrice: number;
-  /** رقم الشريحة اللي واقف عليها الاستهلاك، يبدأ من 1. */
-  tierNumber: number;
-}
-
-/** الفاتورة تصاعدية: كل شريحة بتحاسب أمتارها بس، مش الاستهلاك كله بسعر واحد. */
-export function waterBill(cubicMetres: number): CalcResult<Bill> {
-  const errors: FieldError[] = [];
-  check(cubicMetres, "cubicMetres", "الاستهلاك", "non-negative", errors);
-  if (errors.length) return { ok: false, errors };
-
-  if (cubicMetres === 0) {
-    return {
-      ok: true,
-      data: { slices: [], total: 0, marginalPrice: RESIDENTIAL_TIERS[0].price, tierNumber: 1 },
-    };
-  }
-
-  const slices: BillSlice[] = [];
-  let remaining = cubicMetres;
-  let cursor = 0;
-  let tierNumber = 1;
-  let marginalPrice = RESIDENTIAL_TIERS[0].price;
-
-  RESIDENTIAL_TIERS.forEach((tier, index) => {
-    const width = tier.upTo === null ? remaining : tier.upTo - cursor;
-    const taken = Math.min(remaining, Math.max(width, 0));
-    if (taken > 0) {
-      slices.push({
-        from: cursor + 1,
-        to: tier.upTo,
-        cubicMetres: taken,
-        price: tier.price,
-        cost: taken * tier.price,
-      });
-      tierNumber = index + 1;
-      marginalPrice = tier.price;
-      remaining -= taken;
-    }
-    cursor = tier.upTo === null ? cursor + taken : tier.upTo;
-  });
-
-  const total = slices.reduce((sum, slice) => sum + slice.cost, 0);
-  return { ok: true, data: { slices, total, marginalPrice, tierNumber } };
-}
-
-/* ------------------------------------------------------------------ */
-/* ٢) العداد → الاستهلاك                                                 */
+/* ١) قرايتين → استهلاك                                                  */
 /* ------------------------------------------------------------------ */
 
 export interface Consumption {
   cubicMetres: number;
   litresPerDay: number;
-  /** متوسط الاستهلاك اليومي للمتر المكعب. */
   cubicMetresPerDay: number;
 }
 
@@ -152,25 +66,24 @@ export function consumptionFromReadings(
         {
           field: "currentReading",
           code: "out-of-range",
-          message: "قراية الشهر ده أقل من اللي فات. يا إما الأرقام مقلوبة، يا إما العداد لفّ لصفر بعد 9999.",
+          message: "قراية الشهر ده أقل من اللي فات. يا إما الأرقام مقلوبة، يا إما العداد لفّ لصفر بعد آخر رقم.",
         },
       ],
     };
   }
 
-  const cubicMetresPerDay = cubicMetres / days;
   return {
     ok: true,
     data: {
       cubicMetres,
-      cubicMetresPerDay,
+      cubicMetresPerDay: cubicMetres / days,
       litresPerDay: (cubicMetres * LITERS_PER_CUBIC_METRE) / days,
     },
   };
 }
 
 /* ------------------------------------------------------------------ */
-/* ٣) التسريب                                                            */
+/* ٢) التسريب                                                            */
 /* ------------------------------------------------------------------ */
 
 export interface LeakVolumes {
@@ -228,13 +141,11 @@ export function leakAtPressure(
 }
 
 /* ------------------------------------------------------------------ */
-/* ٤) دقة العداد                                                        */
+/* ٣) دقة العداد                                                        */
 /* ------------------------------------------------------------------ */
 
 export interface MeterError {
-  /** الخطأ المسموح بنفس وحدة القراية. */
   absolute: number;
-  /** الخطأ كنسبة من القراية نفسها. */
   percentOfReading: number;
 }
 
@@ -256,3 +167,58 @@ export function meterError(
   const absolute = (accuracyPercent / 100) * fullScale;
   return { ok: true, data: { absolute, percentOfReading: (absolute / reading) * 100 } };
 }
+
+/* ------------------------------------------------------------------ */
+/* ٤) الفلوس — بسعر المستخدم                                             */
+/* ------------------------------------------------------------------ */
+
+/** قيمة المياه = الاستهلاك × سعر المتر اللي المستخدم دخّله. مفيش سعر افتراضي. */
+export function waterValue(
+  cubicMetres: number,
+  pricePerCubicMetre: number,
+): CalcResult<{ cost: number }> {
+  const errors: FieldError[] = [];
+  check(cubicMetres, "cubicMetres", "الاستهلاك", "non-negative", errors);
+  check(pricePerCubicMetre, "pricePerCubicMetre", "سعر المتر", "non-negative", errors);
+  if (errors.length) return { ok: false, errors };
+  return { ok: true, data: { cost: cubicMetres * pricePerCubicMetre } };
+}
+
+/* ------------------------------------------------------------------ */
+/* ٥) مرجع: نقاط مقاسة من حاسبة الشركة القابضة الرسمية                   */
+/* ------------------------------------------------------------------ */
+
+/**
+ * نقاط اتقرأت من الحاسبة الرسمية للشركة القابضة (dsp.hcww.com.eg/calcBill)
+ * بتاريخ ١٥ ديسمبر ٢٠٢٦، نسخة 1.2.8، بنفس المدخلات لكل نقطة:
+ * منزلي - سكني · قطر العداد 0.5 بوصة · وحدة واحدة · مخدوم بالصرف الصحي.
+ *
+ * دي نقاط مقاسة، مش معادلة: الصفحة بتعرضها كمرجع، ومش بتستنبط منها سعر متر
+ * ولا بتستخدمها في حساب المستخدم. الغرض إن القارئ يشوف فين استهلاكه بالنسبة
+ * لأرقام الحاسبة الرسمية، ويعرف إن قيمة المياه لوحدها مش الفاتورة.
+ */
+export interface OfficialPoint {
+  cubicMetres: number;
+  water: number;
+  /** إجمالي الفاتورة وقت القراءة، لو اتسجل. */
+  total: number | null;
+}
+
+export const OFFICIAL_POINTS: readonly OfficialPoint[] = [
+  { cubicMetres: 10, water: 20, total: null },
+  { cubicMetres: 20, water: 54.75, total: null },
+  { cubicMetres: 25, water: 78.5, total: 155.5 },
+  { cubicMetres: 30, water: 102.25, total: null },
+  { cubicMetres: 35, water: 175, total: 332.5 },
+  { cubicMetres: 40, water: 200, total: 377.5 },
+];
+
+/** تفصيل فاتورة ٣٥ متر مكعب كما عرضته الحاسبة الرسمية. */
+export const OFFICIAL_35_BREAKDOWN: readonly { label: string; amount: number }[] = [
+  { label: "مياه", amount: 175 },
+  { label: "تنظيمي", amount: 0.35 },
+  { label: "صرف صحي", amount: 140 },
+  { label: "مقابل استدامة خدمة", amount: 15 },
+  { label: "الضريبة", amount: 2.1 },
+  { label: "فرق تقريب", amount: 0.05 },
+];

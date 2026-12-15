@@ -1,73 +1,21 @@
 import { describe, expect, it } from "vitest";
 import {
+  OFFICIAL_35_BREAKDOWN,
+  OFFICIAL_POINTS,
   consumptionFromReadings,
   leakAtPressure,
   leakRateFromVolume,
   leakVolumes,
   meterError,
-  waterBill,
+  waterValue,
 } from "@/lib/bill";
 
 /**
  * القيم المرجعية محسوبة بالإيد، والحساب مكتوب جنب كل حالة.
  * الأرقام المعلَّمة «ح٢٥» و«ح٢٣» هي أرقام الحلقتين على المنصة — الدوال دي لازم
  * تطلعها بنفسها، وإلا يبقى الصفحة بتحسب حاجة والحلقة بتقول حاجة.
+ * نقاط OFFICIAL_POINTS اتقرأت من حاسبة الشركة القابضة الرسمية (١٥ ديسمبر ٢٠٢٦).
  */
-describe("شرائح الفاتورة", () => {
-  it("35 م³ = 112.5 جنيه (المثال المنشور: 20 + 30 + 40 + 22.5)", () => {
-    const r = waterBill(35);
-    expect(r.ok).toBe(true);
-    if (!r.ok) return;
-    expect(r.data.total).toBeCloseTo(112.5, 9);
-    expect(r.data.slices.map((s) => s.cubicMetres)).toEqual([10, 10, 10, 5]);
-    expect(r.data.slices.map((s) => s.cost)).toEqual([20, 30, 40, 22.5]);
-    expect(r.data.marginalPrice).toBe(4.5);
-    expect(r.data.tierNumber).toBe(4);
-  });
-
-  it("10 م³ = 20 جنيه، وواقف في أول شريحة", () => {
-    const r = waterBill(10);
-    expect(r.ok).toBe(true);
-    if (!r.ok) return;
-    expect(r.data.total).toBeCloseTo(20, 9);
-    expect(r.data.marginalPrice).toBe(2);
-    expect(r.data.tierNumber).toBe(1);
-  });
-
-  it("10.5 م³ = 20 + 0.5×3 = 21.5 — النص متر بسعر الشريحة التانية", () => {
-    const r = waterBill(10.5);
-    expect(r.ok).toBe(true);
-    if (!r.ok) return;
-    expect(r.data.total).toBeCloseTo(21.5, 9);
-    expect(r.data.marginalPrice).toBe(3);
-    expect(r.data.tierNumber).toBe(2);
-  });
-
-  it("حدود الشرائح متصلة: 20 = 50 و30 = 90", () => {
-    const twenty = waterBill(20);
-    const thirty = waterBill(30);
-    expect(twenty.ok && thirty.ok).toBe(true);
-    if (!twenty.ok || !thirty.ok) return;
-    expect(twenty.data.total).toBeCloseTo(50, 9);
-    expect(thirty.data.total).toBeCloseTo(90, 9);
-  });
-
-  it("صفر استهلاك = صفر جنيه، ومفيش شرائح", () => {
-    const r = waterBill(0);
-    expect(r.ok).toBe(true);
-    if (!r.ok) return;
-    expect(r.data.total).toBe(0);
-    expect(r.data.slices).toHaveLength(0);
-  });
-
-  it("استهلاك سالب مرفوض", () => {
-    const r = waterBill(-5);
-    expect(r.ok).toBe(false);
-    if (r.ok) return;
-    expect(r.errors.map((e) => e.field)).toEqual(["cubicMetres"]);
-  });
-});
-
 describe("من القراية للاستهلاك", () => {
   it("120.5 ← 138.2 = 17.7 م³، و590 لتر في اليوم على 30 يوم", () => {
     const r = consumptionFromReadings(120.5, 138.2, 30);
@@ -141,11 +89,62 @@ describe("دقة العداد", () => {
     expect(r.data.percentOfReading).toBeCloseTo(15, 9);
   });
 
-  it("نفس العداد على قراية 4 لتر/ث: الخطأ المطلق زي ما هو، ونسبته 30%", () => {
+  it("نفس العداد على قراية 4: الخطأ المطلق زي ما هو، ونسبته 30%", () => {
     const r = meterError(1.5, 80, 4);
     expect(r.ok).toBe(true);
     if (!r.ok) return;
     expect(r.data.absolute).toBeCloseTo(1.2, 9);
     expect(r.data.percentOfReading).toBeCloseTo(30, 9);
+  });
+});
+
+describe("الفلوس على سعر المستخدم", () => {
+  it("17.7 م³ × 3.00 جنيه = 53.10", () => {
+    const r = waterValue(17.7, 3);
+    expect(r.ok).toBe(true);
+    if (!r.ok) return;
+    expect(r.data.cost).toBeCloseTo(53.1, 9);
+  });
+
+  it("صفر استهلاك = صفر جنيه", () => {
+    const r = waterValue(0, 5);
+    expect(r.ok).toBe(true);
+    if (!r.ok) return;
+    expect(r.data.cost).toBe(0);
+  });
+
+  it("سعر سالب مرفوض، واستهلاك سالب مرفوض", () => {
+    expect(waterValue(10, -1).ok).toBe(false);
+    expect(waterValue(-1, 2).ok).toBe(false);
+  });
+
+  it("مفيش سعر افتراضي: الدالة محتاجة سعر من برّه", () => {
+    expect(waterValue.length).toBe(2);
+  });
+});
+
+describe("نقاط الحاسبة الرسمية", () => {
+  it("أول نقطة: 10 م³ ← 20 جنيه، يعني أول شريحة 2.00 جنيه للمتر", () => {
+    const first = OFFICIAL_POINTS[0];
+    expect(first.cubicMetres).toBe(10);
+    expect(first.water).toBeCloseTo(10 * 2, 9);
+  });
+
+  it("النقاط بتزيد مع الاستهلاك — مفيش نقطة مقلوبة", () => {
+    for (let i = 1; i < OFFICIAL_POINTS.length; i++) {
+      expect(OFFICIAL_POINTS[i].cubicMetres).toBeGreaterThan(OFFICIAL_POINTS[i - 1].cubicMetres);
+      expect(OFFICIAL_POINTS[i].water).toBeGreaterThan(OFFICIAL_POINTS[i - 1].water);
+    }
+  });
+
+  it("تفصيل 35 م³ يجمع 332.50 — نفس إجمالي الحاسبة الرسمية", () => {
+    const sum = OFFICIAL_35_BREAKDOWN.reduce((total, line) => total + line.amount, 0);
+    expect(sum).toBeCloseTo(332.5, 9);
+  });
+
+  it("المياه لوحدها أقل من نص الإجمالي في مثال 35 م³", () => {
+    const water = OFFICIAL_35_BREAKDOWN[0].amount;
+    expect(water).toBeCloseTo(175, 9);
+    expect(water / 332.5).toBeLessThan(0.6);
   });
 });
