@@ -12,6 +12,66 @@
   {
    "file": "gw-s1-e3.mp4",
    "mb": 6.8
+  },
+  {
+   "file": "water-treatment-systems.mp4",
+   "mb": 7.2,
+   "dir": "lessons"
+  },
+  {
+   "file": "gw-s1-e10.mp4",
+   "mb": 2.4,
+   "dir": "series"
+  },
+  {
+   "file": "gw-s1-e11.mp4",
+   "mb": 2.6,
+   "dir": "series"
+  },
+  {
+   "file": "gw-s1-e12.mp4",
+   "mb": 2.5,
+   "dir": "series"
+  },
+  {
+   "file": "gw-s1-e13.mp4",
+   "mb": 2.5,
+   "dir": "series"
+  },
+  {
+   "file": "gw-s1-e4.mp4",
+   "mb": 2.9,
+   "dir": "series"
+  },
+  {
+   "file": "gw-s1-e5.mp4",
+   "mb": 2.7,
+   "dir": "series"
+  },
+  {
+   "file": "gw-s1-e6.mp4",
+   "mb": 2.6,
+   "dir": "series"
+  },
+  {
+   "file": "gw-s1-e7.mp4",
+   "mb": 2.6,
+   "dir": "series"
+  },
+  {
+   "file": "gw-s1-e8.mp4",
+   "mb": 2.6,
+   "dir": "series"
+  },
+  {
+   "file": "gw-s1-e9.mp4",
+   "mb": 2.8,
+   "dir": "series"
+  },
+  {
+   "file": "ir-s1-e1.mp4",
+   "mb": 2.5,
+   "dir": "series/shorts"
   }
  ],
  "images": [

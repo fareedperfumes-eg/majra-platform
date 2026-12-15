@@ -4,7 +4,7 @@ import { ar } from "@/lib/ar";
 import { ResumeVideo } from "@/components/local/ResumeVideo";
 
 const media = mediaRaw as unknown as {
-  videos: { file: string; mb: number }[];
+  videos: { file: string; mb: number; dir?: string }[];
   images: { file: string; kb: number }[];
   baseImages: { file: string; kb: number }[];
 };
@@ -38,11 +38,11 @@ export default function MediaPage() {
               <ResumeVideo
                 file={v.file}
                 className="h-[220px] w-full bg-black object-contain"
-                src={`${BASE}/legacy/assets/media/${v.file}`}
+                src={v.dir === undefined ? `${BASE}/legacy/assets/media/${v.file}` : `${BASE}/media/${v.dir ? v.dir + "/" : ""}${v.file}`}
               />
               <figcaption className="flex items-center justify-between gap-2 px-3 py-2 text-[11px] text-muted">
                 <span dir="ltr" className="font-mono">
-                  {v.file}
+                  {v.dir ? `${v.dir}/${v.file}` : v.file}
                 </span>
                 <span className="num">{v.mb} MB</span>
               </figcaption>
@@ -75,7 +75,8 @@ export default function MediaPage() {
         <ul className="mt-1 space-y-0.5">
           <li>
             الملفات: <code dir="ltr">public/legacy/assets/media/</code> — منسوخة من{" "}
-            <code dir="ltr">assets/media</code> ({ar(media.videos.length + media.images.length)} ملفًا)
+            <code dir="ltr">assets/media</code>، وفيديوهات السلاسل والدروس على{" "}
+            <code dir="ltr">public/media/</code> — البيان بيقرا الاتنين من القرص ({ar(media.videos.length + media.images.length)} ملفًا)
           </li>
           <li>
             البيان: <code dir="ltr">src/data/media.json</code> — بناء <code dir="ltr">node scripts/build-media.mjs</code>
