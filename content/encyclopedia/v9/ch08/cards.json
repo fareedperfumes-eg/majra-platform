@@ -265,9 +265,10 @@
       "type": "rule",
       "title": "المعايرة بمحلول قياسي قبل القياس",
       "body": "محلول كلوريد البوتاسيوم العياري ٠٫٠٠٧٠٢ عياري يعطي ١٠٠٠ ميكرومهو/سم. يُقرأ عليه الجهاز، ويُفحص به في الوقت نفسه تعويض الحرارة والخلية والدائرة الكهربائية.",
-      "source_ref": "كود 65 · ص 10، 11",
+      "source_ref": "كود 65 · ص 10",
       "quote": "A 0.00702 N potassium chloride (KCl) solution (dissolve 0.5234 g KCl dried at 180C for 1 hour in distilled water and dilute to exactly 1 litre) has a specific conductance of 1,000 micromhos/cm at 25C",
-      "verified_by": "unverified"
+      "verified_by": "pdf_layer",
+      "info_on_page": "ص 10 = PDF 15 (إزاحة +5): جملة محلول كلوريد البوتاسيوم 0.00702 N كلها على الصفحة الواحدة، فمش مركّبة."
     },
     {
       "unit_id": "V9.8.030",
@@ -985,9 +986,10 @@
       "type": "rule",
       "title": "الترشيح في الميدان وبلا هواء",
       "body": "الترشيح بالضغط من داخل البئر يمنع تلامس العينة مع الهواء. وقبل جمع المرشَّح تُغسل الوحدة بثلاثة إلى أربعة أحجام مرشَّح لتُزال بقايا الماء الملامس للهواء والشوائب الذائبة.",
-      "source_ref": "كود 65 · ص 7، 8",
+      "source_ref": "كود 65 · ص 8",
       "quote": "three or four filter volumes",
-      "verified_by": "unverified"
+      "verified_by": "pdf_layer",
+      "info_on_page": "ص 8 = PDF 13 (إزاحة +5): العبارة «three or four filter volumes» موجودة على PDF 13 = ص 8، ومش على ص 7."
     },
     {
       "unit_id": "V9.8.106",
