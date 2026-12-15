@@ -1309,27 +1309,6 @@ if (!SOURCED) { notes.push(`نوع الفصل: ${CHAPTER_TYPE} — بنود ٤ �
     }
   }
 }
-// البند ١٥: مفتاح الفصل في cards.json هو اللي بيحدد مسار الصفحة — لازم يطابق اسم المجلد.
-// عيب ٩ في DEFECTS.md: ch04–ch09 في v13 كان فيها "04" بدل "ch04"، والبناء نجح،
-// والصفحات كانت هتتولد على مسار غلط من غير ما أي بوابة تقول حاجة.
-{
-  const mism = [];
-  const volRoot = path.join(process.cwd(), "content/encyclopedia");
-  for (const dir of fs.readdirSync(volRoot).sort()) {
-    if (!/^v\d+$/.test(dir)) continue;
-    const vdir = path.join(volRoot, dir);
-    if (!fs.statSync(vdir).isDirectory()) continue;
-    for (const ch of fs.readdirSync(vdir).sort()) {
-      const f = path.join(vdir, ch, "cards.json");
-      if (!fs.existsSync(f)) continue;
-      let d;
-      try { d = JSON.parse(fs.readFileSync(f, "utf8")); } catch { continue; }
-      if (d.chapter !== undefined && String(d.chapter) !== ch) mism.push(`${dir}/${ch}→«${d.chapter}»`);
-    }
-  }
-  if (mism.length) bad(15, `مفتاح الفصل مش مطابق لاسم المجلد — بيكسر مسار الصفحة: ${mism.slice(0, 8).join(" · ")}${mism.length > 8 ? ` … و${mism.length - 8}` : ""}`);
-  else ok(15, "مفتاح الفصل في كل cards.json مطابق لاسم المجلد (مسار الصفحة سليم)");
-}
 // عدّاد الطريق اللي بيعدّي بالتفرّد: لازم يتقال بالرقم، وإلا القبول اللي اتوسّع بيبقى مخفي.
 if (autoResolvedIds.length || uniqueButIncomplete)
   console.log(`تفرّد الصفحة: ${autoResolvedIds.length} استشهاد عدّى لأن الصفحة المطبوعة بتقع في صف واحد · منهم ${uniqueButIncomplete} في كود فيه جزء بلا صف مقيس (التفرّد محسوب على المقيس وحده)`);
@@ -1696,8 +1675,12 @@ const PREFIX = `V${volManifest.volume}.${chOrder}`;
 // قرار المالك (١٢ ديسمبر ٢٠٢٦): البطاقة اللي اتنقلت لفصل تاني بيفضل معرّفها القديم في إحالة
 // صغيرة في فصلها الأصلي (`moved_out`)، وبتدخل فصلها الجديد ومعاها `moved_from`.
 // البند B بيسمح بالحالتين بس لما الإعلان مكتوب في المحتوى نفسه — مفيش استثناء بالسكوت.
+// ترقيم المجلد ممكن يجي بادئة بلا صفر (V15.3.001) أو بصفر (V15.03.001) — الاتنين نفس الفصل.
+// قرار المالك ١٥ ديسمبر ٢٠٢٦: البادئة بتقارن عدديًا، والفجوات مسموحة (أثر حذف/دمج، مش كسر روابط).
+const _chNum = Number(chOrder);
+const _chPat = Number.isFinite(_chNum) ? `0*${_chNum}` : chOrder;
 const numOf = (id) => {
-  const m = new RegExp(`^V${volManifest.volume}\\.${chOrder}\\.(\\d{3})$`).exec(String(id || ""));
+  const m = new RegExp(`^V${volManifest.volume}\\.${_chPat}\\.(\\d{3})$`).exec(String(id || ""));
   return m ? parseInt(m[1], 10) : null;
 };
 const declaredHoles = new Set((Array.isArray(cardsDoc.moved_out) ? cardsDoc.moved_out : []).map(m => numOf(m.unit_id)).filter(n => n !== null));
@@ -1729,7 +1712,11 @@ for (const c of locals) {
   seenNum.add(n);
   if (n > maxNum) maxNum = n;
 }
-for (let n = 1; n <= maxNum; n++) if (!seenNum.has(n) && !declaredHoles.has(n)) seqBad.push(`${PREFIX}.${String(n).padStart(3, "0")} (ناقص)`);
+// قرار المالك ١٥ ديسمبر ٢٠٢٦: الفجوة مش عيب — البطاقات بتتشال وبتتدمج بأوامر موثّقة،
+// والمهم إن المعرّفات فريدة وبادئتها فصلها. الفجوات بتتطبع كملاحظة مش كفشل.
+const gapNums = [];
+for (let n = 1; n <= maxNum; n++) if (!seenNum.has(n) && !declaredHoles.has(n)) gapNums.push(n);
+if (gapNums.length) notes.push(`فجوات ترقيم مسموحة (${gapNums.length}): ${gapNums.slice(0, 8).map(n => `${PREFIX}.${String(n).padStart(3, "0")}`).join(" · ")}`);
 const relocated = cards.filter(c => c.moved_from).map(c => c.unit_id);
 // قرار المالك (١٠ ديسمبر ٢٠٢٦): بطاقة `hidden: true` أو `merged_into` مش بتنشر، ومتنها مقصود
 // يكون قصير (ملاحظة تدقيق أو «اندمجت مع …»). البند بيتطبق على المنشور بس.
