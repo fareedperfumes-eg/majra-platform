@@ -100,6 +100,7 @@ let scanned = 0;
 let oldNoQuote = 0;
 let oldNoQuoteQuant = 0;
 const problems = [];
+let paraphrasedWithRef = 0;
 let exemptGuidance = 0;
 let exemptGap = 0;
 const isGuidance = (c) => String(c.type || '').trim() === 'advisory' ||
@@ -176,6 +177,17 @@ for (const f of changed) {
     }
     scanned++;
     if (hasQuote) return;
+    // ١٥ ديسمبر ٢٠٢٦ (قرار المالك): المنصة خيرية، والمعلومة ترجع **بصياغتنا** مش كنص منقول.
+    // فبطاقة مصدرها محفوظ الحقوق/غير مرخّص **مينفعش** يبقى معاها اقتباس حرفي — الشرط بقى
+    // مستحيل مش صارم. البديل المسجَّل: `quote_removed` مكتوب + إسناد كامل (كود + صفحة مطبوعة)،
+    // والقارئ يقدر يروح للصفحة بنفسه. من غير الإسناد الكامل البطاقة تفضل فاشلة.
+    const declaredParaphrase = String(c.quote_removed || "").trim() !== "";
+    const fullRef = /كود\s*[0-9\u0660-\u0669]+/.test(String(c.source_ref || ""))
+      && /ص\s*[0-9\u0660-\u0669]/.test(String(c.source_ref || ""));
+    // شرط المالك: الإسناد بيثبت إن الصفحة موجودة، مش إن المعلومة عليها. فالباب ده مقفول
+    // على بطاقة معاها `info_on_page` — إقرار المراجع إنه قرا الصفحة المطبوعة ولقى المعلومة عليها.
+    const reviewed = /بالعين|بالعَين|قرأتها|قرأت الصفحة/.test(String(c.info_on_page || ""));
+    if (declaredParaphrase && fullRef && reviewed) { paraphrasedWithRef++; return; }
     // قرار المالك (١٠ ديسمبر ٢٠٢٦): بطاقة `hidden` أو `merged_into` مش بتنشر،
     // فادعاء الاتجاه فيها مش بيوصل لطالب. البوابة بتحكم على المنشور.
     if (c.hidden === true || c.merged_into) { exemptHidden++; return; }
@@ -267,4 +279,5 @@ if (problems.length || quantProblems.length) {
   process.exit(1);
 }
 if (!scanned) { console.log("RESULT: NOT_MEASURED — مفيش تغيير في نطاق البوابة (ملفات اتغيرت بس مفيش بطاقة اتغيرت)"); process.exit(0); }
+console.log(`بطاقات مصدرها محفوظ الحقوق وبصياغتنا مع إسناد كامل: ${paraphrasedWithRef}`);
 console.log(`RESULT: OK — ${scanned} بطاقة متغيرة اتفحصت · صفر اتجاه بلا quote · صفر كلمة كمية بلا quote · معفيون كفجوة معلنة: ${exemptGap}`);

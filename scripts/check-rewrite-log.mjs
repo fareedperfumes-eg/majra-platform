@@ -91,9 +91,13 @@ for (const [id, a] of after) {
   if ((a.body || "") !== (b.body || "") || (a.quote || "") !== (b.quote || "")) changed.push(id);
 }
 
+// ١٥ ديسمبر ٢٠٢٦: على مدى (--base بعيد عن HEAD) الصف بيتقبل لو كوميته أي كوميت جوّا BASE..HEAD،
+// مش HEAD بس. بدون كده المدى كان بيطلب كل الصفوف بكوميت HEAD وبيفشّل شغل مسجّل صح.
+const inRange = new Set(git(["rev-list", `${BASE}..HEAD`]).split("\n").filter(Boolean));
+const inRangeShort = (c) => [...inRange].some((f) => f.startsWith(c) || c.startsWith(f.slice(0, c.length)));
 const missing = changed.filter((id) => {
   const commits = known.get(id) || [];
-  return !commits.some((c) => c && (headSha.startsWith(c) || c.startsWith(headSha) || c === "bulk"));
+  return !commits.some((c) => c && (headSha.startsWith(c) || c.startsWith(headSha) || c === "bulk" || inRangeShort(c)));
 });
 
 console.log(`▶ rewrite-log: ${BASE} → ${headSha} · ${changed.length} بطاقة اتغيّر متنها/اقتباسها · السجل ${registry.length} صف`);
