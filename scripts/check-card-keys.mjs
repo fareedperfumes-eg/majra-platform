@@ -47,6 +47,11 @@ const SCHEMA = {
   figure_publishable: "الشكل قابل للنشر",
   // التصنيف والقياس
   derivation: "منشأ المضمون",
+  // حقول v15 (تحلية، ١٥ ديسمبر ٢٠٢٦): حالة الاقتباس (pending_quote) · رقم مثبَّت ·
+  // تفصيل الحساب {inputs, operation, source} — معلنة عشان متتقراش «مش معروفة».
+  quote_status: "حالة الاقتباس (pending_quote)",
+  fixed: "قيمة مثبَّتة (fixed)",
+  derived: "تفصيل الحساب {inputs, operation, source}",
   numbers_covered_by: "الأرقام مشمولة بـ",
   needs_eye: "محتاج عين",
   // شريط أصل البطاقة على الصفحة (قرار المالك ١٤ ديسمبر ٢٠٢٦): تلات حالات، كل واحدة شكلها ولونها وعدّادها.

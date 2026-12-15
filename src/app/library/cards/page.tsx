@@ -11,8 +11,6 @@ export const metadata: Metadata = {
     "بطاقات مقتبسة من وثائق مفهرسة: كل بطاقة باقتباسها الحرفي ورقم صفحتها المطبوعة وحالة رقمها.",
 };
 
-const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
-
 const NUMBER_LABEL: Record<string, string> = {
   verified: "الرقم مكتوب في الصفحة",
   derived: "الرقم محسوب",
@@ -41,7 +39,7 @@ export default function LibraryCardsPage() {
         أو بلا رقم.
       </p>
       <p className="mt-2 text-[12px] text-muted">
-        <Link href={`${BASE}/library/`} className="hover:underline">
+        <Link href="/library/" className="hover:underline">
           ← رجوع لفهرس المكتبة
         </Link>
       </p>

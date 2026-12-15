@@ -10,7 +10,7 @@ const ROOT = process.cwd();
 // القاعدة: صيغة الكاتب = صيغة القارئ. الملفات دي بتتقرا من سكربتات وبتتفلتر،
 // فكل واحد له صيغة معتمدة. أي ملف بيتقرا كامل أو بيتحسب كـCSV مش محتاج بوابة صيغة.
 const RULES = [
-  { file: "docs/needs-source-4h.txt", re: /^V\d+\.\d+\.\d+\s*\|/, reader: "check-encyclopedia.mjs (^V\\d)" },
+  { file: "docs/needs-source-4h.txt", re: /^V\d+\.\d+\.\d+[a-z]?\s*\|/, reader: "check-encyclopedia.mjs (^V\\d)" },
 ];
 let bad = 0, total = 0;
 for (const { file, re } of RULES) {
