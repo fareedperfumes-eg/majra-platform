@@ -5,6 +5,7 @@ import { encyclopediaTopics, topicBySlug } from "@/data/encyclopedia-topics";
 import { TopicChapters } from "@/components/encyclopedia/TopicChapters";
 import { TopicMentions } from "@/components/encyclopedia/TopicMentions";
 import { ar } from "@/lib/ar";
+import { bookBySlug } from "@/data/encyclopedia-books";
 
 export function generateStaticParams() {
   return encyclopediaTopics.map((t) => ({ slug: t.slug }));
@@ -61,6 +62,11 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
 
       {t.chapters > 0 ? (
         <h2 className="font-display text-lg font-extrabold text-ink">فصول الموضوع</h2>
+      ) : null}
+      {bookBySlug(t.slug) ? (
+        <p className="text-[13px]">
+          <Link href={`/encyclopedia/${t.slug}/`} className="font-bold text-accent hover:underline">اقرأ {bookBySlug(t.slug)!.titleAr} من أولها لآخرها ←</Link>
+        </p>
       ) : null}
       <TopicChapters topic={t} />
       {t.chapters === 0 ? <TopicMentions topic={t} /> : null}

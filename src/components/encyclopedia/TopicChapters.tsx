@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ar } from "@/lib/ar";
 import type { EncTopic } from "@/data/encyclopedia-topics";
+import { chapterUrl } from "@/data/encyclopedia-books";
 
 /**
  * فصول موضوع واحد، مجموعة تحت مجلداتها وبالترتيب.
@@ -27,7 +28,7 @@ export function TopicChapters({ topic }: { topic: EncTopic }) {
             {g.chapters.map((c) => (
               <li key={c.key}>
                 <Link
-                  href={`/encyclopedia/v${c.v}/${c.key}/`}
+                  href={chapterUrl(c.v, c.key)}
                   className="card flex flex-wrap items-baseline justify-between gap-2 p-3 transition hover:border-accent"
                 >
                   <span className="flex flex-wrap items-baseline gap-2">
