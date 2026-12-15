@@ -55,20 +55,20 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
   const toEp = ep.leads_to ?? (nextEp ? { series: "", ep: nextEp.n, title: nextEp.title } : null);
   const fromId = ep.comes_from ? `${ep.comes_from.series}-e${ep.comes_from.ep}` : (prevEp ? prevEp.id : null);
   const toId = ep.leads_to ? `${ep.leads_to.series}-e${ep.leads_to.ep}` : (nextEp ? nextEp.id : null);
-  const ownVideo = seriesVideo(ep.id);
+  // فيديو الحلقة بقى YouTube ID (content/series/videos.json) — مستضاف غير مدرج على يوتيوب،
+  // والصفحة بتعرض embed. مفيش ملف mp4 في الشجرة: سقف Pages للموقع والبطاقات والصور بس.
+  const ownYoutubeId = seriesVideo(ep.id);
   const ownPoster = seriesPoster(ep.id);
   // ep.video بياخد شكلين: مسار محلي قديم (بيتخدم من /legacy) أو URL كامل على release.
   // الاتنين لازم يشتغلوا — gw-s1 e1..e3 مسارهم محلي، والباقي من releases/download.
   const isAbsUrl = (u: string) => /^https?:\/\//.test(u);
-  const videoSrc = ownVideo
-    ? `${BASE}${ownVideo}`
-    : ep.video
-      ? isAbsUrl(ep.video) ? ep.video : `${BASE}/legacy/${ep.video}`
-      : "";
+  const videoSrc = ep.video
+    ? isAbsUrl(ep.video) ? ep.video : `${BASE}/legacy/${ep.video}`
+    : "";
   // البوستر بياخد نفس الشكلين: مسار محلي قديم (بيتخدم من /legacy) أو URL كامل على release
   // (thumbs-v2: فريم من الفيديو نفسه). من غير الشرط ده الـURL المطلق بيتحول لمسار جوّه /legacy.
   const posterSrc = ownPoster
-    ? `${BASE}${ownPoster}`
+    ? ownPoster
     : ep.poster
       ? isAbsUrl(ep.poster) ? ep.poster : `${BASE}/legacy/${ep.poster}`
       : undefined;
@@ -133,6 +133,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
       </div>
       <VideoFrame
         className="mx-auto mb-4 w-full max-w-4xl"
+        youtubeId={ownYoutubeId}
         src={videoSrc || undefined}
         poster={posterSrc}
         label={`فيديو الحلقة ${ep.n}: ${ep.title}`}

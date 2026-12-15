@@ -1,4 +1,5 @@
-/* مولَّد تلقائيًا من scripts/build-series-videos.mjs — متعدّلوش بإيد. */
+/* مولَّد تلقائيًا من scripts/build-series-videos.mjs — متعدّلوش بإيد.
+   المصدر: content/series/videos.json. الفيديو على يوتيوب (غير مدرج) والصفحة بتعرض embed. */
 export const SERIES_VIDEOS: Record<string, string> = {
 
 };

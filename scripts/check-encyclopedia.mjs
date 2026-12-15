@@ -919,7 +919,7 @@ if (pageKindBad.length && SOURCED) bad(4, `نوع صفحة مش معروف: ${pa
 
 // 4د — تقرير: كل رقم في متن أي بطاقة لازم يكون مغطى بمصدر بصفحة، أو جنبه سطر «المصدر المطلوب:».
 // مفيش وسم بيعفي رقمًا: لا «مش ادعاء» ولا «سؤال مراجعة» ولا «مفهوم» ولا «قياس داخلي».
-let numTotal4 = 0, numCovered4 = 0, numQueued4 = 0; const numBad4 = [];
+let numTotal4 = 0, numCovered4 = 0, numQueued4 = 0, numCoveredLatin4 = 0; const numBad4 = [];
 const basisTally = { own_measurement: 0, own_plan: 0, exercise_data: 0, computed: 0 };
 const debt4 = []; const debtRows = [];
 const AUTHORED_BASIS = new Set(["own_measurement", "own_plan", "exercise_data", "computed"]);
@@ -930,14 +930,20 @@ for (const c of cards) {
   numTotal4 += 1;
   const ref = String(c.source_ref || "").trim();
   // \d في JS لاتيني بس؛ سطور الإسناد فيها أرقام هندية (ص ١٦أ-١)، فالفحص على الفئتين.
-  const covered = (/(ص|ورقة|PDF|فصل|باب|قسم)/.test(ref) && /[\d\u0660-\u0669]/.test(ref))
+  // قرار المالك (١٥ ديسمبر ٢٠٢٦): الصفحة المطبوعة تتقبل بترميز الوثيقة نفسها كمان —
+  // «p. 1-1» · «pp. 2-3» · «p. V-5-5» — جنب «ص 1-1». الشرط زي ما هو (كود + صفحة)،
+  // ومفيش إعفاء جديد ومفيش بطاقة بتتلمس. قبل التوسيع: ١٦٦ بطاقة معاها صفحة كانت «مغطاة ٠»
+  // لأن الكاشف كان بيعرف الحروف العربية بس.
+  const arPage = /(ص|ورقة|PDF|فصل|باب|قسم)/.test(ref) && /[\d\u0660-\u0669]/.test(ref);
+  const latinPage = /(?:^|[^\p{L}\p{N}])pp?\.\s*(?:[A-Za-z]{1,3}-)?[\d\u0660-\u0669]/u.test(ref);
+  const covered = (arPage || latinPage)
     || ref.startsWith("إحالة داخلية") || ref.startsWith("المجلد") || ref.startsWith("قياس داخلي")
     || (ref.startsWith("معطيات تمرين") && /معطيات\s+(?:افتراضية|التمرين)/.test(body))
     || (String(c.source_kind || "") === "external" && String(c.external_url || "").trim() !== "")
     || pdfRefOk(ref)
     || (codesOnlyEarly().has(c.unit_id) && Object.keys(c).some((k) => /^(quote\d*|verify_quote)$/.test(k) && String(c[k] || "").trim()))
     || /المصدر المطلوب\s*:/.test(body);
-  if (covered) numCovered4 += 1;
+  if (covered) { numCovered4 += 1; if (latinPage) numCoveredLatin4 += 1; }
   else if (String(c.derivation || "") === "authored" && AUTHORED_BASIS.has(String(c.authored_basis || "").trim())) {
     // قرار المالك (١٤ ديسمبر ٢٠٢٦): الإعفاء للإعلان مش للوسم — البطاقة المؤلَّفة تعلن أصل رقمها.
     // computed لازم معاها معرّفات وصيغة، وإلا تفضل حمراء.
@@ -956,9 +962,9 @@ for (const c of cards) {
 // دلوقتي: تقرا الملف بس، وأي بند جديد يطلع FAIL في التقرير لحد ما يتسجّل بإيد وبموافقة
 // (التسجيل الصريح: --write-debt من التشغيل الرئيسي).
 console.log(`طابور 4هـ المسمّى (docs/gap-numeric-cards.csv): ${numQueued4} بطاقة — طابور بيتقلّص، مش إعفاء: أي بطاقة فجوة فيها رقم ومش في الملف = FAIL`);
-console.log(`بند ٤هـ · أرقام في المتن: ${numTotal4} · مسنود بمصدر: ${numCovered4} · مؤلَّف معلن أصله: ${Object.values(basisTally).reduce((a, b) => a + b, 0)} (قياس ${basisTally.own_measurement} · خطة ${basisTally.own_plan} · تمرين ${basisTally.exercise_data} · محسوب ${basisTally.computed}) · مؤلَّف بلا إعلان: ${numBad4.length}${basisBad.length ? ` · إعلان ناقص: ${basisBad.length} (${basisBad.slice(0, 4).join(" · ")})` : ""}`);
+console.log(`بند ٤هـ · أرقام في المتن: ${numTotal4} · مسنود بمصدر: ${numCovered4} · مؤلَّف معلن أصله: ${Object.values(basisTally).reduce((a, b) => a + b, 0)} (قياس ${basisTally.own_measurement} · خطة ${basisTally.own_plan} · تمرين ${basisTally.exercise_data} · محسوب ${basisTally.computed}) · صفحة بترميز الوثيقة (p./pp.): ${numCoveredLatin4} · مؤلَّف بلا إعلان: ${numBad4.length}${basisBad.length ? ` · إعلان ناقص: ${basisBad.length} (${basisBad.slice(0, 4).join(" · ")})` : ""}`);
 if (numBad4.length) bad("4هـ", `تقرير: ${numTotal4} بطاقة فيها رقم في المتن · مغطاة ${numCovered4} · مؤلَّف معلن ${Object.values(basisTally).reduce((a, b) => a + b, 0)} · بلا مصدر ولا إعلان ${numBad4.length}${numBad4.length ? " — " + numBad4.slice(0, 6).join(" · ") + (numBad4.length > 6 ? ` … و${numBad4.length - 6}` : "") : ""}`);
-else ok("4هـ", `تقرير: ${numTotal4} بطاقة فيها رقم في المتن · مغطاة ${numCovered4} · في الطابور المسمّى ${numQueued4} · بلا مصدر ولا سطر مصدر مطلوب 0`);
+else ok("4هـ", `تقرير: ${numTotal4} بطاقة فيها رقم في المتن · مغطاة ${numCovered4} · في الطابور المسمّى ${numQueued4} · صفحة بترميز الوثيقة (p./pp.): ${numCoveredLatin4} · بلا مصدر ولا سطر مصدر مطلوب 0`);
 if (process.argv[2]) console.log(`CHAPTER_JSON ${JSON.stringify({ ch: process.argv[2], cards: cards.length, numTotal4, numCovered4, numQueued4, basisTally, numBad4, basisBad, debt4, debtRows })}`);
 {
   const dv = new Map();

@@ -3,6 +3,9 @@
 import { useEffect, useRef, useState } from "react";
 
 type Props = {
+  /** معرّف يوتيوب (١١ حرف) — المسار المعتمد: الفيديو مستضاف على يوتيوب غير مدرج،
+   *  والصفحة بتعرض embed. مفيش ملف mp4 في الشجرة. */
+  youtubeId?: string;
   src?: string;
   poster?: string;
   captions?: string;
@@ -15,7 +18,7 @@ type Props = {
  *  تجهز، وبعدها بياخد نسبة العرض/الطول الحقيقية من الملف. كده الفيديو العرضي
  *  والطولي بيشتغلوا في نفس المكوّن من غير قص ولا أشرطة سودة.
  *  لو مفيش فيديو لسه، بيفضل واقف بنص حالة — من غير أي زر تشغيل أو مثلث. */
-export function VideoFrame({ src, poster, captions, label, note, className = "" }: Props) {
+export function VideoFrame({ youtubeId, src, poster, captions, label, note, className = "" }: Props) {
   const ref = useRef<HTMLVideoElement>(null);
   const [resumed, setResumed] = useState(false);
   const [ratio, setRatio] = useState(16 / 9);
@@ -68,6 +71,28 @@ export function VideoFrame({ src, poster, captions, label, note, className = "" 
       v.removeEventListener("pagehide", save);
     };
   }, [storeKey]);
+
+  // الفيديو المستضاف على يوتيوب: embed في إطار ١٦:٩. الغلاف والتشغيل من يوتيوب،
+  // فمفيش بايت فيديو على الريبو ومفيش سقف حجم.
+  if (youtubeId) {
+    return (
+      <figure className={`card overflow-hidden ${className}`}>
+        <div className="relative w-full bg-majra-navy" style={{ aspectRatio: 16 / 9 }}>
+          <iframe
+            className="absolute inset-0 h-full w-full"
+            src={`https://www.youtube-nocookie.com/embed/${youtubeId}?rel=0&modestbranding=1&playsinline=1`}
+            title={label}
+            loading="lazy"
+            allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowFullScreen
+          />
+        </div>
+        <figcaption className="border-t border-line px-3 py-2 text-[11px] leading-6 text-muted">
+          {note ?? label}
+        </figcaption>
+      </figure>
+    );
+  }
 
   return (
     <figure className={`card overflow-hidden ${className}`}>
