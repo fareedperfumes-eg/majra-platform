@@ -527,10 +527,40 @@ const LIC_COL = (srcManifest[0] || []).map((x) => String(x).trim()).indexOf("lic
 const SHA_COL = (srcManifest[0] || []).map((x) => String(x).trim()).indexOf("sha256");
 const SHA_HIST_COL = (srcManifest[0] || []).map((x) => String(x).trim()).indexOf("sha256_historical");
 const manifestSha = new Map();
+// ١٥ ديسمبر ٢٠٢٦ (عيب مقيس): كان `set` مش `add` — فالكود اللي ليه أكتر من صف في المانيفست
+// (زي ١٠٤ بثلاثة أجزاء) كان بيحتفظ ببصمة **آخر صف بس**، وصفوف الإزاحة بتاعة الأجزاء التانية
+// كانت بتتشال قبل الفحص. النتيجة: ٢٥ بطاقة بتستشهد بصفحات ٢٤٨–٣٦٧ (الجزء ٢) كانت بتتحول
+// «بره كل المدايا» والمدى موجود ومقيس. البصمات بتتجمّع لكل صفوف الكود.
 for (const row of srcManifest.slice(1)) {
   const code = String(row[0] || "").trim();
   if (!code) continue;
-  manifestSha.set(code, new Set([String(row[SHA_COL] || "").trim().toLowerCase(), String(row[SHA_HIST_COL] || "").trim().toLowerCase()].filter(Boolean)));
+  if (!manifestSha.has(code)) manifestSha.set(code, new Set());
+  const set = manifestSha.get(code);
+  for (const v of [String(row[SHA_COL] || "").trim().toLowerCase(), String(row[SHA_HIST_COL] || "").trim().toLowerCase()]) if (v) set.add(v);
+}
+// ١٥ ديسمبر ٢٠٢٦: كود ٣٣٦ بيدل على وثيقة مختلفة في السجلين (MLIT pamphlet في source-manifest
+// مش على القرص · USBR Water Measurement Manual في library-manifest وهو عندنا ومتحقق).
+// القبول مضيّق: بصمة سجل المكتبة بتضاف **بس للكود اللي ملفه في سجل المصادر مش موجود على القرص دلوقتي**.
+// والحكم على وجود الملف على القرص، مش على عمود file_state (العمود ده قياس اتعمل على جهاز تاني).
+{
+  const libRaw = parseCsv(path.join(root, "docs/library-manifest.csv"));
+  const libHead = (libRaw[0] || []).map((x) => String(x).trim());
+  const libCode = libHead.indexOf("code"), libSha = libHead.indexOf("sha256");
+  const offPath = (srcManifest[0] || []).map((x) => String(x).trim()).indexOf("file_path");
+  const libRoots = [process.env.MAJRA_LIBRARY_ROOT || "", path.join(root, "library"), "/downloads"].filter(Boolean);
+  const onDisk = new Set();
+  for (const row of srcManifest.slice(1)) {
+    const code = String(row[0] || "").trim();
+    const rel = String(row[offPath] || "").trim();
+    if (code && rel && libRoots.some((rt) => fs.existsSync(path.join(rt, rel)))) onDisk.add(code);
+  }
+  for (const row of libRaw.slice(1)) {
+    const code = String(row[libCode] || "").trim();
+    const sha = String(row[libSha] || "").trim().toLowerCase();
+    if (!code || !sha || onDisk.has(code)) continue;
+    if (!manifestSha.has(code)) manifestSha.set(code, new Set());
+    manifestSha.get(code).add(sha);
+  }
 }
 const offsetsRaw = parseCsv(path.join(root, "docs/page-offsets.csv"));
 const offHead0 = (offsetsRaw[0] || []).map((x) => String(x).trim());
