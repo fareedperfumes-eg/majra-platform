@@ -12,7 +12,7 @@
       "type": "concept",
       "title": "نوع البضاعة هو اللي بيصنّف المحطة، مش حجم الميناء",
       "body": "الدليل بيربط كل نوع بضاعة بنوع سفينة وبمتطلبات محطة مختلفة: الغاز المسال بيحتاج محطات متخصصة جدًا واعتبارات سلامة خاصة، والصب الجاف بيغطي خام وفحم وحبوب، والبضاعة العامة بتتعامل في صورة طبليات وربطات وصناديق وحاويات. وفيه نوع مركّب بيشيل سائل وجاف في نفس السفينة. فالمحطة بتتصمم حول البضاعة اللي بتتعامل فيها، مش حول مساحة الأرض. والقاعدة أن تصنيف المحطة يبدأ من البضاعة، والبضاعة اللي مش متحددة معناها محطة مش متحددة.",
-      "source_ref": "CEM · Part V · §V-5-2(b)",
+      "source_ref": "CEM · Part V · §V-5-2(b) · p. V-5-12",
       "verified_by": "none",
       "quote": "Liquid Natural Gas (LNG) and Liquid Propane Gas (LPG) carriers have a highly volatile cargo at very low temperature. They require highly specialized terminals and special safety considerations. Dry bulk carriers carry a wide range of cargoes such as ore, coal, and grain. Size is generally less than 150,000 DWT. Combination bulk carriers are specially configured to carry both liquid and dry bulk cargo. The most common combination is ore/bulk/oil, or OBO. Vessel size ranges from 50,000 DWT to 250,000 DWT. General cargo ships carry a wide variety of cargoes packaged in the form of pallets, bales, crates, containers, etc. Break-bulk cargo refers to individually packaged items.",
       "derivation": "source"
@@ -22,7 +22,7 @@
       "type": "number",
       "title": "الصب الجاف أقل من ١٥٠٬٠٠٠ طن والمركّب لـ٢٥٠٬٠٠٠",
       "body": "الدليل بيحدد أحجام سفن الصب الجاف بأنها عمومًا أقل من ١٥٠٬٠٠٠ طن ساكن، وسفن الصب المركّب اللي بتشيل سائل وجاف بين ٥٠٬٠٠٠ و٢٥٠٬٠٠٠ طن، وأشهر تركيب فيها هو خام/صب/زيت. والحجم ده هو اللي بيحدد عمق الرصيف ومعدات المناولة المطلوبة. والقاعدة أن أي محطة صب تتكتب بمدى حمولة سفنها، مش برقم واحد.",
-      "source_ref": "CEM · Part V · §V-5-2(b)",
+      "source_ref": "CEM · Part V · §V-5-2(b) · p. V-5-12",
       "verified_by": "none",
       "quote": "Dry bulk carriers carry a wide range of cargoes such as ore, coal, and grain. Size is generally less than 150,000 DWT. Combination bulk carriers are specially configured to carry both liquid and dry bulk cargo. The most common combination is ore/bulk/oil, or OBO. Vessel size ranges from 50,000 DWT to 250,000 DWT.",
       "derivation": "source"
@@ -32,7 +32,7 @@
       "type": "concept",
       "title": "الغاز المسال حالة خاصة مش بضاعة سائلة عادية",
       "body": "الدليل بيقول إن ناقلات الغاز الطبيعي المسال والغاز البترولي المسال بتشيل بضاعة عالية التطاير عند حرارة منخفضة جدًا، وبتحتاج محطات متخصصة جدًا واعتبارات سلامة خاصة. يعني محطة الغاز مش محطة سائلة بتبريد زيادة، دي تصنيف تاني بمعدات ومسافات أمان مختلفة. والقاعدة أن الغاز المسال يتعامل كتصنيف مستقل في أي مخطط ميناء.",
-      "source_ref": "CEM · Part V · §V-5-2(b)",
+      "source_ref": "CEM · Part V · §V-5-2(b) · p. V-5-12",
       "verified_by": "none",
       "quote": "Liquid Natural Gas (LNG) and Liquid Propane Gas (LPG) carriers have a highly volatile cargo at very low temperature. They require highly specialized terminals and special safety considerations.",
       "derivation": "source"
@@ -42,7 +42,7 @@
       "type": "rule",
       "title": "العدد السائب يتفحص قبل كل استخدام، والعيب يتصلح قبل الرجوع",
       "body": "**لائحة أمريكية ملزمة في الموانئ الأمريكية، مش معيار دولي.** اللائحة توجب إن العدد السائب زي الأرواق والسلاسل والخطافات يتوضع بعد كل استخدام بشكل يمنع تلفه، ويتفحص وأي عيب فيه يتصلح قبل إعادة استخدامه. وتوجب كمان إن صاحب العمل أو من ينوب عنه يفحص كل العدد السائب قبل كل استخدام، وعند اللزوم على فترات أثناء الاستخدام. والقاعدة أن العدة اللي مش متفحصة مش عدة، هي خطر مؤجل.",
-      "source_ref": "29 CFR § 1917.42(a)",
+      "source_ref": "29 CFR § 1917.42(a) · p. 238",
       "verified_by": "none",
       "quote": "1917.42 Miscellaneous auxiliary gear. (a) Routine inspection. (1) At the completion of each use, loose gear such as slings, chains, bridles, blocks and hooks shall be so placed as to avoid damage to the gear. Loose gear shall be inspected and any defects corrected before reuse. (2) All loose gear shall be inspected by the employer or his authorized representative before each use and, when necessary, at intervals during its use, to ensure that it is safe.",
       "derivation": "source"
@@ -52,7 +52,7 @@
       "type": "rule",
       "title": "الأرواق الصناعية ليها قايمة عيوب تُشال بيها من الخدمة",
       "body": "**لائحة أمريكية ملزمة في الموانئ الأمريكية، مش معيار دولي.** اللائحة توجب إن الأرواق الصناعية تتشال من الخدمة لو ظهر عليها أي عيب من قايمة محددة: حرق حمضي أو قاعدي، أو انصهار أو تفحيم في أي جزء من سطح الرواق، أو تمزق أو ثقب أو قطع، أو خيوط مقطوعة أو متهالكة، أو تشوه أو تلف في الوصلات. والقايمة مغلقة ومكتوبة، مش تقدير. والقاعدة أن معيار الاستبعاد يتكتب بقايمة، لأن «الرواق شكله وحش» مش معيار.",
-      "source_ref": "29 CFR § 1917.42(b)(2)",
+      "source_ref": "29 CFR § 1917.42(b)(2) · p. 238",
       "verified_by": "none",
       "quote": "(2) Synthetic web slings shall be removed from service if they exhibit any of the following defects: (i) Acid or caustic burns; (ii) Melting or charring of any part of the sling surface; (iii) Snags, punctures, tears or cuts; (iv) Broken or worn stitches; or (v) Distortion or damage to fittings.",
       "derivation": "source"
@@ -62,7 +62,7 @@
       "type": "rule",
       "title": "تعديل عربية المناولة يحتاج موافقة كتابية مسبقة",
       "body": "**لائحة أمريكية ملزمة في الموانئ الأمريكية، مش معيار دولي.** اللائحة توجب إن أي تعديل في عربية مناولة ميكانيكية ممكن يأثر على سعتها أو سلامتها ما يتعملش من غير موافقة كتابية مسبقة من الصانع، أو موافقة كتابية من مهندس محترف خبير في المعدة. والتاريخ الحاكم في النص هو ٣ أكتوبر ١٩٨٣، يعني الشرط ساري على أي تعديل بعده. والقاعدة أن إضافة ثقل موازنة في ورشة الميناء مش تعديل بسيط، ده تغيير في تصنيف المعدة.",
-      "source_ref": "29 CFR § 1917.43(b)(1)",
+      "source_ref": "29 CFR § 1917.43(b)(1) · p. 242",
       "verified_by": "none",
       "quote": "1917.43 Powered industrial trucks. (a) Applicability. This section applies to every type of powered industrial truck used for material or equipment handling within a marine terminal. It does not apply to over-the-road vehicles. (b) General. (1) After October 3, 1983, modifications, such as adding counterweights, that might affect the vehicle's capacity or safety shall not be performed without either the manufacturer's prior written approval or the written approval of a professional engineer experienced with the equipment.",
       "derivation": "source"
@@ -72,7 +72,7 @@
       "type": "check",
       "title": "أوناش الحاويات العلوية والجانبية خارج قاعدة الأوناش",
       "body": "**لائحة أمريكية ملزمة في الموانئ الأمريكية، مش معيار دولي.** قاعدة الأوناش والدركات بتنطبق على كل نوع ونش ودرك وعلى أي معدة بتأدي وظيفتهم. **بس النص بيستثني صريح: أوناش الشاحنات الصناعية الصغيرة، وأوناش الحاويات العلوية والجانبية، والرافعات السلسلية، والأوناش المتحركة ذات الأرجل العريضة اللي مش قادرة تعبر مسارين.** يعني المعدة اللي بتشيل أغلب حاويات المحطة مش داخلة في قاعدة الأوناش. والقاعدة أن المهندس لازم يعرف إيه اللي اللائحة **مش** بتغطيه، لأن الفجوة دي هي اللي بيتغطيها معيار تاني أو ما بيتغطاش.",
-      "source_ref": "29 CFR § 1917.45(a)(2)",
+      "source_ref": "29 CFR § 1917.45(a)(2) · p. 246",
       "verified_by": "none",
       "quote": "(2) This section does not apply to small industrial truck-type cranes, container handling top-loaders and sideloaders, chain hoists, and mobile straddle-type cranes incapable of straddling two or more traffic lanes.",
       "derivation": "source"
@@ -82,7 +82,7 @@
       "type": "rule",
       "title": "تغطية قاعدة الأوناش: كل نوع ونش ودرك",
       "body": "**لائحة أمريكية ملزمة في الموانئ الأمريكية، مش معيار دولي.** اللائحة توجب تطبيق القاعدة على كل نوع من الأوناش والدركات، وعلى أي معدة تانية بتأدي وظيفة الونش أو الدرك، إلا المستثنى في البند التاني. يعني التغطية بالأداء الوظيفي مش بالاسم، فأي معدة بتشيل حمل معلق داخلة في الحكم. والقاعدة أن تصنيف المعدة للائحة بيتحدد بوظيفتها، مش باسمها في الكتالوج.",
-      "source_ref": "29 CFR § 1917.45(a)(1)",
+      "source_ref": "29 CFR § 1917.45(a)(1) · p. 246",
       "verified_by": "none",
       "quote": "1917.45 Cranes and derricks. (a) Coverage. (1) This section applies to every kind of crane and derrick and to any other type of equipment performing the functions of a crane or derrick except as noted in paragraph (a)(2) of this section.",
       "derivation": "source"
@@ -92,7 +92,7 @@
       "type": "rule",
       "title": "المقطورة ما تتفصلش من الجرار قبل تثبيت العجلات",
       "body": "**لائحة أمريكية ملزمة في الموانئ الأمريكية، مش معيار دولي.** اللائحة توجب إن المقطورات ما تتفصلش من الجرار عند أرصفة التحميل قبل تثبيت عجل الطريق. والسبب إن المقطورة المفصولة غير المثبتة بتتحرك مع التحميل أو الميل. والقاعدة أن إجراء الفصل إجراء سلامة مكتوب، مش عادة تشغيل.",
-      "source_ref": "29 CFR § 1917.44(c)",
+      "source_ref": "29 CFR § 1917.44(c) · p. 244",
       "verified_by": "none",
       "quote": "(c) Trailers shall not be disconnected from tractors at loading docks until the road wheels have been immobilized.",
       "derivation": "source"
@@ -102,7 +102,7 @@
       "type": "check",
       "title": "قبل ما تستشهد بأي لائحة أمريكية، اكتب نطاقها",
       "body": "**كل بطاقة في الفصل ده مصدرها لائحة أمريكية ملزمة في الموانئ الأمريكية، مش معيار دولي.** يعني بتقول «إيه المطلوب قانونًا في ميناء أمريكي»، ومش بتقول «إيه أفضل ممارسة في العالم». والفرق مهم لأن ميناء مصري مش ملزم بها، لكن اللي بيقتبسها كأنها معيار عالمي بيقدّم صورة غلط عن الإلزام. والقاعدة أن أي بطاقة لائحة تتكتب بنطاقها الجغرافي والقانوني في نصها، مش في الهامش.",
-      "source_ref": "29 CFR § 1917.1",
+      "source_ref": "29 CFR § 1917.1 · p. 227",
       "verified_by": "none",
       "quote": "1917.1 Scope and applicability. This part contains safety and health regulations for marine terminals. ... (a) This part applies to employment, and places of employment, in marine terminals.",
       "derivation": "source"
@@ -121,7 +121,7 @@
       "type": "concept",
       "title": "أنواع البضائع في الميناء: ست عائلات",
       "body": "الدليل بيصنّف البضائع اللي بتتعامل في الموانئ لست عائلات: صب جاف زي الخام والفحم والحبوب، وصب سائل، وحاويات، وبضاعة عامة مقطعة في طبليات وربطات وصناديق، وغاز مسال، ومركّب بيشيل سائل وجاف. وكل عائلة ليها سفينة ومحطة ومعدة مناولة مختلفة. والقاعدة أن أي جدول بضائع في دراسة ميناء يتقسم على العائلات دي، لأن الإجمالي بالطن بيخفي احتياجات مناولة متضاربة.",
-      "source_ref": "CEM · Part V · §V-5-2(b)",
+      "source_ref": "CEM · Part V · §V-5-2(b) · p. V-5-12",
       "verified_by": "none",
       "quote": "Dry bulk carriers carry a wide range of cargoes such as ore, coal, and grain. Size is generally less than 150,000 DWT. Combination bulk carriers are specially configured to carry both liquid and dry bulk cargo. The most common combination is ore/bulk/oil, or OBO. Vessel size ranges from 50,000 DWT to 250,000 DWT. General cargo ships carry a wide variety of cargoes packaged in the form of pallets, bales, crates, containers, etc. Break-bulk cargo refers to individually packaged items.",
       "derivation": "source"
