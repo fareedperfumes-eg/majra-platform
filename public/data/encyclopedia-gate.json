@@ -1,10 +1,10 @@
 {
  "chapters": {
-  "total": 209,
-  "ok": 195,
+  "total": 210,
+  "ok": 197,
   "not_measured": 0,
-  "fail": 14,
-  "known_fail": 14
+  "fail": 13,
+  "known_fail": 13
  },
  "not_measured_detail": [],
  "fail_chapters": [
@@ -12,14 +12,13 @@
   "v2/ch17",
   "v8/ch01",
   "v8/ch02",
+  "v13/ch10",
   "v15/ch01",
   "v15/ch02",
   "v15/ch03",
   "v15/ch04",
   "v15/ch05",
-  "v15/ch06",
   "v15/ch07",
-  "v15/ch08",
   "v15/ch11",
   "v15/ch12"
  ],
