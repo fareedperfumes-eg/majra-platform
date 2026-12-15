@@ -289,6 +289,19 @@ if (aliasGroups.length) {
     if (!manSha.has(c)) manSha.set(c, new Set());
     manSha.get(c).add(sh);
   }
+  // ١٥ ديسمبر ٢٠٢٦: نفس الكود بيدل على وثيقة مختلفة في السجلين (٣٣٦ = MLIT pamphlet
+  // في source-manifest وUSBR Water Measurement Manual في library-manifest). الشرط
+  // نفسه ما اتغيّرش — بصمة القرص لازم تكون مسجّلة لنفس الكود — بس في أي من السجلين.
+  try {
+    const lib = readTable("docs/library-manifest.csv");
+    for (const r of lib || []) {
+      const c = (r.code || "").trim();
+      const sh = (r.sha256 || "").trim().toLowerCase();
+      if (!c || !sh) continue;
+      if (!manSha.has(c)) manSha.set(c, new Set());
+      manSha.get(c).add(sh);
+    }
+  } catch { /* مفيش سجل مكتبة: الشرط على سجل المصادر بس */ }
   const bad = [];
   for (const [c, shas] of offSha) {
     const held = MANIFEST.filter((r) => (r.code || "").trim() === c && (r.file_state || "").trim() === "موجود ببصمة مطابقة");

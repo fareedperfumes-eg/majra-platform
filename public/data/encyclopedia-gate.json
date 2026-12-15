@@ -2,17 +2,18 @@
  "chapters": {
   "total": 210,
   "ok": 197,
-  "not_measured": 0,
-  "fail": 13,
-  "known_fail": 13
+  "not_measured": 1,
+  "fail": 12,
+  "known_fail": 12
  },
- "not_measured_detail": [],
+ "not_measured_detail": [
+  "v13/ch10 · 4. إزاحة مش قابلة للتمثيل في صف واحد: 1 كود (336) — الكود ليه أكتر من ملف أو صفه «جزئي»، فالصف مش بيمثل الكود. محتاج صف لكل ملف بالبصمة."
+ ],
  "fail_chapters": [
   "v2/ch13",
   "v2/ch17",
   "v8/ch01",
   "v8/ch02",
-  "v13/ch10",
   "v15/ch01",
   "v15/ch02",
   "v15/ch03",
