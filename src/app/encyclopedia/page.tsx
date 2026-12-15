@@ -52,8 +52,10 @@ export default function EncyclopediaIndex() {
           </span>
           <span className="num font-mono text-[11px] text-accent-strong">المجلد {ar(newest.v)} ←</span>
         </Link>
+        {/* الشيبس بتعد بطاقات المواضيع، ومجموعها = إجمالي البطاقات فوق بالحرف.
+            الملاحق مش مجال، فبتتعرض في مجموعة منفصلة شكلها مختلف بدل ما تبان مجال زيادة. */}
         <ul className="mt-4 flex flex-wrap gap-2">
-          {encyclopediaTopics.map((t) => (
+          {domainTopics.map((t) => (
             <li key={t.slug}>
               <Link href={`/encyclopedia/topics/${t.slug}/`} className="chip hover:border-accent">
                 {t.titleAr} ·{" "}
@@ -62,6 +64,21 @@ export default function EncyclopediaIndex() {
             </li>
           ))}
         </ul>
+        {appendixTopics.length ? (
+          <div className="mt-3 rounded-xl border border-dashed border-line px-3 py-2">
+            <p className="text-[11px] font-bold text-muted">ملاحق — مش مجالات (مرجع وقاموس، بتُقرأ منفصلة)</p>
+            <ul className="mt-2 flex flex-wrap gap-2">
+              {appendixTopics.map((t) => (
+                <li key={t.slug}>
+                  <Link href={`/encyclopedia/topics/${t.slug}/`} className="chip border-dashed text-muted hover:border-accent">
+                    {t.titleAr} ·{" "}
+                    {t.chapters > 0 ? `${ar(t.cards)} بطاقة` : `${ar(t.mentions.cards)} بطاقة فيها إشارة`}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ) : null}
         <p className="mt-4">
           <Link href="/encyclopedia/search/" className="btn-primary">
             ابحث في كل الموسوعة
