@@ -1,6 +1,6 @@
 {
  "generated_from": "content/encyclopedia/*/*/cards.json",
- "head_sha": "9254330f7ee74a9c1d23c73514b95951b7423fe4",
+ "head_sha": "a2fd69dbac5c579a712aeab0e06fb22b4deae263",
  "total": 10846,
  "parsed": 7956,
  "not_document": 2773,
@@ -26677,7 +26677,7 @@
    "card_id": "V15.11.005",
    "volume": "v15",
    "chapter": "ch08",
-   "source_ref": "كود 171 · Appendix A · ص 237",
+   "source_ref": "كود 171 · USBR Desalting Handbook for Planners · Appendix A · ص 237",
    "printed_page_raw": "237",
    "printed_page_kind": "page",
    "code": "171",
