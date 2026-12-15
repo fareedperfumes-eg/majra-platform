@@ -65,6 +65,27 @@ for (const l of lines.slice(1)) {
   byCode.get(codeKey).push(...names);
 }
 
+// ١٥ ديسمبر ٢٠٢٦: نفس الكود بيدل على وثيقة مختلفة في السجلين (٣٣٦ = MLIT pamphlet في
+// source-manifest وUSBR Water Measurement Manual في library-manifest). البطاقة اللي
+// بتحمل عنوان الوثيقة بقت قابلة للتحقق لو العنوان مطابق لصف في أي من السجلين — الشرط
+// فضل هو نفسه: عنوان مطابق لصف مسجّل بالكود، مش أي عنوان.
+try {
+  const libRaw = fs.readFileSync("docs/library-manifest.csv", "utf8").replace(/^\uFEFF/, "");
+  const libLines = libRaw.split(/\r?\n/).filter((l) => l.trim());
+  const libHead = splitCsv(libLines[0]).map((x) => x.trim());
+  const lCode = libHead.indexOf("code"), lFile = libHead.indexOf("file");
+  for (const l of libLines.slice(1)) {
+    const f = splitCsv(l);
+    const code = String(f[lCode] || "").trim();
+    if (!code) continue;
+    const names = [f[lFile]].map(norm).filter((x) => x.length > 6);
+    const codeKey = String(Number(code.replace(/[\u0660-\u0669]/g, (d) => "\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669".indexOf(d))));
+    if (!byCode.has(codeKey)) byCode.set(codeKey, []);
+    byCode.get(codeKey).push(...names);
+    rawRows.push({ code, file: f[lFile], title: "" });
+  }
+} catch { /* مفيش سجل مكتبة: الشرط على سجل المصادر بس */ }
+
 const rawByCode = namesByCodeFrom(rawRows);
 
 const files = execSync("git ls-tree -r --name-only HEAD -- content/encyclopedia", { encoding: "utf8" })
