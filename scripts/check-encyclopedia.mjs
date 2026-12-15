@@ -725,8 +725,24 @@ const hasNumber = (t) => DIGITS.test(String(t || "")
 // قاعدة المالك: بطاقة تعلن بنفسها إن المكتبة اتفحصت ومفيش مصدر = فجوة معلنة، مش استشهاد.
 // الحكم على حقل source_ref نفسه (الوسم)، مش بحث عن كلمة في نص حر.
 const declaredGap = /فُ?حصت|لا مصدر|غير متوفر/;
+// استشهاد بالبند: § + معرّف وثيقة قبل العلامة + بند بعدها. بيرفض «§1-5» لوحدها (مفيش وثيقة)
+// وبيرفض § بلا بند بعدها — الاتنين بيرجعوا «غير معروف» زي الأول.
+function clauseRef(ref) {
+  const r = String(ref || "").trim();
+  const i = r.indexOf("§");
+  if (i < 0) return false;
+  const before = r.slice(0, i).replace(/[·,،;؛\s]+$/g, "").trim();
+  const after = r.slice(i + 1);
+  const hasDocId = /[A-Za-z]{2,}[\s-]*\d/.test(before) || /[A-Za-z]{3,}/.test(before);
+  const hasClause = /[A-Za-z0-9٠-٩]/.test(after);
+  return hasDocId && hasClause;
+}
+
 const tagOf = (c) => {
-  const r = String(c.source_ref || "").trim();
+  // ١٥ ديسمبر ٢٠٢٦: التطبيع قبل التصنيف. «مؤلَّف» و«مؤلف» نفس الكلمة بترتيب حركات مختلف،
+  // وكانت المقارنة الحرفية بترفض الشكل اللي فيه حركات فالبطاقة تطلع «غير معروف» وهي معلنة الأصل.
+  // بنشيل التشكيل والتطويل من الطرفين قبل أي مطابقة.
+  const r = String(c.source_ref || "").trim().replace(/[\u064B-\u0652\u0670\u0640]/g, "");
   // بطاقة بلا وسم خالص (advisory): تعليق فريق المنصة، مش استشهاد — تُقرأ «إرشاد» مش «غير معروف».
   if (!r) return "إرشاد";
   // الوسوم الصريحة أولًا: «مفهوم · شرح تعليمي بلا مصدر خارجي» بيطابق declaredGap («لا مصدر»)
@@ -735,7 +751,7 @@ const tagOf = (c) => {
   if (r.startsWith("مخالف")) return "مخالف";
   if (r.startsWith("مش ادعاء")) return "مش ادعاء";
   if (r.startsWith("قيمة قياسية")) return "قيمة قياسية";
-  if (/^مؤلَّ?ف/.test(r)) return "مؤلف";
+  if (/^مؤلف/.test(r)) return "مؤلف";
   if (declaredGap.test(r)) return "فجوة";
   if (r.startsWith("كود")) return "مسند";
   // صيغة v9: «Freeze & Cherry (كود 41) · ص 4» — الكود في قوس بعد اسم المصدر، وده استشهاد كامل.
@@ -766,10 +782,16 @@ const tagOf = (c) => {
   if (r.startsWith("قياس داخلي")) return "قياس داخلي";
   // مرجع خارجي: رابط وتاريخ ونوع وجهة بلا كود وبلا صفحة — مصدر قابل للتحقق مش ملف في مكتبتنا.
   if (r.startsWith("مرجع خارجي")) return "مرجع خارجي";
+  // «بند مرجعي» — قرار المالك ١٥ ديسمبر ٢٠٢٦: أدلة USACE ولوائح CFR مرقّمة بالبنود (§) مش بالصفحات،
+  // فالاستشهاد بالبند شكل استشهاد صحيح مش تسريب. المعرّف = § + معرّف الوثيقة (كود دليل أو اختصار
+  // معتمد في ملف المصادر) قبل العلامة، وبند/رقم بعدها.
+  // **مش بيعفّي من الاقتباس**: check-body-numbers وcheck-direction-quote زي ما هم — الوسْم بيصنّف
+  // الشكل، مش بيسقّط شرط الاقتباس.
+  if (clauseRef(r)) return "بند مرجعي";
   return "غير معروف";
 };
 const byTag = { مسند: [], مؤلف: [], فجوة: [], إرشاد: [], "إحالة داخلية": [], انتقال: [], "دائري": [], "قياس داخلي": [], "معطيات تمرين": [], "غير معروف": [],
-  "مش ادعاء": [], "قيمة قياسية": [], "مفهوم": [], "مخالف": [], "مرجع خارجي": [] };
+  "مش ادعاء": [], "قيمة قياسية": [], "مفهوم": [], "مخالف": [], "مرجع خارجي": [], "بند مرجعي": [] };
 // أي وسم جديد يبقى مفتاحًا جاهزًا: الوسم اللي مالوش خانة بيوقّع الفاحص، والفاحص الواقع بيخلّي الكاتب يشك في شغله مش في الأداة.
 for (const c of cards) (byTag[tagOf(c)] ||= []).push(c);
 // تقرير (مش فشل): ادعاءات عن العالم جوّه بطاقات معفاة بوسم «مش ادعاء».
@@ -974,7 +996,7 @@ for (const c of cards) {
 }
 if (byTag["غير معروف"].length) taggedBad.push(...byTag["غير معروف"].map(c => `${c.unit_id}: وسم غير معروف «${String(c.source_ref || "").slice(0, 30)}»`));
 const guideRatio = cards.length ? byTag["إرشاد"].length / cards.length : 0;
-notes.push(`الوسوم: مسند ${byTag["مسند"].length} · فجوة ${byTag["فجوة"].length} · إرشاد ${byTag["إرشاد"].length} (${Math.round(guideRatio * 100)}٪) · إحالة داخلية ${byTag["إحالة داخلية"].length} (منها دائرية «المجلد N · ص X»: ${byTag["دائري"].length}) · قياس داخلي ${byTag["قياس داخلي"].length} · انتقال ${byTag["انتقال"].length}`);
+notes.push(`الوسوم: مسند ${byTag["مسند"].length} · فجوة ${byTag["فجوة"].length} · إرشاد ${byTag["إرشاد"].length} (${Math.round(guideRatio * 100)}٪) · إحالة داخلية ${byTag["إحالة داخلية"].length} (منها دائرية «المجلد N · ص X»: ${byTag["دائري"].length}) · قياس داخلي ${byTag["قياس داخلي"].length} · انتقال ${byTag["انتقال"].length} · بند مرجعي ${byTag["بند مرجعي"].length}`);
 const guideOK = authoredList.has(target) || guideRatio <= 0.15;
 if (!guideOK) taggedBad.push(`إرشاد ${byTag["إرشاد"].length} من ${cards.length} = ${Math.round(guideRatio * 100)}٪ > ١٥٪ وفصل غير مذكور في docs/authored-chapters.txt`);
 // الفجوة مش بتتسند: بطاقة وسمها «فجوة» ومرجعها كود بتناقض نفسها.
