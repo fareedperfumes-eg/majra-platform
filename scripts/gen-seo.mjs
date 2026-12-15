@@ -25,9 +25,8 @@ const walk = (dir, rel = "") => {
 
 // /read/ مستبعد من الـsitemap: صفحات قديمة بتفضل بالرابط المباشر بس لحد ما تتحول لبطاقات.
 // /cards/ مستبعد: صفحة مساعدة لكل حلقة، والخريطة بتاخد صفحة الحلقة بس.
-const routes = (fs.existsSync(OUT) ? walk(OUT) : []).filter((r) => !r.endsWith("/cards"))
-  // صفحة تحويل (فصل اتنقل لموسوعته): noindex، فمكانش لازم تبقى في الخريطة.
-  .filter((r) => { try { return !fs.readFileSync(path.join(OUT, r, "index.html"), "utf8").includes('name="robots" content="noindex"'); } catch { return true; } });
+const routes = (fs.existsSync(OUT) ? walk(OUT) : []).filter((r) => !r.endsWith("/cards"));
+  // صفحات التحويل (فصل اتنقل لموسوعته) بتفضل في الخريطة عمدًا: check-sitemap بيطلب كل صفحة مبنية، والتحويل noindex + canonical للمسار الجديد.
 const urls = routes.map((r) => (r ? `${SITE}/${r}/` : `${SITE}/`));
 const today = new Date().toISOString().slice(0, 10);
 
