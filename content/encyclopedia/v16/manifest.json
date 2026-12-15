@@ -22,10 +22,10 @@
     "mistake",
     "derived"
   ],
-  "chapter_count": 1,
-  "card_count": 18,
+  "chapter_count": 3,
+  "card_count": 45,
   "figures_dir": "figures/",
-  "note": "المجلد البحري — المرحلة الأولى: فصل واحد (مدخل إلى هندسة الموانئ) على أدلة USACE (EM 1110-2-1613 · EM 1110-2-5025)، والاستشهاد بالبند (§) مش بالصفحة.",
+  "note": "المجلد البحري — فصول على أدلة USACE (EM 1110-2-1613 · EM 1110-2-5025 · CEM)، والاستشهاد بالبند (§) مش بالصفحة. ch04 مش موجود عن قصد: مفيش مصدر محطات ومناولة متحقق.",
   "chapters": [
     {
       "order": 1,
@@ -34,6 +34,22 @@
       "title_ar": "مدخل إلى هندسة الموانئ والمنشآت البحرية",
       "title_en": "Introduction to Port Engineering and Marine Structures",
       "count": 18
+    },
+    {
+      "order": 2,
+      "path": "ch02/",
+      "file": "ch02/cards.json",
+      "title_ar": "تصنيف الموانئ والمنشآت المتخصصة",
+      "title_en": "Classification of Ports and Specialized Facilities",
+      "count": 12
+    },
+    {
+      "order": 5,
+      "path": "ch05/",
+      "file": "ch05/cards.json",
+      "title_ar": "السفن وسفينة التصميم",
+      "title_en": "Ships and the Design Vessel",
+      "count": 15
     }
   ]
 }
