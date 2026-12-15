@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { CalculatorTabs } from "@/components/calculators/CalculatorTabs";
 import { ManningCalculator } from "@/components/calculators/ManningCalculator";
 import { FroudeCalculator } from "@/components/calculators/FroudeCalculator";
@@ -47,6 +48,22 @@ export default function CalculatorsPage() {
           بقيم محسوبة باليد. لو المعادلة اتغيّرت، الاختبار بيفشل قبل ما الرقم الغلط يوصل للطالب.
         </p>
       </header>
+
+      <Link
+        href="/bill/"
+        className="card card-hover flex flex-wrap items-center justify-between gap-3 border-accent/40 bg-accent/10 px-4 py-3"
+      >
+        <span>
+          <span className="font-display block text-[14px] font-bold text-ink">
+            مش مهندس؟ ابدأ من فاتورتك
+          </span>
+          <span className="mt-1 block text-[11px] leading-6 text-muted">
+            حاسبة الفاتورة والتسريب: قرايتين من العداد تدّيك استهلاكك وقيمة المياه بالشرائح، وكوباية
+            تحت الحنفية تدّيك كام لتر وكام جنيه بتروحوا في الشهر.
+          </span>
+        </span>
+        <span className="text-[11px] font-bold text-accent-strong">افتح الحاسبة ←</span>
+      </Link>
 
       <CalculatorTabs
         tabs={[
