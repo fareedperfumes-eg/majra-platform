@@ -73,6 +73,9 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
       ? isAbsUrl(ep.poster) ? ep.poster : `${BASE}/legacy/${ep.poster}`
       : undefined;
   const scenes = ep.script?.scenes ?? [];
+  // صفوف وثيقتها مش في المكتبة: بتتعرض بحالة معلنة (اسم الوثيقة + إنها مش عندنا)،
+  // وبتتحسب دَينًا معلنًا — مش مسنودًا بمصدر.
+  const unheldCount = (ep.numbers ?? []).filter((n) => n.type === "source_unheld").length;
 
   return (
     <article className="space-y-6">
@@ -307,6 +310,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
             <p className="text-[11px] leading-6 text-muted">
               كل رقم في الحلقة له صف هنا، ومرجعه الكامل: المجلد والفصل واسم المثال المحلول اللي الرقم مطبوع فيه، والصفحة المطبوعة.
               أرقام الصفحات هي أرقام الصفحات المطبوعة في المرجع.
+              {unheldCount ? ` في ${unheldCount} صف الوثيقة نفسها مش في المكتبة — مكتوب اسمها في عمود المصدر، والصف محسوب دَينًا معلنًا مش مسنودًا بمصدر.` : ""}
             </p>
           </div>
           <div className="overflow-x-auto">
@@ -324,7 +328,14 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
                     <td className="whitespace-nowrap px-3 py-2 font-mono text-[11px] text-ink" dir="ltr">{n.v}</td>
                     <td className="px-3 py-2 leading-6 text-muted">{iso(n.what)}</td>
                     <td className="px-3 py-2 leading-6 text-muted">
-                      {n.unverified ? (
+                      {n.type === "source_unheld" ? (
+                        <>
+                          <span className="me-1 rounded bg-surface-2 px-1 py-0.5 text-[10px] text-muted">
+                            الوثيقة مش في المكتبة
+                          </span>
+                          {iso(String(n.src ?? "").split("—").slice(0, 2).join("—").trim())}
+                        </>
+                      ) : n.unverified ? (
                         <>
                           <span className="me-1 rounded bg-surface-2 px-1 py-0.5 text-[10px] text-muted">مصدر غير متحقق</span>
                           {iso(String(n.src ?? "").split(/—\s*ص/)[0].trim())}
