@@ -1,401 +1,402 @@
 {
- "volume": 14,
- "chapter": "ch03",
- "order": 3,
- "kicker": "",
- "title_ar": "دراسات التسرب",
- "title_en": "",
- "count": 26,
- "cards": [
-  {
-   "unit_id": "V14.3.001",
-   "type": "concept",
-   "title": "وظيفة التبطين الأساسية: التحكم في التسرب",
-   "body": "وظيفة معظم بطانات القنوات هي التحكم في التسرب. وفي حالات خاصة قد تكون مقاومة النحر أو السلامة أو تقليل الصيانة أهم، لكن التبطين الواسع لا يُبرَّر إذا كانت فواقد التسرب منخفضة.",
-   "source_ref": "كود 75 · §III.13 · ص 13",
-   "quote": "The primary function of most canal linings is to control seepage.",
-   "quote_form": "verbatim",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "page": "13",
-    "image": "docs/quote-visual-evidence/usbr75-p13.png",
-    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
-   }
-  },
-  {
-   "unit_id": "V14.3.002",
-   "type": "concept",
-   "title": "قرار التبطين يُتخذ في التخطيط المسبق لا بعد ظهور الحاجة",
-   "body": "قرار تبطين المقاطع يُتخذ في مرحلة التخطيط قبل التنفيذ، لأن الميزة الاقتصادية للمشروع تكون كبيرة حينها. اتخاذه متأخرًا بعد ظهور الحاجة أثناء التشغيل يفقده معظم جدواه، ولذلك يصير تقييم التسرب قبل التنفيذ جزءًا من التحريات.",
-   "source_ref": "كود 75 · §III.13 · ص 13",
-   "quote": "there will be considerable economic advantage to the project if the decision to line the canal sections is made in the preconstruction planning stage rather than at some later date when the need becomes apparent during operation.",
-   "quote_form": "verbatim",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "page": "13",
-    "image": "docs/quote-visual-evidence/usbr75-p13.png",
-    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
-   }
-  },
-  {
-   "unit_id": "V14.3.003",
-   "type": "concept",
-   "title": "متى تكفي الملاحظة البصرية ومتى يلزم اختبار نفاذية حقلي",
-   "body": "إذا كانت تربة القاع إما شديدة النفاذية أو شديدة الانعدام فيها، فالقرار يمكن أن يُتخذ من ملاحظة بصرية. أما إذا كانت النفاذية موضع شك، فاختبارات النفاذية الحقلية في الموقع هي التي تعطي أساسًا لتقدير الفواقد المحتملة وتقرير الحاجة للتبطين.",
-   "source_ref": "كود 75 · §III.14 · ص 13",
-   "quote": "When the permeability of the canal subgrade materials is in doubt, however, inplace field permeability tests provide a basis for estimating potential seepage losses and deciding the necessity for lining.",
-   "quote_form": "verbatim",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "page": "13",
-    "image": "docs/quote-visual-evidence/usbr75-p13.png",
-    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
-   }
-  },
-  {
-   "unit_id": "V14.3.004",
-   "type": "concept",
-   "title": "البيرميامتر البئري: مبدأ القياس",
-   "body": "اختبار البيرميامتر البئري يقيس التصريف في حالة الاستقرار من بئر غير مبطنة يُحفظ منسوب الماء فيها ثابتًا. وهو مستخدم في المكتب منذ سنوات لهذا الغرض.",
-   "source_ref": "كود 75 · §III.14 · ص 13",
-   "quote": "The test consists of determining the steady-state outflow of water from an uncased well in which the water surface is maintained at constant elevation.",
-   "quote_form": "verbatim",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "page": "13",
-    "image": "docs/quote-visual-evidence/usbr75-p13.png",
-    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
-   }
-  },
-  {
-   "unit_id": "V14.3.005",
-   "type": "concept",
-   "title": "كيف يُثبَّت المنسوب: خزان ٥٠ جالون وصمام طفو",
-   "body": "تثبيت المنسوب يتم بصمام يحرّكه طفو داخل البئر، والصمام على خزان سعة ٥٠ جالونًا، فيبقى منسوب الماء في البئر ثابتًا أثناء القياس. والبئر تُحفر بالأوجر وتُردم حتى منسوب التشغيل برمل منفذ يمنع انهيارها.",
-   "source_ref": "كود 75 · §III.14 · ص 13",
-   "quote": "the float actuates a valve on a 50-gallon drum reservoir; thus, a constant water level in the well can be maintained.",
-   "quote_form": "verbatim",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "page": "13",
-    "image": "docs/quote-visual-evidence/usbr75-p13.png",
-    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
-   }
-  },
-  {
-   "unit_id": "V14.3.006",
-   "type": "check",
-   "title": "إجراء الاختبار: قياس الحجوم ثم حساب المعامل من المنحنيات",
-   "body": "أثناء الاختبار تُسجَّل أحجام الماء المصروفة إلى البئر في فترات زمنية مقيسة، ويُحسب معدل التصريف عند ثبات الداخل. ومن هذه البيانات وأبعاد البئر والمنحنيات المُعدَّة سلفًا يُستخرج معامل النفاذية للتربة.",
-   "source_ref": "كود 75 · §III.15 · ص 15",
-   "quote": "During a test the volumes of water discharged into the well in measured time intervals are recorded, and a rate of discharge is calculated when the inflow becomes constant.",
-   "quote_form": "verbatim",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "page": "15",
-    "image": "docs/quote-visual-evidence/usbr75-p15.png",
-    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
-   }
-  },
-  {
-   "unit_id": "V14.3.007",
-   "type": "concept",
-   "title": "طريقة البرك هي الأدق والمعتمدة",
-   "body": "طريقة البرك هي أدق طريقة معروفة وممكن الاعتماد عليها في تحديد التسرب. تعزل سدود أو حواجز مؤقتة مانعة للماء مقطعًا من القناة، ويُحجز الماء بين السدين، ويُقاس معدل هبوط سطح الماء مع الزمن.",
-   "source_ref": "كود 75 · §III.15 · ص 15",
-   "quote": "The ponding method is the most accurate and dependable method of determining seepage now known.",
-   "quote_form": "verbatim",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "page": "15",
-    "image": "docs/quote-visual-evidence/usbr75-p15.png",
-    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
-   }
-  },
-  {
-   "unit_id": "V14.3.008",
-   "type": "concept",
-   "title": "وحدة القياس: قدم مكعب لكل قدم مربع رطب كل ٢٤ ساعة",
-   "body": "الفقد يُعبَّر عنه بحجم الماء المفقود لكل قدم مربع من المساحة المبللة في ٢٤ ساعة، ويُكتب مختصرًا cfd. الهبوط المقيس مع الأبعاد الفيزيائية للمقطع المحجوز هو ما يعطي الفقد بهذه الوحدة. وقليل من القيم يُعبَّر عنها بنسبة مئوية لكل ميل، وهي غير قابلة للمقارنة المباشرة بهذه الوحدة.",
-   "source_ref": "كود 75 · §III.15 · ص 15",
-   "quote": "the seepage loss in cubic feet per square foot of wetted area per 24 hours",
-   "quote_form": "verbatim",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "page": "15",
-    "image": "docs/quote-visual-evidence/usbr75-p15.png",
-    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
-   }
-  },
-  {
-   "unit_id": "V14.3.009",
-   "type": "concept",
-   "title": "نسخة البرك المعدلة: إضافة ماء لثبات المنسوب",
-   "body": "في نسخة معدلة من طريقة البرك يُضاف ماء إلى البركة للحفاظ على منسوب ثابت. الحجم المضاف المقيس بدقة يُعتبر مساويًا لفقد التسرب، والزمن المنقضي يحدد معدل الفقد. وتُصبح قياسات التبخر ضرورية حين تكون الفواقد منخفضة والتبخر سريعًا، خصوصًا عند مقارنة التسرب قبل التبطين وبعده.",
-   "source_ref": "كود 75 · §III.15 · ص 15",
-   "quote": "A modification of the ponding method consists of adding water to the pond to maintain a constant water surface elevation.",
-   "quote_form": "verbatim",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "page": "15",
-    "image": "docs/quote-visual-evidence/usbr75-p15.png",
-    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
-   }
-  },
-  {
-   "unit_id": "V14.3.010",
-   "type": "concept",
-   "title": "الداخل-الخارج: دقته بدقة القياسات نفسها",
-   "body": "طريقة الداخل-الخارج تعتمد على قياسات عند طرفي المقطع العلوي والسفلي، وهي ليست أدق من هذه القياسات نفسها. تُقاس الكميات الداخلة والخارجة بدقة ويُنسب الفرق إلى التسرب، باستخدام هدارات أو فلومات معايرة أو عوّامات.",
-   "source_ref": "كود 75 · §III.15 · ص 15",
-   "quote": "The inflow-outflow method utilizes measurements at the upstream and downstream ends of the reach being studied and is no more accurate than these measurements.",
-   "quote_form": "verbatim",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "page": "15",
-    "image": "docs/quote-visual-evidence/usbr75-p15.png",
-    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
-   }
-  },
-  {
-   "unit_id": "V14.3.011",
-   "type": "number",
-   "title": "التبخر: أقل من ربع واحد بالمئة من التصرف عادة",
-   "body": "في التشغيل العادي للقناة يُعد فقد التبخر مهملًا. ويُقتبس عن فورتييه أن فقد الماء بالتبخر صغير بالمقارنة بحجم التصرف المنقول، ويبلغ في المتوسط أقل من ربع واحد بالمئة من التصرف. لكن في قياسات التسرب قد يصير التبخر عاملًا مهمًا حين تكون الفواقد نفسها صغيرة.",
-   "source_ref": "كود 75 · §III.15 · ص 15",
-   "quote": "less than one-fourth of one percent of the flow",
-   "quote_form": "verbatim",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "page": "15",
-    "image": "docs/quote-visual-evidence/usbr75-p15.png",
-    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
-   }
-  },
-  {
-   "unit_id": "V14.3.012",
-   "type": "concept",
-   "title": "مقياس التسرب: كوب وكيس ماء وأنبوب مرن",
-   "body": "مقياس التسرب نسخة معدلة من البيرميامتر ذي المنسوب الثابت، مصمم للعمل تحت الماء. يتكون من كوب مانع للماء يوضع على قاع القناة، متصل بأنبوب بلاستيكي بكيس ماء مرن. يمر الماء من الكيس إلى الكوب ثم يتسرب خلال مساحة القاع المحجوزة بالكوب.",
-   "source_ref": "كود 75 · §III.15 · ص 16",
-   "quote": "It consists of a watertight seepage cup connected by a plastic tube to a flexible water bag.",
-   "quote_form": "verbatim",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "page": "16",
-    "image": "docs/quote-visual-evidence/usbr75-p16.png",
-    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
-   }
-  },
-  {
-   "unit_id": "V14.3.013",
-   "type": "concept",
-   "title": "مقياس التسرب ليس دقيقًا — وظيفته تحديد المواضع",
-   "body": "مقياس التسرب لا يُعتبر وسيلة دقيقة لقياس فقد التسرب. قيمته الأساسية في تحديد الأماكن التقريبية التي يزيد فيها الفقد، وإذا أُجريت القياسات على مسافات قصيرة داخل المقطع أعطت مؤشرًا أفضل على معدل الفقد المتوسط.",
-   "source_ref": "كود 75 · §III.15 · ص 16",
-   "quote": "The seepage meter is not considered an accurate means of measuring seepage loss. Its main value lies in determining approximate locations of relatively high seepage losses.",
-   "quote_form": "verbatim",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "page": "16",
-    "image": "docs/quote-visual-evidence/usbr75-p16.png",
-    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
-   }
-  },
-  {
-   "unit_id": "V14.3.014",
-   "type": "concept",
-   "title": "حدود الاستخدام: المقياس للمبطن الترابي فقط، والبرك للاثنين",
-   "body": "مقياس التسرب يمكن استخدامه أثناء التشغيل العادي، لكنه محصور في القنوات غير المبطنة أو المبطنة بالتراب. أما البرك والداخل-الخارج فيصلحان للمبطنة وغير المبطنة. والبرك يصلح للمقاطع القصيرة، بينما يحتاج الداخل-الخارج مقطعًا طويلًا بما يكفي لظهور فواقد قابلة للقياس.",
-   "source_ref": "كود 75 · §III.15 · ص 16",
-   "quote": "their use is restricted to unlined or earth-lined canals, whereas ponding and inflow-outflow methods can be used in either lined or unlined canals",
-   "quote_form": "verbatim",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "page": "16",
-    "image": "docs/quote-visual-evidence/usbr75-p16.png",
-    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
-   }
-  },
-  {
-   "unit_id": "V14.3.015",
-   "type": "rule",
-   "title": "طريقة البرك تحتاج إيقاف القناة عن التشغيل",
-   "body": "طريقة البرك تشترط إخراج القناة من التشغيل أثناء الاختبار، فتناسب المناطق التي يكون الري فيها موسميًا. ويمكن تنفيذها في غير الموسم، مع الحذر من القياس في درجات حرارة منخفضة جدًا أو ظروف تختلف اختلافًا كبيرًا عن ظروف موسم التشغيل.",
-   "source_ref": "كود 75 · §III.15 · ص 16",
-   "quote": "Since the ponding method of determining seepage requires that the canal be taken out of operation during the tests, this method is best adapted to localities where irrigation is seasonal in nature.",
-   "quote_form": "verbatim",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "page": "16",
-    "image": "docs/quote-visual-evidence/usbr75-p16.png",
-    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
-   }
-  },
-  {
-   "unit_id": "V14.3.016",
-   "type": "concept",
-   "title": "اثنا عشر عاملًا تؤثر في التسرب",
-   "body": "تفسير نتائج اختبارات التسرب يحتاج معرفة العوامل المؤثرة فيه. العوامل الرئيسية اثنا عشر: طبيعة المادة التي تمر بها القناة بما فيها النفاذية، وترسيب الطمي، وعمق الماء في القناة، ومدى المساحة المبللة، وتدفق ماء التسرب الداخل، وموقع منسوب الماء الأرضي بالنسبة للقناة، ونسبة الهواء المحتجز في التربة، وسرعة الجريان، وفعل الشعرية والجاذبية، وحرارة التربة والماء، وميل الأرض العمودي على اتجاه القناة، وكيمياء التربة والماء.",
-   "source_ref": "كود 75 · §III.16 · ص 16",
-   "quote": "Interpretation of the results of tests of seepage from a canal requires a knowledge of the factors affecting it.",
-   "quote_form": "verbatim",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "page": "16",
-    "image": "docs/quote-visual-evidence/usbr75-p16.png",
-    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
-   }
-  },
-  {
-   "unit_id": "V14.3.017",
-   "type": "number",
-   "title": "معدل الفقد ليس مؤشرًا موثوقًا على الضرر",
-   "body": "على نظام North Platte كانت فواقد التسرب المقيسة منخفضة نسبيًا، وأقصاها بطريقة البرك ٠٫٨٦ cfd، مع أن مساحات كثيرة ملاصقة للقناة كانت متغدقة بالماء. هذا يوضح أن معدل الفقد ليس دائمًا مؤشرًا موثوقًا على احتمال الضرر.",
-   "source_ref": "كود 75 · §III.17 · ص 23",
-   "quote": "all seepage losses measured on the North Platte system were relatively low (maximum by ponding 0.86 cfd), although many areas adjacent to the canal were water-logged",
-   "quote_form": "verbatim",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "page": "23",
-    "image": "docs/quote-visual-evidence/usbr75-p23.png",
-    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
-   }
-  },
-  {
-   "unit_id": "V14.3.018",
-   "type": "number",
-   "title": "Fraint-Kern: نفس معدل الفقد للترابي والخرساني، لكن المقطع أكبر",
-   "body": "في قناة Fraint-Kern كانت معدلات التسرب نحو ٠٫٠٧ cfd لكل من التبطين الترابي والخرساني، والتبطينان عمرهما أقل من ثلاث سنوات وحالتهما ممتازة. ولأن مقاومة السطح مختلفة، فإن القناة المبطنة بالتراب يجب أن تكون أكبر مقطعًا من الخرسانية لنفس السعة، ومساحتها المبللة لكل قدم طول أكبر، فكان معدل فقد الماء أكبر بنحو ٣٠ بالمئة في القناة الترابية.",
-   "source_ref": "كود 75 · §III.17 · ص 23",
-   "quote": "The seepage rates were about 0.07 cfd for both earth and concrete.",
-   "quote_form": "verbatim",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "page": "23",
-    "image": "docs/quote-visual-evidence/usbr75-p23.png",
-    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
-   }
-  },
-  {
-   "unit_id": "V14.3.019",
-   "type": "number",
-   "title": "تكلفة اختبارات البرك: من ١٢٥٠ إلى ٣٠٠٠٠ دولار",
-   "body": "اختبارات التسرب نادرًا ما تُجرى في القنوات الكبيرة بسبب التكلفة: في قناة Fraint-Kern بلغت التكلفة الكلية نحو ٣٠٬٠٠٠ دولار لإنشاء السدود وإزالتها وضخ الماء وأخذ القياسات وما يتصل بها في ٣ أميال من القناة. أما الشائع فهو قنوات بعرض قاع من ٦ إلى ١٦ قدمًا، وتتراوح التكلفة فيها من ١٬٢٥٠ إلى ٢٬٥٠٠ دولار شاملة تحليل البيانات والتقرير.\nالمبلغ كما ورد في وثيقة ١٩٧٦ بدولار وقتها، ولم يُحوَّل إلى دولار ٢٠٢٦ (لا مؤشر تحديث منشور في المكتبة).",
-   "source_ref": "كود 75 · §III.17 · ص 23",
-   "quote": "Ponding tests are more commonly made in canals with bottom widths from 6 to 16 feet, for which size range the cost may vary from $1,250 to $2,500 including analysis of data and report.",
-   "quote_form": "verbatim",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "page": "23",
-    "image": "docs/quote-visual-evidence/usbr75-p23.png",
-    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
-   }
-  },
-  {
-   "unit_id": "V14.3.020",
-   "type": "example",
-   "title": "قناة Courtland: من ٠٫٦٩ إلى أقل من ٠٫٠١ cfd بعد الدمك",
-   "body": "في قناة Courtland كان معدل التسرب قبل الدمك ٠٫٦٩ cfd، وبعد دمك قاع القناة أقل من ٠٫٠١ cfd. والقياسات اللاحقة أظهرت انخفاضًا واضحًا في معدل التسرب مع نقص عمق الماء: عند عمق ٨٫٥ قدم كان ١٫٢١ قبل الدمك و١٫٠٦ بعده بانخفاض ١٢ بالمئة، وعند ٤٫٥ قدم كان ٠٫٥٥ و٠٫٣٧ بانخفاض ٣٣ بالمئة.",
-   "source_ref": "كود 75 · §III.17 · ص 23",
-   "quote": "The seepage rate before compaction as measured with seepage meters was 0.69 cfd and after compaction less than 0.01 cfd.",
-   "quote_form": "verbatim",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "page": "23",
-    "image": "docs/quote-visual-evidence/usbr75-p23.png",
-    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
-   }
-  },
-  {
-   "unit_id": "V14.3.021",
-   "type": "number",
-   "title": "قناة Franklin: ٠٫٠٣ إلى ٠٫٠٩ cfd ولا تدهور مع العمر",
-   "body": "في قناة Franklin نُفِّذت بركتان داخل مقاطع مبطنة بالتراب المدموك منذ سنوات، وكان الغرض معرفة هل تنقص فاعلية التبطين مع العمر. تراوحت معدلات البرك بين ٠٫٠٣ و٠٫٠٩ cfd، وهذه المعدلات لا تشير إلى حدوث أي تدهور في التبطين.",
-   "source_ref": "كود 75 · §III.17 · ص 26",
-   "quote": "Ponding rates range from 0.03 to 0.09 cfd. These rates do not indicate that any deterioration of the lining had taken place.",
-   "quote_form": "verbatim",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "page": "26",
-    "image": "docs/quote-visual-evidence/usbr75-p26.png",
-    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
-   }
-  },
-  {
-   "unit_id": "V14.3.022",
-   "type": "concept",
-   "title": "أربع طرق لاستخدام المتبعات في كشف التسرب",
-   "body": "استخدام المتبعات في كشف التسرب وقيساه له أربع صور: إضافة متبع يبقى معلقًا أو ذائبًا ويُلتقط أو يُمتص في منطقة أقصى تسرب ثم مسح الجوانب والقاع لكشف معدلات الرشح النسبية، أو إضافة متبع ذائب يُقاس تركيزه وزمن وصوله عند نقطة رصد بعيدة، أو وضع المتبع في بئر قريب وقياس تخفيفه أو حركته لأسفل، أو قياس الداخل والخارج بدقة وحساب الفرق.",
-   "source_ref": "كود 75 · §III.17 · ص 26",
-   "quote": "Four possible methods of using tracers in the detection and measurement of seepage loss have been considered",
-   "quote_form": "verbatim",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "page": "26",
-    "image": "docs/quote-visual-evidence/usbr75-p26.png",
-    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
-   }
-  },
-  {
-   "unit_id": "V14.3.023",
-   "type": "concept",
-   "title": "نتائج المتبعات: الكلوريد أفضل، والتريتيوم غير عملي",
-   "body": "لم يوجد متبع مثالي يغطي مدى واسعًا من ظروف الحقل. الأصباغ العضوية تُكتشف بتراكيز منخفضة لكنها شديدة القابلية للامتصاص، والفلوريسين الصودي صالح في ظروف محدودة. وأيون الكلوريد وُجد أفضل من كثير من المتبعات في الاختبارات المعملية إذا لم ينشأ تيار كثافة. والتريتيوم، وهو نظير الهيدروجين المشع، لم يظهر كمتتبع عملي للماء الأرضي في حدود المعرفة وقتها، ولأجل التكلفة العالية لإجراءات الكشف.",
-   "source_ref": "كود 75 · §III.18 · ص 27",
-   "quote": "The chloride ion was found superior to many other tracers in laboratory studies if no density current was induced.",
-   "quote_form": "verbatim",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "page": "27",
-    "image": "docs/quote-visual-evidence/usbr75-p27.png",
-    "note": "الصفحة ٢٧ مطبوعة ومقروءة بالعين؛ العمود الأيسر، الفقرة الثانية"
-   }
-  },
-  {
-   "unit_id": "V14.3.024",
-   "type": "concept",
-   "title": "الطرق الجيوفيزيائية الثلاث غير صالحة والمقاومة الكهربية مشكلة تفسير",
-   "body": "من الطرق الجيوفيزيائية، لم تُعتبر الطريقة الجاذبية والمغناطيسية والانكسار السيزمي صالحة، بينما قدّمت طريقة المقاومة الكهربية مشكلات في التفسير. وقد رُكِّز على المتبعات لأنها تعطي مؤشرًا كميًا على سرعة حركة الماء الأرضي.",
-   "source_ref": "كود 75 · §III.18 · ص 27",
-   "quote": "Among the geophysical methods the gravitational method, the magnetic method, and the seismic refraction method were not believed applicable; and the electrical resistivity method presented problems of interpretation.",
-   "quote_form": "verbatim",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "page": "27",
-    "image": "docs/quote-visual-evidence/usbr75-p27.png",
-    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
-   }
-  },
-  {
-   "unit_id": "V14.3.025",
-   "type": "concept",
-   "title": "التسجيل الكهربي للقنوات: المقاومة الأقل تدل على تسرب",
-   "body": "التسجيل الكهربي للقنوات يقيس المقاومة الكهربية والجهد الطبيعي للمواد على طول القاع والجوانب. المواد المبللة من حصى ورمال أو غرين وطين لها مقاومة كهربية أقل من نفس المواد جافة، فالمناطق ذات المقاومة المنخفضة قد تدل على وجود تسرب.",
-   "source_ref": "كود 75 · §III.18 · ص 28",
-   "quote": "If these materials are wet gravel and sand or wet silt and clay, they will have a lower electrical resistance than when they are dry. Low-resistance zones may thus indicate seepage.",
-   "quote_form": "verbatim",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "page": "28",
-    "image": "docs/quote-visual-evidence/usbr75-p28.png",
-    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
-   }
-  },
-  {
-   "unit_id": "V14.3.026",
-   "type": "number",
-   "title": "التسجيل الكهربي: ١٦ ميلًا في يوم عمل واحد",
-   "body": "في أول تسجيل كهربي لقناة مملوءة بالماء، أُجري على ٧ أميال من القنوات في مشروع Central Valley وشمل مقاطع مختارة من قنوات Madera وContra Costa وDelta Mendota وFraint-Kern. وحين يكتمل تطوير المعدة يمكن تسجيل ١٦ ميلًا من القناة في يوم عمل من ٨ ساعات، وبتكلفة ووقت أقل من أي طريقة أخرى متاحة وقتها.",
-   "source_ref": "كود 75 · §III.18 · ص 28",
-   "quote": "Sixteen miles of canal can be logged in an 8-hour day.",
-   "quote_form": "verbatim",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "page": "28",
-    "image": "docs/quote-visual-evidence/usbr75-p28.png",
-    "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
-   }
-  }
- ]
+  "volume": 14,
+  "chapter": "ch03",
+  "order": 3,
+  "kicker": "",
+  "title_ar": "دراسات التسرب",
+  "title_en": "",
+  "count": 26,
+  "cards": [
+    {
+      "unit_id": "V14.3.001",
+      "type": "concept",
+      "title": "وظيفة التبطين الأساسية: التحكم في التسرب",
+      "body": "وظيفة معظم بطانات القنوات هي التحكم في التسرب. وفي حالات خاصة قد تكون مقاومة النحر أو السلامة أو تقليل الصيانة أهم، لكن التبطين الواسع لا يُبرَّر إذا كانت فواقد التسرب منخفضة.",
+      "source_ref": "كود 75 · §III.13 · ص 13",
+      "quote": "The primary function of most canal linings is to control seepage.",
+      "quote_form": "verbatim",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "13",
+        "image": "docs/quote-visual-evidence/usbr75-p13.png",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+      }
+    },
+    {
+      "unit_id": "V14.3.002",
+      "type": "concept",
+      "title": "قرار التبطين يُتخذ في التخطيط المسبق لا بعد ظهور الحاجة",
+      "body": "قرار تبطين المقاطع يُتخذ في مرحلة التخطيط قبل التنفيذ، لأن الميزة الاقتصادية للمشروع تكون كبيرة حينها. اتخاذه متأخرًا بعد ظهور الحاجة أثناء التشغيل يفقده معظم جدواه، ولذلك يصير تقييم التسرب قبل التنفيذ جزءًا من التحريات.",
+      "source_ref": "كود 75 · §III.13 · ص 13",
+      "quote": "there will be considerable economic advantage to the project if the decision to line the canal sections is made in the preconstruction planning stage rather than at some later date when the need becomes apparent during operation.",
+      "quote_form": "verbatim",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "13",
+        "image": "docs/quote-visual-evidence/usbr75-p13.png",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+      }
+    },
+    {
+      "unit_id": "V14.3.003",
+      "type": "concept",
+      "title": "متى تكفي الملاحظة البصرية ومتى يلزم اختبار نفاذية حقلي",
+      "body": "إذا كانت تربة القاع إما شديدة النفاذية أو شديدة الانعدام فيها، فالقرار يمكن أن يُتخذ من ملاحظة بصرية. أما إذا كانت النفاذية موضع شك، فاختبارات النفاذية الحقلية في الموقع هي التي تعطي أساسًا لتقدير الفواقد المحتملة وتقرير الحاجة للتبطين.",
+      "source_ref": "كود 75 · §III.14 · ص 13",
+      "quote": "When the permeability of the canal subgrade materials is in doubt, however, inplace field permeability tests provide a basis for estimating potential seepage losses and deciding the necessity for lining.",
+      "quote_form": "verbatim",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "13",
+        "image": "docs/quote-visual-evidence/usbr75-p13.png",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+      }
+    },
+    {
+      "unit_id": "V14.3.004",
+      "type": "concept",
+      "title": "البيرميامتر البئري: مبدأ القياس",
+      "body": "اختبار البيرميامتر البئري يقيس التصريف في حالة الاستقرار من بئر غير مبطنة يُحفظ منسوب الماء فيها ثابتًا. وهو مستخدم في المكتب منذ سنوات لهذا الغرض.",
+      "source_ref": "كود 75 · §III.14 · ص 13",
+      "quote": "The test consists of determining the steady-state outflow of water from an uncased well in which the water surface is maintained at constant elevation.",
+      "quote_form": "verbatim",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "13",
+        "image": "docs/quote-visual-evidence/usbr75-p13.png",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+      }
+    },
+    {
+      "unit_id": "V14.3.005",
+      "type": "concept",
+      "title": "كيف يُثبَّت المنسوب: خزان ٥٠ جالون وصمام طفو",
+      "body": "تثبيت المنسوب يتم بصمام يحرّكه طفو داخل البئر، والصمام على خزان سعة ٥٠ جالونًا، فيبقى منسوب الماء في البئر ثابتًا أثناء القياس. والبئر تُحفر بالأوجر وتُردم حتى منسوب التشغيل برمل منفذ يمنع انهيارها.",
+      "source_ref": "كود 75 · §III.14 · ص 13",
+      "quote": "the float actuates a valve on a 50-gallon drum reservoir; thus, a constant water level in the well can be maintained.",
+      "quote_form": "verbatim",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "13",
+        "image": "docs/quote-visual-evidence/usbr75-p13.png",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+      }
+    },
+    {
+      "unit_id": "V14.3.006",
+      "type": "check",
+      "title": "إجراء الاختبار: قياس الحجوم ثم حساب المعامل من المنحنيات",
+      "body": "أثناء الاختبار تُسجَّل أحجام الماء المصروفة إلى البئر في فترات زمنية مقيسة، ويُحسب معدل التصريف عند ثبات الداخل. ومن هذه البيانات وأبعاد البئر والمنحنيات المُعدَّة سلفًا يُستخرج معامل النفاذية للتربة.",
+      "source_ref": "كود 75 · §III.15 · ص 15",
+      "quote": "During a test the volumes of water discharged into the well in measured time intervals are recorded, and a rate of discharge is calculated when the inflow becomes constant.",
+      "quote_form": "verbatim",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "15",
+        "image": "docs/quote-visual-evidence/usbr75-p15.png",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+      }
+    },
+    {
+      "unit_id": "V14.3.007",
+      "type": "concept",
+      "title": "طريقة البرك هي الأدق والمعتمدة",
+      "body": "طريقة البرك هي أدق طريقة معروفة وممكن الاعتماد عليها في تحديد التسرب. تعزل سدود أو حواجز مؤقتة مانعة للماء مقطعًا من القناة، ويُحجز الماء بين السدين، ويُقاس معدل هبوط سطح الماء مع الزمن.",
+      "source_ref": "كود 75 · §III.15 · ص 15",
+      "quote": "The ponding method is the most accurate and dependable method of determining seepage now known.",
+      "quote_form": "verbatim",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "15",
+        "image": "docs/quote-visual-evidence/usbr75-p15.png",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+      }
+    },
+    {
+      "unit_id": "V14.3.008",
+      "type": "concept",
+      "title": "وحدة القياس: قدم مكعب لكل قدم مربع رطب كل ٢٤ ساعة",
+      "body": "الفقد يُعبَّر عنه بحجم الماء المفقود لكل قدم مربع من المساحة المبللة في ٢٤ ساعة، ويُكتب مختصرًا cfd. الهبوط المقيس مع الأبعاد الفيزيائية للمقطع المحجوز هو ما يعطي الفقد بهذه الوحدة. وقليل من القيم يُعبَّر عنها بنسبة مئوية لكل ميل، وهي غير قابلة للمقارنة المباشرة بهذه الوحدة.",
+      "source_ref": "كود 75 · §III.15 · ص 15",
+      "quote": "the seepage loss in cubic feet per square foot of wetted area per 24 hours",
+      "quote_form": "verbatim",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "15",
+        "image": "docs/quote-visual-evidence/usbr75-p15.png",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+      }
+    },
+    {
+      "unit_id": "V14.3.009",
+      "type": "concept",
+      "title": "نسخة البرك المعدلة: إضافة ماء لثبات المنسوب",
+      "body": "في نسخة معدلة من طريقة البرك يُضاف ماء إلى البركة للحفاظ على منسوب ثابت. الحجم المضاف المقيس بدقة يُعتبر مساويًا لفقد التسرب، والزمن المنقضي يحدد معدل الفقد. وتُصبح قياسات التبخر ضرورية حين تكون الفواقد منخفضة والتبخر سريعًا، خصوصًا عند مقارنة التسرب قبل التبطين وبعده.",
+      "source_ref": "كود 75 · §III.15 · ص 15",
+      "quote": "A modification of the ponding method consists of adding water to the pond to maintain a constant water surface elevation.",
+      "quote_form": "verbatim",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "15",
+        "image": "docs/quote-visual-evidence/usbr75-p15.png",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+      }
+    },
+    {
+      "unit_id": "V14.3.010",
+      "type": "concept",
+      "title": "الداخل-الخارج: دقته بدقة القياسات نفسها",
+      "body": "طريقة الداخل-الخارج تعتمد على قياسات عند طرفي المقطع العلوي والسفلي، وهي ليست أدق من هذه القياسات نفسها. تُقاس الكميات الداخلة والخارجة بدقة ويُنسب الفرق إلى التسرب، باستخدام هدارات أو فلومات معايرة أو عوّامات.",
+      "source_ref": "كود 75 · §III.15 · ص 15",
+      "quote": "The inflow-outflow method utilizes measurements at the upstream and downstream ends of the reach being studied and is no more accurate than these measurements.",
+      "quote_form": "verbatim",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "15",
+        "image": "docs/quote-visual-evidence/usbr75-p15.png",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+      }
+    },
+    {
+      "unit_id": "V14.3.011",
+      "type": "number",
+      "title": "التبخر: أقل من ربع واحد بالمئة من التصرف عادة",
+      "body": "في التشغيل العادي للقناة يُعد فقد التبخر مهملًا. ويُقتبس عن فورتييه أن فقد الماء بالتبخر صغير بالمقارنة بحجم التصرف المنقول، ويبلغ في المتوسط أقل من ربع واحد بالمئة من التصرف. لكن في قياسات التسرب قد يصير التبخر عاملًا مهمًا حين تكون الفواقد نفسها صغيرة.",
+      "source_ref": "كود 75 · §III.15 · ص 15",
+      "quote": "less than one-fourth of one percent of the flow",
+      "quote_form": "verbatim",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "15",
+        "image": "docs/quote-visual-evidence/usbr75-p15.png",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+      }
+    },
+    {
+      "unit_id": "V14.3.012",
+      "type": "concept",
+      "title": "مقياس التسرب: كوب وكيس ماء وأنبوب مرن",
+      "body": "مقياس التسرب نسخة معدلة من البيرميامتر ذي المنسوب الثابت، مصمم للعمل تحت الماء. يتكون من كوب مانع للماء يوضع على قاع القناة، متصل بأنبوب بلاستيكي بكيس ماء مرن. يمر الماء من الكيس إلى الكوب ثم يتسرب خلال مساحة القاع المحجوزة بالكوب.",
+      "source_ref": "كود 75 · §III.15 · ص 16",
+      "quote": "It consists of a watertight seepage cup connected by a plastic tube to a flexible water bag.",
+      "quote_form": "verbatim",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "16",
+        "image": "docs/quote-visual-evidence/usbr75-p16.png",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+      }
+    },
+    {
+      "unit_id": "V14.3.013",
+      "type": "concept",
+      "title": "مقياس التسرب ليس دقيقًا — وظيفته تحديد المواضع",
+      "body": "مقياس التسرب لا يُعتبر وسيلة دقيقة لقياس فقد التسرب. قيمته الأساسية في تحديد الأماكن التقريبية التي يزيد فيها الفقد، وإذا أُجريت القياسات على مسافات قصيرة داخل المقطع أعطت مؤشرًا أفضل على معدل الفقد المتوسط.",
+      "source_ref": "كود 75 · §III.15 · ص 16",
+      "quote": "The seepage meter is not considered an accurate means of measuring seepage loss. Its main value lies in determining approximate locations of relatively high seepage losses.",
+      "quote_form": "verbatim",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "16",
+        "image": "docs/quote-visual-evidence/usbr75-p16.png",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+      }
+    },
+    {
+      "unit_id": "V14.3.014",
+      "type": "concept",
+      "title": "حدود الاستخدام: المقياس للمبطن الترابي فقط، والبرك للاثنين",
+      "body": "مقياس التسرب يمكن استخدامه أثناء التشغيل العادي، لكنه محصور في القنوات غير المبطنة أو المبطنة بالتراب. أما البرك والداخل-الخارج فيصلحان للمبطنة وغير المبطنة. والبرك يصلح للمقاطع القصيرة، بينما يحتاج الداخل-الخارج مقطعًا طويلًا بما يكفي لظهور فواقد قابلة للقياس.",
+      "source_ref": "كود 75 · §III.15 · ص 16",
+      "quote": "their use is restricted to unlined or earth-lined canals, whereas ponding and inflow-outflow methods can be used in either lined or unlined canals",
+      "quote_form": "verbatim",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "16",
+        "image": "docs/quote-visual-evidence/usbr75-p16.png",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+      }
+    },
+    {
+      "unit_id": "V14.3.015",
+      "type": "rule",
+      "title": "طريقة البرك تحتاج إيقاف القناة عن التشغيل",
+      "body": "طريقة البرك تشترط إخراج القناة من التشغيل أثناء الاختبار، فتناسب المناطق التي يكون الري فيها موسميًا. ويمكن تنفيذها في غير الموسم، مع الحذر من القياس في درجات حرارة منخفضة جدًا أو ظروف تختلف اختلافًا كبيرًا عن ظروف موسم التشغيل.",
+      "source_ref": "كود 75 · §III.15 · ص 16",
+      "quote": "Since the ponding method of determining seepage requires that the canal be taken out of operation during the tests, this method is best adapted to localities where irrigation is seasonal in nature.",
+      "quote_form": "verbatim",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "16",
+        "image": "docs/quote-visual-evidence/usbr75-p16.png",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+      }
+    },
+    {
+      "unit_id": "V14.3.016",
+      "type": "concept",
+      "title": "اثنا عشر عاملًا تؤثر في التسرب",
+      "body": "تفسير نتائج اختبارات التسرب يحتاج معرفة العوامل المؤثرة فيه. العوامل الرئيسية اثنا عشر: طبيعة المادة التي تمر بها القناة بما فيها النفاذية، وترسيب الطمي، وعمق الماء في القناة، ومدى المساحة المبللة، وتدفق ماء التسرب الداخل، وموقع منسوب الماء الأرضي بالنسبة للقناة، ونسبة الهواء المحتجز في التربة، وسرعة الجريان، وفعل الشعرية والجاذبية، وحرارة التربة والماء، وميل الأرض العمودي على اتجاه القناة، وكيمياء التربة والماء.",
+      "source_ref": "كود 75 · §III.16 · ص 16",
+      "quote": "Interpretation of the results of tests of seepage from a canal requires a knowledge of the factors affecting it.",
+      "quote_form": "verbatim",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "16",
+        "image": "docs/quote-visual-evidence/usbr75-p16.png",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+      }
+    },
+    {
+      "unit_id": "V14.3.017",
+      "type": "number",
+      "title": "معدل الفقد ليس مؤشرًا موثوقًا على الضرر",
+      "body": "على نظام North Platte كانت فواقد التسرب المقيسة منخفضة نسبيًا، وأقصاها بطريقة البرك ٠٫٨٦ cfd، مع أن مساحات كثيرة ملاصقة للقناة كانت متغدقة بالماء. هذا يوضح أن معدل الفقد ليس دائمًا مؤشرًا موثوقًا على احتمال الضرر.",
+      "source_ref": "كود 75 · §III.17 · ص 23",
+      "quote": "all seepage losses measured on the North Platte system were relatively low (maximum by ponding 0.86 cfd), although many areas adjacent to the canal were water-logged",
+      "quote_form": "verbatim",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "23",
+        "image": "docs/quote-visual-evidence/usbr75-p23.png",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+      }
+    },
+    {
+      "unit_id": "V14.3.018",
+      "type": "number",
+      "title": "Fraint-Kern: نفس معدل الفقد للترابي والخرساني، لكن المقطع أكبر",
+      "body": "في قناة Fraint-Kern كانت معدلات التسرب نحو ٠٫٠٧ cfd لكل من التبطين الترابي والخرساني، والتبطينان عمرهما أقل من ثلاث سنوات وحالتهما ممتازة. ولأن مقاومة السطح مختلفة، فإن القناة المبطنة بالتراب يجب أن تكون أكبر مقطعًا من الخرسانية لنفس السعة، ومساحتها المبللة لكل قدم طول أكبر، فكان معدل فقد الماء أكبر بنحو ٣٠ بالمئة في القناة الترابية.",
+      "source_ref": "كود 75 · §III.17 · ص 23",
+      "quote": "The seepage rates were about 0.07 cfd for both earth and concrete.",
+      "quote_form": "verbatim",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "23",
+        "image": "docs/quote-visual-evidence/usbr75-p23.png",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+      }
+    },
+    {
+      "unit_id": "V14.3.019",
+      "type": "number",
+      "title": "تكلفة اختبارات البرك: من ١٢٥٠ إلى ٣٠٠٠٠ دولار",
+      "body": "اختبارات التسرب نادرًا ما تُجرى في القنوات الكبيرة بسبب التكلفة: في قناة Fraint-Kern بلغت التكلفة الكلية نحو ٣٠٬٠٠٠ دولار لإنشاء السدود وإزالتها وضخ الماء وأخذ القياسات وما يتصل بها في ٣ أميال من القناة. أما الشائع فهو قنوات بعرض قاع من ٦ إلى ١٦ قدمًا، وتتراوح التكلفة فيها من ١٬٢٥٠ إلى ٢٬٥٠٠ دولار شاملة تحليل البيانات والتقرير..",
+      "source_ref": "كود 75 · §III.17 · ص 23",
+      "quote": "Ponding tests are more commonly made in canals with bottom widths from 6 to 16 feet, for which size range the cost may vary from $1,250 to $2,500 including analysis of data and report.",
+      "quote_form": "verbatim",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "23",
+        "image": "docs/quote-visual-evidence/usbr75-p23.png",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+      },
+      "value_currency_note": "دولار ١٩٧٦ — بلا مؤشر تحديث منشور"
+    },
+    {
+      "unit_id": "V14.3.020",
+      "type": "example",
+      "title": "قناة Courtland: من ٠٫٦٩ إلى أقل من ٠٫٠١ cfd بعد الدمك",
+      "body": "في قناة Courtland كان معدل التسرب قبل الدمك ٠٫٦٩ cfd، وبعد دمك قاع القناة أقل من ٠٫٠١ cfd. والقياسات اللاحقة أظهرت انخفاضًا واضحًا في معدل التسرب مع نقص عمق الماء: عند عمق ٨٫٥ قدم كان ١٫٢١ قبل الدمك و١٫٠٦ بعده بانخفاض ١٢ بالمئة، وعند ٤٫٥ قدم كان ٠٫٥٥ و٠٫٣٧ بانخفاض ٣٣ بالمئة.",
+      "source_ref": "كود 75 · §III.17 · ص 23",
+      "quote": "The seepage rate before compaction as measured with seepage meters was 0.69 cfd and after compaction less than 0.01 cfd.",
+      "quote_form": "verbatim",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "23",
+        "image": "docs/quote-visual-evidence/usbr75-p23.png",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+      }
+    },
+    {
+      "unit_id": "V14.3.021",
+      "type": "number",
+      "title": "قناة Franklin: ٠٫٠٣ إلى ٠٫٠٩ cfd ولا تدهور مع العمر",
+      "body": "في قناة Franklin نُفِّذت بركتان داخل مقاطع مبطنة بالتراب المدموك منذ سنوات، وكان الغرض معرفة هل تنقص فاعلية التبطين مع العمر. تراوحت معدلات البرك بين ٠٫٠٣ و٠٫٠٩ cfd، وهذه المعدلات لا تشير إلى حدوث أي تدهور في التبطين.",
+      "source_ref": "كود 75 · §III.17 · ص 26",
+      "quote": "Ponding rates range from 0.03 to 0.09 cfd. These rates do not indicate that any deterioration of the lining had taken place.",
+      "quote_form": "verbatim",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "26",
+        "image": "docs/quote-visual-evidence/usbr75-p26.png",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+      }
+    },
+    {
+      "unit_id": "V14.3.022",
+      "type": "concept",
+      "title": "أربع طرق لاستخدام المتبعات في كشف التسرب",
+      "body": "استخدام المتبعات في كشف التسرب وقيساه له أربع صور: إضافة متبع يبقى معلقًا أو ذائبًا ويُلتقط أو يُمتص في منطقة أقصى تسرب ثم مسح الجوانب والقاع لكشف معدلات الرشح النسبية، أو إضافة متبع ذائب يُقاس تركيزه وزمن وصوله عند نقطة رصد بعيدة، أو وضع المتبع في بئر قريب وقياس تخفيفه أو حركته لأسفل، أو قياس الداخل والخارج بدقة وحساب الفرق.",
+      "source_ref": "كود 75 · §III.17 · ص 26",
+      "quote": "Four possible methods of using tracers in the detection and measurement of seepage loss have been considered",
+      "quote_form": "verbatim",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "26",
+        "image": "docs/quote-visual-evidence/usbr75-p26.png",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+      }
+    },
+    {
+      "unit_id": "V14.3.023",
+      "type": "concept",
+      "title": "نتائج المتبعات: الكلوريد أفضل، والتريتيوم غير عملي",
+      "body": "لم يوجد متبع مثالي يغطي مدى واسعًا من ظروف الحقل. الأصباغ العضوية تُكتشف بتراكيز منخفضة لكنها شديدة القابلية للامتصاص، والفلوريسين الصودي صالح في ظروف محدودة. وأيون الكلوريد وُجد أفضل من كثير من المتبعات في الاختبارات المعملية إذا لم ينشأ تيار كثافة. والتريتيوم، وهو نظير الهيدروجين المشع، لم يظهر كمتتبع عملي للماء الأرضي في حدود المعرفة وقتها، ولأجل التكلفة العالية لإجراءات الكشف.",
+      "source_ref": "كود 75 · §III.18 · ص 27",
+      "quote": "The chloride ion was found superior to many other tracers in laboratory studies if no density current was induced.",
+      "quote_form": "verbatim",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "27",
+        "image": "docs/quote-visual-evidence/usbr75-p27.png",
+        "note": "الصفحة ٢٧ مطبوعة ومقروءة بالعين؛ العمود الأيسر، الفقرة الثانية"
+      }
+    },
+    {
+      "unit_id": "V14.3.024",
+      "type": "concept",
+      "title": "الطرق الجيوفيزيائية الثلاث غير صالحة والمقاومة الكهربية مشكلة تفسير",
+      "body": "من الطرق الجيوفيزيائية، لم تُعتبر الطريقة الجاذبية والمغناطيسية والانكسار السيزمي صالحة، بينما قدّمت طريقة المقاومة الكهربية مشكلات في التفسير. وقد رُكِّز على المتبعات لأنها تعطي مؤشرًا كميًا على سرعة حركة الماء الأرضي.",
+      "source_ref": "كود 75 · §III.18 · ص 27",
+      "quote": "Among the geophysical methods the gravitational method, the magnetic method, and the seismic refraction method were not believed applicable; and the electrical resistivity method presented problems of interpretation.",
+      "quote_form": "verbatim",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "27",
+        "image": "docs/quote-visual-evidence/usbr75-p27.png",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+      }
+    },
+    {
+      "unit_id": "V14.3.025",
+      "type": "concept",
+      "title": "التسجيل الكهربي للقنوات: المقاومة الأقل تدل على تسرب",
+      "body": "التسجيل الكهربي للقنوات يقيس المقاومة الكهربية والجهد الطبيعي للمواد على طول القاع والجوانب. المواد المبللة من حصى ورمال أو غرين وطين لها مقاومة كهربية أقل من نفس المواد جافة، فالمناطق ذات المقاومة المنخفضة قد تدل على وجود تسرب.",
+      "source_ref": "كود 75 · §III.18 · ص 28",
+      "quote": "If these materials are wet gravel and sand or wet silt and clay, they will have a lower electrical resistance than when they are dry. Low-resistance zones may thus indicate seepage.",
+      "quote_form": "verbatim",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "28",
+        "image": "docs/quote-visual-evidence/usbr75-p28.png",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+      }
+    },
+    {
+      "unit_id": "V14.3.026",
+      "type": "number",
+      "title": "التسجيل الكهربي: ١٦ ميلًا في يوم عمل واحد",
+      "body": "في أول تسجيل كهربي لقناة مملوءة بالماء، أُجري على ٧ أميال من القنوات في مشروع Central Valley وشمل مقاطع مختارة من قنوات Madera وContra Costa وDelta Mendota وFraint-Kern. وحين يكتمل تطوير المعدة يمكن تسجيل ١٦ ميلًا من القناة في يوم عمل من ٨ ساعات، وبتكلفة ووقت أقل من أي طريقة أخرى متاحة وقتها.",
+      "source_ref": "كود 75 · §III.18 · ص 28",
+      "quote": "Sixteen miles of canal can be logged in an 8-hour day.",
+      "quote_form": "verbatim",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "28",
+        "image": "docs/quote-visual-evidence/usbr75-p28.png",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على نسخة USBR 75 المطابقة بالبصمة"
+      }
+    }
+  ]
 }

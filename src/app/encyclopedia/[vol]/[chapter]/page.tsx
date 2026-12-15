@@ -303,6 +303,11 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
             {c.body ? (
               <p className="mt-2 whitespace-pre-line text-[15px] leading-[1.9] text-ink">{iso(c.body)}</p>
             ) : null}
+            {c.value_currency_note ? (
+              <p className="mt-2 inline-block rounded-full border border-line bg-surface-2 px-2 py-0.5 text-[10px] font-bold text-muted" data-currency-note="1">
+                {iso(c.value_currency_note)}
+              </p>
+            ) : null}
             {quoteOf(v.v, ch.key, c.id) ? (
               <details className="mt-2 rounded-lg border border-line bg-surface px-3 py-2 text-[12px] leading-6 text-muted" data-original-quote="1">
                 <summary className="cursor-pointer font-bold text-ink">الاقتباس الأصلي من المصدر</summary>

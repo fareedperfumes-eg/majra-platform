@@ -325,7 +325,7 @@ export type EncCardType = "concept" | "rule" | "number" | "example" | "mistake" 
 export type EncCardDerivation = "source" | "inference" | "advisory" | "authored";
 /** derivation: من أين جاء مضمون البطاقة — نص الوثيقة، أو استنتاج فريق المنصة، أو إرشاد منه.
  *  duplicate_of: معرّف البطاقة اللي نفس المضمون بيتكرر معاها في فصل تاني. */
-export type EncCard = { id: string; type: EncCardType; type_original?: string; title: string; body: string; figure?: string; derivation?: EncCardDerivation; duplicate_of?: string; needs_source?: string; computed_value?: string; chat_source?: { date: string; href: string } };
+export type EncCard = { id: string; type: EncCardType; type_original?: string; title: string; body: string; figure?: string; derivation?: EncCardDerivation; duplicate_of?: string; needs_source?: string; computed_value?: string; chat_source?: { date: string; href: string }; value_currency_note?: string };
 export type EncChapterMeta = { key: string; order: number; titleAr: string; titleEn: string; count: number };
 export type EncVolume = { v: number; titleAr: string; titleEn: string; chapters: EncChapterMeta[] };
 
