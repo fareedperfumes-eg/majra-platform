@@ -739,7 +739,7 @@ function clauseRef(ref) {
     const before = r.slice(0, i).replace(/[·,،;؛\s]+$/g, "").trim();
     return hasDoc(before) && hasNum(r.slice(i + 1));
   }
-  const marker = r.match(/(الجدول|جدول|الأشكال|الشكل|شكل)/);
+  const marker = r.match(/(الجدول|جدول|الأشكال|الشكل|شكل|\bTables?\b|\bFigures?\b|\bFig\.?|\bSections?\b|\bSec\.?|\bParagraphs?\b|\bPara\.?)/);
   if (marker) {
     const before = r.slice(0, marker.index).replace(/[·,،;؛\s]+$/g, "").trim();
     return hasDoc(before) && hasNum(r.slice(marker.index + marker[0].length));

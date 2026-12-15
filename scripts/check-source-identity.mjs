@@ -137,7 +137,7 @@ function clauseRefIdentity(sr) {
   const hasNum = (t) => /[A-Za-z0-9٠-٩]/.test(t);
   const i = r.indexOf("§");
   if (i >= 0) return hasDoc(r.slice(0, i).replace(/[·,،;؛\s]+$/g, "").trim()) && hasNum(r.slice(i + 1));
-  const mk = r.match(/(الجدول|جدول|الأشكال|الشكل|شكل)/);
+  const mk = r.match(/(الجدول|جدول|الأشكال|الشكل|شكل|\bTables?\b|\bFigures?\b|\bFig\.?|\bSections?\b|\bSec\.?|\bParagraphs?\b|\bPara\.?)/);
   if (mk) return hasDoc(r.slice(0, mk.index).replace(/[·,،;؛\s]+$/g, "").trim()) && hasNum(r.slice(mk.index + mk[0].length));
   return false;
 }
