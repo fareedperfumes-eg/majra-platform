@@ -88,7 +88,7 @@
     },
     {
       "unit_id": "V9.8.010",
-      "type": "rule",
+      "type": "concept",
       "title": "معنى الحد الصحي",
       "body": "الحد الصحي هو التركيز الذي لا يؤدي استهلاك الماء عنده طوال العمر إلى خطر صحي ملحوظ. هذا تعريف مبني على مدى العمر، لا على قياس لحظي.",
       "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 190 · الباب 8 — Chemical aspects",
