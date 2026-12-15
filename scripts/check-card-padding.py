@@ -80,7 +80,14 @@ for path in sorted(glob.glob(os.path.join(CARDS, "*", "*", "cards.json"))):
                 if any(n.startswith(s) for s in starts):
                     warns.append(f"{uid}|start|{raw[:90].strip()}")
             for i in range(len(sents)):
+                # ١٥ ديسمبر ٢٠٢٦: صفوف الجداول القصيرة («L=2000 m, S=0.01» و«S=0.02») بتتقارن
+                # وتطلع «حشو» وهي أرقام مختلفة. الحشو جملة متكررة، والجملة أقل من ٨ كلمات
+                # مش جملة — بتتخطى. V8.5.152 كان الإيجاب الكاذب الوحيد في الشجرة.
+                if len(sents[i][1].split()) < 8:
+                    continue
                 for j in range(i + 1, len(sents)):
+                    if len(sents[j][1].split()) < 8:
+                        continue
                     if jaccard(sents[i][1], sents[j][1]) > SIM:
                         hits.append(f"{uid}|dup|{sents[i][0][:70].strip()}")
 
