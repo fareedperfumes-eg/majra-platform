@@ -1,6 +1,6 @@
 {
  "generated_from": "content/encyclopedia/*/*/cards.json",
- "head_sha": "a2fd69dbac5c579a712aeab0e06fb22b4deae263",
+ "head_sha": "0e5b80444a65b2ac9919107f6a9f5c7aec742fb7",
  "total": 10846,
  "parsed": 7956,
  "not_document": 2773,
@@ -26544,7 +26544,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.9.001",
+   "card_id": "V15.6.005",
    "volume": "v15",
    "chapter": "ch06",
    "source_ref": "كود 171 · §4.8.3 · ص 164",
@@ -26557,7 +26557,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.9.002",
+   "card_id": "V15.6.006",
    "volume": "v15",
    "chapter": "ch06",
    "source_ref": "كود 171 · §4.8.3 · Figure 7-8 · ص 164",
@@ -26622,7 +26622,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.11.001",
+   "card_id": "V15.8.003",
    "volume": "v15",
    "chapter": "ch08",
    "source_ref": "كود 171 · Appendix D-4 · ص 265",
@@ -26635,7 +26635,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.11.002",
+   "card_id": "V15.8.004",
    "volume": "v15",
    "chapter": "ch08",
    "source_ref": "كود 171 · Appendix D-5 · ص 271",
@@ -26648,7 +26648,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.11.003",
+   "card_id": "V15.8.005",
    "volume": "v15",
    "chapter": "ch08",
    "source_ref": "كود 171 · Appendix D-6 · ص 277",
@@ -26661,7 +26661,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.11.004",
+   "card_id": "V15.8.006",
    "volume": "v15",
    "chapter": "ch08",
    "source_ref": "كود 171 · Table 7-7 · ص 163 · §7 · ص 156",
@@ -26674,7 +26674,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.11.005",
+   "card_id": "V15.8.007",
    "volume": "v15",
    "chapter": "ch08",
    "source_ref": "كود 171 · USBR Desalting Handbook for Planners · Appendix A · ص 237",
@@ -26687,7 +26687,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.11.006",
+   "card_id": "V15.8.008",
    "volume": "v15",
    "chapter": "ch08",
    "source_ref": "كود 171 · §9 · Table 9-6b · ص 203",

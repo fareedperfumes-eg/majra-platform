@@ -56,7 +56,7 @@ const SRC_NAMES = (() => {
   } catch { return new Map(); }
 })();
 // arithmetic_on_page_data = حساب على أرقام مكتوبة في الصفحة نفسها (مش استنتاج ومش اقتباس) — بيتحسب مش متحقّق.
-const DERIVATIONS = new Set(["source", "inference", "advisory", "authored", "arithmetic_on_page_data"]);
+const DERIVATIONS = new Set(["source", "inference", "advisory", "authored", "arithmetic_on_page_data", "unit_conversion"]);
 let bad = 0;
 const fail = (m) => {
   console.error(`✗ ${m}`);

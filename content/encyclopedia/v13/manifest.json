@@ -25,8 +25,8 @@
     "table",
     "worked-example"
   ],
-  "chapter_count": 9,
-  "card_count": 186,
+  "chapter_count": 10,
+  "card_count": 230,
   "chapters": [
     {
       "order": 1,
@@ -90,6 +90,13 @@
       "count": 21,
       "title_ar": "التشغيل والصيانة والقياس",
       "path": "ch09/"
+    },
+    {
+      "order": 10,
+      "file": "ch10/cards.json",
+      "count": 44,
+      "title_ar": "قياس مياه الري — الأجهزة والدقة والأخطاء",
+      "path": "ch10/"
     }
   ],
   "note": "المجلد ١٣ مش معروض على المنصة قبل كده. كل بطاقة باقتباس حرفي إنجليزي من الصفحة، ومؤكَّد بصريًا من صورة الصفحة."
