@@ -7,7 +7,6 @@
 // وسقف مش حيطة: الدين القديم متسجّل في docs/rule-obligation-wording-baseline.txt،
 // والبوابة بتفشّل البطاقة الجديدة بس، وبتنزل بالرقم لوحدها لما حد يصلّح.
 import fs from "node:fs";
-import { contentFp } from "./lib/content-fp.mjs";
 import { parseCsvLine } from "./lib/csv.mjs";
 import path from "node:path";
 import crypto from "node:crypto";
@@ -32,6 +31,11 @@ const BASELINE = "docs/rule-obligation-wording-baseline.txt";
 // مفيش توسيع تاني: أي حاجة مش إلزام صريح بتتغيّر وسومها لـconcept، مش البوابة.
 const OBLIGATION = /يجب|توجب|تشترط|يلزم|تلزم|لا يجوز|يمنع|مسموح|(?:ال)?حد\s*(?:ال)?أقصى|(?:ال)?حد\s*(?:ال)?أدنى|شرط|لا\s*يزيد|لا\s*يقل|لا\s*تزيد|لا\s*تقل|استخدم[^.]{0,60}\sلا\s|من الضروري|ينبغي|لابد|لا بد|(?:تقرر|تحدد|تعلن|تحذر|تفرض|تنص)\s+الوثيقة|تعلن\s+الوثيقة\s+سياسة|(?:^|[\s؛،.])(?:اكتب|سجّل|اذكر)\s|لا\s*(?:ي|ت)[\u064B-\u0652]?خلط|لا\s*(?:ي|ت)[\u064B-\u0652]?نقل|على\s*الأقل|على\s*الأكثر|(?:^|[\s؛،.])(?:تأكد|تحقق|راجع|احسب)\s|(?:ي|ت)حتاج\s*إلى/;
 
+// ١٥ ديسمبر ٢٠٢٦: «جديد» يعني الصياغة (type + title + body) اتغيّرت، مش أي حقل. تصحيح إسناد
+// (source_ref · verified_by · info_on_page) كان بيخلّي بطاقة قديمة «جديدة» وبيطلّع إنذار كاذب.
+function wordingFp(c) {
+  return crypto.createHash("sha1").update(JSON.stringify({ type: "rule", title: c.title || "", body: c.body || "" })).digest("hex").slice(0, 16);
+}
 const vols = fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) => /^v\d+$/.test(d));
 const offenders = [];
 const byVol = new Map();
@@ -50,7 +54,7 @@ for (const v of vols.sort((a, b) => Number(a.slice(1)) - Number(b.slice(1)))) {
       // ١٥ ديسمبر ٢٠٢٦: الإلزام ممكن يكون مكتوب في العنوان («لا تقل عن … ولا تزيد على …»)
       // والمتن يشرحه — البوابة بتقرا صياغة البطاقة كلها، عنوان + متن، مش المتن لوحده.
       if (OBLIGATION.test(`${c.title || ""} ${c.body || ""}`)) continue;
-      offenders.push({ id: c.unit_id, fp: contentFp(c) });
+      offenders.push({ id: c.unit_id, fp: wordingFp(c) });
       byVol.set(v, (byVol.get(v) || 0) + 1);
     }
   }
@@ -91,7 +95,7 @@ if (!base.length) {
   process.exit(0);
 }
 if (fresh.length) {
-  console.log(`FAIL · بطاقة rule جديدة بلا كلمة إلزام: ${fresh.slice(0, 12).join(" · ")}${fresh.length > 12 ? ` … و${fresh.length - 12}` : ""}`);
+  console.log(`FAIL · بطاقة rule جديدة بلا كلمة إلزام: ${fresh.slice(0, 40).join(" · ")}${fresh.length > 40 ? ` … و${fresh.length - 40}` : ""}`);
   console.log(`  السؤال قبل التصليح: فيه حاجة بتتحصّل لو القارئ خالف البطاقة؟ لو لأ، الوسم الصح concept مش rule.`);
   console.log(`RESULT: FAIL (new ${fresh.length}) (${SELF} on commit ${commit()} · checker ${sha()})`);
   process.exit(1);
