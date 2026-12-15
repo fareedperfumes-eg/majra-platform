@@ -53,9 +53,9 @@ export default function LibraryPage() {
             عندنا مكتوب كده صريح
           </p>
           <p className="mt-2 text-[12px]">
-            <Link href={`/library/cards/`} className="font-bold text-accent-strong hover:underline">
+            <a href={`${BASE}/library/cards/`} className="font-bold text-accent-strong hover:underline">
               بطاقات المصادر الهندسية — {ar(libraryCards.length)} بطاقة مقتبسة من وثائق مفهرسة
-            </Link>
+            </a>
           </p>
         </div>
         {seriesGroups.map((g) => (

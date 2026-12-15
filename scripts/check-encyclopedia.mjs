@@ -1309,6 +1309,27 @@ if (!SOURCED) { notes.push(`نوع الفصل: ${CHAPTER_TYPE} — بنود ٤ �
     }
   }
 }
+// البند ١٥: مفتاح الفصل في cards.json هو اللي بيحدد مسار الصفحة — لازم يطابق اسم المجلد.
+// عيب ٩ في DEFECTS.md: ch04–ch09 في v13 كان فيها "04" بدل "ch04"، والبناء نجح،
+// والصفحات كانت هتتولد على مسار غلط من غير ما أي بوابة تقول حاجة.
+{
+  const mism = [];
+  const volRoot = path.join(process.cwd(), "content/encyclopedia");
+  for (const dir of fs.readdirSync(volRoot).sort()) {
+    if (!/^v\d+$/.test(dir)) continue;
+    const vdir = path.join(volRoot, dir);
+    if (!fs.statSync(vdir).isDirectory()) continue;
+    for (const ch of fs.readdirSync(vdir).sort()) {
+      const f = path.join(vdir, ch, "cards.json");
+      if (!fs.existsSync(f)) continue;
+      let d;
+      try { d = JSON.parse(fs.readFileSync(f, "utf8")); } catch { continue; }
+      if (d.chapter !== undefined && String(d.chapter) !== ch) mism.push(`${dir}/${ch}→«${d.chapter}»`);
+    }
+  }
+  if (mism.length) bad(15, `مفتاح الفصل مش مطابق لاسم المجلد — بيكسر مسار الصفحة: ${mism.slice(0, 8).join(" · ")}${mism.length > 8 ? ` … و${mism.length - 8}` : ""}`);
+  else ok(15, "مفتاح الفصل في كل cards.json مطابق لاسم المجلد (مسار الصفحة سليم)");
+}
 // عدّاد الطريق اللي بيعدّي بالتفرّد: لازم يتقال بالرقم، وإلا القبول اللي اتوسّع بيبقى مخفي.
 if (autoResolvedIds.length || uniqueButIncomplete)
   console.log(`تفرّد الصفحة: ${autoResolvedIds.length} استشهاد عدّى لأن الصفحة المطبوعة بتقع في صف واحد · منهم ${uniqueButIncomplete} في كود فيه جزء بلا صف مقيس (التفرّد محسوب على المقيس وحده)`);
