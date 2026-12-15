@@ -389,7 +389,11 @@ export async function ChapterView({ vNum, chapter }: { vNum: number; chapter: st
                     {k > 0 ? " · " : null}
                     {g.ltr ? (
                       <span className="num" dir="ltr">
-                        {g.t}
+                        {/* ١٥ ديسمبر ٢٠٢٦: أقواس عربية جوه استشهاد لاتيني (زي «§V-5-2 (أ)(ب)») بتتقلب
+                            في العرض ثنائي الاتجاه. كل مجموعة أقواس عربية بتتعزل في bdi فترجع لترتيبها. */}
+                        {g.t.split(/(\([^()]*[\u0600-\u06FF][^()]*\))/g).map((part, pi) =>
+                          /\([^()]*[\u0600-\u06FF][^()]*\)/.test(part) ? <bdi key={pi}>{part}</bdi> : <span key={pi}>{part}</span>
+                        )}
                       </span>
                     ) : (
                       g.t
