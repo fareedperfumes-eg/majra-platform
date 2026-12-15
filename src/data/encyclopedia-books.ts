@@ -1,22 +1,19 @@
-/** موسوعات المجالات: ترتيب قراية فوق المجلدات. يدوي (مش مولَّد). البطاقات ومعرّفاتها ما بتتحركش.
+/** موسوعات المجالات: ترتيب قراية فوق المجلدات. المصدر content/encyclopedia/books.json (يدوي). البطاقات ومعرّفاتها ما بتتحركش.
  *  الترتيب قرار محتوى (١٥ ديسمبر ٢٠٢٦) بالمعنى، مش بترتيب المجلد. فصل v15/ch10 (٠ بطاقة) مستبعد ومعلن في docs/known-failures.csv. */
 export type EncBookChapter = { v: number; key: string; id: string };
 export type EncBook = { slug: string; titleAr: string; titleEn: string; chapters: EncBookChapter[] };
 
-const order: [number, string][] = [
-  [4, "ch00"], [4, "ch01"], [4, "ch02"], [15, "ch09"], [15, "ch01"], [15, "ch11"],
-  [15, "ch02"], [15, "ch03"], [15, "ch04"], [15, "ch05"], [15, "ch06"], [15, "ch12"],
-  [4, "ch03"], [15, "ch07"], [15, "ch08"], [4, "ch05"], [4, "ch04"], [4, "ch06"],
-];
+import booksJson from "../../content/encyclopedia/books.json";
 
-export const encyclopediaBooks: EncBook[] = [
-  {
-    slug: "desalination",
-    titleAr: "موسوعة التحلية",
-    titleEn: "Desalination Encyclopedia",
-    chapters: order.map(([v, key], i) => ({ v, key, id: `ch${String(i + 1).padStart(2, "0")}` })),
-  },
-];
+export const encyclopediaBooks: EncBook[] = booksJson.books.map((b) => ({
+  slug: b.slug,
+  titleAr: b.titleAr,
+  titleEn: b.titleEn,
+  chapters: b.chapters.map((s, i) => {
+    const [v, key] = s.split("/");
+    return { v: Number(v), key, id: `ch${String(i + 1).padStart(2, "0")}` };
+  }),
+}));
 
 export function bookBySlug(slug: string): EncBook | undefined {
   return encyclopediaBooks.find((b) => b.slug === slug);

@@ -19,6 +19,15 @@ import { notMeasured } from "./lib/gate.mjs";
 const ROOT = process.cwd();
 const OUT = path.join(ROOT, "out/encyclopedia");
 const ENC = path.join(ROOT, "content/encyclopedia");
+// فصل جوّا موسوعة: صفحته القانونية /encyclopedia/<book>/chNN/ (صفحة المجلد القديمة بقت تحويل). نفس البطاقات بتتقاس.
+const BOOKS = (() => { try { return JSON.parse(fs.readFileSync(path.join(ENC, "books.json"), "utf8")).books || []; } catch { return []; } })();
+function bookPage(vol, ch) {
+  for (const b of BOOKS) {
+    const i = b.chapters.indexOf(`${vol.replace(/^v/, "")}/${ch}`);
+    if (i >= 0) return path.join(OUT, b.slug, `ch${String(i + 1).padStart(2, "0")}`, "index.html");
+  }
+  return path.join(OUT, vol, ch, "index.html");
+}
 const EXTERNAL_REF = /^كود\s+\d+\s+·\s+ص\s+/;
 
 const decode = (s) =>
@@ -105,7 +114,7 @@ function chapters() {
       const f = path.join(ENC, vol, ch, "cards.json");
       if (!fs.existsSync(f)) continue;
       const doc = JSON.parse(fs.readFileSync(f, "utf8"));
-      out.push({ vol, ch, cards: doc.cards || [], movedOut: doc.moved_out || [], page: path.join(OUT, vol, ch, "index.html") });
+      out.push({ vol, ch, cards: doc.cards || [], movedOut: doc.moved_out || [], page: bookPage(vol, ch) });
     }
   }
   return out;
