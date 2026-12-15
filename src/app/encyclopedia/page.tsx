@@ -18,6 +18,10 @@ function topicCount(t: (typeof encyclopediaTopics)[number]): string {
 
 export default function EncyclopediaIndex() {
   const newest = [...volumes].sort((a, b) => b.v - a.v)[0];
+  // العدد من البيانات مش من عدّ المعروض: المجال = موضوع حالته core، والملاحق (appendix)
+  // قسم مرجعي مش مجال. السطر كان مكتوب «التسعة» بالأيد والبلوك بيعرض ١١ مدخل.
+  const domainTopics = encyclopediaTopics.filter((t) => t.status === "core");
+  const appendixTopics = encyclopediaTopics.filter((t) => t.status === "appendix");
   return (
     <div className="space-y-10">
       <header>
@@ -33,13 +37,14 @@ export default function EncyclopediaIndex() {
           className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-line bg-surface-2 px-4 py-3 transition hover:border-accent"
         >
           <span className="text-[13px] font-bold text-ink">
-            المجالات التسعة: كل مجال وبابه في دوسة واحدة — واللي مش موجود مكتوب عليه كده، مش باب
-            بيدوس على فاضي
+            المجالات {ar(domainTopics.length)}: كل مجال وبابه في دوسة واحدة — واللي مش موجود مكتوب
+            عليه كده، مش باب بيدوس على فاضي
+            {appendixTopics.length ? ` · والملاحق (${ar(appendixTopics.length)}) باب مستقل مش مجال` : ""}
           </span>
           <span className="num font-mono text-[11px] text-accent-strong">خريطة المجالات ←</span>
         </Link>
         <Link
-          href="/encyclopedia/v9/"
+          href={`/encyclopedia/v${newest.v}/`}
           className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-accent bg-accent-soft/40 px-4 py-3 transition hover:border-line-strong"
         >
           <span className="text-[13px] font-bold text-ink">
