@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import { NumberField } from "@/components/ui/NumberField";
 import { ResultStat } from "@/components/ui/ResultStat";
 import {
+  RESIDENTIAL_TIERS,
   consumptionFromReadings,
   leakRateFromVolume,
   leakVolumes,
@@ -151,8 +152,9 @@ export function BillCalculator() {
           />
         </div>
 
-        <p className="mt-3 rounded-md border border-line bg-surface-2 px-3 py-2 font-mono text-[11px] leading-6 text-muted" dir="ltr">
-          الاستهلاك = (قراية الشهر ده − قراية الشهر اللي فات) × {ar(1000)} لتر
+        <p className="mt-3 rounded-md border border-line bg-surface-2 px-3 py-2 text-[11px] leading-6 text-muted">
+          المعادلة: قراية الشهر ده ناقص قراية الشهر اللي فات، والفرق ده هو استهلاكك بالمتر المكعب.
+          وبعدين بيتحوّل لترات بالضرب في ألف.
         </p>
       </section>
 
@@ -200,12 +202,13 @@ export function BillCalculator() {
             <div className="mt-4 grid gap-3 sm:grid-cols-3">
               <ResultStat label="قيمة استهلاك المياه" value={formatNum(bill.total, 2)} unit="جنيه" emphasis />
               <ResultStat label="سعر المتر الزيادة" value={formatNum(bill.marginalPrice, 2)} unit="جنيه/م³" />
-              <ResultStat label="واقف في الشريحة" value={ar(bill.tierNumber)} unit={`من ${ar(bill.slices.length)}`} />
+              <ResultStat label="واقف في الشريحة" value={ar(bill.tierNumber)} unit={`من ${ar(RESIDENTIAL_TIERS.length)}`} />
             </div>
 
-            <p className="mt-3 rounded-md border border-line bg-surface-2 px-3 py-2 font-mono text-[11px] leading-6 text-muted" dir="ltr">
-              قيمة المياه = (١٠ × 2.00) + (١٠ × 3.00) + (١٠ × 4.00) + (الباقي × 4.50)
-            </p>
+            <p className="mt-3 rounded-md border border-line bg-surface-2 px-3 py-2 text-[11px] leading-6 text-muted">
+          المعادلة: أمتار كل شريحة مضروبة في سعر مترها، ومجموع الشرائح هو قيمة المياه. الجدول فوق
+          بيوريك الضرب ده سطر سطر.
+        </p>
           </>
         ) : (
           <p className="mt-4 rounded-md border border-dashed border-line bg-surface-2 px-4 py-6 text-center text-[12px] text-muted">
@@ -348,8 +351,9 @@ export function BillCalculator() {
           </p>
         )}
 
-        <p className="mt-3 rounded-md border border-line bg-surface-2 px-3 py-2 font-mono text-[11px] leading-6 text-muted" dir="ltr">
-          السرعة = الحجم (مل) ÷ {ar(1000)} ÷ الزمن (ثانية) · الشهر = السرعة × {ar(86400)} × {ar(30)} ÷ {ar(1000)}
+        <p className="mt-3 rounded-md border border-line bg-surface-2 px-3 py-2 text-[11px] leading-6 text-muted">
+          المعادلة: الحجم مقسوم على الزمن يدّي السرعة باللتر في الثانية، والسرعة مضروبة في ثواني اليوم
+          وفي أيام الشهر ومقسومة على ألف تدّي المتر المكعب في الشهر.
         </p>
       </section>
     </div>
