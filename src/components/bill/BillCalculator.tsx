@@ -6,6 +6,7 @@ import { ResultStat } from "@/components/ui/ResultStat";
 import {
   OFFICIAL_POINTS,
   consumptionFromReadings,
+  leakCost,
   leakRateFromVolume,
   leakVolumes,
   waterValue,
@@ -67,9 +68,14 @@ export function BillCalculator() {
     const volumes = leakVolumes(leakRate);
     if (!volumes.ok) return null;
 
-    const money = priceValue === null ? null : volumes.data.cubicMetresPerMonth * priceValue;
+    const money = priceValue === null ? null : leakCost(volumes.data, priceValue);
 
-    return { rate: leakRate, ...volumes.data, money };
+    return {
+      rate: leakRate,
+      ...volumes.data,
+      monthlyMoney: money && money.ok ? money.data.monthly : null,
+      annualMoney: money && money.ok ? money.data.annual : null,
+    };
   }, [leakRate, priceValue]);
 
   return (
@@ -167,7 +173,7 @@ export function BillCalculator() {
             onChange={setPrice}
             min="0"
             step="0.01"
-            hint="من فاتورتك: المبلغ ÷ عدد الأمتار. سيبه فاضي لو مش عارفه."
+            hint="من فاتورتك: بند المياه بس (من غير صرف ورسوم) ÷ عدد الأمتار. ده متوسط تقديري، مش سعر المتر الزيادة."
           />
           <ResultStat
             label="قيمة المياه على سعرك"
@@ -180,7 +186,7 @@ export function BillCalculator() {
         {waterCost === null ? (
           <p className="mt-3 rounded-md border border-dashed border-line bg-surface-2 px-4 py-4 text-[12px] leading-6 text-muted">
             اكتب سعر المتر فوق، وهتلاقي هنا قيمة المياه. ولو مش عارف سعرك، تحت فيه أرقام الحاسبة
-            الرسمية للشركة، وفي آخر الصفحة رابطها تحسب عليه استهلاكك بالظبط.
+            الرسمية للشركة، وفي آخر الصفحة رابطها بتدّيك تقدير الشركة.
           </p>
         ) : null}
 
@@ -210,13 +216,13 @@ export function BillCalculator() {
               <tbody>
                 {OFFICIAL_POINTS.map((point) => (
                   <tr key={point.cubicMetres} className="border-b border-line/70 last:border-0">
-                    <td data-label="الاستهلاك" className="num px-3 py-2.5 font-mono text-[12px] text-ink" dir="ltr">
+                    <td data-label="الاستهلاك" className="num px-3 py-2.5 text-[12px] text-ink" dir="ltr">
                       {formatNum(point.cubicMetres, 0)} m³
                     </td>
-                    <td data-label="قيمة المياه" className="num px-3 py-2.5 font-mono text-[12px] text-muted" dir="ltr">
+                    <td data-label="قيمة المياه" className="num px-3 py-2.5 text-[12px] text-muted" dir="ltr">
                       {formatNum(point.water, 2)} EGP
                     </td>
-                    <td data-label="إجمالي الفاتورة" className="num px-3 py-2.5 font-mono text-[12px] text-muted" dir="ltr">
+                    <td data-label="إجمالي الفاتورة" className="num px-3 py-2.5 text-[12px] text-muted" dir="ltr">
                       {point.total === null ? "—" : `${formatNum(point.total, 2)} EGP`}
                     </td>
                   </tr>
@@ -328,9 +334,9 @@ export function BillCalculator() {
           <ResultStat label="في الشهر" value={leak ? formatNum(leak.cubicMetresPerMonth, 2) : "—"} unit="m³" emphasis />
           <ResultStat
             label="على سعرك"
-            value={leak && leak.money !== null ? formatNum(leak.money, 2) : "—"}
+            value={leak && leak.monthlyMoney !== null ? formatNum(leak.monthlyMoney, 2) : "—"}
             unit="جنيه/شهر"
-            emphasis={leak !== null && leak.money !== null}
+            emphasis={leak !== null && leak.monthlyMoney !== null}
           />
         </div>
 
@@ -341,12 +347,13 @@ export function BillCalculator() {
               <span className="font-mono" dir="ltr">{formatNum(leak.cubicMetresPerMonth, 2)}</span> متر مكعب في الشهر،
               يعني <span className="font-mono" dir="ltr">{formatNum(leak.cubicMetresPerYear, 1)}</span> متر في السنة.
             </p>
-            {leak.money !== null ? (
+            {leak.monthlyMoney !== null ? (
               <p>
                 • على سعر المتر اللي كتبته ({formatNum(priceValue ?? 0, 2)} جنيه)، التسريب بيكلفك{" "}
-                <span className="font-mono" dir="ltr">{formatNum(leak.money, 2)}</span> جنيه في الشهر، يعني{" "}
-                <span className="font-mono" dir="ltr">{formatNum(leak.money * 12, 2)}</span> جنيه في السنة.
-                وده تقديري: لو التسريب بيعدّي بيك لشريحة أعلى، الزيادة الحقيقية أكبر.
+                <span className="font-mono" dir="ltr">{formatNum(leak.monthlyMoney, 2)}</span> جنيه في الشهر،
+                و<span className="font-mono" dir="ltr">{formatNum(leak.annualMoney ?? 0, 2)}</span> جنيه في السنة
+                على نفس الحجم السنوي (الشهر محسوب {ar(30)} يوم والسنة {ar(365)}، فالسنة مش الشهر ×{" "}
+                {ar(12)}). وده تقديري: لو التسريب نقلك لشريحة أعلى، التكلفة الفعلية ممكن تختلف.
               </p>
             ) : (
               <p>

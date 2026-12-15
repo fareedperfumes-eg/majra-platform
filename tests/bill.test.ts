@@ -4,6 +4,7 @@ import {
   OFFICIAL_POINTS,
   consumptionFromReadings,
   leakAtPressure,
+  leakCost,
   leakRateFromVolume,
   leakVolumes,
   meterError,
@@ -146,5 +147,27 @@ describe("نقاط الحاسبة الرسمية", () => {
     const water = OFFICIAL_35_BREAKDOWN[0].amount;
     expect(water).toBeCloseTo(175, 9);
     expect(water / 332.5).toBeLessThan(0.6);
+  });
+});
+
+describe("تكلفة التسريب", () => {
+  it("السنة على الحجم السنوي (365 يوم)، مش الشهر × 12 (360 يوم)", () => {
+    const volumes = leakVolumes(200 / 1000 / 60);
+    expect(volumes.ok).toBe(true);
+    if (!volumes.ok) return;
+    const cost = leakCost(volumes.data, 3);
+    expect(cost.ok).toBe(true);
+    if (!cost.ok) return;
+    // 8.64 م³/شهر × 3 = 25.92 · 105.12 م³/سنة × 3 = 315.36 (مش 25.92 × 12 = 311.04)
+    expect(cost.data.monthly).toBeCloseTo(25.92, 9);
+    expect(cost.data.annual).toBeCloseTo(315.36, 9);
+    expect(Math.abs(cost.data.annual - cost.data.monthly * 12)).toBeGreaterThan(1);
+  });
+
+  it("سعر سالب مرفوض", () => {
+    const volumes = leakVolumes(0.01);
+    expect(volumes.ok).toBe(true);
+    if (!volumes.ok) return;
+    expect(leakCost(volumes.data, -1).ok).toBe(false);
   });
 });
