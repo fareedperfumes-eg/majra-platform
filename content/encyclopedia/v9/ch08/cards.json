@@ -21,8 +21,9 @@
       "title": "القبول جزء من الجودة لا زينة عليها",
       "body": "الماء الذي يُرفض شكله أو طعمه أو رائحته يدفع الناس إلى مصدر آخر أقل أمانًا. لذلك يُتعامل مع العكارة واللون والطعم كأسباب حقيقية لفقد الثقة في المصدر، لا كتفاصيل تجميلية.",
       "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 237 · الباب 10 — Acceptability aspects",
-      "verified_by": "unverified",
-      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)"
+      "verified_by": "pdf_layer",
+      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)",
+      "info_on_page": "ص 237 — قُرئت طبقة النص: «Water that is aesthetically unacceptable will undermine the confidence of consumers, will lead to complaints and, more importantly, could lead to the use of water from sources that are less safe.»"
     },
     {
       "unit_id": "V9.8.003",
@@ -30,8 +31,9 @@
       "title": "حد قبول: العكارة ٤ وحدات قياس عكارة",
       "body": "الماء الذي لا تتجاوز عكارته ٤ وحدات قياس عكارة لا تُرى عكارته بالعين، وما زاد عن ذلك يُرى. هذا حد قبول تعبيري عن المظهر، وليس حدًّا صحيًّا.",
       "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 246 · الباب 10 — Acceptability aspects",
-      "verified_by": "unverified",
-      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)"
+      "verified_by": "pdf_layer",
+      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)",
+      "info_on_page": "ص 246 — قُرئت طبقة النص: «Below 4 NTU, turbidity can be detected only using instruments, but at 4 NTU and above, a milky-white, muddy, red-brown or black suspension can be visible.»"
     },
     {
       "unit_id": "V9.8.004",
@@ -39,8 +41,9 @@
       "title": "قيمة تشغيلية: ٠٫٥ و٠٫٢ وحدة قبل التعقيم وفي المتوسط",
       "body": "في الإمدادات الكبيرة يُطلب أن تكون العكارة أقل من ٠٫٥ وحدة قبل التعقيم، وبمتوسط لا يزيد على ٠٫٢ وحدة. هذان رقمان تشغيليان لضمان فعالية التعقيم، وليسا حدًّا صحيًّا.",
       "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 246 · الباب 10 — Acceptability aspects",
-      "verified_by": "unverified",
-      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)"
+      "verified_by": "pdf_layer",
+      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)",
+      "info_on_page": "ص 246 — قُرئت طبقة النص: «should be able to achieve 0.5 NTU before disinfection at all times and average 0.2 NTU or less» (في جملة الإمدادات البلدية الكبيرة)."
     },
     {
       "unit_id": "V9.8.005",
@@ -48,8 +51,9 @@
       "title": "العكارة مؤشر على خلل في المصدر أو الشبكة",
       "body": "العكارة نفسها قد لا تحمل خطرًا صحيًّا مباشرًا، لكنها مؤشر على وجود جزيئات تحمي الأحياء الدقيقة أو على خلل في المصدر أو في الشبكة. لذلك تُقرأ كإنذار تشغيلي.",
       "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 246–247 · الباب 10 — Acceptability aspects",
-      "verified_by": "unverified",
-      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)"
+      "verified_by": "pdf_layer",
+      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)",
+      "info_on_page": "ص 246–247 — قُرئت طبقة النص: العكارة تبدأ في ص 246 («Turbidity can be caused by poor source water quality, poor treatment…») وتكمّل في ص 247: «could reflect significant faults or breaches in distribution systems»، وقبلها «may indicate the presence of hazardous chemical and microbial contaminants»."
     },
     {
       "unit_id": "V9.8.006",
@@ -57,8 +61,9 @@
       "title": "مثال · بئر ماء صافٍ يعكر بعد التخزين",
       "body": "بئر في مياه جوفية لا هوائية يعطي ماءً صافيًا بلا لون عند الضخ، ويحمل حديدًا حرًّا بتركيزات عدة ملغم/لتر. بعد التخزين يتلامس الماء مع الهواء فيتأكسد الحديد ويظهر اللون والعكارة. القراءة الصحيحة: المشكلة ليست في العينة لحظة السحب، بل في التغيّر بعدها.",
       "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 244 · الباب 10 — Acceptability aspects",
-      "verified_by": "unverified",
-      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)"
+      "verified_by": "pdf_layer",
+      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)",
+      "info_on_page": "ص 244 — قُرئت طبقة النص: «Anaerobic groundwater may contain ferrous iron at concentrations up to several milligrams per litre without discoloration or turbidity… On exposure to the atmosphere, however, the ferrous iron oxidizes to ferric iron, giving an objectionable reddish-brown colour to the water.»"
     },
     {
       "unit_id": "V9.8.007",
@@ -66,8 +71,9 @@
       "title": "حد قبول: كبريتيد الهيدروجين ٠٫٠٥–٠٫١ ملغم/لتر",
       "body": "عند هذا المدى تبدأ رائحة «البيض الفاسد» في الماء. التصنيف: حد قبول سببه الرائحة، ولا حد صحيًّا مشتقًّا لهذه المادة.",
       "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 244 · الباب 10 — Acceptability aspects",
-      "verified_by": "unverified",
-      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)"
+      "verified_by": "pdf_layer",
+      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)",
+      "info_on_page": "ص 244 — قُرئت طبقة النص: «The taste and odour thresholds of hydrogen sulfide in water are estimated to be between 0.05 and 0.1 mg/l» و«a health-based guideline value has not been derived for this compound»."
     },
     {
       "unit_id": "V9.8.008",
@@ -100,8 +106,9 @@
       "title": "القيمة المؤقتة تُكتب بحرفها",
       "body": "في الجداول قيم مؤقتة، وتُعلَّم بحرف. والمعاني مختلفة: (P) مؤقت بسبب عدم يقين في قاعدة البيانات الصحية، و(A) مؤقت لأن القيمة المحسوبة أقل من مستوى القياس الممكن، و(T) مؤقت لأن القيمة المحسوبة أقل مما يمكن الوصول إليه بالمعالجة العملية. فنقل قيمة مؤقتة كأنها نهائية خطأ، وقراءة (P) كأنها قيد قياس خطأ آخر.",
       "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 192 · الباب 8 — Chemical aspects",
-      "verified_by": "unverified",
-      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)"
+      "verified_by": "pdf_layer",
+      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)",
+      "info_on_page": "ص 192 — قُرئت طبقة النص: حواشي جدول 8.9 تعرّف (A) و(P) و(T) بنفس المعاني الثلاثة المكتوبة في البطاقة، وتضيف أن A وP وT كلها «provisional guideline value»."
     },
     {
       "unit_id": "V9.8.012",
@@ -109,8 +116,9 @@
       "title": "حد صحي: الكروم ٠٫٠٥ ملغم/لتر",
       "body": "قيمة الكروم في جدول المواد ذات المنشأ الطبيعي ٥٠ ميكروغرام/لتر أي ٠٫٠٥ ملغم/لتر، وهي حد صحي. وللزرنيخ والفلورايد بطاقتاهما، فلا تُجمع ثلاث مواد في بطاقة رقم واحدة.",
       "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 192 · الباب 8 — Chemical aspects",
-      "verified_by": "unverified",
-      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)"
+      "verified_by": "pdf_layer",
+      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)",
+      "info_on_page": "ص 192 — قُرئت طبقة النص: في جدول 8.9 سطر Chromium بالقيمتين «50» ميكروغرام/لتر و«0.05» ملغم/لتر مع حاشية «For total chromium»."
     },
     {
       "unit_id": "V9.8.013",
@@ -118,8 +126,9 @@
       "title": "ما لا حد صحي له في جدول واحد",
       "body": "الجدول المخصص لما لا حد صحي له يضم المواد الذائبة الكلية، والعسرة، والأس الهيدروجيني، والحديد، والكلوريد، والكبريتات، والصوديوم. غياب الحد هنا مقصود وليس نقصًا في البيانات.",
       "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 191 · الباب 8 — Chemical aspects",
-      "verified_by": "unverified",
-      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)"
+      "verified_by": "pdf_layer",
+      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)",
+      "info_on_page": "ص 191 — قُرئت طبقة النص: جدول 8.8 (مواد طبيعية بلا حد صحي) يضم Chloride · Hardness · Hydrogen sulfide · Iron · pH · Potassium · Sodium · Sulfate · Total dissolved solids، وكلها بحاشية «Not of health concern at levels found in drinking-water»."
     },
     {
       "unit_id": "V9.8.014",
@@ -127,8 +136,9 @@
       "title": "جدول منفصل لما يأتي من الزراعة",
       "body": "المواد ذات الأصل الزراعي — ومنها النترات والنتريت — لها جدول خاص. الرقم يُقرأ من هذا الجدول، لا من جدول المواد الطبيعية.",
       "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 198 · الباب 8 — Chemical aspects",
-      "verified_by": "unverified",
-      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)"
+      "verified_by": "pdf_layer",
+      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)",
+      "info_on_page": "ص 198 — قُرئت طبقة النص: «Table 8.14 Guideline values for chemicals from agricultural activities that are of health significance in drinking-water» وفيها Nitrate (as NO3−) 50 mg/l وNitrite (as NO2−) 3 mg/l."
     },
     {
       "unit_id": "V9.8.015",
@@ -152,8 +162,9 @@
       "title": "ما تعنيه المواد الذائبة الكلية",
       "body": "المواد الذائبة الكلية مجموع ما يحمله الماء ذائبًا. أثرها المباشر على المستخدم ليس الطعم وحده: التركيزات العالية تسبب ترسيبًا زائدًا في المواسير والسخانات والغلايات والأجهزة المنزلية.",
       "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 246 · الباب 10 — Acceptability aspects",
-      "verified_by": "unverified",
-      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)"
+      "verified_by": "pdf_layer",
+      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)",
+      "info_on_page": "ص 246 — قُرئت طبقة النص: «The presence of high levels of TDS may also be objectionable to consumers, owing to excessive scaling in water pipes, heaters, boilers and household appliances.»"
     },
     {
       "unit_id": "V9.8.018",
@@ -161,8 +172,9 @@
       "title": "حد القبول في الطعم: ٦٠٠ ملغم/لتر",
       "body": "نوع الحد: قبول. ماء بمواد ذائبة كلية أقل من نحو ٦٠٠ ملغم/لتر يُعد طعمه مقبولًا عمومًا. والماء يصبح غير مستساغ بدرجة واضحة ومتزايدة فوق نحو ١٠٠٠ ملغم/لتر.",
       "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 246 · الباب 10 — Acceptability aspects",
-      "verified_by": "unverified",
-      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)"
+      "verified_by": "pdf_layer",
+      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)",
+      "info_on_page": "ص 246 — قُرئت طبقة النص: «The palatability of water with a total dissolved solids (TDS) level of less than about 600 mg/l is generally considered to be good; drinking-water becomes significantly and increasingly unpalatable at TDS levels greater than about 1000 mg/l.»"
     },
     {
       "unit_id": "V9.8.019",
@@ -170,8 +182,9 @@
       "title": "لا حد صحي للمواد الذائبة الكلية",
       "body": "نوع الحد: لا حد صحي. المواد الذائبة الكلية مصنّفة ضمن ما لا يُسبب قلقًا صحيًا عند المستويات الموجودة في مياه الشرب، ويحيل أثرها إلى القبول لا إلى الصحة.",
       "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 246 · الباب 8 — Chemical aspects",
-      "verified_by": "unverified",
-      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)"
+      "verified_by": "pdf_layer",
+      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)",
+      "info_on_page": "ص 246 — قُرئت طبقة النص: «No health-based guideline value for TDS has been proposed (see sections 8.5.1 and 12.1).» (وتصنيفها في جدول 8.8 على ص 191: «Not of health concern at levels found in drinking-water».)"
     },
     {
       "unit_id": "V9.8.020",
@@ -179,8 +192,9 @@
       "title": "رقم المواد الذائبة يُكتب كأنه حد صحي",
       "body": "أكثر خطأ متوقع في هذا البند: بطاقة أو جدول يقول «الحد ١٠٠٠ ملغم/لتر» بلا نوع الحد. الرقم هنا عتبة قبول في الطعم، لا حدًّا صحيًّا، وخلطهما يجعل القارئ يظن أن ما فوقه خطر صحي وهو ليس كذلك.",
       "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 246 · الباب 10 — Acceptability aspects",
-      "verified_by": "unverified",
-      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)"
+      "verified_by": "pdf_layer",
+      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)",
+      "info_on_page": "ص 246 — قُرئت طبقة النص: الرقمان 600 و1000 ملغم/لتر مكتوبان كعتبتَي طعم («palatability» و«unpalatable»)، والصفحة تنص صريحًا «No health-based guideline value for TDS has been proposed» — فالرقم عتبة قبول لا حد صحي."
     },
     {
       "unit_id": "V9.8.021",
@@ -188,8 +202,9 @@
       "title": "الوحدة التي تُكتب بها",
       "body": "المواد الذائبة الكلية تُكتب بملغم/لتر. ووحدة «جزء في المليون» تُستخدم في تقارير قديمة، وهي في الماء قريبة من ملغم/لتر، لكن الخلط بين الوحدتين في جدول واحد يجعل الأرقام غير قابلة للمقارنة.",
       "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 246 · الباب 10 — Acceptability aspects",
-      "verified_by": "unverified",
-      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)"
+      "verified_by": "pdf_layer",
+      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)",
+      "info_on_page": "ص 246 — قُرئت طبقة النص: الوحدة المستخدمة في النص هي mg/l («a total dissolved solids (TDS) level of less than about 600 mg/l»)، والبطاقة تذكر أن «جزء في المليون» صيغة تقارير قديمة قريبة منها."
     },
     {
       "unit_id": "V9.8.022",
@@ -332,8 +347,9 @@
       "title": "الأس الهيدروجيني معامل تشغيلي",
       "body": "الأس الهيدروجيني من أهم معاملات الجودة التشغيلية، وأثره المباشر على المستهلك قليل. قيمته تُقرأ لفهم سلوك المعالجة والشبكة.",
       "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 245 · الباب 10 — Acceptability aspects",
-      "verified_by": "unverified",
-      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)"
+      "verified_by": "pdf_layer",
+      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)",
+      "info_on_page": "ص 245 — قُرئت طبقة النص: «Although pH usually has no direct impact on consumers, it is one of the most important operational water quality parameters.»"
     },
     {
       "unit_id": "V9.8.036",
@@ -341,8 +357,9 @@
       "title": "قيمة تشغيلية: الأس الهيدروجيني أقل من ٨ للكلورة الفعالة",
       "body": "لكي يكون التعقيم بالكلور فعالًا، يُفضَّل أن يكون الأس الهيدروجيني أقل من ٨. الرقم هنا شرط تشغيلي للتعقيم.",
       "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 245 · الباب 10 — Acceptability aspects",
-      "verified_by": "unverified",
-      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)"
+      "verified_by": "pdf_layer",
+      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)",
+      "info_on_page": "ص 245 — قُرئت طبقة النص: «For effective disinfection with chlorine, the pH should preferably be less than 8»."
     },
     {
       "unit_id": "V9.8.037",
@@ -350,8 +367,9 @@
       "title": "قيمة تشغيلية: ٧ أو أقل يزيد احتمال التآكل",
       "body": "الماء الذي يقترب أسّه الهيدروجيني من ٧ أو ينزل تحته أكثر عرضة لأن يكون مسببًا للتآكل في المواسير والتوصيلات المنزلية.",
       "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 245 · الباب 10 — Acceptability aspects",
-      "verified_by": "unverified",
-      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)"
+      "verified_by": "pdf_layer",
+      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)",
+      "info_on_page": "ص 245 — قُرئت طبقة النص: «however, lower-pH water (approximately pH 7 or less) is more likely to be corrosive»."
     },
     {
       "unit_id": "V9.8.038",
@@ -359,8 +377,9 @@
       "title": "الأس الهيدروجيني يُضبط عند دخول الماء إلى الشبكة",
       "body": "الضبط لا يقتصر على لحظة المعالجة. الأس الهيدروجيني للماء الداخل إلى شبكة التوزيع يجب أن يُضبط لتقليل تآكل المواسير.",
       "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 245 · الباب 10 — Acceptability aspects",
-      "verified_by": "unverified",
-      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)"
+      "verified_by": "pdf_layer",
+      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)",
+      "info_on_page": "ص 245 — قُرئت طبقة النص: «The pH of the water entering the distribution system must be controlled to minimize the corrosion of water mains and pipes in household water systems.»"
     },
     {
       "unit_id": "V9.8.039",
@@ -368,8 +387,9 @@
       "title": "لماذا لا حد صحي للأس الهيدروجيني",
       "body": "الأس الهيدروجيني لا يُظهر أثرًا صحيًّا مباشرًا عند القيم المعتادة، ولذلك لا يُدرج كحد صحي. إدراجه في جدول ما لا حد له ليس إهمالًا بل تصنيفًا.",
       "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 245 · الباب 10 — Acceptability aspects",
-      "verified_by": "unverified",
-      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)"
+      "verified_by": "pdf_layer",
+      "quote_removed": "ترخيص NC/SA — القاعدة: مفيش نص منقول. السجل نفسه بيقول values only (قرار ١٥ ديسمبر ٢٠٢٦)",
+      "info_on_page": "ص 245 — قُرئت طبقة النص: الصفحة تشرح أثر الأس الهيدروجيني على التعقيم والتآكل و«The optimum pH required will vary in different supplies… but it is usually in the range 6.5–8.5»، ولا تذكر أي حد صحي مشتق منه — وهو ما يطابق تصنيفه في جدول 8.8 على ص 191."
     },
     {
       "unit_id": "V9.8.040",
