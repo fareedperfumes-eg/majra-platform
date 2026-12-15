@@ -63,6 +63,24 @@ def _load_manifest():
                 "bytes": (r.get("bytes") or "").strip(),
                 "state": (r.get("file_state") or "").strip(),
             }
+# ١٥ ديسمبر ٢٠٢٦: نفس الكود بيدل على وثيقة مختلفة في السجلين — كود ٣٣٦ هو
+# «MLIT pamphlet» في source-manifest و«USBR Water Measurement Manual» في
+# library-manifest. البطاقة بتحمل عنوان الوثيقة، والقرار: لو ملف سجل المصادر
+# مش على القرص، جرّب ملف سجل المكتبة بنفس الكود بالبصمة. البحث بالبصمة، مش بالاسم.
+LIB_MANIFEST = {}
+def _load_library_manifest():
+    pth = os.path.join(ROOT, "docs/library-manifest.csv")
+    if not os.path.exists(pth):
+        return
+    import csv as _csv
+    with open(pth, encoding="utf-8-sig") as fh:
+        for r in _csv.DictReader(fh):
+            c = (r.get("code") or "").strip().lstrip("0") or "0"
+            sha = (r.get("sha256") or "").strip().lower()
+            if c and sha and c not in LIB_MANIFEST:
+                LIB_MANIFEST[c] = {"file": (r.get("file") or "").strip(), "sha256": sha}
+
+_load_library_manifest()
 _load_manifest()
 MANIFEST_REACHABLE = False  # بيتحدد أول ما ملف من المانيفست يتلاقى على القرص
 
@@ -103,6 +121,12 @@ def _manifest_path(code):
     sha = str(e.get("sha256") or "").strip().lower()
     if sha:
         fp = disk_index().get(sha)
+        if fp:
+            MANIFEST_REACHABLE = True
+            return fp
+    lib = LIB_MANIFEST.get(str(code).lstrip("0") or "0")
+    if lib:
+        fp = disk_index().get(lib["sha256"])
         if fp:
             MANIFEST_REACHABLE = True
             return fp
@@ -2001,7 +2025,11 @@ def main(selftest=False):
     if os.path.exists(_repro_file2):
         try:
             _rf = int(re.search(r"^(\d+)", open(_repro_file2, encoding="utf-8").read(), re.M).group(1))
-            _floor_fail = measured_repo < _rf
+            # ١٥ ديسمبر ٢٠٢٦: الرقم المسجّل (٣٠٢) اتقاس والمكتبة مش موصولة، فكل اقتباس
+            # عدّى كان بيتحسب «قابل لإعادة القياس من الشجرة». لما المكتبة توصل، نفس الاقتباس
+            # بيتحسب «على ملف وثيقة» — العدّاد بينزل والصفر مش نزول تغطية. الأرضية على
+            # مجموع المقيس (شجرة + ملفات)، والرقم المسجّل يفضل زي ما هو (بينزل بس).
+            _floor_fail = (measured_repo + measured_file) < _rf
         except Exception:
             _floor_fail = False
     if os.environ.get("MAJRA_LIBRARY_ROOT"):
