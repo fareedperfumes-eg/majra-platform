@@ -167,8 +167,13 @@ for (const s of samples.partPage) console.log(`   ↪ extract باب-صفحة: $
 for (const b of failMm.slice(0, 8)) console.log(`   ✗ ${b}`);
 for (const b of failNt.slice(0, 8)) console.log(`   ✗ ${b}`);
 
-const pageFile = path.join(ROOT, "src/app/encyclopedia/[vol]/[chapter]/page.tsx");
-const pageUsesLib = fs.existsSync(pageFile) && /page-edition/.test(fs.readFileSync(pageFile, "utf8"));
+// ١٥ ديسمبر ٢٠٢٦: جسم الفصل اتنقل لـChapterView (موسوعة التحلية بتعرض نفس البطاقات على مسار تاني)،
+// فالبوابة بتقيس الملف اللي بيرسم البطاقة فعلًا + صفحة المجلد. المطلوب: العلامة تفضل معروضة للطالب.
+const pageFiles = [
+  path.join(ROOT, "src/components/encyclopedia/ChapterView.tsx"),
+  path.join(ROOT, "src/app/encyclopedia/[vol]/[chapter]/page.tsx"),
+];
+const pageUsesLib = pageFiles.some((f) => fs.existsSync(f) && /page-edition/.test(fs.readFileSync(f, "utf8")));
 if (!pageUsesLib) console.log(`   ✗ الصفحة مش بتستورد scripts/lib/page-edition.mjs — العلامة مش بتتعرض للطالب`);
 const fails = (pageUsesLib ? 0 : 1) + stat.mmPageBare + stat.ntPageBare + failNt.filter((f) => f.kind === "json").length;
 console.log(`RESULT: ${fails ? "FAIL" : "OK"} · ${stat.scanned} بطاقة في ${watched.length} وثيقة محظورة · FAIL ${fails} (mm ${stat.mmPageBare} · no-text/extract ${stat.ntPageBare}) · مسموح ${stat.mmPageSection + stat.mmPageFlagged + stat.ntPageFlagged + stat.partPage} (mm قسم ${stat.mmPageSection} · معلّم ${stat.mmPageFlagged + stat.ntPageFlagged} · باب-صفحة ${stat.partPage})`);
