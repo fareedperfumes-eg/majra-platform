@@ -532,31 +532,6 @@ for (const row of srcManifest.slice(1)) {
   if (!code) continue;
   manifestSha.set(code, new Set([String(row[SHA_COL] || "").trim().toLowerCase(), String(row[SHA_HIST_COL] || "").trim().toLowerCase()].filter(Boolean)));
 }
-// ١٥ ديسمبر ٢٠٢٦: نفس الكود بيدل على وثيقة مختلفة في السجلين (٣٣٦ = MLIT pamphlet في
-// source-manifest وUSBR Water Measurement Manual في library-manifest). فلتر الإزاحة كان
-// بيرمي الـ١٤ صف المقيسة لكود ٣٣٦ لأن بصمتها في السجل التاني، فالفصل اتقال عليه
-// «إزاحة مش قابلة للتمثيل». الشرط نفسه: البصمة لازم تكون مسجّلة لنفس الكود — في أي سجل.
-{
-  const libRaw = parseCsv(path.join(root, "docs/library-manifest.csv"));
-  const libHead = (libRaw[0] || []).map((x) => String(x).trim());
-  const libCode = libHead.indexOf("code"), libSha = libHead.indexOf("sha256");
-  // الشرط مضيّق عن قصد: البصمة بتضاف من سجل المكتبة **بس للكود اللي ملفه في سجل المصادر
-  // مش موجود على القرص**. غير كده المانيفست هو الحكم زي ما كان (توسيع أوسع من ده خلّى
-  // v9/ch05 · ch06 · ch09 يتحوّلوا أحمر في نفس التشغيلة).
-  const offState = (srcManifest[0] || []).map((x) => String(x).trim()).indexOf("file_state");
-  const onDisk = new Set();
-  for (const row of srcManifest.slice(1)) {
-    const code = String(row[0] || "").trim();
-    if (code && String(row[offState] || "").trim() === "موجود ببصمة مطابقة") onDisk.add(code);
-  }
-  for (const row of libRaw.slice(1)) {
-    const code = String(row[libCode] || "").trim();
-    const sha = String(row[libSha] || "").trim().toLowerCase();
-    if (!code || !sha || onDisk.has(code)) continue;
-    if (!manifestSha.has(code)) manifestSha.set(code, new Set());
-    manifestSha.get(code).add(sha);
-  }
-}
 const offsetsRaw = parseCsv(path.join(root, "docs/page-offsets.csv"));
 const offHead0 = (offsetsRaw[0] || []).map((x) => String(x).trim());
 const OFF_SHA = offHead0.indexOf("file_sha256");
