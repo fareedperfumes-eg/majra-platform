@@ -23230,8 +23230,7 @@
    "type": "concept",
    "title": "المسيلات: مسيل خدمة ومسيل مساعد",
    "body": "المسيل في المرجع نوعان يجتمعان في المنشأ الواحد: مسيل خدمة يُصمَّم ليمرر الفيضانات المتكررة، ومسيل مساعد يُضبط ليعمل فقط بعد تجاوز تلك الفيضانات الصغيرة؛ ويُفضَّل المساعد حيث يوجد خفض أو سرج على حافة الخزان يقود إلى مجرى طبيعي. والمساعد لا يحتاج في كل أجزائه نفس درجة الأمان لأن استخدامه نادر، لكن جزء التحكم يجب أن يُصمَّم لمنع الفشل، لأن اختراقه يطلق تصريفات كبيرة من الخزان. وعلى هذا الأساس يُقبل تلف محدود عند مرور الفيضانات النادرة: نحر في قناة غير مبطنة، وتآكل وتحتّ عند طرفها السفلي، وحفرة نحر أسفلها. وقد تُستبدل البوابات كلها أو بعضها بسدود مصممة لتغسل عند الطوفان (fuseplug dikes) فتنفتح تلقائياً.",
-   "source_ref": "كود 74 · الفصل ٩ (المسيلات) · ص 345",
-   "quote": "Because of its infrequent use, the entire auxiliary spillway need not be designed for the same degree of safety required for other structures. However, the control portion must be designed to forestall failure because its breaching would release large flows from the reservoir."
+   "source_ref": "كود 74 · الفصل ٩ (المسيلات) · ص 345"
   },
   {
    "id": "V5.7.002",
