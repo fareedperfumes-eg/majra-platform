@@ -12,7 +12,7 @@
       "type": "concept",
       "title": "ما يقدمه الفصل: الميناء سلسلة قرارات مش مجموعة منشآت",
       "body": "الفصل ده بيجاوب على سؤال واحد: لما حد يقول «ميناء»، إيه اللي بيتبني بالظبط، ومين اللي بيقرر أبعاده؟ البداية مش الرصيف ولا الحاجز، البداية قرار عمق القناة، لأن العمق هو اللي بيحدد أكبر سفينة تدخل، وأكبر سفينة هي اللي بتحدد طول الرصيف وحمولة الساحة ونوع المعدات. فالفصل بيمشي على الترتيب ده: عناصر الميناء، وبعدين السفينة اللي بتحكم التصميم، وبعدين الأرقام اللي بتترتب عليها. والقاعدة أن أي فصل جاي في المجلد ده هيرجع للقرارين اللي هنا: عناصر المنشأة، وسفينة التصميم.",
-      "source_ref": "مؤلَّف · تأطير الفصل، بلا مصدر مطبوع",
+      "source_ref": "مؤلَّف · chapter framing, no printed source",
       "verified_by": "none",
       "derivation": "authored"
     },
@@ -40,7 +40,7 @@
       "type": "concept",
       "title": "اللسان والحاجز مش اسمين لحاجة واحدة",
       "body": "الدليل بيفرّق بينهم بوظيفة كل واحد. اللسان بيعترض الرواسب الساحلية، ويضبط تيارات المدخل، ويمنع أو يقلل الترسيب في قناة المدخل، ويحافظ على محاذاة القناة، ويحمي الملاحة من الأمواج. الحاجز وظيفته الوقاية من الأمواج وتحسين ظروف الملاحة، وممكن يتدمج مع اللسان لو المشروع طلب الاتنين. والفرق مهم في التصميم لأن اللسان بيتحمل حمل الرواسب والتيار، والحاجز بيتحمل حمل الموج. والقاعدة أن الوظيفة هي اللي بتسمّي المنشأة، ومش شكلها.",
-      "source_ref": "EM 1110-2-1613 · §2-2 (ب، ج)",
+      "source_ref": "EM 1110-2-1613 · §2-2 (b, c)",
       "verified_by": "none",
       "derivation": "source"
     },
@@ -49,7 +49,7 @@
       "type": "number",
       "title": "١٢٫٢ م: الرقم اللي بيحكم معظم الموانئ الأمريكية",
       "body": "الدليل بيقول إن أغلب الموانئ الأمريكية أعماقها الحاكمة ١٢٫٢ متر، يعني ٤٠ قدم. وسفن الحاويات في الخدمة بتوصل لغاطس تصميمي ١٤٫٣ متر، يعني ٤٧ قدم، وسفن البضائع العامة بتتصمم على غاطس أقصى ١٢٫٢ متر. ونوع السفينة اللي بيحرّك قرار تعميق القناة هو سفينة الصب وسفينة الحاويات، مش سفينة البضائع العامة. فالفجوة بين ١٢٫٢ و١٤٫٣ هي بالظبط الفجوة اللي بتخلق مشروعات التعميق. والقاعدة أن رقم الميناء الحاكم يتقارن بغاطس أسطول الخدمة، والفرق بينهم هو الطلب على التعميق.",
-      "source_ref": "EM 1110-2-1613 · §3-2 (أ)",
+      "source_ref": "EM 1110-2-1613 · §3-2 (a)",
       "verified_by": "none",
       "quote": "Many tankers in the world petroleum fleet cannot be accommodated in U.S. ports, which in most cases have controlling depths of 12.2 m (40 ft). Other bulk carriers with coal, ore, or grain cargoes include many ships with design drafts greater than 12.2 m. Containerships up to 14.3 m (47 ft) design draft are in service. Most general cargo ships, on the other hand, are usually designed for maximum draft of 12.2 m (40 ft).",
       "derivation": "source"
@@ -59,7 +59,7 @@
       "type": "number",
       "title": "من ٥٥ ألف لـ١٠٥ ألف طن: العمق بيشتري حمولة",
       "body": "الدليل بيربط العمق بالحمولة برقمين صريحين: ناقلات الصب والصهاريج لحد حوالي ٥٥٬٠٠٠ طن ساكن بتدخل موانئ بعمق قناة ١٢٫٢ متر، والتعميق لـ١٥٫٢ متر، يعني ٥٠ قدم، بيفتح الدخول لسفن ١٠٥٬٠٠٠ طن. فقرار التعميق قرار اقتصادي مش هندسي بس، لأن كل متر عمق بيتحول لطن حمولة ولكلفة تكريك متكررة. والقاعدة أن العمق يتسعّر بالحمولة اللي بيفتحها، وبكلفة صيانته على عمر المشروع.",
-      "source_ref": "EM 1110-2-1613 · §3-2 (ب)",
+      "source_ref": "EM 1110-2-1613 · §3-2 (b)",
       "verified_by": "none",
       "quote": "Bulk carriers and tankers up to about 55,000 dwt can call at ports with 12.2-m (40-ft) channel depths; deepening to 15.2 m (50 ft) will provide access to 105,000-dwt ships.",
       "derivation": "inference"
@@ -69,7 +69,7 @@
       "type": "number",
       "title": "٣٠٫٥ م غاطس: أكبر السفن مش بتدخل ميناء",
       "body": "أكبر سفن الخدمة هي ناقلات النفط الخام العملاقة، بتوصل لحوالي ٥٥٠٬٠٠٠ طن ساكن، وبغاطس بيقرب من ٣٠٫٥ متر، يعني ١٠٠ قدم. والدليل بيقول صريح إن الحجم ده مش بيدخل أي ميناء رئيسي في العالم، وبيتخدم بمسارات مخصصة ومنشآت بحرية عائمة. وفيه إشارة كمان إن أقصى أحجام سفن الصب مش هتزيد، بس متوسط الحمولة هيزيد مع خروج السفن القديمة من الخدمة. والقاعدة أن سقف التصميم مش أكبر سفينة في العالم، ده أكبر سفينة في الخدمة المنتظمة على الميناء.",
-      "source_ref": "EM 1110-2-1613 · §3-2 (ب)",
+      "source_ref": "EM 1110-2-1613 · §3-2 (b)",
       "verified_by": "none",
       "quote": "The largest ships in service are Ultra Large Crude Carrier (ULCC) tankers up to about 550,000 deadweight tons (dwt); this size ship is usually used in dedicated trade routes. Ships of this size have drafts approaching 30.5 m (100 ft) and can enter none of the major world ports.",
       "derivation": "source"
@@ -88,7 +88,7 @@
       "type": "mistake",
       "title": "الوزن الساكن مش حمولة صافية",
       "body": "الوزن الساكن بيتقال عليه حمولة، بس الدليل بيوضح إنه بيشمل وزن الوقود والزيوت والمياه العذبة والمهمات والطاقم والأمتعة، مش البضاعة بس. والبند بيضيف إن الحمولات المسجلة بالطن المسجل مش طن أصلًا، والوحدة بتستخدم لتحديد رسوم القنوات والموانئ. وهنا تعارض بين مصدرين لازم يتسجل: الدليل الأول بيعطي ٣٫١٢١ متر مكعب للطن، والثاني بيعطي ٢٫٨٣ متر مكعب، والاتنين بيقولوا ١٠٠ قدم مكعب. فالبطاقة بتسجّل التعارض بدل ما تختار بسكوت. والقاعدة أن أي رقم حمولة يدخل الحساب لازم يتقال نوعه: وزن ساكن ولا حمولة بضاعة ولا طن مسجل.",
-      "source_ref": "EM 1110-2-1613 · §3-3، §3-4؛ CEM · الجدول V-5-2",
+      "source_ref": "EM 1110-2-1613 · §3-3, §3-4; CEM · Table V-5-2",
       "verified_by": "none",
       "quote": "the tonnage of these ship characteristics is not really in tons at all, but the units are in 3.121 cu m per ton (100 cu ft per ton) and to be used strictly for the purpose of setting canal tolls and port fees. || GRT Gross register ton; 1 register ton = 2.83 cu m (100 cu ft) of internal space",
       "derivation": "source"
@@ -138,7 +138,7 @@
       "type": "concept",
       "title": "عند ٤ عقد السفينة بتفقد الدفة",
       "body": "أغلب السفن بتميل إنها تفقد التحكم بالدفة لما سرعتها تقرب من ٤ عقد. وفيه سفن، بحكم تصميم الماكينة، بتصعب قيادتها عند ٦ عقد أو أقل. وده معناه إن منطقة الاقتراب والمناورة في الميناء هي أخطر جزء في الرحلة، مش البحر المفتوح. والدليل بيوصي بتقليل سرعة الماكينة قبل الانعطافات وأي موقف بيحتاج مناورة كبيرة. والقاعدة أن أي تصميم لقناة أو حوض لازم يفترض إن السفينة في أسوأ حالة تحكم، وهي سرعة المناورة.",
-      "source_ref": "EM 1110-2-1613 · §3-9 (ج)",
+      "source_ref": "EM 1110-2-1613 · §3-9 (c)",
       "verified_by": "none",
       "quote": "Most ships tend to lose rudder control when the ship speed approaches 4 knots. Because of engine design, some ships are very difficult to steer at 6 knots or less and thus are difficult to control.",
       "derivation": "source"
@@ -167,7 +167,7 @@
       "type": "concept",
       "title": "التكريك نوعين، والحساب واحد",
       "body": "دليل التكريك بيوضح إنه بيغطي عمليات إدارة وتصميم مرتبطة بالتكريك الجديد وتكريك الصيانة في المشروعات الملاحية، والاتنين مش بند واحد. والتكريك الجديد بيبني العمق، وتكريك الصيانة بيحافظ عليه، والتاني بيتكرر على عمر المشروع. والدليل بيعرض تقديرات متوسط الحجم المكريك بالياردة المكعبة لكل منطقة هندسية، مقسوم على نوع العمل، لسنوات مالية ٢٠٠٨–٢٠١٢. والقاعدة أن أي قرار عمق لازم يتحسب بتكلفة تكريك الصيانة المتكررة، مش بتكلفة الحفر الأول.",
-      "source_ref": "EM 1110-2-5025 · §1-1، §1-4، الشكل 1-1",
+      "source_ref": "EM 1110-2-5025 · §1-1, §1-4, Figure 1-1",
       "verified_by": "none",
       "quote": "Chapter 1 provides an overview of the USACE dredging program. Chapter 2 describes USACE navigation project dredging management processes and provides a comprehensive summary of the dredging equipment used by USACE for activities associated with new work and maintenance projects. Figure 1-1 Estimates of the average cubic yardage dredged by USACE District during Fiscal Years (FY) 2008-2012.",
       "derivation": "source"
