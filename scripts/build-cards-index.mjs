@@ -306,7 +306,13 @@ const body = JSON.stringify(doc, null, 1) + "\n";
 
 if (process.argv.includes("--check")) {
   const cur = fs.existsSync(OUT) ? fs.readFileSync(OUT, "utf8") : "";
-  if (cur !== body) {
+  // ١٥ ديسمبر ٢٠٢٦: head_sha بيتغيّر مع كل كوميت — بما فيهم الكوميت اللي بيخزّن الملف نفسه —
+  // فمقارنته بالحرف بتخلّي البوابة تقدر تبقى حمرا أو خضرا على نفس المحتوى (فخ في أي دفع).
+  // البوابة بتقارن المحتوى؛ والـsha المخزّن بيتطبع للعلم، مش للفشل.
+  const strip = (t) => { try { const o = JSON.parse(t); delete o.head_sha; return JSON.stringify(o); } catch { return t; } };
+  const same = strip(cur) === strip(body);
+  try { console.log(`head_sha المخزّن: ${JSON.parse(cur).head_sha || "—"} · HEAD: ${JSON.parse(body).head_sha}`); } catch {}
+  if (!same) {
     console.log(`🔴 cards-index.json قديم: المولّد أنتج ${body.length} بايت والمخزّن ${cur.length}. شغّل node scripts/build-cards-index.mjs.`);
     process.exit(1);
   }
