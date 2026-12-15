@@ -1,0 +1,110 @@
+{
+  "volume": 16,
+  "chapter": "ch11",
+  "order": 11,
+  "kicker": "",
+  "title_ar": "المساعدات الملاحية وتأمين القناة",
+  "title_en": "Aids to Navigation and Channel Marking",
+  "count": 10,
+  "cards": [
+    {
+      "unit_id": "V16.11.001",
+      "type": "concept",
+      "title": "المساعدات الملاحية جزء من المشروع، مش ديكور",
+      "body": "المساعدات الملاحية هي العلامات والإشارات اللي السفن محتاجاها عشان تستخدم المشروع الملاحي بأمان. والسلامة الملاحية للمشروع **مرتبطة مباشرة** بوضوح المساعدات ورؤيتها. والقاعدة أن أي مشروع بيتكتب معاه نظام تعليمه، مش يتساب لجهة تانية بعد التنفيذ.",
+      "source_ref": "CEM · Part V · §V-5-8(1)",
+      "verified_by": "none",
+      "quote": "Aids to navigation are the markers and signals vessels require to safely use a navigation project. The navigation safety of a project is directly related to the clarity and visibility of aids to navigation.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V16.11.002",
+      "type": "concept",
+      "title": "تصميم القناة يمشي مع التعليمة، مش بعدها",
+      "body": "تصميم القناة لازم يتخطط بحيث **التخطيط والأبعاد والاتجاه** يسهّلوا تعليمها بوضوح. يعني لو التخطيط بيعمل انحناءات متقاربة أو تقاطعات، التعليمة بتصعب مهما كانت العلامات كويسة. والقاعدة أن التعليمة تُقرأ من المخطط قبل ما تُطلب من جهة المساعدات.",
+      "source_ref": "CEM · Part V · §V-5-8(1)",
+      "verified_by": "none",
+      "quote": "Channel design must be planned so that the layout, dimensions, and alignment facilitate clear marking.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V16.11.003",
+      "type": "concept",
+      "title": "قناة معلّمة كويس ممكن تبقى أضيق",
+      "body": "قناة معلّمة كويس ممكن يكون عرضها **أقل** من قناة معلّمة ضعيف. فالاختيار مش توسيع القناة أو زيادة المساعدات، ده **مقايضة** بين تكلفة توسيع القناة وتكلفة المساعدات، ولازم تتقيّم في التصميم. والقاعدة أن عرض القناة يتقال مع مستوى تعليمها، وإلا الرقم مالوش سياق.",
+      "source_ref": "CEM · Part V · §V-5-8(1)",
+      "verified_by": "none",
+      "quote": "A reduced width may be possible in a well-marked channel as compared to a poorly marked channel, so a tradeoff between channel widening cost and aids to navigation cost should be considered in design.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V16.11.004",
+      "type": "concept",
+      "title": "في أمريكا: خفر السواحل هو المسؤول عن المساعدات",
+      "body": "**خفر السواحل الأمريكي** مسؤول عن تصميم وإنشاء وصيانة **كل** المساعدات الملاحية في المياه الفيدرالية بين الولايات. وده توزيع مسؤوليات أمريكي، مش قاعدة دولية. والقاعدة أن أي كلام عن مين بيحط العلامات يتقال مع بلده.",
+      "source_ref": "CEM · Part V · §V-5-8(2)",
+      "verified_by": "none",
+      "quote": "The U.S. Coast Guard is responsible for the design, establishment, and maintenance of all aids to navigation in Federal interstate waters (U.S. Coast Guard 1981, 1988a, 1988b).",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V16.11.005",
+      "type": "number",
+      "title": "المنارة على خوازيق لحد عمق ٥ متر",
+      "body": "المنارات منشآت **ثابتة**، عادةً على خوازيق في مية ضحلة لحد عمق حوالي **٥ متر**، يعني **١٥ قدم**. والعوامات بديلها لما العمق يخلي المنارة غير عملية. والقاعدة أن نوع العلامة بيتحدد بالعمق، والعمق بيتقال بالرقم.",
+      "source_ref": "CEM · Part V · §V-5-8(2)",
+      "verified_by": "none",
+      "quote": "Beacons are fixed structures, generally on pilings in shallow water up to about the 5-m (15-ft) depth.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V16.11.006",
+      "type": "concept",
+      "title": "العوامة عائمة ومربوطة بكتلة خرسانية",
+      "body": "العوامات **عائمة**، ومربوطة بالقاع بسلسلة متصلة بكتلة خرسانية. وهي بتعلّم حدود القناة والمخاطر وانحناءات القناة أو المنعطفات، خصوصًا في المناطق اللي العمق فيها بيخلي المنارة غير عملية. والقاعدة أن العوامة نظام تثبيت، مش جسم عايم، وتصميمها بيتسعّر بتثبيتها.",
+      "source_ref": "CEM · Part V · §V-5-8(2)",
+      "verified_by": "none",
+      "quote": "Buoys are floating, anchored to the bottom with a chain connected to a concrete block. They mark channel boundaries, hazards, and channel curves or turns, especially in areas where water depth makes beacons impractical.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V16.11.007",
+      "type": "concept",
+      "title": "العلامة بتتميز بلون وشكل ورقم أو حرف",
+      "body": "العلامات بتتميز بشكل فريد بـ**اللون والشكل والرقم أو الحرف**. وممكن كمان تشمل أضواء وصوت وعاكسات رادار وإشارات إلكترونية. والقاعدة أن التمييز الفريد شرط تشغيلي، لأن علامتين متشابهتين في نفس المدخل أخطر من غياب علامة.",
+      "source_ref": "CEM · Part V · §V-5-8(2)",
+      "verified_by": "none",
+      "quote": "They are uniquely identified by color, shape, and number or letter. They may also include lights, sound, radar reflectors, and electronic signals.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V16.11.008",
+      "type": "concept",
+      "title": "العوامة أقل وضوحًا من المنارة، والسبب ارتفاعها",
+      "body": "ارتفاع العلامة فوق المية، وبالتالي وضوحها، **أقل** في العوامات منه في المنارات. يعني الاختيار بينهم مش اختيار تكلفة بس، ده اختيار **مدى رؤية** في الجو وحالة البحر. والقاعدة أن نوع العلامة يتكتب مع مدى الرؤية المطلوب، مش مع سعرها.",
+      "source_ref": "CEM · Part V · §V-5-8(2)",
+      "verified_by": "none",
+      "quote": "Height above the water, and hence visibility, is more limited for buoys than for beacons.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V16.11.009",
+      "type": "concept",
+      "title": "فجوة الفصل: مفيش مسافات بين العلامات ولا مدى رؤية",
+      "body": "**فجوة معلنة.** الدليل بيعرّف أنواع العلامات ووظائفها وبيقول إن الوضوح مرتبط بالسلامة، **ومش بيقول** المسافة بين علامة وعلامة، ولا مدى الرؤية المطلوب، ولا علاقة العرض بمستوى التعليم بأرقام. الفصل ده وصفي في الجزء ده، والفجوة مسجّلة بدل ما تتحول لأرقام.",
+      "source_ref": "مؤلَّف · تقييم نطاق مقابل CEM · Part V · §V-5-8",
+      "verified_by": "none",
+      "derivation": "inference"
+    },
+    {
+      "unit_id": "V16.11.010",
+      "type": "check",
+      "title": "قبل ما تعتمد تعليمة قناة: أربعة أسئلة",
+      "body": "أربع إجابات قبل أي قرار تعليمة: إيه أقصى عمق بيسمح بمنارة ثابتة، وإيه المناطق اللي العوامة هي البديل الوحيد فيها، وإيه مدى الرؤية المطلوب في أسوأ حالة، وإيه فرق التكلفة بين توسيع القناة وتحسين تعليمها. والقاعدة أن قرار التعليمة مقايضة موثقة، مش بند إضافي في العقد.",
+      "source_ref": "مؤلَّف · تجميع من CEM · Part V · §V-5-8(1) و§V-5-8(2)",
+      "verified_by": "none",
+      "derivation": "inference"
+    }
+  ],
+  "conflicts": []
+}

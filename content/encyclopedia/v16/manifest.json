@@ -22,8 +22,8 @@
     "mistake",
     "derived"
   ],
-  "chapter_count": 7,
-  "card_count": 103,
+  "chapter_count": 12,
+  "card_count": 169,
   "figures_dir": "figures/",
   "note": "المجلد البحري — سبعة فصول على أدلة USACE ولوائح أمريكية (EM 1110-2-1613 · EM 1110-2-5025 · CEM · 29 CFR 1917)، والاستشهاد بالبند (§) مش بالصفحة. التعارضات بين المصادر مسجّلة في مفتاح conflicts لكل فصل.",
   "chapters": [
@@ -82,6 +82,46 @@
       "title_ar": "المدخل والقناة والمناطق الملاحية في التخطيط",
       "title_en": "Entrance Channels and Navigational Areas in Planning",
       "count": 16
+    },
+    {
+      "order": 8,
+      "path": "ch08/",
+      "file": "ch08/cards.json",
+      "title_ar": "الأرصفة والساحات والسعة",
+      "title_en": "Berths, Yards and Capacity",
+      "count": 13
+    },
+    {
+      "order": 9,
+      "path": "ch09/",
+      "file": "ch09/cards.json",
+      "title_ar": "أعمال الحماية البحرية: الكواسر والصدادات والحواجز",
+      "title_en": "Marine Protection Works: Breakwaters, Jetties and Walls",
+      "count": 20
+    },
+    {
+      "order": 10,
+      "path": "ch10/",
+      "file": "ch10/cards.json",
+      "title_ar": "التكريك والصيانة",
+      "title_en": "Dredging and Maintenance",
+      "count": 12
+    },
+    {
+      "order": 11,
+      "path": "ch11/",
+      "file": "ch11/cards.json",
+      "title_ar": "المساعدات الملاحية وتأمين القناة",
+      "title_en": "Aids to Navigation and Channel Marking",
+      "count": 10
+    },
+    {
+      "order": 12,
+      "path": "ch12/",
+      "file": "ch12/cards.json",
+      "title_ar": "النمذجة والدراسات المرجعية",
+      "title_en": "Modeling and Reference Case Studies",
+      "count": 11
     }
   ]
 }
