@@ -725,17 +725,26 @@ const hasNumber = (t) => DIGITS.test(String(t || "")
 // قاعدة المالك: بطاقة تعلن بنفسها إن المكتبة اتفحصت ومفيش مصدر = فجوة معلنة، مش استشهاد.
 // الحكم على حقل source_ref نفسه (الوسم)، مش بحث عن كلمة في نص حر.
 const declaredGap = /فُ?حصت|لا مصدر|غير متوفر/;
-// استشهاد بالبند: § + معرّف وثيقة قبل العلامة + بند بعدها. بيرفض «§1-5» لوحدها (مفيش وثيقة)
-// وبيرفض § بلا بند بعدها — الاتنين بيرجعوا «غير معروف» زي الأول.
+// استشهاد بالبند/المؤشّر — قرار المالك ١٥ ديسمبر ٢٠٢٦:
+// (١) بند: § + معرّف وثيقة قبل العلامة + بند بعدها.
+// (٢) جدول/شكل مرقّم: معرّف وثيقة قبل الكلمة + رقم المؤشّر بعدها (نفس الصنف: مؤشّر جوّا وثيقة مرقّمة).
+// الشرط في الحالتين: معرّف وثيقة موجود + رقم موجود. أي واحد ناقص → «غير معروف» زي الأول.
+// ومش بيعفّي من الاقتباس: check-body-numbers وcheck-direction-quote زي ما هم.
 function clauseRef(ref) {
   const r = String(ref || "").trim();
+  const hasDoc = (t) => /[A-Za-z]{2,}[\s-]*\d/.test(t) || /[A-Za-z]{3,}/.test(t);
+  const hasNum = (t) => /[A-Za-z0-9٠-٩]/.test(t);
   const i = r.indexOf("§");
-  if (i < 0) return false;
-  const before = r.slice(0, i).replace(/[·,،;؛\s]+$/g, "").trim();
-  const after = r.slice(i + 1);
-  const hasDocId = /[A-Za-z]{2,}[\s-]*\d/.test(before) || /[A-Za-z]{3,}/.test(before);
-  const hasClause = /[A-Za-z0-9٠-٩]/.test(after);
-  return hasDocId && hasClause;
+  if (i >= 0) {
+    const before = r.slice(0, i).replace(/[·,،;؛\s]+$/g, "").trim();
+    return hasDoc(before) && hasNum(r.slice(i + 1));
+  }
+  const marker = r.match(/(الجدول|جدول|الأشكال|الشكل|شكل)/);
+  if (marker) {
+    const before = r.slice(0, marker.index).replace(/[·,،;؛\s]+$/g, "").trim();
+    return hasDoc(before) && hasNum(r.slice(marker.index + marker[0].length));
+  }
+  return false;
 }
 
 const tagOf = (c) => {
