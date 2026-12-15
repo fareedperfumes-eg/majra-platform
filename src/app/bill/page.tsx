@@ -189,7 +189,7 @@ export default function BillPage() {
                   {formatNum(SECONDS_PER_DAY, 0)}
                 </td>
                 <td data-label="منين" className="px-3 py-2.5 text-[11px] text-muted">
-                  {ar(60)} × {ar(60)} — ونفس الثابت في حلقة {ar(25)}
+                  {ar(24)} × {ar(60)} × {ar(60)} — ونفس الثابت في حلقة {ar(25)}
                 </td>
               </tr>
               <tr className="border-b border-line/70">
