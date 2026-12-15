@@ -184,6 +184,27 @@ export function waterValue(
   return { ok: true, data: { cost: cubicMetres * pricePerCubicMetre } };
 }
 
+/**
+ * فلوس التسريب على سعر المستخدم.
+ * الشهر محسوب ٣٠ يوم والسنة ٣٦٥، فالتكلفة السنوية بتتحسب على الحجم السنوي نفسه
+ * (مش الشهر × ١٢) — وإلا الرقمين بيتناقضوا.
+ */
+export function leakCost(
+  volumes: LeakVolumes,
+  pricePerCubicMetre: number,
+): CalcResult<{ monthly: number; annual: number }> {
+  const errors: FieldError[] = [];
+  check(pricePerCubicMetre, "pricePerCubicMetre", "سعر المتر", "non-negative", errors);
+  if (errors.length) return { ok: false, errors };
+  return {
+    ok: true,
+    data: {
+      monthly: volumes.cubicMetresPerMonth * pricePerCubicMetre,
+      annual: volumes.cubicMetresPerYear * pricePerCubicMetre,
+    },
+  };
+}
+
 /* ------------------------------------------------------------------ */
 /* ٥) مرجع: نقاط مقاسة من حاسبة الشركة القابضة الرسمية                   */
 /* ------------------------------------------------------------------ */

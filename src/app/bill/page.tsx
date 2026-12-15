@@ -97,14 +97,14 @@ export default function BillPage() {
               {OFFICIAL_35_BREAKDOWN.map((line) => (
                 <tr key={line.label} className="border-b border-line/70">
                   <td data-label="البند" className="px-3 py-2.5 text-[12px] text-ink">{line.label}</td>
-                  <td data-label="المبلغ" className="num px-3 py-2.5 font-mono text-[12px] text-muted" dir="ltr">
+                  <td data-label="المبلغ" className="num px-3 py-2.5 text-[12px] text-muted" dir="ltr">
                     {formatNum(line.amount, 2)} EGP
                   </td>
                 </tr>
               ))}
               <tr>
                 <td data-label="البند" className="px-3 py-2.5 text-[12px] font-bold text-ink">الإجمالي</td>
-                <td data-label="المبلغ" className="num px-3 py-2.5 font-mono text-[12px] font-bold text-ink" dir="ltr">
+                <td data-label="المبلغ" className="num px-3 py-2.5 text-[12px] font-bold text-ink" dir="ltr">
                   {formatNum(breakdownTotal, 2)} EGP
                 </td>
               </tr>
@@ -146,7 +146,7 @@ export default function BillPage() {
                   <td data-label="المعادلة" className="px-3 py-2.5 font-mono text-[11px] text-muted" dir="ltr">
                     error = accuracy% × full scale
                   </td>
-                  <td data-label="المثال" className="num px-3 py-2.5 font-mono text-[12px] text-ink" dir="ltr">
+                  <td data-label="المثال" className="num px-3 py-2.5 text-[12px] text-ink" dir="ltr">
                     {formatNum(meter.data.absolute, 2)} L/s
                   </td>
                 </tr>
@@ -155,7 +155,7 @@ export default function BillPage() {
                   <td data-label="المعادلة" className="px-3 py-2.5 font-mono text-[11px] text-muted" dir="ltr">
                     error ÷ reading × 100
                   </td>
-                  <td data-label="المثال" className="num px-3 py-2.5 font-mono text-[12px] text-ink" dir="ltr">
+                  <td data-label="المثال" className="num px-3 py-2.5 text-[12px] text-ink" dir="ltr">
                     {formatNum(meter.data.percentOfReading, 2)}%
                   </td>
                 </tr>
@@ -185,7 +185,7 @@ export default function BillPage() {
             <tbody>
               <tr className="border-b border-line/70">
                 <td data-label="الحاجة" className="px-3 py-2.5 text-[12px] text-ink">ثواني اليوم</td>
-                <td data-label="القيمة" className="num px-3 py-2.5 font-mono text-[12px] text-muted" dir="ltr">
+                <td data-label="القيمة" className="num px-3 py-2.5 text-[12px] text-muted" dir="ltr">
                   {formatNum(SECONDS_PER_DAY, 0)}
                 </td>
                 <td data-label="منين" className="px-3 py-2.5 text-[11px] text-muted">
@@ -194,14 +194,14 @@ export default function BillPage() {
               </tr>
               <tr className="border-b border-line/70">
                 <td data-label="الحاجة" className="px-3 py-2.5 text-[12px] text-ink">لتر في المتر المكعب</td>
-                <td data-label="القيمة" className="num px-3 py-2.5 font-mono text-[12px] text-muted" dir="ltr">
+                <td data-label="القيمة" className="num px-3 py-2.5 text-[12px] text-muted" dir="ltr">
                   {formatNum(LITERS_PER_CUBIC_METRE, 0)}
                 </td>
                 <td data-label="منين" className="px-3 py-2.5 text-[11px] text-muted">ثابت تحويل معلن</td>
               </tr>
               <tr className="border-b border-line/70">
                 <td data-label="الحاجة" className="px-3 py-2.5 text-[12px] text-ink">أيام الشهر</td>
-                <td data-label="القيمة" className="num px-3 py-2.5 font-mono text-[12px] text-muted" dir="ltr">
+                <td data-label="القيمة" className="num px-3 py-2.5 text-[12px] text-muted" dir="ltr">
                   {formatNum(DAYS_PER_MONTH, 0)}
                 </td>
                 <td data-label="منين" className="px-3 py-2.5 text-[11px] text-muted">
@@ -280,7 +280,7 @@ export default function BillPage() {
         <ul className="mt-2 space-y-1.5 text-[12px] leading-6 text-ink">
           <li>• سعر المتر الرسمي: بيتغيّر بالشرائح ونوع النشاط وقطر العداد وعدد الوحدات، وبيتحدّث بقرارات. الحاسبة الرسمية هي المرجع.</li>
           <li>• الصرف الصحي والرسوم الثابتة والضريبة: الشركة بتضيفها، والفاتورة النهائية أعلى من قيمة المياه المحسوبة هنا.</li>
-          <li>• لو التسريب بيعدّي بيك لشريحة أعلى، زيادته على الفاتورة أكبر من «المتر × سعره».</li>
+          <li>• لو التسريب نقلك لشريحة أعلى، التكلفة الفعلية ممكن تختلف عن «المتر × سعره».</li>
           <li>• التسريب اللي جوه الحيطة أو تحت البلاط مش بيتقاس بالكوب؛ ده محتاج فحص.</li>
           <li>• الحاسبة بتفترض شهر {ar(30)} يوم عشان تقارن. لو دورتك {ar(28)} أو {ar(31)}، غيّر عدد الأيام فوق.</li>
         </ul>
