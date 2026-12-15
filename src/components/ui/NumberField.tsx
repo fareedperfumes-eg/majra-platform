@@ -27,7 +27,7 @@ export function NumberField({
     <div>
       <label htmlFor={id} className="mb-1.5 flex items-baseline justify-between gap-2">
         <span className="text-sm font-semibold text-ink">{label}</span>
-        {unit ? <span className="font-mono text-[11px] text-muted">{unit}</span> : null}
+        {unit ? <span className="shrink-0 whitespace-nowrap text-[11px] text-muted">{unit}</span> : null}
       </label>
       <input
         id={id}
