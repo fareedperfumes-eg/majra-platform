@@ -1,0 +1,166 @@
+{
+  "volume": 16,
+  "chapter": "ch03",
+  "order": 3,
+  "kicker": "",
+  "title_ar": "مكونات الميناء والمناطق الوظيفية",
+  "title_en": "Port Components and Functional Areas",
+  "count": 16,
+  "cards": [
+    {
+      "unit_id": "V16.3.001",
+      "type": "concept",
+      "title": "عرض القناة بيتحسب بمضاعفات عرض السفينة",
+      "body": "الدليل بيعبّر عن عرض القناة كمعامل مضروب في عرض سفينة التصميم، يعني العرض = المعامل × عرض السفينة، والمعامل بيتغير بالتحكم في السفينة ونوع المقطع. ودي طريقة عملية لأنها بتربط العرض باللي بيمشي فعلًا في القناة، مش برقم مطلق. والدليل بيحذّر إن المعايير التقليدية دي أكثر تحفظًا من اللازم، لأن دراسات المحاكاة أثبتت إنها بتوسّع القناة أكتر من الحاجة. والقاعدة أن عرض القناة يتقال كمعامل مع مرجعه، والرقم المطلق يتقال بعده.",
+      "source_ref": "CEM · Part V · §V-5-7 · الجدول V-5-9",
+      "verified_by": "none",
+      "quote": "Experience with ship simulator studies has indicated that traditional channel width design criteria are overly conservative. Interim guidelines have been developed based on simulator studies (USACE 1998) (Tables V-5-10 and V-5-11). If current speeds are greater than 2.9 m/sec (3.0 knots), design channel width should be developed with the assistance of a ship simulator study.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V16.3.002",
+      "type": "number",
+      "title": "القناة المستقيمة: ١٫٦ إلى ٢٫٠ عرض السفينة",
+      "body": "المعيار التقليدي بيدي مسار المناورة في قناة مستقيمة معامل من ١٫٦٠ لـ٢٫٠٠ حسب قدرة التحكم في السفينة: ١٫٦٠ تحكم ممتاز، و١٫٨٠ جيد، و٢٫٠٠ ضعيف. ولو فيه قوى انحراف، الدليل بيرجع للحكم المحلي بدل رقم ثابت. والقاعدة أن التحكم في السفينة بيتقاس ويوصف، مش بيتفترض.",
+      "source_ref": "CEM · Part V · §V-5-7 · الجدول V-5-9",
+      "verified_by": "none",
+      "quote": "Table V-5-9 Traditional Criteria for Deep-Draft Channel Width Design Vessel Controllability Location Very Good Good Poor Channels with Yawing Forces Maneuvering lane, straight channel 1.60 1.80 2.00 Judgment Bend, 26-deg turn 3.25 3.70 4.15 Judgment Bend, 40-deg turn 3.85 4.40 4.90 Judgment Ship clearance 0.80 0.80 0.80 1.00 but not less than 30 m (100 ft) Bank clearance 0.60 0.60+ 0.60+ 1.50 Criteria expressed as multipliers of the design ship beam; i.e., W = (factor from table) x B",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V16.3.003",
+      "type": "number",
+      "title": "الانعطاف بيوسّع القناة: ٢٦ درجة تضاعف تقريبًا",
+      "body": "في انعطاف ٢٦ درجة المعامل بيقفز من ١٫٦٠–٢٫٠٠ لـ٣٫٢٥–٤٫١٥، وفي انعطاف ٤٠ درجة لـ٣٫٨٥–٤٫٩٠، بنفس ترتيب قدرة التحكم. يعني الانعطاف مش تفصيل في المسقط، ده اللي بيحدد كمية التكريك في القناة. والقاعدة أن أي انعطاف في التخطيط يتسعّر بتوسيع القناة اللي بيسببه.",
+      "source_ref": "CEM · Part V · §V-5-7 · الجدول V-5-9",
+      "verified_by": "none",
+      "quote": "Table V-5-9 Traditional Criteria for Deep-Draft Channel Width Design Vessel Controllability Location Very Good Good Poor Channels with Yawing Forces Maneuvering lane, straight channel 1.60 1.80 2.00 Judgment Bend, 26-deg turn 3.25 3.70 4.15 Judgment Bend, 40-deg turn 3.85 4.40 4.90 Judgment Ship clearance 0.80 0.80 0.80 1.00 but not less than 30 m (100 ft) Bank clearance 0.60 0.60+ 0.60+ 1.50 Criteria expressed as multipliers of the design ship beam; i.e., W = (factor from table) x B",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V16.3.004",
+      "type": "number",
+      "title": "خلوص السفينة ٠٫٨ عرض السفينة وبحد أدنى ٣٠ متر",
+      "body": "المعيار التقليدي بيحدد خلوص السفينة بمعامل ٠٫٨ من عرض السفينة في الحالات العادية، و١٫٠ لما تكون فيه قوى انحراف، وبشرط ألا يقل عن ٣٠ متر. وخلوص البنك ٠٫٦ في العادي و١٫٥ مع قوى الانحراف. والقاعدة أن الخلوص بيتحسب بعرض السفينة مش بالمسافة من المحور، لأن السفينة مش بتمشي على المحور.",
+      "source_ref": "CEM · Part V · §V-5-7 · الجدول V-5-9",
+      "verified_by": "none",
+      "quote": "Table V-5-9 Traditional Criteria for Deep-Draft Channel Width Design Vessel Controllability Location Very Good Good Poor Channels with Yawing Forces Maneuvering lane, straight channel 1.60 1.80 2.00 Judgment Bend, 26-deg turn 3.25 3.70 4.15 Judgment Bend, 40-deg turn 3.85 4.40 4.90 Judgment Ship clearance 0.80 0.80 0.80 1.00 but not less than 30 m (100 ft) Bank clearance 0.60 0.60+ 0.60+ 1.50 Criteria expressed as multipliers of the design ship beam; i.e., W = (factor from table) x B",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V16.3.005",
+      "type": "number",
+      "title": "مسار واحد: من ٢٫٥ لـ٥٫٥ عرض السفينة",
+      "body": "الإرشاد المؤقت المبني على المحاكاة بيدي معاملات لمسار واحد: في مقطع ثابت وأفضل مساعدات ملاحية، القناة الضحلة ٣٫٠ والمجرى ٢٫٥ والخندق ٢٫٧٥ عند تيار صفر لـ٠٫٣ م/ث، وتزيد لحد ٥٫٠ و٣٫٥ و٤٫٠ عند تيار ٠٫٨–١٫٥ م/ث. وفي مقطع متغير ومساعدات متوسطة، الضحلة ٣٫٥ لـ٥٫٥ والمجرى ٣٫٠ لـ٤٫٠ والخندق ٣٫٥ لـ٥٫٠. والقاعدة أن المقطع ونوع المساعدات الملاحية متغيرات تصميم مش ظروف موقع.",
+      "source_ref": "CEM · Part V · §V-5-7 · الجدول V-5-10",
+      "verified_by": "none",
+      "quote": "Table V-5-10 One-Way Ship Traffic Channel Width Design Criteria Maximum Current Channel 0.0 to 0.3 m/sec 0.3 to 0.8 m/sec 0.8 to 1.5 m/sec Constant Cross Section, Best Aids to Navigation Shallow 3.0 4.0 5.0 Canal 2.5 3.0 3.5 Trench 2.75 3.25 4.0 Variable Cross Section, Average Aids to Navigation Shallow 3.5 4.5 5.5 Canal 3.0 3.5 4.0 Trench 3.5 4.0 5.0",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V16.3.006",
+      "type": "number",
+      "title": "مسارين: من ٤٫٠ لـ٨٫٠ عرض السفينة",
+      "body": "لمسارين في مقطع ثابت وأفضل مساعدات: الضحلة ٥٫٠ و٦٫٠ و٨٫٠، والمجرى ٤٫٠ و٤٫٥ و٥٫٥، والخندق ٤٫٥ و٥٫٥ و٦٫٥، عند التيارات الثلاثة. فالمسار المزدوج مش ضعف المسار الواحد، لأنه بيقسم الخلوص على سفينتين مش على واحدة. والقاعدة أن قرار مسار واحد ولا مسارين بيتقال مع تكلفته، لأن الفرق مش في العرض بس.",
+      "source_ref": "CEM · Part V · §V-5-7 · الجدول V-5-11",
+      "verified_by": "none",
+      "quote": "Table V-5-11 Two-Way Ship Traffic Channel Width Design Criteria Maximum Current Channel 0.0 to 0.3 m/sec 0.3 to 0.8 m/sec 0.8 to 1.5 m/sec Constant Cross Section, Best Aids to Navigation Shallow 5.0 6.0 8.0 Canal 4.0 4.5 5.5 Trench 4.5 5.5 6.5",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V16.3.007",
+      "type": "rule",
+      "title": "تيار فوق ٣ عقد يفرض محاكاة",
+      "body": "يجب أن يتطور عرض القناة بمساعدة دراسة محاكاة سفن لما تزيد سرعة التيار على ٢٫٩ متر في الثانية، يعني ٣٫٠ عقد، حسب ما بيقرره الدليل. يعني فوق الحد ده المعايير الجدولية مش كافية، والرقم بيتقاس. والقاعدة أن أي قناة في منطقة تيارات قوية تتكتب بمحاكاة مش بجدول.",
+      "source_ref": "CEM · Part V · §V-5-7",
+      "verified_by": "none",
+      "quote": "Experience with ship simulator studies has indicated that traditional channel width design criteria are overly conservative. Interim guidelines have been developed based on simulator studies (USACE 1998) (Tables V-5-10 and V-5-11). If current speeds are greater than 2.9 m/sec (3.0 knots), design channel width should be developed with the assistance of a ship simulator study.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V16.3.008",
+      "type": "number",
+      "title": "الانعطاف: من زاوية القناة لنوعها",
+      "body": "الدليل بيربط زاوية الانعطاف بنسبة نصف قطر الانحناء لطول السفينة وبمعامل توسيع العرض: من ٠ لـ١٠ درجات نسبة صفر ومعامل صفر والنوع زاوية، ومن ١٠ لـ٢٥ نسبة ٣–٥ ومعامل ٢٫٠–١٫٠ والنوع قطع، ومن ٢٥ لـ٣٥ نسبة ٥–٧ ومعامل ١٫٠–٠٫٧ والنوع قمة، ومن ٣٥ لـ٥٠ نسبة ٧–١٠ ومعامل ٠٫٧–٠٫٥ والنوع منحني، وفوق ٥٠ نسبة أكبر من ١٠ ومعامل ٠٫٥ والنوع دائري. والقاعدة أن شكل الانعطاف بيتختار من الزاوية، والزاوية بتتقرأ من مسار السفينة مش من رغبة المصمم.",
+      "source_ref": "CEM · Part V · §V-5-8 · الجدول V-5-12",
+      "verified_by": "none",
+      "quote": "Table V-5-12 Recommended Deep-Draft Channel Turn Configurations Turn Angle, deg R/L Turn Width Increase Factor Turn Type 0-10 0 0 Angle 10-25 3-5 2.0-1.0 Cutoff 25-35 5-7 1.0-0.7 Apex 35-50 7-10 0.7-0.5 Curved >50 >10 0.5 Circle R = curve radius; L = design ship length",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V16.3.009",
+      "type": "number",
+      "title": "قناة المراكب الصغيرة: ٥ أمثال العرض أو ١٥ متر",
+      "body": "الدليل بيدي حد أدنى لعرض قناة المراكب الصغيرة: ٥ أمثال متوسط عرض المركب أو ١٥ متر، أيهما أكبر، مضاف ليه ٠٫٠٣ لكل مركب بيستخدم المشروع. والمثال في الدليل: قناة تخدم ٥٠٠ مركب بمتوسط عرض ٥ متر تبقى ٥×٥ + ٠٫٠٣×٥٠٠ = ٤٠ متر. والقاعدة أن قناة المراكب الصغيرة بتتحسب بعدد المراكب مش بس بعرضها.",
+      "source_ref": "CEM · Part V · §V-5-7",
+      "verified_by": "none",
+      "quote": "Wmin = minimum width; = 5 B or 15 m (50 ft), whichever is greater B = average beam NB = number of boats using the project Thus, an interior channel serving 500 small boats with average beam of 5 m would have a minimum width of 5*5 + 0.03*500 = 40 m.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V16.3.010",
+      "type": "number",
+      "title": "مدخل المراكب الصغيرة: ٢٣ متر حد أدنى و٩٠ متر في كاليفورنيا",
+      "body": "الدليل بيقول إن عرض قناة مدخل المرفأ الصغير لازم يبقى ٢٣ متر على الأقل، يعني ٧٥ قدم، بالإسناد لمعيار الجمعية الأمريكية للمهندسين المدنيين ١٩٩٤. وفي ممارسة سلاح المهندسين في جنوب كاليفورنيا الحد الأدنى ٩٠ متر، يعني ٣٠٠ قدم، وبيزيد ٠٫٠٣ لكل مركب فوق الألف. فمثال الدليل: مدخل يخدم ٢٠٠٠ مركب يبقى ٩٠ + ٠٫٠٣×١٠٠٠ = ١٢٠ متر. والقاعدة أن رقم المدخل بيتقال مع الجهة اللي بتمارسه، لأن الممارسة المحلية جزء من الرقم.",
+      "source_ref": "CEM · Part V · §V-5-7",
+      "verified_by": "none",
+      "quote": "For small-craft harbors, entrance channel width should be a minimum of 23 m (75 ft) (ASCE 1994). USACE practice in southern California, where sailboat usage is accommodated in design, is a minimum width of 90 m (300 ft). USACE practice is to increase channel width over the 90-m (300-ft) minimum if the number of boats exceeds 1,000. Thus, an entrance channel serving 2,000 small boats would have a minimum width of 90 + 0.03*(2,000-1,000) = 120 m (300 + 0.1*(2,000-1,000) = 400 ft).",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V16.3.011",
+      "type": "concept",
+      "title": "حوض الدوران بيصطاد الرواسب",
+      "body": "عمق حوض الدوران عادة بيطابق عمق القناة المجاورة. والحوض بيميل لتجميع الرواسب لأنه أوسع والتيارات فيه أضعف من القناة، ولأنه غالبًا في الطرف الأعلى للقناة فهو أول منطقة محفورة تقابل الرواسب الجاية من النهر. والدليل بيقول إن مشكلة الترسيب ممكن تتقلل باختيار موقع وشكل الحوض بحيث يقل توفر الرواسب ويزيد الغسل. والقاعدة أن حوض الدوران يتصمم بموقع وشكل، مش بعمق أعمق.",
+      "source_ref": "CEM · Part V · §V-5-9 · الفقرة ٣",
+      "verified_by": "none",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V16.3.012",
+      "type": "concept",
+      "title": "منطقة المرسى: وظايفها ونوعاها",
+      "body": "الدليل بيقول إن مناطق المرسى بتتعمل في بعض موانئ الأعماق، وغالبًا قريب من المدخل، عشان تستوعب سفن مستنية رصيف، أو بتصلّح، أو بتاخد تموين وطاقم، أو مستنية تفتيش، أو بتخفف حمولة. وبتخدم كمان كملجأ في العواصف الشديدة، لأن معظم المنشآت مصممة على افتراض إن مفيش سفن في الميناء وقت الإعصار. والسفينة ممكن ترسي من المقدمة وتتأرجح حر، أو تتربط على دلافين ثابتة. والقاعدة أن سعة المرسى جزء من سعة الميناء، ومش مساحة فاضية.",
+      "source_ref": "CEM · Part V · §V-5-9 · الفقرة ب",
+      "verified_by": "none",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V16.3.013",
+      "type": "concept",
+      "title": "مناطق الرسو مش جزء من المشروع الملاحي",
+      "body": "الدليل بيقول إن القنوات وأحواض الدوران عادة جزء من مشروع الملاحة، لكن مناطق الرسو عادة مسؤولية غير فيدرالية إلا في الموانئ العسكرية. ومنسوب التصميم فيها عادة أدنى منسوب للمياه، وعمقها لازم يستوعب سفينة التصميم اللي بتخدم الأرصفة، واللي ممكن تكون أصغر من سفينة تصميم القناة. والقاعدة أن عمق الرصيف وعمق القناة رقمين مختلفين لمتطلبين مختلفين، واللي بيوحّدهم بالسكوت بيغلط في واحد منهم.",
+      "source_ref": "CEM · Part V · §V-5-9 · الفقرة ٢",
+      "verified_by": "none",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V16.3.014",
+      "type": "concept",
+      "title": "حاجز متصل ولا منفصل: مقايضة مش تفضيل",
+      "body": "الحاجز المتصل بالشاطئ بيدي وصول من البر للإنشاء والتشغيل والصيانة، بس ممكن يكون له أثر سلبي على جودة المياه وحركة الرواسب على الساحل. والحاجز البحري المنفصل بيحافظ على جودة المياه، لكن الوصول للإنشاء والصيانة أصعب، ولازم يتحسب ترسيب الرواسب في ظله. والدليل بيقول إن أنظمة كتير بتستخدم مزيج من النوعين. والقاعدة أن نوع الحاجز يتختار بالمقايضة بين الوصول والبيئة والترسيب، مش بالشكل.",
+      "source_ref": "CEM · Part V · §V-5-9 · الفقرة د",
+      "verified_by": "none",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V16.3.015",
+      "type": "concept",
+      "title": "النموذج الفيزيائي أدق طريقة لتحسين التخطيط",
+      "body": "الدليل بيقول إن التخطيط الأمثل للحواجز صعب تحديده لأن الظروف معقدة: الأمواج بتنكسر عند المدخل، والطاقة بتنتشر وتنحرف وتنعكس من المنشآت الداخلية، والتيارات موجودة من المد والرياح والأمواج والأنهار. وبسبب قدرتها على تمثيل التأثيرات المترابطة دي، النماذج الفيزيائية هي أدق طريقة لتحسين تخطيط الحواجز. والقاعدة أن تخطيط الحواجز المعقد يتطلب نموذج، والرسم وحده مش دليل.",
+      "source_ref": "CEM · Part V · §V-5-9 · الفقرة ٦",
+      "verified_by": "none",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V16.3.016",
+      "type": "check",
+      "title": "خمس قواعد تخطيط من النماذج والمراقبة",
+      "body": "الدليل بيجمع دروس من النمذجة الفيزيائية ومراقبة المنشآت القائمة: وجّه المدخل عمودي على قمم الأمواج الجاية، لأن المرور الموازي لقمم عالية خطر على المراكب الصغيرة. واحجب طاقة الأمواج، وامتص الباقي جوّه الميناء بمنحدرات حجرية أو شواطئ صرف لو الحجب مش ممكن. وتوقّع تيارات قوية على الشعاب لأن الأمواج المنكسرة بتولّد تيارات موازية للساحل، والحواجز ممكن تحوّلها بعيد عن المدخل. وابعد المرافق ومنحدرات الإنزال عن فتحة المدخل. والقاعدة أن القواعد دي من مراقبة منشآت حقيقية، فتتقال مع مصدرها مش كأنها نظرية.",
+      "source_ref": "CEM · Part V · §V-5-9 · الفقرة ٦",
+      "verified_by": "none",
+      "derivation": "source"
+    }
+  ],
+  "conflicts": []
+}

@@ -1,0 +1,87 @@
+{
+  "volume": 16,
+  "title_ar": "الموانئ والمنشآت البحرية",
+  "title_en": "Ports and Marine Structures",
+  "language": "ar",
+  "direction": "rtl",
+  "base_path": "/encyclopedia/v16/",
+  "schema": [
+    "unit_id",
+    "type",
+    "title",
+    "body",
+    "figure?",
+    "source_ref"
+  ],
+  "types": [
+    "concept",
+    "rule",
+    "number",
+    "check",
+    "example",
+    "mistake",
+    "derived"
+  ],
+  "chapter_count": 7,
+  "card_count": 103,
+  "figures_dir": "figures/",
+  "note": "المجلد البحري — سبعة فصول على أدلة USACE ولوائح أمريكية (EM 1110-2-1613 · EM 1110-2-5025 · CEM · 29 CFR 1917)، والاستشهاد بالبند (§) مش بالصفحة. التعارضات بين المصادر مسجّلة في مفتاح conflicts لكل فصل.",
+  "chapters": [
+    {
+      "order": 1,
+      "path": "ch01/",
+      "file": "ch01/cards.json",
+      "title_ar": "مدخل إلى هندسة الموانئ والمنشآت البحرية",
+      "title_en": "Introduction to Port Engineering and Marine Structures",
+      "count": 18
+    },
+    {
+      "order": 2,
+      "path": "ch02/",
+      "file": "ch02/cards.json",
+      "title_ar": "تصنيف الموانئ والمنشآت المتخصصة",
+      "title_en": "Classification of Ports and Specialized Facilities",
+      "count": 15
+    },
+    {
+      "order": 3,
+      "path": "ch03/",
+      "file": "ch03/cards.json",
+      "title_ar": "مكونات الميناء والمناطق الوظيفية",
+      "title_en": "Port Components and Functional Areas",
+      "count": 16
+    },
+    {
+      "order": 4,
+      "path": "ch04/",
+      "file": "ch04/cards.json",
+      "title_ar": "البضائع وأنظمة المناولة",
+      "title_en": "Cargo and Handling Systems",
+      "count": 12
+    },
+    {
+      "order": 5,
+      "path": "ch05/",
+      "file": "ch05/cards.json",
+      "title_ar": "السفن وسفينة التصميم",
+      "title_en": "Ships and the Design Vessel",
+      "count": 15
+    },
+    {
+      "order": 6,
+      "path": "ch06/",
+      "file": "ch06/cards.json",
+      "title_ar": "تخطيط الميناء الرئيسي والطلب",
+      "title_en": "Port Master Planning and Demand",
+      "count": 11
+    },
+    {
+      "order": 7,
+      "path": "ch07/",
+      "file": "ch07/cards.json",
+      "title_ar": "المدخل والقناة والمناطق الملاحية في التخطيط",
+      "title_en": "Entrance Channels and Navigational Areas in Planning",
+      "count": 16
+    }
+  ]
+}
