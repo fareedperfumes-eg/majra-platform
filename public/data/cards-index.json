@@ -1,9 +1,9 @@
 {
  "generated_from": "content/encyclopedia/*/*/cards.json",
- "head_sha": "376952e90b1ab7d2df89e0e747a92b456ab1eaa2",
- "total": 11120,
+ "head_sha": "141244cf8a6c5f9be2ab4b19ba395def07a68575",
+ "total": 11121,
  "parsed": 8000,
- "not_document": 2847,
+ "not_document": 2848,
  "unresolved": 273,
  "malformed": 0,
  "by_scheme": {
@@ -17,7 +17,7 @@
  },
  "by_source_kind": {
   "authored": 1381,
-  "gap": 426,
+  "gap": 427,
   "guidance": 45,
   "self-reference-placeholder": 8,
   "not-a-claim": 555,
@@ -113417,6 +113417,20 @@
    "volume": "v7",
    "chapter": "ch10",
    "source_ref": "فجوة · needs: acquisition · نوع مصدر: دليل مصري لدرء مخاطر السيول - غير موجود في المكتبة",
+   "printed_page_raw": "",
+   "printed_page_kind": "page",
+   "code": "",
+   "printed_page": "",
+   "page_scheme": "",
+   "parse_status": "not_document",
+   "unresolved_reason": "",
+   "source_kind": "gap"
+  },
+  {
+   "card_id": "V7.10.052",
+   "volume": "v7",
+   "chapter": "ch10",
+   "source_ref": "فجوة · needs: attribution · نوع مصدر: نص مرجعي لـ68 مصدرًا - غير موجود في المكتبة",
    "printed_page_raw": "",
    "printed_page_kind": "page",
    "code": "",

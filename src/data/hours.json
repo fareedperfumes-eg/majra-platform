@@ -171,11 +171,11 @@
  "platform": {
   "episodes": 418,
   "video_s": 69709.5,
-  "cards": 11118,
-  "words": 460231,
-  "reading_s": 184092.4,
+  "cards": 11119,
+  "words": 460373,
+  "reading_s": 184149.2,
   "quiz_n": 1592,
   "quiz_s": 47760,
-  "total_s": 301561.9
+  "total_s": 301618.7
  }
 }
