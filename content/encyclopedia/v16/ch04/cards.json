@@ -24,7 +24,7 @@
       "body": "الدليل بيحدد أحجام سفن الصب الجاف بأنها عمومًا أقل من ١٥٠٬٠٠٠ طن ساكن، وسفن الصب المركّب اللي بتشيل سائل وجاف بين ٥٠٬٠٠٠ و٢٥٠٬٠٠٠ طن، وأشهر تركيب فيها هو خام/صب/زيت. والحجم ده هو اللي بيحدد عمق الرصيف ومعدات المناولة المطلوبة. والقاعدة أن أي محطة صب تتكتب بمدى حمولة سفنها، مش برقم واحد.",
       "source_ref": "CEM · Part V · §V-5-2(ب)",
       "verified_by": "none",
-      "quote": "Liquid Natural Gas (LNG) and Liquid Propane Gas (LPG) carriers have a highly volatile cargo at very low temperature. They require highly specialized terminals and special safety considerations. Dry bulk carriers carry a wide range of cargoes such as ore, coal, and grain. Size is generally less than 150,000 DWT. Combination bulk carriers are specially configured to carry both liquid and dry bulk cargo. The most common combination is ore/bulk/oil, or OBO. Vessel size ranges from 50,000 DWT to 250,000 DWT. General cargo ships carry a wide variety of cargoes packaged in the form of pallets, bales, crates, containers, etc. Break-bulk cargo refers to individually packaged items.",
+      "quote": "Dry bulk carriers carry a wide range of cargoes such as ore, coal, and grain. Size is generally less than 150,000 DWT. Combination bulk carriers are specially configured to carry both liquid and dry bulk cargo. The most common combination is ore/bulk/oil, or OBO. Vessel size ranges from 50,000 DWT to 250,000 DWT.",
       "derivation": "source"
     },
     {
@@ -34,7 +34,7 @@
       "body": "الدليل بيقول إن ناقلات الغاز الطبيعي المسال والغاز البترولي المسال بتشيل بضاعة عالية التطاير عند حرارة منخفضة جدًا، وبتحتاج محطات متخصصة جدًا واعتبارات سلامة خاصة. يعني محطة الغاز مش محطة سائلة بتبريد زيادة، دي تصنيف تاني بمعدات ومسافات أمان مختلفة. والقاعدة أن الغاز المسال يتعامل كتصنيف مستقل في أي مخطط ميناء.",
       "source_ref": "CEM · Part V · §V-5-2(ب)",
       "verified_by": "none",
-      "quote": "Liquid Natural Gas (LNG) and Liquid Propane Gas (LPG) carriers have a highly volatile cargo at very low temperature. They require highly specialized terminals and special safety considerations. Dry bulk carriers carry a wide range of cargoes such as ore, coal, and grain. Size is generally less than 150,000 DWT. Combination bulk carriers are specially configured to carry both liquid and dry bulk cargo. The most common combination is ore/bulk/oil, or OBO. Vessel size ranges from 50,000 DWT to 250,000 DWT. General cargo ships carry a wide variety of cargoes packaged in the form of pallets, bales, crates, containers, etc. Break-bulk cargo refers to individually packaged items.",
+      "quote": "Liquid Natural Gas (LNG) and Liquid Propane Gas (LPG) carriers have a highly volatile cargo at very low temperature. They require highly specialized terminals and special safety considerations.",
       "derivation": "source"
     },
     {
@@ -74,7 +74,7 @@
       "body": "**لائحة أمريكية ملزمة في الموانئ الأمريكية، مش معيار دولي.** قاعدة الأوناش والدركات بتنطبق على كل نوع ونش ودرك وعلى أي معدة بتأدي وظيفتهم. **بس النص بيستثني صريح: أوناش الشاحنات الصناعية الصغيرة، وأوناش الحاويات العلوية والجانبية، والرافعات السلسلية، والأوناش المتحركة ذات الأرجل العريضة اللي مش قادرة تعبر مسارين.** يعني المعدة اللي بتشيل أغلب حاويات المحطة مش داخلة في قاعدة الأوناش. والقاعدة أن المهندس لازم يعرف إيه اللي اللائحة **مش** بتغطيه، لأن الفجوة دي هي اللي بيتغطيها معيار تاني أو ما بيتغطاش.",
       "source_ref": "29 CFR § 1917.45(أ)(٢)",
       "verified_by": "none",
-      "quote": "1917.45 Cranes and derricks. (a) Coverage. (1) This section applies to every kind of crane and derrick and to any other type of equipment performing the functions of a crane or derrick except as noted in paragraph (a)(2) of this section. (2) This section does not apply to small industrial truck-type cranes, container handling top-loaders and sideloaders, chain hoists, and mobile straddle-type cranes incapable of straddling two or more traffic lanes.",
+      "quote": "(2) This section does not apply to small industrial truck-type cranes, container handling top-loaders and sideloaders, chain hoists, and mobile straddle-type cranes incapable of straddling two or more traffic lanes.",
       "derivation": "source"
     },
     {
@@ -84,7 +84,7 @@
       "body": "**لائحة أمريكية ملزمة في الموانئ الأمريكية، مش معيار دولي.** اللائحة توجب تطبيق القاعدة على كل نوع من الأوناش والدركات، وعلى أي معدة تانية بتأدي وظيفة الونش أو الدرك، إلا المستثنى في البند التاني. يعني التغطية بالأداء الوظيفي مش بالاسم، فأي معدة بتشيل حمل معلق داخلة في الحكم. والقاعدة أن تصنيف المعدة للائحة بيتحدد بوظيفتها، مش باسمها في الكتالوج.",
       "source_ref": "29 CFR § 1917.45(أ)(١)",
       "verified_by": "none",
-      "quote": "1917.45 Cranes and derricks. (a) Coverage. (1) This section applies to every kind of crane and derrick and to any other type of equipment performing the functions of a crane or derrick except as noted in paragraph (a)(2) of this section. (2) This section does not apply to small industrial truck-type cranes, container handling top-loaders and sideloaders, chain hoists, and mobile straddle-type cranes incapable of straddling two or more traffic lanes.",
+      "quote": "1917.45 Cranes and derricks. (a) Coverage. (1) This section applies to every kind of crane and derrick and to any other type of equipment performing the functions of a crane or derrick except as noted in paragraph (a)(2) of this section.",
       "derivation": "source"
     },
     {
@@ -123,7 +123,7 @@
       "body": "الدليل بيصنّف البضائع اللي بتتعامل في الموانئ لست عائلات: صب جاف زي الخام والفحم والحبوب، وصب سائل، وحاويات، وبضاعة عامة مقطعة في طبليات وربطات وصناديق، وغاز مسال، ومركّب بيشيل سائل وجاف. وكل عائلة ليها سفينة ومحطة ومعدة مناولة مختلفة. والقاعدة أن أي جدول بضائع في دراسة ميناء يتقسم على العائلات دي، لأن الإجمالي بالطن بيخفي احتياجات مناولة متضاربة.",
       "source_ref": "CEM · Part V · §V-5-2(ب)",
       "verified_by": "none",
-      "quote": "Liquid Natural Gas (LNG) and Liquid Propane Gas (LPG) carriers have a highly volatile cargo at very low temperature. They require highly specialized terminals and special safety considerations. Dry bulk carriers carry a wide range of cargoes such as ore, coal, and grain. Size is generally less than 150,000 DWT. Combination bulk carriers are specially configured to carry both liquid and dry bulk cargo. The most common combination is ore/bulk/oil, or OBO. Vessel size ranges from 50,000 DWT to 250,000 DWT. General cargo ships carry a wide variety of cargoes packaged in the form of pallets, bales, crates, containers, etc. Break-bulk cargo refers to individually packaged items.",
+      "quote": "Dry bulk carriers carry a wide range of cargoes such as ore, coal, and grain. Size is generally less than 150,000 DWT. Combination bulk carriers are specially configured to carry both liquid and dry bulk cargo. The most common combination is ore/bulk/oil, or OBO. Vessel size ranges from 50,000 DWT to 250,000 DWT. General cargo ships carry a wide variety of cargoes packaged in the form of pallets, bales, crates, containers, etc. Break-bulk cargo refers to individually packaged items.",
       "derivation": "source"
     }
   ],

@@ -14,7 +14,7 @@
       "body": "الدليل بيعبّر عن عرض القناة كمعامل مضروب في عرض سفينة التصميم، يعني العرض = المعامل × عرض السفينة، والمعامل بيتغير بالتحكم في السفينة ونوع المقطع. ودي طريقة عملية لأنها بتربط العرض باللي بيمشي فعلًا في القناة، مش برقم مطلق. والدليل بيحذّر إن المعايير التقليدية دي أكثر تحفظًا من اللازم، لأن دراسات المحاكاة أثبتت إنها بتوسّع القناة أكتر من الحاجة. والقاعدة أن عرض القناة يتقال كمعامل مع مرجعه، والرقم المطلق يتقال بعده.",
       "source_ref": "CEM · Part V · §V-5-7 · الجدول V-5-9",
       "verified_by": "none",
-      "quote": "Experience with ship simulator studies has indicated that traditional channel width design criteria are overly conservative. Interim guidelines have been developed based on simulator studies (USACE 1998) (Tables V-5-10 and V-5-11). If current speeds are greater than 2.9 m/sec (3.0 knots), design channel width should be developed with the assistance of a ship simulator study.",
+      "quote": "Experience with ship simulator studies has indicated that traditional channel width design criteria are overly conservative.",
       "derivation": "source"
     },
     {
@@ -24,7 +24,7 @@
       "body": "المعيار التقليدي بيدي مسار المناورة في قناة مستقيمة معامل من ١٫٦٠ لـ٢٫٠٠ حسب قدرة التحكم في السفينة: ١٫٦٠ تحكم ممتاز، و١٫٨٠ جيد، و٢٫٠٠ ضعيف. ولو فيه قوى انحراف، الدليل بيرجع للحكم المحلي بدل رقم ثابت. والقاعدة أن التحكم في السفينة بيتقاس ويوصف، مش بيتفترض.",
       "source_ref": "CEM · Part V · §V-5-7 · الجدول V-5-9",
       "verified_by": "none",
-      "quote": "Table V-5-9 Traditional Criteria for Deep-Draft Channel Width Design Vessel Controllability Location Very Good Good Poor Channels with Yawing Forces Maneuvering lane, straight channel 1.60 1.80 2.00 Judgment Bend, 26-deg turn 3.25 3.70 4.15 Judgment Bend, 40-deg turn 3.85 4.40 4.90 Judgment Ship clearance 0.80 0.80 0.80 1.00 but not less than 30 m (100 ft) Bank clearance 0.60 0.60+ 0.60+ 1.50 Criteria expressed as multipliers of the design ship beam; i.e., W = (factor from table) x B",
+      "quote": "Table V-5-9 Traditional Criteria for Deep-Draft Channel Width Design Vessel Controllability Location Very Good Good Poor Channels with Yawing Forces Maneuvering lane, straight channel 1.60 1.80 2.00 Judgment",
       "derivation": "source"
     },
     {
@@ -34,7 +34,7 @@
       "body": "في انعطاف ٢٦ درجة المعامل بيقفز من ١٫٦٠–٢٫٠٠ لـ٣٫٢٥–٤٫١٥، وفي انعطاف ٤٠ درجة لـ٣٫٨٥–٤٫٩٠، بنفس ترتيب قدرة التحكم. يعني الانعطاف مش تفصيل في المسقط، ده اللي بيحدد كمية التكريك في القناة. والقاعدة أن أي انعطاف في التخطيط يتسعّر بتوسيع القناة اللي بيسببه.",
       "source_ref": "CEM · Part V · §V-5-7 · الجدول V-5-9",
       "verified_by": "none",
-      "quote": "Table V-5-9 Traditional Criteria for Deep-Draft Channel Width Design Vessel Controllability Location Very Good Good Poor Channels with Yawing Forces Maneuvering lane, straight channel 1.60 1.80 2.00 Judgment Bend, 26-deg turn 3.25 3.70 4.15 Judgment Bend, 40-deg turn 3.85 4.40 4.90 Judgment Ship clearance 0.80 0.80 0.80 1.00 but not less than 30 m (100 ft) Bank clearance 0.60 0.60+ 0.60+ 1.50 Criteria expressed as multipliers of the design ship beam; i.e., W = (factor from table) x B",
+      "quote": "Maneuvering lane, straight channel 1.60 1.80 2.00 Judgment Bend, 26-deg turn 3.25 3.70 4.15 Judgment Bend, 40-deg turn 3.85 4.40 4.90 Judgment",
       "derivation": "source"
     },
     {
@@ -44,7 +44,7 @@
       "body": "المعيار التقليدي بيحدد خلوص السفينة بمعامل ٠٫٨ من عرض السفينة في الحالات العادية، و١٫٠ لما تكون فيه قوى انحراف، وبشرط ألا يقل عن ٣٠ متر. وخلوص البنك ٠٫٦ في العادي و١٫٥ مع قوى الانحراف. والقاعدة أن الخلوص بيتحسب بعرض السفينة مش بالمسافة من المحور، لأن السفينة مش بتمشي على المحور.",
       "source_ref": "CEM · Part V · §V-5-7 · الجدول V-5-9",
       "verified_by": "none",
-      "quote": "Table V-5-9 Traditional Criteria for Deep-Draft Channel Width Design Vessel Controllability Location Very Good Good Poor Channels with Yawing Forces Maneuvering lane, straight channel 1.60 1.80 2.00 Judgment Bend, 26-deg turn 3.25 3.70 4.15 Judgment Bend, 40-deg turn 3.85 4.40 4.90 Judgment Ship clearance 0.80 0.80 0.80 1.00 but not less than 30 m (100 ft) Bank clearance 0.60 0.60+ 0.60+ 1.50 Criteria expressed as multipliers of the design ship beam; i.e., W = (factor from table) x B",
+      "quote": "Ship clearance 0.80 0.80 0.80 1.00 but not less than 30 m (100 ft) Bank clearance 0.60 0.60+ 0.60+ 1.50",
       "derivation": "source"
     },
     {
@@ -69,12 +69,12 @@
     },
     {
       "unit_id": "V16.3.007",
-      "type": "rule",
-      "title": "تيار فوق ٣ عقد يفرض محاكاة",
-      "body": "يجب أن يتطور عرض القناة بمساعدة دراسة محاكاة سفن لما تزيد سرعة التيار على ٢٫٩ متر في الثانية، يعني ٣٫٠ عقد، حسب ما بيقرره الدليل. يعني فوق الحد ده المعايير الجدولية مش كافية، والرقم بيتقاس. والقاعدة أن أي قناة في منطقة تيارات قوية تتكتب بمحاكاة مش بجدول.",
+      "type": "concept",
+      "title": "تيار فوق ٣ عقد يحتاج محاكاة",
+      "body": "الدليل بيوصي إن عرض القناة يتطور بمساعدة دراسة محاكاة سفن لما تزيد سرعة التيار على ٢٫٩ متر في الثانية، يعني ٣٫٠ عقد. يعني فوق الحد ده المعايير الجدولية مش كافية، والرقم بيتقاس. والقاعدة أن أي قناة في منطقة تيارات قوية تتكتب بمحاكاة مش بجدول.",
       "source_ref": "CEM · Part V · §V-5-7",
       "verified_by": "none",
-      "quote": "Experience with ship simulator studies has indicated that traditional channel width design criteria are overly conservative. Interim guidelines have been developed based on simulator studies (USACE 1998) (Tables V-5-10 and V-5-11). If current speeds are greater than 2.9 m/sec (3.0 knots), design channel width should be developed with the assistance of a ship simulator study.",
+      "quote": "If current speeds are greater than 2.9 m/sec (3.0 knots), design channel width should be developed with the assistance of a ship simulator study.",
       "derivation": "source"
     },
     {
