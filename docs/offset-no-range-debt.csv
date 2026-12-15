@@ -1,0 +1,198 @@
+code,doc,chapter,scheme,file,part_kind,page_from,page_to,cards_on_code,code_has_other_ranged_rows,why
+1,١,كود ٧٨ USBR Drainage Manual,book_page,,,,,1,no,page_from/page_to فاضيين
+2,٢,كود ٧٩ FHWA HEC-20 الفصل 4,,,,,,0,yes,page_from/page_to فاضيين
+10,10 دليل تصميم شبكات تصريف السيول — مدينة الرياض (الجزء ١),الباب الثالث · ترقيم 3-x,,10 دليل تصميم شبكات تصريف السيول (الأدلة الهندسية لمعايير درء أخطار السيول بمدينة الرياض).pdf,,,,10,no,page_from/page_to فاضيين
+10,10 دليل تصميم شبكات تصريف السيول — مدينة الرياض (الجزء ١),الباب الثاني · ترقيم 2-x,,10 دليل تصميم شبكات تصريف السيول (الأدلة الهندسية لمعايير درء أخطار السيول بمدينة الرياض).pdf,,,,10,no,page_from/page_to فاضيين
+10,10 دليل تصميم شبكات تصريف السيول — مدينة الرياض (الجزء ١),الباب الرابع · ترقيم 4-x,,10 دليل تصميم شبكات تصريف السيول (الأدلة الهندسية لمعايير درء أخطار السيول بمدينة الرياض).pdf,,,,10,no,page_from/page_to فاضيين
+11,11 المواصفات الفنية العامة - مشروع إعداد الدراسات والتصاميم لدرء مخاطر السيول بمدينة حائل وقراها.pdf,,book_page,11 المواصفات الفنية العامة - مشروع إعداد الدراسات والتصاميم لدرء مخاطر السيول بمدينة حائل وقراها.pdf,,,,0,no,page_from/page_to فاضيين
+14,14 عند تنفيذ مواسير السيول واجهتني مشكلة (منتدى المهندسين العرب).pdf,,unclear,14 عند تنفيذ مواسير السيول واجهتني مشكلة (منتدى المهندسين العرب).pdf,,,,1,no,page_from/page_to فاضيين
+19,19 شبكات مياه الشرب والري والصرف - العاصمة الإدارية - المجلد الأول - المواصفات الفنية.pdf,1,book_page,19 شبكات مياه الشرب والري والصرف - العاصمة الإدارية - المجلد الأول - المواصفات الفنية.pdf,,,,0,no,page_from/page_to فاضيين
+19,19 شبكات مياه الشرب والري والصرف - العاصمة الإدارية - المجلد الأول - المواصفات الفنية.pdf,2,book_page,19 شبكات مياه الشرب والري والصرف - العاصمة الإدارية - المجلد الأول - المواصفات الفنية.pdf,,,,0,no,page_from/page_to فاضيين
+20,20 Standard Guide for Water and Waste Water Quality Measurement Methods - 2021 Part 2.pdf,,book_page,20 Standard Guide for Water and Waste Water Quality Measurement Methods - 2021 Part 2.pdf,,,,0,no,page_from/page_to فاضيين
+30,30 (مكرر من s04).pdf,,book_page,30 (مكرر من s04).pdf,,,,0,no,page_from/page_to فاضيين
+32,32 تحلية المياه (عرض تقديمي) (نسخة PDF).pdf,,unclear,32 تحلية المياه (عرض تقديمي) (نسخة PDF).pdf,,,,0,no,page_from/page_to فاضيين
+38,38-HEC-22-Urban-Stormwater-Design-4th-ed.pdf,,book_page,38 Urban Drainage Design - HEC-22 - Fourth Edition (2024).pdf,,,,0,no,page_from/page_to فاضيين
+39,39 Urban Drainage Design Manual - HEC-22 - Third Edition (2009),D,appendix_page,39 Urban Drainage Design Manual - HEC-22 - Third Edition (2009).pdf,,,,373,yes,page_from/page_to فاضيين
+40,40 EPANET 2.2 User Manual.pdf,,book_page,40 EPANET 2.2 User Manual.pdf,,,,0,no,page_from/page_to فاضيين
+41,Freeze_Cherry_Groundwater_part2-64cd21ad,الجزء 2,single_page,Freeze_Cherry_Groundwater_part2-64cd21ad.pdf,,,606,188,yes,حد بادئته مش رقم
+54,"54 USBR Water Measurement Manual (3rd ed, 2001).pdf",,unclear,"54 USBR Water Measurement Manual (3rd ed, 2001).pdf",,,,0,no,page_from/page_to فاضيين
+56,56 USGS TWRI 3-B6 - Superposition in Ground-Water Hydraulics (Reilly et al.).pdf,,book_page,56 USGS TWRI 3-B6 - Superposition in Ground-Water Hydraulics (Reilly et al.).pdf,,,,10,no,page_from/page_to فاضيين
+69,69 USGS TWRI 3-A15 - Computation of Water-Surface Profiles in Open Channels (Davidian 1984).pdf,,book_page,69 USGS TWRI 3-A15 - Computation of Water-Surface Profiles in Open Channels (Davidian 1984).pdf,,,,1,no,page_from/page_to فاضيين
+72,72 USBR Small Canal Structures (1978).pdf,,book_page,72 USBR Small Canal Structures (1978).pdf,,,,0,no,page_from/page_to فاضيين
+73,73 FAO Irrigation and Drainage Paper 26 - Small Hydraulic Structures (1985).pdf,,unclear,73 FAO Irrigation and Drainage Paper 26 - Small Hydraulic Structures (1985).pdf,,,,1,no,page_from/page_to فاضيين
+75,75 USBR Linings for Irrigation Canals (1976).pdf,,unclear,75 USBR Linings for Irrigation Canals (1976).pdf,,,,449,no,page_from/page_to فاضيين
+75,75 USBR Linings for Irrigation Canals (1976),Ch IV «Exposed Linings» → PDF 98,book_page,75 USBR Linings for Irrigation Canals (1976).pdf,,,,449,no,page_from/page_to فاضيين
+75,75 USBR Linings for Irrigation Canals (1976),PDF 99–100,unclear,75 USBR Linings for Irrigation Canals (1976).pdf,,,,449,no,page_from/page_to فاضيين
+75,75 USBR Linings for Irrigation Canals (1976),من PDF 101 لآخر الكتاب,book_page,75 USBR Linings for Irrigation Canals (1976).pdf,,,,449,no,page_from/page_to فاضيين
+76,76 USBR Joint Spacing for Concrete Structures (2016).pdf,,book_page,76 USBR Joint Spacing for Concrete Structures (2016).pdf,,,,0,no,page_from/page_to فاضيين
+77,77 USBR Concrete Manual (8th ed).pdf,,book_page,77 USBR Concrete Manual (8th ed).pdf,,,,1,no,page_from/page_to فاضيين
+81,81 Caltrans Geotechnical Manual - Geosynthetics module (2013).pdf,,book_page,81 Caltrans Geotechnical Manual - Geosynthetics module (2013).pdf,,,,1,no,page_from/page_to فاضيين
+86,86 FAO IDP 62 - تخطيط وتصميم شبكات الصرف الزراعي (250 ص).pdf,,book_page,86 FAO IDP 62 - تخطيط وتصميم شبكات الصرف الزراعي (250 ص).pdf,,,,1,no,page_from/page_to فاضيين
+87,87 FAO Training Manual 9 - صرف الأراضي المروية (79 ص).pdf,,unclear,87 FAO Training Manual 9 - صرف الأراضي المروية (79 ص).pdf,,,,0,no,page_from/page_to فاضيين
+89,89 FAO Irrigation Manual - المجلد الثاني - الوحدة 7 (168 ص).pdf,,book_page,89 FAO Irrigation Manual - المجلد الثاني - الوحدة 7 (168 ص).pdf,,,,0,no,page_from/page_to فاضيين
+90,90 FAO Irrigation Manual - المجلد الثالث - الوحدة 8 (92 ص).pdf,,book_page,90 FAO Irrigation Manual - المجلد الثالث - الوحدة 8 (92 ص).pdf,,,,1,no,page_from/page_to فاضيين
+91,91 FAO Irrigation Manual - المجلد الخامس (82 ص).pdf,,book_page,91 FAO Irrigation Manual - المجلد الخامس (82 ص).pdf,,,,0,no,page_from/page_to فاضيين
+92,92 FAO Irrigation Manual - الوحدة 4 - الاحتياجات المائية والجداول (132 ص).pdf,,book_page,92 FAO Irrigation Manual - الوحدة 4 - الاحتياجات المائية والجداول (132 ص).pdf,,,,0,no,page_from/page_to فاضيين
+93,93 USACE EM 1110-2-2200 - Gravity Dam Design (1995، 88 ص).pdf,ملحق C,appendix_page,93 USACE EM 1110-2-2200 - Gravity Dam Design (1995، 88 ص).pdf,,,,0,yes,page_from/page_to فاضيين
+94,94 FAO Irrigation Manual - المجلد الرابع - الوحدتان 9 و10 - الري الموضعي ومعدات الأنظمة المضغوطة (96 ص).pdf,,unclear,94 FAO Irrigation Manual - المجلد الرابع - الوحدتان 9 و10 - الري الموضعي ومعدات الأنظمة المضغوطة (96 ص).pdf,,,,1,no,page_from/page_to فاضيين
+95,95 FAO 26 Vol 2 - Small Hydraulic Structures - الجزء 2 من 2 (132 ص).pdf,,unclear,95 FAO 26 Vol 2 - Small Hydraulic Structures - الجزء 2 من 2 (132 ص).pdf,,,,0,no,page_from/page_to فاضيين
+96,96 USGS OFR 2014-1108 - Landsat and Water - Case Studies (73 ص).pdf,,book_page,96 USGS OFR 2014-1108 - Landsat and Water - Case Studies (73 ص).pdf,,,,0,no,page_from/page_to فاضيين
+99,99-دليل-إدارة-وبرنامج-التفتيش-في-الإنشاءات-FHWA-2004.pdf,,unclear,99-دليل-إدارة-وبرنامج-التفتيش-في-الإنشاءات-FHWA-2004.pdf,,,,0,no,page_from/page_to فاضيين
+100,100-دليل-صناعة الإنشاءات-OSHA 2202.pdf,,book_page,100-دليل-صناعة الإنشاءات-OSHA 2202.pdf,,,,0,no,page_from/page_to فاضيين
+101,101 USACE EM 1110-2-2104 - Strength Design for Reinforced Concrete Hydraulic Structures (2024، 135 ص).pdf,,book_page,101 USACE EM 1110-2-2104 - Strength Design for Reinforced Concrete Hydraulic Structures (2024، 135 ص).pdf,,,,0,no,page_from/page_to فاضيين
+102,102 FHWA GEC 012 - Design and Construction of Driven Pile Foundations Vol I (2016، 563 ص).pdf,,book_page,102 FHWA GEC 012 - Design and Construction of Driven Pile Foundations Vol I (2016، 563 ص).pdf,,,,1,no,page_from/page_to فاضيين
+103,103 USACE EM 1110-1-1905 - Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص).pdf,,book_page,103 USACE EM 1110-1-1905 - Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص).pdf,,,,0,no,page_from/page_to فاضيين
+104,104 USBR Ground Water Manual - الجزء 1 من 3,,roman_numeral,104 USBR Ground Water Manual - الجزء 3 من 3.pdf,,ii,xxxii,443,yes,حد بادئته مش رقم
+104,104 USBR Ground Water Manual - الجزء 2 من 3,front-matter-2,single_page,104 USBR Ground Water Manual - الجزء 3 من 3.pdf,,,,443,yes,page_from/page_to فاضيين
+105,105 USACE EM 1110-2-2504 - Design of Sheet Pile Walls (80 ص).pdf,,unclear,105 USACE EM 1110-2-2504 - Design of Sheet Pile Walls (80 ص).pdf,,,,0,no,page_from/page_to فاضيين
+109,109 USGS TWRI 3-C2,,book_page,109 USGS TWRI 3-C2 - Field Methods for Measurement of Fluvial Sediment (97 ص).pdf,,,,0,no,page_from/page_to فاضيين
+111,111-FHWA-HEC-23-Volume-1-2009.pdf,1,unclear,111 FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures - الإصدار الثالث، المجلد الأول (255 ص).pdf,,,,0,no,page_from/page_to فاضيين
+111,111-FHWA-HEC-23-Volume-1-2009.pdf,10,unclear,111 FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures - الإصدار الثالث، المجلد الأول (255 ص).pdf,,,,0,no,page_from/page_to فاضيين
+111,111-FHWA-HEC-23-Volume-1-2009.pdf,2,,111 FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures - الإصدار الثالث، المجلد الأول (255 ص).pdf,,,,0,no,page_from/page_to فاضيين
+111,111-FHWA-HEC-23-Volume-1-2009.pdf,3,,111 FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures - الإصدار الثالث، المجلد الأول (255 ص).pdf,,,,0,no,page_from/page_to فاضيين
+111,111-FHWA-HEC-23-Volume-1-2009.pdf,4,,111 FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures - الإصدار الثالث، المجلد الأول (255 ص).pdf,,,,0,no,page_from/page_to فاضيين
+111,111-FHWA-HEC-23-Volume-1-2009.pdf,5,,111 FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures - الإصدار الثالث، المجلد الأول (255 ص).pdf,,,,0,no,page_from/page_to فاضيين
+111,111-FHWA-HEC-23-Volume-1-2009.pdf,6,unclear,111 FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures - الإصدار الثالث، المجلد الأول (255 ص).pdf,,,,0,no,page_from/page_to فاضيين
+111,111-FHWA-HEC-23-Volume-1-2009.pdf,7,unclear,111 FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures - الإصدار الثالث، المجلد الأول (255 ص).pdf,,,,0,no,page_from/page_to فاضيين
+111,111-FHWA-HEC-23-Volume-1-2009.pdf,8,,111 FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures - الإصدار الثالث، المجلد الأول (255 ص).pdf,,,,0,no,page_from/page_to فاضيين
+111,111-FHWA-HEC-23-Volume-1-2009.pdf,9,unclear,111 FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures - الإصدار الثالث، المجلد الأول (255 ص).pdf,,,,0,no,page_from/page_to فاضيين
+112,112 ميكانيكا التربة وتصميم الأساسات - د. عبدالرحمن مجاهد أحمد (914 ص).pdf,,,112 ميكانيكا التربة وتصميم الأساسات - د. عبدالرحمن مجاهد أحمد (914 ص).pdf,,,,0,no,page_from/page_to فاضيين
+113,113 تصميم وتنفيذ الأساسات السطحية - د. السيد عبدالفتاح القصبي - الجزء 1 من 2,,book_page,113 تصميم وتنفيذ الأساسات السطحية - د. السيد عبدالفتاح القصبي - (نسخة 118 ص).pdf,1/2,,,0,no,page_from/page_to فاضيين
+113,113 تصميم وتنفيذ الأساسات السطحية - د. السيد عبدالفتاح القصبي - الجزء 2 من 2,,book_page,113 تصميم وتنفيذ الأساسات السطحية - د. السيد عبدالفتاح القصبي - الجزء 2 من 2 (118 ص).pdf,2/2,,,0,no,page_from/page_to فاضيين
+114,114 ميكانيكا التربة - د. السيد عبدالفتاح القصبي (420 ص).pdf,,,114 ميكانيكا التربة - د. السيد عبدالفتاح القصبي (420 ص).pdf,,,,1,no,page_from/page_to فاضيين
+116,116 Precalculus - Stitz and Zeager (1094 ص).pdf,,book_page,116 Precalculus - Stitz and Zeager (1094 ص).pdf,,,,0,no,page_from/page_to فاضيين
+117,117 NIST SP 811 - Guide for the Use of the International System of Units SI (90 ص).pdf,,book_page,117 NIST SP 811 - Guide for the Use of the International System of Units SI (90 ص).pdf,,,,0,no,page_from/page_to فاضيين
+118,118 IPCC AR6 WG1 Ch.9 - ص1316-1361 (47 ص).pdf,,book_page,118 IPCC AR6 WG1 Ch.9 - ص1316-1361 (47 ص).pdf,,,,1,no,page_from/page_to فاضيين
+119,119 Calculus - Gilbert Strang MIT (706 ص).pdf,,book_page,119 Calculus - Gilbert Strang MIT (706 ص).pdf,,,,0,no,page_from/page_to فاضيين
+122,122 المرجع الكامل في ميكانيكا الموائع.pdf,,book_page,122 المرجع الكامل في ميكانيكا الموائع.pdf,,,,1,no,page_from/page_to فاضيين
+123,123 Engineering Graphics and Design — Matthew Ford (CC BY-NC-SA 4.0، 63 ص).pdf,,book_page,123 Engineering Graphics and Design — Matthew Ford (CC BY-NC-SA 4.0، 63 ص).pdf,,,,0,no,page_from/page_to فاضيين
+124,124 Technical Drawings — Atlantic OER (CC BY-NC-SA 4.0، 134 ص).pdf,,book_page,124 Technical Drawings — Atlantic OER (CC BY-NC-SA 4.0، 134 ص).pdf,,,,0,no,page_from/page_to فاضيين
+125,125 TPW Technical and Professional Writing — Will Fleming 2023 (CC BY 4.0، 344 ص).pdf,,book_page,125 TPW Technical and Professional Writing — Will Fleming 2023 (CC BY 4.0، 344 ص).pdf,,,,0,no,page_from/page_to فاضيين
+126,126 University 101 Study Strategize and Succeed — KPU (CC BY-SA 4.0، 104 ص).pdf,,book_page,126 University 101 Study Strategize and Succeed — KPU (CC BY-SA 4.0، 104 ص).pdf,,,,1,no,page_from/page_to فاضيين
+127,127 USACE EM 1110-2-3102 - General Principles of Pumping Station Design and Layout (1999، 34 ص).pdf,,,127 USACE EM 1110-2-3102 - General Principles of Pumping Station Design and Layout (1999، 34 ص).pdf,,,,0,no,page_from/page_to فاضيين
+130,130 EPA 816-R-10-019 Water Losses (2010),الفصل 2: PDF = 2-N + 20 · الفصل 4: PDF = 4-N + 52,unclear,130-EPA-Control-and-Mitigation-of-Drinking-Water-Losses-816-R-10-019.pdf,,,,1,no,page_from/page_to فاضيين
+133,133-EPA-Guidance-Cybersecurity-DW-WW-Systems-2024.pdf,,unclear,133-EPA-Guidance-Cybersecurity-DW-WW-Systems-2024.pdf,,,,0,no,page_from/page_to فاضيين
+135,135-USBR-Design-of-Arch-Dams-1977.pdf,,book_page,135-USBR-Design-of-Arch-Dams-1977.pdf,,,,0,no,page_from/page_to فاضيين
+136,136-Python-for-Everybody-PY4E.pdf,,book_page,136-Python-for-Everybody-PY4E.pdf,,,,1,no,page_from/page_to فاضيين
+137,137-OpenStax-College-Physics-archive-copy.pdf,,book_page,137-OpenStax-College-Physics-archive-copy.pdf,,,,0,no,page_from/page_to فاضيين
+138,138 Mathematics for Machine Learning (Draft 2024-01-15),,book_page,138-Mathematics-for-Machine-Learning.pdf,,,,0,no,page_from/page_to فاضيين
+139,139-Beginning-Excel-eCampusOntario.pdf,,book_page,139-Beginning-Excel-eCampusOntario.pdf,,,,1,no,page_from/page_to فاضيين
+140,140-OpenFOAM-User-Guide-v14.pdf,,unclear,140-OpenFOAM-User-Guide-v14.pdf,,,,0,no,page_from/page_to فاضيين
+141,141-Aquaveo-HY-8-Quick-Start.pdf,,book_page,141-Aquaveo-HY-8-Quick-Start.pdf,,,,0,no,page_from/page_to فاضيين
+143,143-FAO-Irrigation-Manual-Module-12-Tender-Documents.pdf,,book_page,143-FAO-Irrigation-Manual-Module-12-Tender-Documents.pdf,,,,0,no,page_from/page_to فاضيين
+145,145-FAO-Irrigation-Manual-Module-14-Monitoring-Performance.pdf,,book_page,145-FAO-Irrigation-Manual-Module-14-Monitoring-Performance.pdf,,,,1,no,page_from/page_to فاضيين
+146,146-UFC-3-740-05-Handbook-Construction-Cost-Estimating.pdf,,book_page,146-UFC-3-740-05-Handbook-Construction-Cost-Estimating.pdf,,,,0,no,page_from/page_to فاضيين
+147,147-EPA-Preventive-Maintenance-Small-Public-Water-Systems.pdf,,book_page,147-EPA-Preventive-Maintenance-Small-Public-Water-Systems.pdf,,,,0,no,page_from/page_to فاضيين
+148,148-EPA-Nutrient-Control-Design-Manual-2010.pdf,,unclear,148-EPA-Nutrient-Control-Design-Manual-2010.pdf,,,,1,no,page_from/page_to فاضيين
+149,149-UFC-3-240-02-Domestic-Wastewater-Treatment-2012.pdf,,book_page,149-UFC-3-240-02-Domestic-Wastewater-Treatment-2012.pdf,,,,0,no,page_from/page_to فاضيين
+150,150-Notes-on-Diffy-Qs-Jiri-Lebl-6.11-2026.pdf,,book_page,150-Notes-on-Diffy-Qs-Jiri-Lebl-6.11-2026.pdf,,,,0,no,page_from/page_to فاضيين
+154,154-USBR-FIST-3-33-ICS-SCADA-Operation-and-Maintenance.pdf,,book_page,154-USBR-FIST-3-33-ICS-SCADA-Operation-and-Maintenance.pdf,,,,1,no,page_from/page_to فاضيين
+155,155-EPA-QA-QC-Waste-Containment-Facilities-600-R-93-182.pdf,,book_page,155-EPA-QA-QC-Waste-Containment-Facilities-600-R-93-182.pdf,,,,0,no,page_from/page_to فاضيين
+157,157-FHWA-GEC-11-MSE-Walls-and-Reinforced-Soil-Slopes.pdf,,book_page,157-FHWA-GEC-11-MSE-Walls-and-Reinforced-Soil-Slopes.pdf,,,,1,no,page_from/page_to فاضيين
+159,159-FAO-IDP-29-Water-Quality-for-Agriculture-Ayers-Westcot.pdf,,unclear,159-FAO-IDP-29-Water-Quality-for-Agriculture-Ayers-Westcot.pdf,,,,0,no,page_from/page_to فاضيين
+160,160-USBR-Design-of-Small-Canal-Structures-1978.pdf,,book_page,160-USBR-Design-of-Small-Canal-Structures-1978.pdf,,,,1,no,page_from/page_to فاضيين
+162,162-Michigan-EGLE-Edenville-Dam-Failure-Preliminary-Report-2020.pdf,,book_page,162-Michigan-EGLE-Edenville-Dam-Failure-Preliminary-Report-2020.pdf,,,,0,no,page_from/page_to فاضيين
+163,163-USBR-EM03-Welded-Steel-Penstocks.pdf,,book_page,163-USBR-EM03-Welded-Steel-Penstocks.pdf,,,,1,no,page_from/page_to فاضيين
+164,164-USBR-Design-Standards-3-Canals-and-Related-Structures.pdf,,unclear,164-USBR-Design-Standards-3-Canals-and-Related-Structures.pdf,,,,117,yes,page_from/page_to فاضيين
+165,165-USBR-ACAP-Area-Capacity-Computation-Program-User-Manual-1985.pdf,,book_page,165-USBR-ACAP-Area-Capacity-Computation-Program-User-Manual-1985.pdf,,,,0,no,page_from/page_to فاضيين
+166,166-NASA-Turbulence-Models-and-Their-Application-to-Complex-Flows-Nichols.pdf,,,166-NASA-Turbulence-Models-and-Their-Application-to-Complex-Flows-Nichols.pdf,,,,1,no,page_from/page_to فاضيين
+175,NRCS-NEH-Part634-Ch1-General-Concepts-2022.pdf,,unclear,NRCS-NEH-Part634-Ch1-General-Concepts-2022.pdf,,,,1,no,page_from/page_to فاضيين
+176,NRCS-NEH-Part634-Ch3-Hydrokinetics-2022.pdf,,unclear,NRCS-NEH-Part634-Ch3-Hydrokinetics-2022.pdf,,,,0,no,page_from/page_to فاضيين
+177,177 NRCS-NEH-Part634-Ch4-Pipe-Flow-2022.pdf,PDF = مطبوع 634-4.N + 5,unclear,NRCS-NEH-Part634-Ch4-Pipe-Flow-2022.pdf,,,,0,yes,page_from/page_to فاضيين
+178,NRCS-NEH-Part634-Ch5-Water-Flow-Measurement-2022.pdf,,unclear,NRCS-NEH-Part634-Ch5-Water-Flow-Measurement-2022.pdf,,,,1,no,page_from/page_to فاضيين
+179,Cap-Net-GWP-Tutorial-Basic-Principles-IWRM.pdf,,book_page,Cap-Net-GWP-Tutorial-Basic-Principles-IWRM.pdf,,,,0,no,page_from/page_to فاضيين
+180,180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988.pdf,,,180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988.pdf,,,,0,no,page_from/page_to فاضيين
+183,183-EPA-600-4-82-029-Handbook-Sampling-Sample-Preservation-1982.pdf,,book_page,183-EPA-600-4-82-029-Handbook-Sampling-Sample-Preservation-1982.pdf,,,,0,no,page_from/page_to فاضيين
+184,184-USBR-Canal-Operator-Manual-78p.pdf,,book_page,184-USBR-Canal-Operator-Manual-78p.pdf,,,,31,no,page_from/page_to فاضيين
+185,185-NRCS-NEH-654-Ch10-Two-Stage-Channel-Design-2007.pdf,,book_page,185-NRCS-NEH-654-Ch10-Two-Stage-Channel-Design-2007.pdf,,,,0,no,page_from/page_to فاضيين
+187,187-Bar-Meir-Basics-of-Fluid-Mechanics-GNU-FDL.pdf,,unclear,187-Bar-Meir-Basics-of-Fluid-Mechanics-GNU-FDL.pdf,,,,1,no,page_from/page_to فاضيين
+188,188-Rein-Introduction-to-Fluid-Mechanics-Goettingen-2026-CC-BY-SA.pdf,,unclear,188-Rein-Introduction-to-Fluid-Mechanics-Goettingen-2026-CC-BY-SA.pdf,,,,0,no,page_from/page_to فاضيين
+189,189-USACE-TM-5-813-3-AFM-88-10-Water-Supply-Water-Treatment-1985.pdf,,,189-USACE-TM-5-813-3-AFM-88-10-Water-Supply-Water-Treatment-1985.pdf,,,,0,no,page_from/page_to فاضيين
+193,193-USACE-TM-5-813-5-Water-Supply-Water-Distribution-1985.pdf,,unclear,193-USACE-TM-5-813-5-Water-Supply-Water-Distribution-1985.pdf,,,,1,no,page_from/page_to فاضيين
+195,195-NAVEDTRA-14069-Engineering-Aid-3-1995.pdf,,unclear,195-NAVEDTRA-14069-Engineering-Aid-3-1995.pdf,,,,0,no,page_from/page_to فاضيين
+196,196-NAVEDTRA-14337-Engineering-Aid-2-Masaha.pdf,,,196-NAVEDTRA-14337-Engineering-Aid-2-Masaha.pdf,,,,1,no,page_from/page_to فاضيين
+197,197-Hem-Chemical-Characteristics-of-Natural-Water-WSP2254-1985.pdf,,book_page,197-Hem-Chemical-Characteristics-of-Natural-Water-WSP2254-1985.pdf,,,,0,no,page_from/page_to فاضيين
+198,198-USGS-TWRI-9-A7-7.1-Fecal-Indicator-Bacteria-2014.pdf,,book_page,198-USGS-TWRI-9-A7-7.1-Fecal-Indicator-Bacteria-2014.pdf,,,,0,no,page_from/page_to فاضيين
+199,199-Applied-Fluid-Mechanics-Lab-Manual-Ahmari-Kabir-CC-BY.pdf,,book_page,199-Applied-Fluid-Mechanics-Lab-Manual-Ahmari-Kabir-CC-BY.pdf,,,,1,no,page_from/page_to فاضيين
+200,200-InTechOpen-Incompressible-Non-Newtonian-Fluid-Flows-2012.pdf,,book_page,200-InTechOpen-Incompressible-Non-Newtonian-Fluid-Flows-2012.pdf,,,,0,no,page_from/page_to فاضيين
+201,201-InTechOpen-Basics-of-Fluid-Dynamics-Worku-2021.pdf,,book_page,201-InTechOpen-Basics-of-Fluid-Dynamics-Worku-2021.pdf,,,,0,no,page_from/page_to فاضيين
+202,202-OpenStax-University-Physics-Volume-1-CC-BY-4.0.pdf,,book_page,202-OpenStax-University-Physics-Volume-1-CC-BY-4.0.pdf,,,,1,no,page_from/page_to فاضيين
+203,203-King-Handbook-of-Hydraulics-1918-PD.pdf,,book_page,203-King-Handbook-of-Hydraulics-1918-PD.pdf,,,,0,no,page_from/page_to فاضيين
+204,204-Boole-Treatise-on-Differential-Equations-1859-PD.pdf,,book_page,204-Boole-Treatise-on-Differential-Equations-1859-PD.pdf,,,,0,no,page_from/page_to فاضيين
+205,205-Poynting-Thomson-Properties-of-Matter-1907-PD.pdf,,unclear,205-Poynting-Thomson-Properties-of-Matter-1907-PD.pdf,,,,1,no,page_from/page_to فاضيين
+206,206-USBR-Engineering-Monograph-41-Air-Water-Flow-PD.pdf,,unclear,206-USBR-Engineering-Monograph-41-Air-Water-Flow-PD.pdf,,,,0,no,page_from/page_to فاضيين
+207,207-USACE-EM-1110-2-2702-Spillway-Tainter-Gates-2000-PD.pdf,,,207-USACE-EM-1110-2-2702-Spillway-Tainter-Gates-2000-PD.pdf,,,,0,no,page_from/page_to فاضيين
+208,208-MDPI-Water-Digital-Twin-Water-Distribution-Networks-2022-CC-BY.pdf,,book_page,208-MDPI-Water-Digital-Twin-Water-Distribution-Networks-2022-CC-BY.pdf,,,,1,no,page_from/page_to فاضيين
+209,209-NACA-TM-1217-Boundary-Layer-Theory-Part1-Laminar-1949-PD.pdf,,book_page,209-NACA-TM-1217-Boundary-Layer-Theory-Part1-Laminar-1949-PD.pdf,,,,0,no,page_from/page_to فاضيين
+210,210-NACA-TM-1218-Boundary-Layer-Theory-Part2-Turbulent-1949-PD.pdf,,book_page,210-NACA-TM-1218-Boundary-Layer-Theory-Part2-Turbulent-1949-PD.pdf,,,,0,no,page_from/page_to فاضيين
+212,212 ERDC/ITL SR-24-3 A/E/C CAD Standard R6.2,,book_page,212-ERDC-ITL-SR-24-3-AEC-CAD-Standard-Release-6.2-2024-PD.pdf,,,,0,no,page_from/page_to فاضيين
+214,214 NISTIR 7796,,book_page,214-NISTIR-7796-Model-Based-Engineering-Standardization-Validation-PD.pdf,,,,1,no,page_from/page_to فاضيين
+215,215 NISTIR 7749,,book_page,215-NISTIR-7749-MBE-Technical-Data-Package-Requirements-2011-PD.pdf,,,,0,no,page_from/page_to فاضيين
+216,216 NIST AMS 100-10,,book_page,216-NIST-AMS-100-10-PMI-CAD-Models-Verification-2017-PD.pdf,,,,0,no,page_from/page_to فاضيين
+217,217-NAVPERS-10788-B-Principles-of-Naval-Engineering-1970-PD.pdf,,unclear,217-NAVPERS-10788-B-Principles-of-Naval-Engineering-1970-PD.pdf,,,,1,no,page_from/page_to فاضيين
+218,218 USBR Computing Degradation and Local Scour (1984),الكتيب كامل (55 صفحة),book_page,218-USBR-Computing-Degradation-and-Local-Scour-1984-PD.pdf,,,,0,no,page_from/page_to فاضيين
+219,219-Frontiers-Water-2024-IoT-Precision-Irrigation-CC-BY.pdf,,book_page,219-Frontiers-Water-2024-IoT-Precision-Irrigation-CC-BY.pdf,,,,0,no,page_from/page_to فاضيين
+220,220-NYSDOT-Primavera-P6-CPM-Scheduling-Guide-2017.pdf,,book_page,220-NYSDOT-Primavera-P6-CPM-Scheduling-Guide-2017.pdf,,,,1,no,page_from/page_to فاضيين
+221,221 توثيق Python 3.15.2 (csv) + openpyxl 3.1.3,صفر,unclear,221-Python-csv-openpyxl-docs.pdf,,,,0,no,page_from/page_to فاضيين
+222,222 توثيق SciPy v1.18.0,صفر,unclear,222-SciPy-reference-integrate-interpolate-linalg-optimize.pdf,,,,0,no,page_from/page_to فاضيين
+225,225-USACE-EM-1110-2-3104-Structural-Architectural-Pumping-Stations-1989-PD.pdf,,,225-USACE-EM-1110-2-3104-Structural-Architectural-Pumping-Stations-1989-PD.pdf,,,,0,no,page_from/page_to فاضيين
+227,227-EPA-EPANET-2.2-User-Manual-EPA600-R-20-133.pdf,,book_page,227-EPA-EPANET-2.2-User-Manual-EPA600-R-20-133.pdf,,,,1,no,page_from/page_to فاضيين
+228,228-USDA-NRCS-NEH-645-Ch5-Construction-Surveying-and-Quantity-Computations.pdf,,book_page,228-USDA-NRCS-NEH-645-Ch5-Construction-Surveying-and-Quantity-Computations.pdf,,,,0,no,page_from/page_to فاضيين
+229,USBR DS-13(10) Chapter 10 Embankment Construction (2012),الفصل 10 (ترقيم فصل-صفحة),,229-USBR-DS13-10-Embankment-Construction-2012-PD.pdf,,,,0,no,page_from/page_to فاضيين
+232,**٢٣٢ · ٢٣٣ · ٢٤٠**,EPA fact sheets,unclear,,,,,0,no,page_from/page_to فاضيين
+239,**٢٣٩**,EPA 625/1-86/021,unclear,,,,,0,no,page_from/page_to فاضيين
+241,**٢٤١**,EPA 1991 Filtration/Disinfection Guidance,unclear,,,,,0,no,page_from/page_to فاضيين
+242,**٢٤٢/١٨٩**,TM 5-813-3,unclear,,,,,0,no,page_from/page_to فاضيين
+243,**٢٤٣**,USBR Smart Controllers 6th ed (2018),unclear,,,,,0,no,page_from/page_to فاضيين
+244,**٢٤٤**,EPA ISM02.3 Equations (2015),unclear,,,,,0,no,page_from/page_to فاضيين
+246,"246 WHO Guidelines for Drinking-water Quality (4th ed, 2022)",10 Acceptability aspects · ص 237–248 = PDF 265–276,book_page,WHO-GDWQ-4th-ed-2022-893276bc.pdf,متن,,,90,yes,page_from/page_to فاضيين
+246,"246 WHO Guidelines for Drinking-water Quality (4th ed, 2022)",12 Chemical fact sheets · ص 329–490 = PDF 357–518,book_page,WHO-GDWQ-4th-ed-2022-893276bc.pdf,متن,,,90,yes,page_from/page_to فاضيين
+246,"246 WHO Guidelines for Drinking-water Quality (4th ed, 2022)",4 Water safety plans · ص 45–78 = PDF 73–106,book_page,WHO-GDWQ-4th-ed-2022-893276bc.pdf,متن,,,90,yes,page_from/page_to فاضيين
+246,"246 WHO Guidelines for Drinking-water Quality (4th ed, 2022)",8 Chemical aspects · ص 167–218 = PDF 195–246,book_page,WHO-GDWQ-4th-ed-2022-893276bc.pdf,متن,,,90,yes,page_from/page_to فاضيين
+246,246 NYSDOT CAM Sect 91,NYSDOT CAM Sect 91,unclear,WHO-GDWQ-4th-ed-2022-893276bc.pdf,,,,90,yes,page_from/page_to فاضيين
+246,"246 WHO Guidelines for Drinking-water Quality (4th ed, 2022)",الوثيقة كاملة,unclear,WHO-GDWQ-4th-ed-2022-893276bc.pdf,,,,90,yes,page_from/page_to فاضيين
+246,"246 WHO Guidelines for Drinking-water Quality (4th ed, 2022)",ملحق 3 Chemical summary tables · ص 520–528 = PDF 548–556,book_page,WHO-GDWQ-4th-ed-2022-893276bc.pdf,ملحق,,,90,yes,page_from/page_to فاضيين
+251,UFGS 03 30 00 Cast-In-Place Concrete (2026-11 · NAVFAC),,unclear,251-UFGS-03-30-00-Cast-In-Place-Concrete-2026-11.pdf,,,,0,no,page_from/page_to فاضيين
+252,UFGS 31 00 00 Earthwork (2023-08 · USACE),,unclear,252-UFGS-31-00-00-Earthwork-2023-08.pdf,,,,0,no,page_from/page_to فاضيين
+263,USBR-Design-of-Small-Canal-Structures-1978.pdf,,unclear,USBR-Design-of-Small-Canal-Structures-1978.pdf,,,,0,no,page_from/page_to فاضيين
+263,263 USBR Design of Small Canal Structures (1978),الكتاب كله,book_page,USBR-Design-of-Small-Canal-Structures-1978.pdf,,,,0,no,page_from/page_to فاضيين
+264,FHWA-HDS-5-Hydraulic-Design-of-Highway-Culverts-3rd-Ed-2012,القاموس,section_page,FHWA-HDS-5-Hydraulic-Design-of-Highway-Culverts-3rd-Ed-2012.pdf,,i,xxxiv,49,yes,حد بادئته مش رقم
+271,NEH-630-Ch17-Flood-Routing-Amend69-Apr2014.pdf,الفصل ١٧,unclear,NEH-630-Ch17-Flood-Routing-Amend69-Apr2014.pdf,,,,1,no,page_from/page_to فاضيين
+276,276 FAC 03-03 — Contracts and Procurement,الوثيقة كاملة — ص 4 = PDF 4,book_page,USBR-Reclamation-Manual-FAC-03-03-Design-Activities.pdf,,,,5,no,page_from/page_to فاضيين
+296,IPCC AR6 WG1 Chapter 11 — Weather and Climate Extreme Events,,book_page,296-IPCC-AR6-WG1-Chapter11-Weather-and-Climate-Extreme-Events.pdf,,,,0,no,page_from/page_to فاضيين
+299,FEMA 308 Repair of Earthquake Damaged Concrete and Masonry Wall Buildings,,book_page,f308-gov.pdf,,,,0,no,page_from/page_to فاضيين
+301,USACE ECB 2018-14 Climate Change Impacts to Inland Hydrology,,book_page,ecb2018-14.pdf,,,,0,no,page_from/page_to فاضيين
+301,USACE ECB 2018-14 - Technical Letter,301 · Attachment A,unclear,ecb2018-14.pdf,فصل-صفحة,,,0,no,page_from/page_to فاضيين
+301,USACE ECB 2018-14 - Technical Letter,301 · Attachment B,unclear,ecb2018-14.pdf,فصل-صفحة,,,0,no,page_from/page_to فاضيين
+301,USACE ECB 2018-14 - Technical Letter,301 · Attachment C,unclear,ecb2018-14.pdf,فصل-صفحة,,,0,no,page_from/page_to فاضيين
+301,USACE ECB 2018-14 - Technical Letter,301 · Attachment D,unclear,ecb2018-14.pdf,فصل-صفحة,,,0,no,page_from/page_to فاضيين
+301,USACE ECB 2018-14 - Technical Letter,301 · متن,unclear,ecb2018-14.pdf,فصل-صفحة,,,0,no,page_from/page_to فاضيين
+315,315 USACE EM 1110-2-1601 - Hydraulic Design of Flood Control Channels,G,appendix_page,315 USACE EM 1110-2-1601 - Hydraulic Design of Flood Control Channels.pdf,appendix_page,3,,34,yes,حد بادئته مش رقم
+316,316 USACE EM 1110-2-2000 - Standard Practice for Concrete for Civil Works Structures,متن,unclear,316 USACE EM 1110-2-2000 - Standard Practice for Concrete for Civil Works Structures.pdf,فصل-صفحة,,,0,no,page_from/page_to فاضيين
+317,317 Ten States Standards 2014 - Recommended Standards for Wastewater Facilities,الفصل 30 (§33.41),,317 Ten States Standards 2014 - Recommended Standards for Wastewater Facilities.pdf,فصل-صفحة,,,0,no,page_from/page_to فاضيين
+318,318 TR-55 Urban Hydrology for Small Watersheds (USDA NRCS 1986),Ch1,unclear,318 TR-55 Urban Hydrology for Small Watersheds (USDA NRCS 1986).pdf,فصل-صفحة,,,0,no,page_from/page_to فاضيين
+318,318 TR-55 Urban Hydrology for Small Watersheds (USDA NRCS 1986),Ch2,unclear,318 TR-55 Urban Hydrology for Small Watersheds (USDA NRCS 1986).pdf,فصل-صفحة,,,0,no,page_from/page_to فاضيين
+318,318 TR-55 Urban Hydrology for Small Watersheds (USDA NRCS 1986),Ch3,unclear,318 TR-55 Urban Hydrology for Small Watersheds (USDA NRCS 1986).pdf,فصل-صفحة,,,0,no,page_from/page_to فاضيين
+318,318 TR-55 Urban Hydrology for Small Watersheds (USDA NRCS 1986),Ch4,unclear,318 TR-55 Urban Hydrology for Small Watersheds (USDA NRCS 1986).pdf,فصل-صفحة,,,0,no,page_from/page_to فاضيين
+318,318 TR-55 Urban Hydrology for Small Watersheds (USDA NRCS 1986),Ch5,unclear,318 TR-55 Urban Hydrology for Small Watersheds (USDA NRCS 1986).pdf,فصل-صفحة,,,0,no,page_from/page_to فاضيين
+318,318 TR-55 Urban Hydrology for Small Watersheds (USDA NRCS 1986),Ch6,unclear,318 TR-55 Urban Hydrology for Small Watersheds (USDA NRCS 1986).pdf,فصل-صفحة,,,0,no,page_from/page_to فاضيين
+319,"319 HEC-18 Fifth Edition (FHWA-HIF-12-003, Apr 2012).pdf",الباب 3–10,unclear,FHWA-HEC-18-Evaluating-Scour-at-Bridges-5th-Ed-2012.pdf,,,,0,no,page_from/page_to فاضيين
+370,370 USGS TWRI 3-A3 — Measurement of Peak Discharge at Culverts by Indirect Methods,,book_page,370 USGS TWRI 3-A3 - Measurement of Peak Discharge at Culverts by Indirect Methods.pdf,,,,20,no,page_from/page_to فاضيين
+371,371 USGS TWRI 3-A4 (51 ص),,,,,,,5,no,page_from/page_to فاضيين
+475,"STD & SPEC 3.20-4 — Rock Check Dams (Virginia, 1992)",1,,va-std-spec-3.20-rock-check-dams-0a528efc.pdf,,,,5,no,page_from/page_to فاضيين
+476,VA DEQ Stormwater Spec No. 7 — Permeable Pavement (2013),1,,va-deq-spec-7-permeable-pavement-2013-e7f88fad.pdf,,,,8,no,page_from/page_to فاضيين
+477,VA DEQ Stormwater Spec No. 8 — Infiltration (2013),1,,va-deq-spec-8-infiltration-2013-ea443cf3.pdf,,,,1,no,page_from/page_to فاضيين
+478,USACE EM 1110-2-1603 — Hydraulic Design of Spillways (1990),1,,em-1110-2-1603-hydraulic-design-of-spillways-1990-0edb6a2e.pdf,,,,8,no,page_from/page_to فاضيين
+478,USACE EM 1110-2-1603 — Hydraulic Design of Spillways (1990),2,,em-1110-2-1603-hydraulic-design-of-spillways-1990-0edb6a2e.pdf,,,,8,no,page_from/page_to فاضيين
+478,USACE EM 1110-2-1603 — Hydraulic Design of Spillways (1990),3,,em-1110-2-1603-hydraulic-design-of-spillways-1990-0edb6a2e.pdf,,,,8,no,page_from/page_to فاضيين
+478,USACE EM 1110-2-1603 — Hydraulic Design of Spillways (1990),4,,em-1110-2-1603-hydraulic-design-of-spillways-1990-0edb6a2e.pdf,,,,8,no,page_from/page_to فاضيين
+478,USACE EM 1110-2-1603 — Hydraulic Design of Spillways (1990),5,,em-1110-2-1603-hydraulic-design-of-spillways-1990-0edb6a2e.pdf,,,,8,no,page_from/page_to فاضيين
+478,USACE EM 1110-2-1603 — Hydraulic Design of Spillways (1990),6,,em-1110-2-1603-hydraulic-design-of-spillways-1990-0edb6a2e.pdf,,,,8,no,page_from/page_to فاضيين
+478,USACE EM 1110-2-1603 — Hydraulic Design of Spillways (1990),7,,em-1110-2-1603-hydraulic-design-of-spillways-1990-0edb6a2e.pdf,,,,8,no,page_from/page_to فاضيين
+478,USACE EM 1110-2-1603 — Hydraulic Design of Spillways (1990),أ,,em-1110-2-1603-hydraulic-design-of-spillways-1990-0edb6a2e.pdf,,,,8,no,page_from/page_to فاضيين
+478,USACE EM 1110-2-1603 — Hydraulic Design of Spillways (1990),ب,,em-1110-2-1603-hydraulic-design-of-spillways-1990-0edb6a2e.pdf,,,,8,no,page_from/page_to فاضيين
+478,USACE EM 1110-2-1603 — Hydraulic Design of Spillways (1990),ج,,em-1110-2-1603-hydraulic-design-of-spillways-1990-0edb6a2e.pdf,,,,8,no,page_from/page_to فاضيين
+478,USACE EM 1110-2-1603 — Hydraulic Design of Spillways (1990),د,,em-1110-2-1603-hydraulic-design-of-spillways-1990-0edb6a2e.pdf,,,,8,no,page_from/page_to فاضيين
+478,USACE EM 1110-2-1603 — Hydraulic Design of Spillways (1990),هـ,,em-1110-2-1603-hydraulic-design-of-spillways-1990-0edb6a2e.pdf,,,,8,no,page_from/page_to فاضيين
+478,USACE EM 1110-2-1603 — Hydraulic Design of Spillways (1990),و,,em-1110-2-1603-hydraulic-design-of-spillways-1990-0edb6a2e.pdf,,,,8,no,page_from/page_to فاضيين
+478,USACE EM 1110-2-1603 — Hydraulic Design of Spillways (1990),مقدمة,,em-1110-2-1603-hydraulic-design-of-spillways-1990-0edb6a2e.pdf,,,,8,no,page_from/page_to فاضيين
