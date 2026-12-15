@@ -9,7 +9,7 @@ import { ar } from "@/lib/ar";
 export const metadata: Metadata = {
   title: "المجالات",
   description:
-    "المجالات التسعة على المنصة: باب واحد لكل مجال يدخل على كل محتواه في دوسة واحدة. «كامل» هنا بتتقرا من الفهرس المطبوع — كل باب مطبوع له فصل منشور — مش من عدد البطاقات. والمجال اللي مالهوش محتوى مكتوب عليه «مش موجود» من غير باب.",
+    "المجالات العشرة على المنصة: باب واحد لكل مجال يدخل على كل محتواه في دوسة واحدة. «كامل» هنا بتتقرا من الفهرس المطبوع — كل باب مطبوع له فصل منشور — مش من عدد البطاقات. والمجال اللي مالهوش محتوى مكتوب عليه «مش موجود» من غير باب.",
 };
 
 /** فهرس المكتبة المطبوع: عدد أبواب كل مجلد مطبوع مسجّل. */
@@ -108,6 +108,13 @@ const DOMAINS: DomainSpec[] = [
     titleAr: "أعمال الري والصرف",
     topic: "irrigation",
     printed: { kind: "unrecorded", source: "—" },
+  },
+  {
+    slug: "ports",
+    titleAr: "الموانئ والمنشآت البحرية",
+    topic: "ports",
+    printed: { kind: "unrecorded", source: "—" },
+    note: "مجلد جديد (١٥ ديسمبر ٢٠٢٦): سبعة فصول على أدلة USACE ولوائح CFR، والاستشهاد بالبند والجدول مش بالصفحة. مفيش مقابل مطبوع في مكتبتنا لسه.",
   },
 ];
 
@@ -231,7 +238,7 @@ export default function DomainsPage() {
     <div className="space-y-8">
       <header>
         <p className="eyebrow">الموسوعة</p>
-        <h1 className="section-title mt-1">المجالات التسعة</h1>
+        <h1 className="section-title mt-1">المجالات العشرة</h1>
         <p className="mt-3 max-w-3xl text-sm leading-8 text-muted">
           {ar(open.length)} مجالات، كل واحد بباب واحد بيفتح على كل محتواه في دوسة واحدة. و«كامل» هنا
           مش معناها «فيه بطاقات كتير» — معناها إن <strong className="text-ink">كل باب في الفهرس المطبوع
@@ -361,7 +368,7 @@ export default function DomainsPage() {
             أكتر من أبواب المصدر.
           </li>
           <li>
-            <strong className="text-ink">المجالات التسعة مش بتغطي كل الموسوعة:</strong> موضوع
+            <strong className="text-ink">المجالات العشرة مش بتغطي كل الموسوعة:</strong> موضوع
             «المرجع المهني والقاموس» ({ar(reference?.chapters ?? 0)} فصول · {ar(reference?.cards ?? 0)}{" "}
             بطاقة) مش مجال، فمش على الخريطة. المجالات السبعة <span data-count="domain-cards">{ar(openCards)}</span> بطاقة + المرجع{" "}
             {ar(reference?.cards ?? 0)} = <strong className="num text-ink" data-count="published-total">{ar(totalCards)}</strong>{" "}

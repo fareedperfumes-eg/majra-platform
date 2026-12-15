@@ -127,6 +127,20 @@ for (const f of files) {
   try { doc = JSON.parse(execSync(`git show HEAD:${f}`, { encoding: "utf8", maxBuffer: 1 << 28 })); } catch { continue; }
   const cards = doc.cards || [];
 const DECLARED_TYPE = /^(?:مؤلَّف|قياس داخلي|فجوة|إرشاد|انتقال|إنتقال|معطيات تمرين|مرجع خارجي|إحالة داخلية)/;
+// «بند مرجعي» (قرار المالك ١٥ ديسمبر ٢٠٢٦): استشهاد بمؤشّر مرقّم (بند § · جدول · شكل) جوّا وثيقة
+// مرقّمة مش في مكتبتنا (أدلة USACE · لوائح CFR). هوية المصدر = معرّف الوثيقة + رقم المؤشّر،
+// ومطالبته بـ«كود N» بتطلب إن الوثيقة تبقى في المكتبة — وده مش شرط الاستشهاد بها.
+// بيتحسب في عدّاد «بلا كود» (دَين معلن) مش في الطبقة الصارمة، واقتباسه شرط في check-body-numbers.
+function clauseRefIdentity(sr) {
+  const r = String(sr || "").trim();
+  const hasDoc = (t) => /[A-Za-z]{2,}[\s-]*\d/.test(t) || /[A-Za-z]{3,}/.test(t);
+  const hasNum = (t) => /[A-Za-z0-9٠-٩]/.test(t);
+  const i = r.indexOf("§");
+  if (i >= 0) return hasDoc(r.slice(0, i).replace(/[·,،;؛\s]+$/g, "").trim()) && hasNum(r.slice(i + 1));
+  const mk = r.match(/(الجدول|جدول|الأشكال|الشكل|شكل)/);
+  if (mk) return hasDoc(r.slice(0, mk.index).replace(/[·,،;؛\s]+$/g, "").trim()) && hasNum(r.slice(mk.index + mk[0].length));
+  return false;
+}
 const before = baseCards(f);
   cards.forEach((c, i) => {
     const sr = resolveSourceRef(String(c.source_ref || "").trim(), rawByCode);
@@ -141,7 +155,7 @@ const before = baseCards(f);
     }
     // «مؤلَّف · بلا إسناد» نوع معلن: البطاقة مش بتدّعي مصدر، فمطالبتها بكود بتقيس
     // حاجة تانية غير اللي البوابة بتحكمها. بتتحسب في عدّاد الدَين (بلا كود) مش كفشل.
-    if (DECLARED_TYPE.test(sr)) { noCode++; return; }
+    if (DECLARED_TYPE.test(sr) || clauseRefIdentity(sr)) { noCode++; return; }
     if (IDENTITY_DEBT.has(String(c.unit_id || ""))) { debtDeclared++; return; }
     scanned++;
     if (!m) { problems.push(`${f} · ${c.unit_id || "?"}: source_ref بلا كود — «${sr.slice(0, 50)}»`); return; }
