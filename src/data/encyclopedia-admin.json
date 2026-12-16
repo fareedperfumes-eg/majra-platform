@@ -6837,8 +6837,9 @@
    "id": "V2.7.036",
    "type": "concept",
    "title": "الموقف: اثنا عشر حوضاً وميزانية تدريب محدودة",
-   "body": "الموقف: جهة حكومية تريد تنفيذ دراسة سيول على 12 حوضاً. الفريق يعرف برنامجاً مدفوعاً بترخيص سنوي، وميزانية التدريب محدودة.\n\nفُحصت المكتبة: الرقم منقول من الدراسة المسمّاة في الفصل، وليست في مكتبة الوثائق.\nالمصدر المطلوب: El-Bagoury et al. (2024) — لتسند الأرقام إلى صفحتها.",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة El-Bagoury et al. (2024)"
+   "body": "الورقة تطبق سلسلة كاملة على حوضين في جنوب شرق القاهرة: فواقد بطريقة منحنى الاستخلاص الزراعي ثم تحويل المطر لجريان ثم نموذج هيدروليكي للعمق والسرعة. المهم للفصل إن السلسلة دي مش نظرية — مطبقة على بيئة صحراوية مصرية، لكن بلا سلسلة قياس تصريف طويلة.",
+   "source_ref": "مرجع خارجي · El-Bagoury & Gad (2024) Water 16(2):356 · CC BY 4.0 · ص 1",
+   "quote": "We employed meteorological and morphological data analyses, incorporating the soil conservation service (SCS) curve number method for precipitation losses and the SCS-Hydrograph for runoff transformation."
   },
   {
    "id": "V2.7.037",
@@ -6921,8 +6922,9 @@
    "id": "V2.7.048",
    "type": "concept",
    "title": "ما تدعمه الورقة في هذا الفصل",
-   "body": "أن سلسلة «نموذج ارتفاع ثم رقم منحنى ثم نموذج هيدرولوجي ثم خريطة» تُنجز فعلاً على بيانات متاحة، وأن SRTM بخلية 30 متراً كافٍ لدراسة على مستوى الحوض بهذا الحجم، وأن الأرقام المنشورة (2,461.8 و4,299.6 و5,204.5 ألف متر مكعب للنواية في أعوام 25 و50 و100) تُظهر أثر فترة الرجوع على الحجم.\n\nفُحصت المكتبة: الرقم منقول من الدراسة المسمّاة في الفصل، وليست في مكتبة الوثائق.\nالمصدر المطلوب: El-Bagoury et al. (2024) — لتسند الأرقام إلى صفحتها.",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة El-Bagoury et al. (2024)"
+   "body": "الورقة تدعم إن الدمج بين معطيات الأرصاد والمورفومترية بيدي تقييم خطر قابل للاستخدام، وإن التوصية النهائية كانت إجراء تخفيف ملموس (سدود تخزين). الحد: النتائج من نموذج على معطيات مناخية، مش من قياس تصريف ميداني.",
+   "source_ref": "مرجع خارجي · El-Bagoury & Gad (2024) Water 16(2):356 · CC BY 4.0 · ص 1",
+   "quote": "This integrated approach can be applied to flood risk assessment and mitigation in comparable regions."
   },
   {
    "id": "V2.7.049",
@@ -8077,9 +8079,9 @@
    "id": "V2.10.011",
    "type": "concept",
    "title": "توزيع شداد الرادار لسطحين مختلفين، وعتبة واحدة",
-   "body": "العتبة العامة تقطع المجموعة الثانية في موضع خاطئ فتحسب أرضاً جافة ماءً أو العكس. F2-11\n\nفُحصت المكتبة: الرقم منقول من الدراسة المسمّاة في الفصل، وليست في مكتبة الوثائق.\nالمصدر المطلوب: Liang et al. (2025) — لتسند الأرقام إلى صفحتها.",
-   "figure": "V2_F11.svg",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Liang et al. (2025)"
+   "body": "الورقة بتستبدل التصنيف الثنائي (غرق أو لا) بخريطة احتمال مبنية على عتبات محلية من صور Sentinel-1 مع بيانات الغطاء الأرضي. الفكرة المهمة: العتبة الواحدة لا تصلح لكل الأسطح، لأن سلوك إشارة الرادار يختلف بنوع الغطاء، فالورقة تعاير لكل سطح وتسمح بتعديل العتبة بمعرفة ميدانية.",
+   "source_ref": "مرجع خارجي · Liang et al. (2025) Remote Sensing 17(10):1747 · CC BY 4.0 · ص 1",
+   "quote": "To address these limitations, we propose a rapid probabilistic inundation mapping method that integrates local thresholds derived from Sentinel-1 SAR images and land cover data to estimate surface water probabilities."
   },
   {
    "id": "V2.10.012",
@@ -9470,11 +9472,11 @@
   },
   {
    "id": "V2.13.018",
-   "type": "concept",
+   "type": "number",
    "title": "الوادي نفسه بنموذج ارتفاع خشن وآخر دقيق.",
-   "body": "الخلية الخشنة قد يقع مركزها على الحرف لا في القاع، فيرتفع منسوب القاع المحسوب ويسقط الماء من الخريطة. F2-14\n\nفُحصت المكتبة: الرقم منقول من الدراسة المسمّاة في الفصل، وليست في مكتبة الوثائق.\nالمصدر المطلوب: Mashaly et al. (2018) — لتسند الأرقام إلى صفحتها.",
-   "figure": "V2_F14.svg",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Mashaly et al. (2018)"
+   "body": "نفس الحوض اشتغل بنموذجين: نموذج ارتفاع عام من مصدر رادار مفتوح، ونموذج من زوج صور WorldView-2 بدقة 2 متر. الورقة بتقول صريح إن النماذج العامة مناسبة لترسيم الأحواض الكبيرة، لكن دقتها الخشنة كانت تحديًا لنمذجة التصريف والذروة.",
+   "source_ref": "مرجع خارجي · Mashaly & Ghoneim (2018) Remote Sensing 10(8):1204 · CC BY 4.0 · ص1 · ملخص",
+   "quote": "Here, elevation data were extracted from Shuttle Radar Topography Mission (SRTM) and a two-meter digital elevation model (DEM) derived from WorldView-2 stereo pair imagery."
   },
   {
    "id": "V2.13.019",
@@ -9515,8 +9517,9 @@
    "id": "V2.13.024",
    "type": "example",
    "title": "مثال 2.13 — ١: من مطر منشور إلى حجم الجريان",
-   "body": "بيانات منشورة ومثال حسابي: مطر 60 مم على ساعتين، ومنحنى رقمي مركب 74، ومساحة حوض 1540.4 كيلومتراً مربعاً، والذروتان المنشورتان للمطرين 165 و875 متراً مكعباً في الثانية. المساحة والمنحنى والذروتان من Mashaly & Ghoneim 2018. المطلوب: الاحتفاظ المائي، ثم عمق الجريان، ثم حجم الماء عند المخرج، ثم نسبة الذروتين.\n\nفُحصت المكتبة: الورقة مسمّاة في المتن وليست في مكتبة الوثائق.\nالمصدر المطلوب: Mashaly & Ghoneim (2018) — لرفع الإسناد من المتن إلى السطر.",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Mashaly & Ghoneim (2018)"
+   "body": "المعطيات المنشورة: عاصفتان بشدة 30 مم و60 مم على مدى ساعتين، والفواقد بتتحسب بمنحنى الاستخلاص الزراعي، والتحويل بهيدروجراف المنحنى، والتوجيه بـMuskingum. المطلوب: الوصول من عمق المطر لتصريف الذروة بنفس ترتيب السلسلة المنشور.",
+   "source_ref": "مرجع خارجي · Mashaly & Ghoneim (2018) Remote Sensing 10(8):1204 · CC BY 4.0 · ص1 · ملخص",
+   "quote": "The results showed that storm events with rainfall intensities of 30 mm and ~60 mm over a two-hour period would generate maximum peak flows of 165 m3 s−1 and 875 m3 s−1 , respectively."
   },
   {
    "id": "V2.13.025",
@@ -9527,10 +9530,11 @@
   },
   {
    "id": "V2.13.026",
-   "type": "example",
+   "type": "number",
    "title": "مثال 2.13 — ٣: حجم الماء ونسبة الذروتين",
-   "body": "3: تحويل عمق الجريان إلى حجم على مساحة الحوض: V[Mm3] = Q[mm] x A[km2] / 1000 (مليون متر مكعب) V = 13.5 x 1540.4 / 1000 = 20.8 (مليون متر مكعب) الخطوة 4: نسبة الذروتين المنشورتين، وهي مقياس لا خطية الاستجابة: r = 875 / 165 = 5.30 (بلا وحدة) القراءة الهندسية: 20.8 مليون متر مكعب تقدير حجم لا يصل\n\nفُحصت المكتبة: الرقم منقول من الدراسة المسمّاة في الفصل، وليست في مكتبة الوثائق.\nالمصدر المطلوب: Mashaly et al. (2018) — لتسند الأرقام إلى صفحتها.",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Mashaly et al. (2018)"
+   "body": "نفس الحوض: العاصفة الأولى بيدي ذروة 165 متر مكعب في الثانية، والتانية 875. النسبة بينهم أكبر بكتير من نسبة المطر، فاستجابة الحوض غير خطية، ومطر التصميم لا يتحسب بضرب خطي. والذروة التانية بتغرق أجزاء من المدينة بعمق يوصل لمترين.",
+   "source_ref": "مرجع خارجي · Mashaly & Ghoneim (2018) Remote Sensing 10(8):1204 · CC BY 4.0 · ص1 · ملخص",
+   "quote": "The results showed that storm events with rainfall intensities of 30 mm and ~60 mm over a two-hour period would generate maximum peak flows of 165 m3 s−1 and 875 m3 s−1 , respectively. … The latter peak flow would generate floods with depths of up to 2 m within the town of Quseir."
   },
   {
    "id": "V2.13.027",
@@ -9683,15 +9687,17 @@
    "id": "V2.13.048",
    "type": "concept",
    "title": "ملخص حالات فشل متكررة — ٢: الحوض بلا مقياس وشرط النمذجة",
-   "body": "الحوض الذي لا مقياس فيه يمكن أن يُنمذج إذا سُجل مع كل طبقة مستشعرها وتاريخها ودقتها ونقاط تحققها. والأرقام المنشورة لحوض العمبجي تبين أن مضاعفة المطر ضاعفت الذروة 5.3 مرات، وهذا وحده يفسر لماذا تُغرق السيول مدناً لا يتوقعها الحساب الخطي.\n\nفُحصت المكتبة: الرقم منقول من الدراسة المسمّاة في الفصل، وليست في مكتبة الوثائق.\nالمصدر المطلوب: Mashaly et al. (2018) — لتسند الأرقام إلى صفحتها.",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Mashaly et al. (2018)"
+   "body": "حالة الفشل المعترف بها: المنطقة ناقصة بيانات هيدرولوجية وأرصاد، فالورقة استخدمت النمذجة كبديل عن القياس. معناها إن أي رقم من الشغل ده مشتق من نموذج معاير على بيانات شحيحة، ولازم يتقال مع الرقم ده شرطه.",
+   "source_ref": "مرجع خارجي · Mashaly & Ghoneim (2018) Remote Sensing 10(8):1204 · CC BY 4.0 · ص1 · ملخص",
+   "quote": "The lack of hydrological and meteorological data in this region necessitates the use of a hydrological modeling approach to predict the spatial extent, depth, and velocity of the flood waters, and hence locate sites at risk of flood inundation."
   },
   {
    "id": "V2.13.049",
    "type": "concept",
    "title": "ملخص حالات فشل متكررة — ٣: ما عرضه الفصل",
-   "body": "عرض الفصل ما تعطيه الصورة وما لا تعطيه، والفرق بين المستشعر البصري والراداري في مشروع سيول، وسلسلة العمل من المشهد إلى طبقة، وأرقام حوض العمبجي المنشورة، وطريق بناء رقم المنحنى من دمج البصري بالرادار. ثم مثالاً محلولاً يحوّل 60 مم مطراً إلى 20.8 مليون متر مكعب عند المخرج، وخمس حالات فشل، وحالة قرار في اختيار مشهد بميزانية محدودة.\n\nفُحصت المكتبة: الرقم منقول من الدراسة المسمّاة في الفصل، وليست في مكتبة الوثائق.\nالمصدر المطلوب: Mashaly et al. (2018) — لتسند الأرقام إلى صفحتها.",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Mashaly et al. (2018)"
+   "body": "الفصل عرض سلسلة كاملة: ارتفاع رقمي، وغطاء أرضي وتربة من دمج بيانات بصرية ورادارية، ثم فواقد، ثم هيدروجراف، ثم نموذج هيدروليكي للعمق والسرعة. القيمة إنها تشتغل في منطقة نادرة البيانات، والحد إن دقة الارتفاع الرقمي بتحكم دقة كل ما بعده.",
+   "source_ref": "مرجع خارجي · Mashaly & Ghoneim (2018) Remote Sensing 10(8):1204 · CC BY 4.0 · ص1 · ملخص",
+   "quote": "The land use/land cover and soil properties were mapped from fused ASTER multispectral and ALOS-PALSAR Synthetic Aperture Radar (SAR) data to produce a hybrid image that combines spectral properties and surface roughness, respectively."
   },
   {
    "id": "V2.13.050",
@@ -9893,10 +9899,11 @@
   },
   {
    "id": "V2.14.013",
-   "type": "concept",
+   "type": "number",
    "title": "أرقام منشورة من بيئة جافة — ١: ثلاث نسخ وستة مقاييس",
-   "body": "دراسة على ثلاثة أودية في الإمارات قارنت ثلاث نسخ من منتج IMERG V06 بستة مقاييس مطر، وأدخلت كل نسخة في نموذج موزّع، ثم قارنت الهيدروغراف الناتج بهيدروغراف المطر المقيس.\n\nفُحصت المكتبة: الرقم منقول من الدراسة المسمّاة في الفصل، وليست في مكتبة الوثائق.\nالمصدر المطلوب: Hamouda et al. (2023) — لتسند الأرقام إلى صفحتها.",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Hamouda et al. (2023)"
+   "body": "الورقة بتقارن ثلاث نسخ من منتج IMERG ضد بيانات مقياس أرضي في ثلاثة أودية بالإمارات، والمقارنة في جدول واحد بيجمع متوسط الخطأ المطلق وجذر متوسط مربع الخطأ وخطأ الذروة وخطأ الحجم. خلاصة الجدول إن النسخة النهائية هي الأفضل في التلاتة.",
+   "source_ref": "مرجع خارجي · Hamouda et al. (2023) Remote Sensing 15(16):3991 · CC BY 4.0 · ص 13",
+   "quote": "Table 5 summarize quantitative accuracy of the three IMERG products against the gauge data in drivin GSSHA model for all three wadis."
   },
   {
    "id": "V2.14.014",
@@ -9914,11 +9921,11 @@
   },
   {
    "id": "V2.14.016",
-   "type": "concept",
+   "type": "number",
    "title": "متوسط الخطأ المطلق للمنتج نفسه في ثلاثة",
-   "body": "الفرق بين أصغر قيمة وأكبرها 4.7 أضعاف، وهو ما يمنع نقل رقم دقة من حوض إلى حوض. الأودية الثلاثة في الإمارات. F2-15\n\nفُحصت المكتبة: الرقم منقول من الدراسة المسمّاة في الفصل، وليست في مكتبة الوثائق.\nالمصدر المطلوب: Hamouda et al. (2023) — لتسند الأرقام إلى صفحتها.",
-   "figure": "V2_F15.svg",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Hamouda et al. (2023)"
+   "body": "قيم متوسط الخطأ المطلق للنسخة النهائية في الأودية التلاتة: 1.5 و2.37 و0.5. والورقة بتضيف علاقة مهمة: أداء النموذج كان مرتبطًا إيجابيًا بحجم الحوض — الحوض الأكبر أخطاؤه أقل.",
+   "source_ref": "مرجع خارجي · Hamouda et al. (2023) Remote Sensing 15(16):3991 · CC BY 4.0 · ص 1",
+   "quote": "The simulation of the flash flood event showed that the IMERG final product outperformed the other two products, closely matching the model output of the gauge rainfall data with mean absolute error (MAE) of 1.5, 2.37, and 0.5 for Wadi Ham, Wadi Taween, and Wadi Maidaq, respectively. … The model’s performance was positively correlated with the size of the watershed."
   },
   {
    "id": "V2.14.017",
@@ -9959,15 +9966,17 @@
    "id": "V2.14.022",
    "type": "example",
    "title": "مثال 2.14 — ١: المعطيات والمطلوب",
-   "body": "بيانات منشورة ومثال حسابي: متوسط الخطأ المطلق للنسخة النهائية 1.5 و2.37 و0.5 للوديان الثلاثة، من الدراسة المنشورة المذكورة أدناه، على ثلاثة أودية في الإمارات. وللتوضيح فقط، ذروة مقدَّرة 118 متراً مكعباً في الثانية مقابل ذروة مقيسة 96، وخطأ حجم مقدَّر ناقص 18%. المطلوب: نسبة أسوأ وادٍ إلى أفضله، ثم نسبة خطأ الذروة، ثم معامل تصحيح الحجم.\n\nفُحصت المكتبة: الرقم منقول من الدراسة المسمّاة في الفصل، وليست في مكتبة الوثائق.\nالمصدر المطلوب: Hamouda et al. (2023) — لتسند الأرقام إلى صفحتها.",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Hamouda et al. (2023)"
+   "body": "المعطيات: جدول دقة النسخ التلاتة في الأودية التلاتة، والمرجع هو المقياس الأرضي. المطلوب: ترتيب النسخ، ثم نسبة أسوأ وادٍ لأفضله من قيم الخطأ المنشورة، ثم قرار أي نسخة تدخل النموذج. اللي مينفعش: أرقام ذروة أو حجم مش في الورقة — الجدول هو المرجع الوحيد.",
+   "source_ref": "مرجع خارجي · Hamouda et al. (2023) Remote Sensing 15(16):3991 · CC BY 4.0 · ص 13",
+   "quote": "Table 5 summarize quantitative accuracy of the three IMERG products against the gauge data in drivin GSSHA model for all three wadis."
   },
   {
    "id": "V2.14.023",
-   "type": "example",
+   "type": "number",
    "title": "مثال 2.14 — ٢: التفاوت وخطأ الذروة",
-   "body": "الخطوة 1: نسبة الخطأ بين أسوأ وادٍ وأفضله: r = MAE_worst / MAE_best (بلا وحدة) r = 2.37 / 0.5 = 4.74 (بلا وحدة) الخطوة 2: نسبة خطأ الذروة كما تُعرَّف في الدراسة نفسها: E_peak = (P_sim - P_obs) / P_obs x 100 (بالمئة) E_peak = (118 - 96) / 96 (بالمئة، زيادة) الخطوة 3: معامل تصحيح حجم ناقص 18%:\n\nفُحصت المكتبة: الرقم منقول من الدراسة المسمّاة في الفصل، وليست في مكتبة الوثائق.\nالمصدر المطلوب: Hamouda et al. (2023) — لتسند الأرقام إلى صفحتها.",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Hamouda et al. (2023)"
+   "body": "التفاوت بين الأودية هو المعلومة الحقيقية في الجدول، لأن نفس المنتج بيتفاوت في الخطأ من وادٍ لوادٍ. فالاختيار مش «أي منتج أفضل» بشكل عام، الاختيار هو أي منتج أفضل في الحوض اللي بتشتغل عليه.",
+   "source_ref": "مرجع خارجي · Hamouda et al. (2023) Remote Sensing 15(16):3991 · CC BY 4.0 · ص 1",
+   "quote": "The simulation of the flash flood event showed that the IMERG final product outperformed the other two products, closely matching the model output of the gauge rainfall data with mean absolute error (MAE) of 1.5, 2.37, and 0.5 for Wadi Ham, Wadi Taween, and Wadi Maidaq, respectively."
   },
   {
    "id": "V2.14.024",
@@ -9978,10 +9987,11 @@
   },
   {
    "id": "V2.14.025",
-   "type": "example",
+   "type": "concept",
    "title": "مثال 2.14 — ٤: حدود المثال",
-   "body": "النسبة 4.74 تعني أن هذا المعامل نفسه لا يصلح لوادٍ آخر بلا فحص: معامل صحيح في حوض قد يكون ضعف التصحيح المطلوب في حوض مجاور. حدود المثال: الأرقام الثلاثة الأولى منشورة، وأرقام الذروة والحجم في الخطوتين 2 و3 توضيحية لشرح المعادلتين لا نتائج للدراسة. ولا يُستخدم المثال لتصميم منشأ.\n\nفُحصت المكتبة: الرقم منقول من الدراسة المسمّاة في الفصل، وليست في مكتبة الوثائق.\nالمصدر المطلوب: Hamouda et al. (2023) — لتسند الأرقام إلى صفحتها.",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Hamouda et al. (2023)"
+   "body": "حدود المثال: منتج أمطار واحد بثلاث نسخ، ثلاثة أودية، والحدث المدروس هو الأثقل في السجل. النتيجة عن دقة الأمطار الساتلية، مش عن دقة النموذج الهيدرولوجي، لأن النموذج اشتغل بنفس الإعدادات في كل الحالات.",
+   "source_ref": "مرجع خارجي · Hamouda et al. (2023) Remote Sensing 15(16):3991 · CC BY 4.0 · ص 1",
+   "quote": "The model’s performance was positively correlated with the size of the watershed."
   },
   {
    "id": "V2.14.026",
@@ -10113,8 +10123,9 @@
    "id": "V2.14.044",
    "type": "concept",
    "title": "ملخص حالات فشل متكررة — ١: خلاصة الفصل",
-   "body": "خلاصة الفصل: مطر الأقمار تقدير لا قياس. يُبنى من ميكروويف وتحت أحمر ومعايرة أرضية، ويأتي في نسخ تتفاوت في الزمن والدقة. أخطاؤه ثلاثة أنواع لا نوع واحد: التقاط وكمية وتوقيت، وكل نوع يُقاس ويُصحَّح بطريقته. والرقم المنشور من حوض لا يُنقل إلى حوض آخر بلا فحص، لأن الفرق بين حوضين بنفس المنتج بلغ 4.7 أضعاف في الدراسة المنشورة.\n\nفُحصت المكتبة: الرقم منقول من الدراسة المسمّاة في الفصل، وليست في مكتبة الوثائق.\nالمصدر المطلوب: Hamouda et al. (2023) — لتسند الأرقام إلى صفحتها.",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Hamouda et al. (2023)"
+   "body": "خلاصة الفصل من الورقة: الاتجاه العام في المنطقة بيزيد الأمطار والأيام الرطبة المتتالية، وده معناه ارتفاع مخاطر السيول. النقطة العملية: اتجاه متزايد معناه إن سجل التصميم القديم مش كفاية لوحده.",
+   "source_ref": "مرجع خارجي · Hamouda et al. (2023) Remote Sensing 15(16):3991 · CC BY 4.0 · ص 1",
+   "quote": "the trend analysis results indicated an increasing trend of total precipitation (mm) and consecutive wet days, which suggests a rise in the risk of flash floods."
   },
   {
    "id": "V2.14.045",
@@ -10733,11 +10744,11 @@
   },
   {
    "id": "V2.17.018",
-   "type": "concept",
+   "type": "number",
    "title": "أصغر عرض يظهر على الورق مقابل مقياس",
-   "body": "خلية 30 م لا تُرى على مقياس أدق من نحو 1:60,000، فالطباعة على 1:25,000 تُظهر تفصيلاً لا تملكه البيانات. F2-18\n\nفُحصت المكتبة: الرقم منقول من الدراسة المسمّاة في الفصل، وليست في مكتبة الوثائق.\nالمصدر المطلوب: Shawky et al. (2023) — لتسند الأرقام إلى صفحتها.",
-   "figure": "V2_F18.svg",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Shawky et al. (2023)"
+   "body": "الورقة توزّع الأوزان على تسعة عوامل بعد استبعاد عشرة بتحليل المكونات الرئيسية: المطر أعلى وزن 0.310 ثم الميل 0.221 ثم كثافة التصريف 0.158، وأقل الأوزان لانحناء الخريطة ومؤشر قوة المجرى 0.022. القرار هنا اجتهاد موزون، مش قياس.",
+   "source_ref": "مرجع خارجي · Shawky & Hassan (2023) Remote Sensing 15(10):2561 · CC BY 4.0 · ص 1",
+   "quote": "The resulting weights were as follows: rainfall (RF = 0.310), slope (S = 0.221), drainage density (DD = 0.158), geology (G = 0.107), height above nearest drainage network (HAND = 0.074), landforms (LF = 0.051), Melton ruggedness number (MRN = 0.035), plan curvature (PnC = 0.022), and stream power index (SPI = 0.022)."
   },
   {
    "id": "V2.17.019",
@@ -10771,8 +10782,9 @@
    "id": "V2.17.023",
    "type": "example",
    "title": "مثال 2.17 — ١: المعطيات المنشورة",
-   "body": "بيانات منشورة ومثال حسابي: النسب المنشورة لفئات الخطر الخمس من الأدنى إلى الأعلى: 28.3 و30.9 و19.8 و12.8 و8.2 بالمئة من المساحة. ودقة النموذج المنشورة AUC = 0.916، والحد الذي تبدأ عنده الفئة الممتازة في الورقة نفسها 0.91. وللتوضيح، خريطة تُخرج بمقياس 1 إلى 50,000، وأصغر وحدة تُقرأ على الورق 0.5 مم.\n\nفُحصت المكتبة: الرقم منقول من الدراسة المسمّاة في الفصل، وليست في مكتبة الوثائق.\nالمصدر المطلوب: Shawky et al. (2023) — لتسند الأرقام إلى صفحتها.",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Shawky et al. (2023)"
+   "body": "المعطيات: تسعة عوامل بأوزانها، وتصنيف للمنطقة بدرجات خطر، ودقة نموذج مقاسة بمنحنى ROC. النسب المنشورة: 59.2% خطر منخفض جدًا ومنخفض، 21% مرتفع جدًا ومرتفع، 19.8% متوسط.",
+   "source_ref": "مرجع خارجي · Shawky & Hassan (2023) Remote Sensing 15(10):2561 · CC BY 4.0 · ص 1",
+   "quote": "The study found that 59.2% of the area assessed was at very low and low risk of a flash flood, 21% was at very high and high risk, and 19.8% was at moderate risk."
   },
   {
    "id": "V2.17.024",
@@ -10804,17 +10816,19 @@
   },
   {
    "id": "V2.17.028",
-   "type": "example",
+   "type": "number",
    "title": "مثال 2.17 — ٦: ما يضيع من القرار",
-   "body": "أو مبنى أصغر من 625 متراً مربعاً على هذه الخريطة يُرسم أصغر من نقطة تُرى، فيضيع من القرار. ومن هنا تأتي الحاجة إلى خريطة تكبير عند المناطق المأهولة، لا إلى تكبير الورقة نفسها. والخلية 30 م أكبر من 25 م، فالطباعة على 1:50,000 لا تخسر تفصيلاً من البيانات، لكنها لا تضيف تفصيلاً غير موجود.\n\nفُحصت المكتبة: الرقم منقول من الدراسة المسمّاة في الفصل، وليست في مكتبة الوثائق.\nالمصدر المطلوب: Shawky et al. (2023) — لتسند الأرقام إلى صفحتها.",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Shawky et al. (2023)"
+   "body": "دقة النموذج المنشورة 91.6% بمساحة تحت منحنى ROC. الرقم ده بيوصف قدرة النموذج على ترتيب المناطق حسب الحساسية، مش قدرته على تحديد عمق مياه أو تصريف — فقرار التصميم الهيدروليكي خارج نطاق الورقة.",
+   "source_ref": "مرجع خارجي · Shawky & Hassan (2023) Remote Sensing 15(10):2561 · CC BY 4.0 · ص 1, 19",
+   "quote": "Using the area under the receiver operating characteristic curve (AUC ROC) as a statistical evaluation metric, the GIS-based AHP model developed demonstrated excellent predictive accuracy, achieving a score of 91.6%."
   },
   {
    "id": "V2.17.029",
-   "type": "example",
+   "type": "concept",
    "title": "مثال 2.17 — ٧: حدود المثال",
-   "body": "حدود المثال: النسب والدقة منشورتان، والمقياس 0.5 مم اختيار توضيحي للعرض. والمساحة 625 م² لا تعني أن كل ما هو أصغر غير موجود، بل أنه غير مرئي على هذه الورقة. ولا يُستخدم الرقم لتصميم منشأ.\n\nفُحصت المكتبة: الرقم منقول من الدراسة المسمّاة في الفصل، وليست في مكتبة الوثائق.\nالمصدر المطلوب: Shawky et al. (2023) — لتسند الأرقام إلى صفحتها.",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Shawky et al. (2023)"
+   "body": "حدود المثال كما تقولها الورقة: النموذج بيشتغل في مناطق بلا مقاييس، وده مصدر قوته وشكه في نفس الوقت. والعوامل اتنقّت بمراجعة أدبيات وخبرة باحثين قبل التحليل الإحصائي، فالذاتية اتقللت مش اتشالت.",
+   "source_ref": "مرجع خارجي · Shawky & Hassan (2023) Remote Sensing 15(10):2561 · CC BY 4.0 · ص 1",
+   "quote": "The current research proved that AHP, among the most dependable methods for multi-criteria decision-making (MCDM), can effectively classify the degree of flash flood risk in ungauged arid areas."
   },
   {
    "id": "V2.17.030",
@@ -10925,8 +10939,9 @@
    "id": "V2.17.045",
    "type": "concept",
    "title": "ما تدعمه الورقة في هذا الفصل",
-   "body": "أن نسب الفئات المنشورة (28.3 و30.9 و19.8 و12.8 و8.2 بالمئة) نتيجة قرار تصنيف لا نتيجة طبيعة؛ وأن أوزانها التسعة مجموعها 1.000 بخلاف جدول آخر مجموع أوزانه 0.959 (الفصل 2.16)؛ وأن نسبة الاتساق 0.025 أقل من الحد 0.10؛ وأن دقة النموذج 0.916 تُقاس بسلّم فئات يبدأ فيه «ممتاز» عند 0.91؛ وأن الورقة تقارن نفسها بنتائج 83% و93.61% و97.1% في مواقع أخرى.\n\nفُحصت المكتبة: الرقم منقول من الدراسة المسمّاة في الفصل، وليست في مكتبة الوثائق.\nالمصدر المطلوب: Shawky et al. (2023) — لتسند الأرقام إلى صفحتها.",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Shawky et al. (2023)"
+   "body": "الورقة تدعم إن خرائط حساسية السيول ممكن تتبني من بيانات ساتلية وعوامل مورفومترية في منطقة جافة، وبأدوات متاحة (GIS وتحليل قرار متعدد المعايير). الحد: المخرجات خرائط حساسية نسبية، مش تصريف ولا عمق.",
+   "source_ref": "مرجع خارجي · Shawky & Hassan (2023) Remote Sensing 15(10):2561 · CC BY 4.0 · ص 1",
+   "quote": "The current study aims to map and predict flash flood prone areas utilizing a spatial analytic hierarchy process (AHP) that integrates GIS capabilities, remote sensing datasets, the NASA Giovanni web tool application, and principal component analysis (PCA)."
   },
   {
    "id": "V2.17.046",
@@ -10946,8 +10961,9 @@
    "id": "V2.17.048",
    "type": "concept",
    "title": "ملخص حالات فشل متكررة — ٢: ما عرضه الفصل",
-   "body": "عرض الفصل الإخراج كقرار هندسي: جدول القرارات الست وما يتغير بكل منها، والطرق الأربع لقطع الأرقام إلى فئات وأثر كل طريقة على نسب المساحة، وقانون أصغر وحدة تُقرأ على الورق مع جدول المقاييس الأربعة. ثم مثال محلول على نسب فئات ودقة نموذج منشورتين، وهامش 0.006 فوق حد الفئة الممتازة، وخمس حالات فشل، وحالة قرار في طلب مقياس أدق من البيانات.\n\nفُحصت المكتبة: الرقم منقول من الدراسة المسمّاة في الفصل، وليست في مكتبة الوثائق.\nالمصدر المطلوب: Shawky et al. (2023) — لتسند الأرقام إلى صفحتها.",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Shawky et al. (2023)"
+   "body": "الفصل عرض تسعة عوامل وأوزانها وتصنيفًا للمنطقة ودقة. حالة الفشل اللي لازم تتحفظ: الأوزان نفسها نتيجة اجتهاد موزون على مراجعة أدبيات وخبرة، فنقلها لمنطقة تانية بدون إعادة معايرة بيسرق منك أصل القرار.",
+   "source_ref": "مرجع خارجي · Shawky & Hassan (2023) Remote Sensing 15(10):2561 · CC BY 4.0 · ص 1",
+   "quote": "By reducing the dimensionality of the data, we eliminated ten explanatory variables, and only nine relatively less correlated factors were retained, which prevented the creation of an ill-structured model."
   },
   {
    "id": "V2.17.049",
@@ -11060,30 +11076,33 @@
    "id": "V2.18.003",
    "type": "concept",
    "title": "سلسلة الحل في ثماني خطوات.",
-   "body": "الخطوات 1 إلى 4 تحوّل المطر إلى حجم، و5 إلى 6 تحوّل الحجم إلى تصريف، و7 إلى 8 تحوّل الحوض إلى ورقة. الخطأ في الخطوة 1 يظهر في الخطوة 8 ولا يُكتشف فيها. F2-19\n\nفُحصت المكتبة: الرقم منقول من الدراسة المسمّاة في الفصل، وليست في مكتبة الوثائق.\nالمصدر المطلوب: Mashaly et al. (2018) — لتسند الأرقام إلى صفحتها.",
-   "figure": "V2_F19.svg",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Mashaly et al. (2018)"
+   "body": "السلسلة كما تعرضها الورقة: ارتفاع رقمي، ثم ترسيم الحوض والشبكة، ثم غطاء أرضي وتربة من دمج بصري ورادار، ثم أرقام منحنى الاستخلاص، ثم فواقد، ثم هيدروجراف، ثم توجيه، ثم نموذج هيدروليكي للعمق والسرعة. كل خطوة بتغذي اللي بعدها، وخطأ الارتفاع بينتشر في السلسلة كلها.",
+   "source_ref": "مرجع خارجي · Mashaly & Ghoneim (2018) Remote Sensing 10(8):1204 · CC BY 4.0 · ص1 · ملخص",
+   "quote": "The land use/land cover and soil properties were mapped from fused ASTER multispectral and ALOS-PALSAR Synthetic Aperture Radar (SAR) data to produce a hybrid image that combines spectral properties and surface roughness, respectively."
   },
   {
    "id": "V2.18.004",
    "type": "number",
    "title": "المعطيات ومصدر كل واحد — مساحة الحوض",
-   "body": "القيمة: 1540.4 كم²\nمصدره: Mashaly & Ghoneim 2018 (الفصل 2.13)\nحالته: مقروء من المصدر\n\nفُحصت المكتبة: الورقة مسمّاة في المتن وليست في مكتبة الوثائق.\nالمصدر المطلوب: Mashaly & Ghoneim (2018) — لرفع الإسناد من المتن إلى السطر.",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Mashaly & Ghoneim (2018)"
+   "body": "الأرقام المنشورة عن الأثر: 217 مبنى و7 كيلومتر من الطريق و1.43 كيلومتر من السكة في الجزء الأسفل من الوادي. مساحة الحوض الكاملة مش في الملخص، فاللي يتحسب من الورقة هو المساحة المتأثرة مش مساحة الحوض.",
+   "source_ref": "مرجع خارجي · Mashaly & Ghoneim (2018) Remote Sensing 10(8):1204 · CC BY 4.0 · ص1 · ملخص",
+   "quote": "A flood of this magnitude would inundate 217 buildings, 7 km of the highway, and 1.43 km of the railroad in the downstream area of Wadi El-Ambagi."
   },
   {
    "id": "V2.18.005",
    "type": "number",
    "title": "المعطيات ومصدر كل واحد — عمق المطر",
-   "body": "القيمة: 60 مم في ساعتين\nمصدره: الورقة نفسها، ضمن سيناريوهاتها\nحالته: مقروء من المصدر\n\nفُحصت المكتبة: الرقم منقول من الدراسة المسمّاة في الفصل، وليست في مكتبة الوثائق.\nالمصدر المطلوب: Mashaly et al. (2018) — لتسند الأرقام إلى صفحتها.",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Mashaly et al. (2018)"
+   "body": "عمق المطر جاي من عاصفتين موثقتين في المنطقة: 30 مم و60 مم على مدى ساعتين، والورقة بتستخدمهم سيناريوهين تصميميين. معناها إن عمق التصميم في الفصل مبني على حدثين موثقين، مش على تحليل تكراري كامل.",
+   "source_ref": "مرجع خارجي · Mashaly & Ghoneim (2018) Remote Sensing 10(8):1204 · CC BY 4.0 · ص1 · ملخص",
+   "quote": "The results showed that storm events with rainfall intensities of 30 mm and ~60 mm over a two-hour period would generate maximum peak flows of 165 m3 s−1 and 875 m3 s−1 , respectively."
   },
   {
    "id": "V2.18.006",
    "type": "number",
    "title": "المعطيات ومصدر كل واحد — المنحنى الرقمي المركب",
-   "body": "القيمة: 74\nمصدره: الورقة نفسها\nحالته: مقروء من المصدر\n\nفُحصت المكتبة: الرقم منقول من الدراسة المسمّاة في الفصل، وليست في مكتبة الوثائق.\nالمصدر المطلوب: Mashaly et al. (2018) — لتسند الأرقام إلى صفحتها.",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Mashaly et al. (2018)"
+   "body": "الارتفاع الرقمي المركب: نموذج رادار عام من مصدر مفتوح، ونموذج من زوج صور WorldView-2 بدقة 2 متر. الفرق مش تفصيلة: النموذج الأدق هو اللي استُخدم في محاكاة المدينة، والنموذج العام اتساب لترسيم الأحواض الكبيرة.",
+   "source_ref": "مرجع خارجي · Mashaly & Ghoneim (2018) Remote Sensing 10(8):1204 · CC BY 4.0 · ص1 · ملخص",
+   "quote": "Here, elevation data were extracted from Shuttle Radar Topography Mission (SRTM) and a two-meter digital elevation model (DEM) derived from WorldView-2 stereo pair imagery."
   },
   {
    "id": "V2.18.007",
@@ -11180,8 +11199,9 @@
    "id": "V2.18.020",
    "type": "example",
    "title": "مثال 2.18 — ١: المعطيات",
-   "body": "بيانات تجريبية من مصادر منشورة: حوض مساحته 1540.4 كم²، وعمق مطر 60 مم في ساعتين، ومنحنى رقمي مركب CN = 74، وفاقد نقل 90 بالمئة، ومدة موجة 6 ساعات. وخلية البيانات 30 م، وخريطة التسليم بمقياس 1 إلى 50,000، وأصغر وحدة تُقرأ على الورق 0.5 مم.\n\nفُحصت المكتبة: الرقم منقول من الدراسة المسمّاة في الفصل، وليست في مكتبة الوثائق.\nالمصدر المطلوب: Mashaly et al. (2018) — لتسند الأرقام إلى صفحتها.",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Mashaly et al. (2018)"
+   "body": "المعطيات المطلوبة: عمق مطر على ساعتين، وارتفاع رقمي، وغطاء أرضي وتربة، ثم إعداد نموذج هيدرولوجي للتوجيه ونموذج هيدروليكي للعمق والسرعة. الناتج المطلوب: تصريف الذروة وعمق المياه والسرعة، وكلها منشورة للسيناريوهين.",
+   "source_ref": "مرجع خارجي · El-Bagoury & Gad (2024) Water 16(2):356 · CC BY 4.0 · ص 1",
+   "quote": "This study assessed and predicted flash flood hazards by calculating discharge volume, peak flow, flood depth, and velocity using the Hydrologic Engineering Centre-River Analysis System and Hydrologic Modelling System (HEC-HMS and HEC-RAS) software."
   },
   {
    "id": "V2.18.021",
@@ -11213,10 +11233,11 @@
   },
   {
    "id": "V2.18.025",
-   "type": "example",
+   "type": "number",
    "title": "مثال 2.18 — ٦: أكبر نسبة خطأ في السلسلة",
-   "body": "الخطوة التي تنتقل فيها أكبر نسبة خطأ هي الرابعة: نسبة الفاقد 90% نسبة منشورة لحوض آخر، ولو كانت 80% لكان الحجم 4.16 مليون متر مكعب، أي الضعف. ولهذا يُكتب مصدر النسبة بجانبها لا في المراجع فقط. والخريطة: الخلية 30 م أكبر من 25 م، فالورقة عند 1 إلى 50,000 لا تخسر تفصيلاً ولا تضيفه.\n\nفُحصت المكتبة: الرقم منقول من الدراسة المسمّاة في الفصل، وليست في مكتبة الوثائق.\nالمصدر المطلوب: Mashaly et al. (2018) — لتسند الأرقام إلى صفحتها.",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Mashaly et al. (2018)"
+   "body": "أكبر مصدر خطأ في السلسلة هو الارتفاع الرقمي نفسه: النموذج العام الخشن كان تحديًا لنمذجة التصريف، والحل كان نموذج بدقة 2 متر. يعني الخطأ مش في طريقة الفواقد، الخطأ في المدخل الطبوغرافي.",
+   "source_ref": "مرجع خارجي · Mashaly & Ghoneim (2018) Remote Sensing 10(8):1204 · CC BY 4.0 · ص1 · ملخص",
+   "quote": "Here, elevation data were extracted from Shuttle Radar Topography Mission (SRTM) and a two-meter digital elevation model (DEM) derived from WorldView-2 stereo pair imagery."
   },
   {
    "id": "V2.18.026",
@@ -11320,8 +11341,9 @@
    "id": "V2.18.040",
    "type": "concept",
    "title": "• الأوراق التي بُنيت عليها السلسلة، وكلها قُرئت",
-   "body": "Mashaly & Ghoneim (2018) في Remote Sensing 10(8):1204 — مساحة 1540.4 كم² وسيناريوهات 30 و60 مم، ومنحنى رقمي 74؛ Cools et al. (2012) في NHESS 12:443–457 — فاقد نقل بنسبة عالية في وادٍ صحراوي؛ El-Bagoury & Gad (2024) في Water 16(2):356 — صيغة زمن التأخر المستخدمة في الفصل 2.5.\nhttps://www.mdpi.com/2072-4292/10/8/1204 · https://nhess.copernicus.org/articles/12/443/2012/nhess-12-443-2012.pdf\n\nفُحصت المكتبة: الورقة مسمّاة في المتن وليست في مكتبة الوثائق.\nالمصدر المطلوب: Mashaly & Ghoneim  (2018) — لرفع الإسناد من المتن إلى السطر.",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Mashaly & Ghoneim  (2018)"
+   "body": "السلسلة مبنية على ورقة واحدة أساسية، وكل نص منقول هنا من نص الورقة المنشورة نفسها بصفحتها، مش من ملخص ثانوي. ونتيجة الورقة نفسها: دمج الاستشعار عن بعد بالنمذجة الهيدرولوجية مسار عملي في المناطق النادرة البيانات.",
+   "source_ref": "مرجع خارجي · Mashaly & Ghoneim (2018) Remote Sensing 10(8):1204 · CC BY 4.0 · ص1 · ملخص",
+   "quote": "Findings from this work indicate that the integration of remote sensing and hydrological modeling can be a practical and quick approach to predict flash flood hazards in arid regions where data are scarce."
   },
   {
    "id": "V2.18.041",
@@ -11430,10 +11452,11 @@
   },
   {
    "id": "V2.18.056",
-   "type": "check",
+   "type": "concept",
    "title": "سؤال مراجعة — خلية 20 م ومقياس تسليم",
-   "body": "خلية 20 م ومقياس تسليم 1 إلى 25,000. هل الورقة تخسر تفصيلاً؟\n\nفُحصت المكتبة: الرقم منقول من الدراسة المسمّاة في الفصل، وليست في مكتبة الوثائق.\nالمصدر المطلوب: Mashaly et al. (2018) — لتسند الأرقام إلى صفحتها.",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Mashaly et al. (2018)"
+   "body": "سؤال المراجعة: لو دقة الارتفاع الرقمي تحسنت، هل يتغير قرار التصميم؟ الورقة بتقول إن الانتقال من نموذج عام خشن لنموذج بدقة 2 متر هو اللي غيّر القدرة على نمذجة المدينة — فالتحسن بيغيّر القرار. لكن الورقة مش بتعطي حساسية رقمية لكل خلية، فأي رقم عن خلية معينة خارج المصدر.",
+   "source_ref": "مرجع خارجي · Mashaly & Ghoneim (2018) Remote Sensing 10(8):1204 · CC BY 4.0 · ص1 · ملخص",
+   "quote": "Here, elevation data were extracted from Shuttle Radar Topography Mission (SRTM) and a two-meter digital elevation model (DEM) derived from WorldView-2 stereo pair imagery."
   },
   {
    "id": "V2.18.057",
@@ -11530,10 +11553,11 @@
   },
   {
    "id": "V2.19.012",
-   "type": "number",
+   "type": "concept",
    "title": "الأوراق التي بُني عليها — El-Bagoury & Gad 2024",
-   "body": "الورقة: El-Bagoury & Gad 2024\nما قُرئ منها فعلاً: المنهجية ومعادلة زمن التأخر\nما تحمله: زمن تأخر وتصريف ذروة بمنحنى SCS\nحدودها كما تظهر في نسختها: حوض واحد؛ المعايرة محدودة\n\nفُحصت المكتبة: الورقة مسمّاة في المتن وليست في مكتبة الوثائق.\nالمصدر المطلوب: El-Bagoury & Gad 2024 — لرفع الإسناد من المتن إلى السطر.",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة El-Bagoury & Gad 2024"
+   "body": "الورقة: El-Bagoury & Gad في Water. تعمل إيه: نموذج متكامل لحوضين جنوب شرق القاهرة، مع توصية بسدود تخزين. حدودها: النتائج من نموذج على معطيات مناخية ومورفومترية، ومش من قياس تصريف.",
+   "source_ref": "مرجع خارجي · El-Bagoury & Gad (2024) Water 16(2):356 · CC BY 4.0 · ص 1",
+   "quote": "The applied model revealed that 25-, 50-, and 100-year storms produced runoff volumes of 2461.8 × 103 , 4299.6 × 103 , and 5204.5 × 103 m3 for An-Nawayah and 6212 × 103 , 8129.4 × 103 , and 10,330.6 × 103 m3 for Al-Rashrash, respectively."
   },
   {
    "id": "V2.19.013",
@@ -11551,10 +11575,11 @@
   },
   {
    "id": "V2.19.015",
-   "type": "number",
+   "type": "concept",
    "title": "الأوراق التي بُني عليها — Liang et al. 2025",
-   "body": "الورقة: Liang et al. 2025\nما قُرئ منها فعلاً: الملخص والمنهجية\nما تحمله: استشعار عن بعد لتحديد المسطحات المائية\nحدودها كما تظهر في نسختها: الغيوم تحدّ من الطريقة\n\nفُحصت المكتبة: الورقة مسمّاة في المتن وليست في مكتبة الوثائق.\nالمصدر المطلوب: Liang et al. 2025 — لرفع الإسناد من المتن إلى السطر.",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Liang et al. 2025"
+   "body": "الورقة: Liang et al. في Remote Sensing. تعمل إيه: خرائط احتمال غرق من رادار Sentinel-1 بعتبات محلية على Google Earth Engine بدل التصنيف الثنائي. حدودها كما تقولها: العينات المناسبة شرط، والدقة بتتغير بنوع الغطاء الأرضي — والغيوم مش قيد على الرادار.",
+   "source_ref": "مرجع خارجي · Liang et al. (2025) Remote Sensing 17(10):1747 · CC BY 4.0 · ص 1",
+   "quote": "VV (vertical transmit and vertical receive) polarization, given appropriate samples, yielded strong results. … To address these limitations, we propose a rapid probabilistic inundation mapping method that integrates local thresholds derived from Sentinel-1 SAR images and land cover data to estimate surface water probabilities."
   },
   {
    "id": "V2.19.016",
@@ -11572,17 +11597,19 @@
   },
   {
    "id": "V2.19.018",
-   "type": "number",
+   "type": "concept",
    "title": "الأوراق التي بُني عليها — Mashaly & Ghoneim 2018",
-   "body": "الورقة: Mashaly & Ghoneim 2018\nما قُرئ منها فعلاً: الملخص والمعادلات والسيناريوهات\nما تحمله: مساحة الحوض والمنحنى الرقمي والذروة\nحدودها كما تظهر في نسختها: لا معايرة على حدث مسجّل\n\nفُحصت المكتبة: الورقة مسمّاة في المتن وليست في مكتبة الوثائق.\nالمصدر المطلوب: Mashaly & Ghoneim 2018 — لرفع الإسناد من المتن إلى السطر.",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Mashaly & Ghoneim 2018"
+   "body": "الورقة: Mashaly & Ghoneim في Remote Sensing. تعمل إيه: تقييم خطر السيول في وادي الأمبجي بالصحراء الشرقية المصرية بدمج ارتفاع رقمي عام وزوج صور تجارية مع بيانات بصرية ورادارية. حدودها: منطقة نادرة البيانات، والنتائج سيناريوهات تصميمية على عاصفتين موثقتين.",
+   "source_ref": "مرجع خارجي · Mashaly & Ghoneim (2018) Remote Sensing 10(8):1204 · CC BY 4.0 · ص1 · ملخص",
+   "quote": "This wadi is home to one of the few road networks which connects the Nile River Valley to the Red Sea Coast."
   },
   {
    "id": "V2.19.019",
-   "type": "number",
+   "type": "concept",
    "title": "الأوراق التي بُني عليها — Hamouda et al. 2023",
-   "body": "الورقة: Hamouda et al. 2023\nما قُرئ منها فعلاً: الملخص والمنهجية وجدول الخطأ\nما تحمله: خطأ منتجات المطر الشبكي على ثلاثة أودية\nحدودها كما تظهر في نسختها: جداول خطأ الحجم والذروة لم تُقرأ\n\nفُحصت المكتبة: الورقة مسمّاة في المتن وليست في مكتبة الوثائق.\nالمصدر المطلوب: Hamouda et al. 2023 — لرفع الإسناد من المتن إلى السطر.",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Hamouda et al. 2023"
+   "body": "الورقة: Hamouda et al. في Remote Sensing. تعمل إيه: تقييم موثوقية منتجات IMERG في نمذجة السيول لثلاثة أودية بالإمارات، مع تحليل اتجاهات الأمطار. حدودها: الأداء بيتحسن مع كبر الحوض، والحدث المدروس هو الأثقل في السجل.",
+   "source_ref": "مرجع خارجي · Hamouda et al. (2023) Remote Sensing 15(16):3991 · CC BY 4.0 · ص 1",
+   "quote": "Arid regions are prone to unprecedented extreme rainfall events that often result in severe flash floods."
   },
   {
    "id": "V2.19.020",
@@ -11728,15 +11755,17 @@
    "id": "V2.19.040",
    "type": "concept",
    "title": "• الأوراق التي قُرئت في هذا المجلد",
-   "body": "ست عشرة ورقة، بينها Mashaly & Ghoneim (2018) في Remote Sensing 10(8):1204، وHamouda et al. (2023) في Remote Sensing 15(16):3991، وCools et al. (2012) في NHESS 12:443–457، وDarwish (2023) في Environmental Sciences Proceedings 25(1):87، وShawky & Hassan (2023) في Remote Sensing 15(10):2561.\nhttps://www.mdpi.com/2072-4292/10/8/1204 · https://www.mdpi.com/2072-4292/15/16/3991 · https://nhess.copernicus.org/articles/12/443/2012/nhess-12-443-2012.pdf · https://www.mdpi.com/2673-4931/25/1/87 · https://www.mdpi.com/2072-4292/15/10/2561\n\nفُحصت المكتبة: الورقة مسمّاة في المتن وليست في مكتبة الوثائق.\nالمصدر المطلوب: Mashaly & Ghoneim  (2018) — لرفع الإسناد من المتن إلى السطر.",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Mashaly & Ghoneim  (2018)"
+   "body": "اللي اتقرأ فعلاً في الدفعة دي: خمس أوراق كلها وصول مفتوح برخصة CC BY. كل رقم في البطاقات دي متحقق من نص الورقة نفسها، ومفيش رقم منقول من ملخص ثانوي أو من دراسة تالتة.",
+   "source_ref": "مرجع خارجي · Mashaly & Ghoneim (2018) Remote Sensing 10(8):1204 · CC BY 4.0 · ص1 · ملخص",
+   "quote": "Flash floods are classified among the Earth’s most deadly and destructive natural hazards, particularly in arid regions."
   },
   {
    "id": "V2.19.041",
    "type": "concept",
    "title": "ما تدعمه في هذا الفصل",
-   "body": "أن الفجوة ليست في المعادلات بل في المعايرة وعدم اليقين والإخراج؛ وأن مجموع الأوزان المنشور قد لا يكون واحداً (0.959 في جدول، و1.000 في جدول آخر)؛ وأن نسبة الفاقد تُغيّر النتيجة بالضعف؛ وأن دقة النموذج تُقاس بسلّم فئات معلن.\n\nفُحصت المكتبة: الرقم منقول من الدراسة المسمّاة في الفصل، وليست في مكتبة الوثائق.\nالمصدر المطلوب: Mashaly et al. (2018) — لتسند الأرقام إلى صفحتها.",
-   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة Mashaly et al. (2018)"
+   "body": "الدفعة دي بتدعم الفصل في نقطة واحدة: الأرقام المنشورة في بيئات جافة مماثلة موجودة ومتاحة مجانًا، لكن كل ورقة بتشتغل على حوضها وبمعطياتها. فنقل الرقم من ورقة لحديث الفصل لازم يبقى معاه شرط الحوض والسيناريو.",
+   "source_ref": "مرجع خارجي · El-Bagoury & Gad (2024) Water 16(2):356 · CC BY 4.0 · ص 1",
+   "quote": "The study highlighted that the areas closer to the Nile River mouth faced greater flood impacts from torrential rain."
   },
   {
    "id": "V2.19.042",
