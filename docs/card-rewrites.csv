@@ -968,3 +968,9 @@ V9.4.075,af48f9cfc9,quote,,"In general, a 100-millimeter (4-inch) hole is about 
 V9.6.036,2305d6c368,quote,,(0.006-inch) slots to as much as 62 percent for 3.75-millimeter (0.150-inch) slots,اقتباس حرفي اتضاف من كود 104 ص 172 — البوصة مسندة من المصدر
 V9.10.136,519bcfb766,quote,,457-millimeter (18-inch) cylinder to reduce,اقتباس حرفي من كود 78 ص 96 — الطبقة نضيفة هناك (ص 106 مشوّهة OCR)
 V9.10.136,519bcfb766,source_ref,كود 78 · ص 106 · الباب III — FIELD AND LABORATORY PROCEDURES,كود 78 · ص 96 · الباب III — FIELD AND LABORATORY PROCEDURES,المرجع اتصحح لص 96 — نفس الجملة بنص نضيف
+V9.6.050,eeae90022b,quote,,Minimum design thickness depends on the ability to place the pack. A 12-millimeter (1/2-inch) thick pack is theoretically adequate.,اقتباس حرفي من كود 104 ص 473 (PDF 506 على الكتاب الكامل، +33) — طبقة PDF نضيفة
+V9.6.050,eeae90022b,quote2,,design thickness should be 200 millimeters (8 inches) because of the difficulty of development through a thicker pack,الحقل التاني: بيبدأ بعد الكلمة المشوّهة «Ma:!(imum» — مدى تاني مش تصحيح حرف
+V9.6.050,eeae90022b,verified_by,none,pdf_layer,الاقتباس اتقاس على طبقة PDF
+V9.6.070,eeae90022b,quote,,The performance curves for two 300-millimeter (12-inch,كود 104 ص 586 (PDF 619) — بيقف قبل «}» اللي الطبقة بتحطها مكان «)»
+V9.6.070,eeae90022b,quote2,,"pumps, shown on figure 15-1, were plotted for a constant speed of 1,760 revolutions per minute",بيكمّل بعد الـ«}» — مفيش قوس متصحّح
+V9.6.070,eeae90022b,verified_by,none,pdf_layer,الاقتباس اتقاس على طبقة PDF

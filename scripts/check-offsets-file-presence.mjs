@@ -17,7 +17,9 @@ const ROOT = process.cwd();
 const OFFSETS = path.join(ROOT, "docs/page-offsets.csv");
 const BASELINE = path.join(ROOT, "docs/offsets-file-presence-baseline.json");
 const UPDATE = process.argv.includes("--update-baseline");
-const ROOTS = ["/downloads", path.join(ROOT, "library"), "/downloads/library"];
+const ROOTS = process.env.MAJRA_LIBRARY_ROOTS
+  ? process.env.MAJRA_LIBRARY_ROOTS.split(path.delimiter).filter(Boolean)
+  : ["/downloads", path.join(ROOT, "library"), "/downloads/library"];
 const SKIP = /(^|\/)(node_modules|\.git|out|\.next|\.deploy|\.cache)(\/|$)/;
 
 const AR = (s) => String(s || "").replace(/[٠-٩]/g, (d) => String(d.charCodeAt(0) - 0x0660));
@@ -154,6 +156,19 @@ for (const f of cardFiles()) {
     if (covering.some(rowOk)) cardCats.backed++;
     else { cardCats.only_missing++; missingCardCodes.set(code, (missingCardCodes.get(code) || 0) + 1); }
   }
+}
+
+// البوابة دي بتقيس الملفات اللي على الديسك، مش الريبو. على CI أو على أي جهاز
+// مفيهوش مكتبة المصادر الأرقام كلها بتطلع «مش موجود» — وده «مش قادر أقيس» مش «فيه مشكلة».
+// القرار (المالك ١٦/١٢/٢٠٢٦): لو المكتبة مش موجودة، NOT_MEASURED برسالة واضحة، مش رقم مفقودات.
+const pdfsOnDisk = byName.size;
+const rootsPresent = ROOTS.filter((r) => fs.existsSync(r));
+const MIN_LIBRARY_PDFS = 100;
+if (pdfsOnDisk < MIN_LIBRARY_PDFS) {
+  console.log(`الملفات اللي اتلاقت: ${pdfsOnDisk} PDF · جذور موجودة: ${rootsPresent.join(" · ") || "مفيش"}`);
+  console.log("الملاحظة: البوابة بتقيس مكتبة المصادر على الديسك. البيئة دي مفيهاش المكتبة، فالقياس مش متاح — مش إن الصفوف بايظة.");
+  console.log(`RESULT: NOT_MEASURED — مكتبة المصادر مش على الديسك في البيئة دي (${pdfsOnDisk} ملف PDF · الحد الأدنى ${MIN_LIBRARY_PDFS}) · القياس محتاج ملفات المصدر`);
+  process.exit(0);
 }
 
 const counts = { rows: rows.length, rows_no_file_field: 0, rows_missing: 0, rows_present_other_name: 0, rows_present: 0 };
