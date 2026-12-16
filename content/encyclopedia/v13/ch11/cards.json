@@ -5,7 +5,7 @@
   "kicker": "",
   "title_ar": "احتياجات المحاصيل المائية وجدولة الري",
   "title_en": "Crop Water Requirements and Irrigation Scheduling",
-  "count": 40,
+  "count": 45,
   "cards": [
     {
       "unit_id": "V13.11.001",
@@ -405,6 +405,56 @@
       "source_ref": "مرجع خارجي · FAO-56 فصل 8 «Yield-salinity and yield-moisture stress» — استشهاد فقط بلا استضافة",
       "verified_by": "web-text",
       "quote": "In review articles on impacts of salinity on crop production, Letey et al. (1985) and Shalhevet (1994) concluded that effects of soil salinity and water stress are generally additive in their impacts on crop evapotranspiration. Therefore, the same yield-ET functions may hold for both water shortage induced stress and for salinity induced stress.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.041",
+      "type": "number",
+      "title": "قاعدة توقيت الري: قبل أو عند نضوب الماء المتاح بسهولة",
+      "body": "الري مطلوب لما المطر ميكفيش تعويض البخر-نتح، والهدف مش «ري كتير» لكن ري في التوقيت الصح وبالعمق الصح. القاعدة المنشورة: الرية تتم قبل أو في نفس اللحظة اللي بينضب فيها الماء المتاح بسهولة، أي إن استنزاف منطقة الجذور يفضل أصغر من أو يساوي الماء المتاح بسهولة. أي تأخير بعد الحد ده معناه إجهاد ماء مباشر على المحصول.",
+      "source_ref": "مرجع خارجي · FAO-56 فصل 8 «Forecasting or allocating irrigations» — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "Irrigation is required when rainfall is insufficient to compensate for the water lost by evapotranspiration. The primary objective of irrigation is to apply water at the right period and in the right amount. … To avoid crop water stress, irrigations should be applied before or at the moment when the readily available soil water is depleted (D r, i £ RAW).",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.042",
+      "type": "number",
+      "title": "قاعدة عمق الري: ما يزيدش عن الاستنزاف الموجود",
+      "body": "قاعدة تانية في نفس الفقرة: عمق الري الصافي لازم يكون أصغر من أو يساوي استنزاف منطقة الجذور. السبب منشور ومهم: زيادة الماء عن الاستنزاف بتعمل تسرب عميق، والتسرب العميق بيغسل عناصر غذائية مهمة بره منطقة الجذور. يعني الري الزيادة مش كرم، ده خسارة سماد وخسارة ماء.",
+      "source_ref": "مرجع خارجي · FAO-56 فصل 8 «Forecasting or allocating irrigations» — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "To avoid deep percolation losses that may leach relevant nutrients out of the root zone, the net irrigation depth should be smaller than or equal to the root zone depletion (I i £ D r, i).",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.043",
+      "type": "number",
+      "title": "بداية الموازنة: استنزاف مقيس أو صفر بعد مطر غزير",
+      "body": "عشان تبدأ موازنة الماء، محتاج استنزاف ابتدائي. المصدر بياخده من رطوبة تربة مقيسة بمعادلة فيها فرق بين رطوبة السعة الحقلية والرطوبة المقيسة مضروب في عمق الجذور. وبعد مطر غزير أو رية كبيرة، المسموح إنك تفترض إن منطقة الجذور قريبة من السعة الحقلية، يعني الاستنزاف الابتدائي حوالي صفر.",
+      "source_ref": "مرجع خارجي · FAO-56 فصل 8 «Forecasting or allocating irrigations» — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "To initiate the water balance for the root zone, the initial depletion D r, i-1 should be estimated. The initial depletion can be derived from measured soil water content by: … D r, i-1 = 1000(q FC - q i-1) Z r (87) … Following heavy rain or irrigation, the user can assume that the root zone is near field capacity, i.e., D r, i-1 » 0.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.044",
+      "type": "number",
+      "title": "تبسيطات مسموحة: مطر أقل من ٠٫٢ من البخر يُهمل، والصعود الشعري صفر تحت متر",
+      "body": "فيه تبسيطان منشوران يوفروا حساب بلا خسارة: الأمطار اليومية اللي أقل من حوالي 0.2 من البخر-نتح المرجعي بتتبخر كلها عادة ويصح إهمالها في الموازنة (خصوصًا مع معامل المحصول الواحد). والصعود الشعري من الماء الأرضي يمكن افتراضه صفر لما يكون سطح الماء أعمق من حوالي متر تحت قاع منطقة الجذور.",
+      "source_ref": "مرجع خارجي · FAO-56 فصل 8 «Forecasting or allocating irrigations» — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "Daily precipitation in amounts less than about 0.2 ET o is normally entirely evaporated and can usually be ignored in the water balance calculations especially when the single crop coefficient approach is being used. … CR can normally be assumed to be zero when the water table is more than about 1 m below the bottom of the root zone.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.045",
+      "type": "number",
+      "title": "مثال الجدولة المنشور: p = ٠٫٦ وعمق جذور من ٠٫٣٠ إلى ٠٫٣٥ م",
+      "body": "المثال المنشور لجدولة الري بيستخدم فروض واضحة: الري بيتم عند نضوب الماء المتاح بسهولة، ونسبة الاستنزاف 0.6، والري والمطر بيحصلوا أول اليوم، وعمق الجذور 0.30 متر في اليوم الأول وبيزيد لـ0.35 متر في اليوم العاشر. والماء الكلي المتاح اتحسب بفرق 0.23 و0.10 مضروب في عمق الجذور، والمتاح بسهولة 0.6 منه.",
+      "source_ref": "مرجع خارجي · FAO-56 فصل 8 «Forecasting or allocating irrigations» — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "- the depletion factor (p) is 0.6, … - the depth of the root zone (Z r) on day 1 is 0.3 m and increases to 0.35 m by day 10, … TAW = 1000 (0.23 - 0.10) Z r, i = 130 Z r, i [mm] … RAW = 0.6 TAW = 78 Z r, i [mm]",
       "derivation": "source"
     }
   ],
