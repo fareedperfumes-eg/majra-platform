@@ -1196,8 +1196,9 @@
       "type": "number",
       "title": "أسطوانة اختبار الرشح ٤٥٧ مليمترًا",
       "body": "في اختبار معدل الرشح تُستعمل أسطوانة قطرها ٤٥٧ مليمترًا (١٨ بوصة) تُدقّ في تربة مستوية نحو ٢٥ مليمترًا، مع التأكد من عدم رصّ التربة داخل الأسطوانة أو سدّها. والقطر الكبير مقصود: مساحة أوسع تقلّل أثر الجدار على مسار الماء، فيقترب القياس من رشح طبيعي.",
-      "source_ref": "كود 78 · ص 106 · الباب III — FIELD AND LABORATORY PROCEDURES",
-      "verified_by": "none"
+      "source_ref": "كود 78 · ص 96 · الباب III — FIELD AND LABORATORY PROCEDURES",
+      "verified_by": "none",
+      "quote": "457-millimeter (18-inch) cylinder to reduce"
     },
     {
       "unit_id": "V9.10.137",
