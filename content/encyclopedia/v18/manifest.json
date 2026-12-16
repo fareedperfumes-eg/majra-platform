@@ -22,7 +22,7 @@
     "mistake",
     "derived"
   ],
-  "chapter_count": 2,
+  "chapter_count": 3,
   "card_count": 41,
   "figures_dir": "figures/",
   "note": "المجلد البحري الثاني — مبني على Coastal Engineering Manual EM 1110-2-1100. الاستشهاد بالجزء والفصل والبند ورقم الصفحة المطبوع جوه ملف الفصل (p. II-1-x)، مش بصفحة الـPDF. النسخة من مرآة جامعية لملف USACE لأن publications.usace.army.mil بيرجّع 403؛ التحقق بعدد الصفحات والعنوان والبصمة sha256 في docs/library-manifest.csv.",
