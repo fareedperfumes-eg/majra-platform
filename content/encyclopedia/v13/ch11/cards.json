@@ -5,7 +5,7 @@
   "kicker": "",
   "title_ar": "احتياجات المحاصيل المائية وجدولة الري",
   "title_en": "Crop Water Requirements and Irrigation Scheduling",
-  "count": 34,
+  "count": 40,
   "cards": [
     {
       "unit_id": "V13.11.001",
@@ -13,7 +13,7 @@
       "title": "ETo بيتحسب بطريقة واحدة قياسية: FAO Penman-Monteith",
       "body": "قبل التوحيد كان فيه أربع طرق لحساب البخر-نتح المرجعي (Blaney-Criddle · الإشعاع · بنمان المعدّل · حوض التبخر)، وكل واحدة كانت معايرة محليًا وبتفشل خارج مكانها. القرار المعياري: FAO Penman-Monteith هي الطريقة الوحيدة لحساب ETo. وده اللي يخلي أرقام الاحتياج المائي قابلة للمقارنة بين المشروعات بدل ما كل مشروع يبقى بحساب.",
       "source_ref": "مرجع خارجي · FAO-56 فصل 2 «Crop evapotranspiration» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "To accommodate users with different data availability, four methods were presented to calculate the reference crop evapotranspiration (ETo): the Blaney-Criddle, radiation, modified Penman and pan evaporation methods. … The FAO Penman-Monteith method is recommended as the sole ETo method for determining reference evapotranspiration.",
       "derivation": "source"
     },
@@ -23,7 +23,7 @@
       "title": "السطح المرجعي: عشب ارتفاعه ٠٫١٢ م · مقاومة سطحية ٧٠ ث/م · ألبيدو ٠٫٢٣",
       "body": "الـETo مش بخر-نتح «نبات» حقيقي، ده سطح مرجعي افتراضي بتعرّفه تلات أرقام: ارتفاع المحصول 0.12 m، مقاومة سطحية ثابتة 70 s/m، وألبيدو 0.23. من غير التلات أرقام دول، أي رقم ETo مالوش معنى لأنه مش مربوط بسطح معروف.",
       "source_ref": "مرجع خارجي · FAO-56 فصل 2 «Crop evapotranspiration» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "A hypothetical reference crop with an assumed crop height of 0.12 m, a fixed surface resistance of 70 s m-1 and an albedo of 0.23.",
       "derivation": "source"
     },
@@ -33,7 +33,7 @@
       "title": "المقاومات اللي بتطلع منها المعادلة: r_a = 208/u₂ و r_s = 70 ث/م",
       "body": "بفرض إن قياسات الريح والحرارة والرطوبة على ارتفاع 2 m، وارتفاع المحصول 0.12 m: المقاومة الأيروديناميكية r_a = 208/u₂ s/m، والمقاومة السطحية r_s = 70 s/m، ومنهم 1 + r_s/r_a = 1 + 0.34 u₂. الرقم 0.34 ده هو اللي بيظهر في مقام معادلة FAO Penman-Monteith، وهو اللي بيربط سرعة الريح بالطلب التبخيري.",
       "source_ref": "مرجع خارجي · FAO-56 فصل 2 «Crop evapotranspiration» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "A hypothetical reference crop with an assumed crop height of 0.12 m, a fixed surface resistance of 70 s m-1 and an albedo of 0.23. … r a = 208/u 2 s m -1, (with u 2 wind speed at 2 m height) r s = 70 s m -1 (1 + r s /r a) = (1 + 0.34 u 2)",
       "derivation": "source"
     },
@@ -43,7 +43,7 @@
       "title": "الاحتياج المائي للمحصول = معامل المحصول × البخر-نتح المرجعي",
       "body": "العلاقة اللي بتبني عليها كل جداول الري: ETc = Kc × ETo. الـETo بتشيل ظروف الجو، والـKc بتشيل خصائص المحصول. وحساب ETc أربع خطوات بالترتيب: تحديد مراحل النمو وأطوالها واختيار Kc لكل مرحلة ← تعديل Kc حسب تكرار البلل أو الظروف المناخية ← بناء منحنى Kc بيغطي أي فترة في الموسم ← ضرب ETo في Kc. والمراحل أربعة: ابتدائي · تطور · منتصف · نهاية.",
       "source_ref": "مرجع خارجي · FAO-56 فصل 6 «ETc single crop coefficient» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "ET c = K c ET o (58) … The calculation procedure for crop evapotranspiration, ET c, consists of: 1. identifying the crop growth stages, determining their lengths, and selecting the corresponding K c coefficients; 2. adjusting the selected K c coefficients …; 3. constructing the crop coefficient curve …; and 4. calculating ET c as the product of ET o and K c.",
       "derivation": "source"
     },
@@ -53,7 +53,7 @@
       "title": "أطوال مراحل نمو القطن: ١٩٥ يوم من الزراعة للحصاد",
       "body": "القطن المزروع من مارس لمايو (مصر · باكستان · كاليفورنيا): المرحلة الابتدائية 30 يوم، التطور 50، المنتصف 60، النهاية 55، وإجمالي الموسم 195 يوم. الصف واحد للتلات مناطق، فالأرقام دي إرشادية مش مصرية خاصة، والمصدر نفسه بيقول إن أطوال المراحل بتتغير بالمنطقة والصنف والمناخ.",
       "source_ref": "مرجع خارجي · FAO-56 فصل 6 Table 11 «Lengths of crop development stages» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "Cotton | | 30 | 50 | 60 | 55 | 195 | Mar-May | Egypt; Pakistan; Calif.",
       "derivation": "source"
     },
@@ -63,7 +63,7 @@
       "title": "أطوال مراحل الذرة (حبوب) في شرق أفريقيا: ١٨٠ يوم",
       "body": "ذرة الحبوب المزروعة في أبريل بشرق أفريقيا (المرتفعات): ابتدائي 30 يوم، تطور 50، منتصف 60، نهاية 40، الإجمالي 180 يوم. لاحظ إن الذرة الحلوة أقصر بكتير من دي، فالرقم مرتبط بالمحصول والمنطقة اللي في الصف.",
       "source_ref": "مرجع خارجي · FAO-56 فصل 6 Table 11 «Lengths of crop development stages» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "Maize (grain) | | 30 | 50 | 60 | 40 | 180 | April | East Africa (alt.)",
       "derivation": "source"
     },
@@ -73,7 +73,7 @@
       "title": "معامل محصول القطن Kc: منتصف الموسم أعلى من النهاية",
       "body": "القطن: Kc في منتصف الموسم من 1.15 إلى 1.20، وفي نهاية الموسم من 0.70 إلى 0.50، وأقصى ارتفاع للنبات من 1.2 إلى 1.5 متر. الهبوط في آخر الموسم مش خطأ — النبات بيقلّ ورقه فيقلّ نتحه، والـKc بينزل معاه.",
       "source_ref": "مرجع خارجي · FAO-56 فصل 6 Table 12 «Single crop coefficients Kc» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "Cotton | | | 1.15-1.20 | 0.70-0.50 | 1.2-1.5 |",
       "derivation": "source"
     },
@@ -83,7 +83,7 @@
       "title": "معامل محصول ذرة الحبوب Kc: ١٫٢٠ في المنتصف",
       "body": "ذرة الحبوب (field corn): Kc في منتصف الموسم 1.20، وفي نهاية الموسم من 0.60 إلى 0.35، وأقصى ارتفاع للنبات 2 متر. القيم دي لمحصول غير مجهد وتحت إدارة مياه جيدة (الظروف القياسية)، وأي نقص في الكثافة أو الارتفاع يخلي الـKc يحتاج تعديل. (الرقم 11 اللي بعد 0.60-0.35 هو رقم حاشية الجدول مش قيمة Kc.)",
       "source_ref": "مرجع خارجي · FAO-56 فصل 6 Table 12 «Single crop coefficients Kc» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "Maize, Field (grain) (field corn) 1.20 0.60-0.35 11 2",
       "derivation": "source"
     },
@@ -93,7 +93,7 @@
       "title": "الأرز في حقول الغمر: Kc ابتدائي ١٫٠٥ لمياه بعمق ٠٫١٠–٠٫٢٠ م",
       "body": "الأرز في حقول الغمر بعمق مياه من 0.10 إلى 0.20 متر: الـKc في المرحلة الابتدائية 1.05، وفي منتصف الموسم 1.20، وفي النهاية من 0.90 إلى 0.60، وأقصى ارتفاع 1 متر. في المرحلة الابتدائية معظم البخر جاي من سطح المياه نفسه مش من النبات، عشان كده الرقم ده عالي مقارنة بأي محصول أرضي.",
       "source_ref": "مرجع خارجي · FAO-56 فصل 6 Table 12 «Single crop coefficients Kc» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "For rice growing in paddy fields with a water depth of 0.10-0.20 m, the ET c during the initial stage mainly consists of evaporation from the standing water. The K c ini in Table 12 is 1.05 for a sub-humid climate with calm to moderate wind speeds. … Rice | | 1.05 | 1.20 | 0.90-0.60 | 1 |",
       "derivation": "source"
     },
@@ -103,7 +103,7 @@
       "title": "نسبة السطح المبلول fw: التنقيط ٠٫٤ والأخاديد من ٠٫٣ إلى ٠٫٨",
       "body": "أنظمة الري مش كلها بتبلّل كل سطح الأرض: في التنقيط نسبة السطح المبلول fw ممكن تكون 0.4 بس، وفي الأخاديد من 0.3 إلى 0.8. لما جزء من السطح بس يتبلّل، الـKc الابتدائي المأخوذ من الجدول بيتضرب في fw، وده الفرق بين احتياج محسوب على السطح كله واحتياج فعلي على السطح المبلول.",
       "source_ref": "مرجع خارجي · FAO-56 فصل 6 Table 20 «Fraction of soil surface wetted» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "For example, for a trickle irrigation system, the fraction of the surface wetted, f w, may be only 0.4. For furrow irrigation systems, the fraction of the surface wetted may range from 0.3 to 0.8.",
       "derivation": "source"
     },
@@ -113,7 +113,7 @@
       "title": "جدول Kc مبني على مناخ شبه رطب: RHmin ٤٥٪ وريح ٢ م/ث",
       "body": "قيم Kc في جدول 12 مش مطلقة: هي لمناخ شبه رطب، أدنى رطوبة نهارية RHmin حوالي 45%، وريح معتدلة متوسطها 2 m/s. في مناخ أجف أو أرطب، أو ريح أشد أو أهدأ، لازم تتعدّل قيم منتصف الموسم ونهاية الموسم قبل الاستخدام — من غير التعديل ده الرقم بيطلع غلط في مصر تحديدًا لأن الجو أجف من المرجع.",
       "source_ref": "مرجع خارجي · FAO-56 فصل 6 Table 12 «Single crop coefficients Kc» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "The values for K c mid and K c end in Table 12 represent those for a sub-humid climate with an average daytime minimum relative humidity (RH min) of about 45% and with calm to moderate wind speeds averaging 2 m/s. For more humid or arid conditions, or for more or less windy conditions, the K c coefficients for the mid-season and end of late season stage should be modified as described in this chapter.",
       "derivation": "source"
     },
@@ -123,7 +123,7 @@
       "title": "تصنيف ملوحة مياه الري: العتبة ٠٫٧ و٣٫٠ ديسي سيمنز/م",
       "body": "جدول تقييم جودة مياه الري بيقسم الملوحة تلات درجات على مقياس التوصيل الكهربي ECw: أقل من 0.7 dS/m مفيش قيود على الاستخدام، ومن 0.7 إلى 3.0 قيود خفيفة إلى متوسطة، وأكبر من 3.0 قيود شديدة. ونفس التقسيم موجود بمكافئ المواد الصلبة الذائبة TDS: أقل من 450 mg/l و من 450 إلى 2000 و أكبر من 2000. الرقمين متكافئين (1 dS/m = 1 mmho/cm)، فالاختيار بينهم حسب اللي المعمل بيقيسه.",
       "source_ref": "مرجع خارجي · FAO-29 فصل 1 Table 1 «Guidelines for interpretations of water quality for irrigation» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "| | EC w | | | dS/m | < 0.7 | 0.7 – 3.0 | > 3.0 | … | | TDS | | | mg/l | < 450 | 450 – 2000 | > 2000 |",
       "derivation": "source"
     },
@@ -133,7 +133,7 @@
       "title": "خطر تسرب المياه في التربة بيتقيّم بـECw وSAR مع بعض مش بالملوحة لوحدها",
       "body": "مشكلة التسرب (إن الماء ميدخلش التربة بسرعة كفاية) بتتقيّم بجدول مش بحد واحد: لما SAR من 0 إلى 3 يكفي ECw أكبر من 0.7 عشان مفيش قيود؛ ولما SAR من 3 إلى 6 العتبة تطلع لـ1.2؛ ومن 6 إلى 12 تطلع لـ1.9؛ ومن 12 إلى 20 تطلع لـ2.9؛ ومن 20 إلى 40 تطلع لـ5.0. يعني كل ما الصوديوم يعلى، محتاج ملوحة أعلى عشان التربة تفضل بتتسرب — وده اللي يخلي مياه «حلوة» بصوديوم عالي أخطر من مياه مالح شوية.",
       "source_ref": "مرجع خارجي · FAO-29 فصل 1 Table 1 «Guidelines for interpretations of water quality for irrigation» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "| SAR | = 0 – 3 | and EC w | = | | > 0.7 | 0.7 – 0.2 | < 0.2 | … | | = 3 – 6 | | = | | > 1.2 | 1.2 – 0.3 | < 0.3 | … | | = 6 – 12 | | = | | > 1.9 | 1.9 – 0.5 | < 0.5 | … | | = 12 – 20 | | = | | > 2.9 | 2.9 – 1.3 | < 1.3 | … | | = 20 – 40 | | = | | > 5.0 | 5.0 – 2.9 | < 2.9 |",
       "derivation": "source"
     },
@@ -143,7 +143,7 @@
       "title": "شرط الجدول: ١٥٪ على الأقل من مياه الري تتسرب تحت الجذور",
       "body": "أرقام تصنيف الملوحة مش مطلقة، هي مبنية على افتراض إن 15% على الأقل من المياه المضافة بتتسرب تحت منطقة الجذور (نسبة غسيل LF لا تقل عن 15%). وبتفترض كمان إن المحصول بيستهلك 50% أو أكتر من الماء المخزون في التربة قبل الرية اللي بعدها، وإن الري بالتنقيط مش داخل تحت الجدول ده لأنه بيروي كل يوم تقريبًا. معناها: لو التصميم بيغسل أقل من 15%، الجدول بيبقى متساهل ومش دقيق.",
       "source_ref": "مرجع خارجي · FAO-29 فصل 1 §1.2 «Table 1 assumptions» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "Water is applied infrequently, as needed, and the crop utilizes a considerable portion of the available stored soil-water (50 percent or more) before the next irrigation. At least 15 percent of the applied water percolates below the root zone (leaching fraction [LF]≥15 percent).",
       "derivation": "source"
     },
@@ -153,7 +153,7 @@
       "title": "شرط التربة والصرف: من sandy-loam لـclay-loam وماء أرضي أعمق من ٢ م",
       "body": "الجدول مبني على تربة من sandy-loam إلى clay-loam بصرف داخلي جيد، ومناخ شبه جاف لجاف بمطر قليل، ومفيش ماء أرضي ضحل على عمق أقل من 2 متر من السطح. لو الأرض عندها ماء أرضي ضحل أو صرف وحش، القيود اللي في الجدول مش كفاية ولازم تقييم مختلف.",
       "source_ref": "مرجع خارجي · FAO-29 فصل 1 §1.2 «Table 1 assumptions» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "Soil texture ranges from sandy-loam to clay-loam with good internal drainage. The climate is semi-arid to arid and rainfall is low. … Drainage is assumed to be good, with no uncontrolled shallow water table present within 2 metres of the surface.",
       "derivation": "source"
     },
@@ -163,7 +163,7 @@
       "title": "نسبة الغسيل LR: بتتحسب من ملوحة الماء وملوحة التربة المتحمَّلة",
       "body": "نسبة الغسيل LR هي الجزء من مياه الري اللي لازم يعدّي تحت منطقة الجذور عشان يمسك الأملاح عند حد المحصول. حسابها محتاج رقمين من المصدر: ملوحة مياه الري ECw (من تحليل معملي) وملوحة التربة المتحمَّلة ECe (من جداول تحمّل المحصول في القسم 2.4.3). المصدر بيوصي باستخدام قيمة ECe اللي بتدي 90% إنتاجية أو أكتر، وللمياه اللي ملوحتها أعلى من 1.5 dS/m يفضّل استخدام قيمة الإنتاجية الكاملة. المعادلة نفسها (9) في المصدر مرسومة كصورة، فالبطاقة دي بتثبت التعريف والمدخلات بس — الرقم لازم يتقاس من تحليل مش يتحسب هنا.",
       "source_ref": "مرجع خارجي · FAO-29 فصل 3 §3 «Leaching requirement» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "To estimate the leaching requirement, both the irrigation water salinity (ECw) and the crop tolerance to soil salinity (ECe) must be known. … It is recommended that the ECe value that can be expected to result in at least a 90 percent or greater yield be used in the calculation. … For water in the moderate to high salinity range (>1.5 dS/m), it might be better to use the ECe value for maximum yield potential (100 percent) since salinity control is critical to obtaining good yields.",
       "derivation": "source"
     },
@@ -173,7 +173,7 @@
       "title": "تحت الإجهاد المائي: ETc المعدّل = Ks × Kc × ETo",
       "body": "لما التربة تبقى ناقصة ماء، البخر-نتح الفعلي بيبقى أقل من ETc المحسوب، والفرق بيتغطى بمعامل إجهاد Ks: ETc adj = Ks × Kc × ETo. الـKs بيساوي 1 لما مفيش إجهاد، وبيقل عن 1 أول ما الماء المتاح ينزل تحت حد معين. يعني حساب الري من Kc لوحده صحيح بس طول ما التربة مرتاحة — ومع الجدولة المتأخرة لازم Ks يدخل الحساب.",
       "source_ref": "مرجع خارجي · FAO-56 فصل 8 «ETc under soil water stress» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "ET c adj = K s K c ET o (81) … For soil water limiting conditions, K s < 1. Where there is no soil water stress, K s = 1.",
       "derivation": "source"
     },
@@ -183,7 +183,7 @@
       "title": "حد الإجهاد p: من ٠٫٣٠ لجذور سطحية إلى ٠٫٧٠ لجذور عميقة",
       "body": "الماء المتاح بسهولة RAW هو الجزء من الماء الكلي TAW اللي المحصول بيسحبه بلا إجهاد، ونسبته p بتتغير بالمحصول وبقوة البخر: من 0.30 للجذور السطحية مع بخر-نتح عالي (أكبر من 8 mm/d) إلى 0.70 للجذور العميقة مع بخر-نتح منخفض (أقل من 3 mm/d)، و0.50 قيمة شائعة لكثير من المحاصيل. القاعدة العملية: من غير p مظبوط مش هتعرف امتى يبدأ الإجهاد.",
       "source_ref": "مرجع خارجي · FAO-56 فصل 8 «ETc under soil water stress» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "The factor p normally varies from 0.30 for shallow rooted plants at high rates of ET c (> 8 mm d -1) to 0.70 for deep rooted plants at low rates of ET c (< 3 mm d -1). A value of 0.50 for p is commonly used for many crops.",
       "derivation": "source"
     },
@@ -193,7 +193,7 @@
       "title": "تعديل p لسرعة البخر: p الجديد = p الجدول + ٠٫٠٤ × (٥ − ETc)",
       "body": "p في الجدول مش رقم ثابت: في الجو الحار الجاف اللي فيه بخر-نتح عالي، p بيقل عن قيم الجدول بـمن 10% إلى 25%، وفي البخر المنخفض بيزيد لحد 20%. التعديل العددي: p = p Table 22 + 0.04 (5 − ETc) بحيث الناتج يفضل محصور بين 0.1 و0.8، والـETc بـ mm/day. ده معناه إن نفس المحصول في أسوان بيبدأ يعطش قبل نفس المحصول في مناخ أبرد.",
       "source_ref": "مرجع خارجي · FAO-56 فصل 8 «ETc under soil water stress» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "For hot dry weather conditions, where ET c is high, p is 10-25% less than the values presented in Table 22 … When the crop evapotranspiration is low, p will be up to 20% more than the listed values. … A numerical approximation for adjusting p for ET c rate is p = p Table 22 + 0.04 (5 - ET c) where the adjusted p is limited to 0.1 £ p £ 0.8 and ET c is in mm/day.",
       "derivation": "source"
     },
@@ -203,7 +203,7 @@
       "title": "القطن: عمق جذور من ١٫٠ إلى ١٫٧ م وp = ٠٫٦٥",
       "body": "جدول 22 بيدي للقطن عمق جذور فعال من 1.0 إلى 1.7 متر، ونسبة استنزاف بلا إجهاد p = 0.65. الرقم ده من أعلى نسب الاستنزاف بين المحاصيل الحقلية، يعني القطن بيستحمل يستنزف ثلثي الماء المتاح قبل ما يبدأ يتأثر — وده اللي يسمح بجدولة أطول بين الريات في القطن.",
       "source_ref": "مرجع خارجي · FAO-56 فصل 8 Table 22 «Rooting depth and depletion fraction p» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "Cotton | | 1.0-1.7 | 0.65 |",
       "derivation": "source"
     },
@@ -213,7 +213,7 @@
       "title": "ذرة الحبوب: p = ٠٫٥٥ مقابل ٠٫٥٠ للذرة الحلوة",
       "body": "ذرة الحبوب (field corn) في جدول 22: عمق جذور من 1.0 إلى 1.7 متر و p = 0.55، والذرة الحلوة عمق جذور من 0.8 إلى 1.2 متر و p = 0.50. الفرق بين 0.55 و0.50 مش تفصيلة: معناه إن الذرة الحلوة بتحتاج الري قبل الحبوب بنسبة من الماء المتاح، ولو استخدمت رقم الحبوب للحلوة هتتأخر رية وتخسر إنتاج.",
       "source_ref": "مرجع خارجي · FAO-56 فصل 8 Table 22 «Rooting depth and depletion fraction p» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "Maize, Field (grain) (field corn) | | 1.0-1.7 | 0.55 | … Maize, Sweet (sweet corn) | | 0.8-1.2 | 0.50 |",
       "derivation": "source"
     },
@@ -223,7 +223,7 @@
       "title": "حساب ETo في أربع خطوات مرتّبة (Box 11)",
       "body": "طريقة الحساب اليومي لـETo في المصدر أربع خطوات: (1) اشتقاق البارامترات المناخية من Tmax وTmin والارتفاع z ومتوسط سرعة الريح u2؛ (2) حساب عجز ضغط البخار es − ea، والـes من Tmax وTmin والـea من الندى أو الرطوبة النسبية؛ (3) تحديد صافي الإشعاع Rn كفرق بين الشعاع القصير الصافي Rns والطويل الصافي Rnl؛ (4) تجميع النتائج للخروج بـETo. الترتيب ده مش شكلي — كل خطوة بتغذي اللي بعدها، وأي قفزة بتغيّر الناتج.",
       "source_ref": "مرجع خارجي · FAO-56 فصل 4 «Determination of ETo» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "1. Derivation of some climatic parameters from the daily maximum (T max) and minimum (T min) air temperature, altitude (z) and mean wind speed (u 2). … 2. Calculation of the vapour pressure deficit (e s - e a). … 3. Determination of the net radiation (R n) as the difference between the net shortwave radiation (R ns) and the net longwave radiation (R nl). … 4. ET o is obtained by combining the results of the previous steps.",
       "derivation": "source"
     },
@@ -233,7 +233,7 @@
       "title": "معامل ٠٫٤٠٨: بيحوّل الإشعاع من MJ/م²/يوم إلى مم/يوم",
       "body": "صافي الإشعاع في المعادلة محسوب بـMJ m⁻² day⁻¹، والـETo بـmm/day، والتحويل بينهم جوه معادلة FAO Penman-Monteith بمعامل 0.408 (البخر المكافئ). وفي الحساب اليومي بيتجاهلوا تدفق الحرارة في التربة G لأن قيمته صغيرة على المدى اليومي — وده مش تبسيط في الشهر أو الموسم، ده للحساب اليومي بس.",
       "source_ref": "مرجع خارجي · FAO-56 فصل 4 «Determination of ETo» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "In the calculation sheet, the effect of soil heat flux (G) is ignored for daily calculations as the magnitude of the flux in this case is relatively small. The net radiation, expressed in MJ m -2 day -1, is converted to mm/day (equivalent evaporation) in the FAO Penman-Monteith equation by using 0.408 as the conversion factor within the equation.",
       "derivation": "source"
     },
@@ -243,7 +243,7 @@
       "title": "حدود المعادلة اللي بتتحسب في ورقة العمل: ٠٫٣٤ و٩٠٠",
       "body": "ورقة حساب Box 11 بتفكك المعادلة لحدود منفصلة تتكتب في صفوف: (1 + 0.34 u2)، ونسبة D/[D + g (1 + 0.34 u2)]، ونسبة g/[D + g (1 + 0.34 u2)]، والحد [900/(Tmean + 273)] u2، وصافي الإشعاع 0.408 (Rn − G) بالـmm/day. الحد 0.34 هو اللي بيحوّل مقاومة السطح لمعامل سرعة ريح، والـ900 ثابت في حد الفقد الأيروديناميكي. المعادلة نفسها (6) في المصدر مرسومة كصورة، فالبطاقة بتثبت الحدود بأرقامها زي ما هي مش صيغة مُعاد بناؤها.",
       "source_ref": "مرجع خارجي · FAO-56 فصل 4 Box 11 «Calculation sheet» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "ET o can be estimated by means of the calculation sheet presented in Box 11. … | u 2 | m/s | (1 + 0.34 u 2) | | | … | D /[D + g (1 + 0.34 u 2)] | | | | … | g /[D + g (1 + 0.34 u 2)] | | | | … | [900/(T mean + 273)] u 2 | | | | … | 0.408 (R n - G) | | | | mm/day |",
       "derivation": "source"
     },
@@ -253,7 +253,7 @@
       "title": "ETo من حوض البخر: ET o = Kp × Epan، وصلاحيتها لفترات ١٠ أيام أو أكتر",
       "body": "لما مفيش بيانات كافية لمعادلة بينمان-مونتييث، ينفع ETo يتحسب من بخر الحوض: ETo = Kp × Epan، حيث Kp معامل الحوض وEpan بخر الحوض بـmm/day. المصدر بيحدد استخدام الطريقة ده لفترات 10 أيام أو أطول، لأن الفرق بين بخر الحوض وبخر سطح محصول بيكبر على الفترات القصيرة. الرقم اللي بيتنقل للتصميم هو Epan المقيس، مش قيمة محسوبة عندنا.",
       "source_ref": "مرجع خارجي · FAO-56 فصل 4 «Determination of ETo» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "Notwithstanding the difference between pan-evaporation and the evapotranspiration of cropped surfaces, the use of pans to predict ET o for periods of 10 days or longer may be warranted. The pan evaporation is related to the reference evapotranspiration by an empirically derived pan coefficient: … ET o = K p E pan (55)",
       "derivation": "source"
     },
@@ -263,7 +263,7 @@
       "title": "معامل الحوض Kp بيتغير بنوع الحوض وموقع الريح — Case A وCase B",
       "body": "Kp مش رقم عام: الحوض ليه لون وحجم وموضع بيغيّروا القياس، فالمعامل بيتحدد لنوع الحوض نفسه. المصدر بيفرّق بين حالتين: Case A لما الحوض على غطاء عشبي قصير وحواليه أرض بور، وCase B لما الحوض على أرض بور وحواليه محصول أخضر. معاملات حوض Class A والحوض الغاطس Colorado موجودة في جدولين منفصلين، وفيه جدول معادلات انحدار مشتقة منهم. اللي بيفرق عمليًا إن نفس قراءة الحوض بتدي ETo مختلف حسب موقع الحوض في الحقل.",
       "source_ref": "مرجع خارجي · FAO-56 فصل 4 «Determination of ETo» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "As the colour, size, and position of the pan have a significant influence on the measured results, the pan coefficients are pan specific. … Two cases are commonly considered: Case A where the pan is sited on a short green (grass) cover and surrounded by fallow soil; and Case B where the pan is sited on fallow soil and surrounded by a green crop (Figure 19). … Pan coefficients for the Class A pan and for the Colorado sunken pan for different ground cover, fetch and climatic conditions are presented in Tables 5 and 6. Regression equations derived from the tables are presented in Table 7.",
       "derivation": "source"
     },
@@ -273,7 +273,7 @@
       "title": "بيانات ناقصة: قدّر الناقص وارجع لمعادلة بينمان-مونتييث، مش لطريقة بديلة",
       "body": "موقف المصدر صريح: بيانات الأرصاد المطلوبة هي الحرارة والرطوبة والريح والإشعاع، ولو فيه ناقص التوصية القوية إن الناقص يتقدّر بإجراءات فصل 3 وبعدين ETo يتحسب بمعادلة FAO Penman-Monteith زي ما هي. استخدام طريقة حساب بديلة محتاجة بيانات أقل «أقل توصية». السبب عملي: الطرق البديلة بتديك رقم ETo مختلف عن المرجع اللي اتعايرت عليه معاملات Kc، فتخرب التوافق بين الـETo والـKc.",
       "source_ref": "مرجع خارجي · FAO-56 فصل 4 «Calculation procedures with missing data» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "Where some of these data are missing or cannot be calculated, it is strongly recommended that the user estimate the missing climatic data with one of the procedures presented in Chapter 3 and that the FAO Penman-Monteith method be used for the calculation of ET o. The use of an alternative ET o calculation procedure, requiring only limited meteorological parameters, is less recommended.",
       "derivation": "source"
     },
@@ -283,7 +283,7 @@
       "title": "لو عندك Tmax وTmin بس: قدّر الريح بـ٢ م/ث وكمّل ببينمان-مونتييث",
       "body": "المثال الرسمي في المصدر لحالة مفيش غير Tmax وTmin (محطة عند ليون، الارتفاع 200 م): بيستخدم سرعة ريح 2 m/s كتقدير مؤقت. التبرير إن سطح المحصول المرجعي ارتفاعه 0.12 م، وسرعة الريح داخلة في بسط ومقام المعادلة، فـETo مش حساس كتير لتغيّر الريح في المدى الطبيعي. ده أنفع مسار للمزارع المصري اللي عنده حرارة بس: تقدير الريح والإشعاع والرطوبة من فصل 3، مش التحويل لطريقة Blaney-Criddle.",
       "source_ref": "مرجع خارجي · FAO-56 فصل 4 «Calculation procedures with missing data» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "Estimation of wind speed: 2 m/s is used as a temporary estimate. Due to the relatively small crop height of 0.12 m of the reference crop and the appearance of u 2 in both the nominator and denominator of the FAO Penman-Monteith equation, ET o is not highly sensitive to normal ranges of wind speed.",
       "derivation": "source"
     },
@@ -293,7 +293,7 @@
       "title": "شروط استخدام الطرق البديلة: الإشعاع لما مفيش ريح ورطوبة · Blaney-Criddle لما فيه حرارة بس",
       "body": "قبل FAO-56 كانت الطرق الأربعة بتتوزع على حسب البيانات المتاحة: طريقة الإشعاع للمناطق اللي فيها حرارة وشمس (أو غيوم أو إشعاع) بس من غير سرعة ريح ولا رطوبة؛ وطريقة Blaney-Criddle للمناطق اللي فيها بيانات حرارة بس. الشرط هنا هو اللي يحكم الاختيار، مش دقة الطريقة. وفي FAO-56 نفسها مفيش إجراء تفصيلي للطريقتين دول — المصدر بيوصي ببينمان-مونتييث كطريقة وحيدة، فالبطاقة دي بتوثّق الشرط التاريخي مش بتقدم وصفة.",
       "source_ref": "مرجع خارجي · FAO-56 فصل 2 «Crop evapotranspiration» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "The radiation method was suggested for areas where available climatic data include measured air temperature and sunshine, cloudiness or radiation, but not measured wind speed and air humidity. Finally, the publication proposed the use of the Blaney-Criddle method for areas where available climatic data cover air temperature data only.",
       "derivation": "source"
     },
@@ -303,7 +303,7 @@
       "title": "حدود الطرق البديلة: اتعايرت على ١٠ أيام أو شهر، والإشعاع بيغلط في الجو الجاف",
       "body": "تلات قيود لازم تتحفظ قبل أي استخدام للطرق البديلة: (1) كلها اتعايرت على حسابات 10 أيام أو شهرية، مش يومية ولا ساعية، وBlaney-Criddle كانت موصى بيها لفترات شهر أو أطول والحوض لـ10 أيام أو أطول؛ (2) طريقة الإشعاع بتدي نتائج كويسة في المناخ الرطب اللي فيه الحد الأيروديناميكي صغير، لكن أداؤها في الظروف الجافة متقلب وبتميل لتقليل البخر-نتح — وده بالظبط مناخ مصر؛ (3) الاستخدام على خطوة يومية خارج شروط المعايرة غلط شائع، والمصدر بيقول إن المستخدمين مش دايمًا التزموا بالشروط دي.",
       "source_ref": "مرجع خارجي · FAO-56 فصل 2 «Crop evapotranspiration» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "These climatic methods to calculate ET o were all calibrated for ten-day or monthly calculations, not for daily or hourly calculations. The Blaney-Criddle method was recommended for periods of one month or longer. For the pan method it was suggested that calculations should be done for periods of ten days or longer. … The radiation methods show good results in humid climates where the aerodynamic term is relatively small, but performance in arid conditions is erratic and tends to underestimate evapotranspiration.",
       "derivation": "source"
     },
@@ -313,7 +313,7 @@
       "title": "الماء الكلي المتاح TAW = ١٠٠٠ × (θFC − θWP) × Zr",
       "body": "الماء الكلي المتاح في منطقة الجذور TAW بيتحسب بمعادلة 82: TAW = 1000(θFC − θWP) Zr، حيث θFC رطوبة السعة الحقلية وθWP رطوبة نقطة الذبول (م³/م³) وZr عمق الجذور بالمتر، والناتج بالمليمتر. الرقم ده بيعتمد على نوع التربة وعمق الجذور، والمصدر بيحيل لنوع التربة على جدول 19 ولعمق الجذور على جدول 22. معناها العملي: نفس التربة مع محصول جذوره أعمق بتدي ماء متاح أكتر، فالفاصل بين الريات بيطول.",
       "source_ref": "مرجع خارجي · FAO-56 فصل 8 «Soil water balance» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "TAW = 1000(q FC - q WP) Z r (82) … TAW the total available soil water in the root zone [mm], q FC the water content at field capacity [m 3 m -3], q WP the water content at wilting point [m 3 m -3], Z r the rooting depth [m].",
       "derivation": "source"
     },
@@ -323,7 +323,7 @@
       "title": "الماء المتاح بسهولة RAW = p × TAW",
       "body": "الجزء اللي المحصول بيسحبه بلا إجهاد هو RAW = p × TAW (معادلة 83)، وفوق كده يبدأ الإجهاد وينزل معامل Ks. المصدر بيقول إن p مش خاصية محصول خالص: في التربة الناعمة (الطين) قيم p بتقل بـمن 5% إلى 10%، وفي التربة الخشنة (الرمل) بتزيد بنفس النسبة. يعني نفس محصول القطن على تربة رملية بيستحمل استنزاف أكبر قبل الإجهاد من تربة طينية.",
       "source_ref": "مرجع خارجي · FAO-56 فصل 8 «Soil water balance» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "RAW = p TAW (83) … for fine textured soils (clay) the p values listed in Table 22 can be reduced by 5-10%, while for more coarse textured soils (sand), they can be increased by 5-10%.",
       "derivation": "source"
     },
@@ -333,7 +333,7 @@
       "title": "موازنة ماء التربة اليومية: Dr,i = Dr,i−1 − (P−RO) − I − CR + ETc + DP",
       "body": "موازنة منطقة الجذور بتتحسب على أساس الاستنزاف Dr في آخر اليوم (معادلة 85): Dr,i = Dr,i−1 − (P − RO)i − Ii − CRi + ETc,i + DPi. المطر والري والصعود الشعري بيقللوا الاستنزاف، والبخر-نتح والتسرب العميق بيزودوه. لاحظ إن I هو عمق الري الصافي اللي دخل التربة فعلًا مش اللي اتصرف من المصدر، وإن DP تسرب تحت الجذور — وده اللي يربط الجدولة بالصرف. المعادلة 84 لـKs مرسومة كصورة في المصدر، فالبطاقة دي بتثبت الموازنة والحدود بس.",
       "source_ref": "مرجع خارجي · FAO-56 فصل 8 «Soil water balance» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "D r, i = D r, i-1 - (P - RO) i - I i - CR i + ET c, i + DP i (85) … D r, i root zone depletion at the end of day i [mm], D r, i-1 water content in the root zone at the end of the previous day, i-1 [mm], P i precipitation on day i [mm], RO i runoff from the soil surface on day i [mm], I i net irrigation depth on day i that infiltrates the soil [mm], CR i capillary rise from the groundwater table on day i [mm], ET c, i crop evapotranspiration on day i [mm], DP i water loss out of the root zone by deep percolation on day i [mm].",
       "derivation": "source"
     },
@@ -343,8 +343,68 @@
       "title": "Ks = ١ طول ما الاستنزاف أقل من RAW، وبينزل بعد كده",
       "body": "معامل الإجهاد Ks بيساوي 1 طول ما استنزاف منطقة الجذور Dr أقل من الماء المتاح بسهولة RAW؛ وأول ما Dr يزيد عن RAW بينزل Ks تحت 1 حسب المعادلة 84، وبعدها ETc المعدّل يتحسب بالمعادلة 80 أو 81 حسب المعاملات المستخدمة. عمليًا ده معنى «فاصل الري»: الفاصل الآمن هو اللي بيخلي Dr يوصل RAW بالكتير، وأي تأخير بعده بيخصم من الإنتاج. القيمة الرقمية لـKs من المعادلة 84 (صورة في المصدر) مش منقولة هنا — بتتحسب من Dr وTAW وRAW المقيسة.",
       "source_ref": "مرجع خارجي · FAO-56 فصل 8 «Soil water balance» — استشهاد فقط بلا استضافة",
-      "verified_by": "official_web",
+      "verified_by": "web-text",
       "quote": "For D r > RAW, K s is given by: … After the computation of K s, the adjusted evapotranspiration ET c adj is computed by means of Equation 80 or 81, depending on the coefficients used to describe crop evapotranspiration. When the root zone depletion is smaller than RAW, K s = 1.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.035",
+      "type": "number",
+      "title": "الملوحة: إنتاج ثابت لحد عتبة، وبعدها انخفاض خطي بميل b",
+      "body": "العلاقة بين ملوحة مستخلص التشبع ECe والإنتاج مش خط مستقيم من الأول: الإنتاج بيفضل عند حده الأقصى لحد عتبة معينة، وبعد العتبة بيبدأ ينزل خطيًا مع زيادة الملوحة. معدل النزول بيتكتب كميل b ووحدته نسبة انخفاض في الإنتاج لكل زيادة في ECe. المعنى العملي: تحت العتبة مش محتاج تعويض، وفوقها كل وحدة ملوحة زيادة بتاكل جزء من الإنتاج.",
+      "source_ref": "مرجع خارجي · FAO-56 فصل 8 «Yield-salinity and yield-moisture stress» — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "Under optimum management conditions, crop yields remain at potential levels until a specific, threshold electrical conductivity of the saturation soil water extract (EC e threshold) is reached. If the average EC e of the root zone increases above this critical threshold value, the yield is presumed to begin to decrease linearly in proportion to the increase in salinity. The rate of decrease in yield with increase in salinity is usually expressed as a slope, b, having units of % reduction in yield per dS/m increase in EC e.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.036",
+      "type": "number",
+      "title": "تفاوت تحمّل المحاصيل للملوحة ٨ إلى ١٠ أضعاف",
+      "body": "المحاصيل مش بتستجيب للملوحة بنفس الطريقة: فيه محاصيل بتدي إنتاج مقبول على ملوحة أعلى بكتير، لأنها بتعمل تعديل أسموزي أحسن أو بتتحمل السمية. المدى بين المحاصيل في تحمّل الملوحة من 8 إلى 10 أضعاف، فاختيار المحصول في أرض مالحة قرار أكبر من أي معايرة ري.",
+      "source_ref": "مرجع خارجي · FAO-56 فصل 8 «Yield-salinity and yield-moisture stress» — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "As can be observed from the data in Table 23, there is an 8 to 10-fold range in salt tolerance of agricultural crops. The effect of soil salinity on yield and crop evapotranspiration is hence crop specific.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.037",
+      "type": "number",
+      "title": "Ky: عامل استجابة الإنتاج لنقص البخر-نتح",
+      "body": "Ky بيعبّر عن نسبة نقص الإنتاج مقابل نسبة نقص البخر-نتح الناتج عن نقص ماء التربة. وهو مش رقم واحد للمحصول: بيختلف على مدار الموسم، والنقص في الإنتاج بيكون صغير في النمو الخضري والنضج، وكبير في الإزهار وتكوين الإنتاج. فالتوقيت اللي بيحصل فيه نقص الماء هو اللي بيحدد حجم الخسارة، مش حجم النقص لوحده.",
+      "source_ref": "مرجع خارجي · FAO-56 فصل 8 «Yield-salinity and yield-moisture stress» — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "K y is a factor that describes the reduction in relative yield according to the reduction in ET c caused by soil water shortage. In FAO N°33, K y values are crop specific and may vary over the growing season. In general, the decrease in yield due to water deficit during the vegetative and ripening period is relatively small, while during the flowering and yield formation periods it will be large.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.038",
+      "type": "number",
+      "title": "Ky موسمي قريب من ١ لكثير من المحاصيل، ومتاح لـ٢٣ محصول",
+      "body": "قيم Ky في المصدر المرجعي متاحة لحوالي 23 محصول فقط، والقيمة الموسمية قريبة من 1 لكثير منها. ولو المحصول مش موجود في القائمة، المسموح إنك تستخدم Ky = 1 أو تأخد قيمة محصول مشابه — وده يعني إن رقم Ky في التصميم لازم يتكتب معاه من أين جبتَه.",
+      "source_ref": "مرجع خارجي · FAO-56 فصل 8 «Yield-salinity and yield-moisture stress» — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "There are K y values in FAO Irrigation and Drainage paper N°33 for only about 23 crops. The seasonal values for K y from paper N°33 are summarized in Table 24. For many crops, the seasonal K y is nearly 1. For crops where K y is unknown, the user may use K y = 1 in Equations 91 and 92 or may select the K y for a crop type that has similar behaviour.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.039",
+      "type": "number",
+      "title": "حد صلاحية معادلات الملوحة: ECe أقل من العتبة زائد ٥٠ على b",
+      "body": "المعادلات الخطية للملوحة مش صالحة عند الملوحة العالية، والحد اللي المصدر بيحطه هو إن ECe أقل من عتبة الملوحة زائد 50 على الميل b. وكمان المعادلات بتطلع إنتاج صفر قبل ما معامل الإجهاد يوصل صفر في حالات معينة — فالرقم الناتج قرب الحد ده لازم يتعامل معاه كتقدير مش كحساب دقيق.",
+      "source_ref": "مرجع خارجي · FAO-56 فصل 8 «Yield-salinity and yield-moisture stress» — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "The equations presented may not be valid at high salinity, where the linear relationships between EC e, crop yield and K s may not hold. The use of Equations 91 and 92 should usually be restricted to EC e < EC threshold + 50/b. In addition, the equations predict Y a = 0 before K s = 0 when K y > 1 and vice versa.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.040",
+      "type": "concept",
+      "title": "الملوحة ونقص الماء: تأثيرهم بيتجمع تقريبًا",
+      "body": "خلاصة المراجعات اللي بينقلها المصدر: تأثير ملوحة التربة وتأثير نقص الماء على البخر-نتح تأثيرات جمعية في الغالب، فدوال الإنتاج مقابل البخر-نتح تنفع للحالتين. معناها إنك مش بتعامل الملوحة كخصم منفصل، لكن كضغط إضافي على نفس المعادلة.",
+      "source_ref": "مرجع خارجي · FAO-56 فصل 8 «Yield-salinity and yield-moisture stress» — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "In review articles on impacts of salinity on crop production, Letey et al. (1985) and Shalhevet (1994) concluded that effects of soil salinity and water stress are generally additive in their impacts on crop evapotranspiration. Therefore, the same yield-ET functions may hold for both water shortage induced stress and for salinity induced stress.",
       "derivation": "source"
     }
   ],

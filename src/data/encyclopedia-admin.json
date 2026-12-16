@@ -70524,6 +70524,54 @@
    "body": "معامل الإجهاد Ks بيساوي 1 طول ما استنزاف منطقة الجذور Dr أقل من الماء المتاح بسهولة RAW؛ وأول ما Dr يزيد عن RAW بينزل Ks تحت 1 حسب المعادلة 84، وبعدها ETc المعدّل يتحسب بالمعادلة 80 أو 81 حسب المعاملات المستخدمة. عمليًا ده معنى «فاصل الري»: الفاصل الآمن هو اللي بيخلي Dr يوصل RAW بالكتير، وأي تأخير بعده بيخصم من الإنتاج. القيمة الرقمية لـKs من المعادلة 84 (صورة في المصدر) مش منقولة هنا — بتتحسب من Dr وTAW وRAW المقيسة.",
    "source_ref": "مرجع خارجي · FAO-56 فصل 8 «Soil water balance» — استشهاد فقط بلا استضافة",
    "quote": "For D r > RAW, K s is given by: … After the computation of K s, the adjusted evapotranspiration ET c adj is computed by means of Equation 80 or 81, depending on the coefficients used to describe crop evapotranspiration. When the root zone depletion is smaller than RAW, K s = 1."
+  },
+  {
+   "id": "V13.11.035",
+   "type": "number",
+   "title": "الملوحة: إنتاج ثابت لحد عتبة، وبعدها انخفاض خطي بميل b",
+   "body": "العلاقة بين ملوحة مستخلص التشبع ECe والإنتاج مش خط مستقيم من الأول: الإنتاج بيفضل عند حده الأقصى لحد عتبة معينة، وبعد العتبة بيبدأ ينزل خطيًا مع زيادة الملوحة. معدل النزول بيتكتب كميل b ووحدته نسبة انخفاض في الإنتاج لكل زيادة في ECe. المعنى العملي: تحت العتبة مش محتاج تعويض، وفوقها كل وحدة ملوحة زيادة بتاكل جزء من الإنتاج.",
+   "source_ref": "مرجع خارجي · FAO-56 فصل 8 «Yield-salinity and yield-moisture stress» — استشهاد فقط بلا استضافة",
+   "quote": "Under optimum management conditions, crop yields remain at potential levels until a specific, threshold electrical conductivity of the saturation soil water extract (EC e threshold) is reached. If the average EC e of the root zone increases above this critical threshold value, the yield is presumed to begin to decrease linearly in proportion to the increase in salinity. The rate of decrease in yield with increase in salinity is usually expressed as a slope, b, having units of % reduction in yield per dS/m increase in EC e."
+  },
+  {
+   "id": "V13.11.036",
+   "type": "number",
+   "title": "تفاوت تحمّل المحاصيل للملوحة ٨ إلى ١٠ أضعاف",
+   "body": "المحاصيل مش بتستجيب للملوحة بنفس الطريقة: فيه محاصيل بتدي إنتاج مقبول على ملوحة أعلى بكتير، لأنها بتعمل تعديل أسموزي أحسن أو بتتحمل السمية. المدى بين المحاصيل في تحمّل الملوحة من 8 إلى 10 أضعاف، فاختيار المحصول في أرض مالحة قرار أكبر من أي معايرة ري.",
+   "source_ref": "مرجع خارجي · FAO-56 فصل 8 «Yield-salinity and yield-moisture stress» — استشهاد فقط بلا استضافة",
+   "quote": "As can be observed from the data in Table 23, there is an 8 to 10-fold range in salt tolerance of agricultural crops. The effect of soil salinity on yield and crop evapotranspiration is hence crop specific."
+  },
+  {
+   "id": "V13.11.037",
+   "type": "number",
+   "title": "Ky: عامل استجابة الإنتاج لنقص البخر-نتح",
+   "body": "Ky بيعبّر عن نسبة نقص الإنتاج مقابل نسبة نقص البخر-نتح الناتج عن نقص ماء التربة. وهو مش رقم واحد للمحصول: بيختلف على مدار الموسم، والنقص في الإنتاج بيكون صغير في النمو الخضري والنضج، وكبير في الإزهار وتكوين الإنتاج. فالتوقيت اللي بيحصل فيه نقص الماء هو اللي بيحدد حجم الخسارة، مش حجم النقص لوحده.",
+   "source_ref": "مرجع خارجي · FAO-56 فصل 8 «Yield-salinity and yield-moisture stress» — استشهاد فقط بلا استضافة",
+   "quote": "K y is a factor that describes the reduction in relative yield according to the reduction in ET c caused by soil water shortage. In FAO N°33, K y values are crop specific and may vary over the growing season. In general, the decrease in yield due to water deficit during the vegetative and ripening period is relatively small, while during the flowering and yield formation periods it will be large."
+  },
+  {
+   "id": "V13.11.038",
+   "type": "number",
+   "title": "Ky موسمي قريب من ١ لكثير من المحاصيل، ومتاح لـ٢٣ محصول",
+   "body": "قيم Ky في المصدر المرجعي متاحة لحوالي 23 محصول فقط، والقيمة الموسمية قريبة من 1 لكثير منها. ولو المحصول مش موجود في القائمة، المسموح إنك تستخدم Ky = 1 أو تأخد قيمة محصول مشابه — وده يعني إن رقم Ky في التصميم لازم يتكتب معاه من أين جبتَه.",
+   "source_ref": "مرجع خارجي · FAO-56 فصل 8 «Yield-salinity and yield-moisture stress» — استشهاد فقط بلا استضافة",
+   "quote": "There are K y values in FAO Irrigation and Drainage paper N°33 for only about 23 crops. The seasonal values for K y from paper N°33 are summarized in Table 24. For many crops, the seasonal K y is nearly 1. For crops where K y is unknown, the user may use K y = 1 in Equations 91 and 92 or may select the K y for a crop type that has similar behaviour."
+  },
+  {
+   "id": "V13.11.039",
+   "type": "number",
+   "title": "حد صلاحية معادلات الملوحة: ECe أقل من العتبة زائد ٥٠ على b",
+   "body": "المعادلات الخطية للملوحة مش صالحة عند الملوحة العالية، والحد اللي المصدر بيحطه هو إن ECe أقل من عتبة الملوحة زائد 50 على الميل b. وكمان المعادلات بتطلع إنتاج صفر قبل ما معامل الإجهاد يوصل صفر في حالات معينة — فالرقم الناتج قرب الحد ده لازم يتعامل معاه كتقدير مش كحساب دقيق.",
+   "source_ref": "مرجع خارجي · FAO-56 فصل 8 «Yield-salinity and yield-moisture stress» — استشهاد فقط بلا استضافة",
+   "quote": "The equations presented may not be valid at high salinity, where the linear relationships between EC e, crop yield and K s may not hold. The use of Equations 91 and 92 should usually be restricted to EC e < EC threshold + 50/b. In addition, the equations predict Y a = 0 before K s = 0 when K y > 1 and vice versa."
+  },
+  {
+   "id": "V13.11.040",
+   "type": "concept",
+   "title": "الملوحة ونقص الماء: تأثيرهم بيتجمع تقريبًا",
+   "body": "خلاصة المراجعات اللي بينقلها المصدر: تأثير ملوحة التربة وتأثير نقص الماء على البخر-نتح تأثيرات جمعية في الغالب، فدوال الإنتاج مقابل البخر-نتح تنفع للحالتين. معناها إنك مش بتعامل الملوحة كخصم منفصل، لكن كضغط إضافي على نفس المعادلة.",
+   "source_ref": "مرجع خارجي · FAO-56 فصل 8 «Yield-salinity and yield-moisture stress» — استشهاد فقط بلا استضافة",
+   "quote": "In review articles on impacts of salinity on crop production, Letey et al. (1985) and Shalhevet (1994) concluded that effects of soil salinity and water stress are generally additive in their impacts on crop evapotranspiration. Therefore, the same yield-ET functions may hold for both water shortage induced stress and for salinity induced stress."
   }
  ],
  "14/ch01": [
