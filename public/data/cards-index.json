@@ -1,6 +1,6 @@
 {
  "generated_from": "content/encyclopedia/*/*/cards.json",
- "head_sha": "c669ca4f023e9f0b0144e93bf07d0c88f1e1697a",
+ "head_sha": "0733532980375c98132ccc044aebdc1c9d6aba29",
  "total": 11137,
  "parsed": 8000,
  "not_document": 2848,
@@ -142256,11 +142256,11 @@
    "card_id": "V9.8.123",
    "volume": "v9",
    "chapter": "ch08",
-   "source_ref": "كود 65 · ص 1",
-   "printed_page_raw": "1",
+   "source_ref": "كود 65 · ص 12",
+   "printed_page_raw": "12",
    "printed_page_kind": "page",
    "code": "65",
-   "printed_page": "1",
+   "printed_page": "12",
    "page_scheme": "book_page",
    "parse_status": "parsed",
    "unresolved_reason": ""

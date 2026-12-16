@@ -1173,11 +1173,11 @@
       "type": "concept",
       "title": "الحموضة والقلويات",
       "body": "قياسه في المختبر بعد نقل العينة يعطي قيمة مختلفة، وقد يبدو الماء متوازنًا وهو ليس كذلك. وفي المياه الجوفية العميقة، قد يتغير الأس الهيدروجيني بمجرد تعرض الماء للهواء بسبب فقد ثاني أكسيد الكربون، وهذا سبب كافٍ للقياس الميداني.",
-      "source_ref": "كود 65 · ص 1",
+      "source_ref": "كود 65 · ص 12",
       "note": "جزء ناقص فقط",
-      "quote": "samples for pH, temperature, carbonate, bicarbonate, specific conductance, Eh, and dissolved oxygen.",
+      "quote": "The primary control over pH in most potable ground water is the carbonate system including gaseous and dissolved carbon dioxide, bicarbonate, and carbonate ions.",
       "verified_by": "unverified",
-      "quote_form": "list_fragment"
+      "quote_form": "long_sentence"
     },
     {
       "unit_id": "V9.8.124",
