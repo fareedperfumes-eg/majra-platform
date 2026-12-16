@@ -21,7 +21,7 @@ export const readers: Reader[] = [
     id: "ports-1", volumeId: "vol-ports-1",
     ar: "المجلد الأول: أساسيات هندسة الموانئ والتخطيط والتصميم العام",
     series: "الموسوعة الهندسية الشاملة للموانئ والمنشآت البحرية والسواحل",
-    pages: 76, pdf: "",
+    pages: 76, pdf: "MAWRID_Vol1_Ports_Final.pdf",
     chapters: [
       { n: 1, ar: "مدخل إلى هندسة الموانئ والمنشآت البحرية", from: 9, to: 15 },
       { n: 2, ar: "تصنيف الموانئ والمنشآت المتخصصة", from: 16, to: 21 },
@@ -42,7 +42,7 @@ export const readers: Reader[] = [
     id: "ports-2", volumeId: "vol-ports-2",
     ar: "المجلد الثاني: الهيدروديناميكا الساحلية والأمواج والمد والجزر والتيارات",
     series: "الموسوعة الهندسية الشاملة للموانئ والمنشآت البحرية والسواحل",
-    pages: 62, pdf: "",
+    pages: 62, pdf: "MAWRID_Vol2_Coastal_Final.pdf",
     chapters: [
       { n: 1, ar: "المصطلح", from: 7, to: 7 },
       { n: 2, ar: "لماذا الهيدروديناميكا قرار تصميمي :المائع", from: 8, to: 12 },
@@ -69,7 +69,7 @@ export const readers: Reader[] = [
     id: "ports-3", volumeId: "vol-ports-3",
     ar: "المجلد الثالث: القنوات الملاحية والجيوتقنية البحرية وهندسة قاع البحر",
     series: "الموسوعة الهندسية الشاملة للموانئ والمنشآت البحرية والسواحل",
-    pages: 74, pdf: "",
+    pages: 74, pdf: "MAWRID_Vol3_Channels_Geotech_Fixed.pdf",
     chapters: [
       { n: 1, ar: "قابلية السفينة للمناورة وأبعادها", from: 4, to: 6 },
       { n: 2, ar: "الغاطس والخلوص تحت القاع والهبوط الديناميكي", from: 7, to: 8 },
@@ -99,7 +99,7 @@ export const readers: Reader[] = [
     id: "ports-4", volumeId: "vol-ports-4",
     ar: "المجلد الرابع: كواسر الأمواج والحماية الساحلية وهندسة الشواطئ",
     series: "الموسوعة الهندسية الشاملة للموانئ والمنشآت البحرية والسواحل",
-    pages: 69, pdf: "",
+    pages: 69, pdf: "MAWRID_Vol4_Breakwaters_Final.pdf",
     chapters: [
       { n: 1, ar: "مبادئ الحماية وأنواع الكواسر", from: 4, to: 8 },
       { n: 2, ar: "القطاع الركامي Uوالطبقات والحماية Uمن النحر", from: 9, to: 12 },
@@ -129,7 +129,7 @@ export const readers: Reader[] = [
     id: "ports-5", volumeId: "vol-ports-5",
     ar: "المجلد الخامس: الأرصفة البحرية والأحواض والمنشآت الطرفية ومحطات الرسو",
     series: "الموسوعة الهندسية الشاملة للموانئ والمنشآت البحرية والسواحل",
-    pages: 44, pdf: "",
+    pages: 44, pdf: "MAWRID_Vol5_Berths_Terminals_Fixed.pdf",
     chapters: [
       { n: 1, ar: "مبادئ المنشآت البحرية وتصنيف الأرصفة", from: 4, to: 6 },
       { n: 2, ar: "الأرصفة التثاقلية :الكتل والخرسانة الكتلية", from: 7, to: 9 },
@@ -157,7 +157,7 @@ export const readers: Reader[] = [
     id: "ports-6", volumeId: "vol-ports-6",
     ar: "المجلد السادس: التكريك والردم والخرسانة البحرية والتنفيذ والإنشاءات",
     series: "الموسوعة الهندسية الشاملة للموانئ والمنشآت البحرية والسواحل",
-    pages: 49, pdf: "",
+    pages: 49, pdf: "MAWRID_Vol6_Dredging_Construction_Final.pdf",
     chapters: [
       { n: 1, ar: "أساسيات التكريك وأنواعه", from: 4, to: 6 },
       { n: 2, ar: "معدات التكريك وتصنيفها", from: 7, to: 10 },
@@ -185,7 +185,7 @@ export const readers: Reader[] = [
     id: "ports-7", volumeId: "vol-ports-7",
     ar: "المجلد السابع: تشغيل وصيانة واقتصاد وبيئة وموانئ ذكية",
     series: "الموسوعة الهندسية الشاملة للموانئ والمنشآت البحرية والسواحل",
-    pages: 53, pdf: "",
+    pages: 53, pdf: "MAWRID_Vol7_Ops_Econ_Smart_Fixed.pdf",
     chapters: [
       { n: 1, ar: "أساسات تشغيل الموانئ والحوكمة", from: 4, to: 6 },
       { n: 2, ar: "عمليات الأرصفة والمحطات وإدارة حركة السفن", from: 7, to: 10 },
@@ -210,7 +210,7 @@ export const readers: Reader[] = [
     id: "ports-8", volumeId: "vol-ports-8",
     ar: "المجلد الثامن: التطبيقات المتكاملة ودراسات الحالة والتأهيل المهني والأدوات الهندسية",
     series: "الموسوعة الهندسية الشاملة للموانئ والمنشآت البحرية والسواحل",
-    pages: 116, pdf: "",
+    pages: 116, pdf: "MAWRID_Vol8_Cases_Toolkit_Fixed.pdf",
     chapters: [
       { n: 1, ar: "المشروعات المتكاملة لتطوير الموانئ ودراسات الجدوى", from: 5, to: 7 },
       { n: 2, ar: "تطوير مشروع الهندسة الساحلية والتصميم المفهومي", from: 8, to: 9 },

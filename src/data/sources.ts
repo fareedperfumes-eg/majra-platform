@@ -310,7 +310,7 @@ export const sources: SourceRecord[] = [
     author: "إعداد مكتبة مَجْرَى",
     year: "2026",
     language: "العربية",
-    location: "استشهاد مرجعي فقط — الملفات مش مستضافة (اتشالت ١٦ ديسمبر ٢٠٢٦ لحين إثبات الحقوق)",
+    location: "public/files — 8 مجلدات · MAWRID_Vol1..8",
     access: "FULL",
     rights: "عمل المكتبة: أُعدّ داخليًا، وإعادة نشره على المنصة مسموحة بقرار صاحبه.",
     redistribute: "own",
