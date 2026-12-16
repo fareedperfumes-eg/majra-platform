@@ -8,7 +8,8 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SRC = path.join(ROOT, "content/encyclopedia");
-const TOL = 0.6;
+const TOL = 0.05;   // التحويل (بوصة الأول) بيتقاس بصرامة: ٧٦٫٣ مقابل ٧٦٫٢ = ٠٫١ → FAIL
+const TOL_LABEL = 0.6; // لقب المقاس (متر الأول) بيتخطّى أصلًا
 const INCH = "(?:بوصة|بوصه|بوصات|إنش|انش|inch|inches|in\\b|″|\")";
 const MM = "(?:مم|مليمتر|mm)";
 const NUM = "([0-9٠-٩]+(?:[.,٫][0-9٠-٩]+)?)";
@@ -22,20 +23,27 @@ const num = (s) => {
 };
 
 if (process.argv.includes("--selftest")) {
+  // الحالتين اللي البوابة اتعملت عشانهم، بترتيبهم.
   const cases = [
-    ["٣ بوصة (٧٦٫٢ مم)", true],
-    ["٠٫٧٥ بوصة (٢٠ مم)", false],
-    ["١٢ بوصة (٣٠٠ مم)", true],
+    ["٣ بوصة (٧٦٫٣ مم)", false],   // بوصة الأول = تحويل، 76.2 مقابل 76.3 = 0.1 → يفشل
+    ["٢٥٠ مم (١٠ بوصة)", true],    // متر الأول = لقب مقاس → يعدّي
+    ["٣ بوصة (٧٦٫٢ مم)", true],    // تحويل مطابق
+    ["٠٫٧٥ بوصة (١٨٫٩ مم)", false],  // 19.05 مقابل 18.9 = 0.15 → غلط
+    ["٠٫٧٥ بوصة (١٩ مم)", true],   // 0.05 بالضبط = على الحد → يعدّي
   ];
   let bad = 0;
   for (const [txt, expectOk] of cases) {
-    const m = [...txt.matchAll(new RegExp(A.source, "gi"))][0];
-    const inch = num(m[1]), mm = num(m[2]);
-    const ok = Number.isInteger(inch) ? true : Math.abs(mm - inch * 25.4) <= TOL;
+    const mA = [...txt.matchAll(new RegExp(A.source, "gi"))][0];
+    const mB = [...txt.matchAll(new RegExp(B.source, "gi"))][0];
+    const m = mA || mB;
+    const kind = mA ? "conversion" : "label";
+    const inch = num(mA ? m[1] : mB[2]);
+    const mm = num(mA ? m[2] : mB[1]);
+    const ok = kind === "label" ? true : Math.abs(mm - inch * 25.4) <= TOL;
     if (ok !== expectOk) bad += 1;
-    console.log(`${ok === expectOk ? "✓" : "✗"} «${txt}» → ${ok ? "يعدّي" : "يفشل"}`);
+    console.log(`${ok === expectOk ? "✓" : "✗"} «${txt}» (${kind === "label" ? "لقب" : "تحويل"}) → ${ok ? "يعدّي" : "يفشل"}`);
   }
-  console.log(bad ? "RESULT: FAIL (selftest)" : "RESULT: OK (selftest 3/3)");
+  console.log(bad ? "RESULT: FAIL (selftest)" : "RESULT: OK (selftest 5/5)");
   process.exit(bad ? 1 : 0);
 }
 
@@ -56,16 +64,18 @@ for (const v of fs.readdirSync(SRC).filter((d) => /^v\d+$/.test(d))) {
       for (const field of ["body", "title"]) {
         const text = String(c[field] || "");
         const found = [];
-        for (const m of text.matchAll(new RegExp(A.source, "gi"))) found.push([num(m[1]), num(m[2]), m[0]]);
-        for (const m of text.matchAll(new RegExp(B.source, "gi"))) found.push([num(m[2]), num(m[1]), m[0]]);
-        for (const [inch, mm, raw] of found) {
+        // A = بوصة الأول والمتر في القوس = تحويل → صارم
+        for (const m of text.matchAll(new RegExp(A.source, "gi"))) found.push([num(m[1]), num(m[2]), m[0], "conversion"]);
+        // B = متر الأول والبوصة في القوس = لقب مقاس → متخطّى
+        for (const m of text.matchAll(new RegExp(B.source, "gi"))) found.push([num(m[2]), num(m[1]), m[0], "label"]);
+        for (const [inch, mm, raw, kind] of found) {
           if (inch === null || mm === null) continue;
           pairs += 1;
-          if (Number.isInteger(inch)) { labels += 1; continue; }
+          if (kind === "label") { labels += 1; continue; }
           checked += 1;
           const exact = inch * 25.4;
           if (Math.abs(mm - exact) > TOL) {
-            fails.push(`${id} · ${v}/${ch} · «${raw.trim()}» · ${inch}×25.4=${exact.toFixed(1)} والمكتوب ${mm}`);
+            fails.push(`${id} · ${v}/${ch} · «${raw.trim()}» · تحويل: ${inch}×25.4=${exact.toFixed(2)} والمكتوب ${mm} (فرق ${Math.abs(mm - exact).toFixed(2)})`);
           }
         }
       }
@@ -73,10 +83,10 @@ for (const v of fs.readdirSync(SRC).filter((d) => /^v\d+$/.test(d))) {
   }
 }
 
-console.log(`تحويل بوصة↔مم: ${cards} بطاقة · ${pairs} زوج · ${labels} لقب بوصة صحيحة (متخطّى) · ${checked} زوج كسر عشري مقاس · ${fails.length} غلط`);
+console.log(`تحويل بوصة↔مم: ${cards} بطاقة · ${pairs} زوج · ${labels} لقب مقاس (متر الأول، متخطّى) · ${checked} تحويل (بوصة الأول، تسامح ${TOL}) · ${fails.length} غلط`);
 if (fails.length) {
   for (const f of fails.slice(0, 20)) console.log("  ✗ " + f);
   console.log(`RESULT: FAIL (${fails.length}) — تحويل بوصة↔مم غلط`);
   process.exit(1);
 }
-console.log(`RESULT: OK — صفر تحويل غلط في ${checked} زوج كسر عشري`);
+console.log(`RESULT: OK — صفر تحويل غلط في ${checked} زوج بوصة-الأول`);
