@@ -5,7 +5,7 @@
   "kicker": "",
   "title_ar": "احتياجات المحاصيل المائية وجدولة الري",
   "title_en": "Crop Water Requirements and Irrigation Scheduling",
-  "count": 45,
+  "count": 57,
   "cards": [
     {
       "unit_id": "V13.11.001",
@@ -455,6 +455,126 @@
       "source_ref": "مرجع خارجي · FAO-56 فصل 8 «Forecasting or allocating irrigations» — استشهاد فقط بلا استضافة",
       "verified_by": "web-text",
       "quote": "- the depletion factor (p) is 0.6, … - the depth of the root zone (Z r) on day 1 is 0.3 m and increases to 0.35 m by day 10, … TAW = 1000 (0.23 - 0.10) Z r, i = 130 Z r, i [mm] … RAW = 0.6 TAW = 78 Z r, i [mm]",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.046",
+      "type": "number",
+      "title": "المعامل المزدوج: Kcb للنتح وKe لتبخر التربة",
+      "body": "في المعامل المزدوج بيتقسم البخر-نتح لجزئين: معامل المحصول الأساسي Kcb بيمثل النتح، ومعامل تبخر التربة Ke بيمثل التبخر من سطح التربة. الـKcb معرّف كنسبة البخر-نتح للمحصول للبخر-نتح المرجعي وقت ما السطح جاف والنتح شغال بمعدله المحتمل، أي إن الماء مش محدد للنتح. الفايدة إنك تقدر تفصل أثر بلل التربة عن أثر النبات بدل ما تخلطهم في معامل واحد.",
+      "source_ref": "مرجع خارجي · FAO-56 فصل 7 «ETc — dual crop coefficient (Kcb + Ke)» — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "The basal crop coefficient (K cb) is defined as the ratio of the crop evapotranspiration over the reference evapotranspiration (ET c /ET o) when the soil surface is dry but transpiration is occurring at a potential rate, i.e., water is not limiting transpiration (Figure 22). Therefore, 'K cb ET o ' represents primarily the transpiration component of ET c.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.047",
+      "type": "number",
+      "title": "Kcb أقل من Kc دايمًا، وله جدول منفصل",
+      "body": "لأن قيم Kc في الفصل السابق بتشيل متوسط أثر تبخر التربة، فقيم Kcb لازم تكون أقل منها، ولازم جدول منفصل. والمثال المنشور: الفول الجاف Kcb ابتدائي 0.15 ومنتصف 1.10 ونهاية 0.25، وبعد التعديل المناخي بقى المنتصف 1.14. يعني لو استخدمت Kc مكان Kcb في المعامل المزدوج هتحسب تبخر التربة مرتين.",
+      "source_ref": "مرجع خارجي · FAO-56 فصل 7 «ETc — dual crop coefficient (Kcb + Ke)» — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "As the K c values of Chapter 6 include averaged effects of evaporation from the soil surface, the K cb values lie below the K c values as illustrated in Figure 26 and a separate table for K cb is required. … K cb ini, K cb mid and K cb end can be selected directly from Table 17 for dry beans as 0.15, 1.10 and 0.25. When adjusted for climate using Eq. 70: … K cb ini = 0.15 K cb mid = 1.10 + (0.04 (2.2-2) - 0.004 (30-45))(0.4/3) 0.3 =1.14",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.048",
+      "type": "number",
+      "title": "تعديل Kcb للريح والرطوبة: للقيم أكبر من ٠٫٤٥ بس",
+      "body": "قيم Kcb في الجدول لمناخ شبه رطب وريح معتدلة. لو أدنى رطوبة نسبية مختلفة عن 45% أو الريح أكبر أو أصغر من 2 م/ث، بيتعدّل Kcb في المنتصف والنهاية بشرط إن القيمة أكبر من 0.45. يعني القيم الصغيرة مش بتتعدل — والشرط ده مهم عشان ما تعملش تعديل على رقم مش حساس أصلًا.",
+      "source_ref": "مرجع خارجي · FAO-56 فصل 7 «ETc — dual crop coefficient (Kcb + Ke)» — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "As with Table 12, the values for K cb in the table represent K cb for a sub-humid climate and with moderate wind speed. For specific adjustment in climates where RH min differs from 45% or where the wind speed is larger or smaller than 2 m/s, the K cb mid and K cb end values larger than 0.45 must be adjusted using the following equation:",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.049",
+      "type": "number",
+      "title": "الحد الأعلى Kcmax: من ١٫٠٥ إلى ١٫٣٠، وما ينزلش عن Kcb + ٠٫٠٥",
+      "body": "Kcmax هو سقف البخر والنتح لأي سطح مزروع، وبيمثل قيود الطاقة المتاحة. المدى الموصوف من حوالي 1.05 إلى 1.30 مع السطح المرجعي العشبي. والمعادلة بتضمن إن Kcmax دايمًا أكبر من أو يساوي Kcb زائد 0.05 — أي إن بلل التربة بيزوّد القيمة بـ0.05 على الأقل حتى مع تغطية أرضية كاملة.",
+      "source_ref": "مرجع خارجي · FAO-56 فصل 7 «ETc — dual crop coefficient (Kcb + Ke)» — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "K c max ranges from about 1.05 to 1.30 when using the grass reference ET o … Equation 72 ensures that K c max is always greater or equal to the sum K cb + 0.05. This requirement suggests that wet soil will always increase the value for K cb by 0.05 following complete wetting of the soil surface, even during periods of full ground cover.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.050",
+      "type": "number",
+      "title": "معامل ١٫٢ في Kcmax معناه: بلل كل ٣ أو ٤ أيام أو أكثر",
+      "body": "المعامل 1.2 في معادلة Kcmax بيمثل فترات بلل أطول من 3 أو 4 أيام. لو الري أو المطر كل يوم أو كل يومين، التربة بتاخد وقت أقل لتخزين الحرارة بين البلل والبلل، فالمعامل ينزل لحوالي 1.1. يعني نفس المحصول في نفس المكان بياخد Kcmax مختلف حسب جدول الري — وده يفسر ليه الري المتكرر بيدي تبخر أعلى من المتوقع.",
+      "source_ref": "مرجع خارجي · FAO-56 فصل 7 «ETc — dual crop coefficient (Kcb + Ke)» — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "The \"1.2\" coefficient in Equation 72 represents effects of wetting intervals that are greater than 3 or 4 days. If irrigation or precipitation events are more frequent, for example daily or each two days, then the soil has less opportunity to absorb heat between wettings, and the \"1.2\" coefficient in Equation 72 can be reduced to about 1.1.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.051",
+      "type": "number",
+      "title": "معادلة Ke: محصورة بين Kr والحد الأعلى ونسبة السطح المبلول",
+      "body": "تبخر التربة بيتحسب بمعادلة 71: Ke = Kr × (Kcmax − Kcb)، وبشرط إن الناتج ما يزيدش عن few × Kcmax. المعنى: التبخر بيساوي الفراغ بين الحد الأعلى والمعامل الأساسي، مضروب في معامل تقليل يعتمد على كمية الماء المتبقي في السطح، ومحصور بنسبة السطح المبلول المعرّض للشمس. فلو السطح جاف، Kr بينزل وKe بينزل معاه لحد الصفر.",
+      "source_ref": "مرجع خارجي · FAO-56 فصل 7 «ETc — dual crop coefficient (Kcb + Ke)» — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "Where the soil is wet, evaporation from the soil occurs at the maximum rate. However, the crop coefficient (K c = K cb + K e) can never exceed a maximum value, K c max. This value is determined by the energy available for evapotranspiration at the soil surface (K cb + K e £ K c max) or K e £ (K c max - K cb). … K e = K r (K c max - K cb) £ f ew K c max (71)",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.052",
+      "type": "number",
+      "title": "الماء الكلي القابل للتبخر TEW: عمق طبقة من ٠٫١٠ إلى ٠٫١٥ م",
+      "body": "الماء الكلي القابل للتبخر TEW بيتحسب بمعادلة 73 من رطوبة السعة الحقلية ونصف رطوبة نقطة الذبول مضروبين في عمق طبقة التربة المعرّضة للجفاف. وعمق الطبقة الموصى به من 0.10 إلى 0.15 متر. الافتراض الأساسي إن الطبقة بتبدأ عند السعة الحقلية بعد بلل كبير، وبتجف لحد رطوبة في منتصف الطريق بين الجفاف التام ونقطة الذبول.",
+      "source_ref": "مرجع خارجي · FAO-56 فصل 7 «ETc — dual crop coefficient (Kcb + Ke)» — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "TEW = 1000 (q FC - 0.5 q WP) Z e (73) … Z e depth of the surface soil layer that is subject to drying by way of evaporation [0.10-0.15m]. … Where unknown, a value for Z e, the effective depth of the soil evaporation layer, of 0.10-0.15 m is recommended.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.053",
+      "type": "number",
+      "title": "REW: من ٥ إلى ١٢ مم، وأعلى في التربة المتوسطة والناعمة",
+      "body": "REW هو أقصى عمق ماء بيتبخر من الطبقة السطحية بلا قيود في المرحلة الأولى من الجفاف، والمدى المعتاد من 5 إلى 12 مم، وأعلى قيمة بتكون في التربة المتوسطة والناعمة. القيمة دي هي اللي بتحدد امتى يبدأ معدل التبخر ينزل، مش مجرد رقم احتياطي.",
+      "source_ref": "مرجع خارجي · FAO-56 فصل 7 «ETc — dual crop coefficient (Kcb + Ke)» — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "The cumulative depth of evaporation, De, at the end of stage 1 drying is REW (Readily evaporable water, which is the maximum depth of water that can be evaporated from the topsoil layer without restriction during stage 1). The depth normally ranges from 5 to 12 mm and is generally highest for medium and fine textured soils.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.054",
+      "type": "number",
+      "title": "مرحلتان للتبخر: محدودة بالطاقة ثم معدل نازل",
+      "body": "تبخر التربة بيمشي على مرحلتين: مرحلة أولى محدودة بالطاقة المتاحة، ومرحلة تانية بمعدل نازل. أول ما استنزاف الطبقة السطحية يعدي REW، السطح بيبان جاف والتبخر بيبدأ ينزل بنسبة الماء المتبقي، وKr بيساوي 1 طول ما الاستنزاف أقل من أو يساوي REW. التقسيم ده هو اللي بيفسر ليه رية خفيفة متكررة بتتبخر أكتر من رية غزيرة متباعدة.",
+      "source_ref": "مرجع خارجي · FAO-56 فصل 7 «ETc — dual crop coefficient (Kcb + Ke)» — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "Soil evaporation from the exposed soil can be assumed to take place in two stages: an energy limiting stage, and a falling rate stage. When the soil surface is wet, K r is 1. When the water content in the upper soil becomes limiting, K r decreases and becomes zero when the total amount of water that can be evaporated from the topsoil is depleted. … K r = 1 when D e, i-1 £ REW",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.055",
+      "type": "number",
+      "title": "few = الأصغر بين السطح المكشوف والسطح المبلول",
+      "body": "نسبة السطح اللي بيحصل منه معظم التبخر few بتتحسب كأصغر قيمة بين السطح المكشوف غير المغطى بالنبات والسطح المبلول بالري. لو السطح كله اتبلّل بمطر أو رشاش، تبقى few هي السطح المكشوف. ولو نظام الري بيبلّل جزء بس، تبقى few محصورة في نسبة السطح المبلول — لأن التبخر مش ممكن يحصل من أرض جافة.",
+      "source_ref": "مرجع خارجي · FAO-56 فصل 7 «ETc — dual crop coefficient (Kcb + Ke)» — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "Where the complete soil surface is wetted, as by precipitation or sprinkler, then the fraction of soil surface from which most evaporation occurs, f ew, is essentially defined as (1 - f c), where f c is the average fraction of soil surface covered by vegetation … However, for irrigation systems where only a fraction of the ground surface is wetted, f ew must be limited to f w, the fraction of the soil surface wetted by irrigation (Figure 39). Therefore, f ew is calculated as: … f ew = min(1 - f c, f w) (75)",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.056",
+      "type": "number",
+      "title": "التنقيط: نسبة السطح المبلول تنزل لنص أو ثلث قيمتها بسبب التظليل",
+      "body": "في التنقيط، معظم السطح المبلول ممكن يكون تحت ظل النبات، فالنموذج البسيط بيحتاج تخفيض نسبة السطح المبلول لنص أو ثلث القيمة المعتادة عشان يحسب أثر التظليل. والطريقة العامة المقترحة إنك تضرب نسبة السطح المبلول في واحد ناقص تلتين نسبة التغطية النباتية. ده معناه إن أرقام الجدول مش بتتاخد زي ما هي في التنقيط.",
+      "source_ref": "مرجع خارجي · FAO-56 فصل 7 «ETc — dual crop coefficient (Kcb + Ke)» — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "In the case of drip irrigation, where the majority of soil wetted by irrigation may be beneath the canopy and may therefore be shaded, more complex models of the soil surface and wetting patterns may be required to accurately estimate total evaporation from the soil. In this case, the value for f w may need to be reduced to about one-half to one-third of that given in Table 20 to account for the effects of shading of emitters by the plant canopy on the evaporation rate from wetted soil (Example 34). A general approach could be to multiply f w by [1-(2/3)f c] for drip irrigation.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.057",
+      "type": "number",
+      "title": "مثال من جدول التربة: Loam بيدي TEW حوالي ٢٠ مم وREW حوالي ٩ مم",
+      "body": "المثال المنشور لتربة Loam بيدي ماء كلي قابل للتبخر حوالي 20 مم وماء قابل للتبخر بسهولة حوالي 9 مم. الرقمين دول هما اللي بيدخلوا في حساب Kr، ومنهم تعرف امتى يبدأ معدل التبخر ينزل. والقيم لكل نوع تربة موجودة في جدول واحد، فمش محتاج تخمّن.",
+      "source_ref": "مرجع خارجي · FAO-56 فصل 7 «ETc — dual crop coefficient (Kcb + Ke)» — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "From Table 19 … For Loam: TEW » 20 mm and REW » 9 mm",
       "derivation": "source"
     }
   ],
