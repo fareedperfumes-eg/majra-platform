@@ -6,7 +6,8 @@ import { readers, readerById } from "@/data/readers";
 import { canServeVolume } from "@/lib/rights";
 
 export function generateStaticParams() {
-  return readers.filter((r) => canServeVolume(r.volumeId)).map((r) => ({ id: r.id }));
+  // كل المجلدات بتاخد صفحة: المسموح بيفتح، وغير المثبت الحقوق بيعرض سطر «مش مستضاف».
+  return readers.map((r) => ({ id: r.id }));
 }
 
 export const metadata: Metadata = {
@@ -17,7 +18,16 @@ export const metadata: Metadata = {
 export default async function ReaderLanding({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const r = readerById(id);
-  if (!r || !canServeVolume(r.volumeId)) notFound();
+  if (!r) notFound();
+  if (!canServeVolume(r.volumeId)) {
+    return (
+      <div className="space-y-4">
+        <h1 className="section-title">{r.ar}</h1>
+        <p className="text-[13px] leading-8 text-muted">الملف مش مستضاف على المنصة — المرجع متاح عند الطلب</p>
+        <Link href="/library/" className="btn-primary">ارجع للمكتبة</Link>
+      </div>
+    );
+  }
   const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
   return (
