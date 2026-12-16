@@ -170,7 +170,7 @@
       "title": "ما المقصود بنظام السريان",
       "body": "نظام السريان هو الجزء المعزول من النظام الجوفي لأجل الدراسة: جسم ثلاثي الأبعاد من مادة أرضية مشبع بماء متحرك، مع حدود تحدّد ما يدخل وما يخرج.",
       "source_ref": "كود 61 · ص 2",
-      "quote": "the part of the ground-water regime that has been isolated for study… three-dimensional body… closed surface called the boundary surface… inflow and outflow occur through at least part of the boundary surface",
+      "quote": "Inflow (continuous or intermittent) of water to the system and outflow from it occur through at least part of the boundary surface.",
       "verified_by": "unverified"
     },
     {
@@ -1033,7 +1033,7 @@
       "title": "الطبقات قليلة النفاذية كحدود داخلية",
       "body": "طبقة طينية أو صخرية قليلة النَّفَاذِيَّة لا تمنع الماء تمامًا، لكنها تفصل بين نظامين بسرعة مختلفة. في النموذج تُعالج كخلايا بخواصها الحقيقية، لا كحد صمّاء إلا إذا ثبت ذلك. هذا التفصيل يحدد هل الماء ينتقل بين الطبقتين على مدى سنوات أو لا ينتقل، وهو ما يغير نتيجة أي سيناريو ضخ طويل. الرقم قد يكون عشرات السنين، وهذا يغير كل حسابات الإدارة.",
       "source_ref": "كود 63 · ص 9",
-      "quote": "No earth material is completely impermeable",
+      "quote": "No earth material is completely impervious to water.",
       "verified_by": "unverified"
     },
     {

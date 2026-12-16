@@ -3,8 +3,8 @@
  "rule": "كل بطاقة مراجعة أصلها بطاقة موسوعة عندها دليل (اقتباس أو مراجعة بصرية) ومرجع صفحة في source_ref",
  "total_cards": 1229,
  "skipped": {
-  "no_evidence": 9737,
-  "no_page": 111
+  "no_evidence": 9729,
+  "no_page": 119
  },
  "items": [
   {
@@ -2127,7 +2127,7 @@
    "front": "ما المقصود بنظام السريان",
    "back": "نظام السريان هو الجزء المعزول من النظام الجوفي لأجل الدراسة: جسم ثلاثي الأبعاد من مادة أرضية مشبع بماء متحرك، مع حدود تحدّد ما يدخل وما يخرج.",
    "evidence_kind": "quote",
-   "evidence": "the part of the ground-water regime that has been isolated for study… three-dimensional body… closed surface called the boundary surface… inflow and outflow occur through at least part of the boundary surface",
+   "evidence": "Inflow (continuous or intermittent) of water to the system and outflow from it occur through at least part of the boundary surface.",
    "source_ref": "كود 61 · ص 2",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -3183,7 +3183,7 @@
    "front": "الطبقات قليلة النفاذية كحدود داخلية",
    "back": "طبقة طينية أو صخرية قليلة النَّفَاذِيَّة لا تمنع الماء تمامًا، لكنها تفصل بين نظامين بسرعة مختلفة. في النموذج تُعالج كخلايا بخواصها الحقيقية، لا كحد صمّاء إلا إذا ثبت ذلك. هذا التفصيل يحدد هل الماء ينتقل بين الطبقتين على مدى سنوات أو لا ينتقل، وهو ما يغير نتيجة أي سيناريو ضخ طويل. الرقم قد يكون عشرات السنين، وهذا يغير كل حسابات الإدارة.",
    "evidence_kind": "quote",
-   "evidence": "No earth material is completely impermeable",
+   "evidence": "No earth material is completely impervious to water.",
    "source_ref": "كود 63 · ص 9",
    "href": "/encyclopedia/v9/ch07/"
   },
@@ -3639,7 +3639,7 @@
    "front": "سجّل بناء البئر وبيانات التشغيل",
    "back": "سجل الحفر الذي يوضح بناء البئر ووصف الطبقات المخترقة ضروري لتفسير التحليل. ومع أي بئر تُسجَّل بيانات التصريف ومدة الضخ قبل أخذ العينة.",
    "evidence_kind": "quote",
-   "evidence": "A driller log that gives the construction details of the well as well as a lithologic description of the units penetrated is essential",
+   "evidence": "A driller's log that gives the construction details of the well as well as a lithologic description of the units penetrated is essential",
    "source_ref": "كود 65 · ص 4",
    "href": "/encyclopedia/v9/ch08/"
   },
@@ -3783,7 +3783,7 @@
    "front": "الحموضة والقلويات",
    "back": "قياسه في المختبر بعد نقل العينة يعطي قيمة مختلفة، وقد يبدو الماء متوازنًا وهو ليس كذلك. وفي المياه الجوفية العميقة، قد يتغير الأس الهيدروجيني بمجرد تعرض الماء للهواء بسبب فقد ثاني أكسيد الكربون، وهذا سبب كافٍ للقياس الميداني.",
    "evidence_kind": "quote",
-   "evidence": "many chemical and physical constituents in ground water require special collection procedures",
+   "evidence": "The unstable nature of many chemical and physical constituents in ground water requires special collection procedures and field analysis immediately after collection.",
    "source_ref": "كود 65 · ص 1",
    "href": "/encyclopedia/v9/ch08/"
   },
