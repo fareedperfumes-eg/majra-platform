@@ -31,7 +31,7 @@
       "order": 1,
       "path": "ch01/",
       "file": "ch01/cards.json",
-      "title_ar": "الأمواج البحرية — ميكانيكا الموجة",
+      "title_ar": "الأمواج البحرية (وحدة 18-02) — ميكانيكا الموجة",
       "title_en": "Water Wave Mechanics",
       "count": 16
     },
@@ -39,7 +39,7 @@
       "order": 2,
       "path": "ch02/",
       "file": "ch02/cards.json",
-      "title_ar": "خصائص البيئة الساحلية",
+      "title_ar": "خصائص البيئة الساحلية (وحدة 18-01)",
       "title_en": "Coastal Diversity",
       "count": 12
     }
