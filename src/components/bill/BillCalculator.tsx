@@ -38,10 +38,19 @@ export function BillCalculator() {
   const [seconds, setSeconds] = useState("");
   const [rate, setRate] = useState("");
 
-  const consumption = useMemo<Consumption | null>(() => {
-    const result = consumptionFromReadings(toNumber(previous), toNumber(current), toNumber(days));
-    return result.ok ? result.data : null;
-  }, [previous, current, days]);
+  const consumptionResult = useMemo(
+    () => consumptionFromReadings(toNumber(previous), toNumber(current), toNumber(days)),
+    [previous, current, days],
+  );
+  const consumption = useMemo<Consumption | null>(
+    () => (consumptionResult.ok ? consumptionResult.data : null),
+    [consumptionResult],
+  );
+  // رسالة مفهومة بدل شرطة سايبة: بتظهر لما القرايتين مكتوبين والنتيجة مش سليمة.
+  const consumptionError =
+    !consumptionResult.ok && previous.trim() !== "" && current.trim() !== ""
+      ? (consumptionResult.errors[0]?.message ?? null)
+      : null;
 
   const priceValue = useMemo<number | null>(() => {
     const value = toNumber(price);
@@ -148,6 +157,15 @@ export function BillCalculator() {
             unit="m³/يوم"
           />
         </div>
+
+        {consumptionError ? (
+          <p
+            role="alert"
+            className="mt-3 rounded-md border border-line bg-surface-2 px-3 py-2 text-[12px] leading-6 text-ink"
+          >
+            {consumptionError}
+          </p>
+        ) : null}
 
         <p className="mt-3 rounded-md border border-line bg-surface-2 px-3 py-2 text-[11px] leading-6 text-muted">
           المعادلة: قراية الشهر ده ناقص قراية الشهر اللي فات، والفرق ده هو استهلاكك بالمتر المكعب.
