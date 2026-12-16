@@ -11,10 +11,10 @@ export function generateStaticParams() {
   // وكل الـURLs زي ما هي؛ البوابة اللي تحمي إن صفحة ما تضيعش هي عدّ الصفحات بعد الدمج.
   const shard = String(process.env.BUILD_SHARD || "").trim();
   const m = /^(\d+)\/(\d+)$/.exec(shard);
-  const rs = readers.filter((r) => canServeVolume(r.volumeId));
-  const blocked = readers.filter((r) => !canServeVolume(r.volumeId)).map((r) => ({ id: r.id, n: "1" }));
+  // كل الصفحات بتتبني (روابط الفهرس والبحث بتشاور عليها)، والحقوق غير المثبتة بتعرض سطر بدل الصورة.
+  const rs = readers;
   const mine = m ? rs.filter((_, i) => i % Number(m[2]) === Number(m[1]) - 1) : rs;
-  return [...mine.flatMap((r) => Array.from({ length: r.pages }, (_, i) => ({ id: r.id, n: String(i + 1) }))), ...blocked];
+  return mine.flatMap((r) => Array.from({ length: r.pages }, (_, i) => ({ id: r.id, n: String(i + 1) })));
 }
 
 export const metadata: Metadata = { title: "قارئ المجلدات" };
