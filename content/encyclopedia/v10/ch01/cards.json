@@ -1458,7 +1458,8 @@
         "note": "ص ٢٤ من كود ٠٢ مطبوعة ومقروءة بالعين على رندر ١٩٠dpi (PDF ٢٤ = المطبوع ٢٤). البنود ٣–٥ متتالية بلا فاصل."
       },
       "verified_by": "page_image",
-      "quote_removed": "المصدر محفوظ الحقوق ومفيش إذن مكتوب — الاقتباس الحرفي اتشال والإشارة باقية (قرار ١٥ ديسمبر ٢٠٢٦)"
+      "quote_removed": "المصدر محفوظ الحقوق ومفيش إذن مكتوب — الاقتباس الحرفي اتشال والإشارة باقية (قرار ١٥ ديسمبر ٢٠٢٦)",
+      "info_on_page": "ص 24 — قُرئت بالعين: «أنشاء البئر: يحفر البئر بقطر لا يقل عن 2,1 متر ، وقد يصل القطر إلى 3 أمتار إذا كان مخصصا لاستهلاك أعداد أكثر . عمق البئر في حدود 15 متر حسب الوصول إلى الطبقة الحاملة للمياه . تبطن جدران البئر ببطانة من الخرسانة أو قطع المواسير وبحيث يصل إلى أوطى من منسوب المياه الأرضية بمسافة كافية - شكل (7) .» وص ٢٥: «شكل (7) تفاصيل تنفيذ الأبار المحفورة» و«شكل (7) تفاصيل و أنواع الأبار المحفورة» (Dug wells: access hatch · cover · slope away · concrete casing · casing joints in the top 6' should be watertight · water table · usual depth less than 30')."
     },
     {
       "unit_id": "V10.1.110",
@@ -1625,7 +1626,8 @@
       "source_ref": "كود 02 · التغذية بمياه الشرب في القرى والمجتمعات المنعزلة (وإزالة العسر) · ص 52",
       "quote": "",
       "quote_verified_visual": false,
-      "verified_by": "none"
+      "verified_by": "none",
+      "info_on_page": "ص 52 — قُرئت بالعين: رسم «Schematic diagram of sand filter setup» بسبعة أجزاء مرقّمة: 1 Water reservoir · 2 Influent regulating tap · 3 Gravel · 4 Sand media · 5 Constant water layer · 6 Effluent pipe · 7 Overflow pipe، وتحته مقطع جانبي لنفس المنظومة، وتعليق «المصدر: منظمة الصحة العالمية (n.y)» ثم «شكل (17) مبدأ الترشيح الرملي البطىء»."
     },
     {
       "unit_id": "V10.1.123",
@@ -1636,7 +1638,8 @@
       "source_ref": "كود 02 · ص 53",
       "quote": "",
       "quote_verified_visual": false,
-      "verified_by": "none"
+      "verified_by": "none",
+      "info_on_page": "ص 53 — قُرئت بالعين: «- 14 التغذية بالمياه العذبة بواسطة محطات مدمجة: نماذج لمحطات مياه مدمجة للمياه السطحية : شكل (18):» ومخطط بثمانية عشر جزءًا مرقّمًا (1 Upper Service Hole · 2 Upper Water Diffuser · 3 Drain · 4 Membrane Valve · 5 Flocculent Dosing Pump · 6 Water Meter Electric Output Signal · 7 Chlorine Dosing Pump · 8 SA500 Semi-Automatic Filter · 9 Sand Separator · 10 Raw Water Inlet Pump · 11 Filter Element · 12 Flush Water Pump · 13 Gravel 3.1-5.6mm · 14 Sand 0.8-1.2mm · 15 Sand 0.5-0.8mm · 16 Control Unit · 17 Filter Body · 18 Air Valve) وصورتان لوحدات على قواعد معدنية وداخل حاوية، وتعليق «شكل (18) محطات تنقية مياه سطحية مدمجة صغيرة»."
     },
     {
       "unit_id": "V10.1.124",
