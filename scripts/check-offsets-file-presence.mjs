@@ -168,7 +168,9 @@ if (pdfsOnDisk < MIN_LIBRARY_PDFS) {
   console.log(`الملفات اللي اتلاقت: ${pdfsOnDisk} PDF · جذور موجودة: ${rootsPresent.join(" · ") || "مفيش"}`);
   console.log("الملاحظة: البوابة بتقيس مكتبة المصادر على الديسك. البيئة دي مفيهاش المكتبة، فالقياس مش متاح — مش إن الصفوف بايظة.");
   console.log(`RESULT: NOT_MEASURED — مكتبة المصادر مش على الديسك في البيئة دي (${pdfsOnDisk} ملف PDF · الحد الأدنى ${MIN_LIBRARY_PDFS}) · القياس محتاج ملفات المصدر`);
-  process.exit(0);
+  // exit 2 = «مقدرتش أقيس» · exit 1 = «قست ولقيت مشكلة» · exit 0 = «قست وسليمة».
+  // لو NOT_MEASURED رجعت 0، البوابة بتعدّي على CI وهي مش قادرة تقيس — وكل أخضر بعدها بلا قيمة.
+  process.exit(2);
 }
 
 const counts = { rows: rows.length, rows_no_file_field: 0, rows_missing: 0, rows_present_other_name: 0, rows_present: 0 };
@@ -198,6 +200,14 @@ const current = {
 let baseline = null;
 try { baseline = JSON.parse(fs.readFileSync(BASELINE, "utf8")); } catch { baseline = null; }
 
+// لو خط الأساس اتقاس على مكتبة أكبر من اللي على الديسك، القياس مش قابل للمقارنة.
+if (baseline && Number(baseline.library_pdfs || 0) > pdfsOnDisk) {
+  console.log(`الملفات اللي اتلاقت: ${pdfsOnDisk} PDF · خط الأساس اتقاس على ${baseline.library_pdfs}`);
+  console.log("الملاحظة: المكتبة ناقصة في البيئة دي، فالرقم مش قابل للمقارنة — مش إن الصفوف بايظة.");
+  console.log(`RESULT: NOT_MEASURED — مكتبة المصادر ناقصة (${pdfsOnDisk} من ${baseline.library_pdfs} ملف)`);
+  process.exit(2);
+}
+
 console.log("▶ فحص وجود ملفات صفوف الإزاحة · docs/page-offsets.csv");
 console.log(`صفوف: ${counts.rows} · بلا حقل ملف: ${counts.rows_no_file_field} · ملف موجود: ${counts.rows_present}`
   + ` · نفس الملف باسم تاني (بصمة): ${counts.rows_present_other_name} · **ملف مش موجود: ${counts.rows_missing}**`);
@@ -219,7 +229,7 @@ if (missingRows.length) {
 console.log("ملاحظة: «ملف مش موجود» ≠ «اقتباس ميت» — بعض البوابات بتحكم من نص مرجعي معاد بناؤه (docs/reference-text) أو من صورة الصفحة.");
 
 if (UPDATE || !baseline) {
-  fs.writeFileSync(BASELINE, JSON.stringify({ ...current, updated_at: new Date().toISOString().slice(0, 10) }, null, 2) + "\n");
+  fs.writeFileSync(BASELINE, JSON.stringify({ ...current, library_pdfs: pdfsOnDisk, updated_at: new Date().toISOString().slice(0, 10) }, null, 2) + "\n");
   console.log(`📌 خط الأساس اتكتب: ${JSON.stringify(current)}`);
   console.log(`RESULT: OK — خط أساس جديد · صفوف مش موجودة ${counts.rows_missing} · بطاقات متأثرة ${cardCats.only_missing} · بطاقات بلا صف ${cardCats.no_rows}`);
   process.exit(0);
