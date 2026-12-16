@@ -1,9 +1,9 @@
 {
  "generated_by": "scripts/build-review-cards.mjs",
  "rule": "كل بطاقة مراجعة أصلها بطاقة موسوعة عندها دليل (اقتباس أو مراجعة بصرية) ومرجع صفحة في source_ref",
- "total_cards": 1272,
+ "total_cards": 1273,
  "skipped": {
-  "no_evidence": 9689,
+  "no_evidence": 9688,
   "no_page": 234
  },
  "items": [
@@ -4745,6 +4745,18 @@
    "evidence_kind": "quote",
    "evidence": "Assume R = 500 x r for most cases.",
    "source_ref": "كود 78 · ص 82 · الباب III — FIELD AND LABORATORY PROCEDURES",
+   "href": "/encyclopedia/v9/ch10/"
+  },
+  {
+   "id": "V9.10.136",
+   "vol": "v9",
+   "chapter": "ch10",
+   "type": "number",
+   "front": "أسطوانة اختبار الرشح ٤٥٧ مليمترًا",
+   "back": "في اختبار معدل الرشح تُستعمل أسطوانة قطرها ٤٥٧ مليمترًا (١٨ بوصة) تُدقّ في تربة مستوية نحو ٢٥ مليمترًا، مع التأكد من عدم رصّ التربة داخل الأسطوانة أو سدّها. والقطر الكبير مقصود: مساحة أوسع تقلّل أثر الجدار على مسار الماء، فيقترب القياس من رشح طبيعي.",
+   "evidence_kind": "quote",
+   "evidence": "457-millimeter (18-inch) cylinder to reduce",
+   "source_ref": "كود 78 · ص 96 · الباب III — FIELD AND LABORATORY PROCEDURES",
    "href": "/encyclopedia/v9/ch10/"
   },
   {
