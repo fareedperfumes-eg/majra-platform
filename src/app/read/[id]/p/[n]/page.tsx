@@ -57,13 +57,17 @@ export default async function ReaderPage({ params }: { params: Promise<{ id: str
         ) : (
           <span />
         )}
-        <a
-          href={`${BASE}/files/${r.pdf}`}
-          download
-          className="text-[11px] text-muted underline decoration-dotted underline-offset-4"
-        >
-          نزّل الملف
-        </a>
+        {r.pdf ? (
+          <a
+            href={`${BASE}/files/${r.pdf}`}
+            download
+            className="text-[11px] text-muted underline decoration-dotted underline-offset-4"
+          >
+            نزّل الملف
+          </a>
+        ) : (
+          <span className="text-[11px] text-muted">الملف مش مستضاف على المنصة — المرجع متاح عند الطلب</span>
+        )}
         {page < r.pages ? (
           <Link href={`/read/${r.id}/p/${page + 1}/`} className="chip">
             الصفحة التالية ←

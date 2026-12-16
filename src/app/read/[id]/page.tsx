@@ -49,16 +49,20 @@ export default async function ReaderLanding({ params }: { params: Promise<{ id: 
         ))}
       </ul>
 
-      <p className="text-[11px] leading-7 text-muted">
-        الملف الأصلي متاح للتنزيل:{" "}
-        <a
-          href={`${BASE}/files/${r.pdf}`}
-          download
-          className="font-bold text-accent-strong underline decoration-dotted underline-offset-4"
-        >
-          {r.pdf}
-        </a>
-      </p>
+      {r.pdf ? (
+        <p className="text-[11px] leading-7 text-muted">
+          الملف الأصلي متاح للتنزيل:{" "}
+          <a
+            href={`${BASE}/files/${r.pdf}`}
+            download
+            className="font-bold text-accent-strong underline decoration-dotted underline-offset-4"
+          >
+            {r.pdf}
+          </a>
+        </p>
+      ) : (
+        <p className="text-[11px] leading-7 text-muted">الملف مش مستضاف على المنصة — المرجع متاح عند الطلب</p>
+      )}
     </div>
   );
 }
