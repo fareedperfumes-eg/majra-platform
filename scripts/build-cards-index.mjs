@@ -311,7 +311,21 @@ if (process.argv.includes("--check")) {
   // البوابة بتقارن المحتوى؛ والـsha المخزّن بيتطبع للعلم، مش للفشل.
   const strip = (t) => { try { const o = JSON.parse(t); delete o.head_sha; return JSON.stringify(o); } catch { return t; } };
   const same = strip(cur) === strip(body);
-  try { console.log(`head_sha المخزّن: ${JSON.parse(cur).head_sha || "—"} · HEAD: ${JSON.parse(body).head_sha}`); } catch {}
+  // قرار المالك ١٦ ديسمبر ٢٠٢٦: الفهرس بيتولّد قبل الكوميت اللي بيحفظه، فبيسجّل HEAD وقتها
+  // وبيبقى بعد الكوميت = HEAD^ بالظبط. القاعدة: مخزّن == HEAD أو == HEAD^، ومش أي سلف —
+  // «سلف» المفتوحة بتخلّي فهرس متأخر ١٠ كوميتات يعدّي والبوابة تبقى بلا معنى.
+  let shaRule = true, stored = "—", headNow = "—", headPrev = "—";
+  try {
+    stored = JSON.parse(cur).head_sha || "—";
+    const gitSha = (rev) => { try { return execSync(`git rev-parse ${rev}`, { encoding: "utf8" }).trim(); } catch { return ""; } };
+    headNow = gitSha("HEAD"); headPrev = gitSha("HEAD^");
+    shaRule = stored === headNow || stored === headPrev;
+    console.log(`head_sha المخزّن: ${stored.slice(0, 10)} · HEAD: ${headNow.slice(0, 10)} · HEAD^: ${headPrev.slice(0, 10)}`);
+  } catch {}
+  if (!shaRule) {
+    console.log(`🔴 head_sha المخزّن مش HEAD ولا HEAD^ — الفهرس أقدم من كوميت واحد. شغّل node scripts/build-cards-index.mjs وارفع الناتج.`);
+    process.exit(1);
+  }
   if (!same) {
     console.log(`🔴 cards-index.json قديم: المولّد أنتج ${body.length} بايت والمخزّن ${cur.length}. شغّل node scripts/build-cards-index.mjs.`);
     process.exit(1);
