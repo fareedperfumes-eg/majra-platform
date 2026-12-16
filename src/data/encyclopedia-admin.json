@@ -70876,6 +70876,190 @@
    "body": "غير الصوديوم والكلوريد والبورون، فيه عناصر نادرة سامة للنبات بتراكيز منخفضة جدًا. معظم مصادر الري فيها تركيزات قليلة جدًا منها فمش مشكلة عادة، والحدود القصوى المقترحة موجودة في قسم منفصل ومبنية على حماية التربة من التلوث لو الري مستمر.",
    "source_ref": "مرجع خارجي · FAO-29 فصل 4 §4.1 Specific ions and their effects — استشهاد فقط بلا استضافة",
    "quote": "Many trace elements, in addition to sodium, chloride and boron, are toxic to plants at very low concentrations. Fortunately most irrigation supplies contain very low concentrations of these trace elements and are generally not a problem. … These concentrations are based upon limits established to protect the soil resource from contamination if continuously irrigated with water which contains them."
+  },
+  {
+   "id": "V13.11.079",
+   "type": "concept",
+   "title": "الأملاح بتتضاف مع كل رية والمحصول بيسيبها وراه",
+   "body": "الماء بيروح للتربة وهو شايل أملاح طبيعية، والتربة المروية بتحتوي نفس الخليط لكن بتركيز أعلى من ماء الري. المحصول بياخد معظم الماء اللي بيتضاف للبخر-نتح وبيسيب معظم الملح، فالملح بيتركز في الحجم اللي بيقل من ماء التربة. عشان كده كل رية بتضيف حمل ملح جديد، ولازم جزء منه يتغسل قبل ما يوصل لتركيز يضر الإنتاج. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 2 «Salinity problems» — استشهاد فقط بلا استضافة",
+   "quote": "Salts are added to the soil with each irrigation. These salts will reduce crop yield if they accumulate in the rooting depth to damaging concentrations. The crop removes much of the applied water from the soil to meet its evapotranspiration demand (ET) but leaves most of the salt behind to concentrate in the shrinking volume of soilwater."
+  },
+  {
+   "id": "V13.11.080",
+   "type": "number",
+   "title": "بعد ريات كتير الملوحة بتوصل لتوازن، ونسبة الغسيل هي اللي بتحدده",
+   "body": "بعد ريات متتالية، تراكم الملح في التربة بيقرب من تركيز توازن بيعتمد على ملوحة الماء المضاف ونسبة الغسيل. ونسبة غسيل عالية بيدي تراكم أقل من نسبة منخفضة — والمثال المنشور إن نسبة 0.5 بيدي تراكم أقل من نسبة 0.1. يعني الغسيل مش رفاهية: هو المتغير اللي بيحدد سقف الملوحة اللي التربة هتستقر عليه. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 2 «Salinity problems» — استشهاد فقط بلا استضافة",
+   "quote": "After many successive irrigations, the salt accumulation in the soil will approach some equilibrium concentration based on the salinity of the applied water and the leaching fraction. A high leaching fraction (LF = 0.5) results in less salt accumulation than a lower leaching fraction (LF = 0.1)."
+  },
+  {
+   "id": "V13.11.081",
+   "type": "number",
+   "title": "معاملات التركيز: ملوحة ماء التربة ٣ أضعاف ماء الري والتربة ١٫٥ مرة",
+   "body": "FAO-29 بيدي معاملات تقريبية للتركيز: ملوحة ماء التربة في منطقة الجذور حوالي 3 أضعاف ملوحة ماء الري، وملوحة مستخلص التشبع حوالي 1.5 ضعف ملوحة ماء الري، وملوحة ماء التربة حوالي ضعف ملوحة مستخلص التشبع. الأرقام دي مش قياس لحقلك، هي افتراض لنمط استخدام ماء معتاد بنسبة غسيل من 15% إلى 20%.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 2 «Salinity problems» — استشهاد فقط بلا استضافة",
+   "quote": "| EC sw | = | 3 EC w | (4) | … | EC e | = | 1.5 EC w | (5) | … | EC sw | = | 2 EC e | (6) | … If irrigation practices result in greater or less leaching than the 15–20 percent LF assumed in the guidelines of Table 1, a more correct concentration factor can be calculated"
+  },
+  {
+   "id": "V13.11.082",
+   "type": "number",
+   "title": "توزيع استهلاك الماء على أرباع الجذور: ٤٠ و٣٠ و٢٠ و١٠",
+   "body": "إرشادات FAO-29 مبنية على افتراض إن المحصول بياخد الماء من أرباع منطقة الجذور بنسب 40 و30 و20 و10 من أعلى لأسفل. الافتراض ده قريب من ظروف الري العادية، وهو اللي بيسمح بحساب ملوحة متوسطة لمنطقة الجذور بدل ملوحة نقطة واحدة. ولو حقلك بيستهلك الماء بشكل مختلف، معامل التركيز بيتغير.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 2 «Salinity problems» — استشهاد فقط بلا استضافة",
+   "quote": "The guidelines of Table 1 assume that 40, 30, 20 and 10 percent of the water used by the crop comes, respectively, from the upper to lower quarter of the rooting depth. This water use pattern closely fits conditions found under normal irrigation practices."
+  },
+  {
+   "id": "V13.11.083",
+   "type": "number",
+   "title": "مثال منشور: نسبة غسيل ١٥٪ بتخلي ملوحة التربة ٣٫٢ أضعاف ماء الري",
+   "body": "المثال المنشور: بنسبة غسيل 15% ونمط استهلاك 40 و30 و20 و10، متوسط ملوحة ماء التربة بيطلع حوالي 3.2 ضعف ملوحة ماء الري. وبنسبة غسيل 20%، المتوسط بينزل لحوالي 2.7 ضعف. الفرق بين 3.2 و2.7 هو ثمن 5% ماء غسيل إضافية — يعني الغسيل بيشتري أمان ملوحة بكمية ماء معروفة. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 2 «Salinity problems» — استشهاد فقط بلا استضافة",
+   "quote": "Example 2 shows that with a 15 percent leaching fraction and a 40-30-20-10 water use pattern the average soil-water salinity (ECsw) is approximately 3.2 times more concentrated than the applied irrigation water. At a leaching fraction of 20 percent, the average ECsw is 2.7 times the salinity of the applied irrigation water (ECw)."
+  },
+  {
+   "id": "V13.11.084",
+   "type": "concept",
+   "title": "الملح بيزود القوة اللي النبات محتاجها لسحب الماء",
+   "body": "النبات بيسحب الماء بقوة أكبر من القوة اللي بتمسك الماء في التربة. الملح في ماء التربة بيزود القوة المطلوبة، فالنتيجة إن النبات يا إما يعمل تعديل داخلي أكبر يا إما ميقدرش يسحب ماء كفاية ويعاني إجهاد ماء — حتى لو التربة فيها ماء. وده الفرق الجوهري بين أرض مالحة وأرض عطشانة. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 2 «Salinity problems» — استشهاد فقط بلا استضافة",
+   "quote": "Salt in the soil-water increases the force the plant must exert to extract water and this additional force is referred to as the"
+  },
+  {
+   "id": "V13.11.085",
+   "type": "concept",
+   "title": "ملوحة الجزء السفلي بتصبح مهمة لو فترات الري طالت",
+   "body": "لما الجزء العلوي من الجذور مزوّد ماء كفاية، ملوحة الجزء السفلي بتبقى أقل أهمية. لكن لو فترات الري طالت والمحصول بقى بيسحب جزء كبير من الماء من الأعماق، ملوحة الجزء السفلي بتصبح مؤثرة — وده سبب إن الجدولة المتأخرة بتضاعف خطر الملوحة مش بس خطر العطش. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 2 «Salinity problems» — استشهاد فقط بلا استضافة",
+   "quote": "When the upper rooting depth is well supplied with water, salinity in the lower root zone becomes less important. However, if periods between irrigations are extended and the crop must extract a significant portion of its water from the lower depths, the deeper root zone salinity becomes importan"
+  },
+  {
+   "id": "V13.11.086",
+   "type": "concept",
+   "title": "مش كل المحاصيل بتتأثر بنفس الطريقة على نفس الملوحة",
+   "body": "الملوحة بتقلل إتاحة الماء، لكن مش كل المحاصيل بتتأثر بنفس الدرجة على نفس ملوحة التربة. فيه محاصيل أقدر على استخراج أو امتصاص الماء من تربة مالحة، فبتتحمل أكتر. وده اللي يخلي اختيار المحصول أداة إدارة ملوحة، مش مجرد تفضيل زراعي. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 2 «Salinity problems» — استشهاد فقط بلا استضافة",
+   "quote": "The preceding discussion assumes that salinity reduces water availability in a similar manner for all types of plants, but not all crops are equally affected at the same soil salinity. Some are more able than others to extract or absorb water from a salty soil and are, therefore, more tolerant of"
+  },
+  {
+   "id": "V13.11.087",
+   "type": "number",
+   "title": "مثال منشور: ماء ١ ديسي سيمنز/م ونسبة غسيل ٠٫١٥ بتدي ماء صرف ٦٫٧",
+   "body": "المثال المنشور في FAO-29: ري بماء ملوحته 1 dS/m ونسبة غسيل 0.15، وملوحة ماء الصرف من أسفل منطقة الجذور بتطلع حوالي 6.7 dS/m. الرقم ده هو اللي بيوصل للطبقة اللي تحت، وهو المدخل الحقيقي لأي حساب صرف أو تخلص — مش ملوحة ماء الري.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 2 «Salinity problems» — استشهاد فقط بلا استضافة",
+   "quote": "A crop is irrigated with water of an electrical conductivity (ECw) of 1 dS/m. The crop is irrigated to achieve a leaching fraction of 0.15 (assumes that 85 percent of the applied water is used by the crop or evaporates from the soil surface). … The salinity of the soil-water that is percolating from the bottom of the root zone (EC dw) will be approximately 6.7 dS/m."
+  },
+  {
+   "id": "V13.11.088",
+   "type": "concept",
+   "title": "معظم مياه الري كويسة، والصعوبة بتبدأ مع النوعية الأردأ",
+   "body": "معظم الماء المستخدم في الري من نوعية جيدة إلى ممتازة ومش متوقع يعمل قيود ملوحة خطيرة. الصعوبة بتبدأ مع نوعية أردأ: لازم غسيل أكتر للأملاح قبل ما تتراكم لحد يضر، أو زراعة محاصيل متحملة للملوحة المتوقعة في منطقة الجذور. الاختيار بين الاتنين هو قرار إدارة. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 2 «Salinity problems» — استشهاد فقط بلا استضافة",
+   "quote": "Most water used for irrigation is of good to excellent quality and is unlikely to present serious salinity constraints. Salinity control, however, becomes more difficult as water quality becomes poorer. As water salinity increases, greater care must be taken to leach salts out of the root zone before their accumulation reaches a concentration which might affect yields. Alternatively, steps must be taken to plant crops tolerant to the expected root zone salinity."
+  },
+  {
+   "id": "V13.11.089",
+   "type": "concept",
+   "title": "مياه الشرب للماشية: متطلبات الري أشد، لكن الماء المالح جدًا خطر",
+   "body": "قنوات الري كتير بتبقى مصدر لشرب الماشية، وأحيانًا بتستخدم مصادر أردأ. متطلبات الملوحة للري أشد من متطلبات الحيوان، لكن الماء شديد الملوحة أو اللي فيه عناصر سامة ممكن يضر صحة الحيوان، وممكن يخلي اللبن أو اللحم غير صالح للاستهلاك. في الحالة دي لازم مصدر بديل كويس. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 6 «Water quality for livestock and poultry» — استشهاد فقط بلا استضافة",
+   "quote": "Irrigation canals frequently serve as sources for livestock drinking water but other sources, including poor quality supplies, are often used. Salinity requirements for irrigation are more restrictive than those for animals but highly saline water or water containing toxic elements may be hazardous to animal health and may even render the milk or meat unfit for consumption."
+  },
+  {
+   "id": "V13.11.090",
+   "type": "concept",
+   "title": "الأثر الأساسي على الماشية: انخفاض استهلاك الماء والأداء",
+   "body": "في المناطق الجافة وشبه الجافة الماشية بتشرب مياه نوعيتها ضعيفة أو حدّية شهور من السنة، والمصادر دي آبار صغيرة أو قنوات أو مجاري، وأفضلها بس هو اللي بيستخدم للري كمان. وأحيانًا الملوحة عالية لدرجة تسبب اضطراب فسيولوجي أو نفوق، والأثر الأساسي اللي بيتسجل هو انخفاض استهلاك الماء والأداء. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 6 «Water quality for livestock and poultry» — استشهاد فقط بلا استضافة",
+   "quote": "In the arid and semi-arid regions of the world, livestock commonly use poor or marginal quality drinking water for several months of the year. These supplies originate from small wells, canals, streams or ‘water holes’, only the better of which are also used for irrigation. Occasionally such water is high in salt which may cause physiological upset or even death in livestock. The main reported effect is depressio"
+  },
+  {
+   "id": "V13.11.091",
+   "type": "concept",
+   "title": "خمسة عوامل تحكم صلاحية الماء للماشية",
+   "body": "تقييم صلاحية ماء لماشية بيتوقف على عوامل محلية وتوفر بدائل، وأهمها: مصدر الماء، والتغيرات الموسمية، وعمر الحيوان وحالته، وتركيب العليقة، والنوع. الخلاصة إن نفس الماء ممكن يكون مقبول لماشية في ظرف ومرفوض في ظرف تاني، فالحكم على الرقم لوحده مش كفاية. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 6 «Water quality for livestock and poultry» — استشهاد فقط بلا استضافة",
+   "quote": "In evaluating the usability of any particular water, local conditions and availability of alternate supplies will play an important role, and a number of factors should be considered: … - Water source … - Seasonal changes … - Age and condition of the animal: Lactating, young and weak animals are normally more susceptible. … - Feed composition … - Species: Variation in tolerance to water salinity is considerable between animal species."
+  },
+  {
+   "id": "V13.11.092",
+   "type": "concept",
+   "title": "الآبار الصغيرة والمجاري أسرع في التلوث من الآبار الكبيرة والجداول الجارية",
+   "body": "مصدر الماء نفسه بيفرق: الآبار الضحلة الصغيرة والمجاري أكثر عرضة للتلوث أو لإنتاج ماء نوعيته ضعيفة من الآبار الكبيرة والجداول الجارية، والمياه الجوفية غالبًا أقل توازنًا كيميائيًا من المياه السطحية. فحكمك على مصدر صغير ضحل مش زي حكمك على مصدر كبير جاري. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 6 «Water quality for livestock and poultry» — استشهاد فقط بلا استضافة",
+   "quote": "Water source: Small shallow wells and streams are more likely to become contaminated or produce poor quality water than are the larger wells and flowing streams. Also groundwater is likely to be more chemically imbalanced than surface water."
+  },
+  {
+   "id": "V13.11.093",
+   "type": "concept",
+   "title": "في الحر والجفاف: الماء يملح أكتر والحيوان يشرب أكتر",
+   "body": "الماء الحدّي ممكن يبقى غير صالح في الفترات الحارة الجافة لأربع أسباب مجتمعة: زيادة الملوحة الطبيعية بالتبخر، وزيادة استهلاك الحيوان للماء بسبب الحرارة والعليقة الجافة، وتبخر عالي من أحواض الشرب بيرفع تركيز الملح، وزيادة الحاجة للماء. أي واحد من الأربعة لوحده مش كفاية، لكن اجتماعهم في الصيف هو الخطر. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 6 «Water quality for livestock and poultry» — استشهاد فقط بلا استضافة",
+   "quote": "Seasonal changes: Marginal quality water may become unsuitable in hot dry periods because of: (a) increases in natural salinity due to evaporation during these periods; (b) increased water consumption by the animal due to the heat and increased intake of dry feed; (c) very high evaporation from stock watering ponds or tanks during these periods with the resulting higher salt concentration"
+  },
+  {
+   "id": "V13.11.094",
+   "type": "concept",
+   "title": "الحيوانات المرضعة والصغيرة والضعيفة أكثر حساسية، والعليقة الجافة بتقلل التحمل",
+   "body": "حساسية الحيوان للملوحة بتتغير بحالته: المرضعة والصغيرة والضعيفة أكثر عرضة. والعليقة بتلعب دور كمان: المراعي الجافة والأعلاف المركزة عالية البروتين بدل المراعي الخضراء ممكن تقلل تحمل الحيوان، لأن نسبة الرطوبة في العليقة أقل ونسبة الملح أعلى. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 6 «Water quality for livestock and poultry» — استشهاد فقط بلا استضافة",
+   "quote": "Age and condition of the animal: Lactating, young and weak animals are normally more susceptible. … Feed composition: Dry pastures and high protein supplementary feed in place of previously green pastures may reduce the salinity tolerance of the animal due to the lower moisture content of the feed and higher salt content"
+  },
+  {
+   "id": "V13.11.095",
+   "type": "number",
+   "title": "احتياج المحصول = معامل المحصول × البخر-نتح المرجعي",
+   "body": "في طريقة معامل المحصول، احتياج المحصول المائي بيتحسب بضرب البخر-نتح المرجعي في معامل المحصول: ETc = Kc × ETo. الـETo بيوصف الطلب الجوي، والـKc بيوصف المحصول. الفصل ده هو الجسر بين حساب ETo وحساب احتياج محصول معين. المصدر: FAO-56.",
+   "source_ref": "مرجع خارجي · FAO-56 فصل 5 «Introduction to crop evapotranspiration» — استشهاد فقط بلا استضافة",
+   "quote": "In the crop coefficient approach the crop evapotranspiration, ET c, is calculated by multiplying the reference crop evapotranspiration, ET o, by a crop coefficient, K c: … ET c = K c ET o (56)"
+  },
+  {
+   "id": "V13.11.096",
+   "type": "concept",
+   "title": "الظروف القياسية: حقل كبير وإدارة ممتازة وماء غير محدد",
+   "body": "قيم المعاملات في FAO-56 محسوبة لظروف قياسية: محاصيل في حقول كبيرة، وظروف زراعية وتربة وماء ممتازة. وده شرط الاستخدام: لو حقلك بعيد عن الظروف دي (تربة سيئة، إدارة ضعيفة، إجهاد ماء أو ملوحة)، الرقم القياسي مش هينطبق عليه زي ما هو.",
+   "source_ref": "مرجع خارجي · FAO-56 فصل 5 «Introduction to crop evapotranspiration» — استشهاد فقط بلا استضافة",
+   "quote": "The standard conditions refer to crops grown in large fields under excellent agronomic and soil water conditions."
+  },
+  {
+   "id": "V13.11.097",
+   "type": "number",
+   "title": "معامل واحد أو مزدوج: Kc أو Kcb + Ke",
+   "body": "الفرق بين بخر-نتح المحصول وسطح العشب المرجعي ممكن يتجمع في معامل واحد، أو يتقسم لمعامل محصول أساسي ومعامل تبخر تربة، أي Kc = Kcb + Ke. الاختيار بين الطريقتين مش تفضيل شخصي: بيتحدد بالغرض من الحساب والدقة المطلوبة والبيانات المتاحة. المصدر: FAO-56.",
+   "source_ref": "مرجع خارجي · FAO-56 فصل 5 «Introduction to crop evapotranspiration» — استشهاد فقط بلا استضافة",
+   "quote": "Differences in evaporation and transpiration between field crops and the reference grass surface can be integrated in a single crop coefficient (K c) or separated into two coefficients: a basal crop (K cb) and a soil evaporation coefficient (K e), i.e., K c = K cb + K e. The approach to follow should be selected as a function of the purpose of the calculation, the accuracy required and the data available."
+  },
+  {
+   "id": "V13.11.098",
+   "type": "concept",
+   "title": "ليه المعامل مش ETo: الغطاء والكانوبي والمقاومة مختلفة",
+   "body": "بخر-نتح المحصول بيختلف بشكل واضح عن البخر-نتح المرجعي لأن الغطاء الأرضي وخصائص الكانوبي والمقاومة الأيروديناميكية للمحصول مختلفة عن العشب المرجعي. وده اللي بيبرر وجود معامل منفصل، ومش مجرد تصحيح صغير. المصدر: FAO-56.",
+   "source_ref": "مرجع خارجي · FAO-56 فصل 5 «Introduction to crop evapotranspiration» — استشهاد فقط بلا استضافة",
+   "quote": "The crop evapotranspiration differs distinctly from the reference evapotranspiration (ET o) as the ground cover, canopy properties and aerodynamic resistance of the crop are di"
+  },
+  {
+   "id": "V13.11.099",
+   "type": "concept",
+   "title": "المعامل بيتغير بخصائص المحصول أساسًا، والمناخ أثره محدود",
+   "body": "معظم أثر الطقس داخل في حساب ETo، وبالتالي معامل المحصول بيتغير أساسًا بخصائص المحصول وبقدر محدود بالمناخ. وده اللي بيسمح بنقل القيم القياسية للمعامل بين المواقع وبين المناخات مع تعديل محدود، بدل ما تعيد معايرة المحصول في كل مكان. المصدر: FAO-56.",
+   "source_ref": "مرجع خارجي · FAO-56 فصل 5 «Introduction to crop evapotranspiration» — استشهاد فقط بلا استضافة",
+   "quote": "Most of the effects of the various weather conditions are incorporated into the ET o estimate. Therefore, as ET o represents an index of climatic demand, K c varies predominately with the specific crop characteristics and only to a limited extent with climate. This enables the transfer of standard values for K c between locations and between cli"
+  },
+  {
+   "id": "V13.11.100",
+   "type": "number",
+   "title": "القيم القياسية محسوبة لمناخ شبه رطب: RHmin ٤٥٪ وريح ٢ م/ث",
+   "body": "قيم المعامل في الجدول القياسي متوقعة لمناخ شبه رطب، بأدنى رطوبة نهارية حوالي 45% وريح معتدلة متوسطها 2 م/ث. الرقمين دول هما بصمة المناخ المرجعي، وأي انحراف عنهم بيحتاج تعديل — وده أهم فرق بين قيمة جاهزة وقيمة مطبقة على أرضك. المصدر: FAO-56.",
+   "source_ref": "مرجع خارجي · FAO-56 فصل 5 «Introduction to crop evapotranspiration» — استشهاد فقط بلا استضافة",
+   "quote": "The K c values of Table 12 are typical values expected for average K c under a standard climatic condition, which is defined as a sub-humid climate with average daytime minimum relative humidity (RH min) » 45% and having calm to moderate wind speeds averaging 2 m/s."
+  },
+  {
+   "id": "V13.11.101",
+   "type": "concept",
+   "title": "أثر الريح على المعامل: صغير في المحاصيل القصيرة وكبير في الطويلة",
+   "body": "اختلاف الريح بيغيّر المقاومة الأيروديناميكية للمحصول وبالتالي معامله، خصوصًا للمحاصيل اللي أطول بكتير من العشب المرجعي. والمدى المتوقع للتغير صغير في المحاصيل القصيرة وكبير في الطويلة، لأن الفرق في الخصائص الأيروديناميكية مش خاص بالمحصول بس، ده كمان بيتغير بالطقس. المصدر: FAO-56.",
+   "source_ref": "مرجع خارجي · FAO-56 فصل 5 «Introduction to crop evapotranspiration» — استشهاد فقط بلا استضافة",
+   "quote": "Variations in wind alter the aerodynamic resistance of the crops and hence their crop coefficients, especially for those crops that are substantially taller than the hypothetical grass reference. … The ranges expected in K c as climate and weather conditions change are quite small for short crops but are larg"
   }
  ],
  "14/ch01": [
