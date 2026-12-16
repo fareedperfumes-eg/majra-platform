@@ -70226,7 +70226,7 @@
  "13/ch11": [
   {
    "id": "V13.11.001",
-   "type": "rule",
+   "type": "concept",
    "title": "ETo بيتحسب بطريقة واحدة قياسية: FAO Penman-Monteith",
    "body": "قبل التوحيد كان فيه أربع طرق لحساب البخر-نتح المرجعي (Blaney-Criddle · الإشعاع · بنمان المعدّل · حوض التبخر)، وكل واحدة كانت **معايرة محليًا** وبتفشل خارج مكانها. القرار المعياري: **FAO Penman-Monteith هي الطريقة الوحيدة** لحساب ETo. وده اللي يخلي أرقام الاحتياج المائي قابلة للمقارنة بين المشروعات بدل ما كل مشروع يبقى بحساب.",
    "source_ref": "مرجع خارجي · FAO-56 فصل 2 «Crop evapotranspiration» — استشهاد فقط بلا استضافة",
@@ -70250,7 +70250,7 @@
   },
   {
    "id": "V13.11.004",
-   "type": "rule",
+   "type": "concept",
    "title": "الاحتياج المائي للمحصول = معامل المحصول × البخر-نتح المرجعي",
    "body": "العلاقة اللي بتبني عليها كل جداول الري: **ETc = Kc × ETo**. الـETo بتشيل ظروف الجو، والـKc بتشيل خصائص المحصول. وحساب ETc أربع خطوات بالترتيب: تحديد مراحل النمو وأطوالها واختيار Kc لكل مرحلة ← تعديل Kc حسب تكرار البلل أو الظروف المناخية ← بناء منحنى Kc بيغطي أي فترة في الموسم ← ضرب ETo في Kc. والمراحل أربعة: ابتدائي · تطور · منتصف · نهاية.",
    "source_ref": "مرجع خارجي · FAO-56 فصل 6 «ETc single crop coefficient» — استشهاد فقط بلا استضافة",
@@ -70415,6 +70415,54 @@
    "body": "ورقة حساب Box 11 بتفكك المعادلة لحدود منفصلة تتكتب في صفوف: (1 + 0.34 u2)، ونسبة D/[D + g (1 + 0.34 u2)]، ونسبة g/[D + g (1 + 0.34 u2)]، والحد [900/(Tmean + 273)] u2، وصافي الإشعاع 0.408 (Rn − G) بالـmm/day. الحد 0.34 هو اللي بيحوّل مقاومة السطح لمعامل سرعة ريح، والـ900 ثابت في حد الفقد الأيروديناميكي. المعادلة نفسها (6) في المصدر مرسومة كصورة، فالبطاقة بتثبت الحدود بأرقامها زي ما هي مش صيغة مُعاد بناؤها.",
    "source_ref": "مرجع خارجي · FAO-56 فصل 4 Box 11 «Calculation sheet» — استشهاد فقط بلا استضافة",
    "quote": "| u 2 | m/s | (1 + 0.34 u 2) | | | … | D /[D + g (1 + 0.34 u 2)] | | | | … | g /[D + g (1 + 0.34 u 2)] | | | | … | [900/(T mean + 273)] u 2 | | | | … | 0.408 (R n - G) | | | | mm/day |"
+  },
+  {
+   "id": "V13.11.025",
+   "type": "number",
+   "title": "ETo من حوض البخر: ET o = Kp × Epan، وصلاحيتها لفترات ١٠ أيام أو أكتر",
+   "body": "لما مفيش بيانات كافية لمعادلة بينمان-مونتييث، ينفع ETo يتحسب من بخر الحوض: ETo = Kp × Epan، حيث Kp معامل الحوض وEpan بخر الحوض بـmm/day. المصدر بيحدد استخدام الطريقة ده لفترات 10 أيام أو أطول، لأن الفرق بين بخر الحوض وبخر سطح محصول بيكبر على الفترات القصيرة. الرقم اللي بيتنقل للتصميم هو Epan المقيس، مش قيمة محسوبة عندنا.",
+   "source_ref": "مرجع خارجي · FAO-56 فصل 4 «Determination of ETo» — استشهاد فقط بلا استضافة",
+   "quote": "Notwithstanding the difference between pan-evaporation and the evapotranspiration of cropped surfaces, the use of pans to predict ET o for periods of 10 days or longer may be warranted. The pan evaporation is related to the reference evapotranspiration by an empirically derived pan coefficient: … ET o = K p E pan (55)"
+  },
+  {
+   "id": "V13.11.026",
+   "type": "number",
+   "title": "معامل الحوض Kp بيتغير بنوع الحوض وموقع الريح — Case A وCase B",
+   "body": "Kp مش رقم عام: الحوض ليه لون وحجم وموضع بيغيّروا القياس، فالمعامل بيتحدد لنوع الحوض نفسه. المصدر بيفرّق بين حالتين: Case A لما الحوض على غطاء عشبي قصير وحواليه أرض بور، وCase B لما الحوض على أرض بور وحواليه محصول أخضر. معاملات حوض Class A والحوض الغاطس Colorado موجودة في جدولين منفصلين، وفيه جدول معادلات انحدار مشتقة منهم. اللي بيفرق عمليًا إن نفس قراءة الحوض بتدي ETo مختلف حسب موقع الحوض في الحقل.",
+   "source_ref": "مرجع خارجي · FAO-56 فصل 4 «Determination of ETo» — استشهاد فقط بلا استضافة",
+   "quote": "As the colour, size, and position of the pan have a significant influence on the measured results, the pan coefficients are pan specific. … Two cases are commonly considered: Case A where the pan is sited on a short green (grass) cover and surrounded by fallow soil; and Case B where the pan is sited on fallow soil and surrounded by a green crop (Figure 19). … Pan coefficients for the Class A pan and for the Colorado sunken pan for different ground cover, fetch and climatic conditions are presented in Tables 5 and 6. Regression equations derived from the tables are presented in Table 7."
+  },
+  {
+   "id": "V13.11.027",
+   "type": "number",
+   "title": "بيانات ناقصة: قدّر الناقص وارجع لمعادلة بينمان-مونتييث، مش لطريقة بديلة",
+   "body": "موقف المصدر صريح: بيانات الأرصاد المطلوبة هي الحرارة والرطوبة والريح والإشعاع، ولو فيه ناقص **التوصية القوية** إن الناقص يتقدّر بإجراءات فصل 3 وبعدين ETo يتحسب بمعادلة FAO Penman-Monteith زي ما هي. استخدام طريقة حساب بديلة محتاجة بيانات أقل «أقل توصية». السبب عملي: الطرق البديلة بتديك رقم ETo مختلف عن المرجع اللي اتعايرت عليه معاملات Kc، فتخرب التوافق بين الـETo والـKc.",
+   "source_ref": "مرجع خارجي · FAO-56 فصل 4 «Calculation procedures with missing data» — استشهاد فقط بلا استضافة",
+   "quote": "Where some of these data are missing or cannot be calculated, it is strongly recommended that the user estimate the missing climatic data with one of the procedures presented in Chapter 3 and that the FAO Penman-Monteith method be used for the calculation of ET o. The use of an alternative ET o calculation procedure, requiring only limited meteorological parameters, is less recommended."
+  },
+  {
+   "id": "V13.11.028",
+   "type": "number",
+   "title": "لو عندك Tmax وTmin بس: قدّر الريح بـ٢ م/ث وكمّل ببينمان-مونتييث",
+   "body": "المثال الرسمي في المصدر لحالة مفيش غير Tmax وTmin (محطة عند ليون، الارتفاع 200 م): بيستخدم سرعة ريح 2 m/s كتقدير مؤقت. التبرير إن سطح المحصول المرجعي ارتفاعه 0.12 م، وسرعة الريح داخلة في بسط ومقام المعادلة، فـETo مش حساس كتير لتغيّر الريح في المدى الطبيعي. ده أنفع مسار للمزارع المصري اللي عنده حرارة بس: تقدير الريح والإشعاع والرطوبة من فصل 3، مش التحويل لطريقة Blaney-Criddle.",
+   "source_ref": "مرجع خارجي · FAO-56 فصل 4 «Calculation procedures with missing data» — استشهاد فقط بلا استضافة",
+   "quote": "Estimation of wind speed: 2 m/s is used as a temporary estimate. Due to the relatively small crop height of 0.12 m of the reference crop and the appearance of u 2 in both the nominator and denominator of the FAO Penman-Monteith equation, ET o is not highly sensitive to normal ranges of wind speed."
+  },
+  {
+   "id": "V13.11.029",
+   "type": "number",
+   "title": "شروط استخدام الطرق البديلة: الإشعاع لما مفيش ريح ورطوبة · Blaney-Criddle لما فيه حرارة بس",
+   "body": "قبل FAO-56 كانت الطرق الأربعة بتتوزع على حسب البيانات المتاحة: طريقة الإشعاع للمناطق اللي فيها حرارة وشمس (أو غيوم أو إشعاع) بس من غير سرعة ريح ولا رطوبة؛ وطريقة Blaney-Criddle للمناطق اللي فيها بيانات حرارة بس. الشرط هنا هو اللي يحكم الاختيار، مش دقة الطريقة. وفي FAO-56 نفسها مفيش إجراء تفصيلي للطريقتين دول — المصدر بيوصي ببينمان-مونتييث كطريقة وحيدة، فالبطاقة دي بتوثّق الشرط التاريخي مش بتقدم وصفة.",
+   "source_ref": "مرجع خارجي · FAO-56 فصل 2 «Crop evapotranspiration» — استشهاد فقط بلا استضافة",
+   "quote": "The radiation method was suggested for areas where available climatic data include measured air temperature and sunshine, cloudiness or radiation, but not measured wind speed and air humidity. Finally, the publication proposed the use of the Blaney-Criddle method for areas where available climatic data cover air temperature data only."
+  },
+  {
+   "id": "V13.11.030",
+   "type": "number",
+   "title": "حدود الطرق البديلة: اتعايرت على ١٠ أيام أو شهر، والإشعاع بيغلط في الجو الجاف",
+   "body": "تلات قيود لازم تتحفظ قبل أي استخدام للطرق البديلة: (1) كلها اتعايرت على حسابات 10 أيام أو شهرية، مش يومية ولا ساعية، وBlaney-Criddle كانت موصى بيها لفترات شهر أو أطول والحوض لـ10 أيام أو أطول؛ (2) طريقة الإشعاع بتدي نتائج كويسة في المناخ الرطب اللي فيه الحد الأيروديناميكي صغير، لكن أداؤها في الظروف الجافة متقلب وبتميل لتقليل البخر-نتح — وده بالظبط مناخ مصر؛ (3) الاستخدام على خطوة يومية خارج شروط المعايرة غلط شائع، والمصدر بيقول إن المستخدمين مش دايمًا التزموا بالشروط دي.",
+   "source_ref": "مرجع خارجي · FAO-56 فصل 2 «Crop evapotranspiration» — استشهاد فقط بلا استضافة",
+   "quote": "These climatic methods to calculate ET o were all calibrated for ten-day or monthly calculations, not for daily or hourly calculations. The Blaney-Criddle method was recommended for periods of one month or longer. For the pan method it was suggested that calculations should be done for periods of ten days or longer. … The radiation methods show good results in humid climates where the aerodynamic term is relatively small, but performance in arid conditions is erratic and tends to underestimate evapotranspiration."
   }
  ],
  "14/ch01": [
@@ -79855,7 +79903,7 @@
  "16/ch13": [
   {
    "id": "V16.13.001",
-   "type": "rule",
+   "type": "concept",
    "title": "الموج طاقة بتوصل للمنشأ، مش ميّة بتيجي",
    "body": "اللي بيوصل من البحر للمنشأ هو **الطاقة**، مش الماء. جزيئات الماء بتلف في مدارات مغلقة وترجع مكانها، والشكل هو اللي بيقطع آلاف الكيلومترات. وده أصل معظم أخطاء التصميم: اللي فاكر إن الماء «بييجي» للكاسر بيحسب كمية ميّة، واللي فاهم إن الطاقة هي اللي بتيجي بيحسب قوة وقدرة.",
    "source_ref": "MAWRID · المجلد الثاني: الهيدروديناميكا الساحلية والأمواج والمد والجزر والتيارات · إصدار ديسمبر ٢٠٢٦ · الفصل ٥ · §٥.١ · ص ٢٤",
@@ -79863,7 +79911,7 @@
   },
   {
    "id": "V16.13.002",
-   "type": "rule",
+   "type": "number",
    "title": "التصنيف بالماء النسبي d/L مش بالعمق المطلق",
    "body": "الموجة ما تتصنّفش بعمقها المطلق، بتتصنّف بنسبة العمق للطول (d/L). مثال من المصدر: موجة دورها ٣ ثوانٍ في عمق ١٠ أمتار = **مياه عميقة**، وموجة دورها ١٥ ثانية في نفس العمق = **مياه ضحلة**. يعني نفس العمق بيصنّف الموجتين عكس بعض.",
    "source_ref": "MAWRID · المجلد الثاني: الهيدروديناميكا الساحلية والأمواج والمد والجزر والتيارات · إصدار ديسمبر ٢٠٢٦ · الفصل ٥ · §٥.٣ · ص ٢٥",
@@ -79887,7 +79935,7 @@
   },
   {
    "id": "V16.13.005",
-   "type": "rule",
+   "type": "concept",
    "title": "البحر غير منتظم: التصميم يحتاج إحصاء مش موجة واحدة",
    "body": "الموجة المنتظمة موجة نظرية واحدة بارتفاع ودور ثابتين، بتتستخدم في الحساب والنماذج. لكن البحر الحقيقي **غير منتظم**: مجموعة موجات بأدوار وارتفاعات مختلفة بتوصل مع بعض، فالحالة البحرية بتوصف بمعاملات إحصائية زي الارتفاع المعتبر Hs والدور المقابل — **مش بموجة واحدة**.",
    "source_ref": "MAWRID · المجلد الثاني: الهيدروديناميكا الساحلية والأمواج والمد والجزر والتيارات · إصدار ديسمبر ٢٠٢٦ · الفصل ٥ · §٥.٤ · ص ٢٥",

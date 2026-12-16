@@ -5,18 +5,17 @@
  "kicker": "",
  "title_ar": "احتياجات المحاصيل المائية وجدولة الري",
  "title_en": "Crop Water Requirements and Irrigation Scheduling",
- "count": 24,
+ "count": 30,
  "cards": [
   {
    "unit_id": "V13.11.001",
-   "type": "rule",
+   "type": "concept",
    "title": "ETo بيتحسب بطريقة واحدة قياسية: FAO Penman-Monteith",
    "body": "قبل التوحيد كان فيه أربع طرق لحساب البخر-نتح المرجعي (Blaney-Criddle · الإشعاع · بنمان المعدّل · حوض التبخر)، وكل واحدة كانت **معايرة محليًا** وبتفشل خارج مكانها. القرار المعياري: **FAO Penman-Monteith هي الطريقة الوحيدة** لحساب ETo. وده اللي يخلي أرقام الاحتياج المائي قابلة للمقارنة بين المشروعات بدل ما كل مشروع يبقى بحساب.",
    "source_ref": "مرجع خارجي · FAO-56 فصل 2 «Crop evapotranspiration» — استشهاد فقط بلا استضافة",
    "verified_by": "web-text",
    "quote": "To accommodate users with different data availability, four methods were presented to calculate the reference crop evapotranspiration (ETo): the Blaney-Criddle, radiation, modified Penman and pan evaporation methods. … The FAO Penman-Monteith method is recommended as the sole ETo method for determining reference evapotranspiration.",
-   "derivation": "source",
-   "license_raw": "© FAO — All rights reserved. Citation and short quotation only. Hosting the file is prohibited."
+   "derivation": "source"
   },
   {
    "unit_id": "V13.11.002",
@@ -26,8 +25,7 @@
    "source_ref": "مرجع خارجي · FAO-56 فصل 2 «Crop evapotranspiration» — استشهاد فقط بلا استضافة",
    "verified_by": "web-text",
    "quote": "A hypothetical reference crop with an assumed crop height of 0.12 m, a fixed surface resistance of 70 s m-1 and an albedo of 0.23.",
-   "derivation": "source",
-   "license_raw": "© FAO — All rights reserved. Citation and short quotation only. Hosting the file is prohibited."
+   "derivation": "source"
   },
   {
    "unit_id": "V13.11.003",
@@ -37,19 +35,17 @@
    "source_ref": "مرجع خارجي · FAO-56 فصل 2 «Crop evapotranspiration» — استشهاد فقط بلا استضافة",
    "verified_by": "web-text",
    "quote": "r a = 208/u 2 s m -1, (with u 2 wind speed at 2 m height) r s = 70 s m -1 (1 + r s /r a) = (1 + 0.34 u 2)",
-   "derivation": "source",
-   "license_raw": "© FAO — All rights reserved. Citation and short quotation only. Hosting the file is prohibited."
+   "derivation": "source"
   },
   {
    "unit_id": "V13.11.004",
-   "type": "rule",
+   "type": "concept",
    "title": "الاحتياج المائي للمحصول = معامل المحصول × البخر-نتح المرجعي",
    "body": "العلاقة اللي بتبني عليها كل جداول الري: **ETc = Kc × ETo**. الـETo بتشيل ظروف الجو، والـKc بتشيل خصائص المحصول. وحساب ETc أربع خطوات بالترتيب: تحديد مراحل النمو وأطوالها واختيار Kc لكل مرحلة ← تعديل Kc حسب تكرار البلل أو الظروف المناخية ← بناء منحنى Kc بيغطي أي فترة في الموسم ← ضرب ETo في Kc. والمراحل أربعة: ابتدائي · تطور · منتصف · نهاية.",
    "source_ref": "مرجع خارجي · FAO-56 فصل 6 «ETc single crop coefficient» — استشهاد فقط بلا استضافة",
    "verified_by": "web-text",
    "quote": "ET c = K c ET o (58) … The calculation procedure for crop evapotranspiration, ET c, consists of: 1. identifying the crop growth stages, determining their lengths, and selecting the corresponding K c coefficients; 2. adjusting the selected K c coefficients …; 3. constructing the crop coefficient curve …; and 4. calculating ET c as the product of ET o and K c.",
-   "derivation": "source",
-   "license_raw": "© FAO — All rights reserved. Citation and short quotation only. Hosting the file is prohibited."
+   "derivation": "source"
   },
   {
    "unit_id": "V13.11.005",
@@ -59,8 +55,7 @@
    "source_ref": "مرجع خارجي · FAO-56 فصل 6 Table 11 «Lengths of crop development stages» — استشهاد فقط بلا استضافة",
    "verified_by": "web-text",
    "quote": "Cotton | | 30 | 50 | 60 | 55 | 195 | Mar-May | Egypt; Pakistan; Calif.",
-   "derivation": "source",
-   "license_raw": "© FAO — All rights reserved. Citation and short quotation only. Hosting the file is prohibited."
+   "derivation": "source"
   },
   {
    "unit_id": "V13.11.006",
@@ -70,8 +65,7 @@
    "source_ref": "مرجع خارجي · FAO-56 فصل 6 Table 11 «Lengths of crop development stages» — استشهاد فقط بلا استضافة",
    "verified_by": "web-text",
    "quote": "Maize (grain) | | 30 | 50 | 60 | 40 | 180 | April | East Africa (alt.)",
-   "derivation": "source",
-   "license_raw": "© FAO — All rights reserved. Citation and short quotation only. Hosting the file is prohibited."
+   "derivation": "source"
   },
   {
    "unit_id": "V13.11.007",
@@ -81,8 +75,7 @@
    "source_ref": "مرجع خارجي · FAO-56 فصل 6 Table 12 «Single crop coefficients Kc» — استشهاد فقط بلا استضافة",
    "verified_by": "web-text",
    "quote": "Cotton | | | 1.15-1.20 | 0.70-0.50 | 1.2-1.5 |",
-   "derivation": "source",
-   "license_raw": "© FAO — All rights reserved. Citation and short quotation only. Hosting the file is prohibited."
+   "derivation": "source"
   },
   {
    "unit_id": "V13.11.008",
@@ -92,8 +85,7 @@
    "source_ref": "مرجع خارجي · FAO-56 فصل 6 Table 12 «Single crop coefficients Kc» — استشهاد فقط بلا استضافة",
    "verified_by": "web-text",
    "quote": "Maize, Field (grain) (field corn) 1.20 0.60-0.35 11 2",
-   "derivation": "source",
-   "license_raw": "© FAO — All rights reserved. Citation and short quotation only. Hosting the file is prohibited."
+   "derivation": "source"
   },
   {
    "unit_id": "V13.11.009",
@@ -103,8 +95,7 @@
    "source_ref": "مرجع خارجي · FAO-56 فصل 6 Table 12 «Single crop coefficients Kc» — استشهاد فقط بلا استضافة",
    "verified_by": "web-text",
    "quote": "For rice growing in paddy fields with a water depth of 0.10-0.20 m, the ET c during the initial stage mainly consists of evaporation from the standing water. The K c ini in Table 12 is 1.05 for a sub-humid climate with calm to moderate wind speeds. … Rice | | 1.05 | 1.20 | 0.90-0.60 | 1 |",
-   "derivation": "source",
-   "license_raw": "© FAO — All rights reserved. Citation and short quotation only. Hosting the file is prohibited."
+   "derivation": "source"
   },
   {
    "unit_id": "V13.11.010",
@@ -114,8 +105,7 @@
    "source_ref": "مرجع خارجي · FAO-56 فصل 6 Table 20 «Fraction of soil surface wetted» — استشهاد فقط بلا استضافة",
    "verified_by": "web-text",
    "quote": "For example, for a trickle irrigation system, the fraction of the surface wetted, f w, may be only 0.4. For furrow irrigation systems, the fraction of the surface wetted may range from 0.3 to 0.8.",
-   "derivation": "source",
-   "license_raw": "© FAO — All rights reserved. Citation and short quotation only. Hosting the file is prohibited."
+   "derivation": "source"
   },
   {
    "unit_id": "V13.11.011",
@@ -125,8 +115,7 @@
    "source_ref": "مرجع خارجي · FAO-56 فصل 6 Table 12 «Single crop coefficients Kc» — استشهاد فقط بلا استضافة",
    "verified_by": "web-text",
    "quote": "The values for K c mid and K c end in Table 12 represent those for a sub-humid climate with an average daytime minimum relative humidity (RH min) of about 45% and with calm to moderate wind speeds averaging 2 m/s. For more humid or arid conditions, or for more or less windy conditions, the K c coefficients for the mid-season and end of late season stage should be modified as described in this chapter.",
-   "derivation": "source",
-   "license_raw": "© FAO — All rights reserved. Citation and short quotation only. Hosting the file is prohibited."
+   "derivation": "source"
   },
   {
    "unit_id": "V13.11.012",
@@ -136,8 +125,7 @@
    "source_ref": "مرجع خارجي · FAO-29 فصل 1 Table 1 «Guidelines for interpretations of water quality for irrigation» — استشهاد فقط بلا استضافة",
    "verified_by": "web-text",
    "quote": "| | EC w | | | dS/m | < 0.7 | 0.7 – 3.0 | > 3.0 | … | | TDS | | | mg/l | < 450 | 450 – 2000 | > 2000 |",
-   "derivation": "source",
-   "license_raw": "© FAO — All rights reserved. Citation and short quotation only. Hosting the file is prohibited."
+   "derivation": "source"
   },
   {
    "unit_id": "V13.11.013",
@@ -147,8 +135,7 @@
    "source_ref": "مرجع خارجي · FAO-29 فصل 1 Table 1 «Guidelines for interpretations of water quality for irrigation» — استشهاد فقط بلا استضافة",
    "verified_by": "web-text",
    "quote": "| SAR | = 0 – 3 | and EC w | = | | > 0.7 | 0.7 – 0.2 | < 0.2 | … | | = 3 – 6 | | = | | > 1.2 | 1.2 – 0.3 | < 0.3 | … | | = 6 – 12 | | = | | > 1.9 | 1.9 – 0.5 | < 0.5 | … | | = 12 – 20 | | = | | > 2.9 | 2.9 – 1.3 | < 1.3 | … | | = 20 – 40 | | = | | > 5.0 | 5.0 – 2.9 | < 2.9 |",
-   "derivation": "source",
-   "license_raw": "© FAO — All rights reserved. Citation and short quotation only. Hosting the file is prohibited."
+   "derivation": "source"
   },
   {
    "unit_id": "V13.11.014",
@@ -158,8 +145,7 @@
    "source_ref": "مرجع خارجي · FAO-29 فصل 1 §1.2 «Table 1 assumptions» — استشهاد فقط بلا استضافة",
    "verified_by": "web-text",
    "quote": "Water is applied infrequently, as needed, and the crop utilizes a considerable portion of the available stored soil-water (50 percent or more) before the next irrigation. At least 15 percent of the applied water percolates below the root zone (leaching fraction [LF]≥15 percent).",
-   "derivation": "source",
-   "license_raw": "© FAO — All rights reserved. Citation and short quotation only. Hosting the file is prohibited."
+   "derivation": "source"
   },
   {
    "unit_id": "V13.11.015",
@@ -169,8 +155,7 @@
    "source_ref": "مرجع خارجي · FAO-29 فصل 1 §1.2 «Table 1 assumptions» — استشهاد فقط بلا استضافة",
    "verified_by": "web-text",
    "quote": "Soil texture ranges from sandy-loam to clay-loam with good internal drainage. The climate is semi-arid to arid and rainfall is low. … Drainage is assumed to be good, with no uncontrolled shallow water table present within 2 metres of the surface.",
-   "derivation": "source",
-   "license_raw": "© FAO — All rights reserved. Citation and short quotation only. Hosting the file is prohibited."
+   "derivation": "source"
   },
   {
    "unit_id": "V13.11.016",
@@ -180,8 +165,7 @@
    "source_ref": "مرجع خارجي · FAO-29 فصل 3 §3 «Leaching requirement» — استشهاد فقط بلا استضافة",
    "verified_by": "web-text",
    "quote": "To estimate the leaching requirement, both the irrigation water salinity (ECw) and the crop tolerance to soil salinity (ECe) must be known. … It is recommended that the ECe value that can be expected to result in at least a 90 percent or greater yield be used in the calculation. … For water in the moderate to high salinity range (>1.5 dS/m), it might be better to use the ECe value for maximum yield potential (100 percent) since salinity control is critical to obtaining good yields.",
-   "derivation": "source",
-   "license_raw": "© FAO — All rights reserved. Citation and short quotation only. Hosting the file is prohibited."
+   "derivation": "source"
   },
   {
    "unit_id": "V13.11.017",
@@ -191,8 +175,7 @@
    "source_ref": "مرجع خارجي · FAO-56 فصل 8 «ETc under soil water stress» — استشهاد فقط بلا استضافة",
    "verified_by": "web-text",
    "quote": "ET c adj = K s K c ET o (81) … For soil water limiting conditions, K s < 1. Where there is no soil water stress, K s = 1.",
-   "derivation": "source",
-   "license_raw": "© FAO — All rights reserved. Citation and short quotation only. Hosting the file is prohibited."
+   "derivation": "source"
   },
   {
    "unit_id": "V13.11.018",
@@ -202,8 +185,7 @@
    "source_ref": "مرجع خارجي · FAO-56 فصل 8 «ETc under soil water stress» — استشهاد فقط بلا استضافة",
    "verified_by": "web-text",
    "quote": "The factor p normally varies from 0.30 for shallow rooted plants at high rates of ET c (> 8 mm d -1) to 0.70 for deep rooted plants at low rates of ET c (< 3 mm d -1). A value of 0.50 for p is commonly used for many crops.",
-   "derivation": "source",
-   "license_raw": "© FAO — All rights reserved. Citation and short quotation only. Hosting the file is prohibited."
+   "derivation": "source"
   },
   {
    "unit_id": "V13.11.019",
@@ -213,8 +195,7 @@
    "source_ref": "مرجع خارجي · FAO-56 فصل 8 «ETc under soil water stress» — استشهاد فقط بلا استضافة",
    "verified_by": "web-text",
    "quote": "For hot dry weather conditions, where ET c is high, p is 10-25% less than the values presented in Table 22 … When the crop evapotranspiration is low, p will be up to 20% more than the listed values. … A numerical approximation for adjusting p for ET c rate is p = p Table 22 + 0.04 (5 - ET c) where the adjusted p is limited to 0.1 £ p £ 0.8 and ET c is in mm/day.",
-   "derivation": "source",
-   "license_raw": "© FAO — All rights reserved. Citation and short quotation only. Hosting the file is prohibited."
+   "derivation": "source"
   },
   {
    "unit_id": "V13.11.020",
@@ -224,8 +205,7 @@
    "source_ref": "مرجع خارجي · FAO-56 فصل 8 Table 22 «Rooting depth and depletion fraction p» — استشهاد فقط بلا استضافة",
    "verified_by": "web-text",
    "quote": "Cotton | | 1.0-1.7 | 0.65 |",
-   "derivation": "source",
-   "license_raw": "© FAO — All rights reserved. Citation and short quotation only. Hosting the file is prohibited."
+   "derivation": "source"
   },
   {
    "unit_id": "V13.11.021",
@@ -235,8 +215,7 @@
    "source_ref": "مرجع خارجي · FAO-56 فصل 8 Table 22 «Rooting depth and depletion fraction p» — استشهاد فقط بلا استضافة",
    "verified_by": "web-text",
    "quote": "Maize, Field (grain) (field corn) | | 1.0-1.7 | 0.55 | … Maize, Sweet (sweet corn) | | 0.8-1.2 | 0.50 |",
-   "derivation": "source",
-   "license_raw": "© FAO — All rights reserved. Citation and short quotation only. Hosting the file is prohibited."
+   "derivation": "source"
   },
   {
    "unit_id": "V13.11.022",
@@ -246,8 +225,7 @@
    "source_ref": "مرجع خارجي · FAO-56 فصل 4 «Determination of ETo» — استشهاد فقط بلا استضافة",
    "verified_by": "web-text",
    "quote": "1. Derivation of some climatic parameters from the daily maximum (T max) and minimum (T min) air temperature, altitude (z) and mean wind speed (u 2). … 2. Calculation of the vapour pressure deficit (e s - e a). … 3. Determination of the net radiation (R n) as the difference between the net shortwave radiation (R ns) and the net longwave radiation (R nl). … 4. ET o is obtained by combining the results of the previous steps.",
-   "derivation": "source",
-   "license_raw": "© FAO — All rights reserved. Citation and short quotation only. Hosting the file is prohibited."
+   "derivation": "source"
   },
   {
    "unit_id": "V13.11.023",
@@ -257,8 +235,7 @@
    "source_ref": "مرجع خارجي · FAO-56 فصل 4 «Determination of ETo» — استشهاد فقط بلا استضافة",
    "verified_by": "web-text",
    "quote": "In the calculation sheet, the effect of soil heat flux (G) is ignored for daily calculations as the magnitude of the flux in this case is relatively small. The net radiation, expressed in MJ m -2 day -1, is converted to mm/day (equivalent evaporation) in the FAO Penman-Monteith equation by using 0.408 as the conversion factor within the equation.",
-   "derivation": "source",
-   "license_raw": "© FAO — All rights reserved. Citation and short quotation only. Hosting the file is prohibited."
+   "derivation": "source"
   },
   {
    "unit_id": "V13.11.024",
@@ -268,8 +245,67 @@
    "source_ref": "مرجع خارجي · FAO-56 فصل 4 Box 11 «Calculation sheet» — استشهاد فقط بلا استضافة",
    "verified_by": "web-text",
    "quote": "| u 2 | m/s | (1 + 0.34 u 2) | | | … | D /[D + g (1 + 0.34 u 2)] | | | | … | g /[D + g (1 + 0.34 u 2)] | | | | … | [900/(T mean + 273)] u 2 | | | | … | 0.408 (R n - G) | | | | mm/day |",
-   "derivation": "source",
-   "license_raw": "© FAO — All rights reserved. Citation and short quotation only. Hosting the file is prohibited."
+   "derivation": "source"
+  },
+  {
+   "unit_id": "V13.11.025",
+   "type": "number",
+   "title": "ETo من حوض البخر: ET o = Kp × Epan، وصلاحيتها لفترات ١٠ أيام أو أكتر",
+   "body": "لما مفيش بيانات كافية لمعادلة بينمان-مونتييث، ينفع ETo يتحسب من بخر الحوض: ETo = Kp × Epan، حيث Kp معامل الحوض وEpan بخر الحوض بـmm/day. المصدر بيحدد استخدام الطريقة ده لفترات 10 أيام أو أطول، لأن الفرق بين بخر الحوض وبخر سطح محصول بيكبر على الفترات القصيرة. الرقم اللي بيتنقل للتصميم هو Epan المقيس، مش قيمة محسوبة عندنا.",
+   "source_ref": "مرجع خارجي · FAO-56 فصل 4 «Determination of ETo» — استشهاد فقط بلا استضافة",
+   "verified_by": "web-text",
+   "quote": "Notwithstanding the difference between pan-evaporation and the evapotranspiration of cropped surfaces, the use of pans to predict ET o for periods of 10 days or longer may be warranted. The pan evaporation is related to the reference evapotranspiration by an empirically derived pan coefficient: … ET o = K p E pan (55)",
+   "derivation": "source"
+  },
+  {
+   "unit_id": "V13.11.026",
+   "type": "number",
+   "title": "معامل الحوض Kp بيتغير بنوع الحوض وموقع الريح — Case A وCase B",
+   "body": "Kp مش رقم عام: الحوض ليه لون وحجم وموضع بيغيّروا القياس، فالمعامل بيتحدد لنوع الحوض نفسه. المصدر بيفرّق بين حالتين: Case A لما الحوض على غطاء عشبي قصير وحواليه أرض بور، وCase B لما الحوض على أرض بور وحواليه محصول أخضر. معاملات حوض Class A والحوض الغاطس Colorado موجودة في جدولين منفصلين، وفيه جدول معادلات انحدار مشتقة منهم. اللي بيفرق عمليًا إن نفس قراءة الحوض بتدي ETo مختلف حسب موقع الحوض في الحقل.",
+   "source_ref": "مرجع خارجي · FAO-56 فصل 4 «Determination of ETo» — استشهاد فقط بلا استضافة",
+   "verified_by": "web-text",
+   "quote": "As the colour, size, and position of the pan have a significant influence on the measured results, the pan coefficients are pan specific. … Two cases are commonly considered: Case A where the pan is sited on a short green (grass) cover and surrounded by fallow soil; and Case B where the pan is sited on fallow soil and surrounded by a green crop (Figure 19). … Pan coefficients for the Class A pan and for the Colorado sunken pan for different ground cover, fetch and climatic conditions are presented in Tables 5 and 6. Regression equations derived from the tables are presented in Table 7.",
+   "derivation": "source"
+  },
+  {
+   "unit_id": "V13.11.027",
+   "type": "number",
+   "title": "بيانات ناقصة: قدّر الناقص وارجع لمعادلة بينمان-مونتييث، مش لطريقة بديلة",
+   "body": "موقف المصدر صريح: بيانات الأرصاد المطلوبة هي الحرارة والرطوبة والريح والإشعاع، ولو فيه ناقص **التوصية القوية** إن الناقص يتقدّر بإجراءات فصل 3 وبعدين ETo يتحسب بمعادلة FAO Penman-Monteith زي ما هي. استخدام طريقة حساب بديلة محتاجة بيانات أقل «أقل توصية». السبب عملي: الطرق البديلة بتديك رقم ETo مختلف عن المرجع اللي اتعايرت عليه معاملات Kc، فتخرب التوافق بين الـETo والـKc.",
+   "source_ref": "مرجع خارجي · FAO-56 فصل 4 «Calculation procedures with missing data» — استشهاد فقط بلا استضافة",
+   "verified_by": "web-text",
+   "quote": "Where some of these data are missing or cannot be calculated, it is strongly recommended that the user estimate the missing climatic data with one of the procedures presented in Chapter 3 and that the FAO Penman-Monteith method be used for the calculation of ET o. The use of an alternative ET o calculation procedure, requiring only limited meteorological parameters, is less recommended.",
+   "derivation": "source"
+  },
+  {
+   "unit_id": "V13.11.028",
+   "type": "number",
+   "title": "لو عندك Tmax وTmin بس: قدّر الريح بـ٢ م/ث وكمّل ببينمان-مونتييث",
+   "body": "المثال الرسمي في المصدر لحالة مفيش غير Tmax وTmin (محطة عند ليون، الارتفاع 200 م): بيستخدم سرعة ريح 2 m/s كتقدير مؤقت. التبرير إن سطح المحصول المرجعي ارتفاعه 0.12 م، وسرعة الريح داخلة في بسط ومقام المعادلة، فـETo مش حساس كتير لتغيّر الريح في المدى الطبيعي. ده أنفع مسار للمزارع المصري اللي عنده حرارة بس: تقدير الريح والإشعاع والرطوبة من فصل 3، مش التحويل لطريقة Blaney-Criddle.",
+   "source_ref": "مرجع خارجي · FAO-56 فصل 4 «Calculation procedures with missing data» — استشهاد فقط بلا استضافة",
+   "verified_by": "web-text",
+   "quote": "Estimation of wind speed: 2 m/s is used as a temporary estimate. Due to the relatively small crop height of 0.12 m of the reference crop and the appearance of u 2 in both the nominator and denominator of the FAO Penman-Monteith equation, ET o is not highly sensitive to normal ranges of wind speed.",
+   "derivation": "source"
+  },
+  {
+   "unit_id": "V13.11.029",
+   "type": "number",
+   "title": "شروط استخدام الطرق البديلة: الإشعاع لما مفيش ريح ورطوبة · Blaney-Criddle لما فيه حرارة بس",
+   "body": "قبل FAO-56 كانت الطرق الأربعة بتتوزع على حسب البيانات المتاحة: طريقة الإشعاع للمناطق اللي فيها حرارة وشمس (أو غيوم أو إشعاع) بس من غير سرعة ريح ولا رطوبة؛ وطريقة Blaney-Criddle للمناطق اللي فيها بيانات حرارة بس. الشرط هنا هو اللي يحكم الاختيار، مش دقة الطريقة. وفي FAO-56 نفسها مفيش إجراء تفصيلي للطريقتين دول — المصدر بيوصي ببينمان-مونتييث كطريقة وحيدة، فالبطاقة دي بتوثّق الشرط التاريخي مش بتقدم وصفة.",
+   "source_ref": "مرجع خارجي · FAO-56 فصل 2 «Crop evapotranspiration» — استشهاد فقط بلا استضافة",
+   "verified_by": "web-text",
+   "quote": "The radiation method was suggested for areas where available climatic data include measured air temperature and sunshine, cloudiness or radiation, but not measured wind speed and air humidity. Finally, the publication proposed the use of the Blaney-Criddle method for areas where available climatic data cover air temperature data only.",
+   "derivation": "source"
+  },
+  {
+   "unit_id": "V13.11.030",
+   "type": "number",
+   "title": "حدود الطرق البديلة: اتعايرت على ١٠ أيام أو شهر، والإشعاع بيغلط في الجو الجاف",
+   "body": "تلات قيود لازم تتحفظ قبل أي استخدام للطرق البديلة: (1) كلها اتعايرت على حسابات 10 أيام أو شهرية، مش يومية ولا ساعية، وBlaney-Criddle كانت موصى بيها لفترات شهر أو أطول والحوض لـ10 أيام أو أطول؛ (2) طريقة الإشعاع بتدي نتائج كويسة في المناخ الرطب اللي فيه الحد الأيروديناميكي صغير، لكن أداؤها في الظروف الجافة متقلب وبتميل لتقليل البخر-نتح — وده بالظبط مناخ مصر؛ (3) الاستخدام على خطوة يومية خارج شروط المعايرة غلط شائع، والمصدر بيقول إن المستخدمين مش دايمًا التزموا بالشروط دي.",
+   "source_ref": "مرجع خارجي · FAO-56 فصل 2 «Crop evapotranspiration» — استشهاد فقط بلا استضافة",
+   "verified_by": "web-text",
+   "quote": "These climatic methods to calculate ET o were all calibrated for ten-day or monthly calculations, not for daily or hourly calculations. The Blaney-Criddle method was recommended for periods of one month or longer. For the pan method it was suggested that calculations should be done for periods of ten days or longer. … The radiation methods show good results in humid climates where the aerodynamic term is relatively small, but performance in arid conditions is erratic and tends to underestimate evapotranspiration.",
+   "derivation": "source"
   }
  ],
  "conflicts": []
