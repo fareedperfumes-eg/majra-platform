@@ -1,9 +1,9 @@
 {
  "generated_by": "scripts/build-review-cards.mjs",
  "rule": "كل بطاقة مراجعة أصلها بطاقة موسوعة عندها دليل (اقتباس أو مراجعة بصرية) ومرجع صفحة في source_ref",
- "total_cards": 1273,
+ "total_cards": 1275,
  "skipped": {
-  "no_evidence": 9688,
+  "no_evidence": 9686,
   "no_page": 247
  },
  "items": [
@@ -2252,6 +2252,18 @@
    "href": "/encyclopedia/v9/ch06/"
   },
   {
+   "id": "V9.6.050",
+   "vol": "v9",
+   "chapter": "ch06",
+   "type": "number",
+   "front": "سمك التغليف",
+   "back": "السمك النظري الأدنى ١٢ مم (١/٢ بوصة)، والأقصى الموصى به ٢٠٠ مم (٨ بوصات) لصعوبة التطوير في الأسمك.",
+   "evidence_kind": "quote",
+   "evidence": "Minimum design thickness depends on the ability to place the pack. A 12-millimeter (1/2-inch) thick pack is theoretically adequate.",
+   "source_ref": "كود 104 · ص 473",
+   "href": "/encyclopedia/v9/ch06/"
+  },
+  {
    "id": "V9.6.051",
    "vol": "v9",
    "chapter": "ch06",
@@ -2333,6 +2345,18 @@
    "evidence_kind": "quote",
    "evidence": "The pump is normally set above the top of the screen; hence, development is primarily concentrated in the upper one-quarter or one-half the screen length. … A well so developed may pump sand for several minutes each time the pump is started. This may continue for months or even years",
    "source_ref": "كود 104 · ص 508",
+   "href": "/encyclopedia/v9/ch06/"
+  },
+  {
+   "id": "V9.6.070",
+   "vol": "v9",
+   "chapter": "ch06",
+   "type": "number",
+   "front": "مثال المصدر",
+   "back": "مضختان ٣٠٠ مم (١٢ بوصة) عند ١٧٦٠ دورة/دقيقة، ويختلف منحناهما لاختلاف تصميم المروحة والجسم.",
+   "evidence_kind": "quote",
+   "evidence": "The performance curves for two 300-millimeter (12-inch",
+   "source_ref": "كود 104 · ص 586",
    "href": "/encyclopedia/v9/ch06/"
   },
   {

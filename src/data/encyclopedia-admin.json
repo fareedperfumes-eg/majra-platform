@@ -58481,7 +58481,9 @@
    "type": "number",
    "title": "سمك التغليف",
    "body": "السمك النظري الأدنى ١٢ مم (١/٢ بوصة)، والأقصى الموصى به ٢٠٠ مم (٨ بوصات) لصعوبة التطوير في الأسمك.",
-   "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 473"
+   "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 473",
+   "quote": "Minimum design thickness depends on the ability to place the pack. A 12-millimeter (1/2-inch) thick pack is theoretically adequate.",
+   "quote2": "design thickness should be 200 millimeters (8 inches) because of the difficulty of development through a thicker pack"
   },
   {
    "id": "V9.6.051",
@@ -58630,7 +58632,9 @@
    "type": "number",
    "title": "مثال المصدر",
    "body": "مضختان ٣٠٠ مم (١٢ بوصة) عند ١٧٦٠ دورة/دقيقة، ويختلف منحناهما لاختلاف تصميم المروحة والجسم.",
-   "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 586"
+   "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 586",
+   "quote": "The performance curves for two 300-millimeter (12-inch",
+   "quote2": "pumps, shown on figure 15-1, were plotted for a constant speed of 1,760 revolutions per minute"
   },
   {
    "id": "V9.6.071",

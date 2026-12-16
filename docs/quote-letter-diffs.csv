@@ -48,6 +48,7 @@ V13.8.016,quote,78,238,accretion,Accretion
 V13.8.016,quote,78,238,half,haIf
 V13.8.017,quote,78,238,excavated,excavated2
 V9.1.003,quote,104,1,soil,oil
+V9.1.099,quote,104,528,reduces,reduce
 V9.4.026,quote,104,111,Surface,surface
 V9.4.026,quote,104,111,Borehole,borehole
 V9.4.038,quote2,104,115,Changes,changes
@@ -58,7 +59,11 @@ V9.4.085,quote,104,96,material,materials
 V9.6.008,quote,104,200,cuttings,cutting
 V9.6.008,quote,104,200,minimum,Minimum
 V9.6.020,quote,104,169,1963,1953
+V9.6.041,quote,104,472,Provide,provide
 V9.6.048,quote,104,173,cost,most
+V9.6.051,quote,104,472,storage,Storage
+V9.6.056,quote,104,474,meters,meter
+V9.6.064,quote,104,508,development,Development
 V9.7.020,quote,61,2,hydraulic,Hydraulic
 V9.7.020,quote,61,2,represents,representsa
 V9.7.022,quote,61,4,pile,piles
@@ -88,6 +93,9 @@ V9.9.091,quote,104,5,discharge,Discharge
 V9.10.018,quote,78,29,require,required
 V9.10.018,quote2,78,29,care,are
 V9.10.018,quote2,78,29,they,the
+V9.10.031,quote,104,540,Zangar,ZangaJ
+V9.10.032,quote,104,541,conductor,onductor
+V9.10.071,quote,104,570,exploration,exploJration
 V9.10.117,quote,78,68,each,reach
 V9.10.147,quote,78,155,curves,Curves
 V9.10.147,quote,78,155,were,where
