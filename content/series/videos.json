@@ -1,4 +1,70 @@
 {
   "_note": "فيديو كل حلقة = YouTube ID (١١ حرف). المصدر الوحيد للحقيقة؛ build-series-videos.mjs بيقراه ويولّد src/data/series-videos.ts. مفيش ملفات mp4 في الشجرة — الفيديوهات مستضافة على يوتيوب (غير مدرجة) والصفحة بتعرض الـembed.",
-  "videos": {}
+  "videos": {
+    "gw-s1-e1": {
+      "kind": "youtube",
+      "id": "E-C1-TRhR_o",
+      "status": "unlisted"
+    },
+    "gw-s1-e2": {
+      "kind": "youtube",
+      "id": "qys5kfDNK_0",
+      "status": "unlisted"
+    },
+    "gw-s1-e3": {
+      "kind": "youtube",
+      "id": "Xu4VbkBIYpA",
+      "status": "unlisted"
+    },
+    "gw-s1-e4": {
+      "kind": "youtube",
+      "id": "kYwVqdakPWY",
+      "status": "unlisted"
+    },
+    "gw-s1-e5": {
+      "kind": "youtube",
+      "id": "s6aqf6TB6W0",
+      "status": "unlisted"
+    },
+    "gw-s1-e6": {
+      "kind": "youtube",
+      "id": "ju0uXHDsN5M",
+      "status": "unlisted"
+    },
+    "gw-s1-e7": {
+      "kind": "youtube",
+      "id": "buFx6vCYO9E",
+      "status": "unlisted"
+    },
+    "gw-s1-e8": {
+      "kind": "youtube",
+      "id": "AIVmlf4XFas",
+      "status": "unlisted"
+    },
+    "gw-s1-e9": {
+      "kind": "youtube",
+      "id": "nzbaiiSpzCI",
+      "status": "unlisted"
+    },
+    "gw-s1-e10": {
+      "kind": "youtube",
+      "id": "mSN2EcQ-0cs",
+      "status": "unlisted"
+    },
+    "gw-s1-e11": {
+      "kind": "youtube",
+      "id": "FBTMcIuey6U",
+      "status": "unlisted"
+    },
+    "gw-s1-e12": {
+      "kind": "youtube",
+      "id": "v89-cLuKwIk",
+      "status": "unlisted"
+    },
+    "gw-s1-e13": {
+      "kind": "youtube",
+      "id": "Gy44kZGhBec",
+      "status": "unlisted"
+    }
+  }
 }
