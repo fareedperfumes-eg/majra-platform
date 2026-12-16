@@ -166,6 +166,9 @@ for (const r of rows) {
   else counts.rows_present++;
 }
 
+const noExt = rows.filter((r) => String(r.file || "").trim() && !String(r.file).trim().toLowerCase().endsWith(".pdf"));
+if (noExt.length) console.log(`⚠ صفوف باسم ملف بلا امتداد .pdf (${noExt.length}): ${noExt.slice(0, 5).map((r) => `${r.code}:${r.file}`).join(" · ")} — الفهرس بيدوّر على *.pdf، فالصف ده مش هيتلاقى حتى لو الملف موجود.`);
+
 const unreadablePages = missingRows.reduce((n, r) => {
   const a = AR(r.page_from || ""), b = AR(r.page_to || "");
   return n + (/^\d+$/.test(a) && /^\d+$/.test(b) ? Number(b) - Number(a) + 1 : 0);
