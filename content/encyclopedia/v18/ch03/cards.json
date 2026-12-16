@@ -1,0 +1,141 @@
+{
+  "volume": 18,
+  "chapter": "ch03",
+  "order": 3,
+  "kicker": "",
+  "title_ar": "تقدير الأمواج قرب الشاطئ (وحدة 18-03) — الانكسار والتموج",
+  "title_en": "Estimation of Nearshore Waves",
+  "count": 13,
+  "cards": [
+    {
+      "unit_id": "V18.3.001",
+      "type": "concept",
+      "title": "تسع عمليات بتغيّر الموجة قبل ما توصل الشاطئ",
+      "body": "الموجة وهي جاية من المياه العميقة للضحلة بيأثر فيها أكتر من عامل، مش الانكسار لوحده: الانكسار، والتموج (تغيّر الارتفاع مع العمق)، والحيود، والفقدان بالاحتكاك بالقاع، والفقدان بالتسرّب في القاع، والكسر، والنمو الإضافي من الريح، والتفاعل مع التيارات، والتفاعل بين الموجات. القايمة دي هي خريطة الفصل كله — أي حساب ساحلي بيبدأ بتحديد أي عملية من دول مؤثرة وأي واحدة مهملة.",
+      "quote": "Processes that can affect a wave as it propagates from deep into shallow water include:",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-3-2a(2) · p. II-3-4",
+      "verified_by": "pdf_layer"
+    },
+    {
+      "unit_id": "V18.3.002",
+      "type": "concept",
+      "title": "الانكسار والتموج والحيود تأثيرات انتشار — مش فقدان طاقة",
+      "body": "أول تلات عمليات في القايمة (الانكسار والتموج والحيود) بتصنّف كتأثيرات انتشار، لأنها ناتجة عن تقارب أو تباعد الموجات بفعل القاع والحدود، مش عن طاقة بتضيع. الفرق ده مش لفظي: تأثيرات الانتشار بتحافظ على الطاقة الكلية وبتعيد توزيعها، أما الفقدان والكسر فبيشيلوا طاقة من الموجة. أي حساب بيخلط بينهم بيطلع أرقام غلط.",
+      "quote": "The first three effects are propagation effects because they result from convergence or divergence of waves caused by",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-3-2a(2) · p. II-3-4",
+      "verified_by": "pdf_layer"
+    },
+    {
+      "unit_id": "V18.3.003",
+      "type": "concept",
+      "title": "التقريب الشائع: موجة أحادية اللون مع انكسار وتموج بسيطين",
+      "body": "لما التموّج (swell) يعدّي على منطقة ضحلة، الطريقة الكلاسيكية إننا نمثّله بموجة أحادية اللون (طول موجي ودور واحد) ونستخدم طرق انكسار وتموج بسيطة عشان نقدّر حالة الموجة قرب الشاطئ. التقريب ده هو حجر الأساس لكثير من دراسات الهندسة الساحلية، وبيتبني عليه بعد كده الانتقال للطيف لما التبسيط مايبقاش كافي.",
+      "quote": "Often the swell is approximated by a monochromatic wave, and simple refraction and shoaling methods are used to make nearshore-wave estimates.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-3-2c(2) · p. II-3-6",
+      "verified_by": "pdf_layer"
+    },
+    {
+      "unit_id": "V18.3.004",
+      "type": "check",
+      "title": "افتراض الحالة المستقرة — ومتى يصلح",
+      "body": "كتير من الحسابات بتحتاج افتراض إن خواص الموجة على الحد الخارجي للمنطقة مش بتتغيّر مع الوقت (حالة مستقرة). الافتراض ده يصلح بس لو معدّل تغيّر مجال الموجة في الزمن بطيء جدًا بالنسبة للزمن اللي الموجة بتاخده عشان تعدّي من الحد الخارجي للشاطئ. لو المعدّل مش بطيء، لازم نموذج معتمد على الزمن.",
+      "quote": "it is necessary for engineers to make a steady-state assumption",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-3-2c(3) · p. II-3-6",
+      "verified_by": "pdf_layer"
+    },
+    {
+      "unit_id": "V18.3.005",
+      "type": "concept",
+      "title": "الكنتورات المتوازية بتقلل طاقة الموجة لو جت بزاوية",
+      "body": "لما تكون خطوط العمق مستقيمة ومتوازية، والموجة جاية بميل على الشاطئ، الطاقة اللي بتوصل للداخل بتقل. السبب إن الأشعة بتتباعد مع الانكسار، فالطاقة بتتوزّع على جبهة أطول. النتيجة العملية إن نفس الموجة العميقة بتوصل أضعف لو زاوية اقترابها مش عمودية.",
+      "quote": "Simple parallel contours tend to reduce the energy of waves inshore if they approach at an angle.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-3-3a(2) · p. II-3-7",
+      "verified_by": "pdf_layer"
+    },
+    {
+      "unit_id": "V18.3.006",
+      "type": "concept",
+      "title": "الضفّة بتركّز الأشعة والوادي بيشتّتها",
+      "body": "شكل القاع بيحدد تركيز الطاقة أو تشتيتها: الضفّة (shoal) بتقرّب الأشعة على الضفّة نفسها وتفرّد الطاقة على الجناب، والوادي (canyon) بيعمل العكس — تركيز على الجناب وتقليل فوق رأس الوادي. ومقدار الزيادة أو النقصان مش بيعتمد على القاع بس، كمان على زاوية الاقتراب الابتدائية ودور الموجة.",
+      "quote": "Shoals tend to focus rays onto the shoals and spread energy out to either side.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-3-3a(2) · p. II-3-7",
+      "verified_by": "pdf_layer"
+    },
+    {
+      "unit_id": "V18.3.007",
+      "type": "formula",
+      "title": "قانون سنيل للموجات: sin θ / C ثابت على طول الشعاع",
+      "body": "على الكنتورات المستقيمة المتوازية، شرط استمرارية رقم الموجة بيوصّل إن النسبة بين جيب زاوية الاقتراب وسرعة الطور ثابتة على طول الشعاع. يعني لو السرعة قلت (المية ضحلة)، الزاوية بتقل معاها — والموجة بتلف وتقرب تبقى عمودية على الشاطئ. القانون ده هو نسخة البصريات من سنيل، وبيتحل بالتدرّج من نقطة على قمة الموجة في المياه العميقة.",
+      "quote": "This identity is the equivalent of Snell",
+      "quote_form": "short_sentence",
+      "source_ref": "CEM · Part II · §II-3-3b(6) · p. II-3-9",
+      "verified_by": "pdf_layer"
+    },
+    {
+      "unit_id": "V18.3.008",
+      "type": "formula",
+      "title": "H = H₀ Kₛ Kᵣ — معامل التموج ومعامل الانكسار",
+      "body": "حفظ تدفق الطاقة بين نقطتين على الشعاع بيوصل إن ارتفاع الموجة عند نقطة بيساوي ارتفاعها في المياه العميقة مضروب في معاملين: معامل التموج (shoaling) ومعامل الانكسار (refraction). الأول بيحسب تغيّر الارتفاع مع العمق على شعاع واحد، والتاني بيحسب تباعد الأشعة. الفصل بين الاتنين هو اللي بيسمح بحساب كل واحد لوحده.",
+      "quote": "where Ks is called the shoaling coefficient and Kr is the refraction coefficient.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-3-3b(9) · p. II-3-10",
+      "verified_by": "pdf_layer"
+    },
+    {
+      "unit_id": "V18.3.009",
+      "type": "mistake",
+      "title": "ممنوع تستخدم معاملات الانكسار والتموج على موجة بتكسر",
+      "body": "التحليل خطي، فبيسمح إننا نحسب المعاملات لارتفاع وحدة وبعد كده نضرب في أي ارتفاع ابتدائي. لكن الضرب ده جائز بشرط واحد: مايحصلش كسر على طول الشعاع. لو الموجة كسرت في أي نقطة على مسارها، المعاملات الخطية مابقتش تنفع والقيمة الناتجة مضلّلة.",
+      "quote": "This is permissible as long as wave breaking does not occur along a wave ray.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-3-3c(3) · p. II-3-15",
+      "verified_by": "pdf_layer"
+    },
+    {
+      "unit_id": "V18.3.010",
+      "type": "concept",
+      "title": "الأشعة بتدي صورة واضحة — بس ليها عيوب",
+      "body": "رسم الأشعة بيدي المهندس صورة مفهومة وسريعة عن إزاي الموجة بتوصل للموقع، وده سبب إنه شائع. بس الطريقة ليها عيوب لما تتطبق على قاع حقيقي معقّد، وده اللي بيدفع للانتقال لنماذج انتشار متقدمة. الفصل بيحط الحدود دي صريحة بدل ما يسيبها للاستنتاج.",
+      "quote": "Estimating wave propagation patterns with wave rays is intuitively and visually satisfying, and often very useful.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-3-3d(1) · p. II-3-15",
+      "verified_by": "pdf_layer"
+    },
+    {
+      "unit_id": "V18.3.011",
+      "type": "concept",
+      "title": "الحيود زي الانكسار والتموج في الأهمية — مش تفصيلة",
+      "body": "الحيود عملية انتشار ممكن تكون بنفس أهمية الانكسار والتموج، مش ملحق اختياري. المدخل الكلاسيكي ليه هو موجة بتعدّي من رأس حاجز أمواج، وده أشهر تطبيق في الموانئ. اللي بيتعامل مع الحيود كتفصيلة بيقلّل من قيمة حسابات الميناء.",
+      "quote": "Wave diffraction is a process of wave propagation that can be as important as refraction and shoaling.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-3-3e · p. II-3-16",
+      "verified_by": "pdf_layer"
+    },
+    {
+      "unit_id": "V18.3.012",
+      "type": "concept",
+      "title": "الحيود وKd مش في الفصل ده — في Part II-7",
+      "body": "الفصل بيقولها صريح: نظرية الحيود بتتأجل لحد جزء الهيدروديناميكا البحرية، لأن تطبيقها الأشهر على تفاعل الموجات مع منشآت الميناء. يعني اللي بيدوّر على معامل الحيود ومجموعة الحالات بتاعته، مكانه جزء تاني — والفصل ده بيسدّ الطريق بدل ما يخترع صيغة.",
+      "quote": "derivation of wave diffraction is deferred until Part II-7 (Harbor Hydrodynamics)",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-3-3e · p. II-3-16",
+      "verified_by": "pdf_layer"
+    },
+    {
+      "unit_id": "V18.3.013",
+      "type": "concept",
+      "title": "الطيف بيتحوّل مكوّن مكوّن — مش موجة واحدة",
+      "body": "لما ننتقل من موجة واحدة لمجال موجي، الانكسار والتموج بيتحسبوا لكل مكوّن تردد واتجاه على حدة، وبعد كده المجموع المتحوّل هو مجموع المكوّنات. الشرط تاني: مايحصلش كسر ولا فقدان على مسار المكوّن. لو حصل، النماذج الطيفية المتقدمة بتحسب التحوّل موضعيًا بدل الضرب البسيط.",
+      "quote": "In principle, refraction and shoaling of a wave field in terms of its spectral components simply requires computing the refraction and shoaling coefficient for each frequency-direction",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-3-3g · p. II-3-17",
+      "verified_by": "pdf_layer"
+    }
+  ]
+}
