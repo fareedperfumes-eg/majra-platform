@@ -57071,7 +57071,8 @@
    "type": "number",
    "title": "أصغر قطر مفيد",
    "body": "في الرواسب المفككة أصغر ثقب مُرضٍ نحو ١٠٠ مم (٤ بوصة)، وفي الصخر المتماسك ٧٥ مم (٣ بوصة).",
-   "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 94"
+   "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 94",
+   "quote": "In general, a 100-millimeter (4-inch) hole is about the smallest that is satisfactory in unconsolidated materials, and a 75-millimeter (3-inch) hole is the smallest satisfactory size in consolidated rock."
   },
   {
    "id": "V9.4.076",
@@ -58267,7 +58268,8 @@
    "type": "number",
    "title": "مثال القطر الفعّال",
    "body": "مصفاة ٣٠٠ مم (١٢ بوصة) بمساحة فتح ٢٥% تعادل قطراً فعّالاً ٧٥ مم (٣ بوصات).",
-   "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 169"
+   "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 169",
+   "quote": "Restated, a 300-millimeter (12-inch) screen with 25 percent open area would have an effective well diameter of 75 millimeters (3 inches) in the well and aquifer relationship."
   },
   {
    "id": "V9.6.023",
@@ -58362,7 +58364,8 @@
    "type": "number",
    "title": "فتح المواسير المشقوقة",
    "body": "نسبة المساحة المفتوحة في الأنابيب المشقوقة (slotted pipe) من نحو ١٫٠% لفتحة ٠٫٥ مم (٠٫٠٢٠ بوصة) إلى نحو ١٢% لفتحة ٦٫٢٥ مم (٠٫٢٥٠ بوصة)، في أنماط شق لا تُضعف الأنبوب بشكل جسيم.",
-   "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 172"
+   "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 172",
+   "quote": "from about 1.0 percent for 0.50-millimeter (0.020-inch) slots to about 12 percent for 6.25-millimeter (0.250-inch) slots"
   },
   {
    "id": "V9.6.036",
