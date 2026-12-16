@@ -20,6 +20,7 @@ import os
 import re
 import subprocess
 import sys
+import glob
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = os.environ.get('GATE_BASE_REF', 'HEAD~1')
@@ -100,8 +101,47 @@ def norm(s):
     return s
 
 
+# أسماء المصادر: التوكن اللي فيه حروف ورقم (FAO-56 · IMERG V06 · Sentinel-1 · SCS-CN · HEC-HMS)
+# اسم مرجع مش ادعاء رقمي. القايمة بتتجمّع من البيانات نفسها: سجل المصادر + كل source_ref
+# + أسماء ملفات المكتبة. قرار المالك ١٦ ديسمبر ٢٠٢٦.
+_SRC_TOKEN_RE = re.compile(r'[A-Za-z][A-Za-z0-9\-\./]*[0-9][A-Za-z0-9\-\./]*')
+def _source_name_tokens():
+    toks = set()
+    texts = []
+    for f in ("src/data/sources.ts",):
+        try:
+            texts.append(open(os.path.join(ROOT, f), encoding="utf-8").read())
+        except OSError:
+            pass
+    for f in glob.glob(os.path.join(ROOT, "content/encyclopedia/v*/ch*/cards.json")):
+        try:
+            for c in json.load(open(f, encoding="utf-8")).get("cards", []):
+                texts.append(str(c.get("source_ref") or ""))
+        except Exception:
+            continue
+    try:
+        texts.append(open(os.path.join(ROOT, "docs/library-manifest.csv"), encoding="utf-8").read())
+    except OSError:
+        pass
+    for t in texts:
+        for m in _SRC_TOKEN_RE.finditer(t):
+            toks.add(m.group(0))
+    return toks
+
+SOURCE_NAME_TOKENS = _source_name_tokens()
+
+def _mask_source_names(text):
+    if not SOURCE_NAME_TOKENS:
+        return text
+    out = text
+    for tok in sorted(SOURCE_NAME_TOKENS, key=len, reverse=True):
+        if tok and tok in out:
+            out = out.replace(tok, " " * len(tok))
+    return out
+
+
 def numbers_in(text):
-    text = str(text or '')
+    text = _mask_source_names(str(text or ''))
     found = set()
     for m in NUM_RE.finditer(text):
         before = text[max(0, m.start() - 25):m.start()]
