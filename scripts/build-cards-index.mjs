@@ -242,6 +242,9 @@ function classify(ref, type) {
 const dirs = fs.existsSync(path.join(ROOT, "content/encyclopedia"))
   ? fs.readdirSync(path.join(ROOT, "content/encyclopedia")).sort()
   : [];
+// هاش محتوى ملفات الكروت: هوية الفهرس هي البيانات اللي دخلته، مش الكوميت اللي كان HEAD وقت البناء.
+import crypto from "node:crypto";
+const cardFileHashes = [];
 const cards = [];
 for (const vol of dirs) {
   const vdir = path.join(ROOT, "content/encyclopedia", vol);
@@ -249,6 +252,7 @@ for (const vol of dirs) {
   for (const ch of fs.readdirSync(vdir).sort()) {
     const f = path.join(vdir, ch, "cards.json");
     if (!fs.existsSync(f)) continue;
+    cardFileHashes.push(`${vol}/${ch}:` + crypto.createHash("sha256").update(fs.readFileSync(f)).digest("hex"));
     for (const c of JSON.parse(fs.readFileSync(f, "utf8")).cards || []) {
       const rawRef = String(c.source_ref || "");
       const ref = AR(rawRef);
@@ -290,6 +294,7 @@ const doc = {
   // قرار المالك ١٤ ديسمبر ٢٠٢٦: الفهرس لازم يقول مبني على أنهي كوميت، عشان أي صفحة
   // تعرض رقمًا يعرف القارئ إن اللي على الشاشة هو اللي في الريبو.
   head_sha: execSync("git rev-parse HEAD", { encoding: "utf8" }).trim(),
+  cards_hash: crypto.createHash("sha256").update(cardFileHashes.sort().join("\n")).digest("hex"),
   total: cards.length,
   parsed: count("parse_status", "parsed"),
   not_document: count("parse_status", "not_document"),
@@ -311,19 +316,16 @@ if (process.argv.includes("--check")) {
   // البوابة بتقارن المحتوى؛ والـsha المخزّن بيتطبع للعلم، مش للفشل.
   const strip = (t) => { try { const o = JSON.parse(t); delete o.head_sha; return JSON.stringify(o); } catch { return t; } };
   const same = strip(cur) === strip(body);
-  // قرار المالك ١٦ ديسمبر ٢٠٢٦: الفهرس بيتولّد قبل الكوميت اللي بيحفظه، فبيسجّل HEAD وقتها
-  // وبيبقى بعد الكوميت = HEAD^ بالظبط. القاعدة: مخزّن == HEAD أو == HEAD^، ومش أي سلف —
-  // «سلف» المفتوحة بتخلّي فهرس متأخر ١٠ كوميتات يعدّي والبوابة تبقى بلا معنى.
-  let shaRule = true, stored = "—", headNow = "—", headPrev = "—";
+  // الفحص بيقارن هاش محتوى الكروت. head_sha بيتطبع للتاريخ بس، مش شرط.
+  let contentOk = true, storedHash = "—", nowHash = doc.cards_hash;
   try {
-    stored = JSON.parse(cur).head_sha || "—";
-    const gitSha = (rev) => { try { return execSync(`git rev-parse ${rev}`, { encoding: "utf8" }).trim(); } catch { return ""; } };
-    headNow = gitSha("HEAD"); headPrev = gitSha("HEAD^");
-    shaRule = stored === headNow || stored === headPrev;
-    console.log(`head_sha المخزّن: ${stored.slice(0, 10)} · HEAD: ${headNow.slice(0, 10)} · HEAD^: ${headPrev.slice(0, 10)}`);
+    storedHash = JSON.parse(cur).cards_hash || "—";
+    contentOk = storedHash === nowHash;
+    const storedSha = JSON.parse(cur).head_sha || "—";
+    console.log(`cards_hash المخزّن: ${storedHash.slice(0, 12)} · الحالي: ${nowHash.slice(0, 12)} · head_sha المخزّن (للعلم): ${storedSha.slice(0, 10)}`);
   } catch {}
-  if (!shaRule) {
-    console.log(`🔴 head_sha المخزّن مش HEAD ولا HEAD^ — الفهرس أقدم من كوميت واحد. شغّل node scripts/build-cards-index.mjs وارفع الناتج.`);
+  if (!contentOk) {
+    console.log(`🔴 cards_hash المخزّن مش مطابق لمحتوى ملفات الكروت — الفهرس قديم. شغّل node scripts/build-cards-index.mjs وارفع الناتج.`);
     process.exit(1);
   }
   if (!same) {

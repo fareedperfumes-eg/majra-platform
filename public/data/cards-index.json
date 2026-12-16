@@ -1,6 +1,7 @@
 {
  "generated_from": "content/encyclopedia/*/*/cards.json",
- "head_sha": "f06cb87f0df72cfd31c6e7d0cd1b73ab0520c3cb",
+ "head_sha": "4ec07f37e975716bc692e9af838be96728aee1b5",
+ "cards_hash": "38d6c2b4bcaa05b98932b7bec98328f89461d509e6d18b434675b5f2cf16c28b",
  "total": 11268,
  "parsed": 8000,
  "not_document": 2814,
