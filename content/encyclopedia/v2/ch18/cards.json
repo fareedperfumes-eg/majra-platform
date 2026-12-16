@@ -33,7 +33,7 @@
       "title": "سلسلة الحل في ثماني خطوات.",
       "body": "السلسلة كما تعرضها الورقة: ارتفاع رقمي، ثم ترسيم الحوض والشبكة، ثم غطاء أرضي وتربة من دمج بصري ورادار، ثم أرقام منحنى الاستخلاص، ثم فواقد، ثم هيدروجراف، ثم توجيه، ثم نموذج هيدروليكي للعمق والسرعة. كل خطوة بتغذي اللي بعدها، وخطأ الارتفاع بينتشر في السلسلة كلها.",
       "source_ref": "مرجع خارجي · Mashaly & Ghoneim (2018) Remote Sensing 10(8):1204 · CC BY 4.0 · ص1 · ملخص",
-      "verified_by": "pdf-text",
+      "verified_by": "pdf_layer",
       "derivation": "source",
       "quote": "The land use/land cover and soil properties were mapped from fused ASTER multispectral and ALOS-PALSAR Synthetic Aperture Radar (SAR) data to produce a hybrid image that combines spectral properties and surface roughness, respectively."
     },
@@ -43,7 +43,7 @@
       "title": "المعطيات ومصدر كل واحد — مساحة الحوض",
       "body": "الأرقام المنشورة عن الأثر: 217 مبنى و7 كيلومتر من الطريق و1.43 كيلومتر من السكة في الجزء الأسفل من الوادي. مساحة الحوض الكاملة مش في الملخص، فاللي يتحسب من الورقة هو المساحة المتأثرة مش مساحة الحوض.",
       "source_ref": "مرجع خارجي · Mashaly & Ghoneim (2018) Remote Sensing 10(8):1204 · CC BY 4.0 · ص1 · ملخص",
-      "verified_by": "pdf-text",
+      "verified_by": "pdf_layer",
       "derivation": "source",
       "quote": "A flood of this magnitude would inundate 217 buildings, 7 km of the highway, and 1.43 km of the railroad in the downstream area of Wadi El-Ambagi."
     },
@@ -53,7 +53,7 @@
       "title": "المعطيات ومصدر كل واحد — عمق المطر",
       "body": "عمق المطر جاي من عاصفتين موثقتين في المنطقة: 30 مم و60 مم على مدى ساعتين، والورقة بتستخدمهم سيناريوهين تصميميين. معناها إن عمق التصميم في الفصل مبني على حدثين موثقين، مش على تحليل تكراري كامل.",
       "source_ref": "مرجع خارجي · Mashaly & Ghoneim (2018) Remote Sensing 10(8):1204 · CC BY 4.0 · ص1 · ملخص",
-      "verified_by": "pdf-text",
+      "verified_by": "pdf_layer",
       "derivation": "source",
       "quote": "The results showed that storm events with rainfall intensities of 30 mm and ~60 mm over a two-hour period would generate maximum peak flows of 165 m3 s−1 and 875 m3 s−1 , respectively."
     },
@@ -63,7 +63,7 @@
       "title": "المعطيات ومصدر كل واحد — المنحنى الرقمي المركب",
       "body": "الارتفاع الرقمي المركب: نموذج رادار عام من مصدر مفتوح، ونموذج من زوج صور WorldView-2 بدقة 2 متر. الفرق مش تفصيلة: النموذج الأدق هو اللي استُخدم في محاكاة المدينة، والنموذج العام اتساب لترسيم الأحواض الكبيرة.",
       "source_ref": "مرجع خارجي · Mashaly & Ghoneim (2018) Remote Sensing 10(8):1204 · CC BY 4.0 · ص1 · ملخص",
-      "verified_by": "pdf-text",
+      "verified_by": "pdf_layer",
       "derivation": "source",
       "quote": "Here, elevation data were extracted from Shuttle Radar Topography Mission (SRTM) and a two-meter digital elevation model (DEM) derived from WorldView-2 stereo pair imagery."
     },
@@ -204,7 +204,7 @@
       "title": "مثال 2.18 — ١: المعطيات",
       "body": "المعطيات المطلوبة: عمق مطر على ساعتين، وارتفاع رقمي، وغطاء أرضي وتربة، ثم إعداد نموذج هيدرولوجي للتوجيه ونموذج هيدروليكي للعمق والسرعة. الناتج المطلوب: تصريف الذروة وعمق المياه والسرعة، وكلها منشورة للسيناريوهين.",
       "source_ref": "مرجع خارجي · El-Bagoury & Gad (2024) Water 16(2):356 · CC BY 4.0 · ص 1",
-      "verified_by": "pdf-text",
+      "verified_by": "pdf_layer",
       "derivation": "source",
       "quote": "This study assessed and predicted flash flood hazards by calculating discharge volume, peak flow, flood depth, and velocity using the Hydrologic Engineering Centre-River Analysis System and Hydrologic Modelling System (HEC-HMS and HEC-RAS) software."
     },
@@ -256,7 +256,7 @@
       "title": "مثال 2.18 — ٦: أكبر نسبة خطأ في السلسلة",
       "body": "أكبر مصدر خطأ في السلسلة هو الارتفاع الرقمي نفسه: النموذج العام الخشن كان تحديًا لنمذجة التصريف، والحل كان نموذج بدقة 2 متر. يعني الخطأ مش في طريقة الفواقد، الخطأ في المدخل الطبوغرافي.",
       "source_ref": "مرجع خارجي · Mashaly & Ghoneim (2018) Remote Sensing 10(8):1204 · CC BY 4.0 · ص1 · ملخص",
-      "verified_by": "pdf-text",
+      "verified_by": "pdf_layer",
       "derivation": "source",
       "quote": "Here, elevation data were extracted from Shuttle Radar Topography Mission (SRTM) and a two-meter digital elevation model (DEM) derived from WorldView-2 stereo pair imagery."
     },
@@ -410,7 +410,7 @@
       "title": "• الأوراق التي بُنيت عليها السلسلة، وكلها قُرئت",
       "body": "السلسلة مبنية على ورقة واحدة أساسية، وكل نص منقول هنا من نص الورقة المنشورة نفسها بصفحتها، مش من ملخص ثانوي. ونتيجة الورقة نفسها: دمج الاستشعار عن بعد بالنمذجة الهيدرولوجية مسار عملي في المناطق النادرة البيانات.",
       "source_ref": "مرجع خارجي · Mashaly & Ghoneim (2018) Remote Sensing 10(8):1204 · CC BY 4.0 · ص1 · ملخص",
-      "verified_by": "pdf-text",
+      "verified_by": "pdf_layer",
       "derivation": "source",
       "quote": "Findings from this work indicate that the integration of remote sensing and hydrological modeling can be a practical and quick approach to predict flash flood hazards in arid regions where data are scarce."
     },
@@ -554,7 +554,7 @@
       "title": "سؤال مراجعة — خلية 20 م ومقياس تسليم",
       "body": "سؤال المراجعة: لو دقة الارتفاع الرقمي تحسنت، هل يتغير قرار التصميم؟ الورقة بتقول إن الانتقال من نموذج عام خشن لنموذج بدقة 2 متر هو اللي غيّر القدرة على نمذجة المدينة — فالتحسن بيغيّر القرار. لكن الورقة مش بتعطي حساسية رقمية لكل خلية، فأي رقم عن خلية معينة خارج المصدر.",
       "source_ref": "مرجع خارجي · Mashaly & Ghoneim (2018) Remote Sensing 10(8):1204 · CC BY 4.0 · ص1 · ملخص",
-      "verified_by": "pdf-text",
+      "verified_by": "pdf_layer",
       "derivation": "source",
       "quote": "Here, elevation data were extracted from Shuttle Radar Topography Mission (SRTM) and a two-meter digital elevation model (DEM) derived from WorldView-2 stereo pair imagery."
     },
