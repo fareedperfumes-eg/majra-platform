@@ -22,8 +22,8 @@
     "mistake",
     "derived"
   ],
-  "chapter_count": 1,
-  "card_count": 16,
+  "chapter_count": 2,
+  "card_count": 28,
   "figures_dir": "figures/",
   "note": "المجلد البحري الثاني — مبني على Coastal Engineering Manual EM 1110-2-1100. الاستشهاد بالجزء والفصل والبند ورقم الصفحة المطبوع جوه ملف الفصل (p. II-1-x)، مش بصفحة الـPDF. النسخة من مرآة جامعية لملف USACE لأن publications.usace.army.mil بيرجّع 403؛ التحقق بعدد الصفحات والعنوان والبصمة sha256 في docs/library-manifest.csv.",
   "chapters": [
@@ -34,6 +34,14 @@
       "title_ar": "الأمواج البحرية — ميكانيكا الموجة",
       "title_en": "Water Wave Mechanics",
       "count": 16
+    },
+    {
+      "order": 2,
+      "path": "ch02/",
+      "file": "ch02/cards.json",
+      "title_ar": "خصائص البيئة الساحلية",
+      "title_en": "Coastal Diversity",
+      "count": 12
     }
   ]
 }

@@ -79779,5 +79779,103 @@
    "source_ref": "CEM · Part II · §II-1-2c(1)(g) · p. II-1-6",
    "quote": "In applying the seventh assumption to waves in water of varying depth (encountered when waves approach a beach), the local depth is usually used. This can be justified, but not without difficulty, for most practical cases in which the bottom slope is flatter than about 1 on 10."
   }
+ ],
+ "18/ch02": [
+  {
+   "id": "V18.2.001",
+   "type": "concept",
+   "title": "السواحل هي الحد الفاصل بين ٢٩٪ يابسة و٧١٪ ماء",
+   "body": "السواحل — أو الشواطئ — هي الحواف اللي بتفصل الـ٢٩ في المية من الأرض اللي يابسة عن الـ٧١ في المية اللي ميه. والبحر بيعيد تشكيل حواف اليابسة وبيحتتها، فبيساعد الأنهار والمياه الجوفية والمثالج والريح على تفتيت القارات.",
+   "source_ref": "CEM · Part I · §I-2-1 · p. I-2-1",
+   "quote": "The coasts, or shores, of the world are the margins separating the 29 per cent of the earth that is land from the 71 percent that is water."
+  },
+  {
+   "id": "V18.2.002",
+   "type": "concept",
+   "title": "الرواسب على الساحل عابرة — مش مستقرة",
+   "body": "الرواسب اللي بتيجي من اليابسة عادةً عابرة على السواحل: بتكوّن شواطئ أو حيود رملية أو جزر مؤقتة، وبعدها بتستقر في قاع البحر. يعني الجسم الرملي اللي بتشوفه مش موجود للأبد، وده اللي بيخلّي أي تصميم ساحلي مربوط بزمن.",
+   "source_ref": "CEM · Part I · §I-2-1 · p. I-2-1",
+   "quote": "Sediments derived from the land are often transient along the coasts, temporarily forming beaches, bars or islands before coming to rest on the sea floor."
+  },
+  {
+   "id": "V18.2.003",
+   "type": "check",
+   "title": "خمس أسباب تخلي مهندس السواحل لازم يعرف التنوع الساحلي",
+   "body": "الوثيقة بتعدّد خمسة أسباب: (أ) الساحل ديناميكي وبيتطور باستمرار لحالة جديدة · (ب) توازن العمليات وتفاعلها مختلف من منطقة لمنطقة، وفهم التنوع بيدّي مفاتيح العوامل الحرجة في موقع الدراسة · (ج) إعداد مختلفة معناها أنماط حتّ وترسيب مختلفة · (د) أدوات التحليل والإجراءات قد تصلح لمكان وتبقى غير مناسبة تماماً لمكان تاني · (هـ) الحلول الهندسية نفسها قد تصلح لإعدادات معينة بس.",
+   "source_ref": "CEM · Part I · §I-2-1a-e · p. I-2-1",
+   "quote": "Coastal engineers, managers, and planners need to be aware of coastal diversity for a number of reasons:"
+  },
+  {
+   "id": "V18.2.004",
+   "type": "mistake",
+   "title": "أداة تحليل تصلح هنا وتبوظ هناك",
+   "body": "من أخطر أخطاء التصميم الساحلي إنك تنقل أداة أو إجراء تحليلي من موقع لموقع تاني من غير ما تتأكد إن الإعداد متشابه. الوثيقة بتقول صريح إن أدوات التحليل والإجراءات قد تكون مناسبة لإعداد معين وغير مناسبة بالمرة لإعداد تاني.",
+   "source_ref": "CEM · Part I · §I-2-1d · p. I-2-1",
+   "quote": "Analytical tools and procedures may be suitable for a particular setting but totally inappropriate for another."
+  },
+  {
+   "id": "V18.2.005",
+   "type": "rule",
+   "title": "الحل الهندسي مش عالمي — يتظبط على الإعداد",
+   "body": "الحلول الهندسية كمان مش عامة: الحل قد يكون مناسب لإعدادات معينة بس، اللي بيشتغل فيها صح. فالاستراتيجيات الهندسية والتنموية والسياسات لازم تتفصّل لكل إقليم، وتفضل مرنة مع تغيّر الحالة المحلية.",
+   "source_ref": "CEM · Part I · §I-2-1e · p. I-2-1",
+   "quote": "engineering solutions may only be appropriate for certain settings where they will function properly"
+  },
+  {
+   "id": "V18.2.006",
+   "type": "mistake",
+   "title": "الصورة الشائعة للشاطئ مش هي القاعدة",
+   "body": "الصورة الذهنية الشائعة — شاطئ رملي طويل ومستقيم، ورا شعري رملي، وكثبان نباتية، ومنطقة قريبة من الشاطئ بميل لطيف وكسّارات منحنية منتظمة — هي الصورة المثالية بس، مش القاعدة على أغلب السواحل. مش كل السواحل رملية، ومش كلها الأمواج مسيطرة عليها.",
+   "source_ref": "CEM · Part I · §I-2-2 · p. I-2-1",
+   "quote": "The popular image of a long, straight, sandy beach with a sandy backshore and foreshore, vegetated sand dunes, and gently sloping near shore zone with rhythmic plunging breakers may be the ideal image of the zone where the land meets the sea, but is not the norm along most coasts."
+  },
+  {
+   "id": "V18.2.007",
+   "type": "concept",
+   "title": "مواد الشاطئ أوسع من الرمل",
+   "body": "مواد الشاطئ بتشمل طمي وغرين ورمل وأصداف وحصى وحجارة مستديرة قابلة للنقل، بالإضافة لتكوينات صخرية في مكانها أو صخر الأساس، سواء كانت قابلة للحت أو لا. وفيه سواحل بتحكمها تيارات المد أو تصرف النهر، وسواحل بيحكم شكلها المثالج أو الكائنات البحرية (المرجان) أو البراكين.",
+   "source_ref": "CEM · Part I · §I-2-2 · p. I-2-1",
+   "quote": "Shore materials include transportable muds, silts, sands, shells, gravels, and cobbles, and insitu rock formations or bedrock (erosive and non-erosive)."
+  },
+  {
+   "id": "V18.2.008",
+   "type": "concept",
+   "title": "سواحل بتغرق وسواحل بتزيد",
+   "body": "فيه أجزاء من الولايات المتحدة الساحل فيها بيهبط وبيغرق تدريجياً بشكل دايم، وفي أجزاء تانية أرض جديدة بتتراكم أو حتى بتطلع من البحر. يعني اتجاه حركة الساحل نفسه مختلف — وده بيدخل في قرار التصميم.",
+   "source_ref": "CEM · Part I · §I-2-2 · p. I-2-1",
+   "quote": "In portions of the United States, the coastal area is sinking and gradually becoming permanently inundated; in other areas, new lands are accreting or even rising out of the sea."
+  },
+  {
+   "id": "V18.2.009",
+   "type": "concept",
+   "title": "ساحل الأطلنطي الشمالي: ساحل جليدي",
+   "body": "ساحل الأطلنطي الشمالي ساحل جليدي: عادةً متعرّج بعمق ومحاط بجزر صخرية كتير، والأخوار فيه جوانبها مستقيمة ومياهها عميقة.",
+   "source_ref": "CEM · Part I · §I-2-2a · p. I-2-1",
+   "quote": "These coasts are normally deeply indented and bordered by numerous rocky islands."
+  },
+  {
+   "id": "V18.2.010",
+   "type": "concept",
+   "title": "خليج المكسيك شرق: حواجز رملية بلا رمل",
+   "body": "على ساحل فلوريدا في خليج المكسيك، الجزر الحاجزة بتبدأ من كيب رومانو وتمتد شمال لحد كيز سيدر. الخلجان المحصورة فيها جزر مانجروف كتير والأرض منخفضة فيها بحيرات ومستنقعات. شمال كيز سيدر الجزر الحاجزة بتنتهي وبيحل مكانها مستنقع واسع فيه جزر صغيرة مغطاة نبات. طبقات الصخر هناك حجر جيري، ومع انحدار الأنهار القليل والبرك والدولينات الكتير، ده بيفسّر غياب الرمل من المنطقة. وبسبب موقعها ومساحة المياه الضحلة الكبيرة قدامها، طاقة الأمواج قليلة إلا وقت الأعاصير النادرة.",
+   "source_ref": "CEM · Part I · §I-2-2d · p. I-2-6",
+   "quote": "On Florida’s Gulf of Mexico coast, barrier islands begin at Cape Romano and extend north as far as Cedar Keys."
+  },
+  {
+   "id": "V18.2.011",
+   "type": "number",
+   "title": "دلتا المسيسيبي: أحدث فروعها عمرها ١٥٠٠ سنة",
+   "body": "دلتا المسيسيبي بنت سلسلة دلتات في خليج المكسيك في العصر بعد الجليدي، وأحدثها دلتا باليز (شكل قدم الطير) وعمرها حوالي ١٥٠٠ سنة. وهي جنوب شرق نيو أورلينز، وبتقع بين ممرات قديمة بتمتد ٣٠٠ كم (١٨٦ ميل) على الساحل. معظم الدلتا الكبرى مستنقعات ومسطحات طينية فيها بحيرات ضحلة وقنوات متشابكة، والأنهار الرئيسية بنت جسور طبيعية على مسارها بارتفاع حوالي متر فوق منسوب المياه العادي، وكثير منها اترفع صناعياً لحماية المدن من الفيضان.",
+   "source_ref": "CEM · Part I · §I-2-2d · p. I-2-6",
+   "quote": "the Balize Delta (bird foot) is the latest, with an age of about 1500 years."
+  },
+  {
+   "id": "V18.2.012",
+   "type": "number",
+   "title": "١٣٠ كم بتقلب اتجاه الساحل من شمال-جنوب لشرق-غرب",
+   "body": "على بعد حوالي ١٣٠ كم شمال غرب، مستنقع الساحل بينتهي، واتجاه الساحل بيتغيّر من شمال-جنوب لشرق-غرب. وهناك خليج أوكلوكوني، اللي بيصرّف من جنوب جبال الأبلاش، بيوفّر رمل كوارتز لإعادة تكوين الجزر الحاجزة. والجزر الرملية دي، بفتحاتها المؤدية لموانئ المدن المنخفضة، بتكمل غرباً لحد دلتا نهر المسيسيبي.",
+   "source_ref": "CEM · Part I · §I-2-2d · p. I-2-6",
+   "quote": "Some 130 km to the northwest, the swamp coast ends."
+  }
  ]
 }
