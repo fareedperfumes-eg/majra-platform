@@ -1,6 +1,6 @@
 # تقاطع الترخيص مع الاستشهاد المنشور
 
-**المسار:** مولَّد بمسار الترخيص — `scripts/gen-license-exposure.mjs` (ضمن `npm run license:sync`) — من الملف الحاكم `docs/inventory-license-classes-2026-12-08.csv` (٣٥٧ صف · بصمة `c9a65edb4ebd…`) ومن `src/data/encyclopedia-admin.json` (`source_ref`). مبيقراش ولا بيكتب أي ملف من مسار الإزاحات (`page-offsets` · `range-*` · `offsets-work-state`).
+**المسار:** مولَّد بمسار الترخيص — `scripts/gen-license-exposure.mjs` (ضمن `npm run license:sync`) — من الملف الحاكم `docs/inventory-license-classes-2026-12-08.csv` (٣٥٧ صف · بصمة `49bd1785505a…`) ومن `src/data/encyclopedia-admin.json` (`source_ref`). مبيقراش ولا بيكتب أي ملف من مسار الإزاحات (`page-offsets` · `range-*` · `offsets-work-state`).
 
 **١٦٨ كود مستشهد به · ٨١٨٦ إشارة · مقيس على `0f54801b26` (٢٠٢٦-١٢-٠٨).**
 
@@ -25,7 +25,7 @@
 
 **تغيّر في الحاكم:** الأكواد `39` · `79` · `171` · `233` · `259` · `260` · `261` · `264` · `265` · `266` · `303` بقت `غير مؤكد` — ٨٥٨ بطاقة واقفة عليها. مفيش صف هنا بيقول تصنيف مش موجود في الحاكم.
 
-**المقام (من الحاكم، محسوب مش مكتوب):** `public domain` ٦٤ = ٠ مقيسة + ٦٤ مش مقيسة (٣٦ صفحة الحقوق · PDF 8 · صفحة الحقوق · PDF 8 (مقتطف بإذن ناشر) + ٧ (فاضي) + ٦ الغلاف · PDF 2 + ٤ صفحة الحقوق · PDF 8 + ٢ الغلاف · PDF 3 + ٢ صفحة الحقوق · PDF 4 + ١ آخر الوثيقة · PDF 36 + ١ صفحة الحقوق · PDF 9 + ١ ص 1 · «It has survived long enough for the copyright to expire…» + صفحة عنوان 1918 + ١ ص 1 · نفس الجملة + صفحة عنوان 1907 + ١ «There are no copyright restrictions or charges for use of DOT publications» — سياسة جهة منشورة (agency_policy_published)، سجلتها المكتبة ٨ ديسمبر + ١ آخر الوثيقة · PDF 19 + ١ الغلاف · PDF 1). `غير مؤكد` ٤٤٥ · باقي الأصناف ٧٧.
+**المقام (من الحاكم، محسوب مش مكتوب):** `public domain` ٦٤ = ٠ مقيسة + ٦٤ مش مقيسة (٣٦ صفحة الحقوق · PDF 8 · صفحة الحقوق · PDF 8 (مقتطف بإذن ناشر) + ٧ (فاضي) + ٦ الغلاف · PDF 2 + ٤ صفحة الحقوق · PDF 8 + ٢ الغلاف · PDF 3 + ٢ صفحة الحقوق · PDF 4 + ١ آخر الوثيقة · PDF 36 + ١ صفحة الحقوق · PDF 9 + ١ ص 1 · «It has survived long enough for the copyright to expire…» + صفحة عنوان 1918 + ١ ص 1 · نفس الجملة + صفحة عنوان 1907 + ١ «There are no copyright restrictions or charges for use of DOT publications» — سياسة جهة منشورة (agency_policy_published)، سجلتها المكتبة ٨ ديسمبر + ١ آخر الوثيقة · PDF 19 + ١ الغلاف · PDF 1). `غير مؤكد` ٤٤٥ · باقي الأصناف ٧٨.
 **قرار العرض:** المنصة مبتعرضش رقم تراخيص ثابت. أي عرض يحسبه البناء من الحاكم ويطبع معاه المقام (مقيس · مش مقيس · غير مؤكد).
 
 **ملاحظة:** النسخة السابقة قاست على `encyclopedia-admin.json` نسخة ٠٨:٠٢ (٥٧٢٩ إشارة)؛ الرقم فوق مقيس على الحالة الحالية، والفرق ٤٤ إشارة جاي من محتوى اتضاف بعدها (أكبر فرق: `335` ٣→٢٦ · `74` ٥٦→٧٣ · `308` ٢→١٠).
