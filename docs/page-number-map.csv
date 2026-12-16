@@ -48,7 +48,7 @@
 51,chapter_page,footer,arabic/roman,2,yes,constant,,PDF 93 = 91 · PDF 153 = 151 · PDF 273 = 271 (drawn) · PDF 4 = ii · PDF 212 = 210,drawn,إزاحة موحدة +2
 52,chapter_page,header,composite,,,per_chapter,1:13,رقم الصفحة في الترويسة مش الفوتر: «Chapter 1. Introduction 1-7» عند PDF 20 ⟵ الفصل ١ يبدأ PDF 14 · لقطة: docs/footers/52-pdf20-header-1-7.png,library,ترقيم في الترويسة: أي كاشف بيبص على آخر ٣ سطور بس هيقول «مفيش ترقيم» على وثيقة مرقّمة.
 53,book_page,header,arabic,14,yes,constant,,PDF 22 = 8 · PDF 23 = 9 · PDF 24 = 10,drawn,الرقم في الترويسة: الزوجية شمال والفردية يمين
-54,chapter_page,footer/header,arabic/dotted,,unknown,unknown,,PDF 158 = 8-42 · PDF 315 = 3,text_layer,
+54,chapter_page,footer/header,arabic/dotted,,unknown,per_chapter,1:+4;2:+7;3:+28;4:+44;5:+57;6:+72;7:+86;8:+116;9:+159;10:+178;11:+203;12:+222;13:+230;14:+236,قياس ٢٠٢٦-١٢-١٦ على طبقة نص الملف: 2-1=PDF 8 · 5-15=PDF 72 · 7-23=PDF 109 · 10-15=PDF 193 · ١٤ فصل كل واحد بإزاحة ثابتة مقيسة على ٣ الى ٣٨ صفحة,platform,إزاحة لكل فصل (ترقيم 2-1) — مش إزاحة واحدة للوثيقة
 55,chapter_page,footer/header,arabic/roman,5,yes,constant,,probe 6 صفحات: إزاحة 5 على 5 صفحات,text_layer,الإزاحة مش موحدة — يتقاس محليًا
 56,book_page,header,arabic,7,yes,constant,,PDF 17 = 10 · PDF 33 = 26,text_layer,إزاحة موحدة +7
 57,book_page,header (يمين على الزوجي · شمال على الفردي),arabic,13,yes,constant,,probe 6 صفحات: إزاحة 13 على 4 صفحات,text_layer,الرقم في الترويسة، وعلى الصفحة الزوجية يمين والفردية شمال — قص ناحية واحدة بياخد رقم الصفحة اللي جنبها. إزاحة واحدة +13 على 156 صفحة، و4 قراءات غلط في الطبقة (PDF 18 · 69 · 100 · 180). صف +14 اتشال: كان قراية على ناحية واحدة، والتسلسل 49·50·51 سليم.
