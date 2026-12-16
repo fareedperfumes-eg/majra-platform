@@ -12,6 +12,7 @@
 // يا صف لكل بطاقة، يا كوميت منفصل للترقيم بس (متن مش بيتغيّر فيه) عشان يعدّي نضيف.
 
 import fs from "node:fs";
+import { readCsvObjectsMulti } from "./lib/csv.mjs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 
@@ -26,31 +27,8 @@ function git(args) {
 
 function readCsv(file) {
   if (!fs.existsSync(file)) return [];
-  const text = fs.readFileSync(file, "utf8").replace(/^\uFEFF/, "");
-  const lines = text.split(/\r?\n/).filter((l) => l.trim());
-  if (!lines.length) return [];
-  const parse = (line) => {
-    const out = []; let cur = ""; let q = false;
-    for (let i = 0; i < line.length; i++) {
-      const ch = line[i];
-      if (q) {
-        if (ch === '"' && line[i + 1] === '"') { cur += '"'; i++; }
-        else if (ch === '"') q = false;
-        else cur += ch;
-      } else if (ch === '"') q = true;
-      else if (ch === ",") { out.push(cur); cur = ""; }
-      else cur += ch;
-    }
-    out.push(cur);
-    return out;
-  };
-  const head = parse(lines[0]).map((h) => h.trim());
-  return lines.slice(1).map((line) => {
-    const cells = parse(line);
-    const row = {};
-    head.forEach((h, i) => (row[h] = (cells[i] ?? "").trim()));
-    return row;
-  });
+  const { rows } = readCsvObjectsMulti(fs.readFileSync(file, "utf8"));
+  return rows;
 }
 
 const registry = readCsv(REG);

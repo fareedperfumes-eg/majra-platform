@@ -34,3 +34,43 @@ export function readCsvObjects(text) {
   });
   return { header, rows };
 }
+
+// قارئ سجلات كامل: الحقل المنصّص ممكن يحتوي سطر جديد (RFC 4180)، فالسطر مش سجل.
+// قراءة سطر-بسطر بتشوف السجل المتعدد كأنه «صفوف مكسورة» — وده غلط في القارئ مش في الملف.
+export function parseCsvRecords(text) {
+  const src = String(text).replace(/^\uFEFF/, "");
+  const out = [];
+  let cells = [], cur = "", q = false, line = 1, startLine = 1, seen = false;
+  const pushCell = () => { cells.push(cur); cur = ""; };
+  const pushRecord = () => { pushCell(); out.push({ cells, line: startLine }); cells = []; seen = false; };
+  for (let i = 0; i < src.length; i++) {
+    const ch = src[i];
+    if (!seen && ch !== "\n" && ch !== "\r") { startLine = line; seen = true; }
+    if (q) {
+      if (ch === '"') {
+        if (src[i + 1] === '"') { cur += '"'; i++; } else q = false;
+      } else {
+        if (ch === "\n") line++;
+        cur += ch;
+      }
+    } else if (ch === '"') { q = true; seen = true; }
+    else if (ch === ",") { pushCell(); seen = true; }
+    else if (ch === "\n") { pushRecord(); line++; }
+    else if (ch === "\r") { /* CR بيتجاهل */ }
+    else { cur += ch; seen = true; }
+  }
+  if (seen || cur.length || cells.length) pushRecord();
+  return out.filter((r) => !(r.cells.length === 1 && !r.cells[0].trim()));
+}
+
+export function readCsvObjectsMulti(text) {
+  const records = parseCsvRecords(text).filter((r) => !String(r.cells[0] || "").trim().startsWith("#"));
+  if (!records.length) return { header: [], rows: [] };
+  const header = records[0].cells.map((h) => h.trim());
+  const rows = records.slice(1).map((r) => {
+    const o = { __line: r.line, __cells: r.cells };
+    header.forEach((h, i) => { o[h] = (r.cells[i] ?? "").trim(); });
+    return o;
+  });
+  return { header, rows };
+}
