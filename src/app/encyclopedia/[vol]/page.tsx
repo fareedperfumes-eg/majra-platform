@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { volumes, volumeByNumber } from "@/data/encyclopedia";
 import { topicBySlug, topicOfChapter } from "@/data/encyclopedia-topics";
 import { ar } from "@/lib/ar";
+import declaredGaps from "@/data/declared-gaps.json";
 
 export function generateStaticParams() {
   return volumes.map((v) => ({ vol: `v${v.v}` }));
@@ -52,6 +53,22 @@ export default async function VolumePage({ params }: { params: Promise<{ vol: st
           </p>
         ) : null}
       </header>
+
+      {(declaredGaps as Record<string, { note: string; items: { title: string; detail: string }[] }>)[`v${v.v}`] ? (
+        <section className="card space-y-2 p-4">
+          <h2 className="font-display text-[14px] font-bold text-ink">الفجوات المعلنة في المجلد ده</h2>
+          <p className="text-[11px] leading-7 text-muted">
+            {(declaredGaps as Record<string, { note: string; items: { title: string; detail: string }[] }>)[`v${v.v}`].note}
+          </p>
+          <ul className="space-y-2">
+            {(declaredGaps as Record<string, { note: string; items: { title: string; detail: string }[] }>)[`v${v.v}`].items.map((g) => (
+              <li key={g.title} className="text-[12px] leading-8 text-ink">
+                <span className="font-bold">{g.title}:</span> <span className="text-muted">{g.detail}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
 
       <ol className="space-y-2">
         {v.chapters.map((c) => {

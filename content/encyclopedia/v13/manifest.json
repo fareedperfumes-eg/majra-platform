@@ -26,7 +26,7 @@
     "worked-example"
   ],
   "chapter_count": 11,
-  "card_count": 288,
+  "card_count": 309,
   "chapters": [
     {
       "order": 1,
@@ -104,7 +104,7 @@
       "file": "ch11/cards.json",
       "title_ar": "احتياجات المحاصيل المائية وجدولة الري",
       "title_en": "Crop Water Requirements and Irrigation Scheduling",
-      "count": 57
+      "count": 78
     }
   ],
   "note": "المجلد ١٣ مش معروض على المنصة قبل كده. كل بطاقة باقتباس حرفي إنجليزي من الصفحة، ومؤكَّد بصريًا من صورة الصفحة."

@@ -5,7 +5,7 @@
   "kicker": "",
   "title_ar": "احتياجات المحاصيل المائية وجدولة الري",
   "title_en": "Crop Water Requirements and Irrigation Scheduling",
-  "count": 57,
+  "count": 78,
   "cards": [
     {
       "unit_id": "V13.11.001",
@@ -575,6 +575,216 @@
       "source_ref": "مرجع خارجي · FAO-56 فصل 7 «ETc — dual crop coefficient (Kcb + Ke)» — استشهاد فقط بلا استضافة",
       "verified_by": "web-text",
       "quote": "From Table 19 … For Loam: TEW » 20 mm and REW » 9 mm",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.058",
+      "type": "number",
+      "title": "ماء أرضي غير متحكم على عمق متر إلى مترين هو أصل مشاكل الملوحة",
+      "body": "مشاكل الملوحة في الأراضي المروية بترتبط كتير بماء أرضي غير متحكم على عمق من متر لمترين من سطح الأرض. الرقم ده هو اللي يحكم قرار الصرف: طول ما الماء الأرضي في المدى ده، أي غسيل هيرجع يطلع أملاح تاني بالخاصية الشعرية.",
+      "source_ref": "مرجع خارجي · FAO-29 فصل 2 §2.4.1 Drainage — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "Salinity problems encountered in irrigated agriculture are very frequently associated with an uncontrolled water table within one to two metres of the ground surface (Figure 5).",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.059",
+      "type": "concept",
+      "title": "الماء الأرضي الضحل مصدر أملاح مستمر مش مرة واحدة",
+      "body": "لما الماء الأرضي قريب وفيه أملاح، الماء بيطلع بالخاصية الشعرية لمنطقة الجذور مع كل استهلاك للمحصول أو تبخر من السطح، فبيبقى مصدر أملاح مستمر. والتراكم بيكون أسرع في المناخ الحار اللي بتفضل فيه أجزاء من الأرض بور فترات طويلة — وده وصف مباشر لأراضي مصر.",
+      "source_ref": "مرجع خارجي · FAO-29 فصل 2 §2.4.1 Drainage — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "In most soils with a shallow water table, water rises into the active root zone by capillarity and, if the water table contains salts, it becomes a continual source of salts to the root zone as water is used by the crop or evaporates at the soil surface. Salinization from this source can be rapid in irrigated areas in hot climates where portions of the land remain fallow for extended periods.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.060",
+      "type": "number",
+      "title": "العمق الآمن للماء الأرضي: مترين على الأقل، بصرف مكشوف أو مواسير أو آبار",
+      "body": "في المناخ الجاف وشبه الجاف، مشكلة ملوحة سببها أو معقّدها صرف سيئ مش بتتحل قبل تثبيت الماء الأرضي على عمق آمن، والعمق المذكور عادة مترين على الأقل. والوسائل: مصارف مكشوفة أو مواسير أو آبار تجمع جزء من الماء المالح وتوصله لمصرف آمن. من غير الصرف ده، أي إدارة ملوحة بتبقى مسكنات.",
+      "source_ref": "مرجع خارجي · FAO-29 فصل 2 §2.4.1 Drainage — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "In arid and semi-arid climates, a salinity problem caused or complicated by poor drainage cannot be adequately controlled until the water table is stabilized and maintained at a safe depth - usually at least two metres. This requires open or tile drains or drainage wells to remove a part of the salty subsurface water and transport it to an acceptable salt-sink for safe disposal.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.061",
+      "type": "concept",
+      "title": "التحكم في الملوحة = صرف كافي + غسيل، والجدول بيفترض الاتنين",
+      "body": "التحكم الفعلي في الملوحة بيحتاج حاجتين مع بعض: صرف كافي يثبت الماء الأرضي، وغسيل يشيل الأملاح المتراكمة. وكل حسابات الجدول المنشور بتفترض إن الصرف كافي وإن كل الأملاح اللي بتتراكم في منطقة الجذور جاية من ماء الري — يعني لو أرضك فيها ماء أرضي ضحل، الجدول مش بينطبق عليها زي ما هي.",
+      "source_ref": "مرجع خارجي · FAO-29 فصل 2 §2.4.1 Drainage — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "Effective salinity control, therefore, must include adequate drainage to control and stabilize the water table and leaching as needed to reduced the accumulated salts. … The guidelines in Table 1 and the remainder of the discussion in this paper assume that all salts accumulating in the crop root zone come from the applied water.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.062",
+      "type": "number",
+      "title": "مشكلة التسرب: معدل ٣ مم/ساعة منخفض و١٢ مرتفع نسبيًا",
+      "body": "مشكلة التسرب بتحصل لما الماء ميدخلش التربة بسرعة كفاية خلال دورة ري عادية، فالتربة ما بتتزودش بالماء اللي المحصول محتاجه قبل الرية الجاية. المشكلة عادة في السنتيمترات العليا من التربة. والمقياس المنشور: معدل 3 مم/ساعة يعتبر منخفض، وفوق 12 مم/ساعة يعتبر مرتفع نسبيًا.",
+      "source_ref": "مرجع خارجي · FAO-29 فصل 3 §3.1 The infiltration problem — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "An infiltration problem occurs if the irrigation water does not enter the soil rapidly enough during a normal irrigation cycle to replenish the soil with water needed by the crop before the next irrigation. … An infiltration rate as low as 3 mm/hour is considered low while a rate above 12 mm/hour is relatively high.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.063",
+      "type": "number",
+      "title": "مياه أقل من ٠٫٢ ديسي سيمنز/م بتعمل مشكلة تسرب دايمًا تقريبًا",
+      "body": "المياه منخفضة الملوحة أقل من 0.5 dS/m بتكون أكّالة وبتغسل أملاح التربة السطحية ومنها الكالسيوم، فلما الكالسيوم يقل بتتفكك حبيبات التربة وتسد المسام ويقل التسرب. والمياه أقل من 0.2 dS/m بتعمل مشكلة تسرب دايمًا تقريبًا مهما كانت نسبة الصوديوم — ومطر المنطقة منخفض الملوحة جدًا، فمشكلة التسرب بعد المطر الغزير مش مفاجأة.",
+      "source_ref": "مرجع خارجي · FAO-29 فصل 3 §3.1.1 Infiltration problem evaluation — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "Low salinity water (less than 0.5 dS/m and especially below 0.2 dS/m) is corrosive and tends to leach surface soils free of soluble minerals and salts, especially calcium, reducing their strong stabilizing influence on soil aggregates and soil structure. … Very low salinity water (less than ECw = 0.2 ds/m) almost invariably results in water infiltration problems, regardless of the relative sodium ratio (or SAR).",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.064",
+      "type": "number",
+      "title": "الصوديوم الزايد على الكالسيوم بنسبة ٣ لواحد بيفكك التربة",
+      "body": "الصوديوم الزايد بيعمل تدهور بنيوي ويسد مسام السطح، لكن الشرط المنشور إن الصوديوم يعدي الكالسيوم بنسبة حوالي 3 لواحد. النسبة دي هي الفيصل: تحتها التربة بتفضل متماسكة، وفوقها بيحصل تفكك ونقص حاد في التسرب، وبيصعب توصيل الماء الكافي للمحصول.",
+      "source_ref": "مرجع خارجي · FAO-29 فصل 3 §3.1.1 Infiltration problem evaluation — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "Excessive sodium in irrigation water also promotes soil dispersion and structural breakdown but only if sodium exceeds calcium by more than a ratio of about 3:1. Such a relatively high sodium content (>3:1) often results in a severe water infiltration problem due to soil dispersion and plugging and sealing of the surface pores, in much the same way as does the very low salinity water.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.065",
+      "type": "concept",
+      "title": "SAR مقبولة للتقييم رغم إنها مش بتاخد تغيّر الكالسيوم في الحساب",
+      "body": "طريقة نسبة امتزاز الصوديوم SAR هي الأكثر استخدامًا لتقييم خطر التسرب، وهي بتغطي مشاكل زيادة الصوديوم بالنسبة للكالسيوم والمغنسيوم. لكنها مش بتاخد في الحساب تغيّر الكالسيوم في ماء التربة بسبب الترسيب أو الذوبان بعد الري، ففيها خطأ ما. ومع كده المصدر بيعتبرها مقبولة لمعظم مياه الري المتداولة.",
+      "source_ref": "مرجع خارجي · FAO-29 فصل 3 §3.1.1 Infiltration problem evaluation — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "The SAR equation, since it does not account for these changes, is therefore somewhat in error. However, the SAR equation and procedure is still considered an acceptable evaluation procedure for most of the irrigation water encountered in irrigated agriculture.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.066",
+      "type": "concept",
+      "title": "السمية مش نقص ماء: أيونات بتتراكم في الورق",
+      "body": "السمية مشكلة مختلفة عن الملوحة: بتحصل جوه النبات نفسه وسببها مش نقص الماء. الأيونات السامة المعتادة في ماء الري هي الكلوريد والصوديوم والبورون، وبتتراكم في الأوراق مع النتح لحد ما تسبب ضرر، والضرر بيعتمد على الوقت والتركيز وحساسية المحصول واستهلاكه للماء.",
+      "source_ref": "مرجع خارجي · FAO-29 فصل 4 §4.1 Specific ions and their effects — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "A toxicity problem is different from a salinity problem in that it occurs within the plant itself and is not caused by a water short-age. Toxicity normally results when certain ions are taken up with the soil-water and accumulate in the leaves during water transpiration to an extent that results in damage to the plant. … The usual toxic ions in irrigation water are chloride, sodium and boron.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.067",
+      "type": "concept",
+      "title": "المحاصيل الحولية أقل حساسية من الأشجار، والرشاش بيضيف امتصاص ورقي",
+      "body": "معظم المحاصيل الحولية مش حساسة للتركيزات اللي في الجدول، لكن معظم محاصيل الأشجار والنباتات الخشبية المعمّرة حساسة. ولو التركيز عالي كفاية، الأعراض ممكن تظهر على أي محصول. والصوديوم والكلوريد ممكن يتمتصوا مباشرة من الورق المبلول في الري بالرش، وده بيحصل عادة في فترات الحرارة العالية والرطوبة المنخفضة.",
+      "source_ref": "مرجع خارجي · FAO-29 فصل 4 §4.1 Specific ions and their effects — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "Not all crops are equally sensitive to these toxic ions. Most annual crops are not sensitive at the concentrations shown in Table 1 but the majority of tree crops and woody perennial-type plants are. … The toxic ions sodium and chloride can also be absorbed directly into the plant through the leaves moistened during sprinkler irrigation. This occurs typically during periods of high temperature and low humidity.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.068",
+      "type": "concept",
+      "title": "الكلوريد ما بيتثبتش في التربة: بيمشي مع الماء وبيتراكم في الأوراق",
+      "body": "الكلوريد مش بيتمسك في التربة ولا بيترسب، فبيمشي مع ماء التربة، وبياخده المحصول، وبيتراكم في الأوراق. لو التركيز في الورق عدى تحمّل المحصول، بتظهر أعراض حرق الأوراق وجفاف الأنسجة، وبيبدأ عادة عند أطراف الورقة وبيتقدم على الحواف مع زيادة الشدة. ونسبة الكلوريد اللي بتوصل للنبات بتعتمد على الري والصرف وكمية الغسيل وقدرة المحصول على استبعاده.",
+      "source_ref": "مرجع خارجي · FAO-29 فصل 4 §4.1.1 Chloride — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "The most common toxicity is from chloride in the irrigation water. Chloride is not adsorbed or held back by soils, therefore it moves readily with the soil-water, is taken up by the crop, moves in the transpiration stream, and accumulates in the leaves. … Normally, plant injury occurs first at the leaf tips (which is common for chloride toxicity), and progresses from the tip back along the edges as severity increases.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.069",
+      "type": "number",
+      "title": "النيتروجين في ماء الري: عادة أقل من ٥ ملجم/لتر وبعض الجوفية فوق ٥٠",
+      "body": "النيتروجين في ماء الري بيعمل نفس عمل سماد النيتروجين، والزيادة منه بتسبب مشاكل زي فرط النمو وتأخر النضج وسوء الجودة. التركيز في معظم المياه السطحية والجوفية عادة أقل من 5 ملجم/لتر، لكن بعض المياه الجوفية غير المعتادة ممكن تحتوي أكثر من 50 ملجم/لتر. ومياه الصرف من تحت منطقة الجذور بتبقى أعلى من كده.",
+      "source_ref": "مرجع خارجي · FAO-29 فصل 5 §5.1 Excess nitrogen — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "The concentration in most surface and groundwater is usually less than 5 mg/l NO 3 -N but some unusual groundwater may contain quantities in excess of 50 mg/l. Drainage water from below the root zone frequently has higher levels of",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.070",
+      "type": "number",
+      "title": "المحاصيل الحساسة تتأثر فوق ٥ ملجم/لتر والباقي لحد ٣٠",
+      "body": "المحاصيل الحساسة للنيتروجين ممكن تتأثر بتركيزات أعلى من 5 ملجم/لتر، ومعظم المحاصيل التانية مش بتتأثر إلا لما النيتروجين يعدي 30 ملجم/لتر. المثال المنشور: بنجر السكر بيكبر زيادة بالنيتروجين الزايد لكن نسبة السكر ونقاوته بتقل، فالمحصول القابل للاستخراج بيقل.",
+      "source_ref": "مرجع خارجي · FAO-29 فصل 5 §5.1 Excess nitrogen — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "Sensitive crops may be affected by nitrogen concentrations above 5 mg/l. Most other crops are relatively unaffected until nitrogen exceeds 30 mg/l. For example, sugarbeets, a sensitive crop, increase in size with excessive nitrogen fertilization but the sugar content and sugar purity are lower, thus the total quantity of recoverable sugar produced per hectare may actually be reduced.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.071",
+      "type": "concept",
+      "title": "النيتروجين العالي: مفيد أول الموسم وضار في الإزهار والإثمار",
+      "body": "حساسية المحصول للنيتروجين بتتغير بمرحلة النمو: المستوى العالي ممكن يفيد في النمو المبكر ويسبب خسارة في الإزهار والإثمار. فالمياه الغنية بالنيتروجين تنفع كسماد في أول الموسم، وبعدها لازم تقليل النيتروجين المضافة، وخلط المصادر أو تغييرها في المراحل الحرجة بيساعد.",
+      "source_ref": "مرجع خارجي · FAO-29 فصل 5 §5.1 Excess nitrogen — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "The sensitivity of crops varies with the growth stage. High nitrogen levels may be beneficial during early growth stages but may cause yield losses during the later flowering and fruiting stages. High nitrogen water can be used as a fertilizer early in the season.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.072",
+      "type": "number",
+      "title": "pH الطبيعي لماء الري من ٦٫٥ إلى ٨٫٤",
+      "body": "الأس الهيدروجيني مؤشر على حموضة أو قلوية الماء، ونادرًا ما يكون مشكلة بنفسه؛ استخدامه الأساسي في تحليل المياه هو كشف الماء غير الطبيعي. المدى الطبيعي لماء الري من 6.5 إلى 8.4، وأي قيمة بره المدى إنذار إن الماء محتاج تقييم أعمق، لأنه ممكن يعمل خلل تغذوي أو يحتوي أيون سام.",
+      "source_ref": "مرجع خارجي · FAO-29 فصل 5 §5.2 Abnormal pH — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "The normal pH range for irrigation water is from 6.5 to 8.4. An abnormal value is a warning that the water needs further evaluation. Irrigation water with a pH outside the normal range may cause a nutritional imbalance or may contain a toxic ion.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.073",
+      "type": "concept",
+      "title": "مياه الصرف الزراعي تحت السطحية أكبر تهديد منفرد لجودة المياه",
+      "body": "المصدر بيقول صريح إن مياه الصرف الزراعي تحت السطحية هي أكبر تهديد منفرد لجودة المياه. سبب الصرف (هندسي أو اقتصادي) مش بيغيّر النتيجة: المياه الناتجة بتحتوي تركيز عالي من الأملاح، فلازم تفكير جدي في التخلص منها قبل ما تلوّث مصادر المياه تحت.",
+      "source_ref": "مرجع خارجي · FAO-29 فصل 7 §7 Irrigation water quality and wastewater re-use — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "Agricultural subsurface drainage water presents the single greatest threat to water quality. … A drainage scheme can be implemented for engineering or economic reasons, but in either case the drainage water created by the scheme will contain a high concentration of salts. Careful consideration must be given to its disposal so that the water supplies downstream are not polluted.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.074",
+      "type": "concept",
+      "title": "رمي مياه الصرف المالحة في المجاري المائية محتاج تحكم ومعايير",
+      "body": "رمي مياه صرف عالية الملوحة في المجاري المائية ممكن يحتاج تحكم عشان تتحقق الحدود الدنيا لجودة المياه للزراعة في المناطق اللي تحت. والحلول: تغيير الممارسات الزراعية تحت لتتناسب مع نوعية أردأ، أو مشروعات بديلة تعزل مياه الصرف عن المصدر الرئيسي. ونقل مياه الصرف لموقع بعيد مكلف جدًا.",
+      "source_ref": "مرجع خارجي · FAO-29 فصل 7 §7 Irrigation water quality and wastewater re-use — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "The disposal of highly saline drainage water into river courses may need to be controlled in order to meet certain minimum standards of water quality for irrigated agriculture in downstream areas. Changes in downstream agricultural practices may be necessary to adapt to the inferior water quality, or alternative schemes may need to be implemented where the drainage or other wastewater is isolated form the main water supply. Due to the high cost of transporting wastewater to a disposal site",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.075",
+      "type": "concept",
+      "title": "الزراعة أكبر مستخدم للمياه، فإعادة الاستخدام مسار منطقي",
+      "body": "الزراعة أكبر مستخدم للمياه وبتقبل نوعية أقل من الاستخدام المنزلي والصناعي، فمن المتوقع اتجاه متزايد لاستخدام الزراعة المروية في التخلص من مياه الصرف. لكن لازم تقييم طويل المدى لتأثير الملوحة والصودية والعناصر الغذائية والعناصر النادرة على التربة والنبات، ومش كل مياه الصرف صالحة لمجرد إنها متاحة.",
+      "source_ref": "مرجع خارجي · FAO-29 فصل 7 §7 Irrigation water quality and wastewater re-use — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "Agriculture is the major user of water and can accept lower quality water than domestic and industrial users. It is therefore inevitable that there will be a growing tendency to look toward irrigated agriculture for solutions to the overall effluent disposal problem.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.076",
+      "type": "number",
+      "title": "مياه الصرف البلدية: جودة كيميائية تتقيّم بجدول ١، ومخاطر صحية تحتاج معايير منفصلة",
+      "body": "بالنسبة للمياه المعالجة، جدول 1 وقيم تحمّل الملوحة كفاية لتقدير استجابة التربة والمحصول للمكونات الكيميائية: الأملاح الكلية، والصوديوم النسبي، والأيونات السامة. لكن مياه الصرف البلدية وبعض المخلفات الصناعية الزراعية محتاجة معايير إضافية لتقدير المخاطر الصحية العامة، ودرجة الخطر بتعتمد على طريقة الري ونوع المحصول.",
+      "source_ref": "مرجع خارجي · FAO-29 فصل 7 §7 Irrigation water quality and wastewater re-use — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "The guidelines presented in Table 1 and crop salinity tolerance values in Table 4 are sufficient to make reliable estimates of soil and crop responses to the use of wastewater where the primary limitation is the chemical constituent, such as the total dissolved salts, relative sodium content and toxic ions. On the other hand, municipal wastewater and some agro-industrial effluents which may be re-used for irrigation require guidelines to estimate public health hazards.",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.077",
+      "type": "number",
+      "title": "مثال الغسيل المنشور: ماء ١٫٢ ديسي سيمنز/م وملوحة تربة مقبولة ٢٫٥",
+      "body": "المثال المنشور لنسبة الغسيل: ملوحة ماء 1.2 dS/m، والملوحة المقبولة في مستخلص التربة 2.5 dS/m لو الهدف إنتاجية 90%، أو 1.7 dS/m لو الهدف إنتاجية كاملة. الفرق بين الرقمين هو الفرق بين سياسة «نقبل خسارة بسيطة» وسياسة «نحمي الإنتاجية الكاملة»، وهو قرار إدارة مش قرار حساب.",
+      "source_ref": "مرجع خارجي · FAO-29 فصل 2 §2.4.2 Salinity control by leaching — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "| Given: | EC w | = | 1.2 dS/m | … | | EC e | = | 2.5 dS/m (from Table 4 for maize at a 90 percent yield potential) | … | | EC e | = | 1.7 dS/m (from Table 4 for maize at a 100 percent yield potential) |",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V13.11.078",
+      "type": "concept",
+      "title": "العناصر النادرة سامة بتراكيز منخفضة جدًا، والحدود في قسم منفصل",
+      "body": "غير الصوديوم والكلوريد والبورون، فيه عناصر نادرة سامة للنبات بتراكيز منخفضة جدًا. معظم مصادر الري فيها تركيزات قليلة جدًا منها فمش مشكلة عادة، والحدود القصوى المقترحة موجودة في قسم منفصل ومبنية على حماية التربة من التلوث لو الري مستمر.",
+      "source_ref": "مرجع خارجي · FAO-29 فصل 4 §4.1 Specific ions and their effects — استشهاد فقط بلا استضافة",
+      "verified_by": "web-text",
+      "quote": "Many trace elements, in addition to sodium, chloride and boron, are toxic to plants at very low concentrations. Fortunately most irrigation supplies contain very low concentrations of these trace elements and are generally not a problem. … These concentrations are based upon limits established to protect the soil resource from contamination if continuously irrigated with water which contains them.",
       "derivation": "source"
     }
   ],
