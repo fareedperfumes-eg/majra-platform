@@ -1,9 +1,9 @@
 {
  "generated_by": "scripts/build-review-cards.mjs",
  "rule": "كل بطاقة مراجعة أصلها بطاقة موسوعة عندها دليل (اقتباس أو مراجعة بصرية) ومرجع صفحة في source_ref",
- "total_cards": 1271,
+ "total_cards": 1272,
  "skipped": {
-  "no_evidence": 9690,
+  "no_evidence": 9689,
   "no_page": 234
  },
  "items": [
@@ -2116,6 +2116,18 @@
    "back": "نسبة المساحة المفتوحة في الأنابيب المشقوقة (slotted pipe) من نحو ١٫٠% لفتحة ٠٫٥ مم (٠٫٠٢٠ بوصة) إلى نحو ١٢% لفتحة ٦٫٢٥ مم (٠٫٢٥٠ بوصة)، في أنماط شق لا تُضعف الأنبوب بشكل جسيم.",
    "evidence_kind": "quote",
    "evidence": "from about 1.0 percent for 0.50-millimeter (0.020-inch) slots to about 12 percent for 6.25-millimeter (0.250-inch) slots",
+   "source_ref": "كود 104 · ص 172",
+   "href": "/encyclopedia/v9/ch06/"
+  },
+  {
+   "id": "V9.6.036",
+   "vol": "v9",
+   "chapter": "ch06",
+   "type": "number",
+   "front": "فتح الأسلاك الملتفة",
+   "back": "نسبة المساحة المفتوحة في المصافي الشبكية الملفوفة من نوع القفص (cage-type wire wound screens) من نحو ٢% لفتحة ٠٫١٥ مم (٠٫٠٠٦ بوصة) إلى ٦٢% لفتحة ٣٫٧٥ مم (٠٫١٥٠ بوصة).",
+   "evidence_kind": "quote",
+   "evidence": "(0.006-inch) slots to as much as 62 percent for 3.75-millimeter (0.150-inch) slots",
    "source_ref": "كود 104 · ص 172",
    "href": "/encyclopedia/v9/ch06/"
   },

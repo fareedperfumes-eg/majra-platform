@@ -58372,7 +58372,8 @@
    "type": "number",
    "title": "فتح الأسلاك الملتفة",
    "body": "نسبة المساحة المفتوحة في المصافي الشبكية الملفوفة من نوع القفص (cage-type wire wound screens) من نحو ٢% لفتحة ٠٫١٥ مم (٠٫٠٠٦ بوصة) إلى ٦٢% لفتحة ٣٫٧٥ مم (٠٫١٥٠ بوصة).",
-   "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 172"
+   "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 172",
+   "quote": "(0.006-inch) slots to as much as 62 percent for 3.75-millimeter (0.150-inch) slots"
   },
   {
    "id": "V9.6.037",
