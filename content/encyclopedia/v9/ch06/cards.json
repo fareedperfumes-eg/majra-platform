@@ -436,8 +436,10 @@
       "title": "سمك التغليف",
       "body": "السمك النظري الأدنى ١٢ مم (١/٢ بوصة)، والأقصى الموصى به ٢٠٠ مم (٨ بوصات) لصعوبة التطوير في الأسمك.",
       "source_ref": "كود 104 · ص 473",
-      "verified_by": "none",
-      "quote": ""
+      "verified_by": "pdf_layer",
+      "quote": "Minimum design thickness depends on the ability to place the pack. A 12-millimeter (1/2-inch) thick pack is theoretically adequate.",
+      "quote2": "design thickness should be 200 millimeters (8 inches) because of the difficulty of development through a thicker pack",
+      "info_on_page": "ص ٤٧٣ = PDF ٥٠٦ على الكتاب الكامل (إزاحة +33). الجزءان نضيفان وحرفيان على الصفحة. الكلمة اللي قبل «design thickness» في الطبقة مشوّهة، فالاقتباس بيبدأ بعدها — مفيش تصحيح حرف ومفيش «…»."
     },
     {
       "unit_id": "V9.6.051",
@@ -607,8 +609,11 @@
       "title": "مثال المصدر",
       "body": "مضختان ٣٠٠ مم (١٢ بوصة) عند ١٧٦٠ دورة/دقيقة، ويختلف منحناهما لاختلاف تصميم المروحة والجسم.",
       "source_ref": "كود 104 · ص 586",
-      "verified_by": "none",
-      "quote": ""
+      "verified_by": "pdf_layer",
+      "quote": "The performance curves for two 300-millimeter (12-inch",
+      "quote2": "pumps, shown on figure 15-1, were plotted for a constant speed of 1,760 revolutions per minute",
+      "quote3": "The difference in the performance curves for the two pumps of the same size and rate of rotation is due to the differences in impeller and bowl design.",
+      "info_on_page": "ص ٥٨٦ = PDF ٦١٩ على الكتاب الكامل (إزاحة +33). الطبقة بتطبع «}» مكان «)» في موضعين، فالاقتباس بيتوقف قبلها ويكمّل بعدها — مفيش قوس متصحّح ومفيش «…»."
     },
     {
       "unit_id": "V9.6.071",
