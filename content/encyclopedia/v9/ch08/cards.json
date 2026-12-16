@@ -1175,8 +1175,9 @@
       "body": "قياسه في المختبر بعد نقل العينة يعطي قيمة مختلفة، وقد يبدو الماء متوازنًا وهو ليس كذلك. وفي المياه الجوفية العميقة، قد يتغير الأس الهيدروجيني بمجرد تعرض الماء للهواء بسبب فقد ثاني أكسيد الكربون، وهذا سبب كافٍ للقياس الميداني.",
       "source_ref": "كود 65 · ص 1",
       "note": "جزء ناقص فقط",
-      "quote": "The unstable nature of many chemical and physical constituents in ground water requires special collection procedures and field analysis immediately after collection.",
-      "verified_by": "unverified"
+      "quote": "samples for pH, temperature, carbonate, bicarbonate, specific conductance, Eh, and dissolved oxygen.",
+      "verified_by": "unverified",
+      "quote_form": "list_fragment"
     },
     {
       "unit_id": "V9.8.124",
