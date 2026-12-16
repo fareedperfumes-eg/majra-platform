@@ -1,0 +1,39 @@
+{
+  "volume": 18,
+  "title_ar": "السواحل",
+  "title_en": "Coasts",
+  "language": "ar",
+  "direction": "rtl",
+  "base_path": "/encyclopedia/v18/",
+  "schema": [
+    "unit_id",
+    "type",
+    "title",
+    "body",
+    "figure?",
+    "source_ref"
+  ],
+  "types": [
+    "concept",
+    "rule",
+    "number",
+    "check",
+    "example",
+    "mistake",
+    "derived"
+  ],
+  "chapter_count": 1,
+  "card_count": 16,
+  "figures_dir": "figures/",
+  "note": "المجلد البحري الثاني — مبني على Coastal Engineering Manual EM 1110-2-1100. الاستشهاد بالجزء والفصل والبند ورقم الصفحة المطبوع جوه ملف الفصل (p. II-1-x)، مش بصفحة الـPDF. النسخة من مرآة جامعية لملف USACE لأن publications.usace.army.mil بيرجّع 403؛ التحقق بعدد الصفحات والعنوان والبصمة sha256 في docs/library-manifest.csv.",
+  "chapters": [
+    {
+      "order": 1,
+      "path": "ch01/",
+      "file": "ch01/cards.json",
+      "title_ar": "الأمواج البحرية — ميكانيكا الموجة",
+      "title_en": "Water Wave Mechanics",
+      "count": 16
+    }
+  ]
+}
