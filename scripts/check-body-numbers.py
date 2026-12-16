@@ -199,7 +199,23 @@ def main():
         uncovered = sorted(n for n in nums if n not in q)
         if uncovered:
             bad.append((key, str(c.get('ref') or ''), uncovered, bool(q)))
+    # قرار المالك ١٦ ديسمبر ٢٠٢٦: قايمة known معلنة بالاسم للبطاقة اللي اقتباسها مختصر
+    # والرقم موجود في المصدر بس مش داخل في المقطع المقتبس. القايمة بتنزل بس، وكل صف
+    # بيسجّل السبب — وممنوع تستخدم كطريقة لتمرير رقم مخترع.
+    KNOWN_FILE = os.path.join(ROOT, 'docs/body-numbers-known.txt')
+    known = {}
+    if os.path.exists(KNOWN_FILE):
+        for line in open(KNOWN_FILE, encoding='utf-8'):
+            line = line.strip()
+            if line and not line.startswith('#'):
+                parts = line.split('|')
+                if len(parts) >= 2:
+                    known[parts[0]] = parts[1]
+    known_hits = [b for b in bad if b[0] in known]
+    bad = [b for b in bad if b[0] not in known]
     print('منهم فيهم أرقام في المتن: %d · أرقامها مسنَدة بمراجعة الصفحة بالعين: %d' % (with_nums, covered_by_page[0]))
+    if known_hits:
+        print('معلن بالاسم في docs/body-numbers-known.txt: %d — %s' % (len(known_hits), ' · '.join(b[0] for b in known_hits)))
     for key, ref, nums, hasq in bad[:25]:
         print('✗ %s %s · أرقام في المتن بلا تغطية: %s · %s'
               % (key, ref, ' · '.join(nums), 'الاقتباس موجود ومش مغطّي' if hasq else 'مفيش اقتباس خالص'))

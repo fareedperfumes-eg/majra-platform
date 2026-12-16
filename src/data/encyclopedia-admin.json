@@ -70444,7 +70444,7 @@
    "id": "V13.11.028",
    "type": "number",
    "title": "لو عندك Tmax وTmin بس: قدّر الريح بـ٢ م/ث وكمّل ببينمان-مونتييث",
-   "body": "المثال الرسمي في المصدر لحالة مفيش غير Tmax وTmin (محطة عند ليون): بيستخدم سرعة ريح 2 m/s كتقدير مؤقت. التبرير إن سطح المحصول المرجعي ارتفاعه 0.12 م، وسرعة الريح داخلة في بسط ومقام المعادلة، فـETo مش حساس كتير لتغيّر الريح في المدى الطبيعي. ده أنفع مسار للمزارع المصري اللي عنده حرارة بس: تقدير الريح والإشعاع والرطوبة من فصل 3، مش التحويل لطريقة Blaney-Criddle.",
+   "body": "المثال الرسمي في المصدر لحالة مفيش غير Tmax وTmin (محطة عند ليون، الارتفاع 200 م): بيستخدم سرعة ريح 2 m/s كتقدير مؤقت. التبرير إن سطح المحصول المرجعي ارتفاعه 0.12 م، وسرعة الريح داخلة في بسط ومقام المعادلة، فـETo مش حساس كتير لتغيّر الريح في المدى الطبيعي. ده أنفع مسار للمزارع المصري اللي عنده حرارة بس: تقدير الريح والإشعاع والرطوبة من فصل 3، مش التحويل لطريقة Blaney-Criddle.",
    "source_ref": "مرجع خارجي · FAO-56 فصل 4 «Calculation procedures with missing data» — استشهاد فقط بلا استضافة",
    "quote": "Estimation of wind speed: 2 m/s is used as a temporary estimate. Due to the relatively small crop height of 0.12 m of the reference crop and the appearance of u 2 in both the nominator and denominator of the FAO Penman-Monteith equation, ET o is not highly sensitive to normal ranges of wind speed."
   },
@@ -70452,7 +70452,7 @@
    "id": "V13.11.029",
    "type": "number",
    "title": "شروط استخدام الطرق البديلة: الإشعاع لما مفيش ريح ورطوبة · Blaney-Criddle لما فيه حرارة بس",
-   "body": "قبل الدليل الإرشادي ده كانت الطرق الأربعة بتتوزع على حسب البيانات المتاحة: طريقة الإشعاع للمناطق اللي فيها حرارة وشمس (أو غيوم أو إشعاع) بس من غير سرعة ريح ولا رطوبة؛ وطريقة Blaney-Criddle للمناطق اللي فيها بيانات حرارة بس. الشرط هنا هو اللي يحكم الاختيار، مش دقة الطريقة. وفي FAO-56 نفسها مفيش إجراء تفصيلي للطريقتين دول — المصدر بيوصي ببينمان-مونتييث كطريقة وحيدة، فالبطاقة دي بتوثّق الشرط التاريخي مش بتقدم وصفة.",
+   "body": "قبل FAO-56 كانت الطرق الأربعة بتتوزع على حسب البيانات المتاحة: طريقة الإشعاع للمناطق اللي فيها حرارة وشمس (أو غيوم أو إشعاع) بس من غير سرعة ريح ولا رطوبة؛ وطريقة Blaney-Criddle للمناطق اللي فيها بيانات حرارة بس. الشرط هنا هو اللي يحكم الاختيار، مش دقة الطريقة. وفي FAO-56 نفسها مفيش إجراء تفصيلي للطريقتين دول — المصدر بيوصي ببينمان-مونتييث كطريقة وحيدة، فالبطاقة دي بتوثّق الشرط التاريخي مش بتقدم وصفة.",
    "source_ref": "مرجع خارجي · FAO-56 فصل 2 «Crop evapotranspiration» — استشهاد فقط بلا استضافة",
    "quote": "The radiation method was suggested for areas where available climatic data include measured air temperature and sunshine, cloudiness or radiation, but not measured wind speed and air humidity. Finally, the publication proposed the use of the Blaney-Criddle method for areas where available climatic data cover air temperature data only."
   },
@@ -70460,7 +70460,7 @@
    "id": "V13.11.030",
    "type": "number",
    "title": "حدود الطرق البديلة: اتعايرت على ١٠ أيام أو شهر، والإشعاع بيغلط في الجو الجاف",
-   "body": "تلات قيود لازم تتحفظ قبل أي استخدام للطرق البديلة: (1) كلها اتعايرت على حسابات عشرية أو شهرية، مش يومية ولا ساعية، وBlaney-Criddle كانت موصى بيها لفترات شهر أو أطول والحوض لـ10 أيام أو أطول؛ (2) طريقة الإشعاع بتدي نتائج كويسة في المناخ الرطب اللي فيه الحد الأيروديناميكي صغير، لكن أداؤها في الظروف الجافة متقلب وبتميل لتقليل البخر-نتح — وده بالظبط مناخ مصر؛ (3) الاستخدام على خطوة يومية خارج شروط المعايرة غلط شائع، والمصدر بيقول إن المستخدمين مش دايمًا التزموا بالشروط دي.",
+   "body": "تلات قيود لازم تتحفظ قبل أي استخدام للطرق البديلة: (1) كلها اتعايرت على حسابات 10 أيام أو شهرية، مش يومية ولا ساعية، وBlaney-Criddle كانت موصى بيها لفترات شهر أو أطول والحوض لـ10 أيام أو أطول؛ (2) طريقة الإشعاع بتدي نتائج كويسة في المناخ الرطب اللي فيه الحد الأيروديناميكي صغير، لكن أداؤها في الظروف الجافة متقلب وبتميل لتقليل البخر-نتح — وده بالظبط مناخ مصر؛ (3) الاستخدام على خطوة يومية خارج شروط المعايرة غلط شائع، والمصدر بيقول إن المستخدمين مش دايمًا التزموا بالشروط دي.",
    "source_ref": "مرجع خارجي · FAO-56 فصل 2 «Crop evapotranspiration» — استشهاد فقط بلا استضافة",
    "quote": "These climatic methods to calculate ET o were all calibrated for ten-day or monthly calculations, not for daily or hourly calculations. The Blaney-Criddle method was recommended for periods of one month or longer. For the pan method it was suggested that calculations should be done for periods of ten days or longer. … The radiation methods show good results in humid climates where the aerodynamic term is relatively small, but performance in arid conditions is erratic and tends to underestimate evapotranspiration."
   }
