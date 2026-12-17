@@ -5,7 +5,7 @@
   "kicker": "الموديول الخامس",
   "title_ar": "اختبارات الضخ",
   "title_en": "Aquifer Testing",
-  "count": 110,
+  "count": 111,
   "cards": [
     {
       "unit_id": "V9.5.001",
@@ -1540,6 +1540,21 @@
         "page": "35",
         "image": "public/quote-visual-evidence/v9-ch05/V9.5.064.jpg",
         "note": "ص٣٥ من كود ٥٧ — الصفحة نفسها اللي عليها المقطع، مقروءة بالعين."
+      }
+    },
+    {
+      "unit_id": "V9.5.111",
+      "type": "mistake",
+      "title": "عامل التسرب المركّب بين طبقتين حاجزتين",
+      "body": "لما يكون الخزان محصورًا بين طبقتين حاجزتين (فوق وتحت)، القيمة المفترضة لـ M′ قد تكون خاطئة، وقد يستحيل فصل مساهمة كل خزان. في الحالة دي عامل التسرب المحسوب يطلع قيمة مركبة للطبقتين معًا، لا قيمة الطبقة التي تهمك وحدها.",
+      "source_ref": "كود 104 · ص 268",
+      "verified_by": "page_image",
+      "quote": "If the aquifer is overlain and underlain by other aquifers from which it is separated by confining layers, the assumed M′ value may be erroneous, and it may be impossible to separate the contribution from each aquifer. Then, the leakage factor computed is a combined value of both layers.",
+      "quote_kind": "original",
+      "quote_verified_visual": {
+        "page": "268",
+        "image": "public/quote-visual-evidence/v9-ch05/V9.5.072.jpg",
+        "note": "ص٢٦٨ — هيدر «268 · GROUND WATER MANUAL» مقروء بالعين؛ الفقرة في وسط الصفحة بعد أرقام المثال T=23.4 ft²/min وS=0.004، وقبل «9-9 Constant Drawdown Solutions»."
       }
     }
   ]
