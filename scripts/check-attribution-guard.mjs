@@ -101,11 +101,31 @@ const qnNew = qnBase ? quotedNone.filter((c) => !qnBase.includes(fp(c))) : [];
 const vbNoQuote = cards.filter((c) => (c.verified_by || "none") !== "none" && !(c.quote || "").trim());
 const vqRows = Array.isArray(vqbase.rows) ? vqbase.rows : null;
 const vqNew = vqRows ? vbNoQuote.filter((c) => !vqRows.includes(fp(c))) : [];
+// الرقم لكل مجلد مش رقم واحد للموسوعة: مجلد بينزل ومجلد واقف مايتغطّاش
+const vqVol = new Map();
+for (const c of vbNoQuote) vqVol.set(c._vol, (vqVol.get(c._vol) || 0) + 1);
+const vqVolPrev = (vqbase.volumes && typeof vqbase.volumes === "object") ? vqbase.volumes : null;
+const vqVolUp = [];
+for (const [k, n] of vqVol) {
+  const prev = vqVolPrev ? vqVolPrev[k] : undefined;
+  if (typeof prev === "number" && n > prev) vqVolUp.push({ vol: k, was: prev, now: n });
+}
 
 const attributedCount = cards.filter(attributed).length;
 console.log(`▶ حارس الإسناد: ${cards.length} بطاقة · مسندة (اقتباس+صفحة) ${attributedCount} · اقتباس بلا طريقة ${quotedNone.length} · v9 فصول ${v9.size}`);
 console.log(`  محفوظ في اللقطة: ${Object.keys(snapshot.cards || {}).length} صف`);
 console.log(`  إسناد بلا نص (verified_by != none واقتباس فاضي): ${vbNoQuote.length} · منها جديد ${vqNew.length}`);
+if (vqVolPrev) {
+  const vols = [...new Set([...Object.keys(vqVolPrev), ...vqVol.keys()])].sort();
+  const parts = vols.map((k) => {
+    const now = vqVol.get(k) || 0;
+    const was = vqVolPrev[k];
+    const d = typeof was === "number" ? now - was : 0;
+    const tag = typeof was !== "number" ? "جديد" : d < 0 ? `↓${-d}` : d > 0 ? `↑${d}` : "واقف";
+    return `${k} ${now}${typeof was === "number" && d ? ` (${was}→${now} ${tag})` : ` (${tag})`}`;
+  });
+  console.log(`  لكل مجلد: ${parts.join(" · ")}`);
+}
 
 const problems = [];
 if (erased.length) {
@@ -125,9 +145,13 @@ if (vqNew.length) {
   problems.push(`FAIL · ${vqNew.length} بطاقة جديدة بتقول «متحقق» ومفيهاش اقتباس تتتحقق منه:`);
   for (const c of vqNew.slice(0, 20)) console.log(`  ✗ ${c.unit_id} (${c._file}) · verified_by=${c.verified_by || "none"} · quote فاضي`);
 }
+if (vqVolUp.length) {
+  problems.push(`FAIL · ${vqVolUp.length} مجلد زاد فيه «إسناد بلا نص» فوق رقمه المسجّل:`);
+  for (const e of vqVolUp) console.log(`  ✗ ${e.vol} · كان ${e.was} → ${e.now}`);
+}
 if (problems.length) {
   console.log(problems.join("\n"));
-  console.log(`RESULT: FAIL (${erased.length + v9Up.length + qnNew.length + vqNew.length}) — مفيش حاجة اتمسحت، القرار لبني آدم (${SELF} · checker ${sha})`);
+  console.log(`RESULT: FAIL (${erased.length + v9Up.length + qnNew.length + vqNew.length + vqVolUp.length}) — مفيش حاجة اتمسحت، القرار لبني آدم (${SELF} · checker ${sha})`);
   process.exit(1);
 }
 
@@ -137,7 +161,9 @@ newSnap.quoted_none = quotedNone.map(fp).sort();
 const newV9 = { note: "سقف none في v9 لكل فصل — بينزل لوحده لما يقل، وزيادته = FAIL.", chapters: {} };
 for (const [k, v] of v9) newV9.chapters[k] = v.none;
 
-const newVq = { note: "بطاقات verified_by != none واقتباسها فاضي — دَين قديم مسجّل بالبصمة. بينزل لوحده لما يقل، وأي صف جديد = FAIL.", rows: vbNoQuote.map(fp).sort() };
+const newVqVol = {};
+for (const k of [...vqVol.keys()].sort()) newVqVol[k] = vqVol.get(k);
+const newVq = { note: "بطاقات verified_by != none واقتباسها فاضي — دَين قديم مسجّل بالبصمة ولكل مجلد. بينزل لوحده لما يقل، وأي صف أو مجلد جديد فوق رقمه = FAIL.", rows: vbNoQuote.map(fp).sort(), volumes: newVqVol };
 
 if (WRITE) {
   fs.writeFileSync(SNAP, JSON.stringify(newSnap, null, 1) + "\n");
@@ -145,7 +171,7 @@ if (WRITE) {
   fs.writeFileSync(VQBASE, JSON.stringify(newVq, null, 1) + "\n");
   console.log("  اللقطات اتحدّثت (--write)");
 } else {
-  if (!vqRows || vqRows.length !== newVq.rows.length) {
+  if (!vqRows || vqRows.length !== newVq.rows.length || !vqVolPrev || Object.entries(newVqVol).some(([k, n]) => vqVolPrev[k] !== n)) {
     fs.writeFileSync(VQBASE, JSON.stringify(newVq, null, 1) + "\n");
     console.log(`  دَين «إسناد بلا نص» نزل: ${vqRows ? vqRows.length : "—"} → ${newVq.rows.length}`);
   }
