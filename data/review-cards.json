@@ -1,9 +1,9 @@
 {
  "generated_by": "scripts/build-review-cards.mjs",
  "rule": "كل بطاقة مراجعة أصلها بطاقة موسوعة عندها دليل (اقتباس أو مراجعة بصرية) ومرجع صفحة في source_ref",
- "total_cards": 1369,
+ "total_cards": 1368,
  "skipped": {
-  "no_evidence": 9609,
+  "no_evidence": 9610,
   "no_page": 456
  },
  "items": [
@@ -2031,7 +2031,7 @@
    "front": "متى يفسد السريان العمودي القياس",
    "back": "في غير الأرتيزي يتأثر الهبوط بالسريان العمودي عندما يكون الزمن أقل من ٥bS/Kv في النطاق بين صفر و٠٫٢ لقيمة r/b.",
    "evidence_kind": "quote",
-   "evidence": "According to Boulton (1954a) and Hantush (1964a, p. 366), vertical flow components in unconfined aquifers significantly affect response when t<5bS/K_z, in the region 0<r/b<0.2",
+   "evidence": "vertical flow components in unconfined aquifers significantly affect response when t<5bS/K_z, in the region 0<r/b<0.2",
    "source_ref": "كود 55 · ص 11",
    "href": "/encyclopedia/v9/ch05/"
   },
@@ -2813,18 +2813,6 @@
    "evidence_kind": "quote",
    "evidence": "Therefore they should not be relied on to produce exact adjustment where vertical flow components are dominant, such as near a partially penetrating pumping well or at early times in unconfined systems.",
    "source_ref": "كود 55 · ص 17",
-   "href": "/encyclopedia/v9/ch05/"
-  },
-  {
-   "id": "V9.5.094",
-   "vol": "v9",
-   "chapter": "ch05",
-   "type": "example",
-   "front": "مثال Boulton",
-   "back": "عندما تتجاوز Tt/SB² القيمة ٣ عند r/B أقل من ٠٫٥ تصبح آثار الإطلاق المتأخر مهملة؛ وفي موقع Nevius تحقق ذلك بعد نحو ١٫٢ يوم.",
-   "evidence_kind": "quote",
-   "evidence": "If Tt/SB² > 3 at r/B < 0.5, effects on drawdown due to delayed yield are negligible. From equation 12, t=1.2 days for the Nevius pumping test site, and one expects the equations of artesian flow to apply after that time of pumping.",
-   "source_ref": "كود 55 · ص 21",
    "href": "/encyclopedia/v9/ch05/"
   },
   {
