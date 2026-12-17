@@ -15,7 +15,8 @@
  *  ٤) إسناد بلا نص: verified_by بيدّعي طريقة تحقق واقتباسه فاضي = ادعاء على الهوا.
  *     الادعاء = page_image · pdf_layer · decoded_text · official_web بس.
  *     unverified / none / gap إقرارات إن الحاجة مش متحققة، مش ادعاء — فمش محتاجة اقتباس.
- *  ٥) «اقتباس + صفحة» رقم نجاح، ماينزلش: عدد البطاقات اللي عندها اقتباس ورقم صفحة. البطاقة اللي
+ *  ٥) «اقتباس + صفحة» رقم نجاح، ماينزلش: عدد البطاقات اللي عندها اقتباس ورقم صفحة.
+ *  ٦) نوع الاقتباس لازم يتقال: quote_kind ∈ {original, supporting}، والمساند لازم اقتباس مش فاضي. البطاقة اللي
  *     بتقول «متحقق» ومفيهاش نص تتتحقق منه أسوأ من none، لأنها بتطمّن القارئ على الفاضي.
  *     دَين قديم مسجّل بالبصمة، وأي واحد جديد = FAIL. والصف مايتصلحش لوحده.
  *
@@ -116,12 +117,16 @@ for (const [k, n] of vqVol) {
   if (typeof prev === "number" && n > prev) vqVolUp.push({ vol: k, was: prev, now: n });
 }
 
+// ٦) نوع الاقتباس
+const badKind = cards.filter((c) => c.quote_kind && !["original", "supporting"].includes(String(c.quote_kind)));
+const supNoQuote = cards.filter((c) => String(c.quote_kind) === "supporting" && !(c.quote || "").trim());
 const attributedCount = cards.filter(attributed).length;
 const attributedPrev = typeof snapshot.attributed_count === "number" ? snapshot.attributed_count : null;
 const attributedDrop = attributedPrev !== null && attributedCount < attributedPrev ? { was: attributedPrev, now: attributedCount } : null;
 console.log(`▶ حارس الإسناد: ${cards.length} بطاقة · مسندة (اقتباس+صفحة) ${attributedCount} · اقتباس بلا طريقة ${quotedNone.length} · v9 فصول ${v9.size}`);
 console.log(`  محفوظ في اللقطة: ${Object.keys(snapshot.cards || {}).length} صف`);
 console.log(`  إسناد بلا نص (verified_by != none واقتباس فاضي): ${vbNoQuote.length} · منها جديد ${vqNew.length}`);
+console.log(`  نوع الاقتباس: مساند ${cards.filter((c) => c.quote_kind === "supporting").length} · أصلي ${cards.filter((c) => c.quote_kind === "original").length} · بلا تصنيف ${cards.filter((c) => !c.quote_kind && (c.quote || "").trim()).length}`);
 if (vqVolPrev) {
   const vols = [...new Set([...Object.keys(vqVolPrev), ...vqVol.keys()])].sort();
   const parts = vols.map((k) => {
@@ -156,12 +161,20 @@ if (vqVolUp.length) {
   problems.push(`FAIL · ${vqVolUp.length} مجلد زاد فيه «إسناد بلا نص» فوق رقمه المسجّل:`);
   for (const e of vqVolUp) console.log(`  ✗ ${e.vol} · كان ${e.was} → ${e.now}`);
 }
+if (badKind.length) {
+  problems.push(`FAIL · ${badKind.length} بطاقة quote_kind مش معروف:`);
+  for (const c of badKind.slice(0, 10)) console.log(`  ✗ ${c.unit_id} · ${c.quote_kind}`);
+}
+if (supNoQuote.length) {
+  problems.push(`FAIL · ${supNoQuote.length} اقتباس مساند بلا نص:`);
+  for (const c of supNoQuote.slice(0, 10)) console.log(`  ✗ ${c.unit_id}`);
+}
 if (attributedDrop) {
   problems.push(`FAIL · «اقتباس + صفحة» نزل: كان ${attributedDrop.was} → بقى ${attributedDrop.now}`);
 }
 if (problems.length) {
   console.log(problems.join("\n"));
-  console.log(`RESULT: FAIL (${erased.length + v9Up.length + qnNew.length + vqNew.length + vqVolUp.length + (attributedDrop ? 1 : 0)}) — مفيش حاجة اتمسحت، القرار لبني آدم (${SELF} · checker ${sha})`);
+  console.log(`RESULT: FAIL (${erased.length + v9Up.length + qnNew.length + vqNew.length + vqVolUp.length + (attributedDrop ? 1 : 0) + badKind.length + supNoQuote.length}) — مفيش حاجة اتمسحت، القرار لبني آدم (${SELF} · checker ${sha})`);
   process.exit(1);
 }
 

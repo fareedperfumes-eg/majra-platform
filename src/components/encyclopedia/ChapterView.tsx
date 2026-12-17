@@ -79,6 +79,7 @@ function asciiPage(ref: string): string {
 let srcRefs: Map<string, string> | null = null;
 let quoteRefs: Map<string, string> | null = null;
 let quoteVisuals: Map<string, string> | null = null;
+let quoteKinds: Map<string, string> | null = null;
 // قاعدة page-edition (scripts/lib/page-edition.mjs): رقم صفحة على وثيقة مش مقيسة أو على طبعة
 // تانية = «الصفحة غير متحققة» بتتعرض للطالب. الحالة بتتقري من docs/doc-status.csv وقت البناء،
 // فلو وثيقة بقت measured العلامة بتتشال لوحدها.
@@ -108,6 +109,11 @@ function quoteOf(v: number, key: string, id: string): string | undefined {
   return quoteRefs?.get(`${v}/${key}|${id}`);
 }
 
+function quoteKind(v: number, key: string, id: string): string | undefined {
+  sourceRef(v, key, id);
+  return quoteKinds?.get(`${v}/${key}|${id}`);
+}
+
 function quoteVisual(v: number, key: string, id: string): string | undefined {
   sourceRef(v, key, id);
   return quoteVisuals?.get(`${v}/${key}|${id}`);
@@ -121,11 +127,14 @@ function sourceRef(v: number, key: string, id: string): string | undefined {
       const all = JSON.parse(raw) as Record<string, Array<{ id: string; source_ref?: string; quote?: string; quote2?: string; page_reference_unverified?: boolean }>>;
       quoteRefs = new Map();
       quoteVisuals = new Map();
+      quoteKinds = new Map();
       for (const [chapterKey, cards] of Object.entries(all)) {
         for (const c of cards) {
           if (c.source_ref) srcRefs.set(`${chapterKey}|${c.id}`, c.source_ref);
           const vi = (c as { visual_image?: string }).visual_image;
           if (vi) quoteVisuals.set(`${chapterKey}|${c.id}`, vi);
+          const qk = (c as { quote_kind?: string }).quote_kind;
+          if (qk) quoteKinds.set(`${chapterKey}|${c.id}`, qk);
           const q = [c.quote, c.quote2].filter((x) => x && String(x).trim()).join("\n…\n");
           if (q) quoteRefs.set(`${chapterKey}|${c.id}`, q);
         }
@@ -335,7 +344,14 @@ export async function ChapterView({ vNum, chapter }: { vNum: number; chapter: st
             ) : null}
             {quoteOf(v.v, ch.key, c.id) ? (
               <details className="mt-2 rounded-lg border border-line bg-surface px-3 py-2 text-[12px] leading-6 text-muted" data-original-quote="1">
-                <summary className="cursor-pointer font-bold text-ink">اعرض الاقتباس الأصلي</summary>
+                <summary className="cursor-pointer font-bold text-ink">
+                  {quoteKind(v.v, ch.key, c.id) === "supporting" ? "اعرض الاقتباس المساند" : "اعرض الاقتباس الأصلي"}
+                </summary>
+                {quoteKind(v.v, ch.key, c.id) === "supporting" ? (
+                  <p className="mt-1 text-[10px] leading-5 text-muted" data-quote-kind="supporting">
+                    مقطع من المصدر بيسند كلام البطاقة — مش الجملة اللي البطاقة اتنقلت منها.
+                  </p>
+                ) : null}
                 <p className="mt-2 whitespace-pre-line border-r-2 border-amber-300 pr-2 text-[13px] leading-7 text-ink">
                   {iso(quoteOf(v.v, ch.key, c.id)!)}
                 </p>

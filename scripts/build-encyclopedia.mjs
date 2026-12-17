@@ -169,7 +169,7 @@ for (const dir of vols) {
         : srcCode === "39" && !String(c.source_ref).includes("طبعة مؤرشفة")
           ? `${c.source_ref} · طبعة مؤرشفة — استُبدلت بـHEC-22 الرابعة (فبراير ٢٠٢٤)`
           : resolveSourceRef(c.source_ref, SRC_NAMES);
-      adm.push({ id: c.unit_id, type: c.type, type_original: c.type_original, title: c.title, body: applyTokens(c.body, TOKENS), figure: c.figure || undefined, source_ref: sourceRef, quote: c.quote || undefined, quote2: c.quote2 || undefined, visual_image: c.quote_verified_visual && typeof c.quote_verified_visual === "object" && String(c.quote_verified_visual.image || "").startsWith("public/") ? String(c.quote_verified_visual.image).replace(/^public\//, "") : undefined });
+      adm.push({ id: c.unit_id, type: c.type, type_original: c.type_original, title: c.title, body: applyTokens(c.body, TOKENS), figure: c.figure || undefined, source_ref: sourceRef, quote: c.quote || undefined, quote2: c.quote2 || undefined, quote_kind: c.quote_kind || undefined, visual_image: c.quote_verified_visual && typeof c.quote_verified_visual === "object" && String(c.quote_verified_visual.image || "").startsWith("public/") ? String(c.quote_verified_visual.image).replace(/^public\//, "") : undefined });
       const _q = [c.quote, c.quote2].filter((x) => x && String(x).trim()).join("\n…\n");
       if (_q) quoteById.set(`${man.volume}/${key}|${c.unit_id}`, _q);
     }
