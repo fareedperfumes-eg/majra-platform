@@ -424,7 +424,7 @@
     },
     {
       "unit_id": "V2.19.045",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — State of the art",
       "body": "State of the art\nحالة الفن\nأقصى ما بلغه البحث المنشور في موضوع ما",
       "source_ref": "مش ادعاء · مدخل قاموس الفصل، تعريف مصطلح لا ادعاء عن العالم",
@@ -432,7 +432,7 @@
     },
     {
       "unit_id": "V2.19.046",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Calibration",
       "body": "Calibration\nالمعايرة\nضبط معاملات النموذج على حدث مقيس",
       "source_ref": "مش ادعاء · مدخل قاموس الفصل، تعريف مصطلح لا ادعاء عن العالم",
@@ -440,7 +440,7 @@
     },
     {
       "unit_id": "V2.19.047",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Uncertainty range",
       "body": "Uncertainty range\nمدى عدم اليقين\nأقل وأعلى قيمة معقولة للنتيجة",
       "source_ref": "مش ادعاء · مدخل قاموس الفصل، تعريف مصطلح لا ادعاء عن العالم",
@@ -448,7 +448,7 @@
     },
     {
       "unit_id": "V2.19.048",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Sensitivity check",
       "body": "Sensitivity check\nفحص الحساسية\nقياس أثر تغيير معطى على النتيجة",
       "source_ref": "مش ادعاء · مدخل قاموس الفصل، تعريف مصطلح لا ادعاء عن العالم",
@@ -456,7 +456,7 @@
     },
     {
       "unit_id": "V2.19.049",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Verification",
       "body": "Verification\nالتحقق\nمقارنة النتيجة بحدث حقيقي مستقل",
       "source_ref": "مش ادعاء · مدخل قاموس الفصل، تعريف مصطلح لا ادعاء عن العالم",
@@ -464,7 +464,7 @@
     },
     {
       "unit_id": "V2.19.050",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Reproducibility",
       "body": "Reproducibility\nقابلية إعادة الإنتاج\nإمكان إعادة النتيجة من المدخلات نفسها",
       "source_ref": "مش ادعاء · مدخل قاموس الفصل، تعريف مصطلح لا ادعاء عن العالم",
