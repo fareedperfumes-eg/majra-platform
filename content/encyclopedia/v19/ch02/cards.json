@@ -1,0 +1,277 @@
+{
+ "volume": 19,
+ "chapter": "ch02",
+ "order": 2,
+ "kicker": "",
+ "title_ar": "بحيرة ناصر — الخزان والتوازن المائي",
+ "title_en": "Lake Nasser: the reservoir and its water balance",
+ "count": 27,
+ "cards": [
+  {
+   "unit_id": "V19.2.001",
+   "type": "concept",
+   "title": "بحيرة ناصر وبحيرة نوبية خزان واحد باسمين",
+   "body": "الخزان اللي ورا السد بيتمدد من جنوب مصر لجوه السودان، والجزء السوداني منه ليه اسم تاني. أي رقم عن مساحة البحيرة أو طولها لازم يقول هو عن الجزء المصري بس ولا عن الخزان كله، وإلا المقارنة بتطلع غلط.",
+   "quote": "Lake Nasser (Lake Nubia) stretches from northern Sudan into southern Egypt and is the world's second-largest artificial lake.",
+   "quote_form": "verbatim",
+   "source_ref": "OJSS 14:741 · §1 · p. 742",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.2.002",
+   "type": "number",
+   "title": "أبعاد البحيرة كما بتتكتب في المراجع العامة",
+   "body": "الطول بيقاس على محور الخزان من السد لأقصى نقطة جنوباً، والعرض هو أوسع نقطة، والمساحة هي سطح الماء عند منسوب معين. الأرقام دي بتتغير مع المنسوب، فمكتوبة عند منسوب التخزين الكامل.",
+   "quote": "The reservoir, named Lake Nasser, is 500 km long [11] and 35 km at its widest, with a surface area of 5250 km2.",
+   "quote_form": "verbatim",
+   "source_ref": "OJSS 14:741 · §3.3 · p. 752",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.2.003",
+   "type": "number",
+   "title": "تقسيم الطول بين مصر والسودان",
+   "body": "طول الخزان مش كله في مصر: جزء كبير منه جوه السودان. التقسيم ده مش تفصيلة إدارية، لأنه بيحدد مسؤولية إدارة المنسوب والملاحة والصيد في كل جزء.",
+   "quote": "its length is 500 km, 350 km in the Egypt border and 150 km in the Sudanese border",
+   "quote_form": "verbatim",
+   "source_ref": "Water 13:769 · §2.1 · p. 4",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.2.004",
+   "type": "number",
+   "title": "مساحة سطح الماء ومتوسط العرض",
+   "body": "متوسط العرض بيطلع من قسمة المساحة على الطول، وهو مفيد في تقدير البخر لأن البخر بيتناسب مع المساحة السطحية. المساحة نفسها بتتغير مع المنسوب، فكل رقم مساحة لازم يبقى معاه منسوبه.",
+   "quote": "The lake's average width is 13 km, the area of the water surface is about 6500 km2 at the level 182 above Mean Sea Level (MSL), and the total capacity is about 162 billion m3 [36].",
+   "quote_form": "verbatim",
+   "source_ref": "Water 13:769 · §2.1 · p. 4",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.2.005",
+   "type": "number",
+   "title": "السعة الكلية عند منسوب التخزين الأعلى",
+   "body": "السعة الكلية بتتحسب عند منسوب محدد، وهو هنا أعلى منسوب تشغيلي. لو الرقم اتكتب بدون المنسوب، مش ممكن تتأكد إنه بيتكلم عن نفس الحالة اللي في مرجع تاني.",
+   "quote": "The full capacity of the Aswan High Dam Reservoir at the level 182 m is estimated to be 162.3 BCM [11,12].",
+   "quote_form": "verbatim",
+   "source_ref": "Water 14:1061 · §1 · p. 2",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.2.006",
+   "type": "number",
+   "title": "الطول والمساحة في وصف الخزان كنظام تشغيل",
+   "body": "في وصف الخزان كنظام تشغيل، الطول بيوصف امتداد المنسوب اللي بيتأثر بالسد، والمساحة بتدخل في حساب البخر. الأرقام هنا مقربة، والفرق البسيط بين المراجع في المساحة طبيعي لأنه بيتبع منسوب القياس.",
+   "quote": "with an overall length of more than 500 km and a surface area of 5000 km2",
+   "quote_form": "verbatim",
+   "source_ref": "Water 14:1061 · §1 · p. 2",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.2.007",
+   "type": "number",
+   "title": "البخر من الخزان: المتوسط السنوي في حساب التشغيل",
+   "body": "البخر هو أكبر بند فقد في توازن الخزان، وأكبر بند في الخلاف بين التقديرات. في نموذج تشغيل الخزان بيتاخد متوسط سنوي، والاختيار ده لوحده بيغيّر نتيجة المحاكاة.",
+   "quote": "The evaporation losses from the reservoir are on average 10 BCM/year [44].",
+   "quote_form": "verbatim",
+   "source_ref": "Water 14:1061 · §2 · p. 4",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.2.008",
+   "type": "number",
+   "title": "مدى التقديرات المنشورة للبخر",
+   "body": "الأبحاث اللي قاست البخر من الخزان بطريقة مباشرة أو غير مباشرة طلعت مدى، مش رقم واحد. المدى ده هو اللي بيتكتب في المراجعة، والرقم الواحد بيتكتب في نموذج تشغيل بعد اختيار طريقة حساب.",
+   "quote": "Many researchers [47–51] have investigated the evaporation in Aswan High Dam Reservoir and concluded that the evaporation through the lake ranged between 12 to 16 BCM/Year.",
+   "quote_form": "verbatim",
+   "source_ref": "Water 14:1061 · §2 · p. 4",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.2.009",
+   "type": "number",
+   "title": "معدل البخر اليومي اللي بتستخدمه الوزارة",
+   "body": "المعدل اليومي هو اللي بيتحول لعمق ماء مفقود على مساحة البحيرة. القيمة الوسطى ومعاها القيمة العليا في يونيو والدنيا في ديسمبر هي اللي بتشرح ليه البخر مش بند ثابت على مدار السنة.",
+   "quote": "The Ministry of Irrigation and Water Resources in Egypt states that the yearly mean of daily evaporation in the Aswan High Dam Reservoir is 7.54 mm/day with a maximum value of 10.8 mm/day in June and a minimum value of 3.95 mm/day in December [47].",
+   "quote_form": "verbatim",
+   "source_ref": "Water 14:1061 · §2 · p. 4",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.2.010",
+   "type": "number",
+   "title": "تقدير بطريقة التبادل الكتلي على عشرين سنة",
+   "body": "طريقة التبادل الكتلي بتحسب البخر من سرعة الريح والرطوبة وضغط البخار. التقدير ده اتعمل على مدى عشرين سنة، وطلع بمتوسط سنوي قريب من النطاق اللي في المراجع التانية.",
+   "quote": "In 2016, a study [54] applied the bulk aerodynamic method over 20 years (1995/1996 to 2014/2015) and estimated the evaporation losses from 12.004 BCM to 15.53 BCM in 1995/1996 and 2007/2008, respectively, with an average of 13.62 BCM per year.",
+   "quote_form": "verbatim",
+   "source_ref": "Water 14:1061 · §2 · p. 4",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.2.011",
+   "type": "number",
+   "title": "التوزيع الشهري للبخر: ذروة أغسطس وقاع يناير",
+   "body": "البخر بيتوزع على السنة بشكل غير خطي: بيزيد بسرعة من الشتا للصيف، والقمة في أغسطس. التوزيع ده هو اللي بيخلّي إدارة المنسوب في الصيف أهم من الشتا، لأن كل يوم تأخير في الصيف بيكلف ماء أكتر.",
+   "quote": "the lake's highest evaporation rate occurs in the summertime with a peak of about 1.74 billion m3/month during August and the lowest of about 0.3 billion m3/month during the wintertime in January.",
+   "quote_form": "verbatim",
+   "source_ref": "Water 13:769 · §3.1 · p. 10",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.2.012",
+   "type": "concept",
+   "title": "البخر من الماء الضحل أعلى من البخر من العميق",
+   "body": "عمق الماء بيأثر على البخر لأن الطبقة الضحلة بتسخن أسرع، والحرارة المخزنة بتغذي البخر. عشان كده الأطراف الضحلة للبحيرة بتفقد ماء لكل وحدة مساحة أكتر من وسط البحيرة العميق.",
+   "quote": "evaporation at a water depth of 1.0 m is 3.5 times the evaporation at deep water at a depth of 5.0 m or more.",
+   "quote_form": "verbatim",
+   "source_ref": "Water 13:769 · §3.5 · p. 13",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.2.013",
+   "type": "number",
+   "title": "الفقد السنوي المحسوب في دراسة إدارة البحيرة",
+   "body": "الرقم ده هو حصيلة حساب بالطريقة الأيروديناميكية على بيانات أرصاد، وبيتعرض في ملخص الدراسة كرقم واحد. لما يتحول لنسبة من حصة مصر من النيل، بيبان حجم الفقد بالنسبة للميزان المائي القومي.",
+   "quote": "The estimated evaporation from the lake was 12.0 × 109 m3/year.",
+   "quote_form": "verbatim",
+   "source_ref": "Water 13:769 · §1 · p. 1",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.2.014",
+   "type": "number",
+   "title": "البخر كنسبة من حصة مصر من مياه النيل",
+   "body": "مقارنة الفقد بالحصص المائية هي اللي بتحدد أهمية البخر كبند سياسة مائية. النسبة في المصدر محسوبة على الحصة الحالية، وأي تغيير في الحصة بيغيّر النسبة حتى لو حجم الفقد ما اتغيرش.",
+   "quote": "The results showed that the average amount of water lost annually due to evaporation from Lake Nasser is about 12.00 BCM/year, representing approximately 22% of Egypt's current share from the Nile River, which is 55.5 billion m3 of water per year.",
+   "quote_form": "verbatim",
+   "source_ref": "Water 13:769 · §5 · p. 16",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.2.015",
+   "type": "concept",
+   "title": "موقع السد بالنسبة لمدينة أسوان",
+   "body": "السد العالي مش في مدينة أسوان نفسها، هو جنوبها بمسافة قصيرة على النيل. الفرق بين موقع السد وموقع السد القديم هو اللي بيفسر وجود خزانين على نفس النهر بمنسوبين مختلفين.",
+   "quote": "The Aswan Dam was built about 13 km south of Aswan city (Egypt). It rises 111 m above the Nile River base, impounding one of the largest artificial freshwater lakes in the world.",
+   "quote_form": "verbatim",
+   "source_ref": "NHESS 12:2203 · §1 · p. 2203",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.2.016",
+   "type": "number",
+   "title": "زلزال أسوان سنة 1981: عمق وموقع البؤرة",
+   "body": "الزلزال الكبير اللي حصل بعد امتلاء الخزان كان بعيد عن السطح، والبؤر كانت تحت الحافة الشمالية الغربية للبحيرة. العمق ده هو اللي بيفرّق بين النشاط السطحي والنشاط العميق في تحليل الارتباط مع المنسوب.",
+   "quote": "The 1981 Aswan earthquake occurred 17 yr after the reservoir filling. The mainshock and many aftershocks occurred at depths between 15 to 25 km beneath the northwestern edge of the reservoir.",
+   "quote_form": "verbatim",
+   "source_ref": "NHESS 12:2203 · §1 · p. 2203",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.2.017",
+   "type": "concept",
+   "title": "النشاط الزلزالي محصور في وادي كلابشة",
+   "body": "النشاط الزلزالي في منطقة أسوان مش موزع على البحيرة كلها، هو متركز في منطقة واحدة شكلها الأرضي محكوم بفالق معروف. عشان كده ربط النشاط بمنسوب البحيرة لازم ياخد في الحساب موقع الفالق، مش منسوب السد بس.",
+   "quote": "The seismicity at Aswan is confined mainly to the Wadi Kalabsha area (Fig. 1), whose topography is controlled by the Kalabsha fault.",
+   "quote_form": "verbatim",
+   "source_ref": "NHESS 12:2203 · §1 · p. 2203",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.2.018",
+   "type": "number",
+   "title": "تاريخ غمر المنطقة ومنسوبها بعد الملء",
+   "body": "المنطقة اللي فيها الفعالية الزلزالية اتغمرت أول مرة سنة معينة، وبعدها المنسوب بقى تحت مستوى الغمر. يعني التحميل المائي على الفالق اتغير من حالة مستمرة لحالة موسمية، والفرق ده مهم في تفسير التأخير الزمني بين المنسوب والزلازل.",
+   "quote": "The region first flooded in 1975. Although the water level rose and fell about the 174 m level during annual cycles from 1975 to 1982, the area presumably remained wet until after the 1982-1983 peak in water level. Since then, the water level has remained below the elevation of 174 m.",
+   "quote_form": "verbatim",
+   "source_ref": "NHESS 12:2203 · §1 · p. 2203",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.2.019",
+   "type": "concept",
+   "title": "الارتباط بين المنسوب والزلازل محصور في فترة محددة",
+   "body": "التحليل على مدى طويل بيّن إن الارتباط بين منسوب البحيرة والزلازل الضحلة موجود في فترة معينة، وبعدها بقى ضعيف. ده معناه إن العلاقة مش ثابتة، وبتتغير مع حالة الفالق والضغط المسامي.",
+   "quote": "Our findings reveal that significant correlation is present during the period 1982-1993 between water level and shallow seismicity (depth less than 15 km).",
+   "quote_form": "verbatim",
+   "source_ref": "NHESS 12:2203 · §1 · p. 2203",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.2.020",
+   "type": "number",
+   "title": "التأخير الزمني بين المنسوب والزلازل",
+   "body": "التأخير الزمني هو الفرق بين قمة المنسوب وقمة النشاط الزلزالي. التأخير الطويل بيرجّح آلية انتشار الضغط المسامي في الشقوق، لأن الماء بياخد وقت يوصل للعمق.",
+   "quote": "The time lag of the significant maximal cross-correlation varies from 2-8 months for the shallow seismicity, while it is around 7-8 months for the deep seismicity.",
+   "quote_form": "verbatim",
+   "source_ref": "NHESS 12:2203 · §1 · p. 2203",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.2.021",
+   "type": "concept",
+   "title": "آليتان مختلفتان لتفسير الزلازل المستحثة",
+   "body": "التأخيرات المختلفة بين النشاط الضحل والعميق بتشير لآليتين: واحدة انتشار ضغط في المسام، والتانية انضغاط الشقوق تحت حمل سريع. الفرق بينهم بيظهر في علاقة التأخير بالعمق.",
+   "quote": "These values of the time lags could be in favour of the presence of two distinct triggering mechanisms: one due to pore pressure diffusion and the other due to fracture compaction (undrained response).",
+   "quote_form": "verbatim",
+   "source_ref": "NHESS 12:2203 · §1 · p. 2203",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.2.022",
+   "type": "mistake",
+   "title": "الخطأ الشائع: منسوب السد هو الحمل المؤثر على الفالق",
+   "body": "منسوب الماء عند السد مش مقياس مباشر للحمل اللي بيوصل للفالق، لأن مساحة البحيرة بتتغير مع المنسوب، والماء بيوصل لمسافات مختلفة على الجانبين. الحمل المؤثر محتاج موديل لتأثير الخزان على المياه الجوفية، مش قراية منسوب واحد.",
+   "quote": "the water level at Aswan is not a direct measure of the forcing function for the induced seismicity, as it may be at other reservoirs",
+   "quote_form": "verbatim",
+   "source_ref": "NHESS 12:2203 · §1 · p. 2203",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.2.023",
+   "type": "number",
+   "title": "نصيب البحر من الطمي قبل السد",
+   "body": "قبل السد، معظم الطمي كان بيمشي للبحر، والقليل اللي بيترسب على الأرض هو اللي كان بيغذي التربة. النسبة دي هي اللي بتفسر ليه فقد الطمي لم يهبط بخصوبة الأرض بنفس الحجم اللي الناس بتتوقعه.",
+   "quote": "Approximately, 88 percent of the sediment was carried to the sea before the construction of the High Dam.",
+   "quote_form": "verbatim",
+   "source_ref": "OJSS 14:741 · §3.8 · p. 757",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.2.024",
+   "type": "number",
+   "title": "القيمة الغذائية للطمي كانت أقل مما يُظن",
+   "body": "حساب القيمة السمادية للطمي بيقارن كميات العناصر اللي كان بيجيبها بما تحتاجه الأرض للوصول لمحاصيل عالية. الأرقام بتوضح إن الفاقد من ناحية الخصوبة أصغر من الفاقد من ناحية السدود والترسيب في المجرى.",
+   "quote": "The nutrient value added to the land by the sediment was only 6000 tons of potash, 7000 tons of phosphorus pentoxide, and 17,000 tons of nitrogen.",
+   "quote_form": "verbatim",
+   "source_ref": "OJSS 14:741 · §3.8 · p. 757",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.2.025",
+   "type": "number",
+   "title": "إنتاج مصايد البحيرة في منتصف التسعينات",
+   "body": "الصيد في البحيرة بقى نشاط اقتصادي جديد بعد الملء، لكنه اتأخر بسبب البعد عن الأسواق. الرقم المنشور هو إنتاج سنوي تقديري في فترة معينة، ومش معدل ثابت.",
+   "quote": "The annual production was about 35,000 tons in the mid-1990s.",
+   "quote_form": "verbatim",
+   "source_ref": "OJSS 14:741 · §3.5 · p. 754",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.2.026",
+   "type": "concept",
+   "title": "فجوة معلنة: التسريب من البحيرة لجسمها الجيولوجي",
+   "body": "التسريب من قاع البحيرة ومن جوانبها لواحات المياه الجوفية المحيطة بند أساسي في توازن الخزان، والمراجع اللي عندنا بتتكلم عنه كاحتمال أو كأثر للمياه الجوفية بدون رقم مقيس. محتاجين تقرير قياس منفصل.\nالمصدر المطلوب: تقرير قياس تسريب من بحيرة ناصر لجسمها الجيولوجي (قياسات منسوب آبار أو موازنة مياه تفصيلية) — لرفع الإسناد.",
+   "source_ref": "فجوة · needs: acquisition · نوع مصدر: تقرير قياس تسريب بحيرة ناصر — غير موجود في المكتبة",
+   "verified_by": "none"
+  },
+  {
+   "unit_id": "V19.2.027",
+   "type": "concept",
+   "title": "فجوة معلنة: قاعدة تشغيل المنسوب المنشورة رسمياً",
+   "body": "قواعد تشغيل المنسوب الرسمية للسد العالي (الحد الأدنى والأعلى لكل شهر) مش منشورة في المراجع اللي عندنا، واللي موجود هو وصف عام للقيود. القاعدة الرسمية محتاجة وثيقة من هيئة السد العالي.\nالمصدر المطلوب: منحنيات وقواعد تشغيل منسوب بحيرة ناصر الرسمية — لرفع الإسناد.",
+   "source_ref": "فجوة · needs: acquisition · نوع مصدر: قواعد تشغيل المنسوب الرسمية — غير موجود في المكتبة",
+   "verified_by": "none"
+  }
+ ]
+}

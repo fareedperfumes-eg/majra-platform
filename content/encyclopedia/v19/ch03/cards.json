@@ -1,0 +1,247 @@
+{
+ "volume": 19,
+ "chapter": "ch03",
+ "order": 3,
+ "kicker": "",
+ "title_ar": "مجرى النيل من أسوان للدلتا",
+ "title_en": "The Nile reach from Aswan to the Delta",
+ "count": 24,
+ "cards": [
+  {
+   "unit_id": "V19.3.001",
+   "type": "number",
+   "title": "التصريف السنوي من السد والمنسحب للترع",
+   "body": "السد بيصرف على مدار السنة تصريفاً متوسطاً، جزء منه بيروح للترع وجزء بيفضل في المجرى. الفرق بين الرقمين هو اللي بيوصل للبحر أو بيتفقد في الطريق، وده اللي بيحدد ميزان الملح في الدلتا.",
+   "quote": "The high dam at Aswan releases, on average, 55 km3 of water per year, of which some 46 km3 are diverted into the irrigation canals.",
+   "quote_form": "verbatim",
+   "source_ref": "OJSS 14:741 · §3.4 · p. 752",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.3.002",
+   "type": "number",
+   "title": "كفاءة الري الإجمالية في الوادي والدلتا",
+   "body": "كفاءة الري الإجمالية هي نسبة الاستهلاك المحصولي للماء للكمية المنصرفة للترع. الكفاءة عالية إجمالاً لأن فواقد الحقل بترجع للمجرى وتُستخدم تاني، مش لأن كل حقل بيوصل لمياه بكفاءة عالية.",
+   "quote": "The annual crop consumptive use of water is about 38 km3. Hence, the overall irrigation efficiency is 38/46 = 0.826 or 83%.",
+   "quote_form": "verbatim",
+   "source_ref": "OJSS 14:741 · §3.4 · p. 752",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.3.003",
+   "type": "number",
+   "title": "ملوحة مياه الخزان وحمل الملح السنوي",
+   "body": "مياه النيل قبل السد كانت بتحمل ملحاً قليلاً، والتركيز في الخزان منخفض. الحمل السنوي هو حاصل ضرب التركيز في التصريف، وهو الرقم اللي بيتقارن بيه الملح الخارج من الدلتا للملح الداخل.",
+   "quote": "The salt concentration in the Aswan reservoir water is about 0.25 kg/m3, a low salinity level. At an annual inflow of 55 km3, the salt influx reaches 14 million tons [13].",
+   "quote_form": "verbatim",
+   "source_ref": "OJSS 14:741 · §3.4 · p. 752",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.3.004",
+   "type": "number",
+   "title": "الماء اللي كان بيروح للبحر قبل الحبس",
+   "body": "قبل السد كان جزء كبير من التصريف السنوي بيوصل للبحر من غير استخدام، وكان ده هو الهامش اللي بيسمح بالتوسع. بعد الحبس، الهامش ده اتحول لتخزين في البحيرة ولزيادة في المساحة المروية.",
+   "quote": "Most of the 32 km3 of freshwater, or almost 40 percent of the average flow of the Nile that was previously lost to the sea every year could be put to beneficial use. While about 10 km3 of the water saved is lost due to evaporation in Lake Nasser, the amount of water available for irrigation still increased by 22 km3 [22].",
+   "quote_form": "verbatim",
+   "source_ref": "OJSS 14:741 · §3.6 · p. 754",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.3.005",
+   "type": "number",
+   "title": "الطلب على الماء أسفل الخزان والتصرف الطبيعي",
+   "body": "الطلب أسفل الخزان بيتقارن بالتصرف الطبيعي للنهر عند أسوان، والفرق بينهم هو هامش التخزين. الحصة المخصصة للسودان بتتخصم من التصرف قبل الحساب، عشان كده أي رقم عن المتاح لمصر لازم يقول هل هو قبل الخصم ولا بعده.",
+   "quote": "The water demand downstream of the reservoir is approximately 55.5 BCM/year, based on an average natural flow of 84 BCM/year, with an annual allocation of 18.5 BCM/year for Sudan.",
+   "quote_form": "verbatim",
+   "source_ref": "Water 14:1061 · §2 · p. 4",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.3.006",
+   "type": "rule",
+   "title": "التحكم في المجرى بيبدأ من قيد التصريف اليومي",
+   "body": "قيد التصريف اليومي هو أداة التحكم الأولى في المجرى: بيمنع النحر وبيحافظ على المنسوب في بداية السنة المائية. القيد ده هو اللي بيربط تشغيل الخزان باحتياجات الري في الوادي.",
+   "quote": "There are a few restrictions in place such as a maximum release of 250 MCM/day to avoid downstream erosion and maintain water levels around 175 m at the beginning of the water year (August 1st) to fulfill high and low flood requirements.",
+   "quote_form": "verbatim",
+   "source_ref": "Water 14:1061 · §2 · p. 4",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.3.007",
+   "type": "concept",
+   "title": "لمخرج الخزان أكثر من مسار",
+   "body": "الماء بيخرج من الخزان من المسار الرئيسي، ومن المفيضات الطارئة، ومن مفيض توشكى غير المتحكم فيه، وكمان بيتسحب لمشروع توشكى بالمحطة. أي موازنة مياه لازم تعدّ كل المسارات دي، مش التصريف عند السد بس.",
+   "quote": "AHDR has several outflows, including the main spillway, the emergency spillways, the Toshka uncontrolled spillway, and the water pumped for the Toshka Project.",
+   "quote_form": "verbatim",
+   "source_ref": "Water 14:1061 · §2 · p. 4",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.3.008",
+   "type": "concept",
+   "title": "مفيض توشكى غير متحكم فيه: بيفتح بالمنسوب",
+   "body": "مفيض توشكى مش بيوابات، بيفتح لما المنسوب يعلى عن حد معين، والماء بيمشي لوحده ناحية منخفض توشكى. عشان كده تصريفه دالة في المنسوب، مش قرار تشغيلي مستقل.",
+   "quote": "the uncontrolled Toshka spillway starts releasing the water towards the Toshka depression after the water level reaches above 178 m.",
+   "quote_form": "verbatim",
+   "source_ref": "Water 14:1061 · §2 · p. 5",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.3.009",
+   "type": "number",
+   "title": "أقصى تصريف لمحطة مبارك للضخ",
+   "body": "محطة الضخ هي اللي بترفع الماء من البحيرة لقناة الشيخ زايد، وتصريفها الأقصى هو سقف ما يمكن تحويله للمشروع. الرقم ده هو اللي بيحدد مساحة الأرض اللي المشروع يقدر يخدمها.",
+   "quote": "The New Valley Project in Toshka was developed in the Western Desert by the Egyptian government along with the huge Mubarak Pumping Station with a maximum discharge of 300 m3/s [59].",
+   "quote_form": "verbatim",
+   "source_ref": "Water 14:1061 · §2 · p. 5",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.3.010",
+   "type": "concept",
+   "title": "بحيرات توشكى ظهرت مع فيضان عالي",
+   "body": "بحيرات توشكى مش جزء من التصميم الأصلي، هي نتيجة طبيعية لفيضان عالي عدّى المنسوب اللي عنده المفيض بيشتغل. ظهورها بيربط تشغيل الخزان بمنخفض بعيد عن النهر.",
+   "quote": "In the flood season of 1998, the water started to enter the Toshka depressions when the water level was above 178 m above MSL [61].",
+   "quote_form": "verbatim",
+   "source_ref": "Water 14:1061 · §2 · p. 5",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.3.011",
+   "type": "concept",
+   "title": "تنبؤ باختفاء بحيرات توشكى",
+   "body": "لما المنسوب نزل تحت حد المفيض، اتوقف التغذية، والبحيرات بقيت معتمدة على البخر والتسرب. التنبؤ في المصدر كان بنضوب تدريجي، وده اللي حصل فعلاً في السنوات اللي بعدها.",
+   "quote": "In the same study, it was predicted that the Toshka lakes would start to vanish in 2012 and disappear gradually by 2019.",
+   "quote_form": "verbatim",
+   "source_ref": "Water 14:1061 · §2 · p. 5",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.3.012",
+   "type": "number",
+   "title": "الفيضانات اللي عدّت تحت السيطرة",
+   "body": "السنين العالية اللي بعد الحبس عدّت من غير كوارث على الوادي، لأن الخزان استقبل الزيادة. الأرقام دي هي اللي بتتستخدم كدليل عملي على وظيفة الحماية من الفيضان.",
+   "quote": "Periodic floods and droughts have affected Egypt since ancient times. The dam mitigated the effects of floods, such as those in 1964, 1973, and 1988.",
+   "quote_form": "verbatim",
+   "source_ref": "OJSS 14:741 · §3.5 · p. 754",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.3.013",
+   "type": "number",
+   "title": "السنين اللي حمت فيها البحيرة من الجفاف",
+   "body": "التخزين متعدد السنوات هو اللي بيميّز السد العالي عن أي سد سنوي: بيقدر يعدّي فترة جفاف كاملة من غير ما ينزل التصريف لمستويات حرجة. الفترات اللي في المصدر هي اللي بتتستخدم كحالة اختبار.",
+   "quote": "The dam also protected Egypt from the droughts in 1972-73 and 1983-87 that devastated East and West Africa.",
+   "quote_form": "verbatim",
+   "source_ref": "OJSS 14:741 · §3.6 · p. 754",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.3.014",
+   "type": "number",
+   "title": "الأرض اللي دخلت الخدمة بعد الحبس",
+   "body": "الزيادة في المساحة المروية جه من مصدرين: أراضٍ صحراوية اتصلحت، وأراضٍ كانت حوض فيضان فبقت ري دائم. الرقم في المصدر بيجمع الاتنين بوحدة الفدان والهكتار.",
+   "quote": "The High Dam allowed Egypt to reclaim about 2.0 million feddan (840,000 hectares) in the Nile Delta and along the Nile Valley, increasing the country's irrigated area by a third.",
+   "quote_form": "verbatim",
+   "source_ref": "OJSS 14:741 · §3.6 · p. 754",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.3.015",
+   "type": "concept",
+   "title": "الدلتا بتتفرع لفرعين عند القاهرة",
+   "body": "عند القاهرة بيتفرع النيل لفرعين بيوصلوا للبحر المتوسط: دمياط شرقاً ورشيد غرباً. أي كلام عن تصريف الدلتا أو ملوحة البحر لازم يحدد هو عن أي فرع، لأن التوزيع بينهم مش متساوي.",
+   "quote": "The river enters a delta region in North Cairo, where it splits into two distributaries, Damietta on the east and Rosetta on the west.",
+   "quote_form": "verbatim",
+   "source_ref": "OJSS 14:741 · §1 · p. 742",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.3.016",
+   "type": "number",
+   "title": "سمك طمي الدلتا اللي بيحمل خصوبتها",
+   "body": "الطمي المترسب في الدلتا هو اللي بيعطيها خصوبتها، وسمكه محدود بمئات السنين من الترسيب. لما الترسيب يتوقف بعد الحبس، الطبقة دي بتتعرض للنحر والتدهور من غير تعويض.",
+   "quote": "The thickness of the silts varies between 15 m and 22 m and contains Africa's most fertile soil.",
+   "quote_form": "verbatim",
+   "source_ref": "OJSS 14:741 · §1 · p. 742",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.3.017",
+   "type": "number",
+   "title": "معدل نحر خط الساحل بعد توقف الطمي",
+   "body": "من غير طمي جديد، الأمواج بتشيل من الساحل أكتر مما بيترسب، فخط الشاطئ بيرجع لورا. المعدل في المصدر متر سنوي، وهو معدل متوسط على الساحل مش رقم واحد لكل موقع.",
+   "quote": "The coastline erodes an estimated 125 - 175 m per year [34].",
+   "quote_form": "verbatim",
+   "source_ref": "OJSS 14:741 · §3.8 · p. 758",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.3.018",
+   "type": "number",
+   "title": "توقع هبوط قاع النيل وتصحيحه بالقياس",
+   "body": "قبل السد، كان في توقع إن قاع النيل يهبط بمسافة كبيرة بسبب الماء الخالي من الطمي. القياس الفعلي طلع أصغر بكتير من التوقع، لأن سرعة الماء لم تكن كافية لتحريك حصى القاع بالحجم المتوقع.",
+   "quote": "Estimates by various national and international experts put this drop at between 2 and 10 m. However, the actual drop has been measured at 0.3 - 0.7 m, much less than expected [24].",
+   "quote_form": "verbatim",
+   "source_ref": "OJSS 14:741 · §3.11 · p. 759",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.3.019",
+   "type": "number",
+   "title": "أطوال المجاري المائية الموبوءة بالحشائش",
+   "body": "الماء الصافي بعد الحبس بيوصل ليه ضوء أكتر، والحشائش المائية بتزيد بسرعة، فبتقلل سعة الترع وبتزيد فواقد النقل. الطول الموبوء في المصدر رقم تقديري لحظة القياس.",
+   "quote": "The total length of the infested waterways was about 27,000 km in the mid-1990s.",
+   "quote_form": "verbatim",
+   "source_ref": "OJSS 14:741 · §3.11 · p. 759",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.3.020",
+   "type": "number",
+   "title": "مصيد السردين قبل وبعد الحبس",
+   "body": "سلسلة الأرقام دي بتوضح إن الأثر على المصيد مش خط مستقيم: هبوط حاد بعد الحبس، وبعدها تعافٍ جزئي. أي قراءة للرقم الأول لوحده بتدي صورة غلط عن الوضع الحالي.",
+   "quote": "For example, the sardine catch off the Egyptian coast declined from 18,000 tons in 1962 to a mere 460 tons in 1968, but then gradually recovered to 8590 tons in 1992.",
+   "quote_form": "verbatim",
+   "source_ref": "OJSS 14:741 · §3.11 · p. 759",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.3.021",
+   "type": "concept",
+   "title": "بديل القناطر كان مطروحاً في التخطيط",
+   "body": "قبل الاختيار النهائي، كان في بديل مطروح: سلسلة قناطر منخفضة بدل سد واحد عالي. المقارنة كانت بين تكلفة السد ومرونته، ومش بس بين قدرته على التخزين.",
+   "quote": "A series of low dams, like the barrages now contemplated, was suggested by Egyptian engineers as a more economical means of achieving up to 2000 MW (Megawatts) of additional generating capacity.",
+   "quote_form": "verbatim",
+   "source_ref": "OJSS 14:741 · §3.12 · p. 760",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.3.022",
+   "type": "check",
+   "title": "فحص: أي رقم تصريف لازم يبقى معاه مكان وزمن",
+   "body": "التصريف رقم لحظي أو متوسط، والفرق بينهم كبير في نهر موسمي زي النيل. قبل ما تستخدم رقم تصريف في حساب، اتأكد هو متوسط سنوي، ولا تصريف أقصى، ولا تصرف مسحوب في يوم معين.",
+   "quote": "At maximum, 11,000 m3 per second of water can pass through the dam.",
+   "quote_form": "verbatim",
+   "source_ref": "OJSS 14:741 · §3.3 · p. 752",
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V19.3.023",
+   "type": "concept",
+   "title": "فجوة معلنة: هيدروليكا القناطر على المجرى",
+   "body": "القناطر الكبرى على المجرى المصري (أسوان وإسنا ونجع حمادي والدلتا) ليها أرقام تصريف وبوابات ومناسيب خاصة بكل قنطرة، والمراجع اللي عندنا بتذكرها كاسم بديل تخطيطي بدون بيانات هيدروليكية.\nالمصدر المطلوب: تقرير هيدروليكي رسمي لكل قنطرة على المجرى (عدد البوابات، التصريف التصميمي، المناسيب) — لرفع الإسناد.",
+   "source_ref": "فجوة · needs: acquisition · نوع مصدر: بيانات القناطر الهيدروليكية على مجرى النيل — غير موجود في المكتبة",
+   "verified_by": "none"
+  },
+  {
+   "unit_id": "V19.3.024",
+   "type": "concept",
+   "title": "فجوة معلنة: قطاعات المجرى المحسوبة",
+   "body": "المساحة المائية ومحيط البلل والعمق المتوسط لكل كيلومتر من المجرى هي اللي بتحوّل تصريفاً إلى منسوب وسرعة. المراجع اللي عندنا بتتكلم عن التصريف والمنسوب العام، ومفيهاش جدول قطاعات للمجرى بين أسوان والدلتا.\nالمصدر المطلوب: جدول قطاعات وميول لمجرى النيل بين أسوان والقاهرة — لرفع الإسناد.",
+   "source_ref": "فجوة · needs: acquisition · نوع مصدر: قطاعات وميول مجرى النيل — غير موجود في المكتبة",
+   "verified_by": "none"
+  }
+ ]
+}

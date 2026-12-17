@@ -116,6 +116,13 @@ const DOMAINS: DomainSpec[] = [
     printed: { kind: "unrecorded", source: "—" },
     note: "مجلد جديد: فصول على أدلة USACE ولوائح CFR، والاستشهاد بالبند والجدول مش بالصفحة. مفيش مقابل مطبوع في مكتبتنا لسه.",
   },
+  {
+    slug: "high-dam",
+    titleAr: "السد العالي والخزان ومجرى النيل",
+    topic: "high-dam",
+    printed: { kind: "unrecorded", source: "—" },
+    note: "مجلد جديد على أربع وثائق مفتوحة الترخيص (CC BY)، والاستشهاد بمعرّف الوثيقة والبند والصفحة المطبوعة. مفيش مقابل مطبوع في مكتبتنا لسه.",
+  },
 ];
 
 const TOPIC_BY_SLUG = new Map(encyclopediaTopics.map((t) => [t.slug, t]));

@@ -326,7 +326,7 @@ export async function ChapterView({ vNum, chapter }: { vNum: number; chapter: st
             ) : null}
             {quoteOf(v.v, ch.key, c.id) ? (
               <details className="mt-2 rounded-lg border border-line bg-surface px-3 py-2 text-[12px] leading-6 text-muted" data-original-quote="1">
-                <summary className="cursor-pointer font-bold text-ink">الاقتباس الأصلي من المصدر</summary>
+                <summary className="cursor-pointer font-bold text-ink">اعرض الاقتباس الأصلي</summary>
                 <p className="mt-2 whitespace-pre-line border-r-2 border-amber-300 pr-2 text-[13px] leading-7 text-ink">
                   {iso(quoteOf(v.v, ch.key, c.id)!)}
                 </p>

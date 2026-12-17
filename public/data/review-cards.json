@@ -3,8 +3,8 @@
  "rule": "كل بطاقة مراجعة أصلها بطاقة موسوعة عندها دليل (اقتباس أو مراجعة بصرية) ومرجع صفحة في source_ref",
  "total_cards": 1275,
  "skipped": {
-  "no_evidence": 9686,
-  "no_page": 247
+  "no_evidence": 9690,
+  "no_page": 316
  },
  "items": [
   {

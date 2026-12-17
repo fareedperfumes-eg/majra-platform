@@ -1,8 +1,8 @@
 {
  "chapters": {
-  "total": 227,
+  "total": 230,
   "ok": 0,
-  "not_measured": 215,
+  "not_measured": 218,
   "fail": 12,
   "known_fail": 12
  },
@@ -221,7 +221,10 @@
   "v16/ch13 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
   "v18/ch01 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
   "v18/ch02 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
-  "v18/ch03 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»"
+  "v18/ch03 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
+  "v19/ch01 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
+  "v19/ch02 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
+  "v19/ch03 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»"
  ],
  "fail_chapters": [
   "v2/ch13",

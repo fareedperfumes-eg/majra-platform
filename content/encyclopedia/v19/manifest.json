@@ -1,0 +1,55 @@
+{
+  "volume": 19,
+  "title_ar": "السد العالي وبحيرة ناصر ومجرى النيل",
+  "title_en": "Aswan High Dam, Lake Nasser and the Nile Reach",
+  "language": "ar",
+  "direction": "rtl",
+  "base_path": "/encyclopedia/v19/",
+  "schema": [
+    "unit_id",
+    "type",
+    "title",
+    "body",
+    "figure?",
+    "source_ref"
+  ],
+  "types": [
+    "concept",
+    "rule",
+    "number",
+    "check",
+    "example",
+    "mistake",
+    "derived"
+  ],
+  "chapter_count": 3,
+  "card_count": 73,
+  "figures_dir": "figures/",
+  "note": "المجلد ده مبني على أربع وثائق مفتوحة الترخيص، كلها متاحة مجاناً: (١) Olson & Kome 2024، Open Journal of Soil Science 14:741–764، رخصة CC BY 4.0، https://doi.org/10.4236/ojss.2024.1412036 · sha256 3029d8d400c3a14fcd7f7430cc2513e38642ce6e4e313c48d99020e5c7f949e9 · 24 صفحة PDF · الصفحة المطبوعة = PDF + 740. (٢) Goharian et al. 2022، Water 14:1061، CC BY 4.0، https://doi.org/10.3390/w14071061 · sha256 6677c86178366679e390c92209e72c5e9cda2274237eb62b9129802ad4c2049b · 22 صفحة · الصفحة المطبوعة = PDF. (٣) Abd-Elhamid et al. 2021، Water 13:769، CC BY 4.0، https://doi.org/10.3390/w13060769 · sha256 01cc1a7453dca79d08d6296cf13c94e057f3d8d6da2ee8c8276b21440ea7424a · 18 صفحة · الصفحة المطبوعة = PDF. (٤) Telesca et al. 2012، Nat. Hazards Earth Syst. Sci. 12:2203–2207، CC BY 3.0، https://doi.org/10.5194/nhess-12-2203-2012 · sha256 b4cedbd82da58eaa40c01d2df6bcd766f4d9f0cf77e87f58db964b3eac745c18 · 5 صفحات · الصفحة المطبوعة = PDF + 2202. كل اقتباس اتطابق آلياً على طبقة نص الـPDF للصفحة المستشهد بها (verified_by = pdf_layer). البطاقات اللي مصدرها مش موجود بتتعلن فجوة صريحة في source_ref.",
+  "chapters": [
+    {
+      "order": 1,
+      "path": "ch01/",
+      "file": "ch01/cards.json",
+      "title_ar": "السد العالي — الجسم والتحكم ومحطة الكهرباء",
+      "title_en": "The High Dam: body, control works and the Aswan power plant",
+      "count": 22
+    },
+    {
+      "order": 2,
+      "path": "ch02/",
+      "file": "ch02/cards.json",
+      "title_ar": "بحيرة ناصر — الخزان والتوازن المائي",
+      "title_en": "Lake Nasser: the reservoir and its water balance",
+      "count": 27
+    },
+    {
+      "order": 3,
+      "path": "ch03/",
+      "file": "ch03/cards.json",
+      "title_ar": "مجرى النيل من أسوان للدلتا",
+      "title_en": "The Nile reach from Aswan to the Delta",
+      "count": 24
+    }
+  ]
+}
