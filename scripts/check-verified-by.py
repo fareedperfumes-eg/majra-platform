@@ -25,7 +25,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # بتتغير أو بتتلغي، فالسؤال «هل دي النسخة النافذة؟» بيتجاوب من موقع الجهة مش من النص.
 # والقاعدة المكتوبة في السكربت: verified_by بتتكتب من نتيجة فحص، مش من نية المؤلف؛
 # اللي مفيش عليه فحص قيمته unverified — وهي قيمة محترمة مش عار.
-ALLOWED = ('pdf_layer', 'decoded_text', 'page_image', 'none', 'unverified', 'official_web')
+ALLOWED = ('pdf_layer', 'decoded_text', 'page_image', 'none', 'unverified', 'official_web', 'gap')
 
 
 def main():

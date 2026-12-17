@@ -1,0 +1,138 @@
+#!/usr/bin/env node
+/**
+ * حارس الإسناد — بوابة وقت الكتابة.
+ *
+ * فين الوجع: مولّد بيكتب `verified_by` وقع على تعارض بصمة، وإعادة تشغيله بترجّع
+ * صفوف مسندة إلى `none` بصمت. الصف مش بيختفي، الإسناد هو اللي بيتمسح.
+ *
+ * القاعدة: صف عنده اقتباس وصفحة مايتحولش لـ`none`. لو حصل، البوابة تفشل وتصرخ
+ * وبتقول الصفوف بالاسم. مايمسحش ومابيصلحش — القرار لبني آدم.
+ *
+ * تلات قواعد:
+ *  ١) مسح إسناد: صف كان مسندًا وبقى none = FAIL.
+ *  ٢) سقف none في v9: كل فصل مايزيدش عن عدده المسجّل، والرقم بينزل لوحده لما يقل.
+ *  ٣) اقتباس بلا أي طريقة تحقق: دَين مسجّل بالبصمة، وأي واحد جديد فوق السقف = FAIL.
+ *
+ * الخروج: 0 = OK · 1 = FAIL · 2 = NOT_MEASURED
+ *   node scripts/check-attribution-guard.mjs --write   ← يحدّث اللقطات بعد تشغيل نضيف
+ */
+import fs from "node:fs";
+import path from "node:path";
+import crypto from "node:crypto";
+
+const ROOT = process.cwd();
+const SELF = "scripts/check-attribution-guard.mjs";
+const SRC = path.join(ROOT, "content/encyclopedia");
+const SNAP = path.join(ROOT, "docs/attribution-snapshot.json");
+const V9BASE = path.join(ROOT, "docs/v9-none-baseline.json");
+const WRITE = process.argv.includes("--write");
+const sha = crypto.createHash("sha256").update(fs.readFileSync(path.join(ROOT, SELF))).digest("hex");
+
+if (!fs.existsSync(SRC)) {
+  console.log("RESULT: NOT_MEASURED — مفيش content/encyclopedia");
+  process.exit(2);
+}
+
+const PAGE = /\bp\.\s*\d+|\bص\s*\d+/;
+const fp = (c) => crypto.createHash("sha1").update(`${c.unit_id}|${(c.quote || "").trim()}`).digest("hex").slice(0, 16);
+
+const cards = [];
+const walk = (dir) => {
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    const p = path.join(dir, e.name);
+    if (e.isDirectory()) walk(p);
+    else if (e.name === "cards.json") {
+      const d = JSON.parse(fs.readFileSync(p, "utf8"));
+      const parts = path.relative(ROOT, p).split(path.sep);
+      const vol = parts[2];
+      const ch = parts[3];
+      for (const c of d.cards || []) cards.push({ ...c, _file: path.relative(ROOT, p), _vol: vol, _ch: ch });
+    }
+  }
+};
+walk(SRC);
+if (!cards.length) {
+  console.log("RESULT: NOT_MEASURED — صفر بطاقة");
+  process.exit(2);
+}
+
+const snapshot = fs.existsSync(SNAP) ? JSON.parse(fs.readFileSync(SNAP, "utf8")) : { cards: {} };
+const v9base = fs.existsSync(V9BASE) ? JSON.parse(fs.readFileSync(V9BASE, "utf8")) : { chapters: {} };
+
+const attributed = (c) => {
+  const vb = c.verified_by || "none";
+  return vb !== "none" && !!(c.quote || "").trim() && PAGE.test(c.source_ref || "");
+};
+
+// ١) مسح إسناد
+const erased = [];
+for (const c of cards) {
+  const prev = (snapshot.cards || {})[fp(c)];
+  if (!prev) continue;
+  if (prev !== "none" && (c.verified_by || "none") === "none") erased.push({ id: c.unit_id, file: c._file, was: prev });
+}
+
+// ٢) سقف none في v9
+const v9 = new Map();
+for (const c of cards.filter((x) => x._vol === "v9")) {
+  const k = `${c._vol}/${c._ch}`;
+  const cur = v9.get(k) || { none: 0, total: 0 };
+  cur.total += 1;
+  if ((c.verified_by || "none") === "none") cur.none += 1;
+  v9.set(k, cur);
+}
+const v9Up = [];
+for (const [k, v] of v9) {
+  const prev = (v9base.chapters || {})[k];
+  if (typeof prev === "number" && v.none > prev) v9Up.push({ chapter: k, was: prev, now: v.none });
+}
+
+// ٣) اقتباس بلا طريقة تحقق
+const quotedNone = cards.filter((c) => (c.quote || "").trim() && (c.verified_by || "none") === "none");
+const qnBase = Array.isArray(snapshot.quoted_none) ? snapshot.quoted_none : null;
+const qnNew = qnBase ? quotedNone.filter((c) => !qnBase.includes(fp(c))) : [];
+
+const attributedCount = cards.filter(attributed).length;
+console.log(`▶ حارس الإسناد: ${cards.length} بطاقة · مسندة (اقتباس+صفحة) ${attributedCount} · اقتباس بلا طريقة ${quotedNone.length} · v9 فصول ${v9.size}`);
+console.log(`  محفوظ في اللقطة: ${Object.keys(snapshot.cards || {}).length} صف`);
+
+const problems = [];
+if (erased.length) {
+  problems.push(`FAIL · ${erased.length} صف إسناده اتمسح (كان مسندًا وبقى none):`);
+  for (const e of erased.slice(0, 20)) console.log(`  ✗ ${e.id} (${e.file}) · كان ${e.was} → none`);
+}
+if (v9Up.length) {
+  problems.push(`FAIL · ${v9Up.length} فصل في v9 زاد فيه none فوق السقف:`);
+  for (const e of v9Up.slice(0, 10)) console.log(`  ✗ ${e.chapter} · كان ${e.was} → ${e.now}`);
+}
+if (qnNew.length) {
+  problems.push(`FAIL · ${qnNew.length} بطاقة جديدة باقتباس بلا أي طريقة تحقق:`);
+  for (const c of qnNew.slice(0, 10)) console.log(`  ✗ ${c.unit_id} (${c._file}) · اقتباس وverified_by=none`);
+}
+
+if (problems.length) {
+  console.log(problems.join("\n"));
+  console.log(`RESULT: FAIL (${erased.length + v9Up.length + qnNew.length}) — مفيش حاجة اتمسحت، القرار لبني آدم (${SELF} · checker ${sha})`);
+  process.exit(1);
+}
+
+const newSnap = { note: "لقطة الإسناد — بتتحدّث بالـ--write بعد تشغيل نضيف. مفتاحها بصمة (unit_id|quote).", cards: {}, quoted_none: [] };
+for (const c of cards) if (attributed(c) || (c.quote || "").trim()) newSnap.cards[fp(c)] = c.verified_by || "none";
+newSnap.quoted_none = quotedNone.map(fp).sort();
+const newV9 = { note: "سقف none في v9 لكل فصل — بينزل لوحده لما يقل، وزيادته = FAIL.", chapters: {} };
+for (const [k, v] of v9) newV9.chapters[k] = v.none;
+
+if (WRITE) {
+  fs.writeFileSync(SNAP, JSON.stringify(newSnap, null, 1) + "\n");
+  fs.writeFileSync(V9BASE, JSON.stringify(newV9, null, 1) + "\n");
+  console.log("  اللقطات اتحدّثت (--write)");
+} else {
+  const lowered = Object.entries(newV9.chapters).filter(([k, n]) => typeof (v9base.chapters || {})[k] === "number" && n < v9base.chapters[k]);
+  if (lowered.length) {
+    fs.writeFileSync(V9BASE, JSON.stringify(newV9, null, 1) + "\n");
+    console.log(`  سقف v9 نزل في ${lowered.length} فصل`);
+  }
+}
+
+console.log(`RESULT: OK — صفر إسناد ممسوح · سقف none في v9 محترم · ${quotedNone.length} اقتباس بلا طريقة (دَين مسجّل) (checker ${sha})`);
+process.exit(0);

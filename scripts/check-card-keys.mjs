@@ -30,6 +30,7 @@ const SCHEMA = {
   quote_form: "صيغة الاقتباس",
   verify_quote: "اقتباس للتحقق",
   quote_verified_visual: "الإعفاء البصري {note, page, image}",
+  gap_reason: "سبب الفجوة المعلنة — مقروء للقارئ، مع verified_by=gap (١٧ ديسمبر ٢٠٢٦)",
   ref: "المرجع المختصر",
   // حقول v13 (استيراد ١٤ ديسمبر ٢٠٢٦): المعرّف مكرر في id، والموقع في volume/chapter،
   // واسم الفصل في chapter_title. معلنة هنا عشان البوابة متعدّهاش كـ«مش معروفة».
