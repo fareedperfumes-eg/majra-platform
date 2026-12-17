@@ -57875,8 +57875,9 @@
    "title": "معادلة ثيم",
    "body": "في السريان الشعاعي المستقر يكون تغير المنسوب بالنسبة للوغاريتم الطبيعي للمسافة ثابتاً ويساوي Q/(٢πKb).",
    "source_ref": "كود 57 · USGS TWRI 3-B2 - Introduction to Ground-Water Hydraulics - Programed Text (Bennett 1976) · القسم III · ص 35",
-   "quote": "This equation is equivalent to the original differential equation for the problem and states that the rate of change of hydraulic head, with respect to change in the natural logarithm of radial distance, is constant and equal to Q/2πKb.",
-   "quote_kind": "supporting"
+   "quote": "the rate of change of hydraulic head, with respect to change in the natural logarithm of radial distance, is constant and equal to Q/2πKb",
+   "quote_kind": "supporting",
+   "visual_image": "quote-visual-evidence/v9-ch05/V9.5.057.jpg"
   },
   {
    "id": "V9.5.058",
@@ -57884,8 +57885,9 @@
    "title": "شكل المنسوب",
    "body": "المنسوب يتغير مع لوغاريتم المسافة، فيظهر مخروط الهبوط، وهو السمة الغالبة في كل مسائل البئر.",
    "source_ref": "كود 57 · USGS TWRI 3-B2 - Introduction to Ground-Water Hydraulics - Programed Text (Bennett 1976) · القسم III · ص 35",
-   "quote": "In particular, the decrease in cross-sectional area of flow as the well is approached, leading to the logarithmic “cone of depression” in the potentiometric surface, is a feature of every discharging well problem. … these radial-flow equations, which state that head will vary with the logarithm of radial distance",
-   "quote_kind": "supporting-partial"
+   "quote": "leading to the logarithmic “cone of depression” in the potentiometric surface, is a feature of every discharging well problem",
+   "quote_kind": "supporting-partial",
+   "visual_image": "quote-visual-evidence/v9-ch05/V9.5.058.jpg"
   },
   {
    "id": "V9.5.059",
@@ -57893,8 +57895,9 @@
    "title": "ما تعطيه معادلة ثيم",
    "body": "من التصريف ومن فرق المنسوب بين نصف قطرين تُحسب التوصيلية الهيدروليكية، بشرط وجود بئر مراقبة ثانية.",
    "source_ref": "كود 57 · USGS TWRI 3-B2 - Introduction to Ground-Water Hydraulics - Programed Text (Bennett 1976) · القسم III · ص 35",
-   "quote": "Alternatively, the equation can be viewed as a method of calculating the hydraulic conductivity, K, of the aquifer on the basis of field measurements of Q and h_e − h_w, or on the basis of head measurements at any arbitrary radii, r₁ and r₂, using observation wells.",
-   "quote_kind": "supporting"
+   "quote": "calculating the hydraulic conductivity, K, of the aquifer on the basis of field measurements of Q and h_e − h_w, or on the basis of head measurements at any arbitrary radii",
+   "quote_kind": "supporting",
+   "visual_image": "quote-visual-evidence/v9-ch05/V9.5.059.jpg"
   },
   {
    "id": "V9.5.060",
@@ -57936,8 +57939,9 @@
    "title": "أين يظهر المخروط",
    "body": "فقد المنسوب قرب البئر هو أكبر فقد في المنظومة، وهو ما يجعل شكل المخروط أهم من أي تفصيل آخر.",
    "source_ref": "كود 57 · USGS TWRI 3-B2 - Introduction to Ground-Water Hydraulics - Programed Text (Bennett 1976) · القسم III · ص 35",
-   "quote": "It is in fact the dominant feature of such problems, since the head losses close to the well, within this 'cone of depression' are normally the largest head losses associated with the operation of a well.",
-   "quote_kind": "original"
+   "quote": "It is in fact the dominant feature of such problems, since the head losses close to the well, within this “cone of depression” are normally the largest head losses",
+   "quote_kind": "original",
+   "visual_image": "quote-visual-evidence/v9-ch05/V9.5.064.jpg"
   },
   {
    "id": "V9.5.065",
@@ -58007,7 +58011,10 @@
    "type": "concept",
    "title": "التباس مع غير الأرتيزي",
    "body": "في الخزانات غير الأرتيزية قد يجعل تأخر الإطلاق المنحنى يشبه المتسرب، وقد يلزم أسابيع للتفريق بينهما.",
-   "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 268"
+   "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 268",
+   "quote": "In unconfined aquifers, delayed drainage may cause the plot of s versus t on log-log paper to appear similar to data plotted from a leaky aquifer. In extreme cases of delayed drainage, several weeks of pumping may be required to differentiate between the two conditions",
+   "quote_kind": "supporting",
+   "visual_image": "quote-visual-evidence/v9-ch05/V9.5.072.jpg"
   },
   {
    "id": "V9.5.073",
@@ -58143,8 +58150,9 @@
    "body": "يمكن التحقق التقريبي من التوصيلية بقياسات الاسترجاع بعد إيقاف التصريف، مع متوسط التصريف الموزون على الفترة.",
    "figure": "V9_F21.svg",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 272",
-   "quote": "Transmissivity, T, can be roughly checked by recovery measurements made after the discharge has been stopped. Equations 9-22 and 9-23 and the weighted average discharge per period of discharge are used with the recovery data.",
-   "quote_kind": "supporting"
+   "quote": "Transmissivity, T, can be roughly checked by recovery measurements made after the discharge has been stopped. Equations 9-22 and 9-23 and the weighted average discharge per period of discharge are used with the recovery data",
+   "quote_kind": "supporting",
+   "visual_image": "quote-visual-evidence/v9-ch05/V9.5.086.jpg"
   },
   {
    "id": "V9.5.087",
@@ -58162,8 +58170,9 @@
    "title": "هل يوجد استرجاع أصلاً؟",
    "body": "إن لم تُسجل الاسترجاع فأنت تحرم نفسك من تحقق مستقل من التوصيلية.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 272",
-   "quote": "Transmissivity, T, can be roughly checked by recovery measurements made after the discharge has been stopped. Equations 9-22 and 9-23 and the weighted average discharge per period of discharge are used with the recovery data.",
-   "quote_kind": "supporting-partial"
+   "quote": "Transmissivity, T, can be roughly checked by recovery measurements made after the discharge has been stopped",
+   "quote_kind": "supporting-partial",
+   "visual_image": "quote-visual-evidence/v9-ch05/V9.5.088.jpg"
   },
   {
    "id": "V9.5.089",
@@ -58221,7 +58230,9 @@
    "title": "مثال Boulton",
    "body": "عندما تتجاوز Tt/SB² القيمة ٣ عند r/B أقل من ٠٫٥ تصبح آثار الإطلاق المتأخر مهملة؛ وفي موقع Nevius تحقق ذلك بعد نحو ١٫٢ يوم.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 21",
-   "quote_kind": "supporting"
+   "quote": "If Tt/SB² > 3 at r/B < 0.5, effects on drawdown due to delayed yield are negligible. From equation 12, t=1.2 days for the Nevius pumping test site",
+   "quote_kind": "supporting",
+   "visual_image": "quote-visual-evidence/v9-ch05/V9.5.094.jpg"
   },
   {
    "id": "V9.5.095",
@@ -58229,8 +58240,9 @@
    "title": "حدود اليقين",
    "body": "نتائج الخزانات غير الأرتيزية غير مؤكدة، ونسبة التوصيلية الرأسية إلى الأفقية لا تُستنتج من بيانات Nevius وحدها.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 23",
-   "quote": "At the present state of the art, it is not academically feasible to relate the vertical to the horizontal conductivities from the Nevius data, nor positively to assign a numerical value to the role of delayed yield.",
-   "quote_kind": "supporting"
+   "quote": "At the present state of the art, it is not academically feasible to relate the vertical to the horizontal conductivities from the Nevius data",
+   "quote_kind": "supporting",
+   "visual_image": "quote-visual-evidence/v9-ch05/V9.5.095.jpg"
   },
   {
    "id": "V9.5.096",
@@ -58286,7 +58298,8 @@
    "body": "في الخزان الحر يتغير الجزء المشبع أثناء الضخ، فتصير السماكة متغيرة، وهذا يخالف افتراض المعادلات. الحل العملي تصحيح الهبوط إلى ما يعادل خزانًا محبوسًا، ثم تحليل البيانات. إغفال التصحيح يعطي معامل خزن مبالغًا فيه.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 23",
    "quote": "would better define specific yield and its variation with time",
-   "quote_kind": "original"
+   "quote_kind": "original",
+   "visual_image": "quote-visual-evidence/v9-ch05/V9.5.101.jpg"
   },
   {
    "id": "V9.5.102",
@@ -58359,7 +58372,8 @@
    "body": "منحنى الهَبُوط على ورقة نصف لوغاريتمية أو لوغاريتمية يكشف نوع الخزان: خط مستقيم في نطاق معين يدل على خزان محبوس، وانحناء متأخر يدل على تغذية أو تسرب. تحليل المنحنى يحتاج اختيار الجزء الصحيح من البيانات، لأن بداية الضخ مضطربة ونهايته قد تتأثر بحدود.",
    "source_ref": "كود 57 · USGS TWRI 3-B2 - Introduction to Ground-Water Hydraulics - Programed Text (Bennett 1976) · ص 35",
    "quote": "is actually the drawdown in the pumping well",
-   "quote_kind": "original"
+   "quote_kind": "original",
+   "visual_image": "quote-visual-evidence/v9-ch05/V9.5.064.jpg"
   }
  ],
  "9/ch06": [
