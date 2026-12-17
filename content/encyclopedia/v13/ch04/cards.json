@@ -1,386 +1,386 @@
 {
- "order": 4,
- "title_ar": "السيفونات والهدارات والمنحدرات وأحواض التهدئة",
- "cards": [
-  {
-   "id": "V13.4.001",
-   "volume": "v13",
-   "chapter": "04",
-   "chapter_title": null,
-   "unit_id": "V13.4.001",
-   "ref": "C-1207",
-   "type": "concept",
-   "title": "تعريف السيفون",
-   "body": "السيفون (ويُسمى السيفون المقلوب أو أنبوب الانخفاض) ماسورة مغلقة مصمَّمة للعمل ممتلئة، وتحت ضغط في الغالب، تنقل مياه القناة والترعة بالجاذبية أسفل السكك الحديدية والطرق وقنوات الصرف بأنواعها والمنخفضات.",
-   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.2 · ص 163",
-   "quote": "A siphon (sometimes called an inverted siphon, sag pipe, or sag line) is a closed conduit designed to run full, and usually under pressure, that transports canal and lateral water by gravity under railroads, roads, various types of drainage channels, and depressions.",
-   "quote_form": "prose",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "image": "docs/quote-visual-evidence/V13.4.001.jpg",
-    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-   }
-  },
-  {
-   "id": "V13.4.002",
-   "volume": "v13",
-   "chapter": "04",
-   "chapter_title": null,
-   "unit_id": "V13.4.002",
-   "ref": "C-1208",
-   "type": "spec",
-   "title": "شكل مقطع السيفون وعدد المواسير",
-   "body": "شكل المقاطع وعدد المواسير يحكمهما الظروف المحلية والاقتصاد. الشكلان الأكثر شيوعًا هما الدائري والمستطيل، وقد استُخدمت المقاطع شبه المنحرفة وغيرها لاحتياجات خاصة.",
-   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.3 · ص 163",
-   "quote": "The shape and number of barrels will be governed by the local conditions and economy. The shape of the sections most commonly used are circular and rectangular, although trapezoidal and other shapes have been used for specific requirements.",
-   "quote_form": "prose",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "image": "docs/quote-visual-evidence/V13.4.002.jpg",
-    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-   }
-  },
-  {
-   "id": "V13.4.003",
-   "volume": "v13",
-   "chapter": "04",
-   "chapter_title": null,
-   "unit_id": "V13.4.003",
-   "ref": "C-1209",
-   "type": "spec",
-   "title": "حد الضغط للأنابيب الخرسانية سابقة الصب — ١٢٥ قدمًا",
-   "body": "أنابيب الضغط الخرسانية سابقة الصب والأنابيب الخرسانية المتجانسة هي أكثر أنواع مواسير السيفون الدائرية استخدامًا لرؤوس تصل إلى نحو ١٢٥ قدمًا.",
-   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.3.A · ص 163",
-   "quote": "Precast concrete pressure pipe and monolithic concrete pipes are the most common types of circular siphon barrels used for heads up to about 125 feet.",
-   "quote_form": "prose",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "image": "docs/quote-visual-evidence/V13.4.003.jpg",
-    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-   }
-  },
-  {
-   "id": "V13.4.004",
-   "volume": "v13",
-   "chapter": "04",
-   "chapter_title": null,
-   "unit_id": "V13.4.004",
-   "ref": "C-1210",
-   "type": "spec",
-   "title": "حد القطر ٩٦ بوصة",
-   "body": "أنبوب الضغط الخرساني سابق الصب يُستخدم عادةً لأقطار تصل إلى نحو ٩٦ بوصة، مع استخدام أقطار أكبر في بعض المناطق. أما الأنبوب الخرساني المتجانس فيُستخدم عمومًا لأقطار تزيد على ٩٦ بوصة، وفي بعض المناطق لأقطار أصغر.",
-   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.3.A · ص 163",
-   "quote": "Precast concrete pressure pipe is normally used for diameters up to about 96 inches; however, larger sizes have been used in some areas. Monolithic concrete pipe is generally used for diameters larger than 96 inches and in some areas for smaller sizes.",
-   "quote_form": "prose",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "image": "docs/quote-visual-evidence/V13.4.004.jpg",
-    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-   }
-  },
-  {
-   "id": "V13.4.005",
-   "volume": "v13",
-   "chapter": "04",
-   "chapter_title": null,
-   "unit_id": "V13.4.005",
-   "ref": "C-1211",
-   "type": "spec",
-   "title": "مقاطع الصندوق — رأس ٣٠ قدمًا أو أقل",
-   "body": "مقاطع الصندوق المستطيلة أحادية أو متعددة المواسير تُستخدم كثيرًا في السيفونات القصيرة حين يكون الرأس ٣٠ قدمًا أو أقل على السطح العلوي الداخلي للصندوق.",
-   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.3.B · ص 163",
-   "quote": "Rectangular single- or multiple-barrel box sections are often used for short siphons when the head is 30 feet or less on the inside top of the box.",
-   "quote_form": "prose",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "image": "docs/quote-visual-evidence/V13.4.005.jpg",
-    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-   }
-  },
-  {
-   "id": "V13.4.006",
-   "volume": "v13",
-   "chapter": "04",
-   "chapter_title": null,
-   "unit_id": "V13.4.006",
-   "ref": "C-1212",
-   "type": "spec",
-   "title": "مكوّنات فقد الرأس في السيفون ومعامل أمان ١٠٪",
-   "body": "فقد الرأس عبر السيفون يشمل فقد الاحتكاك في الانتقالات والماسورة، وفقد التقارب عند المدخل والتباعد عند المخرج، وفقد الانحناءات، وفقد البوابة حين تُركَّب في الانتقال. ويُضاف عادةً معامل أمان ١٠٪ على كل الفواقد.",
-   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.4 · ص 163",
-   "quote": "Normally, the head loss through a siphon should include friction losses in transitions and barrel, inlet convergence and outlet divergence losses, bend losses, and check loss when a check is installed in the transition. A 10-percent safety factor is usually added to all losses.",
-   "quote_form": "prose",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "image": "docs/quote-visual-evidence/V13.4.006.jpg",
-    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-   }
-  },
-  {
-   "id": "V13.4.007",
-   "volume": "v13",
-   "chapter": "04",
-   "chapter_title": null,
-   "unit_id": "V13.4.007",
-   "ref": "C-1213",
-   "type": "spec",
-   "title": "حد السرعة ١٠ أقدام/ثانية عند وجود رمل أو مواد كاشطة",
-   "body": "الرأس المتاح والاقتصاد هما ما يحدد حجم الماسورة عادةً، لكن حين تحمل المياه رملًا أو مواد كاشطة أخرى فمن المستحسن تحديد السرعة عند نحو ١٠ أقدام في الثانية.",
-   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.4 · ص 163",
-   "quote": "Although available head and economy usually determine the barrel size, where sand or other abrasive material is carried by the water it is desirable to limit the velocity to about 10 feet per second.",
-   "quote_form": "prose",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "image": "docs/quote-visual-evidence/V13.4.007.jpg",
-    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-   }
-  },
-  {
-   "id": "V13.4.008",
-   "volume": "v13",
-   "chapter": "04",
-   "chapter_title": null,
-   "unit_id": "V13.4.008",
-   "ref": "C-1214",
-   "type": "spec",
-   "title": "غمر المدخل ١٫٥Δhv وبحد أدنى ٣ بوصات",
-   "body": "لأقل فقد هيدروليكي يُستحسن توفير غمر مقداره ١٫٥Δhv (بحد أدنى ٣ بوصات) عند جدار المدخل، يُقاس من سطح الماء الأعلى، مع عدم وجود غمر عند جدار المخرج.",
-   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.4 · ص 163",
-   "quote": "For minimum hydraulic loss, it is desirable to provide a seal of 1.5Δhv (3 inches minimum) at the inlet headwall measured from the upstream water surface and no submergence at the outlet headwall.",
-   "quote_form": "prose",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "image": "docs/quote-visual-evidence/V13.4.008.jpg",
-    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-   }
-  },
-  {
-   "id": "V13.4.009",
-   "volume": "v13",
-   "chapter": "04",
-   "chapter_title": null,
-   "unit_id": "V13.4.009",
-   "ref": "C-1215",
-   "type": "spec",
-   "title": "فقد الرأس في البوابات — نصف فرق رأس السرعة",
-   "body": "الفقد المساوي لنصف (٠٫٥) فرق رأس السرعة بين فتحة البوابة ومقطع القناة الأعلى يكفي عادةً، وقد يلزم حساب أدق حين يكون الرأس حرجًا.",
-   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.15 · ص 167",
-   "quote": "A loss equal to 0.5 times the difference in velocity head between the check opening and the upstream canal section usually is adequate, but more accurate computations may be required where head is critical.",
-   "quote_form": "prose",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "image": "docs/quote-visual-evidence/V13.4.009.jpg",
-    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-   }
-  },
-  {
-   "id": "V13.4.010",
-   "volume": "v13",
-   "chapter": "04",
-   "chapter_title": null,
-   "unit_id": "V13.4.010",
-   "ref": "C-1216",
-   "type": "spec",
-   "title": "أدنى فقد في البوابات — ٠٫١ و٠٫٠٥ قدم",
-   "body": "يُستخدم أدنى فقد ٠٫١ قدم للبوابات المنفردة في القنوات الصغيرة، و٠٫٠٥ قدم في القنوات الكبيرة حين تُزوَّد منشآت البوابات بانتقالات انسيابية.",
-   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.15 · ص 167",
-   "quote": "Use 0.1 foot minimum loss for isolated checks in small canals and 0.05 foot in large canals where check structures are provided with streamlined transitions.",
-   "quote_form": "prose",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "image": "docs/quote-visual-evidence/V13.4.010.jpg",
-    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-   }
-  },
-  {
-   "id": "V13.4.011",
-   "volume": "v13",
-   "chapter": "04",
-   "chapter_title": null,
-   "unit_id": "V13.4.011",
-   "ref": "C-1217",
-   "type": "spec",
-   "title": "حد السرعة عبر البوابات — ٣٫٥ قدم/ثانية بالألواح و٥ أقدام/ثانية بالبوابات",
-   "body": "نحو ٣٫٥ قدم في الثانية هو أقصى سرعة عبر منشآت البوابات التي تستخدم ألواح الإيقاف، لصعوبة التشغيل؛ أما سرعة ٥ أقدام في الثانية فليست محل اعتراض عبر معظم المنشآت التي تستخدم بوابات.",
-   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.15 · ص 167",
-   "quote": "About 3.5 feet per second is the maximum velocity through check structures using stop planks, owing to difficulty in operation, whereas a velocity of 5 feet per second is not objectionable through most structures using gates.",
-   "quote_form": "prose",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "image": "docs/quote-visual-evidence/V13.4.011.jpg",
-    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-   }
-  },
-  {
-   "id": "V13.4.012",
-   "volume": "v13",
-   "chapter": "04",
-   "chapter_title": null,
-   "unit_id": "V13.4.012",
-   "ref": "C-1218",
-   "type": "concept",
-   "title": "تعريف الهدار (Flume) وحالات استخدامه",
-   "body": "تُستخدم الهدارات لتمرير المياه على المنحدرات الشديدة، وعبر المنخفضات، وحيث يحوّل حق الارتفاع المقيَّد أو أسباب أخرى بناء جوانب القناة إلى أمر غير مرغوب أو غير عملي. الهدار المستند على الأرض يسمى هدارًا أرضيًا، والمسنود فوق الأرض يسمى هدارًا مرتفعًا.",
-   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.16 · ص 167",
-   "quote": "Flumes are used to convey water along steep hillsides, across depressions, and where restricted right-of-way or other reasons makes the construction of canal banks undesirable or impracticable. Flumes set on the ground are called bench flumes, and those supported above the ground, elevated flumes.",
-   "quote_form": "prose",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "image": "docs/quote-visual-evidence/V13.4.012.jpg",
-    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-   }
-  },
-  {
-   "id": "V13.4.013",
-   "volume": "v13",
-   "chapter": "04",
-   "chapter_title": null,
-   "unit_id": "V13.4.013",
-   "ref": "C-1219",
-   "type": "spec",
-   "title": "فواصل مانعة للماء كل ٢٥ قدمًا في الهدار",
-   "body": "يُزوَّد الهدار بفواصل مطاطية مانعة للماء كل ٢٥ قدمًا. هذه الفواصل يمكن أن تكون فواصل تلامس، إلا أنه تُضاف فواصل حشو مرنة من نقطة التماس PC إلى نقطة الظل PT في المنحنيات وبجوار الانتقالات. ولا يُوصى بفواصل الجرس.",
-   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.16.A · ص 167",
-   "quote": "The flume should be provided with rubber waterstop joints every 25 feet. These joints can be butt joints except that elastic filler joints should be added from the PC to the PT of curves and adjacent to transitions. Bell joints are not recommended.",
-   "quote_form": "prose",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "image": "docs/quote-visual-evidence/V13.4.013.jpg",
-    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-   }
-  },
-  {
-   "id": "V13.4.014",
-   "volume": "v13",
-   "chapter": "04",
-   "chapter_title": null,
-   "unit_id": "V13.4.014",
-   "ref": "C-1220",
-   "type": "spec",
-   "title": "الفواقد الهيدروليكية في الهدار — بلا معامل ١٠٪ وخشونة ٠٫٠١١",
-   "body": "تُحسب الفواقد الهيدروليكية في الهدار كما في السيفون، إلا أن معامل الفقد الزائد ١٠٪ لا يُطبَّق. وينبغي أن تكون السرعة في الهدار منخفضة بما يكفي لتجنّب الاقتراب من العمق الحرج عند مخالفات المنشأ أو عند الحد الأقصى المسموح به لتفاوتات البناء بافتراض n = 0.011.",
-   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.16.B · ص 167",
-   "quote": "Hydraulic losses in a flume should be computed the same as for a siphon, except that the 10 percent excess loss is not provided. The velocity in a flume should be low enough to avoid approaching critical depth at structure irregularities or at the maximum grade allowed by construction tolerances with an assumed n = 0.011.",
-   "quote_form": "prose",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "image": "docs/quote-visual-evidence/V13.4.014.jpg",
-    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-   }
-  },
-  {
-   "id": "V13.4.015",
-   "volume": "v13",
-   "chapter": "04",
-   "chapter_title": null,
-   "unit_id": "V13.4.015",
-   "ref": "C-1221",
-   "type": "concept",
-   "title": "الفرق بين المنحدر المائل والمجرى المائل — ١٥ قدمًا",
-   "body": "المنحدرات والمجارٍ المائلة منشآت تُستخدم لنقل المياه إلى مستوى أخفض. فحين لا يزيد سقوط منحدر الطاقة عند المنشأ على ١٥ قدمًا يسمى عادةً منحدرًا مائلًا، وحين يزيد السقوط على ١٥ قدمًا ويُبدَّد بالمنشأ يسمى مجرى مائلًا.",
-   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.17 · ص 167",
-   "quote": "Chutes and inclined drops are structures commonly used to convey water to a lower elevation. When not more than 15 feet of fall in the energy gradient occurs at the structure, it is generally called an inclined drop, and when more than 15 feet of fall in the energy gradient is to be dissipated by the structure, it is generally called a chute.",
-   "quote_form": "prose",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "image": "docs/quote-visual-evidence/V13.4.015.jpg",
-    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-   }
-  },
-  {
-   "id": "V13.4.016",
-   "volume": "v13",
-   "chapter": "04",
-   "chapter_title": null,
-   "unit_id": "V13.4.016",
-   "ref": "C-1222",
-   "type": "spec",
-   "title": "جدار على شكل حرف L حين يزيد العرض على ٢٠ قدمًا",
-   "body": "جدران الهدار المرتفع تُعامَل عادةً ككمرات تحمل الحمل بين السنادات. وحين يزيد العرض على ٢٠ قدمًا فقد يكون أكثر اقتصادًا استخدام مقطع جدار على شكل حرف L منفصل عن الأرضية بفاصل، مع حمل أحمال مقطع المنتصف على السنادات في بلاطة الأرضية.",
-   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.16.A · ص 167",
-   "quote": "However, where the width exceeds 20 feet it may be more economical to use an \"ell\" wall section separated from the floor by a joint and to carry the center section loads between supports in the floor slab.",
-   "quote_form": "prose",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "image": "docs/quote-visual-evidence/V13.4.016.jpg",
-    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-   }
-  },
-  {
-   "id": "V13.4.017",
-   "volume": "v13",
-   "chapter": "04",
-   "chapter_title": null,
-   "unit_id": "V13.4.017",
-   "ref": "C-1223",
-   "type": "spec",
-   "title": "طول حوض التهدئة — ٣d₂ للمتقطع و٤d₂ للمستمر",
-   "body": "حين يكون استخدام حوض التهدئة متقطعًا وقصير المدة، كما في معظم المصارف أو المنشآت التي تنقل مياه الأمطار، يكون أدنى طول للحوض ٣d₂. أما مع الاستخدام غير المتقطع أو التدفق الطويل المدة فأدنى طول ٤d₂.",
-   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.21 · ص 172",
-   "quote": "Where use of the stilling pool is to be intermittent and for short duration of flow, such as in most wasteways or structures carrying floodwater, the minimum pool length should be 3d2. Where uninterrupted use or long duration of flow is expected, the minimum pool length should be 4d2.",
-   "quote_form": "prose",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "image": "docs/quote-visual-evidence/V13.4.017.jpg",
-    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-   }
-  },
-  {
-   "id": "V13.4.018",
-   "volume": "v13",
-   "chapter": "04",
-   "chapter_title": null,
-   "unit_id": "V13.4.018",
-   "ref": "C-1224",
-   "type": "spec",
-   "title": "كتل المجرى والحوض",
-   "body": "تُزوَّد كتل المجرى والحوض لكسر تدفق النافورة وتثبيت الوثبة الهيدروليكية داخل حوض التهدئة.",
-   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.22 · ص 172",
-   "quote": "Chute and pool blocks should be provided to break up jet flow and stabilize the hydraulic jump in a stilling pool.",
-   "quote_form": "prose",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "image": "docs/quote-visual-evidence/V13.4.018.jpg",
-    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-   }
-  },
-  {
-   "id": "V13.4.019",
-   "volume": "v13",
-   "chapter": "04",
-   "chapter_title": null,
-   "unit_id": "V13.4.019",
-   "ref": "C-1225",
-   "type": "spec",
-   "title": "مساحة مقطع المخرج — مساوية للقناة أو كافية لسرعة غير ناشرة",
-   "body": "مساحة مقطع الماء عند الطرف الأسفل لمنشأ المخرج يجب أن تساوي مساحة القناة أسفلها، أو تكون كافية لإنتاج سرعة آمنة غير ناشرة للقناة. ويُضبط طول وشكل انتقال المخرج بحيث يعطي زوايا سطح الماء والمتطلبات الهيدروليكية الموصوفة في الفصل الثاني، مع افتراض عدم وجود فقد للانتقال.",
-   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.23 · ص 172",
-   "quote": "The cross-sectional water area at the downstream end of the outlet structure should be equal to that of the canal downstream, or should be sufficient to produce a safe noneroding velocity for the channel.",
-   "quote_form": "prose",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "image": "docs/quote-visual-evidence/V13.4.019.jpg",
-    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-   }
-  },
-  {
-   "id": "V13.4.020",
-   "volume": "v13",
-   "chapter": "04",
-   "chapter_title": null,
-   "unit_id": "V13.4.020",
-   "ref": "C-1226",
-   "type": "spec",
-   "title": "أبعاد المآزر المصدّمة — ميل ٢:١ وعرض w=Q/q و٦٠ قدمًا³/ث للقدم",
-   "body": "تُضبط أبعاد المآزر المصدّمة على ثلاث خطوات: ميل الأرضية والجدران الجانبية ٢:١ طوليًا؛ وعرض المنشأ التقريبي من العلاقة w = Q/q حيث Q أقصى تصرف كلي وq التصرف المسموح لكل قدم عرض؛ ويجوز أن يصل q إلى ٦٠ قدمًا مكعبة في الثانية لكل قدم حين يزيد التصرف الكلي على ١٠٠٠ قدم مكعبة في الثانية. ويُوضع الصف الأول من الكتل بحيث يكون وجهه الأعلى عند الطرف الأسفل للمنحنى الدائري وبما لا يزيد على ١٢ بوصة انخفاضًا تحت القمة.",
-   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.25 · ص 172",
-   "quote": "(1) Set the longitudinal slope of the floor and side walls at 2:1. (2) Approximate width of structure should be set by the relation, w = Q/q where w = width, Q = maximum total discharge, and q = allowable discharge per foot of width. (3) Allowable q may be as much as 60 cfs per foot when the total discharge is over 1,000 cfs.",
-   "quote_form": "list",
-   "verified_by": "page_image",
-   "quote_verified_visual": {
-    "image": "docs/quote-visual-evidence/V13.4.020.jpg",
-    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-   }
-  }
- ]
+  "order": 4,
+  "title_ar": "السيفونات والهدارات والمنحدرات وأحواض التهدئة",
+  "cards": [
+    {
+      "id": "V13.4.001",
+      "volume": "v13",
+      "chapter": "04",
+      "chapter_title": null,
+      "unit_id": "V13.4.001",
+      "ref": "C-1207",
+      "type": "concept",
+      "title": "تعريف السيفون",
+      "body": "السيفون (ويُسمى السيفون المقلوب أو أنبوب الانخفاض) ماسورة مغلقة مصمَّمة للعمل ممتلئة، وتحت ضغط في الغالب، تنقل مياه القناة والترعة بالجاذبية أسفل السكك الحديدية والطرق وقنوات الصرف بأنواعها والمنخفضات.",
+      "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.2 · ص 163",
+      "quote": "A siphon (sometimes called an inverted siphon, sag pipe, or sag line) is a closed conduit designed to run full, and usually under pressure, that transports canal and lateral water by gravity under railroads, roads, various types of drainage channels, and depressions.",
+      "quote_form": "prose",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "image": "docs/quote-visual-evidence/V13.4.001.jpg",
+        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+      }
+    },
+    {
+      "id": "V13.4.002",
+      "volume": "v13",
+      "chapter": "04",
+      "chapter_title": null,
+      "unit_id": "V13.4.002",
+      "ref": "C-1208",
+      "type": "spec",
+      "title": "شكل مقطع السيفون وعدد المواسير",
+      "body": "شكل المقاطع وعدد المواسير يحكمهما الظروف المحلية والاقتصاد. الشكلان الأكثر شيوعًا هما الدائري والمستطيل، وقد استُخدمت المقاطع شبه المنحرفة وغيرها لاحتياجات خاصة.",
+      "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.3 · ص 163",
+      "quote": "The shape and number of barrels will be governed by the local conditions and economy. The shape of the sections most commonly used are circular and rectangular, although trapezoidal and other shapes have been used for specific requirements.",
+      "quote_form": "prose",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "image": "docs/quote-visual-evidence/V13.4.002.jpg",
+        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+      }
+    },
+    {
+      "id": "V13.4.003",
+      "volume": "v13",
+      "chapter": "04",
+      "chapter_title": null,
+      "unit_id": "V13.4.003",
+      "ref": "C-1209",
+      "type": "spec",
+      "title": "حد الضغط للأنابيب الخرسانية سابقة الصب — ١٢٥ قدمًا",
+      "body": "أنابيب الضغط الخرسانية سابقة الصب والأنابيب الخرسانية المتجانسة هي أكثر أنواع مواسير السيفون الدائرية استخدامًا لرؤوس تصل إلى نحو ١٢٥ قدمًا.",
+      "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.3.A · ص 163",
+      "quote": "Precast concrete pressure pipe and monolithic concrete pipes are the most common types of circular siphon barrels used for heads up to about 125 feet.",
+      "quote_form": "prose",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "image": "docs/quote-visual-evidence/V13.4.003.jpg",
+        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+      }
+    },
+    {
+      "id": "V13.4.004",
+      "volume": "v13",
+      "chapter": "04",
+      "chapter_title": null,
+      "unit_id": "V13.4.004",
+      "ref": "C-1210",
+      "type": "spec",
+      "title": "حد القطر ٩٦ بوصة",
+      "body": "أنبوب الضغط الخرساني سابق الصب يُستخدم عادةً لأقطار تصل إلى نحو ٩٦ بوصة، مع استخدام أقطار أكبر في بعض المناطق. أما الأنبوب الخرساني المتجانس فيُستخدم عمومًا لأقطار تزيد على ٩٦ بوصة، وفي بعض المناطق لأقطار أصغر.",
+      "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.3.A · ص 163",
+      "quote": "Precast concrete pressure pipe is normally used for diameters up to about 96 inches; however, larger sizes have been used in some areas. Monolithic concrete pipe is generally used for diameters larger than 96 inches and in some areas for smaller sizes.",
+      "quote_form": "prose",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "image": "docs/quote-visual-evidence/V13.4.004.jpg",
+        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+      }
+    },
+    {
+      "id": "V13.4.005",
+      "volume": "v13",
+      "chapter": "04",
+      "chapter_title": null,
+      "unit_id": "V13.4.005",
+      "ref": "C-1211",
+      "type": "spec",
+      "title": "مقاطع الصندوق — رأس ٣٠ قدمًا أو أقل",
+      "body": "مقاطع الصندوق المستطيلة أحادية أو متعددة المواسير تُستخدم كثيرًا في السيفونات القصيرة حين يكون الرأس ٣٠ قدمًا أو أقل على السطح العلوي الداخلي للصندوق.",
+      "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.3.B · ص 163",
+      "quote": "Rectangular single- or multiple-barrel box sections are often used for short siphons when the head is 30 feet or less on the inside top of the box.",
+      "quote_form": "prose",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "image": "docs/quote-visual-evidence/V13.4.005.jpg",
+        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+      }
+    },
+    {
+      "id": "V13.4.006",
+      "volume": "v13",
+      "chapter": "04",
+      "chapter_title": null,
+      "unit_id": "V13.4.006",
+      "ref": "C-1212",
+      "type": "spec",
+      "title": "مكوّنات فقد الرأس في السيفون ومعامل أمان ١٠٪",
+      "body": "فقد الرأس عبر السيفون يشمل فقد الاحتكاك في الانتقالات والماسورة، وفقد التقارب عند المدخل والتباعد عند المخرج، وفقد الانحناءات، وفقد البوابة حين تُركَّب في الانتقال. ويُضاف عادةً معامل أمان ١٠٪ على كل الفواقد.",
+      "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.4 · ص 163",
+      "quote": "Normally, the head loss through a siphon should include friction losses in transitions and barrel, inlet convergence and outlet divergence losses, bend losses, and check loss when a check is installed in the transition. A 10-percent safety factor is usually added to all losses.",
+      "quote_form": "prose",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "image": "docs/quote-visual-evidence/V13.4.006.jpg",
+        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+      }
+    },
+    {
+      "id": "V13.4.007",
+      "volume": "v13",
+      "chapter": "04",
+      "chapter_title": null,
+      "unit_id": "V13.4.007",
+      "ref": "C-1213",
+      "type": "spec",
+      "title": "حد السرعة ١٠ أقدام/ثانية عند وجود رمل أو مواد كاشطة",
+      "body": "الرأس المتاح والاقتصاد هما ما يحدد حجم الماسورة عادةً، لكن حين تحمل المياه رملًا أو مواد كاشطة أخرى فمن المستحسن تحديد السرعة عند نحو ١٠ أقدام في الثانية.",
+      "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.4 · ص 163",
+      "quote": "Although available head and economy usually determine the barrel size, where sand or other abrasive material is carried by the water it is desirable to limit the velocity to about 10 feet per second.",
+      "quote_form": "prose",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "image": "docs/quote-visual-evidence/V13.4.007.jpg",
+        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+      }
+    },
+    {
+      "id": "V13.4.008",
+      "volume": "v13",
+      "chapter": "04",
+      "chapter_title": null,
+      "unit_id": "V13.4.008",
+      "ref": "C-1214",
+      "type": "spec",
+      "title": "غمر المدخل ١٫٥Δhv وبحد أدنى ٣ بوصات",
+      "body": "لأقل فقد هيدروليكي يُستحسن توفير غمر مقداره ١٫٥Δhv (بحد أدنى ٣ بوصات) عند جدار المدخل، يُقاس من سطح الماء الأعلى، مع عدم وجود غمر عند جدار المخرج.",
+      "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.4 · ص 163",
+      "quote": "For minimum hydraulic loss, it is desirable to provide a seal of 1.5Δhv (3 inches minimum) at the inlet headwall measured from the upstream water surface and no submergence at the outlet headwall.",
+      "quote_form": "prose",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "image": "docs/quote-visual-evidence/V13.4.008.jpg",
+        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+      }
+    },
+    {
+      "id": "V13.4.009",
+      "volume": "v13",
+      "chapter": "04",
+      "chapter_title": null,
+      "unit_id": "V13.4.009",
+      "ref": "C-1215",
+      "type": "spec",
+      "title": "فقد الرأس في البوابات — نصف فرق رأس السرعة",
+      "body": "الفقد المساوي لنصف (٠٫٥) فرق رأس السرعة بين فتحة البوابة ومقطع القناة الأعلى يكفي عادةً، وقد يلزم حساب أدق حين يكون الرأس حرجًا.",
+      "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.15 · ص 167",
+      "quote": "A loss equal to 0.5 times the difference in velocity head between the check opening and the upstream canal section usually is adequate, but more accurate computations may be required where head is critical.",
+      "quote_form": "prose",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "image": "docs/quote-visual-evidence/V13.4.009.jpg",
+        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+      }
+    },
+    {
+      "id": "V13.4.010",
+      "volume": "v13",
+      "chapter": "04",
+      "chapter_title": null,
+      "unit_id": "V13.4.010",
+      "ref": "C-1216",
+      "type": "spec",
+      "title": "أدنى فقد في البوابات — ٠٫١ و٠٫٠٥ قدم",
+      "body": "يُستخدم أدنى فقد ٠٫١ قدم للبوابات المنفردة في القنوات الصغيرة، و٠٫٠٥ قدم في القنوات الكبيرة حين تُزوَّد منشآت البوابات بانتقالات انسيابية.",
+      "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.15 · ص 167",
+      "quote": "Use 0.1 foot minimum loss for isolated checks in small canals and 0.05 foot in large canals where check structures are provided with streamlined transitions.",
+      "quote_form": "prose",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "image": "docs/quote-visual-evidence/V13.4.010.jpg",
+        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+      }
+    },
+    {
+      "id": "V13.4.011",
+      "volume": "v13",
+      "chapter": "04",
+      "chapter_title": null,
+      "unit_id": "V13.4.011",
+      "ref": "C-1217",
+      "type": "spec",
+      "title": "حد السرعة عبر البوابات — ٣٫٥ قدم/ثانية بالألواح و٥ أقدام/ثانية بالبوابات",
+      "body": "نحو ٣٫٥ قدم في الثانية هو أقصى سرعة عبر منشآت البوابات التي تستخدم ألواح الإيقاف، لصعوبة التشغيل؛ أما سرعة ٥ أقدام في الثانية فليست محل اعتراض عبر معظم المنشآت التي تستخدم بوابات.",
+      "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.15 · ص 167",
+      "quote": "About 3.5 feet per second is the maximum velocity through check structures using stop planks, owing to difficulty in operation, whereas a velocity of 5 feet per second is not objectionable through most structures using gates.",
+      "quote_form": "prose",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "image": "docs/quote-visual-evidence/V13.4.011.jpg",
+        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+      }
+    },
+    {
+      "id": "V13.4.012",
+      "volume": "v13",
+      "chapter": "04",
+      "chapter_title": null,
+      "unit_id": "V13.4.012",
+      "ref": "C-1218",
+      "type": "concept",
+      "title": "تعريف الهدار (Flume) وحالات استخدامه",
+      "body": "تُستخدم الهدارات لتمرير المياه على المنحدرات الشديدة، وعبر المنخفضات، وحيث يحوّل حق الارتفاع المقيَّد أو أسباب أخرى بناء جوانب القناة إلى أمر غير مرغوب أو غير عملي. الهدار المستند على الأرض يسمى هدارًا أرضيًا، والمسنود فوق الأرض يسمى هدارًا مرتفعًا.",
+      "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.16 · ص 167",
+      "quote": "Flumes are used to convey water along steep hillsides, across depressions, and where restricted right-of-way or other reasons makes the construction of canal banks undesirable or impracticable. Flumes set on the ground are called bench flumes, and those supported above the ground, elevated flumes.",
+      "quote_form": "prose",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "image": "docs/quote-visual-evidence/V13.4.012.jpg",
+        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+      }
+    },
+    {
+      "id": "V13.4.013",
+      "volume": "v13",
+      "chapter": "04",
+      "chapter_title": null,
+      "unit_id": "V13.4.013",
+      "ref": "C-1219",
+      "type": "spec",
+      "title": "فواصل مانعة للماء كل ٢٥ قدمًا في الهدار",
+      "body": "يُزوَّد الهدار بفواصل مطاطية مانعة للماء كل ٢٥ قدمًا. هذه الفواصل يمكن أن تكون فواصل تلامس، إلا أنه تُضاف فواصل حشو مرنة من نقطة التماس PC إلى نقطة الظل PT في المنحنيات وبجوار الانتقالات. ولا يُوصى بفواصل الجرس.",
+      "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.16.A · ص 167",
+      "quote": "The flume should be provided with rubber waterstop joints every 25 feet. These joints can be butt joints except that elastic filler joints should be added from the PC to the PT of curves and adjacent to transitions. Bell joints are not recommended.",
+      "quote_form": "prose",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "image": "docs/quote-visual-evidence/V13.4.013.jpg",
+        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+      }
+    },
+    {
+      "id": "V13.4.014",
+      "volume": "v13",
+      "chapter": "04",
+      "chapter_title": null,
+      "unit_id": "V13.4.014",
+      "ref": "C-1220",
+      "type": "spec",
+      "title": "الفواقد الهيدروليكية في الهدار — بلا معامل ١٠٪ وخشونة ٠٫٠١١",
+      "body": "تُحسب الفواقد الهيدروليكية في الهدار كما في السيفون، إلا أن معامل الفقد الزائد ١٠٪ لا يُطبَّق. وينبغي أن تكون السرعة في الهدار منخفضة بما يكفي لتجنّب الاقتراب من العمق الحرج عند مخالفات المنشأ أو عند الحد الأقصى المسموح به لتفاوتات البناء بافتراض n = 0.011.",
+      "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.16.B · ص 167",
+      "quote": "Hydraulic losses in a flume should be computed the same as for a siphon, except that the 10 percent excess loss is not provided. The velocity in a flume should be low enough to avoid approaching critical depth at structure irregularities or at the maximum grade allowed by construction tolerances with an assumed n = 0.011.",
+      "quote_form": "prose",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "image": "docs/quote-visual-evidence/V13.4.014.jpg",
+        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+      }
+    },
+    {
+      "id": "V13.4.015",
+      "volume": "v13",
+      "chapter": "04",
+      "chapter_title": null,
+      "unit_id": "V13.4.015",
+      "ref": "C-1221",
+      "type": "concept",
+      "title": "الفرق بين المنحدر المائل والمجرى المائل — ١٥ قدمًا",
+      "body": "المنحدرات والمجارٍ المائلة منشآت تُستخدم لنقل المياه إلى مستوى أخفض. فحين لا يزيد سقوط منحدر الطاقة عند المنشأ على ١٥ قدمًا يسمى عادةً منحدرًا مائلًا، وحين يزيد السقوط على ١٥ قدمًا ويُبدَّد بالمنشأ يسمى مجرى مائلًا.",
+      "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.17 · ص 167",
+      "quote": "Chutes and inclined drops are structures commonly used to convey water to a lower elevation. When not more than 15 feet of fall in the energy gradient occurs at the structure, it is generally called an inclined drop, and when more than 15 feet of fall in the energy gradient is to be dissipated by the structure, it is generally called a chute.",
+      "quote_form": "prose",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "image": "docs/quote-visual-evidence/V13.4.015.jpg",
+        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+      }
+    },
+    {
+      "id": "V13.4.016",
+      "volume": "v13",
+      "chapter": "04",
+      "chapter_title": null,
+      "unit_id": "V13.4.016",
+      "ref": "C-1222",
+      "type": "spec",
+      "title": "جدار على شكل حرف L حين يزيد العرض على ٢٠ قدمًا",
+      "body": "جدران الهدار المرتفع تُعامَل عادةً ككمرات تحمل الحمل بين السنادات. وحين يزيد العرض على ٢٠ قدمًا فقد يكون أكثر اقتصادًا استخدام مقطع جدار على شكل حرف L منفصل عن الأرضية بفاصل، مع حمل أحمال مقطع المنتصف على السنادات في بلاطة الأرضية.",
+      "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.16.A · ص 167",
+      "quote": "However, where the width exceeds 20 feet it may be more economical to use an \"ell\" wall section separated from the floor by a joint and to carry the center section loads between supports in the floor slab.",
+      "quote_form": "prose",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "image": "docs/quote-visual-evidence/V13.4.016.jpg",
+        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+      }
+    },
+    {
+      "id": "V13.4.017",
+      "volume": "v13",
+      "chapter": "04",
+      "chapter_title": null,
+      "unit_id": "V13.4.017",
+      "ref": "C-1223",
+      "type": "spec",
+      "title": "طول حوض التهدئة — ٣d₂ للمتقطع و٤d₂ للمستمر",
+      "body": "حين يكون استخدام حوض التهدئة متقطعًا وقصير المدة، كما في معظم المصارف أو المنشآت التي تنقل مياه الأمطار، يكون أدنى طول للحوض ٣d₂. أما مع الاستخدام غير المتقطع أو التدفق الطويل المدة فأدنى طول ٤d₂.",
+      "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.21 · ص 172",
+      "quote": "Where use of the stilling pool is to be intermittent and for short duration of flow, such as in most wasteways or structures carrying floodwater, the minimum pool length should be 3d2. Where uninterrupted use or long duration of flow is expected, the minimum pool length should be 4d2.",
+      "quote_form": "prose",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "image": "docs/quote-visual-evidence/V13.4.017.jpg",
+        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+      }
+    },
+    {
+      "id": "V13.4.018",
+      "volume": "v13",
+      "chapter": "04",
+      "chapter_title": null,
+      "unit_id": "V13.4.018",
+      "ref": "C-1224",
+      "type": "spec",
+      "title": "كتل المجرى والحوض",
+      "body": "تُزوَّد كتل المجرى والحوض لكسر تدفق النافورة وتثبيت الوثبة الهيدروليكية داخل حوض التهدئة.",
+      "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.22 · ص 172",
+      "quote": "Chute and pool blocks should be provided to break up jet flow and stabilize the hydraulic jump in a stilling pool.",
+      "quote_form": "prose",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "image": "docs/quote-visual-evidence/V13.4.018.jpg",
+        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+      }
+    },
+    {
+      "id": "V13.4.019",
+      "volume": "v13",
+      "chapter": "04",
+      "chapter_title": null,
+      "unit_id": "V13.4.019",
+      "ref": "C-1225",
+      "type": "spec",
+      "title": "مساحة مقطع المخرج — مساوية للقناة أو كافية لسرعة غير ناشرة",
+      "body": "مساحة مقطع الماء عند الطرف الأسفل لمنشأ المخرج يجب أن تساوي مساحة القناة أسفلها، أو تكون كافية لإنتاج سرعة آمنة غير ناشرة للقناة. ويُضبط طول وشكل انتقال المخرج بحيث يعطي زوايا سطح الماء والمتطلبات الهيدروليكية الموصوفة في الفصل الثاني، مع افتراض عدم وجود فقد للانتقال.",
+      "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.23 · ص 172",
+      "quote": "The cross-sectional water area at the downstream end of the outlet structure should be equal to that of the canal downstream, or should be sufficient to produce a safe noneroding velocity for the channel.",
+      "quote_form": "prose",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "image": "docs/quote-visual-evidence/V13.4.019.jpg",
+        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+      }
+    },
+    {
+      "id": "V13.4.020",
+      "volume": "v13",
+      "chapter": "04",
+      "chapter_title": null,
+      "unit_id": "V13.4.020",
+      "ref": "C-1226",
+      "type": "spec",
+      "title": "أبعاد المآزر المصدّمة — ميل ٢:١ وعرض w=Q/q و٦٠ قدمًا³/ث للقدم",
+      "body": "تُضبط أبعاد المآزر المصدّمة على ثلاث خطوات: ميل الأرضية والجدران الجانبية ٢:١ طوليًا؛ وعرض المنشأ التقريبي من العلاقة w = Q/q حيث Q أقصى تصرف كلي وq التصرف المسموح لكل قدم عرض؛ ويجوز أن يصل q إلى ٦٠ قدمًا مكعبة في الثانية لكل قدم حين يزيد التصرف الكلي على ١٠٠٠ قدم مكعبة في الثانية. ويُوضع الصف الأول من الكتل بحيث يكون وجهه الأعلى عند الطرف الأسفل للمنحنى الدائري وبما لا يزيد على ١٢ بوصة انخفاضًا تحت القمة.",
+      "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §5.25 · ص 172",
+      "quote": "(1) Set the longitudinal slope of the floor and side walls at 2:1. (2) Approximate width of structure should be set by the relation, w = Q/q where w = width, Q = maximum total discharge, and q = allowable discharge per foot of width. (3) Allowable q may be as much as 60 cfs per foot when the total discharge is over 1,000 cfs.",
+      "quote_form": "list",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "image": "docs/quote-visual-evidence/V13.4.020.jpg",
+        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+      }
+    }
+  ]
 }
