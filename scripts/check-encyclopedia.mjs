@@ -281,7 +281,7 @@ if (!argTarget || argTarget === "--all") {
     }
     out.push(cur); return out;
   };
-  const KNOWN_STATUS = new Set(["متحقق", "غير متحقق", "جزئي", "بلا ترقيم مطبوع", "ترقيم بأبواب", "بيانات-مش-وثيقة", "حالة خاصة", "citation_only", "contradicted", "متناقض"]);
+  const KNOWN_STATUS = new Set(["متحقق", "غير متحقق", "جزئي", "بلا ترقيم مطبوع", "ترقيم بأبواب", "بيانات-مش-وثيقة", "حالة خاصة", "citation_only", "contradicted", "متناقض", "invalid"]);
   const badStatus = [];
   {
     const offRaw2 = fsx.readFileSync(px.join(process.cwd(), "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split("\n");
