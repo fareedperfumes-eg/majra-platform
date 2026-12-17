@@ -1,9 +1,9 @@
 {
  "generated_by": "scripts/build-review-cards.mjs",
  "rule": "كل بطاقة مراجعة أصلها بطاقة موسوعة عندها دليل (اقتباس أو مراجعة بصرية) ومرجع صفحة في source_ref",
- "total_cards": 1351,
+ "total_cards": 1369,
  "skipped": {
-  "no_evidence": 9627,
+  "no_evidence": 9609,
   "no_page": 456
  },
  "items": [
@@ -1796,6 +1796,30 @@
    "href": "/encyclopedia/v9/ch05/"
   },
   {
+   "id": "V9.5.002",
+   "vol": "v9",
+   "chapter": "ch05",
+   "type": "rule",
+   "front": "أربعة عناصر قبل أي تنبؤ",
+   "back": "نوع التحكم ومقداره، ونصف قطر البئر والفواصل المفتوحة، وتوزيع التوصيلية في المنطقة المتأثرة، وخصائص الخزن.",
+   "evidence_kind": "quote",
+   "evidence": "To summarize, head distribution in the vicinity of a controlled well can be predicted if we know (1) the type (flow or head) and magnitude of control applied at the well, (2) the well radius, the depths at which the well bore is open to the aquifer, and the hydraulic conditions along the bore, (3) the three-dimensional distribution of hydraulic conductivity in the region affected by the well, and (4) the storage characteristics of the aquifer.",
+   "source_ref": "كود 55 · ص 3",
+   "href": "/encyclopedia/v9/ch05/"
+  },
+  {
+   "id": "V9.5.003",
+   "vol": "v9",
+   "chapter": "ch05",
+   "type": "rule",
+   "front": "ثلاث مراحل",
+   "back": "تصميم، ثم رصد ميداني، ثم تحليل بيانات. التصميم أهمها وأقلها شهرة.",
+   "evidence_kind": "quote",
+   "evidence": "Aquifer tests require three phases as follows: DESIGN.",
+   "source_ref": "كود 55 · ص 2",
+   "href": "/encyclopedia/v9/ch05/"
+  },
+  {
    "id": "V9.5.004",
    "vol": "v9",
    "chapter": "ch05",
@@ -1856,6 +1880,30 @@
    "href": "/encyclopedia/v9/ch05/"
   },
   {
+   "id": "V9.5.010",
+   "vol": "v9",
+   "chapter": "ch05",
+   "type": "rule",
+   "front": "متطلبات بئر التحكم",
+   "back": "طاقة ومضخة وتحكم تصريف موثوقة، وصرف المياه بعيداً عن الخزان، ووصول لرأس البئر، وإمكانية قياس العمق قبل الضخ وأثناءه وبعده.",
+   "evidence_kind": "quote",
+   "evidence": "If it is to be pumped, the control well must be equipped with reliable power, pump, and discharge-control equipment.",
+   "source_ref": "كود 55 · ص 8",
+   "href": "/encyclopedia/v9/ch05/"
+  },
+  {
+   "id": "V9.5.011",
+   "vol": "v9",
+   "chapter": "ch05",
+   "type": "rule",
+   "front": "متطلبات آبار المراقبة",
+   "back": "اختبار استجابة كل بئر بحقن حجم معروف، وتثبيت نقطة قياس، وقياس المسافة من بئر التحكم بدقة.",
+   "evidence_kind": "quote",
+   "evidence": "Response of all wells to changing water stages should be tested by injecting a known volume of water into each well and measuring the subsequent decline of water level.",
+   "source_ref": "كود 55 · ص 8",
+   "href": "/encyclopedia/v9/ch05/"
+  },
+  {
    "id": "V9.5.012",
    "vol": "v9",
    "chapter": "ch05",
@@ -1876,6 +1924,18 @@
    "back": "تجاهل التقييم دعوة صريحة لفشل الاختبار، وهو أهم ما يُراجَع قبل الضخ. والتقييم يبيّن صلاحية الآبار القائمة وتجهيزاتها للرصد، وعناصره تنطبق أيضًا لو حُفرت آبار جديدة للاختبار.",
    "evidence_kind": "quote",
    "evidence": "To ignore such an evaluation is to invite failure of the test.",
+   "source_ref": "كود 55 · ص 8",
+   "href": "/encyclopedia/v9/ch05/"
+  },
+  {
+   "id": "V9.5.014",
+   "vol": "v9",
+   "chapter": "ch05",
+   "type": "check",
+   "front": "أين تذهب مياه التصريف؟",
+   "back": "إن عادت المياه المصروفة إلى الخزان أثناء الاختبار فأنت تقيس شيئاً غير ما تظن. ويجب توصيل التصريف بعيدًا عن بئر التحكم حتى لا يعود إلى الخزان، والشرط خاص الأهمية في اختبار الخزانات غير المحصورة الضحلة.",
+   "evidence_kind": "quote",
+   "evidence": "The water discharged must be conducted away from the control well so it cannot return to the aquifer during the test.",
    "source_ref": "كود 55 · ص 8",
    "href": "/encyclopedia/v9/ch05/"
   },
@@ -1936,6 +1996,18 @@
    "back": "زمن الاستجابة يتناسب مع مربع المسافة، فمضاعفة المسافة ١٠ مرات تُزيح مقياس الزمن نحو ١٠٠ مرة.",
    "evidence_kind": "quote",
    "evidence": "From the Theis type curve, we find the time scale is proportional to r². To produce a detectable drawdown of 0.01 foot 2 minutes after pumping starts, the time scale should be shifted about two orders of magnitude to the right in figure 2.",
+   "source_ref": "كود 55 · ص 10",
+   "href": "/encyclopedia/v9/ch05/"
+  },
+  {
+   "id": "V9.5.020",
+   "vol": "v9",
+   "chapter": "ch05",
+   "type": "rule",
+   "front": "كل الآبار على ورقة واحدة",
+   "back": "ارسم الهبوط المتوقع لكل بئر مقابل t/r² على ورقة واحدة، ليكمل مجموع البيانات شكل المنحنى.",
+   "evidence_kind": "quote",
+   "evidence": "Where several wells are available, predicted response should be plotted as t/r² or r²/t for all wells on one sheet of graph paper.",
    "source_ref": "كود 55 · ص 10",
    "href": "/encyclopedia/v9/ch05/"
   },
@@ -2192,6 +2264,30 @@
    "href": "/encyclopedia/v9/ch05/"
   },
   {
+   "id": "V9.5.042",
+   "vol": "v9",
+   "chapter": "ch05",
+   "type": "concept",
+   "front": "دالة البئر",
+   "back": "W(u) تسمى دالة البئر، وهي الجزء الذي يحمل شكل المنحنى؛ والباقي ثوابت للاختبار الواحد.",
+   "evidence_kind": "quote",
+   "evidence": "Graphical analysis of drawdown is centered around a type curve-here a curve of u versus W (u)-plotted on log paper.",
+   "source_ref": "كود 55 · ص 4",
+   "href": "/encyclopedia/v9/ch05/"
+  },
+  {
+   "id": "V9.5.043",
+   "vol": "v9",
+   "chapter": "ch05",
+   "type": "rule",
+   "front": "المطابقة اللوغاريتمية",
+   "back": "ارسم s مقابل r²/t، أو مقابل ١/t لبئر واحدة، على ورق لوغاريتمي بنفس مقياس منحنى النوع، ثم حرّك الورقة بالتوازي حتى أفضل مطابقة.",
+   "evidence_kind": "quote",
+   "evidence": "Graphical analysis of drawdown is centered around a type curve-here a curve of u versus W (u)-plotted on log paper.",
+   "source_ref": "كود 55 · ص 4",
+   "href": "/encyclopedia/v9/ch05/"
+  },
+  {
    "id": "V9.5.044",
    "vol": "v9",
    "chapter": "ch05",
@@ -2237,6 +2333,18 @@
    "evidence_kind": "quote",
    "evidence": "If the pumping test is to provide accurate values of both T and S, drawdowns must be observed over both the steep and flat parts of the type curve.",
    "source_ref": "كود 55 · ص 10",
+   "href": "/encyclopedia/v9/ch05/"
+  },
+  {
+   "id": "V9.5.048",
+   "vol": "v9",
+   "chapter": "ch05",
+   "type": "concept",
+   "front": "حدود المطابقة",
+   "back": "المطابقة تفترض تحقق فرضيات Theis؛ وإن كان الخزان متسرباً أو غير أرتيزي فالمطابقة تعطي أرقاماً لا معاملات.",
+   "evidence_kind": "quote",
+   "evidence": "It is easily seen that if the Theis type curve is applied to data without discrimination, errors in T may easily be as much as an order of magnitude, while the computed value of S can be in greater error if the confining beds are permeable.",
+   "source_ref": "كود 55 · ص 19",
    "href": "/encyclopedia/v9/ch05/"
   },
   {
@@ -2336,6 +2444,42 @@
    "href": "/encyclopedia/v9/ch05/"
   },
   {
+   "id": "V9.5.057",
+   "vol": "v9",
+   "chapter": "ch05",
+   "type": "rule",
+   "front": "معادلة ثيم",
+   "back": "في السريان الشعاعي المستقر يكون تغير المنسوب بالنسبة للوغاريتم الطبيعي للمسافة ثابتاً ويساوي Q/(٢πKb).",
+   "evidence_kind": "quote",
+   "evidence": "This equation is equivalent to the original differential equation for the problem and states that the rate of change of hydraulic head, with respect to change in the natural logarithm of radial distance, is constant and equal to Q/2πKb.",
+   "source_ref": "كود 57 · القسم III · ص 35",
+   "href": "/encyclopedia/v9/ch05/"
+  },
+  {
+   "id": "V9.5.058",
+   "vol": "v9",
+   "chapter": "ch05",
+   "type": "concept",
+   "front": "شكل المنسوب",
+   "back": "المنسوب يتغير مع لوغاريتم المسافة، فيظهر مخروط الهبوط، وهو السمة الغالبة في كل مسائل البئر.",
+   "evidence_kind": "quote",
+   "evidence": "In particular, the decrease in cross-sectional area of flow as the well is approached, leading to the logarithmic “cone of depression” in the potentiometric surface, is a feature of every discharging well problem. … these radial-flow equations, which state that head will vary with the logarithm of radial distance",
+   "source_ref": "كود 57 · القسم III · ص 35",
+   "href": "/encyclopedia/v9/ch05/"
+  },
+  {
+   "id": "V9.5.059",
+   "vol": "v9",
+   "chapter": "ch05",
+   "type": "rule",
+   "front": "ما تعطيه معادلة ثيم",
+   "back": "من التصريف ومن فرق المنسوب بين نصف قطرين تُحسب التوصيلية الهيدروليكية، بشرط وجود بئر مراقبة ثانية.",
+   "evidence_kind": "quote",
+   "evidence": "Alternatively, the equation can be viewed as a method of calculating the hydraulic conductivity, K, of the aquifer on the basis of field measurements of Q and h_e − h_w, or on the basis of head measurements at any arbitrary radii, r₁ and r₂, using observation wells.",
+   "source_ref": "كود 57 · القسم III · ص 35",
+   "href": "/encyclopedia/v9/ch05/"
+  },
+  {
    "id": "V9.5.060",
    "vol": "v9",
    "chapter": "ch05",
@@ -2393,6 +2537,18 @@
    "evidence_kind": "quote",
    "evidence": "Hantush and Jacob (1955) advanced a solution for nonsteady flow in the leaky aquifer",
    "source_ref": "كود 55 · ص 5",
+   "href": "/encyclopedia/v9/ch05/"
+  },
+  {
+   "id": "V9.5.067",
+   "vol": "v9",
+   "chapter": "ch05",
+   "type": "concept",
+   "front": "Hantush 1960",
+   "back": "حل يشمل المساهمتين غير المستقرتين من الطبقتين الحاجزتين، ويُعد الأعم من كل ما قبله.",
+   "evidence_kind": "quote",
+   "evidence": "Hantush (1960) presented equations for nonsteady contributions from both the upper and lower confining beds of an artesian aquifer.",
+   "source_ref": "كود 55 · ص 6",
    "href": "/encyclopedia/v9/ch05/"
   },
   {
@@ -2564,6 +2720,18 @@
    "href": "/encyclopedia/v9/ch05/"
   },
   {
+   "id": "V9.5.086",
+   "vol": "v9",
+   "chapter": "ch05",
+   "type": "rule",
+   "front": "الاسترجاع يتحقق من التوصيلية",
+   "back": "يمكن التحقق التقريبي من التوصيلية بقياسات الاسترجاع بعد إيقاف التصريف، مع متوسط التصريف الموزون على الفترة.",
+   "evidence_kind": "quote",
+   "evidence": "Transmissivity, T, can be roughly checked by recovery measurements made after the discharge has been stopped. Equations 9-22 and 9-23 and the weighted average discharge per period of discharge are used with the recovery data.",
+   "source_ref": "كود 104 · ص 272",
+   "href": "/encyclopedia/v9/ch05/"
+  },
+  {
    "id": "V9.5.087",
    "vol": "v9",
    "chapter": "ch05",
@@ -2573,6 +2741,18 @@
    "evidence_kind": "quote",
    "evidence": "Ideally, a recovery period should follow each step, but the costs of such a procedure often cannot be justified.",
    "source_ref": "كود 104 · ص 299",
+   "href": "/encyclopedia/v9/ch05/"
+  },
+  {
+   "id": "V9.5.088",
+   "vol": "v9",
+   "chapter": "ch05",
+   "type": "check",
+   "front": "هل يوجد استرجاع أصلاً؟",
+   "back": "إن لم تُسجل الاسترجاع فأنت تحرم نفسك من تحقق مستقل من التوصيلية.",
+   "evidence_kind": "quote",
+   "evidence": "Transmissivity, T, can be roughly checked by recovery measurements made after the discharge has been stopped. Equations 9-22 and 9-23 and the weighted average discharge per period of discharge are used with the recovery data.",
+   "source_ref": "كود 104 · ص 272",
    "href": "/encyclopedia/v9/ch05/"
   },
   {
@@ -2612,6 +2792,18 @@
    "href": "/encyclopedia/v9/ch05/"
   },
   {
+   "id": "V9.5.092",
+   "vol": "v9",
+   "chapter": "ch05",
+   "type": "example",
+   "front": "مثال Nevius",
+   "back": "هبوط ٩ ft من سماكة مشبعة ٣٨ ft في اختبار بتصريف ٢٠٠٠ gal/min استمر نحو ثلاثة أيام؛ صُححت البيانات للنزح قبل المطابقة.",
+   "evidence_kind": "quote",
+   "evidence": "The control well was pumped at the rate of 2,000 gpm for about 3 days beginning at 0900 hours, April 14, 1964. Because observed drawdowns (9 ft) were large compared with saturated thickness (38 ft), field data were corrected for dewatering (Jacob, 1963).",
+   "source_ref": "كود 55 · ص 19",
+   "href": "/encyclopedia/v9/ch05/"
+  },
+  {
    "id": "V9.5.093",
    "vol": "v9",
    "chapter": "ch05",
@@ -2621,6 +2813,30 @@
    "evidence_kind": "quote",
    "evidence": "Therefore they should not be relied on to produce exact adjustment where vertical flow components are dominant, such as near a partially penetrating pumping well or at early times in unconfined systems.",
    "source_ref": "كود 55 · ص 17",
+   "href": "/encyclopedia/v9/ch05/"
+  },
+  {
+   "id": "V9.5.094",
+   "vol": "v9",
+   "chapter": "ch05",
+   "type": "example",
+   "front": "مثال Boulton",
+   "back": "عندما تتجاوز Tt/SB² القيمة ٣ عند r/B أقل من ٠٫٥ تصبح آثار الإطلاق المتأخر مهملة؛ وفي موقع Nevius تحقق ذلك بعد نحو ١٫٢ يوم.",
+   "evidence_kind": "quote",
+   "evidence": "If Tt/SB² > 3 at r/B < 0.5, effects on drawdown due to delayed yield are negligible. From equation 12, t=1.2 days for the Nevius pumping test site, and one expects the equations of artesian flow to apply after that time of pumping.",
+   "source_ref": "كود 55 · ص 21",
+   "href": "/encyclopedia/v9/ch05/"
+  },
+  {
+   "id": "V9.5.095",
+   "vol": "v9",
+   "chapter": "ch05",
+   "type": "concept",
+   "front": "حدود اليقين",
+   "back": "نتائج الخزانات غير الأرتيزية غير مؤكدة، ونسبة التوصيلية الرأسية إلى الأفقية لا تُستنتج من بيانات Nevius وحدها.",
+   "evidence_kind": "quote",
+   "evidence": "At the present state of the art, it is not academically feasible to relate the vertical to the horizontal conductivities from the Nevius data, nor positively to assign a numerical value to the role of delayed yield.",
+   "source_ref": "كود 55 · ص 23",
    "href": "/encyclopedia/v9/ch05/"
   },
   {
