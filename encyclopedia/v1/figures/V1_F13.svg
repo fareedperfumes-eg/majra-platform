@@ -1,0 +1,25 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg" font-family="Noto Naskh Arabic" font-size="10">
+  <rect x="0" y="0" width="720" height="300" fill="#fbfdfd"/>
+  <g stroke="#e3eaee" stroke-width="0.8">
+    <line x1="120" y1="250" x2="660" y2="250"/><line x1="120" y1="200" x2="660" y2="200"/>
+    <line x1="120" y1="150" x2="660" y2="150"/><line x1="120" y1="100" x2="660" y2="100"/><line x1="120" y1="50" x2="660" y2="50"/>
+  </g>
+  <g stroke="#9aaaaa" stroke-width="1"><line x1="120" y1="250" x2="660" y2="250"/><line x1="120" y1="250" x2="120" y2="50"/></g>
+  <g fill="#16697f">
+    <rect x="150" y="206" width="52" height="44"/>
+    <rect x="240" y="182" width="52" height="68"/>
+    <rect x="330" y="165" width="52" height="85"/>
+    <rect x="420" y="32" width="52" height="218"/>
+    <rect x="510" y="90" width="52" height="160"/>
+    <rect x="600" y="14" width="52" height="236"/>
+  </g>
+  <g fill="#33474f" font-size="9" text-anchor="middle">
+    <text x="176" y="266">⁦8.4⁩</text><text x="266" y="266">⁦8.8⁩</text><text x="356" y="266">⁦13.6⁩</text>
+    <text x="446" y="266">⁦17.0⁩</text><text x="536" y="266">⁦43.7⁩</text><text x="626" y="266">⁦67.9⁩</text>
+  </g>
+  <text x="390" y="288" text-anchor="middle" fill="#33474f" font-size="9.5">زمن التركيز المحسوب (ساعة)</text>
+  <text x="34" y="150" text-anchor="middle" fill="#33474f" font-size="9.5" transform="rotate(-90 34 150)">الطريقة</text>
+  <g fill="#33474f" font-size="9" text-anchor="end">
+    <text x="112" y="253">⁦0⁩</text><text x="112" y="203">⁦20⁩</text><text x="112" y="153">⁦40⁩</text><text x="112" y="103">⁦60⁩</text><text x="112" y="53">⁦80⁩</text>
+  </g>
+</svg>

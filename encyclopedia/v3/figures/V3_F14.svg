@@ -1,0 +1,22 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 250" xmlns="http://www.w3.org/2000/svg" font-family="DejaVu Sans" font-size="10" direction="ltr" style="direction:ltr;unicode-bidi:isolate">
+  <rect x="0" y="0" width="720" height="250" fill="#fbfdfd"/>
+  <line x1="70" y1="205" x2="660" y2="205" stroke="#7d959f" stroke-width="1.2"/>
+  <line x1="70" y1="40" x2="70" y2="205" stroke="#7d959f" stroke-width="1.2"/>
+  <line x1="70" y1="110" x2="660" y2="110" stroke="#c9a227" stroke-width="1.4" stroke-dasharray="6 4"/>
+  <polyline points="110,123 220,104 330,142 440,72 550,110" fill="none" stroke="#16697f" stroke-width="2.2"/>
+  <polyline points="110,130 220,98 330,146 440,78 550,101" fill="none" stroke="#b23b3b" stroke-width="2" stroke-dasharray="5 3"/>
+  <circle cx="110" cy="123" r="3.5" fill="#16697f"/><circle cx="220" cy="104" r="3.5" fill="#16697f"/>
+  <circle cx="330" cy="142" r="3.5" fill="#16697f"/><circle cx="440" cy="72" r="3.5" fill="#16697f"/>
+  <circle cx="550" cy="110" r="3.5" fill="#16697f"/>
+  <circle cx="110" cy="130" r="3" fill="#b23b3b"/><circle cx="220" cy="98" r="3" fill="#b23b3b"/>
+  <circle cx="330" cy="146" r="3" fill="#b23b3b"/><circle cx="440" cy="78" r="3" fill="#b23b3b"/>
+  <circle cx="550" cy="101" r="3" fill="#b23b3b"/>
+  <g font-size="9.5" fill="#0d3b4a">
+    <text x="76" y="60">التصريف (Q)</text>
+    <text x="600" y="222">الزمن (t)</text>
+    <text x="590" y="104">متوسط القياس (MEAN)</text>
+    <text x="112" y="34">القياس (OBS)</text>
+    <text x="230" y="34">النموذج (SIM)</text>
+    <text x="86" y="118">⁦14⁩</text>
+  </g>
+</svg>

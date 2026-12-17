@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 600" width="820" height="600" font-family="Noto Naskh Arabic, Arial, sans-serif">
+<rect width="820" height="600" fill="#fdfbf6"/>
+<text x="410" y="44" font-size="20" fill="#2b3a45" text-anchor="middle">توازن الماء والملح في منطقة الجذور</text>
+<rect x="250" y="200" width="320" height="180" fill="#eef5ea" stroke="#8fb383" stroke-width="1.8"/>
+<text x="410" y="245" font-size="19" fill="#2f5a26" text-anchor="middle">منطقة الجذور</text>
+<text x="410" y="285" font-size="17" fill="#2b3a45" text-anchor="middle">ماء متاح بسهولة للنبات</text>
+<text x="410" y="318" font-size="17" fill="#2b3a45" text-anchor="middle">وملح داخل مع ماء الري</text>
+<text x="410" y="352" font-size="17" fill="#5b6b78" text-anchor="middle">الملح لا يخرج مع البخر</text>
+<line x1="410" y1="104" x2="410" y2="196" stroke="#1f5f8b" stroke-width="4"/>
+<polygon points="410,206 400,188 420,188" fill="#1f5f8b"/>
+<text x="410" y="86" font-size="18" fill="#1f5f8b" text-anchor="middle">ماء ريّ وأمطار</text>
+<line x1="410" y1="384" x2="410" y2="470" stroke="#a8661f" stroke-width="4"/>
+<polygon points="410,480 400,462 420,462" fill="#a8661f"/>
+<text x="410" y="512" font-size="18" fill="#a8661f" text-anchor="middle">ماء صرف: تسرب عميق يحمل الأملاح الذائبة</text>
+<line x1="650" y1="300" x2="734" y2="178" stroke="#4a7a4a" stroke-width="3.5"/>
+<polygon points="740,168 732,186 748,184" fill="#4a7a4a"/>
+<text x="700" y="200" font-size="17" fill="#4a7a4a" text-anchor="end">بخر ونتح</text>
+<text x="700" y="228" font-size="16" fill="#5b6b78" text-anchor="end">ماء فقط، بلا ملح</text>
+<rect x="60" y="180" width="170" height="210" fill="#f6efe4" stroke="#c9a86a" stroke-width="1.6"/>
+<text x="145" y="212" font-size="18" fill="#7a5c1f" text-anchor="middle">متطلب الغسل</text>
+<text x="145" y="248" font-size="17" fill="#2b3a45" text-anchor="middle">ماء الصرف</text>
+<text x="145" y="276" font-size="17" fill="#2b3a45" text-anchor="middle">مقسوم على</text>
+<text x="145" y="304" font-size="17" fill="#2b3a45" text-anchor="middle">ماء الري</text>
+<text x="145" y="344" font-size="16" fill="#5b6b78" text-anchor="middle">بالنسبة المئوية</text>
+<line x1="234" y1="290" x2="246" y2="290" stroke="#c9a86a" stroke-width="2"/>
+<text x="410" y="562" font-size="17" fill="#5b6b78" text-anchor="middle">بغير ماء صرف خارج يبقى الملح في منطقة الجذور ويتراكم</text>
+</svg>

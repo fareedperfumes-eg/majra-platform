@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" width="820" height="430" font-family="Noto Naskh Arabic, Arial, sans-serif">
+<rect width="820" height="430" fill="#fdfbf6"/>
+<text x="410" y="44" font-size="19" fill="#2b3a45" text-anchor="middle">مراحل دراسة المياه الجوفية</text>
+<rect x="610" y="110" width="170" height="120" rx="6" fill="#e8eef4" stroke="#2c4a63" stroke-width="2"/>
+<text x="695" y="152" font-size="17" fill="#2c4a63" text-anchor="middle">التخطيط</text>
+<text x="695" y="192" font-size="17" fill="#4a5a68" text-anchor="middle">الغرض والنطاق</text>
+<rect x="420" y="110" width="170" height="120" rx="6" fill="#e8eef4" stroke="#2c4a63" stroke-width="2"/>
+<text x="505" y="152" font-size="17" fill="#2c4a63" text-anchor="middle">جمع البيانات</text>
+<text x="505" y="192" font-size="17" fill="#4a5a68" text-anchor="middle">ميدان وحفر ومسح</text>
+<rect x="230" y="110" width="170" height="120" rx="6" fill="#e8eef4" stroke="#2c4a63" stroke-width="2"/>
+<text x="315" y="152" font-size="17" fill="#2c4a63" text-anchor="middle">التحليل</text>
+<text x="315" y="192" font-size="17" fill="#4a5a68" text-anchor="middle">خرائط ونمذجة</text>
+<rect x="40" y="110" width="170" height="120" rx="6" fill="#e8eef4" stroke="#2c4a63" stroke-width="2"/>
+<text x="125" y="152" font-size="17" fill="#2c4a63" text-anchor="middle">إعداد التقرير</text>
+<text x="125" y="192" font-size="17" fill="#4a5a68" text-anchor="middle">البيانات والنتائج</text>
+<line x1="606" y1="170" x2="586" y2="170" stroke="#2c4a63" stroke-width="2"/>
+<path d="M586 170 l12 -6 v12 z" fill="#2c4a63"/>
+<line x1="416" y1="170" x2="396" y2="170" stroke="#2c4a63" stroke-width="2"/>
+<path d="M396 170 l12 -6 v12 z" fill="#2c4a63"/>
+<line x1="226" y1="170" x2="206" y2="170" stroke="#2c4a63" stroke-width="2"/>
+<path d="M206 170 l12 -6 v12 z" fill="#2c4a63"/>
+<text x="410" y="290" font-size="17" fill="#5d5340" text-anchor="middle">مستويات الدراسة: فحص أولي · استطلاع · جدوى · تنفيذ</text>
+<text x="410" y="330" font-size="17" fill="#4a5a68" text-anchor="middle">كل مرحلة تنتج مدخلات المرحلة التي بعدها</text>
+<text x="410" y="380" font-size="17" fill="#8a7f68" text-anchor="middle">الغرض يحدد حجم العمل: بئر واحد ليس حقل آبار</text>
+</svg>

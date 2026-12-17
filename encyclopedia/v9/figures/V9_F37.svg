@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 600" width="820" height="600" font-family="Noto Naskh Arabic, Arial, sans-serif">
+<rect width="820" height="600" fill="#fdfbf6"/>
+<text x="410" y="44" font-size="19" fill="#2b3a45" text-anchor="middle">الهبوط: ما ينزل وما يبقى ثابتًا</text>
+<line x1="60" y1="210" x2="380" y2="210" stroke="#4a5a68" stroke-width="1.6" stroke-dasharray="7 5"/>
+<text x="220" y="190" font-size="16" fill="#4a5a68" text-anchor="middle">سطح الأرض قبل الهبوط</text>
+<line x1="60" y1="250" x2="380" y2="250" stroke="#4a5a68" stroke-width="2"/>
+<text x="220" y="272" font-size="16" fill="#4a5a68" text-anchor="middle">سطح الأرض بعد الهبوط</text>
+<line x1="90" y1="120" x2="90" y2="430" stroke="#1f5f8b" stroke-width="5"/>
+<text x="90" y="456" font-size="16" fill="#1f5f8b" text-anchor="middle">غلاف البئر</text>
+<line x1="460" y1="210" x2="760" y2="210" stroke="#4a5a68" stroke-width="1.6" stroke-dasharray="7 5"/>
+<text x="520" y="190" font-size="16" fill="#4a5a68" text-anchor="middle">سطح الأرض قبل الهبوط</text>
+<line x1="460" y1="250" x2="760" y2="250" stroke="#4a5a68" stroke-width="2"/>
+<text x="520" y="272" font-size="16" fill="#4a5a68" text-anchor="middle">سطح الأرض بعد الهبوط</text>
+<line x1="700" y1="120" x2="700" y2="430" stroke="#8a6f2e" stroke-width="7"/>
+<text x="700" y="456" font-size="16" fill="#8a6f2e" text-anchor="middle">خازوق</text>
+<text x="410" y="516" font-size="17" fill="#2b3a45" text-anchor="middle">الغلاف والخازوق لا ينزلان مع السطح فينشأ فرق إجهاد</text>
+<text x="410" y="548" font-size="17" fill="#4a5a68" text-anchor="middle">والانضغاط دائم فلا يعود السطح بعد رفع المناسيب</text>
+</svg>

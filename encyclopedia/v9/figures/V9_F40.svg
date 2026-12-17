@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 600" width="820" height="600" font-family="Noto Naskh Arabic, Arial, sans-serif">
+<rect width="820" height="600" fill="#fdfbf6"/>
+<text x="410" y="44" font-size="20" fill="#2b3a45" text-anchor="middle">مسار التحقيق الجوفي من السؤال للتقرير</text>
+<rect x="560" y="90" width="210" height="110" fill="#e8f1f8" stroke="#1f5f8b" stroke-width="1.8"/>
+<text x="665" y="130" font-size="19" fill="#1f5f8b" text-anchor="middle">تخطيط</text>
+<text x="665" y="164" font-size="16" fill="#2b3a45" text-anchor="middle">الغرض والحدود</text>
+<text x="665" y="188" font-size="16" fill="#2b3a45" text-anchor="middle">والزمن والتمويل</text>
+<rect x="320" y="90" width="210" height="110" fill="#e8f1f8" stroke="#1f5f8b" stroke-width="1.8"/>
+<text x="425" y="130" font-size="19" fill="#1f5f8b" text-anchor="middle">جمع البيانات</text>
+<text x="425" y="164" font-size="16" fill="#2b3a45" text-anchor="middle">حفر ورصد</text>
+<text x="425" y="188" font-size="16" fill="#2b3a45" text-anchor="middle">وتجارب ضخ</text>
+<rect x="80" y="90" width="210" height="110" fill="#e8f1f8" stroke="#1f5f8b" stroke-width="1.8"/>
+<text x="185" y="130" font-size="19" fill="#1f5f8b" text-anchor="middle">تحليل البيانات</text>
+<text x="185" y="164" font-size="16" fill="#2b3a45" text-anchor="middle">حسابات</text>
+<text x="185" y="188" font-size="16" fill="#2b3a45" text-anchor="middle">ونمذجة</text>
+<line x1="558" y1="145" x2="534" y2="145" stroke="#5b6b78" stroke-width="3"/>
+<polygon points="524,145 542,137 542,153" fill="#5b6b78"/>
+<line x1="318" y1="145" x2="294" y2="145" stroke="#5b6b78" stroke-width="3"/>
+<polygon points="284,145 302,137 302,153" fill="#5b6b78"/>
+<rect x="80" y="270" width="690" height="120" fill="#eef5ea" stroke="#8fb383" stroke-width="1.8"/>
+<text x="425" y="310" font-size="19" fill="#2f5a26" text-anchor="middle">إعداد التقرير</text>
+<text x="425" y="344" font-size="17" fill="#2b3a45" text-anchor="middle">تجميع البيانات ونتائج التحليل والخرائط والأشكال والجداول</text>
+<text x="425" y="374" font-size="16" fill="#5b6b78" text-anchor="middle">وقبل التقرير: مراجعة نهائية للبيانات وملخص مكتوب للعمل الميداني</text>
+<line x1="185" y1="204" x2="185" y2="264" stroke="#5b6b78" stroke-width="3"/>
+<polygon points="185,274 177,256 193,256" fill="#5b6b78"/>
+<text x="410" y="452" font-size="17" fill="#5b6b78" text-anchor="middle">والبرنامج يتوسّع أو يتقلّص بحسب ما تُظهره البيانات</text>
+<text x="410" y="492" font-size="17" fill="#5b6b78" text-anchor="middle">بيانات التحقيق القصير مؤشِّرة، والتحسين يأتي من استمرار الرصد</text>
+<text x="410" y="530" font-size="16" fill="#5b6b78" text-anchor="middle">الغرض هو الذي يحدد المفاهيم والبيانات والزمن، وليس العكس</text>
+</svg>

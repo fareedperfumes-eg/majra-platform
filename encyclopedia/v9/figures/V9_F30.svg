@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 600" width="820" height="600" font-family="Noto Naskh Arabic, Arial, sans-serif">
+<rect width="820" height="600" fill="#fdfbf6"/>
+<text x="410" y="44" font-size="19" fill="#2b3a45" text-anchor="middle">ثلاثة أنواع من الأرقام في تقييم جودة الماء</text>
+<rect x="556" y="90" width="208" height="300" fill="#e8f1f8" stroke="#b9c4cf" stroke-width="1.4"/>
+<text x="660" y="140" font-size="18" fill="#1f5f8b" text-anchor="middle">حد صحي</text>
+<line x1="580" y1="164" x2="740" y2="164" stroke="#b9c4cf" stroke-width="1.2"/>
+<text x="660" y="208" font-size="17" fill="#2b3a45" text-anchor="middle">أثر على الصحة</text>
+<text x="660" y="240" font-size="17" fill="#2b3a45" text-anchor="middle">طوال العمر</text>
+<text x="660" y="300" font-size="17" fill="#8a6f2e" text-anchor="middle">يُكتب نوعه</text>
+<text x="660" y="330" font-size="17" fill="#8a6f2e" text-anchor="middle">مع الرقم</text>
+<rect x="306" y="90" width="208" height="300" fill="#f7f2e4" stroke="#b9c4cf" stroke-width="1.4"/>
+<text x="410" y="140" font-size="18" fill="#1f5f8b" text-anchor="middle">حد قبول</text>
+<line x1="330" y1="164" x2="490" y2="164" stroke="#b9c4cf" stroke-width="1.2"/>
+<text x="410" y="208" font-size="17" fill="#2b3a45" text-anchor="middle">طعم ولون ورائحة</text>
+<text x="410" y="240" font-size="17" fill="#2b3a45" text-anchor="middle">ما يقبله المستهلك</text>
+<text x="410" y="300" font-size="17" fill="#8a6f2e" text-anchor="middle">يُكتب نوعه</text>
+<text x="410" y="330" font-size="17" fill="#8a6f2e" text-anchor="middle">مع الرقم</text>
+<rect x="56" y="90" width="208" height="300" fill="#eef5ee" stroke="#b9c4cf" stroke-width="1.4"/>
+<text x="160" y="140" font-size="18" fill="#1f5f8b" text-anchor="middle">قيمة تشغيلية</text>
+<line x1="80" y1="164" x2="240" y2="164" stroke="#b9c4cf" stroke-width="1.2"/>
+<text x="160" y="208" font-size="17" fill="#2b3a45" text-anchor="middle">ضبط المعالجة</text>
+<text x="160" y="240" font-size="17" fill="#2b3a45" text-anchor="middle">والشبكة</text>
+<text x="160" y="300" font-size="17" fill="#8a6f2e" text-anchor="middle">يُكتب نوعه</text>
+<text x="160" y="330" font-size="17" fill="#8a6f2e" text-anchor="middle">مع الرقم</text>
+<text x="410" y="440" font-size="18" fill="#2b3a45" text-anchor="middle">الرقم بلا نوعه لا يُقرأ</text>
+<text x="410" y="472" font-size="17" fill="#2b3a45" text-anchor="middle">والخلط بين الأنواع يغيّر معنى الرقم</text>
+</svg>

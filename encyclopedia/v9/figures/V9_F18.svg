@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 600" width="820" height="600" font-family="Noto Naskh Arabic, Arial, sans-serif">
+<rect width="820" height="600" fill="#fdfbf6"/>
+<text x="410" y="44" font-size="19" fill="#2b3a45" text-anchor="middle">اختبار الضخ · بئر تحكم وآبار مراقبة</text>
+<rect x="60" y="130" width="700" height="120" fill="#e8dfc9"/>
+<rect x="60" y="250" width="700" height="230" fill="#bfd8ea"/>
+<rect x="60" y="480" width="700" height="40" fill="#9aa7b1"/>
+<line x1="60" y1="130" x2="760" y2="130" stroke="#8a7f68" stroke-width="3"/>
+<text x="750" y="122" font-size="17" fill="#8a7f68" text-anchor="end">سطح الأرض</text>
+<text x="750" y="508" font-size="17" fill="#f7f9fb" text-anchor="end">طبقة حاجزة</text>
+<line x1="60" y1="250" x2="760" y2="250" stroke="#1f5f8b" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="70" y="242" font-size="17" fill="#1f5f8b">المنسوب الساكن</text>
+<path d="M120 250 Q300 260 350 330 Q400 260 700 250" fill="none" stroke="#1f5f8b" stroke-width="3"/>
+<text x="322" y="440" font-size="17" fill="#1f5f8b" text-anchor="end">سطح الماء أثناء الضخ · مخروط الهبوط</text>
+<line x1="326" y1="428" x2="348" y2="352" stroke="#1f5f8b" stroke-width="1.2"/>
+<rect x="334" y="106" width="32" height="378" fill="#ffffff" stroke="#6b5c3e" stroke-width="2"/>
+<rect x="326" y="90" width="48" height="18" rx="3" fill="#6b5c3e"/>
+<text x="352" y="86" font-size="17" fill="#4a5a68" text-anchor="middle">مضخة</text>
+<rect x="470" y="130" width="18" height="340" fill="#ffffff" stroke="#6b5c3e" stroke-width="1.6"/>
+<rect x="580" y="130" width="18" height="340" fill="#ffffff" stroke="#6b5c3e" stroke-width="1.6"/>
+<rect x="700" y="130" width="18" height="340" fill="#ffffff" stroke="#6b5c3e" stroke-width="1.6"/>
+<text x="580" y="118" font-size="17" fill="#4a5a68" text-anchor="middle">آبار مراقبة</text>
+<line x1="580" y1="124" x2="580" y2="130" stroke="#4a5a68" stroke-width="1.2"/>
+<line x1="366" y1="536" x2="470" y2="536" stroke="#8a6f2e" stroke-width="2"/>
+<text x="418" y="530" font-size="17" fill="#8a6f2e" text-anchor="middle">r</text>
+<line x1="366" y1="570" x2="700" y2="570" stroke="#8a6f2e" stroke-width="2"/>
+<text x="533" y="564" font-size="17" fill="#8a6f2e" text-anchor="middle">r′</text>
+<text x="70" y="320" font-size="17" fill="#2c4a63">الخزان</text>
+</svg>

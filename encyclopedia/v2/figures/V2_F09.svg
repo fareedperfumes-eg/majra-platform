@@ -1,0 +1,18 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 250" xmlns="http://www.w3.org/2000/svg" font-family="DejaVu Sans" font-size="9.5">
+  <rect x="0" y="0" width="720" height="250" fill="#fbfdfd"/>
+  <path d="M120,40 C230,30 300,70 320,120 C338,165 300,205 220,208 C150,210 105,175 105,120 C105,75 108,45 120,40 Z"
+        fill="#eef4f6" stroke="#16697f" stroke-width="1.6"/>
+  <circle cx="320" cy="120" r="4.5" fill="#0d3b4a"/>
+  <circle cx="118" cy="46" r="4.5" fill="#0d3b4a"/>
+  <line x1="118" y1="46" x2="320" y2="120" stroke="#c9a227" stroke-width="2" stroke-dasharray="7 4"/>
+  <text x="205" y="78" font-size="9.5" fill="#8a6d10">⁦Lb = 28.0 km⁩</text>
+  <text x="180" y="150" text-anchor="middle" font-size="9.5" fill="#0d3b4a">A = ⁦264.6⁩ km²</text>
+  <text x="320" y="140" text-anchor="middle" font-size="8.6" fill="#5a6b73">المخرج</text>
+  <rect x="400" y="55" width="290" height="52" rx="4" fill="#e8f1ea" stroke="#2f7d4f"/>
+  <text x="545" y="76" text-anchor="middle" font-size="10" fill="#1d5133">F = A ÷ Lb² = ⁦0.338⁩</text>
+  <text x="545" y="94" text-anchor="middle" font-size="8.4" fill="#3a6b4c">حوض ممدود، اصطلاح القسم ⁦2.6⁩</text>
+  <rect x="400" y="125" width="290" height="52" rx="4" fill="#fdf6e3" stroke="#c9a227"/>
+  <text x="545" y="146" text-anchor="middle" font-size="10" fill="#6b5410">SF = Lb² ÷ ⁦A = 2.96⁩</text>
+  <text x="545" y="164" text-anchor="middle" font-size="8.4" fill="#8a6d10">الحوض نفسه، الاصطلاح الآخر</text>
+  <text x="360" y="222" text-anchor="middle" font-size="8.6" fill="#5a6b73">حوض واحد ورقمان متعاكسان: اذكر دائماً الاصطلاح الذي يستخدمه الجدول</text>
+</svg>

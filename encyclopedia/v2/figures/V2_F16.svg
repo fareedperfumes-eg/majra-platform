@@ -1,0 +1,15 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 250" xmlns="http://www.w3.org/2000/svg" font-family="DejaVu Sans" font-size="9">
+  <rect x="0" y="0" width="720" height="250" fill="#fbfdfd"/>
+  <text x="360" y="18" text-anchor="middle" font-size="10" fill="#17262d">Routing: translation and attenuation</text>
+  <line x1="80" y1="200" x2="660" y2="200" stroke="#5d6f78" stroke-width="0.8"/>
+  <line x1="80" y1="200" x2="80" y2="40" stroke="#5d6f78" stroke-width="0.8"/>
+  <text x="74" y="44" text-anchor="end" font-size="8" fill="#33474f">Q</text>
+  <text x="660" y="214" text-anchor="end" font-size="8" fill="#33474f">time</text>
+  <polyline points="80,200 170,200 260,70 350,200 660,200" fill="none" stroke="#b03a2e" stroke-width="1.6"/>
+  <polyline points="80,200 230,200 360,110 470,200 660,200" fill="none" stroke="#2e6b4f" stroke-width="1.6" stroke-dasharray="5 3"/>
+  <text x="264" y="62" font-size="8" fill="#b03a2e">inflow peak</text>
+  <text x="366" y="104" font-size="8" fill="#2e6b4f">outflow peak</text>
+  <line x1="260" y1="70" x2="360" y2="110" stroke="#9fb3bc" stroke-width="0.7" stroke-dasharray="3 2"/>
+  <text x="250" y="196" font-size="8" fill="#5d6f78">lag</text>
+  <text x="80" y="232" font-size="8" fill="#5d6f78">peak falls, base widens: that is attenuation</text>
+</svg>

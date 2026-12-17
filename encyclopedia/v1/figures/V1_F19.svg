@@ -1,0 +1,32 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 380" xmlns="http://www.w3.org/2000/svg" font-family="Noto Naskh Arabic" font-size="10">
+  <rect x="0" y="0" width="720" height="380" fill="#fbfdfd"/>
+  <line x1="80" y1="320" x2="680" y2="320" stroke="#16697f" stroke-width="1.6"/>
+  <line x1="80" y1="320" x2="80" y2="55" stroke="#16697f" stroke-width="1.6"/>
+  <g stroke="#e3ecef" stroke-width="1">
+    <line x1="120" y1="60" x2="120" y2="320"/>
+    <line x1="220" y1="60" x2="220" y2="320"/>
+    <line x1="320" y1="60" x2="320" y2="320"/>
+    <line x1="420" y1="60" x2="420" y2="320"/>
+    <line x1="520" y1="60" x2="520" y2="320"/>
+    <line x1="620" y1="60" x2="620" y2="320"/>
+  </g>
+  <path d="M100,290 C300,280 520,200 660,95" fill="none" stroke="#16697f" stroke-width="2.2"/>
+  <path d="M100,150 C260,175 470,235 660,300" fill="none" stroke="#8a3b52" stroke-width="2.2"/>
+  <path d="M100,115 C170,150 210,160 250,172 C320,190 360,205 400,210 C440,214 500,185 550,150 C590,120 620,100 660,85" fill="none" stroke="#2f6b3f" stroke-width="2.6"/>
+  <line x1="400" y1="210" x2="400" y2="320" stroke="#8a3b52" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <circle cx="400" cy="210" r="5" fill="#8a3b52"/>
+  <g font-size="9" fill="#6b7f88" direction="ltr" text-anchor="middle">
+    <text x="120" y="338">⁦2⁩</text>
+    <text x="220" y="338">⁦5⁩</text>
+    <text x="320" y="338">⁦10⁩</text>
+    <text x="420" y="338">⁦25⁩</text>
+    <text x="520" y="338">⁦50⁩</text>
+    <text x="620" y="338">⁦100⁩</text>
+  </g>
+  <text x="380" y="362" direction="ltr" text-anchor="middle" font-size="10" fill="#4a6672">Return period (years)</text>
+  <text x="26" y="190" direction="ltr" text-anchor="middle" font-size="10" fill="#4a6672" transform="rotate(-90 26 190)">Cost</text>
+  <text x="112" y="292" direction="ltr" text-anchor="start" font-size="9" fill="#16697f">construction</text>
+  <text x="112" y="133" direction="ltr" text-anchor="start" font-size="9" fill="#8a3b52">damage + maintenance</text>
+  <text x="112" y="112" direction="ltr" text-anchor="start" font-size="9" fill="#2f6b3f">total</text>
+  <text x="90" y="374" direction="ltr" text-anchor="start" font-size="8.5" fill="#6b7f88">Schematic, not to scale</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 320" xmlns="http://www.w3.org/2000/svg" font-family="Noto Naskh Arabic" font-size="10">
+  <rect x="0" y="0" width="720" height="320" fill="#fbfdfd"/>
+  <g stroke="#e3eaee" stroke-width="0.8">
+    <line x1="120" y1="250" x2="660" y2="250"/><line x1="120" y1="200" x2="660" y2="200"/>
+    <line x1="120" y1="150" x2="660" y2="150"/><line x1="120" y1="100" x2="660" y2="100"/><line x1="120" y1="50" x2="660" y2="50"/>
+  </g>
+  <g stroke="#9aaaaa" stroke-width="1"><line x1="120" y1="250" x2="660" y2="250"/><line x1="120" y1="250" x2="120" y2="50"/></g>
+  <polyline fill="none" stroke="#b4761f" stroke-width="1.8" stroke-dasharray="6 4" points="120,230 169,190 218,130 267,70 316,110 365,150 414,180 464,200 513,214 562,222 611,226 660,230"/>
+  <polyline fill="none" stroke="#16697f" stroke-width="2.6" points="120,230 169,228 218,207 267,167.6 316,123 365,118.8 414,135 464,157.4 513,178.4 562,195.8 611,208.4 660,217"/>
+  <g stroke="#7d8f96" stroke-width="0.9">
+    <line x1="267" y1="70" x2="267" y2="250" stroke-dasharray="3 3"/>
+    <line x1="365" y1="118.8" x2="365" y2="250" stroke-dasharray="3 3"/>
+  </g>
+  <g fill="#33474f" font-size="9" text-anchor="middle">
+    <text x="290" y="62">دخل</text><text x="392" y="112">خرج</text>
+  </g>
+  <text x="390" y="288" text-anchor="middle" fill="#33474f" font-size="9.5">الزمن (ساعة)</text>
+  <text x="40" y="150" text-anchor="middle" fill="#33474f" font-size="9.5" transform="rotate(-90 40 150)">التصريف (م³/ث)</text>
+  <g fill="#33474f" font-size="9" text-anchor="middle">
+    <text x="120" y="266">⁦0⁩</text><text x="218" y="266">⁦12⁩</text><text x="316" y="266">⁦24⁩</text><text x="414" y="266">⁦36⁩</text><text x="513" y="266">⁦48⁩</text><text x="611" y="266">⁦60⁩</text>
+  </g>
+  <g fill="#33474f" font-size="9" text-anchor="end">
+    <text x="112" y="253">⁦0⁩</text><text x="112" y="203">⁦25⁩</text><text x="112" y="153">⁦50⁩</text><text x="112" y="103">⁦75⁩</text><text x="112" y="53">⁦100⁩</text>
+  </g>
+</svg>

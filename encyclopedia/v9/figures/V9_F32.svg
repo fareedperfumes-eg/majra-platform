@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 600" width="820" height="600" font-family="Noto Naskh Arabic, Arial, sans-serif">
+<rect width="820" height="600" fill="#fdfbf6"/>
+<text x="410" y="44" font-size="19" fill="#2b3a45" text-anchor="middle">مسار الحديد من البئر إلى الشبكة</text>
+<defs><marker id="b" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#8a6f2e"/></marker></defs>
+<rect x="560" y="92" width="200" height="100" fill="#e8f1f8" stroke="#b9c4cf" stroke-width="1.4"/>
+<text x="660" y="124" font-size="17" fill="#1f5f8b" text-anchor="middle">ماء لا هوائي</text>
+<text x="660" y="152" font-size="17" fill="#2b3a45" text-anchor="middle">في البئر</text>
+<text x="660" y="180" font-size="17" fill="#8a6f2e" text-anchor="middle">حديد ذائب</text>
+<path d="M 660 196 L 660 214" stroke="#8a6f2e" stroke-width="2" marker-end="url(#b)"/>
+<rect x="560" y="222" width="200" height="100" fill="#f7f2e4" stroke="#b9c4cf" stroke-width="1.4"/>
+<text x="660" y="254" font-size="17" fill="#1f5f8b" text-anchor="middle">خروج إلى الهواء</text>
+<text x="660" y="282" font-size="17" fill="#2b3a45" text-anchor="middle">عند الضخ</text>
+<text x="660" y="310" font-size="17" fill="#8a6f2e" text-anchor="middle">تلامس الأكسجين</text>
+<path d="M 660 326 L 660 344" stroke="#8a6f2e" stroke-width="2" marker-end="url(#b)"/>
+<rect x="560" y="352" width="200" height="100" fill="#fbf0e8" stroke="#b9c4cf" stroke-width="1.4"/>
+<text x="660" y="384" font-size="17" fill="#1f5f8b" text-anchor="middle">تأكسد الحديد</text>
+<text x="660" y="412" font-size="17" fill="#2b3a45" text-anchor="middle">يتحول إلى صورة</text>
+<text x="660" y="440" font-size="17" fill="#8a6f2e" text-anchor="middle">غير ذائبة</text>
+<path d="M 660 456 L 660 474" stroke="#8a6f2e" stroke-width="2" marker-end="url(#b)"/>
+<rect x="560" y="482" width="200" height="100" fill="#f0eeee" stroke="#b9c4cf" stroke-width="1.4"/>
+<text x="660" y="514" font-size="17" fill="#1f5f8b" text-anchor="middle">لون وعكارة</text>
+<text x="660" y="542" font-size="17" fill="#2b3a45" text-anchor="middle">وشكوى المستهلك</text>
+<text x="660" y="570" font-size="17" fill="#8a6f2e" text-anchor="middle">وبقع</text>
+<text x="300" y="180" font-size="18" fill="#2b3a45" text-anchor="middle">الحديد في مياه</text>
+<text x="300" y="212" font-size="18" fill="#2b3a45" text-anchor="middle">جوفية لا هوائية</text>
+<text x="300" y="252" font-size="17" fill="#2b3a45" text-anchor="middle">قد يصل إلى</text>
+<text x="300" y="284" font-size="17" fill="#2b3a45" text-anchor="middle">عدة ملغم/لتر</text>
+<text x="300" y="316" font-size="17" fill="#2b3a45" text-anchor="middle">دون لون ولا عكارة</text>
+<text x="300" y="410" font-size="18" fill="#8a6f2e" text-anchor="middle">لا حد صحي للحديد</text>
+<text x="300" y="442" font-size="17" fill="#2b3a45" text-anchor="middle">المشكلة مظهر وطعم</text>
+</svg>

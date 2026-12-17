@@ -1,0 +1,24 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 240" xmlns="http://www.w3.org/2000/svg" font-family="DejaVu Sans" font-size="10">
+  <rect x="0" y="0" width="720" height="240" fill="#fbfdfd"/>
+  
+  <path d="M60,40 C160,20 260,30 340,50 C420,70 470,120 440,180 C410,220 300,215 220,200
+           C140,185 70,150 55,100 Z" fill="#eef4f6" stroke="#16697f" stroke-width="1.4"/>
+  
+  <g stroke="#16697f" stroke-width="1.1" fill="none">
+    <path d="M120,70 L180,95 L240,120 L300,150 L360,180"/>
+    <path d="M110,120 L170,130 L240,120"/>
+    <path d="M200,60 L215,95 L240,120"/>
+    <path d="M330,90 L320,125 L300,150"/>
+    <path d="M150,175 L220,160 L300,150"/>
+  </g>
+  
+  <g stroke="#c9a227" stroke-width="1.6" fill="none" stroke-dasharray="5 3">
+    <path d="M240,120 L300,150 L360,180"/>
+  </g>
+  <circle cx="360" cy="180" r="4" fill="#0d3b4a"/>
+  <g font-size="9.5" fill="#0d3b4a">
+    <text x="372" y="196">نقطة الصب (POUR POINT)</text>
+    <text x="120" y="86">T1</text>
+    <text x="286" y="146">T2</text>
+  </g>
+</svg>

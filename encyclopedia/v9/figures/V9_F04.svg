@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 500" width="820" height="500" font-family="system-ui, sans-serif">
+  <rect width="820" height="500" fill="#fbfcfd"/>
+  <rect x="60" y="80" width="700" height="330" fill="#f0e7d5"/>
+  <rect x="80" y="188" width="300" height="26" fill="#bcd8ea"/>
+  <text x="230" y="176" font-size="17" fill="#1f5f8b" text-anchor="middle">خزان مشنوق</text>
+  <path d="M60 214 q180 -26 350 0 q180 26 350 0 l0 40 q-180 26 -350 0 q-170 -26 -350 0 z" fill="#cdd6dd"/>
+  <text x="92" y="256" font-size="17" fill="#4a5a68">طبقة طينية حاجزة</text>
+  <g fill="#b9ad94" opacity="0.5">
+    <circle cx="120" cy="290" r="3"/><circle cx="200" cy="310" r="3"/><circle cx="280" cy="286" r="3"/>
+    <circle cx="360" cy="316" r="3"/><circle cx="440" cy="288" r="3"/><circle cx="520" cy="312" r="3"/>
+    <circle cx="600" cy="290" r="3"/><circle cx="680" cy="314" r="3"/><circle cx="160" cy="340" r="3"/>
+    <circle cx="320" cy="342" r="3"/><circle cx="480" cy="340" r="3"/><circle cx="640" cy="342" r="3"/>
+  </g>
+  <text x="410" y="300" font-size="17" fill="#7c6d4f" text-anchor="middle">نطاق غير مشبع بين الطبقة الحاجزة والمنسوب الإقليمي</text>
+  <line x1="60" y1="368" x2="760" y2="368" stroke="#1f5f8b" stroke-width="3"/>
+  <polygon points="600,368 588,356 588,380" fill="#1f5f8b"/>
+  <text x="76" y="392" font-size="17" fill="#1f5f8b">المنسوب الإقليمي</text>
+  <rect x="60" y="368" width="700" height="42" fill="#cfe3f2"/>
+  <text x="410" y="452" font-size="16" fill="#5d5340" text-anchor="middle">بئر حُفِرت قبل المنسوب الإقليمي فتلقى الماء المشنوق</text>
+</svg>

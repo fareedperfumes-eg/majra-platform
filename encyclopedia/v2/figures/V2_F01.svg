@@ -1,0 +1,39 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 210" xmlns="http://www.w3.org/2000/svg" font-family="Noto Naskh Arabic" font-size="10">
+  <defs><marker id="a2a" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#16697f"/></marker></defs>
+  <rect x="0" y="0" width="720" height="210" fill="#fbfdfd"/>
+  <g font-family="Noto Kufi Arabic" font-size="9.5">
+    <rect x="596" y="24" width="118" height="54" rx="2" fill="#eaf2f6" stroke="#16697f"/>
+    <text x="655" y="45" text-anchor="middle" fill="#0d3b4a">نموذج ارتفاع</text>
+    <text x="655" y="62" text-anchor="middle" fill="#5d6f78" font-size="8.5">DEM خام</text>
+    <rect x="452" y="24" width="118" height="54" rx="2" fill="#eaf2f6" stroke="#16697f"/>
+    <text x="511" y="45" text-anchor="middle" fill="#0d3b4a">معالجة</text>
+    <text x="511" y="62" text-anchor="middle" fill="#5d6f78" font-size="8.5">تعبئة · اتجاهات</text>
+    <rect x="308" y="24" width="118" height="54" rx="2" fill="#eaf2f6" stroke="#16697f"/>
+    <text x="367" y="45" text-anchor="middle" fill="#0d3b4a">حدود وشبكة</text>
+    <text x="367" y="62" text-anchor="middle" fill="#5d6f78" font-size="8.5">حوض · فروع</text>
+    <rect x="164" y="24" width="118" height="54" rx="2" fill="#eaf2f6" stroke="#16697f"/>
+    <text x="223" y="45" text-anchor="middle" fill="#0d3b4a">مورفومترية</text>
+    <text x="223" y="62" text-anchor="middle" fill="#5d6f78" font-size="8.5">مساحة · ميل · شكل</text>
+    <rect x="20" y="24" width="118" height="54" rx="2" fill="#f4ecda" stroke="#c9a227"/>
+    <text x="79" y="45" text-anchor="middle" fill="#0d3b4a">قاعدة بيانات</text>
+    <text x="79" y="62" text-anchor="middle" fill="#5d6f78" font-size="8.5">جاهزة للنمذجة</text>
+  </g>
+  <g stroke="#16697f" stroke-width="1.4" fill="none">
+    <line x1="594" y1="51" x2="574" y2="51" marker-end="url(#a2a)"/>
+    <line x1="450" y1="51" x2="430" y2="51" marker-end="url(#a2a)"/>
+    <line x1="306" y1="51" x2="286" y2="51" marker-end="url(#a2a)"/>
+    <line x1="162" y1="51" x2="142" y2="51" marker-end="url(#a2a)"/>
+  </g>
+  <g font-size="8.8" fill="#33474f">
+    <text x="655" y="100" text-anchor="middle">دقة أفقية ورأسية</text>
+    <text x="655" y="114" text-anchor="middle">ثقوب · ضوضاء</text>
+    <text x="511" y="100" text-anchor="middle">قرار: تعبئة أم حذف</text>
+    <text x="511" y="114" text-anchor="middle">قرار: D8 أم D-Infinity</text>
+    <text x="367" y="100" text-anchor="middle">حد أدنى للمساحة</text>
+    <text x="367" y="114" text-anchor="middle">حذف القنوات الاصطناعية</text>
+    <text x="223" y="100" text-anchor="middle">أطول مسار</text>
+    <text x="223" y="114" text-anchor="middle">كثافة التصريف</text>
+    <text x="79" y="100" text-anchor="middle">وحدات موحّدة</text>
+    <text x="79" y="114" text-anchor="middle">بيانات وصفية كاملة</text>
+  </g>
+</svg>

@@ -1,0 +1,70 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg" font-family="Noto Naskh Arabic" font-size="10.5">
+  <defs>
+    <marker id="a3" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#16697f"/></marker>
+    <marker id="a3r" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#a4402f"/></marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="300" fill="#fbfdfd"/>
+
+  
+  <rect x="486" y="10" width="224" height="272" fill="#ffffff" stroke="#dbe3e7"/>
+  <text x="598" y="33" text-anchor="middle" font-family="Noto Kufi Arabic" font-size="11.5" fill="#0d3b4a">(أ) رفع حملّي</text>
+  <rect x="486" y="206" width="224" height="30" fill="#efe6d2" stroke="#c9b98f"/>
+  <g fill="#dfe9ee" stroke="#9fb6c0" stroke-width="1">
+    <circle cx="575" cy="140" r="20"/><circle cx="600" cy="128" r="24"/>
+    <circle cx="628" cy="140" r="18"/><circle cx="588" cy="116" r="16"/><circle cx="614" cy="114" r="15"/>
+  </g>
+  <g stroke="#16697f" stroke-width="1.6">
+    <line x1="580" y1="162" x2="574" y2="184"/><line x1="598" y1="164" x2="592" y2="186"/>
+    <line x1="616" y1="162" x2="610" y2="184"/><line x1="634" y1="158" x2="628" y2="180"/>
+  </g>
+  <g stroke="#a4402f" stroke-width="1.8">
+    <line x1="520" y1="202" x2="520" y2="172" marker-end="url(#a3r)"/>
+    <line x1="542" y1="202" x2="542" y2="172" marker-end="url(#a3r)"/>
+    <line x1="564" y1="202" x2="564" y2="172" marker-end="url(#a3r)"/>
+  </g>
+  <text x="542" y="160" text-anchor="middle" fill="#a4402f" font-size="9.5">صعود</text>
+  <circle cx="686" cy="198" r="9" fill="#f2d98a" stroke="#c9a227"/>
+  <text x="668" y="182" text-anchor="middle" fill="#8a6d14" font-size="9.5">تسخين</text>
+  <text x="598" y="262" text-anchor="middle" fill="#5d6f78" font-size="9.5">شدة عالية · مساحة صغيرة</text>
+
+  
+  <rect x="244" y="10" width="224" height="272" fill="#ffffff" stroke="#dbe3e7"/>
+  <text x="356" y="33" text-anchor="middle" font-family="Noto Kufi Arabic" font-size="11.5" fill="#0d3b4a">(ب) رفع تضاريسي</text>
+  <rect x="244" y="236" width="224" height="10" fill="#efe6d2" stroke="#c9b98f"/>
+  <path d="M250 236 L322 112 L352 122 L418 236 Z" fill="#e4ddcb" stroke="#b7a983"/>
+  <ellipse cx="330" cy="96" rx="38" ry="14" fill="#dfe9ee" stroke="#9fb6c0"/>
+  <g stroke="#16697f" stroke-width="1.5">
+    <line x1="312" y1="110" x2="308" y2="130"/><line x1="326" y1="111" x2="322" y2="131"/>
+    <line x1="340" y1="110" x2="336" y2="130"/><line x1="352" y1="108" x2="348" y2="128"/>
+  </g>
+  <path d="M250 198 C 272 184, 292 162, 306 146" fill="none" stroke="#16697f" stroke-width="1.6" marker-end="url(#a3)"/>
+  <text x="262" y="214" text-anchor="middle" fill="#16697f" font-size="9.5">رياح رطبة</text>
+  <text x="300" y="160" text-anchor="middle" fill="#0d3b4a" font-size="9.5">مطر غزير</text>
+  <path d="M392 200 L436 214" stroke="#c9a227" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <text x="414" y="194" text-anchor="middle" fill="#8a6d14" font-size="9.5">ظل مطري</text>
+  <text x="356" y="262" text-anchor="middle" fill="#5d6f78" font-size="9.5">تضاعف على الوجه المواجه للريح</text>
+
+  
+  <rect x="2" y="10" width="224" height="272" fill="#ffffff" stroke="#dbe3e7"/>
+  <text x="114" y="33" text-anchor="middle" font-family="Noto Kufi Arabic" font-size="11.5" fill="#0d3b4a">(ج) رفع جبهي</text>
+  <rect x="2" y="236" width="224" height="10" fill="#efe6d2" stroke="#c9b98f"/>
+  
+  <g fill="#dfe9ee" stroke="#9fb6c0" stroke-width="1">
+    <ellipse cx="52" cy="104" rx="42" ry="12"/><ellipse cx="104" cy="112" rx="46" ry="13"/>
+    <ellipse cx="164" cy="124" rx="40" ry="12"/>
+  </g>
+  
+  <g stroke="#16697f" stroke-width="1.4">
+    <line x1="26" y1="118" x2="24" y2="140"/><line x1="48" y1="124" x2="46" y2="146"/>
+    <line x1="70" y1="128" x2="68" y2="150"/><line x1="92" y1="130" x2="90" y2="152"/>
+    <line x1="114" y1="132" x2="112" y2="154"/><line x1="140" y1="136" x2="138" y2="158"/>
+    <line x1="166" y1="138" x2="164" y2="160"/><line x1="190" y1="138" x2="188" y2="160"/>
+  </g>
+  
+  <path d="M2 236 L2 198 L152 236 Z" fill="#cddde5" stroke="#7f9aa6" stroke-width="1"/>
+  <text x="46" y="226" text-anchor="middle" fill="#0d3b4a" font-size="9">هواء بارد يندس</text>
+  
+  <path d="M186 226 C 150 214, 96 200, 44 186" fill="none" stroke="#a4402f" stroke-width="1.7" marker-end="url(#a3r)"/>
+  <text x="120" y="204" text-anchor="middle" fill="#a4402f" font-size="9">هواء دافئ يصعد</text>
+  <text x="114" y="262" text-anchor="middle" fill="#5d6f78" font-size="9.5">شدة معتدلة · مساحة واسعة</text>
+</svg>

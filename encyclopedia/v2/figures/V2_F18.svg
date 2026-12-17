@@ -1,0 +1,27 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 230" xmlns="http://www.w3.org/2000/svg" font-family="DejaVu Sans" font-size="9">
+  <rect x="0" y="0" width="720" height="230" fill="#fbfdfd"/>
+  <text x="360" y="18" text-anchor="middle" font-size="10" fill="#17262d">⁦Smallest legible width on the ground, u = 0.5 mm⁩</text>
+  <line x1="120" y1="200" x2="470" y2="200" stroke="#33474f" stroke-width="0.8"/>
+  <line x1="120" y1="200" x2="120" y2="30" stroke="#33474f" stroke-width="0.8"/>
+  <text x="120" y="216" text-anchor="middle" font-size="7.5" fill="#33474f">⁦0⁩</text>
+  <text x="270" y="216" text-anchor="middle" font-size="7.5" fill="#33474f">⁦25⁩</text>
+  <text x="420" y="216" text-anchor="middle" font-size="7.5" fill="#33474f">⁦50⁩ m</text>
+  <line x1="270" y1="196" x2="270" y2="204" stroke="#33474f" stroke-width="0.6"/>
+  <line x1="420" y1="196" x2="420" y2="204" stroke="#33474f" stroke-width="0.6"/>
+  <text x="120" y="52" text-anchor="end" font-size="8" fill="#33474f">⁦1⁩:⁦10,000⁩</text>
+  <rect x="120" y="44" width="30" height="11" fill="#8fb8c9" stroke="#5d8b9c"/>
+  <text x="158" y="53" font-size="8" fill="#17262d">⁦5⁩ m</text>
+  <text x="120" y="82" text-anchor="end" font-size="8" fill="#33474f">⁦1⁩:⁦25,000⁩</text>
+  <rect x="120" y="74" width="75" height="11" fill="#8fb8c9" stroke="#5d8b9c"/>
+  <text x="203" y="83" font-size="8" fill="#17262d">⁦12.5⁩ m</text>
+  <text x="120" y="112" text-anchor="end" font-size="8" fill="#33474f">⁦1⁩:⁦50,000⁩</text>
+  <rect x="120" y="104" width="150" height="11" fill="#c9d9df" stroke="#5d8b9c"/>
+  <text x="278" y="113" font-size="8" fill="#17262d">⁦25⁩ m</text>
+  <text x="120" y="142" text-anchor="end" font-size="8" fill="#33474f">⁦1⁩:⁦100,000⁩</text>
+  <rect x="120" y="134" width="300" height="11" fill="#e2ebee" stroke="#5d8b9c"/>
+  <text x="428" y="143" font-size="8" fill="#17262d">⁦50⁩ m</text>
+  <text x="120" y="172" text-anchor="end" font-size="8" fill="#5d6f78">cell 30 m</text>
+  <rect x="120" y="164" width="180" height="11" fill="#f3d9c8" stroke="#c99a7a"/>
+  <text x="308" y="173" font-size="8" fill="#5d6f78">a ⁦30⁩ m cell is legible up to about ⁦1⁩:⁦60,000⁩</text>
+  <text x="360" y="224" text-anchor="middle" font-size="8" fill="#5d6f78">⁦mu = 0.5 mm x scale denominator, drawn to scale on the 0-50 m axis⁩</text>
+</svg>

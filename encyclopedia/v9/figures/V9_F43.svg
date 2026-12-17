@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 600" width="820" height="600" font-family="Noto Naskh Arabic, Arial, sans-serif">
+<rect width="820" height="600" fill="#fdfbf6"/>
+<text x="410" y="40" font-size="20" fill="#2b3a45" text-anchor="middle">مقطع بئر نزح عميق</text>
+<line x1="60" y1="90" x2="760" y2="90" stroke="#7a5c3e" stroke-width="3"/>
+<text x="130" y="78" font-size="17" fill="#5a4227" text-anchor="middle">سطح الأرض</text>
+<rect x="330" y="90" width="160" height="450" fill="#efe6d6"/>
+<rect x="360" y="90" width="100" height="450" fill="#e3d3b4" stroke="#b99a63" stroke-width="1.4"/>
+<rect x="392" y="90" width="36" height="450" fill="#cfd8df" stroke="#5b6b78" stroke-width="1.8"/>
+<rect x="392" y="420" width="36" height="120" fill="#a9c2d6" stroke="#1f5f8b" stroke-width="1.8"/>
+<rect x="360" y="90" width="100" height="90" fill="#d8cdb4" stroke="#7a5c1f" stroke-width="1.4"/>
+<text x="410" y="140" font-size="16" fill="#5a4227" text-anchor="middle">ختم محكم</text>
+<line x1="240" y1="215" x2="700" y2="215" stroke="#1f5f8b" stroke-width="2.2" stroke-dasharray="9 6"/>
+<text x="700" y="205" font-size="16" fill="#1f5f8b" text-anchor="end">المنسوب الأصلي</text>
+<line x1="480" y1="92" x2="480" y2="178" stroke="#5a4227" stroke-width="1.8"/>
+<polygon points="480,88 475,100 485,100" fill="#5a4227"/>
+<polygon points="480,182 475,170 485,170" fill="#5a4227"/>
+<line x1="476" y1="92" x2="492" y2="92" stroke="#5a4227" stroke-width="1.4"/>
+<line x1="476" y1="178" x2="492" y2="178" stroke="#5a4227" stroke-width="1.4"/>
+<text x="600" y="128" font-size="16" fill="#5a4227" text-anchor="middle">٣–١٥ م</text>
+<text x="600" y="150" font-size="16" fill="#5a4227" text-anchor="middle">عمق الختم</text>
+<text x="290" y="380" font-size="16" fill="#7a5c1f" text-anchor="middle">مرشح حصوي</text>
+<text x="230" y="470" font-size="16" fill="#1f5f8b" text-anchor="middle">منخل</text>
+<line x1="270" y1="466" x2="388" y2="466" stroke="#1f5f8b" stroke-width="1.6"/>
+<line x1="300" y1="380" x2="356" y2="380" stroke="#7a5c1f" stroke-width="1.6"/>
+<line x1="466" y1="470" x2="500" y2="470" stroke="#1f5f8b" stroke-width="1.6"/>
+<rect x="500" y="452" width="70" height="40" fill="#eef5ea" stroke="#4a7a4a" stroke-width="1.6"/>
+<text x="535" y="478" font-size="16" fill="#2f5a26" text-anchor="middle">مضخة</text>
+<line x1="420" y1="180" x2="420" y2="440" stroke="#3f7a34" stroke-width="3"/>
+<text x="640" y="300" font-size="16" fill="#3f7a34" text-anchor="middle">ماسورة صاعدة</text>
+<line x1="560" y1="300" x2="424" y2="300" stroke="#3f7a34" stroke-width="1.6"/>
+<text x="410" y="576" font-size="16" fill="#5b6b78" text-anchor="middle">الختم يمنع دخول الهواء فيعمل التفريغ كما صُمم</text>
+</svg>

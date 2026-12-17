@@ -1,0 +1,20 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg" font-family="Noto Naskh Arabic" font-size="10">
+  <rect x="0" y="0" width="720" height="300" fill="#fbfdfd"/>
+  <g stroke="#e3eaee" stroke-width="0.8">
+    <line x1="110" y1="240" x2="660" y2="240"/><line x1="110" y1="190" x2="660" y2="190"/>
+    <line x1="110" y1="140" x2="660" y2="140"/><line x1="110" y1="90" x2="660" y2="90"/><line x1="110" y1="40" x2="660" y2="40"/>
+  </g>
+  <g stroke="#9aaaaa" stroke-width="1"><line x1="110" y1="240" x2="660" y2="240"/><line x1="110" y1="240" x2="110" y2="40"/></g>
+  <polyline fill="none" stroke="#b4761f" stroke-width="2.2" stroke-dasharray="14 6" points="110,240 115.7,210 121.5,150 132.9,40 144.4,130 155.8,190 178.8,224 213.1,236 247.5,240"/>
+  <polyline fill="none" stroke="#16697f" stroke-width="2.4" points="110,240 155.8,230 201.7,210 247.5,170 293.3,120 339.2,76 385,40 430.8,56 476.7,84 522.5,120 568.3,156 614.2,184 660,204"/>
+  <polyline fill="none" stroke="#8a3b52" stroke-width="2.0" stroke-dasharray="4 4" points="110,240 115.7,180 121.5,40 127.2,160 132.9,216 144.4,234 155.8,240"/>
+  <polyline fill="none" stroke="#3f6b3f" stroke-width="2.0" stroke-dasharray="10 4 2 4" points="110,240 132.9,200 155.8,170 178.8,184 201.7,196 224.6,180 247.5,130 270.4,96 293.3,70 316.1,40 339.2,50 362.1,80 407.9,130 453.8,170 522.5,210 591.3,230 660,240"/>
+  <g fill="#33474f" font-size="9" text-anchor="middle">
+    <text x="110" y="256">⁦0⁩</text><text x="178.8" y="256">⁦6⁩</text><text x="247.5" y="256">⁦12⁩</text><text x="316.1" y="256">⁦18⁩</text><text x="385" y="256">⁦24⁩</text><text x="453.8" y="256">⁦30⁩</text><text x="522.5" y="256">⁦36⁩</text><text x="591.3" y="256">⁦42⁩</text><text x="660" y="256">⁦48⁩</text>
+  </g>
+  <g fill="#33474f" font-size="9" text-anchor="end">
+    <text x="102" y="243">⁦0⁩</text><text x="102" y="193">⁦25⁩</text><text x="102" y="143">⁦50⁩</text><text x="102" y="93">⁦75⁩</text><text x="102" y="43">⁦100⁩</text>
+  </g>
+  <text x="385" y="282" text-anchor="middle" fill="#33474f" font-size="9.5">الزمن (ساعة)</text>
+  <text x="40" y="140" text-anchor="middle" fill="#33474f" font-size="9.5" transform="rotate(-90 40 140)">النسبة من القمة (٪)</text>
+</svg>

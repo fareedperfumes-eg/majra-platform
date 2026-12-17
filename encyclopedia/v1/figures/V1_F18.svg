@@ -1,0 +1,27 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 380" xmlns="http://www.w3.org/2000/svg" font-family="Noto Naskh Arabic" font-size="10">
+  <rect x="0" y="0" width="720" height="380" fill="#fbfdfd"/>
+  <polygon points="150,70 470,70 486,58 560,112 530,150 566,192 610,240 646,300 622,346 160,346 150,250 130,150" fill="#eef4f6" stroke="#16697f" stroke-width="1.6"/>
+  <polygon points="452,166 464,174 552,238 540,244" fill="#d8e9f0"/>
+  <polygon points="486,58 496,64 542,122 532,126" fill="#d8e9f0"/>
+  <polyline points="150,70 470,70" fill="none" stroke="#16697f" stroke-width="2.6"/>
+  <polyline points="566,192 610,240 646,300 622,346" fill="none" stroke="#16697f" stroke-width="2.6"/>
+  <path d="M400,150 L432,186 L420,236 L462,290 L478,330" fill="none" stroke="#4a8fa8" stroke-width="1.8"/>
+
+  <g font-size="9" fill="#6b7f88">
+    <text x="386" y="234" text-anchor="end">Nile</text>
+    <text x="492" y="150">Sinai</text>
+    <text x="612" y="272">Red Sea</text>
+    <text x="240" y="330">Western Desert</text>
+  </g>
+  <g fill="#8a3b52">
+    <circle cx="215" cy="78" r="9"/><circle cx="480" cy="104" r="9"/><circle cx="556" cy="210" r="9"/>
+    <circle cx="588" cy="252" r="9"/><circle cx="452" cy="288" r="9"/><circle cx="474" cy="330" r="9"/>
+  </g>
+  <g font-size="8" fill="#ffffff" text-anchor="middle">
+    <text x="215" y="81">⁦1⁩</text><text x="480" y="107">⁦2⁩</text><text x="556" y="213">⁦3⁩</text>
+    <text x="588" y="255">⁦4⁩</text><text x="452" y="291">⁦5⁩</text><text x="474" y="333">⁦6⁩</text>
+  </g>
+  <g font-size="8.5" fill="#6b7f88">
+    <text x="150" y="364">Schematic, not to scale</text>
+  </g>
+</svg>

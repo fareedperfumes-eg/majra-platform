@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 620" width="820" height="620" font-family="Noto Naskh Arabic, Arial, sans-serif">
+<rect width="820" height="620" fill="#fdfbf6"/>
+<text x="410" y="44" font-size="19" fill="#2b3a45" text-anchor="middle">الهدف يحدد الطريقة</text>
+<rect x="30" y="70" width="380" height="46" fill="#e8eef4" stroke="#2c4a63" stroke-width="1.5"/>
+<rect x="410" y="70" width="380" height="46" fill="#e8eef4" stroke="#2c4a63" stroke-width="1.5"/>
+<text x="600" y="102" font-size="17" fill="#2c4a63" text-anchor="middle">الهدف</text>
+<text x="220" y="102" font-size="17" fill="#2c4a63" text-anchor="middle">الطرق التي تصلح له</text>
+<rect x="30" y="116" width="380" height="90" fill="#ffffff" stroke="#b9c4cf" stroke-width="1"/>
+<rect x="410" y="116" width="380" height="90" fill="#ffffff" stroke="#b9c4cf" stroke-width="1"/>
+<text x="600" y="168" font-size="17" fill="#2b3a45" text-anchor="middle">شكل الصخر الأساسي</text>
+<text x="220" y="154" font-size="17" fill="#4a5a68" text-anchor="middle">انكسار أو انعكاس سيزمي · مقاومية</text>
+<text x="220" y="182" font-size="17" fill="#4a5a68" text-anchor="middle">كهرومغناطيسية · مغناطيسية · جاذبية</text>
+<rect x="30" y="206" width="380" height="90" fill="#ffffff" stroke="#b9c4cf" stroke-width="1"/>
+<rect x="410" y="206" width="380" height="90" fill="#ffffff" stroke="#b9c4cf" stroke-width="1"/>
+<text x="600" y="258" font-size="17" fill="#2b3a45" text-anchor="middle">سطح الماء</text>
+<text x="220" y="258" font-size="17" fill="#4a5a68" text-anchor="middle">انكسار سيزمي · مقاومية كهربائية · كهرومغناطيسية</text>
+<rect x="30" y="296" width="380" height="90" fill="#ffffff" stroke="#b9c4cf" stroke-width="1"/>
+<rect x="410" y="296" width="380" height="90" fill="#ffffff" stroke="#b9c4cf" stroke-width="1"/>
+<text x="600" y="348" font-size="17" fill="#2b3a45" text-anchor="middle">نسبة الطين وحدود الخزان</text>
+<text x="220" y="334" font-size="17" fill="#4a5a68" text-anchor="middle">مقاومية كهربائية · كهرومغناطيسية</text>
+<text x="220" y="362" font-size="17" fill="#4a5a68" text-anchor="middle">سجلات كهربائية وإشعاعية</text>
+<rect x="30" y="386" width="380" height="90" fill="#ffffff" stroke="#b9c4cf" stroke-width="1"/>
+<rect x="410" y="386" width="380" height="90" fill="#ffffff" stroke="#b9c4cf" stroke-width="1"/>
+<text x="600" y="438" font-size="17" fill="#2b3a45" text-anchor="middle">التسرب والسريان</text>
+<text x="220" y="438" font-size="17" fill="#4a5a68" text-anchor="middle">الجهد الذاتي · سجلات الحرارة · عدادات السريان</text>
+<rect x="30" y="476" width="380" height="90" fill="#ffffff" stroke="#b9c4cf" stroke-width="1"/>
+<rect x="410" y="476" width="380" height="90" fill="#ffffff" stroke="#b9c4cf" stroke-width="1"/>
+<text x="600" y="528" font-size="17" fill="#2b3a45" text-anchor="middle">المسامية والكثافة</text>
+<text x="220" y="528" font-size="17" fill="#4a5a68" text-anchor="middle">سجلات صوتية وإشعاعية · الجاذبية</text>
+<text x="410" y="600" font-size="17" fill="#8a7f68" text-anchor="middle">الاختيار يتبع الهدف والعمق والتفصيل، لا توفّر الجهاز</text>
+</svg>

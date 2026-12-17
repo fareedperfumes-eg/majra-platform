@@ -1,0 +1,35 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 240" xmlns="http://www.w3.org/2000/svg" font-family="Noto Naskh Arabic" font-size="10">
+  <rect x="0" y="0" width="720" height="240" fill="#fbfdfd"/>
+  
+  <text x="540" y="24" text-anchor="middle" font-family="Noto Kufi Arabic" font-size="11" fill="#0d3b4a">(أ) ⁦50⁩ مم في ⁦3⁩ ساعات</text>
+  <g stroke="#93a4ac" stroke-width="1">
+    <line x1="660" y1="42" x2="660" y2="180"/><line x1="600" y1="180" x2="700" y2="180"/>
+  </g>
+  <text x="652" y="52" text-anchor="end" fill="#5d6f78" font-size="9">مم/ساعة</text>
+  <g fill="#16697f">
+    <rect x="606" y="76" width="24" height="104"/><rect x="634" y="76" width="24" height="104"/><rect x="662" y="76" width="24" height="104"/>
+  </g>
+  <line x1="600" y1="76" x2="700" y2="76" stroke="#a4402f" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <text x="618" y="70" text-anchor="middle" fill="#0d3b4a" font-size="9.5">⁦16.7⁩</text>
+  <text x="650" y="198" text-anchor="middle" fill="#5d6f78" font-size="9">الزمن (ساعة)</text>
+  <text x="650" y="220" text-anchor="middle" fill="#a4402f" font-size="10">Q ≈ ⁦46⁩ م³/ث</text>
+
+  
+  <text x="200" y="24" text-anchor="middle" font-family="Noto Kufi Arabic" font-size="11" fill="#0d3b4a">(ب) ⁦50⁩ مم في ⁦12⁩ ساعة</text>
+  <g stroke="#93a4ac" stroke-width="1">
+    <line x1="60" y1="42" x2="60" y2="180"/><line x1="60" y1="180" x2="340" y2="180"/>
+  </g>
+  <text x="52" y="52" text-anchor="end" fill="#5d6f78" font-size="9">مم/ساعة</text>
+  <g fill="#16697f">
+    <rect x="72" y="154" width="18" height="26"/><rect x="94" y="154" width="18" height="26"/>
+    <rect x="116" y="154" width="18" height="26"/><rect x="138" y="154" width="18" height="26"/>
+    <rect x="160" y="154" width="18" height="26"/><rect x="182" y="154" width="18" height="26"/>
+    <rect x="204" y="154" width="18" height="26"/><rect x="226" y="154" width="18" height="26"/>
+    <rect x="248" y="154" width="18" height="26"/><rect x="270" y="154" width="18" height="26"/>
+    <rect x="292" y="154" width="18" height="26"/><rect x="314" y="154" width="18" height="26"/>
+  </g>
+  <line x1="60" y1="154" x2="340" y2="154" stroke="#a4402f" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <text x="81" y="148" text-anchor="middle" fill="#0d3b4a" font-size="9.5">⁦4.2⁩</text>
+  <text x="200" y="198" text-anchor="middle" fill="#5d6f78" font-size="9">الزمن (ساعة)</text>
+  <text x="200" y="220" text-anchor="middle" fill="#a4402f" font-size="10">Q ≈ ⁦11.7⁩ م³/ث · الحجم نفسه ⁦500,000⁩ م³</text>
+</svg>

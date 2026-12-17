@@ -1,0 +1,31 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 340" xmlns="http://www.w3.org/2000/svg" font-family="Noto Naskh Arabic" font-size="10">
+  <rect x="0" y="0" width="720" height="340" fill="#fbfdfd"/>
+  <defs>
+    <clipPath id="basinA">
+      <path d="M150 62 C240 40 420 46 500 76 C545 96 545 240 505 266 C430 300 250 300 175 270 C130 250 118 100 150 62 Z"/>
+    </clippath>
+  </defs>
+  <path d="M150 62 C240 40 420 46 500 76 C545 96 545 240 505 266 C430 300 250 300 175 270 C130 250 118 100 150 62 Z" fill="#f0f6f8" stroke="#0d3b4a" stroke-width="1.6"/>
+  <g clip-path="url(#basinA)" stroke="#a4402f" stroke-width="1.2" stroke-dasharray="6,4">
+    <line x1="325" y1="40" x2="325" y2="305"/>
+    <line x1="120" y1="170" x2="550" y2="170"/>
+  </g>
+  <g>
+    <circle cx="240" cy="110" r="4.5" fill="#16697f"/>
+    <circle cx="405" cy="100" r="4.5" fill="#16697f"/>
+    <circle cx="245" cy="235" r="4.5" fill="#16697f"/>
+    <circle cx="455" cy="230" r="4.5" fill="#16697f"/>
+  </g>
+  <g fill="#0d3b4a" font-size="9.5" text-anchor="middle">
+    <text x="212" y="132">S⁦1⁩ — ⁦24⁩ مم</text><text x="212" y="148" fill="#5d6f78" font-size="9">الوزن ⁦0.35⁩</text>
+    <text x="432" y="122">S⁦2⁩ — ⁦31⁩ مم</text><text x="432" y="138" fill="#5d6f78" font-size="9">الوزن ⁦0.28⁩</text>
+    <text x="215" y="215">S⁦3⁩ — ⁦19⁩ مم</text><text x="215" y="199" fill="#5d6f78" font-size="9">الوزن ⁦0.22⁩</text>
+    <text x="432" y="210">S⁦4⁩ — ⁦36⁩ مم</text><text x="432" y="226" fill="#5d6f78" font-size="9">الوزن ⁦0.15⁩</text>
+  </g>
+  <g stroke="#5d6f78" stroke-width="0.9" fill="none">
+    <line x1="325" y1="312" x2="325" y2="322"/>
+  </g>
+  <text x="360" y="330" text-anchor="middle" fill="#a4402f" font-size="9">الخطوط المتقطعة: أعمدة منصفة تقسم الحوض إلى مناطق نفوذ كل محطة</text>
+  <text x="560" y="60" text-anchor="middle" fill="#0d3b4a" font-size="9.5">حدود الحوض</text>
+  <path d="M556 66 L520 84" stroke="#0d3b4a" stroke-width="0.8" fill="none"/>
+</svg>
