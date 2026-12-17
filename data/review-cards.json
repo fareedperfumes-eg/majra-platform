@@ -2005,7 +2005,7 @@
    "chapter": "ch06",
    "type": "check",
    "front": "هل تعرف مادة الخزان قبل الاختبار؟",
-   "back": "مدة الاختبار تُقدَّر من مادة الخزان من السجلات والعينات، لا من عادة أو من وقت متاح.",
+   "back": "مدة الاختبار تُقدَّر من مادة الخزان من السجلات والعينات.",
    "evidence_kind": "quote",
    "evidence": "To estimate the nature of the aquifer materials, the well logs and sample cuttings should be carefully examined. From this examination, the minimum planned time for a test should be estimated on the basis of the following tabulation:",
    "source_ref": "كود 104 · ص 200",
