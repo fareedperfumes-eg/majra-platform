@@ -1,0 +1,191 @@
+{
+  "volume": 18,
+  "chapter": "ch13",
+  "order": 13,
+  "kicker": "",
+  "title_ar": "المنشآت الساحلية (وحدة 18-13) — أساسيات التصميم والاستجابات الهيدروليكية",
+  "title_en": "Fundamentals of Design",
+  "count": 12,
+  "cards": [
+    {
+      "unit_id": "V18.13.001",
+      "type": "concept",
+      "title": "خطوات التصميم بتبدأ من المتطلبات وعمر الخدمة",
+      "body": "التصميم الهندسي للمنشأة الساحلية بيمشي بترتيب ثابت: تحديد المتطلبات الوظيفية وعمر الخدمة الأول، وبعدها إحصاءات حالة البحر، وبعدها مستويات التصميم، وبعدها البدائل والهندسة التفصيلية. لو بدأت من الشكل أو من القطاع، بتبني على أساس مش محدد.",
+      "quote": "Specification of functional requirements and structure service lifetime.",
+      "quote_form": "short_item",
+      "source_ref": "CEM · Part VI · §VI-5-1a(1)(a) · p. VI-5-1",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. VI-5-1",
+        "image": "docs/quote-visual-evidence/v18-ch13-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.13.001 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.13.002",
+      "type": "check",
+      "title": "مستوى التصميم لازم يكون رقم باحتمال مش وصف",
+      "body": "مستويات التصميم للاستجابات الهيدروليكية بتتكتب كاحتمال مش كصفة: مثلاً احتمال معيّن لتجاوز تصرف معيّن خلال مدة معيّنة داخل فترة تصميم. الصياغة دي هي اللي بتخلي المقارنة بين البدائل ممكنة، لأن كل بديل بيتقاس بنفس المقياس.",
+      "quote": "Selection of design levels for the hydraulic responses: wave runup, overtopping, wave transmission, wave reflection",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part VI · §VI-5-1a(1)(c) · p. VI-5-1",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. VI-5-1",
+        "image": "docs/quote-visual-evidence/v18-ch13-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.13.002 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.13.003",
+      "type": "check",
+      "title": "كل أنماط الفشل تتحدد قبل اختيار الأبعاد",
+      "body": "خطوة إلزامية في التصميم هي حصر كل أنماط الفشل الممكنة للمنشأة المختارة، زي إزاحة طبقة التغليف. من غير الحصر ده، اختيار الأبعاد بيبقى مبني على نمط واحد والباقي بيتحسب بالحظ.",
+      "quote": "Identification of all possible failure modes for the selected structures",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part VI · §VI-5-1a(1)(f) · p. VI-5-1",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. VI-5-1",
+        "image": "docs/quote-visual-evidence/v18-ch13-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.13.003 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.13.004",
+      "type": "number",
+      "title": "مستوى الضرر المقبول بيتكتب كاحتمال ومقدار وفترة",
+      "body": "مستوى الضرر المقبول لكل نمط فشل بيتكتب بتلات حاجات مع بعض: احتمال حدوثه، ومقدار الضرر، والفترة الزمنية. مثال الدليل: احتمال معيّن لإزاحة نسبة من وحدات التغليف خلال فترة تصميم محددة. التلاتة مع بعض هما التعريف، مش أي واحد فيهم لوحده.",
+      "quote": "Selection of design damage levels for the identified failure modes",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part VI · §VI-5-1a(1)(g) · p. VI-5-1",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. VI-5-1",
+        "image": "docs/quote-visual-evidence/v18-ch13-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.13.004 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.13.005",
+      "type": "concept",
+      "title": "الأسلوب الاحتمالي هو الأساس للسلامة",
+      "body": "خطوات التصميم كلها يُفضّل إنها تمشي بأسلوب احتمالي، بيسمح بتحقيق السلامة على أساس تقييم الموثوقية. الطريقة دي بتستبدل معامل أمان واحد بتحليل بيوزّع عدم اليقين على المتغيرات.",
+      "quote": "the outlined design procedure should preferably involve a probabilistic approach which allows implementation of safety based on reliability assessments",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part VI · §VI-5-1a(3) · p. VI-5-2",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. VI-5-2",
+        "image": "docs/quote-visual-evidence/v18-ch13-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.13.005 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.13.006",
+      "type": "concept",
+      "title": "المعادلات شبه تجريبية: الشكل فيزيائي والثوابت تجريبية",
+      "body": "تفاعل الموج مع المنشأ بيتوصف بمعادلات أغلبها شبه تجريبية: الشكل العام مبني على اعتبارات فيزيائية، لكن الثوابت فيه اتحددت بمطابقة بيانات تجريبية. عشان كده المعادلة بتصلح في مدى البيانات اللي اتبنت عليه، وممكن تطلع بره المدى ده.",
+      "quote": "Each interaction is described by a formula, which in most cases is semiempirical in nature with the form based on physical considerations but the empirical constants determined by fitting to experimental data.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part VI · §VI-5-1a(4) · p. VI-5-2",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. VI-5-2",
+        "image": "docs/quote-visual-evidence/v18-ch13-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.13.006 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.13.007",
+      "type": "check",
+      "title": "الانحياز وعدم اليقين جزء من المعادلة",
+      "body": "لما يكون عدم اليقين والانحياز في المعادلة معروفين، بيتبلغوا معاها. استخدام معادلة من غير ما تشوف حد عدم اليقين بتاعها بيدي رقم بلا مقياس ثقة، وده أخطر من رقم أقل دقة معروف حدوده.",
+      "quote": "The uncertainty and bias of the formula are given when known.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part VI · §VI-5-1a(5) · p. VI-5-2",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. VI-5-2",
+        "image": "docs/quote-visual-evidence/v18-ch13-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.13.007 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.13.008",
+      "type": "concept",
+      "title": "الصعود هو اللي بيحدد منسوب القمة",
+      "body": "منسوب الصعود هو من أهم عوامل تصميم المنشآت الساحلية، لأنه بيحدد منسوب القمة في الحالات اللي ماينفعش فيها تطاير أو يكون تطايره محدود. الجسور البحرية والتغليف والحواجز اللي عليها حركة مشاة أمثلة على كده.",
+      "quote": "The wave runup level is one of the most important factors affecting the design of coastal structures because it determines the design crest level of the structure in cases where no (or only marginal) overtopping is acceptable.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part VI · §VI-5-1b(1)(b) · p. VI-5-2",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. VI-5-2",
+        "image": "docs/quote-visual-evidence/v18-ch13-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.13.008 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.13.009",
+      "type": "concept",
+      "title": "التطاير بيحصل لما القمة تبقى أقل من الصعود",
+      "body": "التطاير مش ظاهرة مستقلة، هو نتيجة إن منسوب القمة أقل من منسوب الصعود. تصرف التطاير هو اللي بيحدد منسوب القمة وتصميم الجزء العلوي، ومستوياته المقبولة بتتغيّر حسب استخدام المنشأة: حاجز خارجي بلا طريق بيقبل تطاير كبير، ورصيف قريب لأ.",
+      "quote": "Wave overtopping occurs when the structure crest height is smaller than the runup level.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part VI · §VI-5-1b(1)(c) · p. VI-5-2",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. VI-5-2",
+        "image": "docs/quote-visual-evidence/v18-ch13-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.13.009 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.13.010",
+      "type": "concept",
+      "title": "النفاذية في المنشأ غير المنفذ بتيجي من التطاير",
+      "body": "في المنشآت غير المنفذة، الموجة بتتعدّى بإن مية التطاير تعمل موج جديد في الضهر. يعني النفاذية هنا مش من خلال المادة، لكن من فوق القمة، وده اللي بيربط تصميم القمة بتصميم الموج جوه الميناء.",
+      "quote": "At impermeable structures, wave transmission takes place when the impact of overtopping water generates new waves at the rear side of the structure.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part VI · §VI-5-1b(1)(d) · p. VI-5-2",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. VI-5-2",
+        "image": "docs/quote-visual-evidence/v18-ch13-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.13.010 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.13.011",
+      "type": "concept",
+      "title": "المنشأ المنفذ بينفذ بالموجة نفسها مش بالتطاير",
+      "body": "في المنشآت المنفذة زي حاجز ركامي بحجم حجر واحد أو شاشات مشقوقة، الموجة بتنفذ جوه المادة نفسها. وفي المنشآت المغمورة الموجة بتعدّي فوقها تقريبًا وهي محتفظة بخصائصها، وده مسار تالت مختلف.",
+      "quote": "Permeable structures like single stone size rubble mounds and slotted screens allow wave transmission as a result of wave penetration.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part VI · §VI-5-1b(1)(d) · p. VI-5-2",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. VI-5-2",
+        "image": "docs/quote-visual-evidence/v18-ch13-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.13.011 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.13.012",
+      "type": "check",
+      "title": "المعدات والمواد المتاحة بتحدد البديل قبل الحساب",
+      "body": "اختيار شكل المنشأ بيتأثر بتوفر معدات التنفيذ وإجراءاته وبمدى توفر المواد ومتانتها. البديل اللي مش ممكن يتنفذ بمعدات الموقع أو بحجر بالمقاس المطلوب بيخرج من المقارنة قبل أي حساب هيدروليكي.",
+      "quote": "Consideration of construction equipment and procedures, and of availability and durability of materials",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part VI · §VI-5-1a(1)(d) · p. VI-5-1",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. VI-5-1",
+        "image": "docs/quote-visual-evidence/v18-ch13-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.13.012 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    }
+  ]
+}

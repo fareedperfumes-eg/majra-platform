@@ -1,0 +1,266 @@
+{
+  "volume": 18,
+  "chapter": "ch07",
+  "order": 7,
+  "kicker": "",
+  "title_ar": "هيدروليكا الموانئ (وحدة 18-11) — الحيود ومعامل Kd والنفاذية والانعكاس",
+  "title_en": "Harbor Hydrodynamics",
+  "count": 17,
+  "cards": [
+    {
+      "unit_id": "V18.7.001",
+      "type": "concept",
+      "title": "الحيود: طاقة بتنتقل على طول القمة من العالي للواطي",
+      "body": "لو موجة قمتها مش متساوية في الارتفاع، الطاقة بتنتقل جانبيًا على طول القمة في اتجاه عمودي على انتشار الموجة، من النقط العالية للنقط الواطية. العملية دي هي الحيود، وهي مش كسر ولا انكسار: مفيش طاقة بتضيع، فيه إعادة توزيع.",
+      "quote": "there will be a lateral transfer of wave energy along the crest (perpendicular to the direction of wave propagation)",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-7-2a(1) · p. II-7-3",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-7-3",
+        "image": "docs/quote-visual-evidence/v18-ch07-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.7.001 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.7.002",
+      "type": "concept",
+      "title": "الحيود بيمد القمم جوه منطقة الظل ورا الحاجز",
+      "body": "لما الموجة تعدّي من طرف حاجز الأمواج، الحيود بيخلي القمم تنتشر جوه منطقة الظل ورا الحاجز. النتيجة إن اتجاهات القمم وارتفاعات الموج جوه المنطقة دي بتتغيّر بشكل كبير، وده اللي بيفسّر ليه الميناء بيوصل له موج حتى وهو محمي.",
+      "quote": "diffraction causes the wave crests to spread into the shadow zone in the lee of the breakwater",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-7-2a(3) · p. II-7-3",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-7-3",
+        "image": "docs/quote-visual-evidence/v18-ch07-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.7.002 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.7.003",
+      "type": "concept",
+      "title": "جوه الميناء الحيود هو العملية الغالبة مش الانكسار",
+      "body": "الموج ممكن تنكسر وتعمل تموج بعد ما تعدّي المدخل، لكن العملية اللي بتحكم حالة الموج جوه الميناء في أغلب الحالات هي الحيود. عشان كده تحليل الموج الداخلي بيبدأ من الحيود، والانكسار بيبقى تصحيح مش أساس.",
+      "quote": "the dominant process affecting interior wave conditions is usually wave diffraction",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-7-2c · p. II-7-3",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-7-3",
+        "image": "docs/quote-visual-evidence/v18-ch07-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.7.003 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.7.004",
+      "type": "formula",
+      "title": "معامل الحيود Kd: نسبة الارتفاع في الظل للارتفاع الساقط",
+      "body": "معامل الحيود هو ارتفاع الموجة المحيدة عند نقطة في ظل الحاجز مقسوم على ارتفاع الموجة الساقطة عند طرف الحاجز. التعريف ده هو اللي بيدخل في كل حساب للموج جوه الميناء، والقيمة بتتقرا من شكل بياني أو نموذج، مش من معادلة بسيطة.",
+      "quote": "for a given location in the lee of the breakwater, the diffraction coefficient is a function of the incident wave period and direction of approach",
+      "quote_form": "verbatim",
+      "source_ref": "CEM · Part II · §II-7-2c(1)(c) · p. II-7-4",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-7-4",
+        "image": "docs/quote-visual-evidence/v18-ch07-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.7.004 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.7.005",
+      "type": "concept",
+      "title": "المعامل دالة في المسافة والزاوية والدور",
+      "body": "قيمة المعامل عند نقطة معينة بتعتمد على نسبة المسافة من طرف الحاجز للطول الموجي، وعلى الزاوية بين الحاجز والخط الواصل للنقطة، وعلى زاوية سقوط الموجة. يعني نفس النقطة ليها أكتر من معامل حسب دور الموجة، وده اللي بيخلي الطيف كله يتحسب مكوّن مكوّن.",
+      "quote": "for a spectrum of incident waves, each frequency component in the wave spectrum would have a different diffraction coefficient at a given location in the breakwater lee",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-7-2c(1)(c) · p. II-7-4",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-7-4",
+        "image": "docs/quote-visual-evidence/v18-ch07-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.7.005 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.7.006",
+      "type": "number",
+      "title": "على محور امتداد الحاجز المعامل بيقرب من النص",
+      "body": "أغرب نتيجة في الشكل البياني إن المعامل على الخط اللي بيمتد من طرف الحاجز في اتجاه سقوط الموجة بيساوي تقريبًا نص، وده مش خاص بزاوية واحدة: بيحصل مع أي زاوية سقوط. القيمة دي بتتستخدم كفحص سريع لصحة أي قراية من المنحنى.",
+      "quote": "the value of the diffraction coefficient along a line in the lee of the breakwater that extends from the breakwater tip in the direction of the approaching wave is approximately 0.5",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-7-2c(1)(e) · p. II-7-5",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-7-5",
+        "image": "docs/quote-visual-evidence/v18-ch07-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.7.006 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.7.007",
+      "type": "concept",
+      "title": "الطيف بيتزحزح للترددات الواطية جوه الظل",
+      "body": "المعامل بيقل أكتر للموجات الأعلى ترددًا في نفس الاتجاه، لأن الطول الموجي الأقصر بيدي نسبة أكبر من المسافة للطول. النتيجة إن طيف الموج جوه الظل بيتزحزح للترددات الواطية، يعني الموج جوه الميناء أطول دور من اللي بره.",
+      "quote": "Thus the diffracted spectrum will have a shift in energy density towards the lower frequency portion of the spectrum.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-7-2c(1)(e) · p. II-7-5",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-7-5",
+        "image": "docs/quote-visual-evidence/v18-ch07-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.7.007 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.7.008",
+      "type": "check",
+      "title": "النظرية صغيرة السعة — الموجة الحادة بتختلف",
+      "body": "نظرية الحيود مبنية على موجات صغيرة السعة، وتجارب الحوض اللي أكدتها استخدمت موجات صغيرة. لو الموجة حادة، تأثيرات السعة المحدودة بتخلي النتيجة تختلف عن النظرية، فالأرقام بتتاخد كتقدير تصميم مش كقيمة نهائية.",
+      "quote": "For steeper waves, finite amplitude effects would cause the results to differ somewhat from the diffraction theory based on small-amplitude waves.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-7-2c(1)(f) · p. II-7-5",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-7-5",
+        "image": "docs/quote-visual-evidence/v18-ch07-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.7.008 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.7.009",
+      "type": "example",
+      "title": "مثال محلول: ارتفاع الموج في ظل الحاجز",
+      "body": "المثال بياخد موجة بدور وارتفاع معروفين، ويحسب الطول الموجي من نظرية الموجة الخطية، وبعدين نسبة المسافة للطول، ويقرا المعامل من المنحنى عند الزاوية المطلوبة، ويضرب في الارتفاع الساقط. الترتيب ده هو اللي بيتكرر في أي حساب حيود: طول موجي، نسبة، معامل، ضرب.",
+      "quote": "The wave height in the lee of the breakwater at a point specified by",
+      "quote_form": "verbatim",
+      "source_ref": "CEM · Part II · §II-7-2 (Example Problem II-7-1) · p. II-7-6",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-7-6",
+        "image": "docs/quote-visual-evidence/v18-ch07-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.7.009 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.7.010",
+      "type": "concept",
+      "title": "الفتحة بين حاجزين: منطقتين حيود بيتقابلوا جوه الميناء",
+      "body": "لما الموج تعدّي من فتحة في حاجز، الحيود بيحصل على جنبي الفتحة، والمنطقتين بيكبروا لجوه لحد ما يتقابلوا في نص خط الفتحة. الفتحة الأعرض بتأخّر نقطة التقابل دي لجوه الميناء أكتر.",
+      "quote": "As the waves propagate further into the harbor, the zone affected by diffraction grows toward the center line of the gap until the two diffraction zones interact",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-7-2c(2)(a) · p. II-7-6",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-7-6",
+        "image": "docs/quote-visual-evidence/v18-ch07-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.7.010 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.7.011",
+      "type": "number",
+      "title": "فتحة أوسع من خمس أطوال موجية: كل جنب لوحده",
+      "body": "لظروف الموانئ المعتادة، لو عرض الفتحة أكبر من حوالي خمس أطوال موجية، أنماط الحيود على الجنبيـن بتبقى مستقلة عن بعضها ويبقى كل جنب تحليل منفصل. أقل من كده لازم تحليل بياخد شكل الفتحة في الحسبان.",
+      "quote": "For typical harbor conditions and gap widths greater than about five wavelengths, Johnson (1952) suggests that the diffraction patterns at each side of the gap opening will be independent of each other",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-7-2c(2)(a) · p. II-7-6",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-7-6",
+        "image": "docs/quote-visual-evidence/v18-ch07-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.7.011 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.7.012",
+      "type": "number",
+      "title": "حواجز متكسّرة الزاوية: زيادة محدودة في الارتفاع",
+      "body": "لو الحاجزين مش على استقامة واحدة، الارتفاعات ورا الحاجز بتزيد عن حالة الاستقامة، لكن الزيادة محدودة ومحصورة بنسب معروفة من تجارب النموذج. الرقم ده بيقلل المبالغة في التصميم من غير ما نهمل الأثر.",
+      "quote": "the increases were relatively small - up to 15 percent for 120-deg interior angles and up to 20 percent for 90-deg interior angles",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-7-2c(2)(f) · p. II-7-9",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-7-9",
+        "image": "docs/quote-visual-evidence/v18-ch07-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.7.012 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.7.013",
+      "type": "concept",
+      "title": "معامل النفاذية Ct: نسبة الارتفاع المار للساقط",
+      "body": "الموجة لما تقابل منشأ، جزء من طاقتها بيتشتت وجزء بينعكس وجزء بينفذ حسب شكل المنشأ. درجة النفاذية بتتقاس بمعامل هو ارتفاع الموجة المار مقسوم على الساقط، وهدف تصميم حماية الميناء تقليل النفاذية مع موازنة التكلفة.",
+      "quote": "Transmitted wave height will be less than incident wave height, and wave period will usually not be identical for transmitted and incident waves.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-7-3a(3) · p. II-7-19",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-7-19",
+        "image": "docs/quote-visual-evidence/v18-ch07-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.7.013 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.7.014",
+      "type": "concept",
+      "title": "النفاذية بتيجي من فوق المنشأ أو من خلاله",
+      "body": "فيه مسارين للنفاذية: لو قمة المنشأ مغمورة الموجة بتعدّي فوقه مباشرة، ولو القمة فوق المية الموجة بتعمل تدفق مية فوق المنشأ بيرجع يولّد موج في ظهره. المسار التاني هو النفاذ من خلال المنشأ لو كان منفذ كفاية.",
+      "quote": "if the crest of the structure is above the waterline, the wave may generate a flow of water over the structure which, in turn, regenerates waves in the lee of the structure",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-7-3a(1) · p. II-7-19",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-7-19",
+        "image": "docs/quote-visual-evidence/v18-ch07-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.7.014 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.7.015",
+      "type": "concept",
+      "title": "معامل الانعكاس Cr: نسبة المرتد للساقط",
+      "body": "الانعكاس بيحصل عند أي تغيّر في العمق، وشدته بتتقاس بمعامل هو ارتفاع الموجة المرتدة مقسوم على الساقطة. حيطة رأسية غير منفذة بترجع كل الطاقة تقريبًا، وقاع بميل صغير بيرجع نسبة ضئيلة، وده الفرق اللي بيحدد شكل الموج جوه الميناء.",
+      "quote": "When a wave hits a vertical, impermeable, rigid surface-piercing wall, essentially all of the wave energy will reflect from the wall.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-7-4a(1) · p. II-7-26",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-7-26",
+        "image": "docs/quote-visual-evidence/v18-ch07-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.7.015 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.7.016",
+      "type": "number",
+      "title": "تذبذبات الميناء: دور من نص دقيقة لعشر دقايق",
+      "body": "تذبذبات الميناء موجات طويلة الدور بتربك التشغيل، مداها من تلاتين ثانية لعشر دقايق. الحركة الرأسية فيها صغيرة عادة لكن الأفقية ممكن تبقى كبيرة، واللي بيحكمها حجم الحوض وشكله وعمقه.",
+      "quote": "Harbor oscillations are long-period wave motions that sometimes disrupt harbor activities.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-7-5a(1) · p. II-7-31",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-7-31",
+        "image": "docs/quote-visual-evidence/v18-ch07-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.7.016 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.7.017",
+      "type": "check",
+      "title": "الخطر لما دور الإجهاد يقرب من الدور الطبيعي للحوض",
+      "body": "التذبذب بيبقى مدمر لما دور الإجهاد الخارجي يطابق دور رنين طبيعي للميناء، لأن السعة بتتضخم. ومراكب الرباط ليها أدوار رنين في نفس المدى، فالمشكلة مش بس على المنشآت: ممكن تقطع حبال وتربك تفريغ وتحميل.",
+      "quote": "Oscillations are most damaging when the period coincides with a natural resonant period of the harbor.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-7-5a(1) · p. II-7-31",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-7-31",
+        "image": "docs/quote-visual-evidence/v18-ch07-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.7.017 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    }
+  ]
+}

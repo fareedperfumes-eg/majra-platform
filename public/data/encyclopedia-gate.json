@@ -1,8 +1,8 @@
 {
  "chapters": {
-  "total": 230,
+  "total": 242,
   "ok": 0,
-  "not_measured": 218,
+  "not_measured": 230,
   "fail": 12,
   "known_fail": 12
  },
@@ -222,6 +222,18 @@
   "v18/ch01 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
   "v18/ch02 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
   "v18/ch03 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
+  "v18/ch04 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
+  "v18/ch05 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
+  "v18/ch06 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
+  "v18/ch07 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
+  "v18/ch08 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
+  "v18/ch09 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
+  "v18/ch10 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
+  "v18/ch11 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
+  "v18/ch12 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
+  "v18/ch13 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
+  "v18/ch14 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
+  "v18/ch15 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
   "v19/ch01 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
   "v19/ch02 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
   "v19/ch03 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»"

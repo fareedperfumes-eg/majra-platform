@@ -1,0 +1,176 @@
+{
+  "volume": 18,
+  "chapter": "ch12",
+  "order": 12,
+  "kicker": "",
+  "title_ar": "أحواض الموانئ والمداخل (وحدة 18-12) — هيدروديناميكا المداخل الملاحية",
+  "title_en": "Hydrodynamics of Tidal Inlets",
+  "count": 11,
+  "cards": [
+    {
+      "unit_id": "V18.12.001",
+      "type": "concept",
+      "title": "المدخل الملاحي بوابة بين البحر والخور",
+      "body": "المدخل بيدي وصول بين المحيط والخليج أو الخور، وده اللي بيخليه نقطة حرجة في أي ميناء داخلي. من غيره مفيش مرور مراكب، ومن غير هندسة صح بيترسب وبيقفل، فالمشكلة دايما مزدوجة: ملاحة وترسيب.",
+      "quote": "Inlets provide both man and nature with a means of access between the ocean and a bay.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-6-1a(1) · p. II-6-1",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-6-1",
+        "image": "docs/quote-visual-evidence/v18-ch12-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.12.001 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.12.002",
+      "type": "concept",
+      "title": "المدخل بيغسل الخور طبيعيًا",
+      "body": "مرور التيارات من وإلى الخور بيعمل غسيل طبيعي بيحافظ على جودة المية والملوحة في المدى المقبول. الخاصية دي بتتحسب في التصميم، لأن تقليل المدخل أو تقييده بيأثر على جودة المية جوه الخور مش على الملاحة بس.",
+      "quote": "The flow of currents into and out of a bay through an inlet provides natural flushing to maintain good water quality and reasonable salinity levels.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-6-1a(1) · p. II-6-1",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-6-1",
+        "image": "docs/quote-visual-evidence/v18-ch12-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.12.002 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.12.003",
+      "type": "concept",
+      "title": "المدخل بيقطع التيار الطولي وبيتفاعل معاه",
+      "body": "المدخل بيعترض التيار الطولي المار على الساحل، والتفاعل بينهم بيعتمد على لحظة الدورة المدية: مرة التيار الطولي بيقوّي التيار المدى ومرة بيعانده. عشان كده أنماط السريان عند المداخل معقدة ومتغيّرة في نفس اليوم.",
+      "quote": "The inlet acts to interrupt longshore current, which either reinforces or interferes with tidal currents",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-6-1a(2) · p. II-6-1",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-6-1",
+        "image": "docs/quote-visual-evidence/v18-ch12-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.12.003 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.12.004",
+      "type": "concept",
+      "title": "شكل المدخل: قناة قصيرة ضيقة بين جزيرتين",
+      "body": "المدخل النموذجي قناة قصيرة ضيقة بتعدّي بين جزيرتين رمليتين وبتوصل البحر بالخليج. الفتحة الضيقة هي اللي بتركّز السريان وتعمل النحر، والترسيب بيحصل على الجناب، فالشكل بيتغيّر مع الوقت بشكل كبير.",
+      "quote": "Tidal inlets generally have a short, narrow channel passing between two sandy barrier islands",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-6-2b(1) · p. II-6-3",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-6-3",
+        "image": "docs/quote-visual-evidence/v18-ch12-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.12.004 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.12.005",
+      "type": "concept",
+      "title": "ال gorge هو أعمق نقطة لأن السريان بيتجمّع فيه",
+      "body": "تقارب السريان من اتجاهات مختلفة على جنبي المدخل بيعمل دوامات قوية بتنحر القناة في أضيق قطاع، والقطاع ده اسمه ال gorge. النتيجة إن أعمق نقطة في المنظومة بتطلع في الضيق، والترسيب بيحصل على الجانبين.",
+      "quote": "Convergence of flows from several directions at either side of the inlet can create strong turbulence that scours the channel deeply through the narrowest part of the inlet",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-6-2b(2) · p. II-6-3",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-6-3",
+        "image": "docs/quote-visual-evidence/v18-ch12-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.12.005 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.12.006",
+      "type": "number",
+      "title": "أعماق القناة: من أمتار قليلة عند البحر لأعماق أكبر في الضيق",
+      "body": "الأعماق القصوى في القنوات دي بتقع في مدى معروف، وبتقل ناحية البحر لما السريان يتفرّق ويبقى نقل الرمل بالامواج هو المؤثر. الفرق بين العمق في الضيق والعمق ناحية البحر هو اللي بيحدد صلاحية القناة للملاحة.",
+      "quote": "Maximum depths generally in the range of 4-15 m may occur in such channels, whereas seaward channel depths may diminish to 1.5-3 m",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-6-2b(2) · p. II-6-3",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-6-3",
+        "image": "docs/quote-visual-evidence/v18-ch12-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.12.006 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.12.007",
+      "type": "concept",
+      "title": "المنشور المدى هو حجم المية اللي بيدخل ويخرج",
+      "body": "المنشور المدى هو حجم المية اللي بيدخل من القناة وقت المد ويخرج وقت الجزر. الرقم ده هو العمود الفقري لأي تحليل مدخل، لأنه بيربط مساحة الخليج بمدى المد وبسعة القناة.",
+      "quote": "The volume of water that enters through the inlet channel during flood flow and then exits during ebb flow is known as the tidal prism.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-6-3c(1) · p. II-6-13",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-6-13",
+        "image": "docs/quote-visual-evidence/v18-ch12-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.12.007 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.12.008",
+      "type": "formula",
+      "title": "المنشور من مساحة الخليج ومدى المد",
+      "body": "لو التحليل الهيدروليكي متاح، المنشور المدى بيتحسب من ضعف سعة المد في الخليج مضروب في مساحة الخليج. يعني المنشور بيكبر بمساحة حوض أكبر أو بمدى مد أكبر، وده اللي بيسمح بمقارنة مداخل مختلفة بمقياس واحد.",
+      "quote": "If the hydraulic analysis as described above is used, then tidal prism P can be calculated as",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-6-3c(1) · p. II-6-13",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-6-13",
+        "image": "docs/quote-visual-evidence/v18-ch12-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.12.008 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.12.009",
+      "type": "concept",
+      "title": "تقدير المنشور من السرعة المقاسة",
+      "body": "طريقة تانية لتقدير المنشور المدى بتستخدم سرعة مقاسة أو تصرف مقاس في القناة، بافتراض تصرف جيبي وتكامل على نصف الدورة. الطريقة دي مفيدة لما يكون عندك قياسات حقلية بس مش عندك مساحة خليج موثوقة.",
+      "quote": "Another technique for prism estimation can use observed velocity (or discharge Q) data.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-6-3b · p. II-6-13",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-6-13",
+        "image": "docs/quote-visual-evidence/v18-ch12-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.12.009 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.12.010",
+      "type": "concept",
+      "title": "مدخلان على نفس الخور بيتقاسم المنشور",
+      "body": "لما خور واحد متصل بالبحر بأكتر من مدخل، المداخل بتتقاسم نفس المنشور المدى. لو مدخل جديد اتفتح بفعل عاصفة، ممكن ياخد جزء كبير من منشور مدخل قديم، والقديم يضعف ويرسب، وده تغيير مفاجئ في الاستقرار.",
+      "quote": "capturing a significant portion of the tidal prism from a previously existing inlet",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-6-7i(1) · p. II-6-37",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-6-37",
+        "image": "docs/quote-visual-evidence/v18-ch12-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.12.010 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.12.011",
+      "type": "concept",
+      "title": "مدخل غالب للمد ومدخل غالب للجزر: الفرق في شكل الفتحة",
+      "body": "لو مساحة الفتحة بتتغير مع المنسوب، معدل ارتفاع المد بيزيد ومعدل هبوط الجزر بيقل، فسرعات المد بتطلع أعلى من الجزر وبينتج مدخل غالبه المد. الفرق ده مهم لتفسير حركة الرمل وأماكن تكوّن المصاطب.",
+      "quote": "variable entrance area increases the rate of rise of flood tide and decreases the rate fall, causing higher maximum flood velocities than ebb, creating a flood-dominant inlet",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-6-7h · p. II-6-37",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-6-37",
+        "image": "docs/quote-visual-evidence/v18-ch12-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.12.011 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "volume": 18,
+  "chapter": "ch04",
+  "order": 4,
+  "kicker": "",
+  "title_ar": "المد والجزر (وحدة 18-03) — الأمواج الطويلة ومناسيب المياه",
+  "title_en": "Water Levels and Long Waves",
+  "count": 16,
+  "cards": [
+    {
+      "unit_id": "V18.4.001",
+      "type": "concept",
+      "title": "الموجة الطويلة بتتعرف بنسبة العمق للطول الموجي",
+      "body": "المعيار مش العمق لوحده ولا الطول لوحده، لكن نسبة العمق للطول الموجي. لما النسبة تبقى صغيرة جدًا الموجة بتتصنّف موجة طويلة (موجة مياه ضحلة)، والمد هو المثال الأساسي عليها في الدليل. عشان كده نفس الموجة ممكن تبقى طويلة في المحيط وقصيرة جوه حوض صغير.",
+      "quote": "When this ratio is less than approximately 1/20, waves can be classified as long waves",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-5-2a(2) · p. II-5-2",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-5-2",
+        "image": "docs/quote-visual-evidence/v18-ch04-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.4.001 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.4.002",
+      "type": "formula",
+      "title": "سرعة الموجة الطويلة من العمق لوحده",
+      "body": "في التبسيط الطويل، سرعة الطور بتساوي الجذر التربيعي لحاصل ضرب عجلة الجاذبية في العمق. يعني السرعة مستقلة عن الدور، وبتزيد مع العمق: العمق لما يبقى أربع أضعاف، السرعة بتتضاعف. المعادلة دي هي اللي بتخلي المد يتنبأ بيه من خرايط العمق.",
+      "quote": "Therefore, long waves propagate as the square root of gh.",
+      "quote_form": "formula",
+      "source_ref": "CEM · Part II · §II-5-2a(8) · p. II-5-4",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-5-4",
+        "image": "docs/quote-visual-evidence/v18-ch04-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.4.002 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.4.003",
+      "type": "concept",
+      "title": "السرعة الأفقية ثابتة على العمق — عشان كده المد بيحرّك الرواسب",
+      "body": "الفرق الجوهري بين الموجة الطويلة والقصيرة إن الأولى بتحرّك المية أفقيًا بنفس القوة من السطح للقاع تقريبًا. النتيجة العملية إن المد والتيارات المدية بيوصلوا للقاع ويقدروا يحتّوا وينقلوا الرواسب، وبيعملوا مصاطب غرينية عند المداخل.",
+      "quote": "the horizontal velocity of a long wave is maintained throughout the water column, from the surface to the bottom",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-5-2a(9) · p. II-5-5",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-5-5",
+        "image": "docs/quote-visual-evidence/v18-ch04-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.4.003 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.4.004",
+      "type": "concept",
+      "title": "المد نتيجة تجاذب القمر والشمس — والقمر أقوى",
+      "body": "المد بيتولّد من تجاذب الأجرام، والقمر هو المؤثر الأكبر لإنه أقرب للأرض بكتير من الشمس، والباقي تأثير صغير. فرق منسوب المية بين نقطتين هو اللي بيولّد التيار المدى، فالتيار تابع للمنسوب مش ظاهرة مستقلة.",
+      "quote": "Tides are produced in response to the gravitational attraction of the moon, sun, and (to a considerably smaller extent) all other celestial bodies.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-5-3a(1)(a) · p. II-5-5",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-5-5",
+        "image": "docs/quote-visual-evidence/v18-ch04-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.4.004 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.4.005",
+      "type": "number",
+      "title": "نص اليوم القمري: مدين وفاصل دقايق مش ساعة كاملة",
+      "body": "المد شبه اليومي بيعمل قمتين في اليوم الشمسي، والفاصل بين القمتين حوالي نص يوم قمري. الفاصل ده أطول من نص اليوم الشمسي، وعشان كده موعد المد بيتأخر كل يوم عن اليوم اللي قبله، والفرق ده هو اللي بيفسّر إزاحة المواعيد في جداول المد.",
+      "quote": "approximately two tides per solar day (referred to as semidiurnal), with a maximum tide occurring approximately every 12 hr 25 min",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-5-3a(1)(b) · p. II-5-6",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-5-6",
+        "image": "docs/quote-visual-evidence/v18-ch04-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.4.005 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.4.006",
+      "type": "concept",
+      "title": "تلات أنواع للمد: شبه يومي ويومي ومختلط",
+      "body": "التصنيف بيتحدد من شكل منحنى المنسوب في الموقع: قمتين متقاربتين في اليوم (شبه يومي)، قمة واحدة (يومي)، أو خليط بيتغيّر خلال الشهر القمري. المختلط بيجمع خصائص الاتنين، وممكن يتحوّل من يومي لشبه يومي في نفس السلسلة الزمنية.",
+      "quote": "Mixed tides exhibit characteristics of both semidiurnal and diurnal tides.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-5-3a(1)(b) · p. II-5-6",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-5-6",
+        "image": "docs/quote-visual-evidence/v18-ch04-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.4.006 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.4.007",
+      "type": "concept",
+      "title": "قوة توليد المد هي فرق القوة بين النقطة ومركز الأرض",
+      "body": "الجاذبية المطلقة مش هي اللي بتحرّك المية. اللي بيحرّكها هو الفرق بين القوة عند النقطة والقوة عند مركز الأرض، لأن الأرض كلها بتدور والقوة الطاردة متساوية على كل نقطة. الفرق ده بيعمل انتفاخين متقابلين، وده أساس نظرية المد.",
+      "quote": "This resultant force difference is the tide generating force, the force that causes the oceans to deform in order to balance the sum of external forces.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-5-3a(2)(e) · p. II-5-7",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-5-7",
+        "image": "docs/quote-visual-evidence/v18-ch04-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.4.007 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.4.008",
+      "type": "number",
+      "title": "الحضيض والأوج: فرق في المد يصل لخُمس القيمة",
+      "body": "بعد القمر عن الأرض بيتغيّر، وحد الجهد بيتناسب عكسيًا مع المسافة، فالمد في الحضيض أكبر منه في الأوج. الدليل بيحدد سقف الفرق بين الحالتين بنسبة مئوية، وده اللي بيدخل في اختيار فترة القياس قبل ما نأخد قيمة تصميم.",
+      "quote": "This difference may be as large as 20 percent.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-5-3a(3)(b) · p. II-5-8",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-5-8",
+        "image": "docs/quote-visual-evidence/v18-ch04-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.4.008 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.4.009",
+      "type": "number",
+      "title": "دورة الربيع والمحاق بتتكرر مرتين في الشهر القمري",
+      "body": "غلاف السعة اللي بيوصل القمم المتتالية بيطلع من حد أدنى لحد أقصى وبيرجع، والدورة الكاملة بتتكرر مرتين في الشهر القمري. الرقم ده هو اللي بيحدد مدة القياس المطلوبة لو عايزين تغطية كاملة للدورة.",
+      "quote": "This envelope of spring to neap occurs twice over a period of approximately 29 days.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-5-3a(3)(c) · p. II-5-8",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-5-8",
+        "image": "docs/quote-visual-evidence/v18-ch04-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.4.009 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.4.010",
+      "type": "concept",
+      "title": "الربيع في البدر والمحاق — والمحاق في التربيع",
+      "body": "المد الأكبر بيحصل لما الشمس والقمر على خط واحد مع الأرض، في البدر أو المحاق، لأن القوتين بتتجمعوا. المد الأصغر بيحصل في التربيع الأول والتالت، لما يكونوا متعامدين، فالقوتين بيخصموا من بعض.",
+      "quote": "Spring tides occur when the sun and moon are in alignment.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-5-3a(3)(d) · p. II-5-8",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-5-8",
+        "image": "docs/quote-visual-evidence/v18-ch04-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.4.010 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.4.011",
+      "type": "concept",
+      "title": "التفاوت اليومي: المدين المتتاليين مش متساويين",
+      "body": "في نفس الموقع، المدين المتتاليين بيختلفوا في الارتفاع، والفرق ده اسمه التفاوت اليومي. أصله هندسي: موقع الراصد بالنسبة لخط القمر والشمس بيخلي الانتفاخين مش متناظرين عليه، فبياخد من التاني أقل أو أكتر.",
+      "quote": "These differences are referred to as the diurnal inequality of the tide",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-5-3a(4)(a) · p. II-5-9",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-5-9",
+        "image": "docs/quote-visual-evidence/v18-ch04-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.4.011 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.4.012",
+      "type": "concept",
+      "title": "المدى هو الفرق بين مد وجزر متتاليين",
+      "body": "المدى تعريفه الفرق في المنسوب بين مد وجزر متتاليين، ولو اليوم فيه مدين مش متساويين بيبقى المدى بين الأعلى والأدنى. التعريف ده هو اللي بيدخل في حسابات الإطارات البحرية ومناسيب التصميم، مش المد المطلق.",
+      "quote": "TIDAL RANGE. The difference in height between consecutive high and low (or higher high and lower low) waters.",
+      "quote_form": "verbatim",
+      "source_ref": "CEM · Part II · §II-5-3c(18) · p. II-5-27",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-5-27",
+        "image": "docs/quote-visual-evidence/v18-ch04-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.4.012 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.4.013",
+      "type": "concept",
+      "title": "اليوم القمري أطول من اليوم الشمسي",
+      "body": "اليوم القمري هو الفترة بين مرورين متتاليين للقمر على نفس خط الطول، وهو أطول من اليوم الشمسي. عشان كده جدول المد مش بيتكرر كل يوم بنفس المواعيد، ولازم يتصحح كل يوم بفرق ثابت.",
+      "quote": "The time of the rotation of the earth with respect to the moon, or the interval between two successive upper transits of the moon over the meridian of a place",
+      "quote_form": "verbatim",
+      "source_ref": "CEM · Part II · §II-5-3c(16) · p. II-5-27",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-5-27",
+        "image": "docs/quote-visual-evidence/v18-ch04-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.4.013 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.4.014",
+      "type": "check",
+      "title": "من غير مرجع محدد الرقم مالوش معنى",
+      "body": "أي منسوب مية لازم يتقاس بالنسبة لمرجع معروف، وإلا الرقم مالوش دلالة فيزيائية. المرجع لازم يدّي عمق المية في الموقع، ويكون ثابت على المدى الطويل، عشان مشروع النهاردة يتقارن بمشروع بعد سنين.",
+      "quote": "Water level and its change with respect to time have to be measured relative to some specified elevation or datum in order to have a physical significance.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-5-4a · p. II-5-27",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-5-27",
+        "image": "docs/quote-visual-evidence/v18-ch04-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.4.014 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.4.015",
+      "type": "concept",
+      "title": "الاندفاع العاصفي مش مد — استجابة لإجهاد الريح والضغط",
+      "body": "الاندفاع العاصفي هو ارتفاع منسوب المية ردًا على إجهاد الريح على السطح ومجال الضغط المنخفض. بيتجمع مع المد، والجمع مش خطي، عشان كده منسوب التصميم بيتحسب من مكونات منفصلة بعدين بتتجمع بطرق مخصوصة.",
+      "quote": "A storm surge represents the water surface response to wind-induced surface shear stress and pressure fields.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-5-5a · p. II-5-38",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-5-38",
+        "image": "docs/quote-visual-evidence/v18-ch04-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.4.015 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.4.016",
+      "type": "concept",
+      "title": "السيش موجة واقفة في حوض شبه مغلق",
+      "body": "السيش تذبذب طويل الدور لمنسوب المية في حوض مغلق أو شبه مغلق، من دقايق في الميناء لساعات في البحيرات الكبيرة. الدور بيتحدد بشكل الحوض وعمقه، ولما إجهاد خارجي يجي قريب من الدور الطبيعي التذبذب بيتضخم وبيبقى خطر على المراكب في الميناء.",
+      "quote": "Seiches are standing waves or oscillations of the free surface of a body of water in a closed or semiclosed basin.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-5-6a · p. II-5-51",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-5-51",
+        "image": "docs/quote-visual-evidence/v18-ch04-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.4.016 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    }
+  ]
+}

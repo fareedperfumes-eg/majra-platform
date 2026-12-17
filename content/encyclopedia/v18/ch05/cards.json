@@ -1,0 +1,236 @@
+{
+  "volume": 18,
+  "chapter": "ch05",
+  "order": 5,
+  "kicker": "",
+  "title_ar": "التيارات الساحلية (وحدة 18-04) — هيدروديناميكا منطقة الكسر",
+  "title_en": "Surf Zone Hydrodynamics",
+  "count": 15,
+  "cards": [
+    {
+      "unit_id": "V18.5.001",
+      "type": "concept",
+      "title": "منطقة الكسر: من أول كسر الموجة لحد آخر صعود المياه",
+      "body": "الموجة بتزيد انحدارها وهي داخلة على العمق الضحل، ولما توصل لحد الانحدار الحرج بتكسر. منطقة الكسر هي الشريط من الحد البحري للكسر لحد أقصى صعود للمية على الشاطئ، وجواها الكسر هو العملية اللي بتحكم كل حاجة تانية.",
+      "quote": "The surf zone is the region extending from the seaward boundary of wave breaking to the limit of wave uprush.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-4-1a · p. II-4-1",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-4-1",
+        "image": "docs/quote-visual-evidence/v18-ch05-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.5.001 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.5.002",
+      "type": "concept",
+      "title": "الكسر بيستهلك الطاقة ويولّد التيارات ويرفع المنسوب",
+      "body": "الكسر مش نهاية الموجة، هو اللي بيفرّغ طاقتها. التفريغ ده بيظهر في تلات نتايج: فقدان طاقة، وتوليد تيارات قرب الشاطئ، وارتفاع في متوسط منسوب المية (الـsetup). التلاتة دول هما موضوع الفصل، وكل حساب تصميم ساحلي بيمشي عليهم بالترتيب.",
+      "quote": "the wave breaks, dissipating energy and inducing nearshore currents and an increase in mean water level",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-4-1a · p. II-4-1",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-4-1",
+        "image": "docs/quote-visual-evidence/v18-ch05-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.5.002 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.5.003",
+      "type": "concept",
+      "title": "أربع أنواع للكسر مش نوع واحد",
+      "body": "شكل الموجة وقت الكسر بيتصنّف لأربع حالات: مندلعة (spilling)، غاطسة (plunging)، منهارة (collapsing)، وزاحفة (surging). التصنيف مش ترف أكاديمي: كل نوع بيوزّع الطاقة والاضطراب بشكل مختلف، وده اللي بيحدد كفاءة نقل الرواسب وشكل القاع.",
+      "quote": "Wave breaking may be classified in four types (Galvin 1968): as spilling, plunging, collapsing, and surging",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-4-2a(1)(a) · p. II-4-1",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-4-1",
+        "image": "docs/quote-visual-evidence/v18-ch05-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.5.003 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.5.004",
+      "type": "concept",
+      "title": "معامل تشابه الشاطئ هو اللي بيختار نوع الكسر",
+      "body": "نوع الكسر بيتحدد بمعامل التشابه، وهو ميل الشاطئ مقسوم على جذر انحدار الموجة في المياه العميقة. المعامل ده بيجمع الميل والانحدار في رقم واحد، وكل ما يكبر الميل أو يقل انحدار الموجة بيتغيّر النوع من مندلع لزاحف.",
+      "quote": "Breaker type may be correlated to the surf similarity parameter",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-4-2a(1)(b) · p. II-4-1",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-4-1",
+        "image": "docs/quote-visual-evidence/v18-ch05-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.5.004 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.5.005",
+      "type": "concept",
+      "title": "المندلع بيحرّك الرواسب أقل من الغاطس",
+      "body": "الكسر المندلع قليل الاختلاف عن الموجة غير المكسورة، فبيولّد اضطراب أقل عند القاع، وبالتالي كفاءته في تعليق الرواسب أقل. الكسر الغاطس هو اللي بيعمل أعنف حركة موضعية، لأن القمة بتسقط كتيار حر وبتقدر تحفر خندق في القاع.",
+      "quote": "The most intense local fluid motions are produced by a plunging breaker.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-4-2a(1)(d) · p. II-4-3",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-4-3",
+        "image": "docs/quote-visual-evidence/v18-ch05-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.5.005 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.5.006",
+      "type": "mistake",
+      "title": "الموجة الضعيفة الانحدار بتعكس بدل ما تكسر",
+      "body": "مش كل موجة بتبوظ على الشاطئ. الموجات اللي انحدارها منخفض جدًا ممكن ماتكسرش أصلًا، وبترجع تنعكس وتعمل موجة واقفة. لو حسبت معامل الكسر على موجة زي دي، النتيجة بتطلع مضللة لأن الافتراض نفسه مش صحيح.",
+      "quote": "Extremely low steepness waves may not break, but instead reflect from the beach, forming a standing wave",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-4-2a(1)(c) · p. II-4-3",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-4-3",
+        "image": "docs/quote-visual-evidence/v18-ch05-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.5.006 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.5.007",
+      "type": "number",
+      "title": "حدود معامل عمق الكسر: من القيمة النظرية لضعفها",
+      "body": "على ميل بيقرب من الصفر، معامل عمق الكسر بيتحدد بالقيمة النظرية للموجة المنفردة. وعلى ميل شديد، الحد بيبقى ضعف القيمة دي، لأن الموجة المنعكسة بتتجمع مع الساقطة. الرقمين دول هما سقف ونهاية المدى اللي بيتحرك فيه المعامل.",
+      "quote": "For low steepness waves, the breaker index (Equation II-4-5) is bounded by the theoretical value of 0.78, as the beach slope approaches zero, and twice the theoretical value (sum of the incident and perfectly reflected component), or 1.56, as the beach slope approaches infinity.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-4-2a(3)(c) · p. II-4-4",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-4-4",
+        "image": "docs/quote-visual-evidence/v18-ch05-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.5.007 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.5.008",
+      "type": "number",
+      "title": "معامل الارتفاع عند الكسر عند كومار وجوجان",
+      "body": "علاقة شبه تجريبية من النظرية الخطية بتربط ارتفاع الموجة عند الكسر بالارتفاع غير المنكسر في العمق والطول الموجي. المعامل الرقمي فيها اتحدد من بيانات معملية وحقلية، ومكتوب صريح إنه تجريبي مش مشتق.",
+      "quote": "The coefficient 0.56 was determined empirically from laboratory and field data.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-4-2a(3)(e) · p. II-4-4",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-4-4",
+        "image": "docs/quote-visual-evidence/v18-ch05-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.5.008 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.5.009",
+      "type": "check",
+      "title": "الميل غير المنتظم: خد متوسط من نقطة الكسر لطول موجي للبحر",
+      "body": "معادلات معامل الكسر مبنية على ميل منتظم، والقاع الحقيقي مش كده. القاعدة العملية إنك تاخد متوسط الميل من نقطة الكسر لنقطة على بعد طول موجي للبحر. لو أخدت ميل الشاطئ الجاف أو ميل المنطقة الضحلة بس، الرقم بيطلع غلط.",
+      "quote": "For nonuniform beach slopes, the average bottom slope from the break point to a point one wavelength offshore should be used.",
+      "quote_form": "verbatim",
+      "source_ref": "CEM · Part II · §II-4-2a(3)(c) · p. II-4-4",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-4-4",
+        "image": "docs/quote-visual-evidence/v18-ch05-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.5.009 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.5.010",
+      "type": "concept",
+      "title": "الـsetup: ارتفاع متوسط المنسوب بفعل الموج",
+      "body": "الـsetup هو ارتفاع متوسط منسوب المية فوق المنسوب الساكن بسبب فعل الموج، مش موجة عالية عابرة. العمق الكلي في الحساب هو العمق الساكن زائد الـsetup، وأي حساب مناسيب تصميم ساحلي بيسيب الـsetup بره بيقلل المنسوب الفعلي.",
+      "quote": "Wave setup is the superelevation of mean water level caused by wave action",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-4-3a · p. II-4-12",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-4-12",
+        "image": "docs/quote-visual-evidence/v18-ch05-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.5.010 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.5.011",
+      "type": "number",
+      "title": "موجات تحت الجاذبية: طاقة كبيرة بدور طويل",
+      "body": "الموجات اللي دورها من تلاتين ثانية لعدة دقايق بتشيل جزء معتبر من طاقة منطقة الكسر، واسمها موجات تحت الجاذبية. على الشواطئ العاكسة بيسيطر الصعود بتردد الموج العادي، وعلى الشواطئ المبددة بتسيطر الموجات الطويلة دي.",
+      "quote": "Long wave motions with periods of 30 sec to several minutes often contribute a substantial portion of the surf zone energy.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-4-5a · p. II-4-19",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-4-19",
+        "image": "docs/quote-visual-evidence/v18-ch05-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.5.011 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.5.012",
+      "type": "concept",
+      "title": "التيار الطولي بيتولّد من تدرّج الزخم مش من الريح لوحده",
+      "body": "التيار الطولي بيجري موازي للشاطئ وأقوى ما يكون جوه منطقة الكسر. مصدره تدرّج في تدفق الزخم (إجهاد الإشعاع) بسبب تحلل الموجة الجاية بميل، ومركبة الريح الموازية بتضيف عليه. الريح لوحدها مش التفسير الكامل.",
+      "quote": "These currents are generated by gradients in momentum flux (radiation stress) due to the decay of obliquely incident waves and the longshore component of the wind.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-4-6b(1) · p. II-4-22",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-4-22",
+        "image": "docs/quote-visual-evidence/v18-ch05-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.5.012 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.5.013",
+      "type": "number",
+      "title": "سرعات التيار الطولي: عُشر متر عادي ومتر في العواصف",
+      "body": "التيار الطولي في الحالة العادية بطيء نسبيًا، لكن في العواصف بيتجاوز حد المتر في الثانية. الفرق ده هو اللي بيفرّق بين تيار بيحرّك حبيبات رمل وتيار بيشيل عوام وبيأثر على أعمال تحت المية.",
+      "quote": "Typically, longshore currents have mean values of 0.3 m/sec or less, but values exceeding 1 m/sec can occur in storms.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-4-6b(1) · p. II-4-22",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-4-22",
+        "image": "docs/quote-visual-evidence/v18-ch05-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.5.013 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.5.014",
+      "type": "concept",
+      "title": "تيار السحب: تلاتي الأبعاد ومغذّى من التيار الطولي",
+      "body": "تيارات السحب بتجري بحرًا من منطقة الكسر، وهي أضيق وأسرع من التيار الطولي وبتختلف عنها في إنها تلاتية الأبعاد. بتتغذى من تيارات طولية بتزيد من صفر بين سحبين لحد أقصى قبل ما تنعطف للبحر، وبتقدر تحفر القاع وتبقى خطر على العوم.",
+      "quote": "Rip currents, strong, narrow currents that flow seaward from the surf zone, are features of highly three-dimensional current patterns.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-4-6d(1) · p. II-4-26",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-4-26",
+        "image": "docs/quote-visual-evidence/v18-ch05-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.5.014 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.5.015",
+      "type": "concept",
+      "title": "اختلاف المنسوب على طول الشاطئ هو اللي بيعمل خلايا السحب",
+      "body": "لو ارتفاع الموج تغيّر على طول الشاطئ، الـsetup بيتغيّر معاه، والتدرّج الطولي ده بيدفع المية من منطقة المنسوب العالي للمنخفض. النتيجة خلايا دوران وسحب متباعدة بانتظام. مصادر الاختلاف: تقارب الموج على تضاريس القاع، أو حماية رأس بري أو حاجز، أو تداخل أمواج.",
+      "quote": "Rip currents and cell circulation can be generated by longshore variations in wave setup.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part II · §II-4-6d(2) · p. II-4-26",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. II-4-26",
+        "image": "docs/quote-visual-evidence/v18-ch05-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.5.015 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    }
+  ]
+}

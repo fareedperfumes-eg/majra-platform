@@ -22,8 +22,8 @@
     "mistake",
     "derived"
   ],
-  "chapter_count": 3,
-  "card_count": 41,
+  "chapter_count": 15,
+  "card_count": 194,
   "figures_dir": "figures/",
   "note": "المجلد البحري الثاني — مبني على Coastal Engineering Manual EM 1110-2-1100. الاستشهاد بالجزء والفصل والبند ورقم الصفحة المطبوع جوه ملف الفصل (p. II-1-x)، مش بصفحة الـPDF. النسخة من مرآة جامعية لملف USACE لأن publications.usace.army.mil بيرجّع 403؛ التحقق بعدد الصفحات والعنوان والبصمة sha256 في docs/library-manifest.csv.",
   "chapters": [
@@ -47,9 +47,187 @@
       "order": 3,
       "path": "ch03/",
       "file": "ch03/cards.json",
-      "title_ar": "تقدير الأمواج قرب الشاطئ (وحدة 18-03) — الانكسار والتموج",
+      "title_ar": "تقدير الأمواج قرب الشاطئ (وحدة 18-05) — الانكسار والتموج والحيود",
       "title_en": "Estimation of Nearshore Waves",
       "count": 13
+    },
+    {
+      "order": 4,
+      "path": "ch04/",
+      "file": "ch04/cards.json",
+      "title_ar": "المد والجزر (وحدة 18-03) — الأمواج الطويلة ومناسيب المياه",
+      "title_en": "Water Levels and Long Waves",
+      "count": 16
+    },
+    {
+      "order": 5,
+      "path": "ch05/",
+      "file": "ch05/cards.json",
+      "title_ar": "التيارات الساحلية (وحدة 18-04) — هيدروديناميكا منطقة الكسر",
+      "title_en": "Surf Zone Hydrodynamics",
+      "count": 15
+    },
+    {
+      "order": 6,
+      "path": "ch06/",
+      "file": "ch06/cards.json",
+      "title_ar": "نقل الرواسب الساحلية (وحدة 18-06) — النقل الطولي وصيغة CERC",
+      "title_en": "Longshore Sediment Transport",
+      "count": 13
+    },
+    {
+      "order": 7,
+      "path": "ch07/",
+      "file": "ch07/cards.json",
+      "title_ar": "هيدروليكا الموانئ (وحدة 18-11) — الحيود ومعامل Kd والنفاذية والانعكاس",
+      "title_en": "Harbor Hydrodynamics",
+      "count": 17
+    },
+    {
+      "order": 8,
+      "path": "ch08/",
+      "file": "ch08/cards.json",
+      "title_ar": "التآكل والترسيب (وحدة 18-07) — الرواسب المتماسكة",
+      "title_en": "Erosion, Transport, and Deposition of Cohesive Sediments",
+      "count": 12
+    },
+    {
+      "order": 9,
+      "path": "ch09/",
+      "file": "ch09/cards.json",
+      "title_ar": "حواجز الأمواج Breakwaters (وحدة 18-08) — الأنواع والوظائف وأنماط الفشل",
+      "title_en": "Types and Functions of Coastal Structures",
+      "count": 13
+    },
+    {
+      "order": 10,
+      "path": "ch10/",
+      "file": "ch10/cards.json",
+      "title_ar": "الحوائط البحرية Seawalls (وحدة 18-09) — الوظائف والنحر قدام المنشأ",
+      "title_en": "Seawalls and Shore-Parallel Structures",
+      "count": 11
+    },
+    {
+      "order": 11,
+      "path": "ch11/",
+      "file": "ch11/cards.json",
+      "title_ar": "منشآت حماية الشواطئ (وحدة 18-10) — الحواجز القريبة وتغذية الشاطئ",
+      "title_en": "Shore Protection Projects",
+      "count": 11
+    },
+    {
+      "order": 12,
+      "path": "ch12/",
+      "file": "ch12/cards.json",
+      "title_ar": "أحواض الموانئ والمداخل (وحدة 18-12) — هيدروديناميكا المداخل الملاحية",
+      "title_en": "Hydrodynamics of Tidal Inlets",
+      "count": 11
+    },
+    {
+      "order": 13,
+      "path": "ch13/",
+      "file": "ch13/cards.json",
+      "title_ar": "المنشآت الساحلية (وحدة 18-13) — أساسيات التصميم والاستجابات الهيدروليكية",
+      "title_en": "Fundamentals of Design",
+      "count": 12
+    },
+    {
+      "order": 14,
+      "path": "ch14/",
+      "file": "ch14/cards.json",
+      "title_ar": "الفيضانات الساحلية وارتفاع مستوى البحر (وحدة 18-14) — الاندفاع العاصفي والمناسيب المتطرفة",
+      "title_en": "Coastal Flooding and Sea-Level Rise",
+      "count": 13
+    },
+    {
+      "order": 15,
+      "path": "ch15/",
+      "file": "ch15/cards.json",
+      "title_ar": "الاستدامة والتكيّف المناخي (وحدة 18-15) — التزام ارتفاع البحر وحدود التكيّف",
+      "title_en": "Sustainability and Climate Adaptation",
+      "count": 9
     }
-  ]
+  ],
+  "source_copies": {
+    "note": "نسخ المصادر اللي اشتغلت عليها فصول ch04–ch15 (١٧ ديسمبر ٢٠٢٦). المكتبة على ديسك الوكيل مش موجودة في بيئة الكتابة، فالنسخ دي نُزّلت من مرايا عامة بعد مطابقة عدد الصفحات مع صفوف docs/library-manifest.csv. كل اقتباس في الفصول دي اتأكد بالعين على صورة الصفحة (verified_by = page_image) مع شريط الفوليو.",
+    "copies": [
+      {
+        "doc": "CEM Part II Ch-03",
+        "pages": 45,
+        "sha256_16": "a4de25a71534905e",
+        "mirror": "msi.taltech.ee/~juri.elken/CEM_Part-II_Chap-3.pdf",
+        "printed_offset": 4
+      },
+      {
+        "doc": "CEM Part II Ch-04",
+        "pages": 42,
+        "sha256_16": "b17c825ad18d66db",
+        "mirror": "pdhonline.com/courses/c772/Part-II-Chap_4entire.pdf",
+        "printed_offset": 2
+      },
+      {
+        "doc": "CEM Part II Ch-05",
+        "pages": 76,
+        "sha256_16": "8aeb5f2947f0f796",
+        "mirror": "pdhonline.com/courses/c772/Part-II-Chap_5entire.pdf",
+        "printed_offset": 5
+      },
+      {
+        "doc": "CEM Part II Ch-06",
+        "pages": 79,
+        "sha256_16": "6abe6c687c0a4f83",
+        "mirror": "pdhonline.com/courses/c772/Part-II-Chap_6entire.pdf",
+        "printed_offset": 6
+      },
+      {
+        "doc": "CEM Part II Ch-07",
+        "pages": 97,
+        "sha256_16": "719108e2a0053019",
+        "mirror": "pdhonline.com/courses/c772/Part-II-Chap_7entire.pdf",
+        "printed_offset": 6
+      },
+      {
+        "doc": "CEM Part III Ch-02",
+        "pages": 119,
+        "sha256_16": "cedc2a046d0d8d80",
+        "mirror": "pdhonline.com/courses/c773/Part-III-Chap_2entire.pdf",
+        "printed_offset": 6
+      },
+      {
+        "doc": "CEM Part III Ch-05",
+        "pages": 67,
+        "sha256_16": "c2f25c6833a31f7d",
+        "mirror": "pdhonline.com/courses/c773/Part-III-Chap_5entire.pdf",
+        "printed_offset": 5
+      },
+      {
+        "doc": "CEM Part VI Ch-02 (Change 3, 28 Sep 11)",
+        "pages": 64,
+        "sha256_16": "e784bbec3b8f6307",
+        "mirror": "pdhonline.com/courses/c598/Part%20VI%20Chap%202.pdf",
+        "printed_offset": 8
+      },
+      {
+        "doc": "CEM Part VI Ch-05 (Change 3, 28 Sep 11)",
+        "pages": 379,
+        "sha256_16": "c258797dd7fd8c4d",
+        "mirror": "pdhonline.com/courses/c598/Part%20VI%20Chap%205.pdf",
+        "printed_offset": 16
+      },
+      {
+        "doc": "CEM Part V Ch-03",
+        "pages": 116,
+        "sha256_16": "df0e10e68dfb6043",
+        "mirror": "pdhonline.com/courses/c774/Part-V-Chap_3entire.pdf",
+        "printed_offset": 6
+      },
+      {
+        "doc": "IPCC AR6 WG1 Ch-09",
+        "pages": 152,
+        "sha256_16": "610dc22ad6485389",
+        "mirror": "ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_Chapter09.pdf",
+        "printed_offset": 1210
+      }
+    ]
+  }
 }

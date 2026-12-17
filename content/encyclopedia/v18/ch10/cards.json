@@ -1,0 +1,176 @@
+{
+  "volume": 18,
+  "chapter": "ch10",
+  "order": 10,
+  "kicker": "",
+  "title_ar": "الحوائط البحرية Seawalls (وحدة 18-09) — الوظائف والنحر قدام المنشأ",
+  "title_en": "Seawalls and Shore-Parallel Structures",
+  "count": 11,
+  "cards": [
+    {
+      "unit_id": "V18.10.001",
+      "type": "concept",
+      "title": "الحائط البحري منشأة على الشاطئ هدفها منع التطاير والغرق",
+      "body": "الحائط البحري بيتعرف بوظيفته: منع أو تقليل تطاير المية وغرق الأرض والمنشآت اللي وراه بسبب العواصف والموج. يعني هو حماية للظهير، مش منشأة لتهدئة البحر، والفرق ده بيحدد كل تفاصيله.",
+      "quote": "Seawalls are onshore structures with the principal function of preventing or alleviating overtopping and flooding of the land and the structures behind due to storm surges and waves.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part VI · §VI-2-1b(1) · p. VI-2-1",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. VI-2-1",
+        "image": "docs/quote-visual-evidence/v18-ch10-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.10.001 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.10.002",
+      "type": "concept",
+      "title": "الحائط بيتقفل على امتداد الساحل كتقوية لقطاع الشاطئ",
+      "body": "الحائط بيتبني موازي للساحل كتقوية لجزء من قطاع الشاطئ، عشان يحمي كورنيش أو طريق أو بيوت واقعة قدام حرف الشاطئ الطبيعي. لما يحتاج يبرز من القطاع الطبيعي، لازم يتحسب إنه بيغيّر القطاع نفسه مش بس بيحميه.",
+      "quote": "Seawalls are built parallel to the shoreline as a reinforcement of a part of the coastal profile.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part VI · §VI-2-1b(1) · p. VI-2-1",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. VI-2-1",
+        "image": "docs/quote-visual-evidence/v18-ch10-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.10.002 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.10.003",
+      "type": "mistake",
+      "title": "الحائط بيوقف تآكل وراه وبيزوّد تآكل قدامه",
+      "body": "الحائط ممكن يوقف أو يقلل تآكل القطاع اللي وراه، لكن في أغلب الحالات تآكل القاع قدامه بيزيد بسبب الانعكاس الأعلى اللي بيعمله. يعني الحل بيحل مشكلة وبيخلق مشكلة تانية في نفس المكان، وعلى مقربة من الأساس.",
+      "quote": "erosion of the seabed immediately in front of the structure will in most cases be enhanced due to increased wave reflection caused by the seawall",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part VI · §VI-2-1b(2) · p. VI-2-1",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. VI-2-1",
+        "image": "docs/quote-visual-evidence/v18-ch10-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.10.003 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.10.004",
+      "type": "concept",
+      "title": "القاع بيستوى أكتر حدة فبتوصل موج أكبر للمنشأة",
+      "body": "زيادة التآكل قدام الحائط بتخلي ميل القاع أشد، والقاع الأشد بيسيب موج أكبر توصل للمنشأة. النتيجة حلقة: انعكاس أكتر، تآكل أكتر، موج أكبر، وحمل أكبر على نفس المنشأة.",
+      "quote": "This results in a steeper seabed profile, which subsequently allows larger waves to reach the structure.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part VI · §VI-2-1b(2) · p. VI-2-1",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. VI-2-1",
+        "image": "docs/quote-visual-evidence/v18-ch10-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.10.004 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.10.005",
+      "type": "check",
+      "title": "خطر الحائط الحقيقي في أساسه: نحر القدم",
+      "body": "الحائط بيتعرض لعدم استقرار بسبب نحر القاع عند قدمه، وكمان بسبب زيادة ضرب الموج والصعود والتطاير. عشان كده التحقق من استقرار القدم هو أول بند في تقييم أي حائط قائم، قبل أي حساب للقمة.",
+      "quote": "seawalls are in danger of instability caused by erosion of the seabed at the toe of the structure",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part VI · §VI-2-1b(2) · p. VI-2-1",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. VI-2-1",
+        "image": "docs/quote-visual-evidence/v18-ch10-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.10.005 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.10.006",
+      "type": "concept",
+      "title": "الحائط لوحده مش كفاية: لازم تحكم في الشاطئ معاه",
+      "body": "بسبب حساسية القدم للنحر، الحوائط البحرية بتتستخدم عادة مع نظام تحكم في الشاطئ زي الحواجز والتغذية بالرمل. الاستثناء حالة القاع الصخري المستقر أو حالة يكون فيها التآكل المستقبلي محدود ومحسوب في التصميم.",
+      "quote": "seawalls are often used together with some system of beach control such as groins and beach nourishment",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part VI · §VI-2-1b(2) · p. VI-2-1",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. VI-2-1",
+        "image": "docs/quote-visual-evidence/v18-ch10-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.10.006 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.10.007",
+      "type": "concept",
+      "title": "الجسر البحري (dike) هدفه منع الغرق مش منع التآكل",
+      "body": "الجسر البحري منشأة على الشاطئ وظيفتها الأساسية حماية الأراضي المنخفضة من الغرق. بيتبني عادة ككومة من مواد ناعمة بميل لطيف ناحية البحر لتقليل الصعود، وسطحه بيتغلف بالنجيلة أو الأسفلت أو الحجر أو البلاطات.",
+      "quote": "Sea dikes are onshore structures with the principal function of protecting low-lying areas against flooding.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part VI · §VI-2-1a · p. VI-2-1",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. VI-2-1",
+        "image": "docs/quote-visual-evidence/v18-ch10-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.10.007 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.10.008",
+      "type": "concept",
+      "title": "التغليف (revetment) بيحمي الساحل من التآكل",
+      "body": "التغليف منشأة على الشاطئ وظيفتها حماية خط الساحل من التآكل، وبتتكوّن من كسوة حجر أو خرسانة أو أسفلت بتدرّع قطاع الشاطئ الطبيعي المائل. الفرق عن الحائط إنه مش بيوقف التطاير كوظيفة أساسية، هو بيحمي السطح نفسه.",
+      "quote": "Revetments are onshore structures with the principal function of protecting the shoreline from erosion.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part VI · §VI-2-1c · p. VI-2-1",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. VI-2-1",
+        "image": "docs/quote-visual-evidence/v18-ch10-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.10.008 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.10.009",
+      "type": "concept",
+      "title": "الحائط الساند (bulkhead) بيحجز التربة مش الموج",
+      "body": "الحائط الساند بيتعرف بحجز التربة ومنع انزلاق الأرض، وحماية الظهير من الغرق بتبقى وظيفة تانية. بيتبني كمنشأة حجز ترابية، وفي أغلب الحالات كحائط رأسي مثبت بشدادات، وأشهر استخداماته أرصفة الرباط في الموانئ والمراين.",
+      "quote": "Bulkheads are built as soil retaining structures",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part VI · §VI-2-1d · p. VI-2-2",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. VI-2-2",
+        "image": "docs/quote-visual-evidence/v18-ch10-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.10.009 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.10.010",
+      "type": "concept",
+      "title": "الحاجز (groin) بيوقف النقل مش بيوقف الموج",
+      "body": "الحاجز بيتعمل لتثبيت قطاع شاطئ ضد الفقد الطولي للرمل، وهو بيشتغل بس لو فيه نقل طولي. تأثيره المباشر إنه بيقفل مسار الرمل: تراكم فوقه ونحر تحته، والنتيجة شكل منشاري للشاطئ داخل مجال الحواجز.",
+      "quote": "The effect of a single groin is accretion of beach material on the updrift side and erosion on the downdrift side",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part VI · §VI-2-1e(1) · p. VI-2-3",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. VI-2-3",
+        "image": "docs/quote-visual-evidence/v18-ch10-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.10.010 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.10.011",
+      "type": "check",
+      "title": "آخر حاجز في المجال: محتاج انتقال تدريجي",
+      "body": "لأن النحر المتوقع تحت آخر حاجز في المجال، القاعدة إنك تعمل قطاع انتقال بحواجز أقصر تدريجيًا. من غير الانتقال ده، النحر بيتركز في مسافة قصيرة وبيكبر لحد ما يحتاج تدخل بحائط أو تغذية.",
+      "quote": "Because of the potential for erosion of the beach downdrift of the last groin in the field, a transition section of progressively shorter groins may be provided",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part VI · §VI-2-1e(3) · p. VI-2-3",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. VI-2-3",
+        "image": "docs/quote-visual-evidence/v18-ch10-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.10.011 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    }
+  ]
+}

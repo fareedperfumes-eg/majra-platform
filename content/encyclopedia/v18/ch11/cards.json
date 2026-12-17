@@ -1,0 +1,176 @@
+{
+  "volume": 18,
+  "chapter": "ch11",
+  "order": 11,
+  "kicker": "",
+  "title_ar": "منشآت حماية الشواطئ (وحدة 18-10) — الحواجز القريبة وتغذية الشاطئ",
+  "title_en": "Shore Protection Projects",
+  "count": 11,
+  "cards": [
+    {
+      "unit_id": "V18.11.001",
+      "type": "concept",
+      "title": "حواجز الأمواج القريبة: منشآت منفصلة موازية للساحل",
+      "body": "حاجز الأمواج القريب منشأة منفصلة عن الشاطئ وموازية له في الغالب، بتقلل الطاقة اللي بتوصل للمنطقة المحمية. وظيفته زي الحاجز الطبيعي أو الريسيف: بيبدد الطاقة، فبيبطّأ النقل الطولي وبيخلق ترسيب وبروز في الشاطئ وراه.",
+      "quote": "Nearshore breakwaters are detached, generally shore-parallel structures that reduce the amount of wave energy reaching a protected area.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part V · §V-3-3d(1) · p. V-3-43",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. V-3-43",
+        "image": "docs/quote-visual-evidence/v18-ch11-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.11.001 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.11.002",
+      "type": "concept",
+      "title": "البروز (salient) والوصلة (tombolo) نتيجتين مختلفتين",
+      "body": "لو الترسيب ورا الحاجز ما وصلش للشاطئ، النتيجة بروز في الشاطئ والنقل الطولي بيكمل ورا الحاجز. لو الشاطئ اتوصل بالحاجز، النتيجة وصلة ترابية بتقطع النقل الطولي تمامًا، وده فرق تصميمي كبير مش تفصيلة.",
+      "quote": "The tombolo blocks normal, longshore sediment transport behind the structure.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part V · §V-3-3d(1)(a) · p. V-3-43",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. V-3-43",
+        "image": "docs/quote-visual-evidence/v18-ch11-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.11.002 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.11.003",
+      "type": "concept",
+      "title": "أهداف منظومة الحواجز القريبة مرتبة",
+      "body": "الهدف الأساسي من المنظومة بيتبلور في حاجات محددة: إطالة عمر مشروع تغذية بالرمل، حماية الظهير من أضرار العواصف، توفير شاطئ عريض للترفيه، وإنشاء أو تثبيت مناطق رطبة. تحديد الهدف الأول بيحدد المسافات والأطوال.",
+      "quote": "Increase the fill life (longevity) of a beach-fill project.",
+      "quote_form": "short_item",
+      "source_ref": "CEM · Part V · §V-3-3d(1)(b) · p. V-3-43",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. V-3-43",
+        "image": "docs/quote-visual-evidence/v18-ch11-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.11.003 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.11.004",
+      "type": "check",
+      "title": "الأثر على الشاطئ التحتي لازم يتقلل بالتصميم",
+      "body": "الآثار السلبية على الشواطئ الواقعة تحت الحاجز لازم تتقلل بدراسة أثر المنظومة على النقل الطولي. القاعدة دي بتتحول لقرار في المسافات والأطوال والفتحات، مش توصية عامة في التقرير.",
+      "quote": "adverse effects on downdrift beaches should be minimized by consideration of the impact on longshore sediment transport",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part V · §V-3-3d(1)(c) · p. V-3-43",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. V-3-43",
+        "image": "docs/quote-visual-evidence/v18-ch11-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.11.004 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.11.005",
+      "type": "concept",
+      "title": "الحائط بيحمي الأرض مش الشاطئ",
+      "body": "الحائط أو التغليف مش منشأة لحماية الشاطئ، هو بيحمي المنطقة اللي ورا الشاطئ. التفرقة دي هي أصل معظم الجدل حوالين الحوائط، لأن الناس بتقيس نجاحه بوجود شاطئ قدامه وهو مااتصممش أصلاً عشان كده.",
+      "quote": "These structures are not intended to protect the beach, but areas landward from the beach.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part V · §V-3-2c(1)(b) · p. V-3-28",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. V-3-28",
+        "image": "docs/quote-visual-evidence/v18-ch11-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.11.005 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.11.006",
+      "type": "concept",
+      "title": "التدريع بيدي نقطة ثابتة بتوضح التآكل",
+      "body": "التدريع بيعمل نقطة مرجعية ثابتة على الشاطئ، والتآكل اللي كان موجود أصلاً بيبقى أوضح للعين. ده بيفسّر جزء من الإحساس إن الحائط هو اللي بيسبّب التآكل: هو مش بيسببه، هو بيخلي الأثر مرئي ومقيس.",
+      "quote": "Armoring provides a nonmoving reference point on the beach to make the existing, historic erosion more noticeable.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part V · §V-3-2c(1)(b) · p. V-3-28",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. V-3-28",
+        "image": "docs/quote-visual-evidence/v18-ch11-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.11.006 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.11.007",
+      "type": "concept",
+      "title": "الطريق اللي على الشاطئ بيعمل نفس النقطة الثابتة",
+      "body": "لما الطريق بيتحط على الشاطئ، بيتحول لخط مرجعي ثابت، والمسافة بين الشاطئ والطريق بتقل مع الوقت. مفيش حد بيقول إن الطريق بيدمّر الشاطئ، لكن نفس المنطق بيتقال على الحائط، وده تناقض في الحكم مش في الفيزياء.",
+      "quote": "When man enters the picture by constructing a road on the shore, he establishes a fixed reference line.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part V · §V-3-2c(1)(b) · p. V-3-28",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. V-3-28",
+        "image": "docs/quote-visual-evidence/v18-ch11-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.11.007 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.11.008",
+      "type": "concept",
+      "title": "مصطلح الحائط هنا شامل: حوائط وتغليف وحواجز ساندة",
+      "body": "في الفصل، كلمة حائط بحري بتتقال على أي تدريع بيصلّب خط الساحل عند موضع ثابت، فبتشمل الحواجط الساندة والتغليف. الوحدة دي مهمة لأن أحكام الأداء بتتطبق على العيلة كلها مش على نوع واحد.",
+      "quote": "The term seawall herein means any type of coastal armoring that hardens the shoreline to a fixed position, hence, also applies to bulkheads and revetments.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part V · §V-3-2c · p. V-3-28",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. V-3-28",
+        "image": "docs/quote-visual-evidence/v18-ch11-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.11.008 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.11.009",
+      "type": "concept",
+      "title": "الجزر الحاجزة نظام متحرك مش جسم ثابت",
+      "body": "الجزر الحاجزة بيُفهم إنها بتزحف ناحية البر بحجم ثابت مع ارتفاع البحر، لكن النموذج ده محل خلاف علمي. الأدلة الطبقية والنماذج البديلة بتبيّن إن تكوين المداخل والعمليات المحلية بتنقل كميات أكبر بكتير على المدى الطويل.",
+      "quote": "barrier islands are commonly perceived to migrate landward with constant volume as sea level rise continues",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part V · §V-3-2c(1)(a) · p. V-3-28",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. V-3-28",
+        "image": "docs/quote-visual-evidence/v18-ch11-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.11.009 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.11.010",
+      "type": "number",
+      "title": "قاعدة برون: كل ملّيمتر ارتفاع يقابله تراجع بالسنتيمترات",
+      "body": "قاعدة برون بتربط ارتفاع منسوب البحر بمعدل تراجع خط الشاطئ، والنسبة اللي في الفصل بتدي مدى واسع للتراجع. الرقم ده بيستخدم كمؤشر أولي على مقاييس زمن جيولوجي، مش كتوقع سنة بسنة.",
+      "quote": "Using the Bruun (1962) rule, a 1-2 mm/year rise in sea level translates to about 0.05-0.2m/year shoreline retreat rate.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part V · §V-3-2c(1)(a) · p. V-3-28",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. V-3-28",
+        "image": "docs/quote-visual-evidence/v18-ch11-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.11.010 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.11.011",
+      "type": "check",
+      "title": "الوصلة المترسبة محتاجة تكريك دوري",
+      "body": "لما الترسيب ورا الحاجز يوصل لتكوين وصلة، النقل الطولي بيتقطع والرمل بيتحبس. عشان كده في مشاريع قائمة بيبقى فيه تكريك دوري لمنع تكوين الوصلة، وده بند تشغيلي ثابت في التكلفة مش استثناء.",
+      "quote": "Periodic dredging is needed to prevent tombolo formation.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part V · §V-3-3d(1)(a) · p. V-3-43",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. V-3-43",
+        "image": "docs/quote-visual-evidence/v18-ch11-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.11.011 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    }
+  ]
+}

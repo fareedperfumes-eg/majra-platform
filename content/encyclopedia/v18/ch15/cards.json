@@ -1,0 +1,146 @@
+{
+  "volume": 18,
+  "chapter": "ch15",
+  "order": 15,
+  "kicker": "",
+  "title_ar": "الاستدامة والتكيّف المناخي (وحدة 18-15) — التزام ارتفاع البحر وحدود التكيّف",
+  "title_en": "Sustainability and Climate Adaptation",
+  "count": 9,
+  "cards": [
+    {
+      "unit_id": "V18.15.001",
+      "type": "concept",
+      "title": "ارتفاع البحر في القرن العشرين أسرع من أي قرن قبله بآلاف السنين",
+      "body": "التقرير بيحط ارتفاع منسوب البحر في سياق طويل: القرن العشرين شاف ارتفاع أسرع من أي قرن قبله على مدى تلات آلاف سنة، والتسارع مستمر من آخر الستينات. السياق ده هو اللي بيمنع التعامل مع الارتفاع كتغيّر موسمي أو محلي.",
+      "quote": "Global mean sea level (GMSL) rose faster in the 20th century than in any prior century over the last three millennia",
+      "quote_form": "long_sentence",
+      "source_ref": "كود 118 · IPCC AR6 WG1 Ch.9 · §9.6.3 · ص 1216",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "ص 1216",
+        "image": "docs/quote-visual-evidence/v18-ch15-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.15.001 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.15.002",
+      "type": "concept",
+      "title": "ما بعد نهاية القرن: البحر هيفضل مرتفع لآلاف السنين",
+      "body": "حتى بعد سنة 2100، منسوب البحر هيفضل يزيد لقرون بسبب استمرار امتصاص المحيط العميق للحرارة وفقدان كتلة من صفائح جرينلاند وأنتاركتيكا. والأهم إنه هيفضل مرتفع لآلاف السنين، يعني ما فيهاش رجوع للمنسوب القديم في أفق أي مشروع.",
+      "quote": "Beyond 2100, GMSL will continue to rise for centuries due to continuing deep-ocean heat uptake and mass loss of the Greenland and Antarctic ice sheets, and will remain elevated for thousands of years",
+      "quote_form": "long_sentence",
+      "source_ref": "كود 118 · IPCC AR6 WG1 Ch.9 · §9.6.3 · ص 1217",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "ص 1217",
+        "image": "docs/quote-visual-evidence/v18-ch15-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.15.002 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.15.003",
+      "type": "concept",
+      "title": "تسخين المحيط العميق غير رجعي على مدى قرون",
+      "body": "حرارة المحيط العميق بتتغير ببطء شديد، والتقرير بيقول إن التسخين غير رجعي على مدى قرون لآلاف السنين بثقة عالية جدًا. ده اللي بيفسّر ليه وقف الانبعاثات مش بيرجّع المنسوب، وإنما بيوقف الزيادة الإضافية بس.",
+      "quote": "the warming is irreversible over centuries to millennia",
+      "quote_form": "long_sentence",
+      "source_ref": "كود 118 · IPCC AR6 WG1 Ch.9 · §9.2.3 · ص 1214",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "ص 1214",
+        "image": "docs/quote-visual-evidence/v18-ch15-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.15.003 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.15.004",
+      "type": "concept",
+      "title": "حرارة المحيط هتزيد لقرون حتى لو الانبعاثات وقفت",
+      "body": "محتوى حرارة المحيط هيفضل يزيد لقرون بسبب بطء زمن استجابة المحيط، وحتى بعد وقف انبعاثات الغازات الدفيئة الزيادة مستمرة. النتيجة إن التمدد الحراري — وبالتالي منسوب البحر — بيكمل بعد ما السبب يتوقف.",
+      "quote": "global OHC (and global mean thermosteric sea level) will continue to rise for centuries",
+      "quote_form": "long_sentence",
+      "source_ref": "كود 118 · IPCC AR6 WG1 Ch.9 · §9.4.1 · ص 1233",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "ص 1233",
+        "image": "docs/quote-visual-evidence/v18-ch15-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.15.004 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.15.005",
+      "type": "number",
+      "title": "الالتزام طويل المدى بيتقاس مقابل ذروة الاحترار",
+      "body": "الالتزام في منسوب البحر بيتقاس بذروة الاحترار مش بمسار الانبعاثات: أرقام التقرير بتدي مدى بالأمتار لكل مستوى ذروة. الأرقام دي بتتضاعف تقريبًا مع كل درجة زيادة، وده اللي بيخلي هدف الاحترار قرار ساحلي مش بيئي بس.",
+      "quote": "both studies show a 2000-year GMSL commitment of about 2–6 m for peak warming of about 2°C, 4–10 m for 3°C, 12–16 m for 4°C, and 19–22 m for 5°C",
+      "quote_form": "long_sentence",
+      "source_ref": "كود 118 · IPCC AR6 WG1 Ch.9 · §9.6.3 · ص 1306",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "ص 1306",
+        "image": "docs/quote-visual-evidence/v18-ch15-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.15.005 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.15.006",
+      "type": "check",
+      "title": "الالتزام بيستمر بعد الألفين سنة",
+      "body": "الالتزام مش بيقف عند الألفين سنة: التقرير بيقول إن الارتفاع بيكمل بعدها، وبيدي رقم التزام لعشرة آلاف سنة عند ذروة احترار منخفضة. في التخطيط الساحلي ده معناه إن أفق التقييم لازم يكون أطول من عمر المنشأة بكتير.",
+      "quote": "GMSL rise continues after 2000 years, leading to a 10,000-year commitment of about 6–7 m for 1.5°C of peak warming",
+      "quote_form": "long_sentence",
+      "source_ref": "كود 118 · IPCC AR6 WG1 Ch.9 · §9.6.3 · ص 1306",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "ص 1306",
+        "image": "docs/quote-visual-evidence/v18-ch15-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.15.006 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.15.007",
+      "type": "concept",
+      "title": "ذوبان الصفائح لو استمر بيبقى غير رجعي على مقياس البشر",
+      "body": "لو ذوبان الصفائح الجليدية استمر لفترة كافية، بيبقى فعليًا غير رجعي على المقاييس الزمنية البشرية، وارتفاع البحر الناتج عنه كذلك. الجملة دي هي الأساس اللي بيتحط عليه قرار التكيّف: التأخير في الخفض مش بيتعوّض لاحقًا بنفس السهولة.",
+      "quote": "If the current melting of these ice sheets continues for long enough, it becomes effectively irreversible on human time scales, as does the sea level rise caused by that melting.",
+      "quote_form": "long_sentence",
+      "source_ref": "كود 118 · IPCC AR6 WG1 Ch.9 · Box 9.4 · ص 1316",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "ص 1316",
+        "image": "docs/quote-visual-evidence/v18-ch15-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.15.007 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.15.008",
+      "type": "concept",
+      "title": "النشاط البشري هو السبب الغالب من السبعينات",
+      "body": "من سنة 1970 على الأقل، النشاط البشري هو السبب الغالب في ارتفاع متوسط منسوب البحر العالمي، وهيفضل كذلك لقرون جاية. الإسناد ده مهم لأنه بيحوّل السؤال من «هل بيتغيّر؟» لـ«إزاي نصمّم على أساسه؟».",
+      "quote": "since at least 1970, human activities have been the dominant cause of global average sea level rise, and they will continue to be for centuries into the future",
+      "quote_form": "long_sentence",
+      "source_ref": "كود 118 · IPCC AR6 WG1 Ch.9 · Box 9.4 · ص 1318",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "ص 1318",
+        "image": "docs/quote-visual-evidence/v18-ch15-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.15.008 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.15.009",
+      "type": "check",
+      "title": "الالتزام المناخي التاريخي كان فجوة في التقارير السابقة",
+      "body": "التقرير بيذكر إن التقريرين السابقين ما ناقشوش الالتزام في منسوب البحر المرتبط بالانبعاثات التاريخية. الفجوة دي هي اللي بتخلّي أرقام الالتزام الجديدة مهمة: هي أول تقدير يربط اللي اتحرق فعلاً بالمنسوب اللي جاي.",
+      "quote": "Neither AR5 nor SROCC discussed the sea level commitment associated with historical emissions.",
+      "quote_form": "long_sentence",
+      "source_ref": "كود 118 · IPCC AR6 WG1 Ch.9 · §9.6.3 · ص 1305",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "ص 1305",
+        "image": "docs/quote-visual-evidence/v18-ch15-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.15.009 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    }
+  ]
+}

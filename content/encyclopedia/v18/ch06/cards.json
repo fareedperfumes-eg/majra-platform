@@ -1,0 +1,206 @@
+{
+  "volume": 18,
+  "chapter": "ch06",
+  "order": 6,
+  "kicker": "",
+  "title_ar": "نقل الرواسب الساحلية (وحدة 18-06) — النقل الطولي وصيغة CERC",
+  "title_en": "Longshore Sediment Transport",
+  "count": 13,
+  "cards": [
+    {
+      "unit_id": "V18.6.001",
+      "type": "concept",
+      "title": "النقل الطولي هو اللي بيحدد الشاطئ بيكبر ولا بيتآكل",
+      "body": "حركة الرمل على طول الساحل هي العملية اللي بتحكم شكل الشاطئ على المدى الطويل، وأهم من إعادة توزيع الرمل الموضعي حوالين الحواجز. الفصل بيعرّفها كنقل جوه منطقة الكسر وفي اتجاه موازي للساحل، وبيعتبرها من أهم العمليات اللي بتحدد إذا كان الساحل بيتآكل أو بيتراكم أو ثابت.",
+      "quote": "the longshore sediment transport rate, which is defined to occur primarily within the surf zone, directed parallel to the coast",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part III · §III-2-1a(1) · p. III-2-1",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. III-2-1",
+        "image": "docs/quote-visual-evidence/v18-ch06-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.6.001 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.6.002",
+      "type": "concept",
+      "title": "المحرّك: كسر مائل والتيار الطولي اللي بيولّده",
+      "body": "الموجات اللي بتكسر بميل على الساحل هي المصدر الأساسي للنقل الطولي، مش خلايا الدوران. خلايا الدوران بتعمل إعادة توزيع محلي، لكن الكسر المائل بيولّد تيار طولي بيجري على مسافة طويلة من الشاطئ، والتيار ده هو اللي بيشيل الرمل معاه.",
+      "quote": "More important to the longshore movement of sediments are waves breaking obliquely to the coast and the longshore currents they generate",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part III · §III-2-1a(2) · p. III-2-1",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. III-2-1",
+        "image": "docs/quote-visual-evidence/v18-ch06-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.6.002 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.6.003",
+      "type": "mistake",
+      "title": "أي حاجز بيقطع النقل: تراكم فوق وتآكل تحت",
+      "body": "لما تحط حاجز أو لسان بحري بيمنع مرور الرمل، النتيجة مش محايدة: الشاطئ فوق الحاجز بيتراكم واللي تحته بيتآكل. ده مش أثر جانبي نادر، هو النتيجة المتوقعة لأي منشأة بتقطع النقل الطولي، وبيأثر على الشواطئ والمداخل الملاحية المجاورة.",
+      "quote": "In the case of a jetty, the result is a buildup of the beach along the updrift side of the structure and an erosion of the beach downdrift of the structure.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part III · §III-2-1a(2) · p. III-2-1",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. III-2-1",
+        "image": "docs/quote-visual-evidence/v18-ch06-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.6.003 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.6.004",
+      "type": "concept",
+      "title": "صافي النقل وإجمالي النقل رقمين مختلفين",
+      "body": "الصافي هو حصيلة اليمين والشمال على سنة، والإجمالي هو مجموع المقادير بغض النظر عن الاتجاه. ممكن موقع يكون إجمالي نقله ضخم وصافيه صفر تقريبًا، وكل رقم بيخدم قرار مختلف: الإجمالي للترسيب في القنوات، والصافي للمقارنة بين جنبي حاجز.",
+      "quote": "The net longshore sediment transport rate is therefore directed right and positive if",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part III · §III-2-2a · p. III-2-3",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. III-2-3",
+        "image": "docs/quote-visual-evidence/v18-ch06-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.6.004 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.6.005",
+      "type": "concept",
+      "title": "وضعين للنقل: عالق وقاعي",
+      "body": "الرمل بيتحرك بطريقتين: عالق فوق القاع بفعل الدوامات، أو قاعي قريب من القاع بالتدحرج والقفز. التفرقة مفهومية أكتر منها قياسية، لأن فصل الوضعين على شاطئ حقيقي صعب جدًا، والخلاف العلمي على نسبتهما لسه قائم.",
+      "quote": "A distinction is made between two modes of sediment transport: suspended sediment transport, in which sediment is carried above the bottom by the turbulent eddies of the water, and bed-load sediment transport, in which the grains remain close to the bed and move by rolling and saltating.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part III · §III-2-2b(1) · p. III-2-3",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. III-2-3",
+        "image": "docs/quote-visual-evidence/v18-ch06-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.6.005 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.6.006",
+      "type": "number",
+      "title": "على الشواطئ المبددة الموجات الطويلة بتعلّق رمل أكتر",
+      "body": "تركيز الرمل العالق بيقل مع الارتفاع عن القاع، وأعلى تركيز عند منطقة الكسر والصعود. على الشاطئ المبدد، اللي بيفرّغ كل طاقة الموج، الموجات الطويلة الدور بتعلّق رمل أكتر بمرات من الموجات القصيرة، وده اللي بيفسّر نقل أكبر على الشواطئ دي.",
+      "quote": "For dissipative beaches, the suspension concentrations due to long-period (low-frequency) waves have been measured as 3 to 4 times larger than those associated with the short-period high-frequency incident waves",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part III · §III-2-2b(2) · p. III-2-3",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. III-2-3",
+        "image": "docs/quote-visual-evidence/v18-ch06-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.6.006 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.6.007",
+      "type": "check",
+      "title": "أقرب قياس للنقل الكلي هو الحصر عند منشأة",
+      "body": "القياس المباشر للنقل الطولي صعب، والطريقة اللي بتقرّب من الكمية الكلية هي حصر الرمل المتراكم عند حاجز أو حوض ترسيب، أو قياس تجاوز الرمل عند مدخل. الطريقة دي بتغطي القاعي والعالق مع بعض وبتدي متوسط طويل المدى، مش لحظة واحدة.",
+      "quote": "Longshore sediment transport estimates using impoundment are believed to come closest to yielding total quantities (i.e., the bed load plus suspended load transport)",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part III · §III-2-2c(1)(a) · p. III-2-3",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. III-2-3",
+        "image": "docs/quote-visual-evidence/v18-ch06-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.6.007 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.6.008",
+      "type": "concept",
+      "title": "طريقة تدفق الطاقة: النقل بيتناسب مع مركبة الطاقة الطولية",
+      "body": "الطريقة الأشهر بتربط معدل النقل بمكوّن تدفق طاقة الموجة في اتجاه الساحل، اللي بيتحسب من طاقة الموجة عند خط الكسر وسرعة المجموعة وزاوية الكسر. المعادلة دي هي أصل صيغة CERC اللي بتتستخدم في التصميم من عقود.",
+      "quote": "The potential longshore sediment transport rate, dependent on an available quantity of littoral material, is most commonly correlated with the so-called longshore component of wave energy flux or power",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part III · §III-2-3a(2)(a) · p. III-2-10",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. III-2-10",
+        "image": "docs/quote-visual-evidence/v18-ch06-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.6.008 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.6.009",
+      "type": "concept",
+      "title": "معامل K مش ثابت: بيتغيّر مع الحبيبات وشكل الكسر",
+      "body": "المعامل التجريبي في صيغة CERC هو نقطة الضعف فيها: مش رقم كوني. البيانات بتبيّن إنه بيزيد مع معامل تشابه الشاطئ، وإن علاقته بحجم الحبيبات لسه مش مفهومة كويس، فالقيم المتوقعة ممكن تختلف كتير عن قيمة موقع معين.",
+      "quote": "These data suggest that the value of K increases with increasing value of the surf similarity parameter",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part III · §III-2-3a(4)(a) · p. III-2-14",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. III-2-14",
+        "image": "docs/quote-visual-evidence/v18-ch06-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.6.009 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.6.010",
+      "type": "number",
+      "title": "مدى البيانات اللي بُنيت عليه علاقات المعامل",
+      "body": "أغلب علاقات معامل النقل مبنية على شواطئ رملية كثافتها زي الكوارتز وبمدى محدود من أحجام الحبيبات وارتفاعات الموج. الخروج بره المدى ده مش خطأ حسابي، هو استخدام علاقة في منطقة ماتغطّتش ببيانات.",
+      "quote": "Longshore sand transport data presented in Figure III-2-4 represent beaches with quartz-density grain sizes ranging from ~0.2 mm to 1.0 mm, and wave heights ranging from 0.5 to 2.0 m.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part III · §III-2-3a(3)(a) · p. III-2-13",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. III-2-13",
+        "image": "docs/quote-visual-evidence/v18-ch06-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.6.010 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.6.011",
+      "type": "example",
+      "title": "مثال محلول: حساب المعامل بعدين معدل النقل",
+      "body": "المثال بياخد موجة كاسرة على شاطئ رملي، ويحسب أول حاجة معامل النقل من علاقة بيلارد اللي فيها الزاوية وسرعة السقوط، وبعدين يستخدم المعامل ده في معادلة النقل لحساب المعدل الحجمي. الترتيب ده هو المطلوب في أي حساب: المعامل الأول، وبعده المعدل.",
+      "quote": "Determine the K parameter for use at a site using Bailard's (1984) and del Valle, Medina, and Losada's (1993) relationships, then calculate the potential volumetric longshore transport rate along the beach using each K value.",
+      "quote_form": "verbatim",
+      "source_ref": "CEM · Part III · §III-2-3 (Example Problem III-2-1) · p. III-2-16",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. III-2-16",
+        "image": "docs/quote-visual-evidence/v18-ch06-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.6.011 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.6.012",
+      "type": "check",
+      "title": "المخبر بيقلل النقل — متاخدش منه رقم تصميم",
+      "body": "قياسات النقل الطولي في المعمل بتطلع أقل من الحقيقة بفعل تأثيرات المقياس، وكمان بتحتاج تغذية رمل مستمرة فوق التيار عشان تشتغل. عشان كده أرقام المعمل بتتستخدم للفهم والمقارنة، مش كرقم تصميم لموقع حقيقي.",
+      "quote": "Laboratory measurement of longshore sediment transport is generally thought to underestimate prototype transport rates, primarily because of scale effects.",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part III · §III-2-2c · p. III-2-3",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. III-2-3",
+        "image": "docs/quote-visual-evidence/v18-ch06-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.6.012 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    },
+    {
+      "unit_id": "V18.6.013",
+      "type": "concept",
+      "title": "النقل ممكن يتحصر في المداخل والأخوار",
+      "body": "مش المنشآت بس اللي بتقطع النقل: المداخل والأخوار البحرية والوديان المغمورة بتقدر تحصر الرمل وتشيله من النظام. النتيجة إن الرصيد على طول الساحل مش مغلق، ولازم تحسب المصادر والمصارف قبل ما تحسب التآكل.",
+      "quote": "This longshore movement of beach sediments is of particular importance in that the transport can either be interrupted by the construction of jetties and breakwaters",
+      "quote_form": "long_sentence",
+      "source_ref": "CEM · Part III · §III-2-1a(2) · p. III-2-1",
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "p. III-2-1",
+        "image": "docs/quote-visual-evidence/v18-ch06-quotes.jpg",
+        "note": "ورقة الأدلة دي فيها كل اقتباسات الفصل: صف V18.6.013 هو قصّ سطر الاقتباس من رندر 200dpi للصفحة المستشهد بها، وتحته شريط الفوليو المطبوع على نفس الصفحة"
+      }
+    }
+  ]
+}
