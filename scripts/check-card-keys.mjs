@@ -30,6 +30,8 @@ const SCHEMA = {
   quote_form: "صيغة الاقتباس",
   verify_quote: "اقتباس للتحقق",
   quote_verified_visual: "الإعفاء البصري {note, page, image}",
+  source_file_state: "حالة ملف المصدر على جهاز المنصة: on_disk · not_on_disk (قرار المالك ١٧ ديسمبر ٢٠٢٦)",
+  source_file_note: "نص توضيحي لمصدر مش على القرص — الصورة دليل والمصدر مش متاح للتأكيد",
   gap_reason: "سبب الفجوة المعلنة — مقروء للقارئ، مع verified_by=gap (١٧ ديسمبر ٢٠٢٦)",
   quote_kind: "نوع الاقتباس: original · supporting · supporting-partial — ١٧ ديسمبر ٢٠٢٦",
   ref: "المرجع المختصر",
