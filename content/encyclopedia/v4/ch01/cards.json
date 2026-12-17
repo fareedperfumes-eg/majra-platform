@@ -10,7 +10,7 @@
       "body": "الباب الرابع يقسّم تحلية المياه بالأغشية إلى ست تقنيات، ولكل واحدة اسم عربي واختصار إنجليزي: التناضح العكسي (RO) · الترشيح الفائق (UF) · الترشيح النانو (NF) · الترشيح الدقيق (MF) · التناضح الأمامي (FO) · الأقطاب الكهربائية (ED). الترتيب في الكتاب هو ترتيب العرض، وليس ترتيب دقة الفصل: الدقة تُقرأ من اسم كل تقنية لا من رقمها.",
       "source_ref": "كود 04 · ص 37",
       "quote_form": "verbatim",
-      "verified_by": "page_image",
+      "verified_by": "unverified",
       "quote_verified_visual": {
         "page": "37",
         "image": "docs/quote-visual-evidence/04-desal-p37.png",
@@ -27,7 +27,7 @@
       "body": "التناضح العكسي عملية نزع الماء من المياه المالحة بالتدفق تحت ضغط عبر غشاء شبه نفاذ. التعريف مبني على ثلاثة عناصر معًا: ضغط مسلَّط · غشاء شبه نفاذ · ماء يمر ومِلح لا يمر. غياب أي عنصر يُخرج العملية من التعريف.",
       "source_ref": "كود 04 · ص 37",
       "quote_form": "verbatim",
-      "verified_by": "page_image",
+      "verified_by": "unverified",
       "quote_verified_visual": {
         "page": "37",
         "image": "docs/quote-visual-evidence/04-desal-p37.png",
@@ -44,7 +44,7 @@
       "body": "قبل أي ضغط مسلَّط، الماء يتحرك من المحلول الأقل ملوحة إلى الأكثر ملوحة. هذا اتجاه طبيعي، والتناضح العكسي سمّي عكسيًا لأنه يعكسه بالضغط.",
       "source_ref": "كود 04 · ص 37",
       "quote_form": "verbatim",
-      "verified_by": "page_image",
+      "verified_by": "unverified",
       "quote_verified_visual": {
         "page": "37",
         "image": "docs/quote-visual-evidence/04-desal-p37.png",
@@ -61,7 +61,7 @@
       "body": "«شبه نفاذ» لا تعني نصف نفاذ. تعني: منفذ لجزيئات الماء، غير قابل للاختراق للأيونات المذابة والملوثات الأخرى. هذا التعريف هو الذي يجعل الفصل ممكنًا أصلًا.",
       "source_ref": "كود 04 · ص 37",
       "quote_form": "verbatim",
-      "verified_by": "page_image",
+      "verified_by": "unverified",
       "quote_verified_visual": {
         "page": "37",
         "image": "docs/quote-visual-evidence/04-desal-p37.png",
@@ -78,7 +78,7 @@
       "body": "الكتاب يذكر أن المياه تُضخ لمجموعة الأغشية بضغط 70 بارًا، وأن الأغشية في هذا المثال من مواد سليلوزية تسمح بمرور المياه قليلة الملوحة دون عالية الملوحة. الرقم لمثال في الكتاب، وليس قاعدة تصميم عامة.",
       "source_ref": "كود 04 · ص 37",
       "quote_form": "verbatim",
-      "verified_by": "page_image",
+      "verified_by": "unverified",
       "quote_verified_visual": {
         "page": "37",
         "image": "docs/quote-visual-evidence/04-desal-p37.png",
@@ -95,7 +95,7 @@
       "body": "عند ضغط مساوٍ للضغط الأسموزي يتوقف السريان. فوقه يرتفع الجهد الكيميائي للسائل فيحدث تدفق عكسي من المحلول الملحي إلى الأقل ملوحة. هذا هو التناضح العكسي: الفرق بين ضغطين لا غشاء سحري.",
       "source_ref": "كود 04 · ص 37",
       "quote_form": "verbatim",
-      "verified_by": "page_image",
+      "verified_by": "unverified",
       "quote_verified_visual": {
         "page": "37",
         "image": "docs/quote-visual-evidence/04-desal-p37.png",
@@ -112,7 +112,7 @@
       "body": "الكتاب يقدّر فعالية التناضح العكسي في التخلص من الأملاح بأكثر من 99٪، ويضيف أن الأغشية تخلص أيضًا البكتيريا والجراثيم والعناصر الضارة. النسبة وصف للفعالية في الكتاب، ولا تُقرأ كضمان لأي وحدة بعينها.",
       "source_ref": "كود 04 · ص 37",
       "quote_form": "verbatim",
-      "verified_by": "page_image",
+      "verified_by": "unverified",
       "quote_verified_visual": {
         "page": "37",
         "image": "docs/quote-visual-evidence/04-desal-p37.png",
@@ -129,7 +129,7 @@
       "body": "جزء من مياه التغذية يُصرَّف دون أن يمر عبر الغشاء. بدون هذا التخلص تزداد ملوحة الماء المتبقي باستمرار، فتزيد الملوحة والترسبات والضغط الأسموزي عبر الأغشية. التصريف ليس هدرًا، هو شرط تشغيل.",
       "source_ref": "كود 04 · ص 38",
       "quote_form": "verbatim",
-      "verified_by": "page_image",
+      "verified_by": "unverified",
       "quote_verified_visual": {
         "page": "38",
         "image": "docs/quote-visual-evidence/04-desal-p38.png",
@@ -146,7 +146,7 @@
       "body": "الغازات غير الشديدة التأين وذات الوزن الجزيئي المنخفض لا تُحتجز بالغشاء، فثاني أكسيد الكربون والأكسجين يمران. من يطلب إزالة الغازات يحتاج خطوة معالجة أخرى، لا غشاء أعلى كفاءة.",
       "source_ref": "كود 04 · ص 38",
       "quote_form": "verbatim",
-      "verified_by": "page_image",
+      "verified_by": "unverified",
       "quote_verified_visual": {
         "page": "38",
         "image": "docs/quote-visual-evidence/04-desal-p38.png",
@@ -163,7 +163,7 @@
       "body": "الكتاب يذكر استخلاص المياه المحلاة بنسبة 25٪ من المياه المالحة المستعملة. أي أن ثلاثة أرباع مياه التغذية تخرج مركزة. النسبة لمثال في الكتاب، ونسبة الاستخلاص الفعلية تُحسب من تصميم الوحدة.",
       "source_ref": "كود 04 · ص 38",
       "quote_form": "verbatim",
-      "verified_by": "page_image",
+      "verified_by": "unverified",
       "quote_verified_visual": {
         "page": "38",
         "image": "docs/quote-visual-evidence/04-desal-p38.png",
@@ -180,7 +180,7 @@
       "body": "الكتاب يرتّب العملية في أربع مراحل: معالجة مسبقة، ثم طلمبات ضغط عالي، ثم نظام الأغشية، ثم معالجة لاحقة. الترتيب ليس تنظيميًا: كل مرحلة تحمي التي بعدها، ولذلك لا تُقدَّم أو تُؤخَّر.",
       "source_ref": "كود 04 · ص 39",
       "quote_form": "verbatim",
-      "verified_by": "page_image",
+      "verified_by": "unverified",
       "quote_verified_visual": {
         "page": "39",
         "image": "docs/quote-visual-evidence/04-desal-p39.png",
@@ -197,7 +197,7 @@
       "body": "مياه المنتج من RO تحتاج معالجة لاحقة قبل الشرب. إعادة التمعدن ترفع القلوية (pH) والعسر (Hardness)، والنتيجة استقرار الماء. ماء منزوع الأملاح بلا هذه الخطوة ماء غير مستقر.",
       "source_ref": "كود 04 · ص 39",
       "quote_form": "verbatim",
-      "verified_by": "page_image",
+      "verified_by": "unverified",
       "quote_verified_visual": {
         "page": "39",
         "image": "docs/quote-visual-evidence/04-desal-p39.png",
@@ -214,7 +214,7 @@
       "body": "مقاوم تكون القشور (Anti Scalant) يُحقن قبل دخول المياه إلى المحطة، والغرض المعلن في الكتاب: منع الترسبات وتكوين القشور داخل أنابيب المكثفات أو المبادلات الحرارية.",
       "source_ref": "كود 04 · ص 40",
       "quote_form": "verbatim",
-      "verified_by": "page_image",
+      "verified_by": "unverified",
       "quote_verified_visual": {
         "page": "40",
         "image": "docs/quote-visual-evidence/04-desal-p40.png",
@@ -231,7 +231,7 @@
       "body": "الكلور يُحقن في المعالجة المسبقة، ثم يجب إزالته قبل الأغشية. الوسيلتان المذكورتان: حقن صوديوم ميتا باي سلفيت (SBS) أو استخدام الكربون المنشط المحبب.",
       "source_ref": "كود 04 · ص 40",
       "quote_form": "verbatim",
-      "verified_by": "page_image",
+      "verified_by": "unverified",
       "quote_verified_visual": {
         "page": "40",
         "image": "docs/quote-visual-evidence/04-desal-p40.png",
@@ -248,7 +248,7 @@
       "body": "المياه تخرج من حوض الترسيب إلى المرشحات الرملية، ثم مرشحات ترابية دياتومية لإزالة الطمي والجزيئات الدقيقة، ثم مرشح خرطوشة قبل الأغشية مباشرة كدخم خلفي. كل مرحلة تلتقط ما فات التي قبلها.",
       "source_ref": "كود 04 · ص 40",
       "quote_form": "verbatim",
-      "verified_by": "page_image",
+      "verified_by": "unverified",
       "quote_verified_visual": {
         "page": "40",
         "image": "docs/quote-visual-evidence/04-desal-p40.png",
@@ -265,7 +265,7 @@
       "body": "الكتاب يحدد الأس الهيدروجيني pH بين 5,5 و6,5، ويعلل ذلك بأنه يساعد في نظافة الأغشية ومنع انسدادها. النطاق هنا لضبط التغذية، لا لمعالجة المنتج.",
       "source_ref": "كود 04 · ص 40",
       "quote_form": "verbatim",
-      "verified_by": "page_image",
+      "verified_by": "unverified",
       "quote_verified_visual": {
         "page": "40",
         "image": "docs/quote-visual-evidence/04-desal-p40.png",

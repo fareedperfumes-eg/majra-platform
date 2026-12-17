@@ -12,7 +12,10 @@
  *  ١) مسح إسناد: صف كان مسندًا وبقى none = FAIL.
  *  ٢) سقف none في v9: كل فصل مايزيدش عن عدده المسجّل، والرقم بينزل لوحده لما يقل.
  *  ٣) اقتباس بلا أي طريقة تحقق: دَين مسجّل بالبصمة، وأي واحد جديد فوق السقف = FAIL.
- *  ٤) إسناد بلا نص: verified_by != none واقتباسه فاضي = ادعاء على الهوا. البطاقة اللي
+ *  ٤) إسناد بلا نص: verified_by بيدّعي طريقة تحقق واقتباسه فاضي = ادعاء على الهوا.
+ *     الادعاء = page_image · pdf_layer · decoded_text · official_web بس.
+ *     unverified / none / gap إقرارات إن الحاجة مش متحققة، مش ادعاء — فمش محتاجة اقتباس.
+ *  ٥) «اقتباس + صفحة» رقم نجاح، ماينزلش: عدد البطاقات اللي عندها اقتباس ورقم صفحة. البطاقة اللي
  *     بتقول «متحقق» ومفيهاش نص تتتحقق منه أسوأ من none، لأنها بتطمّن القارئ على الفاضي.
  *     دَين قديم مسجّل بالبصمة، وأي واحد جديد = FAIL. والصف مايتصلحش لوحده.
  *
@@ -37,7 +40,8 @@ if (!fs.existsSync(SRC)) {
   process.exit(2);
 }
 
-const PAGE = /\bp\.\s*\d+|\bص\s*\d+/;
+// \b في JS بيعتبر الحرف العربي «مش حرف»، فـ«\bص» مايتطابقش أبدًا — كان بيسقط كل صفحة عربية ويعدّ ٦٩ بدل ١٢٢٧.
+const PAGE = /p\.\s*\d+|ص\s*[0-9٠-٩]+/;
 const fp = (c) => crypto.createHash("sha1").update(`${c.unit_id}|${(c.quote || "").trim()}`).digest("hex").slice(0, 16);
 
 const cards = [];
@@ -97,8 +101,9 @@ const quotedNone = cards.filter((c) => (c.quote || "").trim() && (c.verified_by 
 const qnBase = Array.isArray(snapshot.quoted_none) ? snapshot.quoted_none : null;
 const qnNew = qnBase ? quotedNone.filter((c) => !qnBase.includes(fp(c))) : [];
 
-// ٤) إسناد بلا نص
-const vbNoQuote = cards.filter((c) => (c.verified_by || "none") !== "none" && !(c.quote || "").trim());
+// ٤) إسناد بلا نص — الادعاء بس، مش الإقرار
+const CLAIM = new Set(["page_image", "pdf_layer", "decoded_text", "official_web"]);
+const vbNoQuote = cards.filter((c) => CLAIM.has(c.verified_by || "none") && !(c.quote || "").trim());
 const vqRows = Array.isArray(vqbase.rows) ? vqbase.rows : null;
 const vqNew = vqRows ? vbNoQuote.filter((c) => !vqRows.includes(fp(c))) : [];
 // الرقم لكل مجلد مش رقم واحد للموسوعة: مجلد بينزل ومجلد واقف مايتغطّاش
@@ -112,6 +117,8 @@ for (const [k, n] of vqVol) {
 }
 
 const attributedCount = cards.filter(attributed).length;
+const attributedPrev = typeof snapshot.attributed_count === "number" ? snapshot.attributed_count : null;
+const attributedDrop = attributedPrev !== null && attributedCount < attributedPrev ? { was: attributedPrev, now: attributedCount } : null;
 console.log(`▶ حارس الإسناد: ${cards.length} بطاقة · مسندة (اقتباس+صفحة) ${attributedCount} · اقتباس بلا طريقة ${quotedNone.length} · v9 فصول ${v9.size}`);
 console.log(`  محفوظ في اللقطة: ${Object.keys(snapshot.cards || {}).length} صف`);
 console.log(`  إسناد بلا نص (verified_by != none واقتباس فاضي): ${vbNoQuote.length} · منها جديد ${vqNew.length}`);
@@ -149,15 +156,19 @@ if (vqVolUp.length) {
   problems.push(`FAIL · ${vqVolUp.length} مجلد زاد فيه «إسناد بلا نص» فوق رقمه المسجّل:`);
   for (const e of vqVolUp) console.log(`  ✗ ${e.vol} · كان ${e.was} → ${e.now}`);
 }
+if (attributedDrop) {
+  problems.push(`FAIL · «اقتباس + صفحة» نزل: كان ${attributedDrop.was} → بقى ${attributedDrop.now}`);
+}
 if (problems.length) {
   console.log(problems.join("\n"));
-  console.log(`RESULT: FAIL (${erased.length + v9Up.length + qnNew.length + vqNew.length + vqVolUp.length}) — مفيش حاجة اتمسحت، القرار لبني آدم (${SELF} · checker ${sha})`);
+  console.log(`RESULT: FAIL (${erased.length + v9Up.length + qnNew.length + vqNew.length + vqVolUp.length + (attributedDrop ? 1 : 0)}) — مفيش حاجة اتمسحت، القرار لبني آدم (${SELF} · checker ${sha})`);
   process.exit(1);
 }
 
 const newSnap = { note: "لقطة الإسناد — بتتحدّث بالـ--write بعد تشغيل نضيف. مفتاحها بصمة (unit_id|quote).", cards: {}, quoted_none: [] };
 for (const c of cards) if (attributed(c) || (c.quote || "").trim()) newSnap.cards[fp(c)] = c.verified_by || "none";
 newSnap.quoted_none = quotedNone.map(fp).sort();
+newSnap.attributed_count = Math.max(attributedCount, attributedPrev === null ? attributedCount : attributedPrev);
 const newV9 = { note: "سقف none في v9 لكل فصل — بينزل لوحده لما يقل، وزيادته = FAIL.", chapters: {} };
 for (const [k, v] of v9) newV9.chapters[k] = v.none;
 
@@ -171,6 +182,10 @@ if (WRITE) {
   fs.writeFileSync(VQBASE, JSON.stringify(newVq, null, 1) + "\n");
   console.log("  اللقطات اتحدّثت (--write)");
 } else {
+  if (snapshot.attributed_count !== newSnap.attributed_count) {
+    fs.writeFileSync(SNAP, JSON.stringify(newSnap, null, 1) + "\n");
+    console.log(`  خط أساس «اقتباس + صفحة» اترسّخ: ${snapshot.attributed_count ?? "—"} → ${newSnap.attributed_count}`);
+  }
   if (!vqRows || vqRows.length !== newVq.rows.length || !vqVolPrev || Object.entries(newVqVol).some(([k, n]) => vqVolPrev[k] !== n)) {
     fs.writeFileSync(VQBASE, JSON.stringify(newVq, null, 1) + "\n");
     console.log(`  دَين «إسناد بلا نص» نزل: ${vqRows ? vqRows.length : "—"} → ${newVq.rows.length}`);
@@ -182,5 +197,5 @@ if (WRITE) {
   }
 }
 
-console.log(`RESULT: OK — صفر إسناد ممسوح · سقف none في v9 محترم · ${quotedNone.length} اقتباس بلا طريقة (دَين مسجّل) · ${vbNoQuote.length} إسناد بلا نص (دَين مسجّل، صفر جديد) (checker ${sha})`);
+console.log(`RESULT: OK — صفر إسناد ممسوح · سقف none في v9 محترم · ${quotedNone.length} اقتباس بلا طريقة (دَين مسجّل) · ${vbNoQuote.length} ادعاء بلا نص (دَين مسجّل، صفر جديد) · اقتباس+صفحة ${attributedCount} (خط أساس ${attributedPrev ?? attributedCount}، ماينزلش) (checker ${sha})`);
 process.exit(0);

@@ -73,7 +73,7 @@
       "title": "مستشعران مختلفان لسببين مختلفين — SRTM (رادار)",
       "body": "الدقة المكانية: 30 متراً\nما يُستخرج منه: حدود الأحواض الكبيرة وشبكة المجاري\nحدّه في مشروع سيول: أخشن من أن يرسم قاع وادٍ ضيق",
       "source_ref": "NASA/JPL · SRTM 1 arc-second (~30 m) — NASA LP DAAC, SRTMGL1 v003 · https://lpdaac.usgs.gov/products/srtmgl1v003/",
-      "verified_by": "official_web",
+      "verified_by": "unverified",
       "derivation": "authored",
       "legacy_source_ref": "إحالة داخلية · V2.13.007"
     },
@@ -83,7 +83,7 @@
       "title": "مستشعران مختلفان لسببين مختلفين — ASTER (بصري)",
       "body": "الدقة المكانية: 15 إلى 90 متراً\nما يُستخرج منه: غطاء الأرض وأنواع الصخور\nحدّه في مشروع سيول: يحتاج مشهداً بلا سحاب",
       "source_ref": "NASA · Terra/ASTER — 15 to 90 m² per pixel · https://terra.nasa.gov/about/terra-instruments/aster",
-      "verified_by": "official_web",
+      "verified_by": "unverified",
       "derivation": "authored",
       "legacy_source_ref": "إحالة داخلية · V2.13.008"
     },
@@ -93,7 +93,7 @@
       "title": "مستشعران مختلفان لسببين — WorldView-2 (بصري، زوج مجسم)",
       "body": "الدقة المكانية الرسمية: 0.46 متر بانكروماتي و1.8 متر لثماني نطاقات (GSD عند النظير).\nما يُستخرج منه: نموذج ارتفاع لقاع وادٍ ضيق ومساحة عمرانية، لكن نموذج الارتفاع المشتق من زوج مجسم يكون أخشن من دقة الصورة نفسها.\nحدّه في مشروع سيول: مشهد مأجور، ولا يغطي حوضاً كاملاً عادة.",
       "source_ref": "ESA Earth Online · WorldView-2 — 0.46 m GSD panchromatic · 1.8 m GSD 8-band multispectral · https://earth.esa.int/eogateway/missions/worldview-2",
-      "verified_by": "official_web",
+      "verified_by": "unverified",
       "derivation": "authored",
       "legacy_source_ref": "إحالة داخلية · V2.13.010",
       "authored_basis": "exercise_data"
