@@ -58374,6 +58374,16 @@
    "quote": "is actually the drawdown in the pumping well",
    "quote_kind": "original",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.064.jpg"
+  },
+  {
+   "id": "V9.5.111",
+   "type": "mistake",
+   "title": "عامل التسرب المركّب بين طبقتين حاجزتين",
+   "body": "لما يكون الخزان محصورًا بين طبقتين حاجزتين (فوق وتحت)، القيمة المفترضة لـ M′ قد تكون خاطئة، وقد يستحيل فصل مساهمة كل خزان. في الحالة دي عامل التسرب المحسوب يطلع قيمة مركبة للطبقتين معًا، لا قيمة الطبقة التي تهمك وحدها.",
+   "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 268",
+   "quote": "If the aquifer is overlain and underlain by other aquifers from which it is separated by confining layers, the assumed M′ value may be erroneous, and it may be impossible to separate the contribution from each aquifer. Then, the leakage factor computed is a combined value of both layers.",
+   "quote_kind": "original",
+   "visual_image": "quote-visual-evidence/v9-ch05/V9.5.072.jpg"
   }
  ],
  "9/ch06": [
