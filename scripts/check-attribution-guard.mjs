@@ -43,6 +43,7 @@ if (!fs.existsSync(SRC)) {
 
 // \b في JS بيعتبر الحرف العربي «مش حرف»، فـ«\bص» مايتطابقش أبدًا — كان بيسقط كل صفحة عربية ويعدّ ٦٩ بدل ١٢٢٧.
 const PAGE = /p\.\s*\d+|ص\s*[0-9٠-٩]+/;
+const CLAIM_FULL = new Set(["page_image", "pdf_layer", "decoded_text", "official_web"]);
 const fp = (c) => crypto.createHash("sha1").update(`${c.unit_id}|${(c.quote || "").trim()}`).digest("hex").slice(0, 16);
 
 const cards = [];
@@ -69,10 +70,11 @@ const snapshot = fs.existsSync(SNAP) ? JSON.parse(fs.readFileSync(SNAP, "utf8"))
 const v9base = fs.existsSync(V9BASE) ? JSON.parse(fs.readFileSync(V9BASE, "utf8")) : { chapters: {} };
 const vqbase = fs.existsSync(VQBASE) ? JSON.parse(fs.readFileSync(VQBASE, "utf8")) : { rows: null };
 
-const attributed = (c) => {
-  const vb = c.verified_by || "none";
-  return vb !== "none" && !!(c.quote || "").trim() && PAGE.test(c.source_ref || "");
-};
+// مقياسان: «اقتباس + مرجع صفحة» (نص وصفحة بأي verified_by غير none) و«إسناد متحقق» (بالقيم الأربعة بس)
+const hasQuoteAndPage = (c) =>
+  (c.verified_by || "none") !== "none" && !!(c.quote || "").trim() && PAGE.test(c.source_ref || "");
+const isVerifiedAttribution = (c) =>
+  CLAIM_FULL.has(c.verified_by || "none") && !!(c.quote || "").trim() && PAGE.test(c.source_ref || "");
 
 // ١) مسح إسناد
 const erased = [];
@@ -120,12 +122,17 @@ for (const [k, n] of vqVol) {
 // ٦) نوع الاقتباس
 const badKind = cards.filter((c) => c.quote_kind && !["original", "supporting", "supporting-partial"].includes(String(c.quote_kind)));
 const supNoQuote = cards.filter((c) => String(c.quote_kind || "").startsWith("supporting") && !(c.quote || "").trim());
-const attributedCount = cards.filter(attributed).length;
+const attributedCount = cards.filter(hasQuoteAndPage).length;
+const verifiedAttrCount = cards.filter(isVerifiedAttribution).length;
+const allowDrop = (() => { const i = process.argv.indexOf("--allow-drop"); return i > 0 ? String(process.argv[i + 1] || "") : ""; })();
 const attributedPrev = typeof snapshot.attributed_count === "number" ? snapshot.attributed_count : null;
-const attributedDrop = attributedPrev !== null && attributedCount < attributedPrev ? { was: attributedPrev, now: attributedCount } : null;
+const verifiedPrev = typeof snapshot.verified_attribution === "number" ? snapshot.verified_attribution : null;
+const attributedDrop = (attributedPrev !== null && attributedCount < attributedPrev && !allowDrop) ? { was: attributedPrev, now: attributedCount } : null;
+const verifiedDrop = (verifiedPrev !== null && verifiedAttrCount < verifiedPrev && !allowDrop) ? { was: verifiedPrev, now: verifiedAttrCount } : null;
 console.log(`▶ حارس الإسناد: ${cards.length} بطاقة · مسندة (اقتباس+صفحة) ${attributedCount} · اقتباس بلا طريقة ${quotedNone.length} · v9 فصول ${v9.size}`);
 console.log(`  محفوظ في اللقطة: ${Object.keys(snapshot.cards || {}).length} صف`);
 console.log(`  إسناد بلا نص (verified_by != none واقتباس فاضي): ${vbNoQuote.length} · منها جديد ${vqNew.length}`);
+console.log(`  اقتباس+مرجع صفحة ${attributedCount} · إسناد متحقق ${verifiedAttrCount}`);
 console.log(`  نوع الاقتباس: مساند ${cards.filter((c) => c.quote_kind === "supporting").length} · أصلي ${cards.filter((c) => c.quote_kind === "original").length} · بلا تصنيف ${cards.filter((c) => !c.quote_kind && (c.quote || "").trim()).length}`);
 if (vqVolPrev) {
   const vols = [...new Set([...Object.keys(vqVolPrev), ...vqVol.keys()])].sort();
@@ -169,6 +176,9 @@ if (supNoQuote.length) {
   problems.push(`FAIL · ${supNoQuote.length} اقتباس مساند بلا نص:`);
   for (const c of supNoQuote.slice(0, 10)) console.log(`  ✗ ${c.unit_id}`);
 }
+if (verifiedDrop) {
+  problems.push(`FAIL · «إسناد متحقق» نزل: كان ${verifiedDrop.was} → بقى ${verifiedDrop.now}`);
+}
 if (attributedDrop) {
   problems.push(`FAIL · «اقتباس + صفحة» نزل: كان ${attributedDrop.was} → بقى ${attributedDrop.now}`);
 }
@@ -179,9 +189,11 @@ if (problems.length) {
 }
 
 const newSnap = { note: "لقطة الإسناد — بتتحدّث بالـ--write بعد تشغيل نضيف. مفتاحها بصمة (unit_id|quote).", cards: {}, quoted_none: [] };
-for (const c of cards) if (attributed(c) || (c.quote || "").trim()) newSnap.cards[fp(c)] = c.verified_by || "none";
+for (const c of cards) if (hasQuoteAndPage(c) || (c.quote || "").trim()) newSnap.cards[fp(c)] = c.verified_by || "none";
 newSnap.quoted_none = quotedNone.map(fp).sort();
-newSnap.attributed_count = Math.max(attributedCount, attributedPrev === null ? attributedCount : attributedPrev);
+newSnap.attributed_count = allowDrop ? attributedCount : Math.max(attributedCount, attributedPrev === null ? attributedCount : attributedPrev);
+newSnap.verified_attribution = allowDrop ? verifiedAttrCount : Math.max(verifiedAttrCount, verifiedPrev === null ? verifiedAttrCount : verifiedPrev);
+if (allowDrop) { newSnap.drop_reason = allowDrop; newSnap.drop_at = new Date().toISOString(); }
 const newV9 = { note: "سقف none في v9 لكل فصل — بينزل لوحده لما يقل، وزيادته = FAIL.", chapters: {} };
 for (const [k, v] of v9) newV9.chapters[k] = v.none;
 
@@ -195,7 +207,7 @@ if (WRITE) {
   fs.writeFileSync(VQBASE, JSON.stringify(newVq, null, 1) + "\n");
   console.log("  اللقطات اتحدّثت (--write)");
 } else {
-  if (snapshot.attributed_count !== newSnap.attributed_count) {
+  if (snapshot.attributed_count !== newSnap.attributed_count || snapshot.verified_attribution !== newSnap.verified_attribution) {
     fs.writeFileSync(SNAP, JSON.stringify(newSnap, null, 1) + "\n");
     console.log(`  خط أساس «اقتباس + صفحة» اترسّخ: ${snapshot.attributed_count ?? "—"} → ${newSnap.attributed_count}`);
   }
@@ -210,5 +222,5 @@ if (WRITE) {
   }
 }
 
-console.log(`RESULT: OK — صفر إسناد ممسوح · سقف none في v9 محترم · ${quotedNone.length} اقتباس بلا طريقة (دَين مسجّل) · ${vbNoQuote.length} ادعاء بلا نص (دَين مسجّل، صفر جديد) · اقتباس+صفحة ${attributedCount} (خط أساس ${attributedPrev ?? attributedCount}، ماينزلش) (checker ${sha})`);
+console.log(`RESULT: OK — صفر إسناد ممسوح · سقف none في v9 محترم · ${quotedNone.length} اقتباس بلا طريقة (دَين مسجّل) · ${vbNoQuote.length} ادعاء بلا نص (دَين مسجّل، صفر جديد) · اقتباس+مرجع صفحة ${attributedCount} · إسناد متحقق ${verifiedAttrCount}${allowDrop ? ` · نزول مُبرَّر: ${allowDrop}` : ""} (checker ${sha})`);
 process.exit(0);
