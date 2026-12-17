@@ -36,7 +36,13 @@
       "title": "ثلاث مراحل",
       "body": "تصميم، ثم رصد ميداني، ثم تحليل بيانات. التصميم أهمها وأقلها شهرة.",
       "source_ref": "كود 55 · ص 2",
-      "verified_by": "none"
+      "verified_by": "page_image",
+      "quote": "Aquifer tests require three phases as follows: DESIGN.",
+      "quote_verified_visual": {
+        "page": "2",
+        "image": "public/quote-visual-evidence/v9-ch05/V9.5.003.jpg",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
+      }
     },
     {
       "unit_id": "V9.5.004",
@@ -122,16 +128,28 @@
       "type": "rule",
       "title": "متطلبات بئر التحكم",
       "body": "طاقة ومضخة وتحكم تصريف موثوقة، وصرف المياه بعيداً عن الخزان، ووصول لرأس البئر، وإمكانية قياس العمق قبل الضخ وأثناءه وبعده.",
-      "source_ref": "كود 55 · ص 6",
-      "verified_by": "none"
+      "source_ref": "كود 55 · ص 8",
+      "verified_by": "page_image",
+      "quote": "If it is to be pumped, the control well must be equipped with reliable power, pump, and discharge-control equipment.",
+      "quote_verified_visual": {
+        "page": "8",
+        "image": "public/quote-visual-evidence/v9-ch05/V9.5.010.jpg",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
+      }
     },
     {
       "unit_id": "V9.5.011",
       "type": "rule",
       "title": "متطلبات آبار المراقبة",
       "body": "اختبار استجابة كل بئر بحقن حجم معروف، وتثبيت نقطة قياس، وقياس المسافة من بئر التحكم بدقة.",
-      "source_ref": "كود 55 · ص 6",
-      "verified_by": "none"
+      "source_ref": "كود 55 · ص 8",
+      "verified_by": "page_image",
+      "quote": "Response of all wells to changing water stages should be tested by injecting a known volume of water into each well and measuring the subsequent decline of water level.",
+      "quote_verified_visual": {
+        "page": "8",
+        "image": "public/quote-visual-evidence/v9-ch05/V9.5.011.jpg",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
+      }
     },
     {
       "unit_id": "V9.5.012",
@@ -167,7 +185,13 @@
       "title": "أين تذهب مياه التصريف؟",
       "body": "إن عادت المياه المصروفة إلى الخزان أثناء الاختبار فأنت تقيس شيئاً غير ما تظن. ويجب توصيل التصريف بعيدًا عن بئر التحكم حتى لا يعود إلى الخزان، والشرط خاص الأهمية في اختبار الخزانات غير المحصورة الضحلة.",
       "source_ref": "كود 55 · ص 8",
-      "verified_by": "none"
+      "verified_by": "page_image",
+      "quote": "The water discharged must be conducted away from the control well so it cannot return to the aquifer during the test.",
+      "quote_verified_visual": {
+        "page": "8",
+        "image": "public/quote-visual-evidence/v9-ch05/V9.5.014.jpg",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
+      }
     },
     {
       "unit_id": "V9.5.015",
@@ -245,7 +269,13 @@
       "title": "كل الآبار على ورقة واحدة",
       "body": "ارسم الهبوط المتوقع لكل بئر مقابل t/r² على ورقة واحدة، ليكمل مجموع البيانات شكل المنحنى.",
       "source_ref": "كود 55 · ص 10",
-      "verified_by": "none"
+      "verified_by": "page_image",
+      "quote": "Where several wells are available, predicted response should be plotted as t/r² or r²/t for all wells on one sheet of graph paper.",
+      "quote_verified_visual": {
+        "page": "10",
+        "image": "public/quote-visual-evidence/v9-ch05/V9.5.020.jpg",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
+      }
     },
     {
       "unit_id": "V9.5.021",
@@ -531,8 +561,14 @@
       "type": "concept",
       "title": "دالة البئر",
       "body": "W(u) تسمى دالة البئر، وهي الجزء الذي يحمل شكل المنحنى؛ والباقي ثوابت للاختبار الواحد.",
-      "source_ref": "كود 55 · ص 5",
-      "verified_by": "none"
+      "source_ref": "كود 55 · ص 4",
+      "verified_by": "page_image",
+      "quote": "Graphical analysis of drawdown is centered around a type curve-here a curve of u versus W (u)-plotted on log paper.",
+      "quote_verified_visual": {
+        "page": "4",
+        "image": "public/quote-visual-evidence/v9-ch05/V9.5.042.jpg",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
+      }
     },
     {
       "unit_id": "V9.5.043",
@@ -540,8 +576,14 @@
       "title": "المطابقة اللوغاريتمية",
       "body": "ارسم s مقابل r²/t، أو مقابل ١/t لبئر واحدة، على ورق لوغاريتمي بنفس مقياس منحنى النوع، ثم حرّك الورقة بالتوازي حتى أفضل مطابقة.",
       "figure": "V9_F19.svg",
-      "source_ref": "كود 55 · ص 2",
-      "verified_by": "none"
+      "source_ref": "كود 55 · ص 4",
+      "verified_by": "page_image",
+      "quote": "Graphical analysis of drawdown is centered around a type curve-here a curve of u versus W (u)-plotted on log paper.",
+      "quote_verified_visual": {
+        "page": "4",
+        "image": "public/quote-visual-evidence/v9-ch05/V9.5.043.jpg",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
+      }
     },
     {
       "unit_id": "V9.5.044",
@@ -599,8 +641,14 @@
       "type": "concept",
       "title": "حدود المطابقة",
       "body": "المطابقة تفترض تحقق فرضيات Theis؛ وإن كان الخزان متسرباً أو غير أرتيزي فالمطابقة تعطي أرقاماً لا معاملات.",
-      "source_ref": "كود 55 · ص 18",
-      "verified_by": "none"
+      "source_ref": "كود 55 · ص 19",
+      "verified_by": "page_image",
+      "quote": "It is easily seen that if the Theis type curve is applied to data without discrimination, errors in T may easily be as much as an order of magnitude, while the computed value of S can be in greater error if the confining beds are permeable.",
+      "quote_verified_visual": {
+        "page": "19",
+        "image": "public/quote-visual-evidence/v9-ch05/V9.5.048.jpg",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
+      }
     },
     {
       "unit_id": "V9.5.049",
@@ -716,7 +764,8 @@
       "title": "معادلة ثيم",
       "body": "في السريان الشعاعي المستقر يكون تغير المنسوب بالنسبة للوغاريتم الطبيعي للمسافة ثابتاً ويساوي Q/(٢πKb).",
       "source_ref": "كود 57 · القسم III · ص 35",
-      "verified_by": "none"
+      "verified_by": "gap",
+      "gap_reason": "الصفحة ص٣٥ من كود ٥٧ مش قابلة للتحقق: طبقة النص مش مقروءة ومفيش صورة صفحة في الشجرة."
     },
     {
       "unit_id": "V9.5.058",
@@ -724,7 +773,8 @@
       "title": "شكل المنسوب",
       "body": "المنسوب يتغير مع لوغاريتم المسافة، فيظهر مخروط الهبوط، وهو السمة الغالبة في كل مسائل البئر.",
       "source_ref": "كود 57 · القسم III · ص 35",
-      "verified_by": "none"
+      "verified_by": "gap",
+      "gap_reason": "الصفحة ص٣٥ من كود ٥٧ مش قابلة للتحقق: طبقة النص مش مقروءة ومفيش صورة صفحة في الشجرة."
     },
     {
       "unit_id": "V9.5.059",
@@ -825,7 +875,13 @@
       "title": "Hantush 1960",
       "body": "حل يشمل المساهمتين غير المستقرتين من الطبقتين الحاجزتين، ويُعد الأعم من كل ما قبله.",
       "source_ref": "كود 55 · ص 6",
-      "verified_by": "none"
+      "verified_by": "page_image",
+      "quote": "Hantush (1960) presented equations for nonsteady contributions from both the upper and lower confining beds of an artesian aquifer.",
+      "quote_verified_visual": {
+        "page": "6",
+        "image": "public/quote-visual-evidence/v9-ch05/V9.5.067.jpg",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
+      }
     },
     {
       "unit_id": "V9.5.068",
@@ -874,7 +930,8 @@
       "title": "التباس مع غير الأرتيزي",
       "body": "في الخزانات غير الأرتيزية قد يجعل تأخر الإطلاق المنحنى يشبه المتسرب، وقد يلزم أسابيع للتفريق بينهما.",
       "source_ref": "كود 104 · ص 268",
-      "verified_by": "none"
+      "verified_by": "gap",
+      "gap_reason": "الصفحة ص٢٦٨ من كود ١٠٤ خارج الجزء اللي عندنا (الجزء ١ = ٢٤١ صفحة) ومفيش صورة صفحة."
     },
     {
       "unit_id": "V9.5.073",
@@ -1056,7 +1113,8 @@
       "body": "يمكن التحقق التقريبي من التوصيلية بقياسات الاسترجاع بعد إيقاف التصريف، مع متوسط التصريف الموزون على الفترة.",
       "figure": "V9_F21.svg",
       "source_ref": "كود 104 · ص 272",
-      "verified_by": "none"
+      "verified_by": "gap",
+      "gap_reason": "الصفحة ص٢٧٢ من كود ١٠٤ خارج الجزء اللي عندنا (الجزء ١ = ٢٤١ صفحة) ومفيش صورة صفحة."
     },
     {
       "unit_id": "V9.5.087",
@@ -1185,7 +1243,12 @@
       "body": "اختبار الضخ ليس إجراءً ميدانيًّا يُدار بالحدس، بل تجربة تُصمم: ما الهدف؟ ما الخصائص المطلوبة؟ ما دقة الأرقام المطلوبة؟ من الإجابات تُشتق مدة الاختبار ومعدل الضخ ومواقع آبار المراقبة. اختبار بلا هدف واضح يعطي بيانات لا تُحلَّل. هذا يحدد ما يجب قياسه.",
       "source_ref": "كود 55 · ص 3",
       "quote": "the analysis of the problem in the design phase contains uncertainties",
-      "verified_by": "unverified"
+      "verified_by": "page_image",
+      "quote_verified_visual": {
+        "page": "3",
+        "image": "public/quote-visual-evidence/v9-ch05/V9.5.006.jpg",
+        "note": "الاقتباس جزء من جملة ص٣؛ الصورة هي نفس صورة الصفحة (V9.5.006.jpg) — الصورة المرسلة باسم البطاقة كانت ص٢ وهي غلط."
+      }
     },
     {
       "unit_id": "V9.5.098",
