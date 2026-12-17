@@ -15,11 +15,12 @@
       "title": "عنوان: ملينات المياه الصناعية",
       "body": "العنوان يفتتح كلام الصفحة عن ملينات المياه الصناعية: تحته مباشرة شكل (43) لوحدة تليين صناعية، وبعده في ص٩٩ قائمة التطبيقات المطبوعة (الشقق والجمعيات السكنية · المولات والمجمعات المكتبية · وحدات تصنيع الأغذية · وحدات التصنيع · غسيل السيارات · مغاسل الفنادق والمستشفيات · تغذية المرجل وبرج التبريد · المعالجة المسبقة للتناضح العكسي وDM · تكرير الزيوت النباتية · محطات الكهرباء)، وأنظمة التبادل الأيوني الرئيسية، ثم مراحل أزالة العسر الدائم بمرشح الزيوليت العامل بالضغط: الترشيح · إزالة العسر · التنشيط · الغسيل.",
       "source_ref": "كود 02 · ص 98",
-      "verified_by": "decoded_text",
+      "verified_by": "unverified",
       "figure_publishable": "na",
       "quote_form": "printed_caption",
       "quote_removed": "المصدر محفوظ الحقوق ومفيش إذن مكتوب — الاقتباس الحرفي اتشال والإشارة باقية (قرار ١٥ ديسمبر ٢٠٢٦)",
-      "info_on_page": "ص 98 — قُرئت بالعين: العنوان المطبوع «ملينات المياه الصناعية Industrial Water Softeners»، وفوقه صورة أجهزة «تليين المياه الصناعية _ أجهزة إزالة عسر الماء» موسومة «شكل (42) تقنيات التبادل الأيوني» ومكتوب عليها Pure Aqua, Inc.، وتحتها صورة قاعة أجهزة زرقاء موسومة «شكل (43) أجهزة تليين المياه للأغراض الصناعية Ion Exchange Water Softener Unit» ومكتوب عليها Pacific Aquasynth. (رقم شكل 42 مكرر: مرة على ص٩٧ ومرة على ص٩٨.)"
+      "info_on_page": "ص 98 — قُرئت بالعين: العنوان المطبوع «ملينات المياه الصناعية Industrial Water Softeners»، وفوقه صورة أجهزة «تليين المياه الصناعية _ أجهزة إزالة عسر الماء» موسومة «شكل (42) تقنيات التبادل الأيوني» ومكتوب عليها Pure Aqua, Inc.، وتحتها صورة قاعة أجهزة زرقاء موسومة «شكل (43) أجهزة تليين المياه للأغراض الصناعية Ion Exchange Water Softener Unit» ومكتوب عليها Pacific Aquasynth. (رقم شكل 42 مكرر: مرة على ص٩٧ ومرة على ص٩٨.)",
+      "note": "الاقتباس اتشال بقرار حقوق ١٥ ديسمبر ٢٠٢٦ — مفيش دليل نصي"
     },
     {
       "unit_id": "V10.4.005",
@@ -28,11 +29,12 @@
       "title": "عنوان: الطريقة رقم 5 – أزالة العسر بالأغشية",
       "body": "العنوان يفتتح الطريقة الخامسة والأخيرة في قائمة طرق أزالة العسر الدائم: الأربعة اللي قبله مطبوعة في الوثيقة بأسمائها (أضافة صودا الغسيل · تليين المياه العسرة بتقنية التبادل الأيوني · طريقة كالغون · معالجة العسر الدائم للمياه تليين الزيوليت)، وكلها كيميائية أو تبادل أيوني، والخامسة تفصل العسر بأغشية. والكلام تحتها في ص١٠٤ يعدّد أنواع الأغشية (الترشيح الدقيق MF · الفائق UF · النانوي NF · التناضح العكسي RO) والديلزة الكهربائية، ويقول إن الفرق الرئيسي بينها حجم مسام الغشاء وبالتالي حجم الجزيئات اللي بتسمح بمرورها، ويبدأ بعدها تفصيل كل نوع بالترتيب.",
       "source_ref": "كود 02 · ص 103",
-      "verified_by": "decoded_text",
+      "verified_by": "unverified",
       "figure_publishable": "na",
       "quote_form": "printed_caption",
       "quote_removed": "المصدر محفوظ الحقوق ومفيش إذن مكتوب — الاقتباس الحرفي اتشال والإشارة باقية (قرار ١٥ ديسمبر ٢٠٢٦)",
-      "info_on_page": "ص 103 — قُرئت بالعين: أسفل الصفحة تحت صور شكل (46) عنوان مطبوع «الطريقة رقم 5: إزالة العسر بالأغشية:»."
+      "info_on_page": "ص 103 — قُرئت بالعين: أسفل الصفحة تحت صور شكل (46) عنوان مطبوع «الطريقة رقم 5: إزالة العسر بالأغشية:».",
+      "note": "الاقتباس اتشال بقرار حقوق ١٥ ديسمبر ٢٠٢٦ — مفيش دليل نصي"
     },
     {
       "unit_id": "V10.4.006",
@@ -41,12 +43,13 @@
       "title": "سلسلة معالجة RO/NF لمياه جوفية",
       "body": "الصفحة تعرض شكل (57) في صورتين: مخطط أزالة العسر بتقنية التناضح العكسي، ثم وحدة التناضح العكسي المنفذة على إطار أزرق بأوعية ضغط أفقية ومضخة ومرشحات خرطوشة، وتحتهما عبارة Pure Aqua, Inc. وهو الشكل الذي يمهّد للحديث عن إزالة الصلابة الدائمة بالتناضح العكسي.",
       "source_ref": "كود 02 · ص 114",
-      "verified_by": "decoded_text",
+      "verified_by": "unverified",
       "figure_publishable": "na",
       "quote_form": "printed_caption",
       "source_error": "الشكل مأخوذ من Pure Aqua, Inc. (الاسم مطبوع بين صورتي شكل 57)، والصورة مش قابلة للنشر.",
       "quote_removed": "المصدر محفوظ الحقوق ومفيش إذن مكتوب — الاقتباس الحرفي اتشال والإشارة باقية (قرار ١٥ ديسمبر ٢٠٢٦)",
-      "info_on_page": "ص 114 — قُرئت بالعين: مخطط «Typical RO, NF membrane treatment train system for groundwater supply»: Raw water ← Cartridge filtration (تحت عنوان Membrane pretreatment مع Chemical addition (acid and scale inhibitor)) ← Membrane feed pump ← RO/NF membrane system (ويخرج Concentrate) ← Degasification ← Chemical addition (pH/alkalinity adjustment and disinfection) ← To storage and finished water pumping، مع خط علوي Membrane process bypass (if applicable)."
+      "info_on_page": "ص 114 — قُرئت بالعين: مخطط «Typical RO, NF membrane treatment train system for groundwater supply»: Raw water ← Cartridge filtration (تحت عنوان Membrane pretreatment مع Chemical addition (acid and scale inhibitor)) ← Membrane feed pump ← RO/NF membrane system (ويخرج Concentrate) ← Degasification ← Chemical addition (pH/alkalinity adjustment and disinfection) ← To storage and finished water pumping، مع خط علوي Membrane process bypass (if applicable).",
+      "note": "الاقتباس اتشال بقرار حقوق ١٥ ديسمبر ٢٠٢٦ — مفيش دليل نصي"
     },
     {
       "unit_id": "V10.4.007",
