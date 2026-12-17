@@ -106,7 +106,11 @@ export default async function EncyclopediaPage({ params }: { params: Promise<{ s
         <div className="border-t border-line px-5 py-4">
           <p className="text-[13px] leading-8 text-ink">{TRACK_NOTE[track]}</p>
           <div className="mt-3 flex flex-wrap gap-2">
-            <span className="btn text-[12px] text-muted">عارض PDF قيد الإعداد</span>
+            {firstReaderId ? (
+              <Link href={`/read/${firstReaderId}/`} className="btn text-[12px]">افتح القارئ</Link>
+            ) : (
+              <span className="btn text-[12px] text-muted">مفيش قارئ لهذه السلسلة</span>
+            )}
             {firstReadable && canServeFile(firstReadable) ? (
               <a href={`${BASE}/files/${firstReadable.file}`} className="btn text-[12px]" download>
                 تنزيل المجلد الأول (PDF)
@@ -143,7 +147,9 @@ export default async function EncyclopediaPage({ params }: { params: Promise<{ s
                     قيد الفهرسة
                   </span>
                 ) : readerId ? (
-                  <span className="chip text-muted">عارض PDF قيد الإعداد</span>
+                  <Link href={`/read/${readerId}/`} className="chip hover:text-accent">
+                    افتح القارئ
+                  </Link>
                 ) : v.file && canServeFile(v) ? (
                   // المجلد المجمَّع مش قارئ: زرار التنزيل بس.
                   <a href={`${BASE}/files/${v.file}`} className="chip hover:text-accent" download>
