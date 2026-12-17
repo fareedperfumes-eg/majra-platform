@@ -57747,7 +57747,7 @@
    "id": "V9.5.061",
    "type": "rule",
    "title": "مقابل Theis",
-   "body": "Theis أضاف الخزن فسمح باختبارات أقصر بكثير؛ أما ثيم فيحتاج استقراراً قد لا يأتي في الخزان.",
+   "body": "Theis أضاف الخزن فسمح باختبارات أقصر بكثير؛ أما ثيم فيحتاج استقراراً.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 5"
   },
   {
@@ -58164,7 +58164,7 @@
    "id": "V9.6.008",
    "type": "check",
    "title": "هل تعرف مادة الخزان قبل الاختبار؟",
-   "body": "مدة الاختبار تُقدَّر من مادة الخزان من السجلات والعينات، لا من عادة أو من وقت متاح.",
+   "body": "مدة الاختبار تُقدَّر من مادة الخزان من السجلات والعينات.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 200",
    "quote": "To estimate the nature of the aquifer materials, the well logs and sample cuttings should be carefully examined. From this examination, the minimum planned time for a test should be estimated on the basis of the following tabulation:"
   },
@@ -58763,7 +58763,7 @@
    "id": "V9.6.088",
    "type": "check",
    "title": "كم تصريفاً قست؟",
-   "body": "سعة نوعية من تصريف واحد لا تكفي للحكم على فواقد البئر؛ فاختبار المراحل يقارن السعة عند تصريفات مختلفة ليظهر ما يتغير مع التصريف.",
+   "body": "اختبار المراحل يقارن السعة عند تصريفات مختلفة ليظهر ما يتغير مع التصريف.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 299"
   },
   {
@@ -58813,7 +58813,7 @@
    "id": "V9.6.095",
    "type": "mistake",
    "title": "الحكم من قياس واحد",
-   "body": "قياس منسوب واحد أو تصريف واحد لا يكشف اتجاهاً، والتدهور ظاهرة زمنية.",
+   "body": "التدهور ظاهرة زمنية.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 299"
   },
   {
@@ -59266,7 +59266,7 @@
    "id": "V9.7.055",
    "type": "rule",
    "title": "طريقتان للمعايرة",
-   "body": "المعايرة تجري بالمحاولة والخطأ، أو بطرق التحسين التي تصغّر دالة هدف رسمية. الطريقتان تستخدمان نفس البيانات وتختلفان في التنظيم لا في الهدف.",
+   "body": "المعايرة تجري بالمحاولة والخطأ، أو بطرق التحسين التي تصغّر دالة هدف رسمية. الطريقتان تستخدمان نفس البيانات.",
    "source_ref": "كود 59 · USGS TWRI 3-B4 - Regression Modeling of Ground-Water Flow (Cooley and Naff 1990) · القسم ١ · ص 5",
    "quote": "Two basic groups of methods currently in use to accomplish this are: (1) trial and error procedures and (2) optimization methods that minimize a formal objective function. … Trial and error is the method of repeated simulation until the calculated head distribution obtained with a reasonable set of parameters fits closely enough to satisfy the analyst"
   },

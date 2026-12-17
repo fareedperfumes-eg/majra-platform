@@ -69,7 +69,7 @@
       "unit_id": "V9.6.008",
       "type": "check",
       "title": "هل تعرف مادة الخزان قبل الاختبار؟",
-      "body": "مدة الاختبار تُقدَّر من مادة الخزان من السجلات والعينات، لا من عادة أو من وقت متاح.",
+      "body": "مدة الاختبار تُقدَّر من مادة الخزان من السجلات والعينات.",
       "source_ref": "كود 104 · ص 200",
       "authored_addendum": "لا من عادة أو من وقت متاح",
       "quote": "To estimate the nature of the aquifer materials, the well logs and sample cuttings should be carefully examined. From this examination, the minimum planned time for a test should be estimated on the basis of the following tabulation:",
@@ -765,7 +765,7 @@
       "unit_id": "V9.6.088",
       "type": "check",
       "title": "كم تصريفاً قست؟",
-      "body": "سعة نوعية من تصريف واحد لا تكفي للحكم على فواقد البئر؛ فاختبار المراحل يقارن السعة عند تصريفات مختلفة ليظهر ما يتغير مع التصريف.",
+      "body": "اختبار المراحل يقارن السعة عند تصريفات مختلفة ليظهر ما يتغير مع التصريف.",
       "source_ref": "كود 104 · ص 299",
       "authored_addendum": "سعة نوعية من تصريف واحد لا تكفي للحكم على فواقد البئر.",
       "verified_by": "none"
@@ -826,7 +826,7 @@
       "unit_id": "V9.6.095",
       "type": "mistake",
       "title": "الحكم من قياس واحد",
-      "body": "قياس منسوب واحد أو تصريف واحد لا يكشف اتجاهاً، والتدهور ظاهرة زمنية.",
+      "body": "التدهور ظاهرة زمنية.",
       "source_ref": "كود 104 · ص 299",
       "authored_addendum": "قياس منسوب واحد أو تصريف واحد لا يكشف اتجاهاً",
       "verified_by": "none"
