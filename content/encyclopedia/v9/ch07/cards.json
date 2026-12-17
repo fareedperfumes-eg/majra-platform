@@ -504,7 +504,7 @@
       "unit_id": "V9.7.055",
       "type": "rule",
       "title": "طريقتان للمعايرة",
-      "body": "المعايرة تجري بالمحاولة والخطأ، أو بطرق التحسين التي تصغّر دالة هدف رسمية. الطريقتان تستخدمان نفس البيانات.",
+      "body": "المعايرة تجري بالمحاولة والخطأ، أو بطرق التحسين التي تصغّر دالة هدف رسمية. الطريقتان تستخدمان نفس البيانات وتختلفان في التنظيم لا في الهدف.",
       "source_ref": "كود 59 · القسم ١ · ص 5",
       "quote": "Two basic groups of methods currently in use to accomplish this are: (1) trial and error procedures and (2) optimization methods that minimize a formal objective function. … Trial and error is the method of repeated simulation until the calculated head distribution obtained with a reasonable set of parameters fits closely enough to satisfy the analyst",
       "authored_addendum": "تختلفان في التنظيم لا في الهدف",
