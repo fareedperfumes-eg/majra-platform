@@ -1,9 +1,9 @@
 {
  "generated_by": "scripts/build-review-cards.mjs",
  "rule": "كل بطاقة مراجعة أصلها بطاقة موسوعة عندها دليل (اقتباس أو مراجعة بصرية) ومرجع صفحة في source_ref",
- "total_cards": 1368,
+ "total_cards": 1370,
  "skipped": {
-  "no_evidence": 9610,
+  "no_evidence": 9608,
   "no_page": 456
  },
  "items": [
@@ -2451,7 +2451,7 @@
    "front": "معادلة ثيم",
    "back": "في السريان الشعاعي المستقر يكون تغير المنسوب بالنسبة للوغاريتم الطبيعي للمسافة ثابتاً ويساوي Q/(٢πKb).",
    "evidence_kind": "quote",
-   "evidence": "This equation is equivalent to the original differential equation for the problem and states that the rate of change of hydraulic head, with respect to change in the natural logarithm of radial distance, is constant and equal to Q/2πKb.",
+   "evidence": "the rate of change of hydraulic head, with respect to change in the natural logarithm of radial distance, is constant and equal to Q/2πKb",
    "source_ref": "كود 57 · القسم III · ص 35",
    "href": "/encyclopedia/v9/ch05/"
   },
@@ -2463,7 +2463,7 @@
    "front": "شكل المنسوب",
    "back": "المنسوب يتغير مع لوغاريتم المسافة، فيظهر مخروط الهبوط، وهو السمة الغالبة في كل مسائل البئر.",
    "evidence_kind": "quote",
-   "evidence": "In particular, the decrease in cross-sectional area of flow as the well is approached, leading to the logarithmic “cone of depression” in the potentiometric surface, is a feature of every discharging well problem. … these radial-flow equations, which state that head will vary with the logarithm of radial distance",
+   "evidence": "leading to the logarithmic “cone of depression” in the potentiometric surface, is a feature of every discharging well problem",
    "source_ref": "كود 57 · القسم III · ص 35",
    "href": "/encyclopedia/v9/ch05/"
   },
@@ -2475,7 +2475,7 @@
    "front": "ما تعطيه معادلة ثيم",
    "back": "من التصريف ومن فرق المنسوب بين نصف قطرين تُحسب التوصيلية الهيدروليكية، بشرط وجود بئر مراقبة ثانية.",
    "evidence_kind": "quote",
-   "evidence": "Alternatively, the equation can be viewed as a method of calculating the hydraulic conductivity, K, of the aquifer on the basis of field measurements of Q and h_e − h_w, or on the basis of head measurements at any arbitrary radii, r₁ and r₂, using observation wells.",
+   "evidence": "calculating the hydraulic conductivity, K, of the aquifer on the basis of field measurements of Q and h_e − h_w, or on the basis of head measurements at any arbitrary radii",
    "source_ref": "كود 57 · القسم III · ص 35",
    "href": "/encyclopedia/v9/ch05/"
   },
@@ -2511,7 +2511,7 @@
    "front": "أين يظهر المخروط",
    "back": "فقد المنسوب قرب البئر هو أكبر فقد في المنظومة، وهو ما يجعل شكل المخروط أهم من أي تفصيل آخر.",
    "evidence_kind": "quote",
-   "evidence": "It is in fact the dominant feature of such problems, since the head losses close to the well, within this 'cone of depression' are normally the largest head losses associated with the operation of a well.",
+   "evidence": "It is in fact the dominant feature of such problems, since the head losses close to the well, within this “cone of depression” are normally the largest head losses",
    "source_ref": "كود 57 · القسم III · ص 35",
    "href": "/encyclopedia/v9/ch05/"
   },
@@ -2573,6 +2573,18 @@
    "evidence_kind": "quote",
    "evidence": "It is easily seen that if the Theis type curve is applied to data without discrimination, errors in T may easily be as much as an order of magnitude, while the computed value of S can be in greater error if the confining beds are permeable.",
    "source_ref": "كود 55 · ص 19",
+   "href": "/encyclopedia/v9/ch05/"
+  },
+  {
+   "id": "V9.5.072",
+   "vol": "v9",
+   "chapter": "ch05",
+   "type": "concept",
+   "front": "التباس مع غير الأرتيزي",
+   "back": "في الخزانات غير الأرتيزية قد يجعل تأخر الإطلاق المنحنى يشبه المتسرب، وقد يلزم أسابيع للتفريق بينهما.",
+   "evidence_kind": "quote",
+   "evidence": "In unconfined aquifers, delayed drainage may cause the plot of s versus t on log-log paper to appear similar to data plotted from a leaky aquifer. In extreme cases of delayed drainage, several weeks of pumping may be required to differentiate between the two conditions",
+   "source_ref": "كود 104 · ص 268",
    "href": "/encyclopedia/v9/ch05/"
   },
   {
@@ -2727,7 +2739,7 @@
    "front": "الاسترجاع يتحقق من التوصيلية",
    "back": "يمكن التحقق التقريبي من التوصيلية بقياسات الاسترجاع بعد إيقاف التصريف، مع متوسط التصريف الموزون على الفترة.",
    "evidence_kind": "quote",
-   "evidence": "Transmissivity, T, can be roughly checked by recovery measurements made after the discharge has been stopped. Equations 9-22 and 9-23 and the weighted average discharge per period of discharge are used with the recovery data.",
+   "evidence": "Transmissivity, T, can be roughly checked by recovery measurements made after the discharge has been stopped. Equations 9-22 and 9-23 and the weighted average discharge per period of discharge are used with the recovery data",
    "source_ref": "كود 104 · ص 272",
    "href": "/encyclopedia/v9/ch05/"
   },
@@ -2751,7 +2763,7 @@
    "front": "هل يوجد استرجاع أصلاً؟",
    "back": "إن لم تُسجل الاسترجاع فأنت تحرم نفسك من تحقق مستقل من التوصيلية.",
    "evidence_kind": "quote",
-   "evidence": "Transmissivity, T, can be roughly checked by recovery measurements made after the discharge has been stopped. Equations 9-22 and 9-23 and the weighted average discharge per period of discharge are used with the recovery data.",
+   "evidence": "Transmissivity, T, can be roughly checked by recovery measurements made after the discharge has been stopped",
    "source_ref": "كود 104 · ص 272",
    "href": "/encyclopedia/v9/ch05/"
   },
@@ -2816,6 +2828,18 @@
    "href": "/encyclopedia/v9/ch05/"
   },
   {
+   "id": "V9.5.094",
+   "vol": "v9",
+   "chapter": "ch05",
+   "type": "example",
+   "front": "مثال Boulton",
+   "back": "عندما تتجاوز Tt/SB² القيمة ٣ عند r/B أقل من ٠٫٥ تصبح آثار الإطلاق المتأخر مهملة؛ وفي موقع Nevius تحقق ذلك بعد نحو ١٫٢ يوم.",
+   "evidence_kind": "quote",
+   "evidence": "If Tt/SB² > 3 at r/B < 0.5, effects on drawdown due to delayed yield are negligible. From equation 12, t=1.2 days for the Nevius pumping test site",
+   "source_ref": "كود 55 · ص 21",
+   "href": "/encyclopedia/v9/ch05/"
+  },
+  {
    "id": "V9.5.095",
    "vol": "v9",
    "chapter": "ch05",
@@ -2823,7 +2847,7 @@
    "front": "حدود اليقين",
    "back": "نتائج الخزانات غير الأرتيزية غير مؤكدة، ونسبة التوصيلية الرأسية إلى الأفقية لا تُستنتج من بيانات Nevius وحدها.",
    "evidence_kind": "quote",
-   "evidence": "At the present state of the art, it is not academically feasible to relate the vertical to the horizontal conductivities from the Nevius data, nor positively to assign a numerical value to the role of delayed yield.",
+   "evidence": "At the present state of the art, it is not academically feasible to relate the vertical to the horizontal conductivities from the Nevius data",
    "source_ref": "كود 55 · ص 23",
    "href": "/encyclopedia/v9/ch05/"
   },
