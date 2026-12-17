@@ -154,7 +154,7 @@ for (const dir of vols) {
       if (c.hidden === true || c.merged_into) continue;
       const unk = unknownTokens(c.body);
       if (unk.length) fail(`${where}: توكن مش معروف ${unk.join(" · ")} — الرقم المحسوب بيتكتب {{…}}، والتوكن الغلط ميطلعش حرفيًا على الصفحة`);
-      pub.push({ id: c.unit_id, type: c.type, type_original: c.type_original, title: c.title, body: applyTokens(c.body, TOKENS), figure: c.figure || undefined, derivation: c.derivation || undefined, duplicate_of: c.duplicate_of ? String(c.duplicate_of).trim() : undefined,
+      pub.push({ id: c.unit_id, type: c.type, type_original: c.type_original, title: c.title, body: applyTokens(c.body, TOKENS), authored_addendum: c.authored_addendum ? applyTokens(c.authored_addendum, TOKENS) : undefined, figure: c.figure || undefined, derivation: c.derivation || undefined, duplicate_of: c.duplicate_of ? String(c.duplicate_of).trim() : undefined,
         needs_source: c.needs_source ? String(c.needs_source).trim() : undefined,
         computed_value: c.computed_value ? String(c.computed_value).trim() : undefined,
         chat_source: c.chat_source ? { date: String(c.chat_source.date || "").trim(), href: String(c.chat_source.href || "").trim() } : undefined });
@@ -335,7 +335,7 @@ export type EncCardType = "concept" | "rule" | "number" | "example" | "mistake" 
 export type EncCardDerivation = "source" | "inference" | "advisory" | "authored";
 /** derivation: من أين جاء مضمون البطاقة — نص الوثيقة، أو استنتاج فريق المنصة، أو إرشاد منه.
  *  duplicate_of: معرّف البطاقة اللي نفس المضمون بيتكرر معاها في فصل تاني. */
-export type EncCard = { id: string; type: EncCardType; type_original?: string; title: string; body: string; figure?: string; derivation?: EncCardDerivation; duplicate_of?: string; needs_source?: string; computed_value?: string; chat_source?: { date: string; href: string }; value_currency_note?: string };
+export type EncCard = { id: string; type: EncCardType; type_original?: string; title: string; body: string; authored_addendum?: string; figure?: string; derivation?: EncCardDerivation; duplicate_of?: string; needs_source?: string; computed_value?: string; chat_source?: { date: string; href: string }; value_currency_note?: string };
 export type EncChapterMeta = { key: string; order: number; titleAr: string; titleEn: string; count: number };
 export type EncVolume = { v: number; titleAr: string; titleEn: string; chapters: EncChapterMeta[] };
 

@@ -313,6 +313,12 @@ export async function ChapterView({ vNum, chapter }: { vNum: number; chapter: st
             {c.body ? (
               <p className="mt-2 whitespace-pre-line text-[15px] leading-[1.9] text-ink">{iso(c.body)}</p>
             ) : null}
+            {c.authored_addendum ? (
+              <div className="mt-2 rounded-lg border-r-2 border-line bg-surface-2 px-3 py-2" data-authored-addendum="1">
+                <p className="text-[11px] font-bold text-accent-strong">استنتاج — مش منقول</p>
+                <p className="mt-1 whitespace-pre-line text-[14px] leading-[1.9] text-ink">{iso(c.authored_addendum)}</p>
+              </div>
+            ) : null}
             {c.value_currency_note ? (
               <p className="mt-2 inline-block rounded-full border border-line bg-surface-2 px-2 py-0.5 text-[10px] font-bold text-muted" data-currency-note="1">
                 {iso(c.value_currency_note)}
