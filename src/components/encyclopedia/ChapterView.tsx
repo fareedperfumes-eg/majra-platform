@@ -345,11 +345,11 @@ export async function ChapterView({ vNum, chapter }: { vNum: number; chapter: st
             {quoteOf(v.v, ch.key, c.id) ? (
               <details className="mt-2 rounded-lg border border-line bg-surface px-3 py-2 text-[12px] leading-6 text-muted" data-original-quote="1">
                 <summary className="cursor-pointer font-bold text-ink">
-                  {quoteKind(v.v, ch.key, c.id) === "supporting" ? "اعرض الاقتباس المساند" : "اعرض الاقتباس الأصلي"}
+                  {quoteKind(v.v, ch.key, c.id) === "supporting" ? "اعرض الاقتباس المساند" : quoteKind(v.v, ch.key, c.id) === "supporting-partial" ? "اعرض الاقتباس المساند (جزئي)" : "اعرض الاقتباس الأصلي"}
                 </summary>
-                {quoteKind(v.v, ch.key, c.id) === "supporting" ? (
+                {String(quoteKind(v.v, ch.key, c.id) || "").startsWith("supporting") ? (
                   <p className="mt-1 text-[10px] leading-5 text-muted" data-quote-kind="supporting">
-                    مقطع من المصدر بيسند كلام البطاقة — مش الجملة اللي البطاقة اتنقلت منها.
+                    {quoteKind(v.v, ch.key, c.id) === "supporting-partial" ? "مقطع من المصدر بيسند جزء من كلام البطاقة — مش بيغطي كل اللي البطاقة قالته." : "مقطع من المصدر بيسند كلام البطاقة — مش الجملة اللي البطاقة اتنقلت منها."}
                   </p>
                 ) : null}
                 <p className="mt-2 whitespace-pre-line border-r-2 border-amber-300 pr-2 text-[13px] leading-7 text-ink">

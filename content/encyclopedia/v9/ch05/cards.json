@@ -27,9 +27,15 @@
       "type": "rule",
       "title": "أربعة عناصر قبل أي تنبؤ",
       "body": "نوع التحكم ومقداره، ونصف قطر البئر والفواصل المفتوحة، وتوزيع التوصيلية في المنطقة المتأثرة، وخصائص الخزن.",
-      "source_ref": "كود 55 · ص 1",
-      "verified_by": "gap",
-      "gap_reason": "العناصر الأربعة (نوع التحكم/نصف القطر/توزيع التوصيلية/الخزن) مش مطبوعة كقائمة في ص١؛ جدول ١ ص٧ تصنيف حالات مختلف — فجوة معلنة"
+      "source_ref": "كود 55 · ص 3",
+      "verified_by": "page_image",
+      "quote": "To summarize, head distribution in the vicinity of a controlled well can be predicted if we know (1) the type (flow or head) and magnitude of control applied at the well, (2) the well radius, the depths at which the well bore is open to the aquifer, and the hydraulic conditions along the bore, (3) the three-dimensional distribution of hydraulic conductivity in the region affected by the well, and (4) the storage characteristics of the aquifer.",
+      "quote_kind": "supporting",
+      "quote_verified_visual": {
+        "page": "3",
+        "image": "public/quote-visual-evidence/v9-ch05/V9.5.006.jpg",
+        "note": "صورة الصفحة في الشجرة؛ المقطع مقروء عليها بالعين."
+      }
     },
     {
       "unit_id": "V9.5.003",
@@ -818,8 +824,9 @@
       "title": "معادلة ثيم",
       "body": "في السريان الشعاعي المستقر يكون تغير المنسوب بالنسبة للوغاريتم الطبيعي للمسافة ثابتاً ويساوي Q/(٢πKb).",
       "source_ref": "كود 57 · القسم III · ص 35",
-      "verified_by": "gap",
-      "gap_reason": "الصفحة ص٣٥ من كود ٥٧ مش قابلة للتحقق: طبقة النص مش مقروءة ومفيش صورة صفحة في الشجرة."
+      "verified_by": "unverified",
+      "quote": "This equation is equivalent to the original differential equation for the problem and states that the rate of change of hydraulic head, with respect to change in the natural logarithm of radial distance, is constant and equal to Q/2πKb.",
+      "quote_kind": "supporting"
     },
     {
       "unit_id": "V9.5.058",
@@ -827,8 +834,9 @@
       "title": "شكل المنسوب",
       "body": "المنسوب يتغير مع لوغاريتم المسافة، فيظهر مخروط الهبوط، وهو السمة الغالبة في كل مسائل البئر.",
       "source_ref": "كود 57 · القسم III · ص 35",
-      "verified_by": "gap",
-      "gap_reason": "الصفحة ص٣٥ من كود ٥٧ مش قابلة للتحقق: طبقة النص مش مقروءة ومفيش صورة صفحة في الشجرة."
+      "verified_by": "unverified",
+      "quote": "In particular, the decrease in cross-sectional area of flow as the well is approached, leading to the logarithmic “cone of depression” in the potentiometric surface, is a feature of every discharging well problem. … these radial-flow equations, which state that head will vary with the logarithm of radial distance",
+      "quote_kind": "supporting-partial"
     },
     {
       "unit_id": "V9.5.059",
@@ -836,8 +844,9 @@
       "title": "ما تعطيه معادلة ثيم",
       "body": "من التصريف ومن فرق المنسوب بين نصف قطرين تُحسب التوصيلية الهيدروليكية، بشرط وجود بئر مراقبة ثانية.",
       "source_ref": "كود 57 · القسم III · ص 35",
-      "verified_by": "gap",
-      "gap_reason": "ص٣٥–٣٦ فيها معادلة ثيم والرسم، مش حساب التوصيلية من نصف قطرين؛ Part III بيقفل في ص٣٦ — فجوة معلنة"
+      "verified_by": "unverified",
+      "quote": "Alternatively, the equation can be viewed as a method of calculating the hydraulic conductivity, K, of the aquifer on the basis of field measurements of Q and h_e − h_w, or on the basis of head measurements at any arbitrary radii, r₁ and r₂, using observation wells.",
+      "quote_kind": "supporting"
     },
     {
       "unit_id": "V9.5.060",
@@ -1187,8 +1196,9 @@
       "body": "يمكن التحقق التقريبي من التوصيلية بقياسات الاسترجاع بعد إيقاف التصريف، مع متوسط التصريف الموزون على الفترة.",
       "figure": "V9_F21.svg",
       "source_ref": "كود 104 · ص 272",
-      "verified_by": "gap",
-      "gap_reason": "الصفحة ص٢٧٢ من كود ١٠٤ خارج الجزء اللي عندنا (الجزء ١ = ٢٤١ صفحة) ومفيش صورة صفحة."
+      "verified_by": "unverified",
+      "quote": "Transmissivity, T, can be roughly checked by recovery measurements made after the discharge has been stopped. Equations 9-22 and 9-23 and the weighted average discharge per period of discharge are used with the recovery data.",
+      "quote_kind": "supporting"
     },
     {
       "unit_id": "V9.5.087",
@@ -1211,8 +1221,9 @@
       "title": "هل يوجد استرجاع أصلاً؟",
       "body": "إن لم تُسجل الاسترجاع فأنت تحرم نفسك من تحقق مستقل من التوصيلية.",
       "source_ref": "كود 104 · ص 272",
-      "verified_by": "gap",
-      "gap_reason": "«إن لم تُسجل الاسترجاع تحرم نفسك من تحقق مستقل» استنتاج البطاقة مش نص الصفحة — فجوة معلنة"
+      "verified_by": "unverified",
+      "quote": "Transmissivity, T, can be roughly checked by recovery measurements made after the discharge has been stopped. Equations 9-22 and 9-23 and the weighted average discharge per period of discharge are used with the recovery data.",
+      "quote_kind": "supporting-partial"
     },
     {
       "unit_id": "V9.5.089",
@@ -1265,8 +1276,14 @@
       "title": "مثال Nevius",
       "body": "هبوط ٩ ft من سماكة مشبعة ٣٨ ft في اختبار بتصريف ٢٠٠٠ gal/min استمر نحو ثلاثة أيام؛ صُححت البيانات للنزح قبل المطابقة.",
       "source_ref": "كود 55 · ص 19",
-      "verified_by": "gap",
-      "gap_reason": "مثال Nevius مرسوم (شكل ٧) وأرقامه في الرسم مش في النص — محتاج رندر"
+      "verified_by": "page_image",
+      "quote": "The control well was pumped at the rate of 2,000 gpm for about 3 days beginning at 0900 hours, April 14, 1964. Because observed drawdowns (9 ft) were large compared with saturated thickness (38 ft), field data were corrected for dewatering (Jacob, 1963).",
+      "quote_kind": "supporting",
+      "quote_verified_visual": {
+        "page": "19",
+        "image": "public/quote-visual-evidence/v9-ch05/V9.5.048.jpg",
+        "note": "صورة الصفحة في الشجرة؛ المقطع مقروء عليها بالعين."
+      }
     },
     {
       "unit_id": "V9.5.093",
@@ -1289,8 +1306,9 @@
       "title": "مثال Boulton",
       "body": "عندما تتجاوز Tt/SB² القيمة ٣ عند r/B أقل من ٠٫٥ تصبح آثار الإطلاق المتأخر مهملة؛ وفي موقع Nevius تحقق ذلك بعد نحو ١٫٢ يوم.",
       "source_ref": "كود 55 · ص 21",
-      "verified_by": "gap",
-      "gap_reason": "مثال Boulton على ص٢١–٢٣ بأرقام في الرسم — محتاج رندر"
+      "verified_by": "unverified",
+      "quote": "If Tt/SB² > 3 at r/B < 0.5, effects on drawdown due to delayed yield are negligible. From equation 12, t=1.2 days for the Nevius pumping test site, and one expects the equations of artesian flow to apply after that time of pumping.",
+      "quote_kind": "supporting"
     },
     {
       "unit_id": "V9.5.095",
@@ -1298,8 +1316,9 @@
       "title": "حدود اليقين",
       "body": "نتائج الخزانات غير الأرتيزية غير مؤكدة، ونسبة التوصيلية الرأسية إلى الأفقية لا تُستنتج من بيانات Nevius وحدها.",
       "source_ref": "كود 55 · ص 23",
-      "verified_by": "gap",
-      "gap_reason": "مناقشة اليقين مطبوعة، وصياغة البطاقة تلخيص لا اقتباس — فجوة"
+      "verified_by": "unverified",
+      "quote": "At the present state of the art, it is not academically feasible to relate the vertical to the horizontal conductivities from the Nevius data, nor positively to assign a numerical value to the role of delayed yield.",
+      "quote_kind": "supporting"
     },
     {
       "unit_id": "V9.5.096",

@@ -57324,6 +57324,7 @@
    "body": "تجربة حقلية مضبوطة لقياس الخصائص الهيدروليكية للصخور الحاملة والمجاورة، بمراقبة السريان الناتج عن حدود هيدروليكية معروفة.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 1",
    "quote": "An aquifer test is a controlled field experiment made to determine the hydraulic properties of water-bearing and associated rocks.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.001.jpg"
   },
   {
@@ -57338,7 +57339,10 @@
    "type": "rule",
    "title": "ثلاث مراحل",
    "body": "تصميم، ثم رصد ميداني، ثم تحليل بيانات. التصميم أهمها وأقلها شهرة.",
-   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 2"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 2",
+   "quote": "Aquifer tests require three phases as follows: DESIGN.",
+   "quote_kind": "supporting",
+   "visual_image": "quote-visual-evidence/v9-ch05/V9.5.003.jpg"
   },
   {
    "id": "V9.5.004",
@@ -57347,6 +57351,7 @@
    "body": "تصريف يتغير بمقدار Q عند زمن مرجعي، وبئر نصف قطره مهمل مفتوح لكامل السماكة، ووسط متجانس متساوي الخواص ممتد لانهائياً بين طبقتين صمّاءين، وخزن يتناسب مع المنسوب.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 5",
    "quote": "chart the progress made with artesian situations, wherein the discharging well fully penetrates a homogeneous isotropic aquifer of infinite areal extent and the discharge is changed in amount Q at time t=0.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.004.jpg"
   },
   {
@@ -57356,6 +57361,7 @@
    "body": "إنفاق المال على قياسات لا تحدد المنحنى كاملاً. التصميم هو ما يحدد توقيت القياسات ومواضع الآبار.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 2",
    "quote": "DESIGN. This phase is probably the most important but least recognized aspect of aquifer tests.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.005.jpg"
   },
   {
@@ -57365,6 +57371,7 @@
    "body": "قبل التحليل اسأل: هل أعرف حدود الخزان، وهل البئر مفتوح لكامل السماكة؟ الإجابة تغيّر المنحنى الذي تطابق عليه.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 3",
    "quote": "At every test site the boundary conditions and hydraulic properties are unknown prior to testing; therefore, the analysis of the problem in the design phase contains uncertainties.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.006.jpg"
   },
   {
@@ -57381,6 +57388,7 @@
    "body": "التوصيلية T = ١٠٠٬٠٠٠ gal/day per ft، أي ١٣٬٠٠٠ ft²/day، ومعامل الخزن الأرتيزي = ١×١٠⁻⁶ مضروباً في سماكة الخزان بالقدم.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 8",
    "quote": "In the absence of any data, assume T=100,000 gpd per ft (gallons per day per foot) =13,000 ft² per day; artesian storage coefficient =1×10⁻⁶× aquifer thickness, in feet; specific yield = 0.20 in unconfined systems; conductivity to vertical flow =1.3 ft per day.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.008.jpg"
   },
   {
@@ -57390,6 +57398,7 @@
    "body": "ابحث عن آبار إنتاج أو آبار مهجورة تصلح للاختبار قبل إنشاء آبار جديدة، فالغالب أن التركيبات القائمة غير صالحة للمراقبة.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 8",
    "quote": "The importance of making the pretest site evaluation cannot be overstressed.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.009.jpg"
   },
   {
@@ -57397,14 +57406,20 @@
    "type": "rule",
    "title": "متطلبات بئر التحكم",
    "body": "طاقة ومضخة وتحكم تصريف موثوقة، وصرف المياه بعيداً عن الخزان، ووصول لرأس البئر، وإمكانية قياس العمق قبل الضخ وأثناءه وبعده.",
-   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 6"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 8",
+   "quote": "If it is to be pumped, the control well must be equipped with reliable power, pump, and discharge-control equipment.",
+   "quote_kind": "supporting",
+   "visual_image": "quote-visual-evidence/v9-ch05/V9.5.010.jpg"
   },
   {
    "id": "V9.5.011",
    "type": "rule",
    "title": "متطلبات آبار المراقبة",
    "body": "اختبار استجابة كل بئر بحقن حجم معروف، وتثبيت نقطة قياس، وقياس المسافة من بئر التحكم بدقة.",
-   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 6"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 8",
+   "quote": "Response of all wells to changing water stages should be tested by injecting a known volume of water into each well and measuring the subsequent decline of water level.",
+   "quote_kind": "supporting",
+   "visual_image": "quote-visual-evidence/v9-ch05/V9.5.011.jpg"
   },
   {
    "id": "V9.5.012",
@@ -57413,6 +57428,7 @@
    "body": "في غياب أي بيانات تُفترض: التوصيلية ١٠٠٠٠٠ gal/day per ft، والخزن الأرتيزي ١×١٠⁻⁶ × السماكة، والإنتاج النوعي ٠٫٢٠ في الأنظمة غير المحصورة، والتوصيلية الرأسية ١٫٣ ft/day. والافتراضات تُعلن في التقرير لأنها تدخل توقع الاستجابة قبل الاختبار.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 8",
    "quote": "Estimates of transmissivity and storage coefficient should be made. Also, if leaky confining beds are suspected, leakage coefficients should be estimated.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.012.jpg"
   },
   {
@@ -57422,6 +57438,7 @@
    "body": "تجاهل التقييم دعوة صريحة لفشل الاختبار، وهو أهم ما يُراجَع قبل الضخ. والتقييم يبيّن صلاحية الآبار القائمة وتجهيزاتها للرصد، وعناصره تنطبق أيضًا لو حُفرت آبار جديدة للاختبار.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 8",
    "quote": "To ignore such an evaluation is to invite failure of the test.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.013.jpg"
   },
   {
@@ -57429,7 +57446,10 @@
    "type": "check",
    "title": "أين تذهب مياه التصريف؟",
    "body": "إن عادت المياه المصروفة إلى الخزان أثناء الاختبار فأنت تقيس شيئاً غير ما تظن. ويجب توصيل التصريف بعيدًا عن بئر التحكم حتى لا يعود إلى الخزان، والشرط خاص الأهمية في اختبار الخزانات غير المحصورة الضحلة.",
-   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 8"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 8",
+   "quote": "The water discharged must be conducted away from the control well so it cannot return to the aquifer during the test.",
+   "quote_kind": "supporting",
+   "visual_image": "quote-visual-evidence/v9-ch05/V9.5.014.jpg"
   },
   {
    "id": "V9.5.015",
@@ -57438,6 +57458,7 @@
    "body": "وضع جيولوجي وهيدروليكي واضح، ومنحنيات استجابة متاحة أو قابلة للتطوير، ومعدات رصد، ومجموعة قياسات تعطي نتيجة حاسمة.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 2",
    "quote": "Information required in the design phase is as follows: A. The geologic and hydraulic setting of the flow system is known in sufficient detail so that the boundary conditions controlling flow are known explicitly. B. Response curves ... C. Equipment ... D. Available and (or) installed observation equipment will produce a definitive set of measurements",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.015.jpg"
   },
   {
@@ -57447,6 +57468,7 @@
    "body": "للآبار الكبيرة التي تعمل فترات طويلة: ٧٢ ساعة على الأقل بتصريف منتظم، ما لم تكن ظروف الخزان بسيطة ومعروفة.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 300",
    "quote": "Normally, unless aquifer conditions are simple and uniform or are well known, such a test should be continued at a uniform rate for a minimum of 72 hours.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.016.jpg"
   },
   {
@@ -57456,6 +57478,7 @@
    "body": "لقياس التوصيلية والخزن بدقة يجب أن تغطي البيانات الجزء الحاد والجزء المسطح من منحنى النوع.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 10",
    "quote": "If the pumping test is to provide accurate values of both T and S, drawdowns must be observed over both the steep and flat parts of the type curve.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.017.jpg"
   },
   {
@@ -57465,6 +57488,7 @@
    "body": "بئر مراقبة واحد على مسافة مناسبة يعطي بيانات حاسمة للتوصيلية والخزن، والمسافة هي التي تحدد أين يقع القياس على المنحنى.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 10",
    "quote": "Many test configurations are rescued from failure by the simple expedient of drilling only one observation well at a key point in the system.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.018.jpg"
   },
   {
@@ -57474,6 +57498,7 @@
    "body": "زمن الاستجابة يتناسب مع مربع المسافة، فمضاعفة المسافة ١٠ مرات تُزيح مقياس الزمن نحو ١٠٠ مرة.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 10",
    "quote": "From the Theis type curve, we find the time scale is proportional to r². To produce a detectable drawdown of 0.01 foot 2 minutes after pumping starts, the time scale should be shifted about two orders of magnitude to the right in figure 2.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.019.jpg"
   },
   {
@@ -57481,7 +57506,10 @@
    "type": "rule",
    "title": "كل الآبار على ورقة واحدة",
    "body": "ارسم الهبوط المتوقع لكل بئر مقابل t/r² على ورقة واحدة، ليكمل مجموع البيانات شكل المنحنى.",
-   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 10"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 10",
+   "quote": "Where several wells are available, predicted response should be plotted as t/r² or r²/t for all wells on one sheet of graph paper.",
+   "quote_kind": "supporting",
+   "visual_image": "quote-visual-evidence/v9-ch05/V9.5.020.jpg"
   },
   {
    "id": "V9.5.021",
@@ -57490,6 +57518,7 @@
    "body": "السريان الأرتيزي أبسط حدوداً؛ وفي غير الأرتيزي تتحرك الحدود العليا وتظهر مركبات سريان رأسية وإطلاق غير خطي من الخزن.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 10",
    "quote": "Artesian or confined systems are generally more amenable to testing than unconfined systems.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.021.jpg"
   },
   {
@@ -57499,6 +57528,7 @@
    "body": "في غير الأرتيزي يتأثر الهبوط بالسريان العمودي عندما يكون الزمن أقل من ٥bS/Kv في النطاق بين صفر و٠٫٢ لقيمة r/b.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 11",
    "quote": "According to Boulton (1954a) and Hantush (1964a, p. 366), vertical flow components in unconfined aquifers significantly affect response when t<5bS/K_z, in the region 0<r/b<0.2",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.022.jpg"
   },
   {
@@ -57508,6 +57538,7 @@
    "body": "بسماكة ١٠٠ ft وإنتاج نوعي ٠٫٢ وتوصيلية رأسية ١٠ ft/day، يظل السريان العمودي مؤثراً نحو عشرة أيام قرب البئر المضخوخ.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 11",
    "quote": "For b=100 feet, S=0.2, and K_z=10 feet per day, we find response is affected by vertical flow for as long as t=5×100×0.2/10=10 days near the pumped well.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.023.jpg"
   },
   {
@@ -57516,7 +57547,8 @@
    "title": "بئر مراقبة قريب جداً",
    "body": "بئر مراقبة قريب جدًا: قياسات أول دقيقة غير ممكنة عمليًا، فلا يُعرَّف من المنحنى إلا جزؤه المسطّح، ومعامل الخزن لا يُستخرج حتى بحدود مرتبة قدر واحدة. وللحصول على التوصيلية والخزن معًا يجب رصد الجزأين الحاد والمسطّح.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 10",
-   "quote": "It is practically impossible to obtain meaningful measurements of drawdown during the first minute of the test. Thus only the flat part of the right-hand curve can be defined by measurements in the available observation well … it is unlikely the storage coefficient could be obtained within an order of magnitude. If the pumping test is to provide accurate values of both T and S, drawdowns must be observed over both the steep and flat parts of the type curve."
+   "quote": "It is practically impossible to obtain meaningful measurements of drawdown during the first minute of the test. Thus only the flat part of the right-hand curve can be defined by measurements in the available observation well … it is unlikely the storage coefficient could be obtained within an order of magnitude. If the pumping test is to provide accurate values of both T and S, drawdowns must be observed over both the steep and flat parts of the type curve.",
+   "quote_kind": "original"
   },
   {
    "id": "V9.5.025",
@@ -57525,6 +57557,7 @@
    "body": "عمق الماء ±٠٫٠١ ft، والمسافة بين الآبار ±٠٫٥%، وتزامن الزمن ±١% من الزمن منذ بدء التحكم.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 11",
    "quote": "1. Control-well discharge (±10 percent). 2. Depth to water in wells below measuring point (±0.01 ft). 3. Distance from control well to each observation well (±0.5 percent). 4. Synchronous time (±1 percent of time since control effected).",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.025.jpg"
   },
   {
@@ -57533,7 +57566,8 @@
    "title": "نقطة القياس",
    "body": "نقطة مرجعية ثابتة وحدّ حاد بحيث لا يتجاوز عدم اليقين في منسوب العلامة ٠٫٠٠٣ ft، وتُعلَّم بطلاء ليقيس الراصد في الموضع نفسه.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 15",
-   "quote": "The measuring point at each observation well is a reference point, and as such, should be stable."
+   "quote": "The measuring point at each observation well is a reference point, and as such, should be stable.",
+   "quote_kind": "supporting"
   },
   {
    "id": "V9.5.027",
@@ -57542,6 +57576,7 @@
    "body": "الفترة السابقة للاختبار يجب أن تكون ضعف مدته على الأقل، وإلا تعذّر فصل الاستجابة عن الاتجاه الطبيعي.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 16",
    "quote": "Measurements made before the test will identify the extent to which such effects control the depth to water at the test site.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.027.jpg"
   },
   {
@@ -57551,6 +57586,7 @@
    "body": "كل دورة لوغاريتمية في الزمن يجب أن تحتوي عشرة قياسات موزعة خلالها، لا قياساً عند كل طرف.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 16",
    "quote": "Depth to water in all wells should be measured with sufficient frequency that each logarithmic cycle in time on the data plots contains at least 10 data points spread through the cycle.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.028.jpg"
   },
   {
@@ -57560,6 +57596,7 @@
    "body": "بعد بدء الضخ: ١، ١٫٢، ١٫٥، ٢، ٢٫٥، ٣، ٤، ٥، ٦، ٧، ٨ دقائق، ثم مضاعفات عشرية لهذه الأرقام حتى نهاية الاختبار.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 16",
    "quote": "Depth to water in all wells should be measured with sufficient frequency that each logarithmic cycle in time on the data plots contains at least 10 data points spread through the cycle.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.029.jpg"
   },
   {
@@ -57569,6 +57606,7 @@
    "body": "في الآبار الأرتيزية قد يصل أثر الضغط الجوي إلى قدم في أيام، فيُسجَّل الضغط الجوي بحساسية ٠٫٠١ inch of mercury ويُستخدم لتصحيح المناسيب.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 17",
    "quote": "Pretest observations are compared with records of barometric pressure to find whether corrections are needed.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.030.jpg"
   },
   {
@@ -57578,6 +57616,7 @@
    "body": "راصد بلا نقطة مؤشَّرة يجد نقطته بنفسه، فيخرج منحنى متذبذب، وهذا سبب كافٍ للفشل.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 15",
    "quote": "The measuring point at each observation well is a reference point, and as such, should be stable. More than one observer is generally employed on pumping tests, and unless measuring points are clearly marked on the casing or other firm structure, each observer is likely to find his own.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.031.jpg"
   },
   {
@@ -57587,6 +57626,7 @@
    "body": "قبل الحكم على الهبوط، مدّ خط الاتجاه السابق واستمر به، والهبوط هو الفرق عن الخط لا عن أول قياس.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 16",
    "quote": "Significant effects due to nearby wells can ordinarily be removed from the data with accuracy if the on-off times of the wells are monitored before and during the test.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.032.jpg"
   },
   {
@@ -57596,6 +57636,7 @@
    "body": "تصريف بئر التحكم يُقاس بدقة ±١٠%، وعمق الماء في الآبار ±٠٫٠١ ft، والمسافة من بئر التحكم إلى بئر المراقبة ±٠٫٥%، والتوقيت المتزامن ±١% من الزمن منذ بدء التحكم، ومناسيب نقاط القياس ±٠٫٠١ ft. وهذه حدود السماح في السجل الميداني.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 11",
    "quote": "1. Control-well discharge (±10 percent).",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.033.jpg"
   },
   {
@@ -57605,6 +57646,7 @@
    "body": "لا يُسمح بتغير التصريف أكثر من ±١٠%، وإلا ظهرت تشوهات يصعب علاجها في التحليل.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 17",
    "quote": "The discharge rate should never be allowed to vary more than ±10 percent, if practicable, because such variations produce aberrations in drawdowns that are difficult to treat in data analysis.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.034.jpg"
   },
   {
@@ -57614,6 +57656,7 @@
    "body": "المضخات الكهربائية تعطي تصريفاً أكثر ثباتاً، أما محركات الاحتراق فقد يتغير تصريفها بين الليل والنهار بنسبة ٢٥ إلى ٥٠%.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 16",
    "quote": "Pumps powered by electric motors produce the most constant discharge. Engines, even though equipped with automatic speed control, produce discharge varying as much as 25-50 percent between day and night.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.035.jpg"
   },
   {
@@ -57622,7 +57665,8 @@
    "title": "كيف تقيس التصريف",
    "body": "التصريفات الصغيرة حتى ٥٠ gal/min تُقاس بحجم معروف وزمن، وما يزيد على ١٠٠٠ gal/min يُقاس بالهدارات أو بطرق قياس المجاري.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 16",
-   "quote": "Small discharge rates, say not more than 50 gpm (gallons per minute), can be measured conveniently by noting the time needed to fill a container of known volume. Discharge rates in excess of 1,000 gpm, if carried from the pump in an open channel, are sometimes measured by stream-gaging methods or by weirs temporarily installed in the channel."
+   "quote": "Small discharge rates, say not more than 50 gpm (gallons per minute), can be measured conveniently by noting the time needed to fill a container of known volume. Discharge rates in excess of 1,000 gpm, if carried from the pump in an open channel, are sometimes measured by stream-gaging methods or by weirs temporarily installed in the channel.",
+   "quote_kind": "original"
   },
   {
    "id": "V9.5.037",
@@ -57631,6 +57675,7 @@
    "body": "للمعدات الكهربائية: ٥، ١٠، ٢٠، ٣٠، ٦٠، ١٢٠، ٢٤٠، ٤٨٠، ٧٢٠، ١٤٤٠ دقيقة بعد بدء المضخة، ثم يومياً.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 16",
    "quote": "Output from electrically driven equipment nominally requires measurement, and possibly adjustment, at 5, 10, 20, 30, 60, 120, 240, 480, 720, and 1,440 minutes after the pump is started and daily thereafter.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.037.jpg"
   },
   {
@@ -57640,6 +57685,7 @@
    "body": "يُغلق الصمام جزئياً قبل التشغيل، ثم يُفتح تدريجياً كلما انخفض المنسوب للحفاظ على تصريف ثابت.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 16",
    "quote": "If the test requires a step change in discharge, a valve in the discharge line is partly closed before starting the pump.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.038.jpg"
   },
   {
@@ -57649,6 +57695,7 @@
    "body": "تصريف أقل يعني هبوطاً أقل، فتُقرأ معاملات خاطئة. رصد التصريف جزء من الاختبار لا عمل إضافي.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 17",
    "quote": "Where there is doubt about control of discharge, the observer should continuously monitor the test until experience indicates drift rates; then measurement frequency can be established accordingly.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.039.jpg"
   },
   {
@@ -57658,6 +57705,7 @@
    "body": "العتاد يُعاير قبل الاختبار، والعدادات التالفة تُستبدل ولا تُصحَّح حسابياً بعد الاختبار.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 15",
    "quote": "Therefore it is good practice to install a reliable gage, one that has recently been calibrated, prior to the test.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.040.jpg"
   },
   {
@@ -57667,6 +57715,7 @@
    "body": "الهبوط s يُحسب بدلالة دالة البئر W(u)، والوسيط u = r²S/(٤Tt)، حيث r المسافة من البئر وt الزمن منذ بدء التصريف.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 4",
    "quote": "Rearranging equations 1 and 2 there follows: s = [Q/(4πT)] W(u) (3)",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.041.jpg"
   },
   {
@@ -57674,7 +57723,10 @@
    "type": "concept",
    "title": "دالة البئر",
    "body": "W(u) تسمى دالة البئر، وهي الجزء الذي يحمل شكل المنحنى؛ والباقي ثوابت للاختبار الواحد.",
-   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 5"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 4",
+   "quote": "Graphical analysis of drawdown is centered around a type curve-here a curve of u versus W (u)-plotted on log paper.",
+   "quote_kind": "supporting",
+   "visual_image": "quote-visual-evidence/v9-ch05/V9.5.042.jpg"
   },
   {
    "id": "V9.5.043",
@@ -57682,7 +57734,10 @@
    "title": "المطابقة اللوغاريتمية",
    "body": "ارسم s مقابل r²/t، أو مقابل ١/t لبئر واحدة، على ورق لوغاريتمي بنفس مقياس منحنى النوع، ثم حرّك الورقة بالتوازي حتى أفضل مطابقة.",
    "figure": "V9_F19.svg",
-   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 2"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 4",
+   "quote": "Graphical analysis of drawdown is centered around a type curve-here a curve of u versus W (u)-plotted on log paper.",
+   "quote_kind": "supporting",
+   "visual_image": "quote-visual-evidence/v9-ch05/V9.5.043.jpg"
   },
   {
    "id": "V9.5.044",
@@ -57691,6 +57746,7 @@
    "body": "كل اختبار يمكن كتابته على صورة s = C·f(r²S/Tt، α، β…)، حيث C وf يعتمدان على شكل الخزان وتوزيع معاملاته.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 4",
    "quote": "Thus a general form of equation 1 may be written as follows: s = Q/σT f(r²S/Tt, α, β, ...) (5) where the constant C and the function f are dependent on the shape of the aquifer and on the distribution and nature of hydraulic coefficients of the rocks.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.044.jpg"
   },
   {
@@ -57699,7 +57755,8 @@
    "title": "من أين تأتي التوصيلية والخزن",
    "body": "بعد المطابقة تُحسب التوصيلية من إزاحة المحور الرأسي، ومعامل الخزن من إزاحة المحور الأفقي، عند نقطة مطابقة واحدة.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 4",
-   "quote": "An arbitrary point is selected anywhere on the overlapping [part] of the sheets and the coordinates of this common point are recorded … These data are then used with equations 3 and 4 to solve for T and S."
+   "quote": "An arbitrary point is selected anywhere on the overlapping [part] of the sheets and the coordinates of this common point are recorded … These data are then used with equations 3 and 4 to solve for T and S.",
+   "quote_kind": "original"
   },
   {
    "id": "V9.5.046",
@@ -57708,6 +57765,7 @@
    "body": "حفظ الصيغ المقيدة والتقاطعات لا يُحسّن دقة النتائج، والمطابقة اللوغاريتمية هي الطريق الأكثر أماناً.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 4",
    "quote": "Many descriptions of data analysis have stressed the use of special types of graph paper, intercepts, and asymptotic forms of each type curve. In the writer's experience, none of these techniques enhances the hydraulic data obtained.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.046.jpg"
   },
   {
@@ -57717,6 +57775,7 @@
    "body": "إن كانت بياناتك على الجزء المسطح فقط فقد تصلح التوصيلية، وقد يخطئ معامل الخزن بمرتبة كاملة.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 10",
    "quote": "If the pumping test is to provide accurate values of both T and S, drawdowns must be observed over both the steep and flat parts of the type curve.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.047.jpg"
   },
   {
@@ -57724,7 +57783,10 @@
    "type": "concept",
    "title": "حدود المطابقة",
    "body": "المطابقة تفترض تحقق فرضيات Theis؛ وإن كان الخزان متسرباً أو غير أرتيزي فالمطابقة تعطي أرقاماً لا معاملات.",
-   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 18"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 19",
+   "quote": "It is easily seen that if the Theis type curve is applied to data without discrimination, errors in T may easily be as much as an order of magnitude, while the computed value of S can be in greater error if the confining beds are permeable.",
+   "quote_kind": "supporting",
+   "visual_image": "quote-visual-evidence/v9-ch05/V9.5.048.jpg"
   },
   {
    "id": "V9.5.049",
@@ -57733,6 +57795,7 @@
    "body": "التقريب يصلح عندما تكون u أقل من ٠٫٠١، أي عندما تصبح r²/t صغيرة جداً؛ عنده تُهمل حدود المتسلسلة بعد الحدين الأولين.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 249",
    "quote": "When the value of u in equation 9-8 is less than 0.01 (i.e., when r²/t becomes very small), the terms following the first two terms of the series equation for W(u) may be neglected",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.049.jpg"
   },
   {
@@ -57742,6 +57805,7 @@
    "body": "s = (٢٫٣٠٣Q/٤πT)·log(٢٫٢٥Tt/r²S). والثابت ٢٫٣٠٣ ناتج تحويل اللوغاريتم الطبيعي إلى عشري.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 250",
    "quote": "s = (2.303Q/4πT)(log 2.25Tt/r²S)",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.050.jpg"
   },
   {
@@ -57750,7 +57814,8 @@
    "title": "التوصيلية من ميل الزمن",
    "body": "في مخطط الهبوط مقابل الزمن: T = ٢٫٣٠٣Q/(٤πΔs)، حيث Δs الفرق في الهبوط على دورة لوغاريتمية كاملة.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 250، 251",
-   "quote": "The straight-line portion of this curve is projected to cover at least one log cycle and the zero drawdown axis. Transmissivity is calculated by: T = 2.303Q / 2πΔs where: Δs is the difference in drawdown over one log cycle."
+   "quote": "The straight-line portion of this curve is projected to cover at least one log cycle and the zero drawdown axis. Transmissivity is calculated by: T = 2.303Q / 2πΔs where: Δs is the difference in drawdown over one log cycle.",
+   "quote_kind": "original"
   },
   {
    "id": "V9.5.052",
@@ -57759,6 +57824,7 @@
    "body": "في مخطط الهبوط مقابل المسافة عند زمن واحد: T = ٢٫٣٠٣Q/(٢πΔs)؛ لاحظ أن المقام ٢π لا ٤π.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 250",
    "quote": "T = 2.303Q / 2πΔs",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.052.jpg"
   },
   {
@@ -57768,6 +57834,7 @@
    "body": "S = ٢٫٢٥T·t₀/r²، حيث t₀ زمن التقاطع مع محور الهبوط الصفري؛ وعند استخدام نصف قطر البئر تُوضع r_w مكان r.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 250",
    "quote": "S = 2.25Tt / r₀²",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.053.jpg"
   },
   {
@@ -57777,6 +57844,7 @@
    "body": "تصريف ١٢١٠ gal/min وفرق هبوط ٠٫٩٠ ft على دورة: النتيجة التوصيلية قريبة من ٣٣ ft²/min، ومعامل الخزن قريب من ٠٫٠٥٦.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 247",
    "quote": "Q = 1210 gal/min = 161.8 ft³/min · Δs = 1.90 − 1.0 = 0.90 · T₁ = 29.65/0.90 = 33.0 ft²/min · AVG. T = 33.3 ft²/min · Average S = 0.056",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.054.jpg"
   },
   {
@@ -57786,6 +57854,7 @@
    "body": "فرق هبوط ١٫٨٤ ft على مسافة مرجعية ١٥١٠ ft: النتيجة التوصيلية قريبة من ٣٢٫٢ ft²/min، ومعامل الخزن قريب من ٠٫٠٦٥.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 248",
    "quote": "Q = 1210 gal/min = 161.8 ft³/min · Δs = 2.17 − 0.33 = 1.84 ft · r₀ = 1510 ft · T = 372.6/2π × 1.84 = 32.2 ft²/min · S = 2.25Tt/r₀² = 0.065",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.055.jpg"
   },
   {
@@ -57794,7 +57863,8 @@
    "title": "تقريب على بيانات مبكرة",
    "body": "التقريب يصلح لما u أصغر من ٠٫٠١: عندها تُهمَل الحدود اللي بعد أول حدين في متسلسلة W(u)، وتُستبدل معادلة السلسلة بالتقريب المبسّط اللي بعدها.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 249",
-   "quote": "When the value of u in equation 9-8 is less than 0.01 (i.e., when r²/t becomes very small), the terms following the first two terms of the series equation for W(u) may be neglected and equation 9-9 may then be approximated by:"
+   "quote": "When the value of u in equation 9-8 is less than 0.01 (i.e., when r²/t becomes very small), the terms following the first two terms of the series equation for W(u) may be neglected and equation 9-9 may then be approximated by:",
+   "quote_kind": "original"
   },
   {
    "id": "V9.5.057",
@@ -57824,6 +57894,7 @@
    "body": "ثيم (١٩٠٦) قدّم معادلة الاستجابة للسريان الشعاعي المستقر، وظلت أساس التحليل نحو ٣٠ عاماً قبل Theis.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 5",
    "quote": "Gunther Thiem is credited with first developing, in 1906, the response equation for steady radial flow (Ferris and others, 1962). The Thiem formula endured as the analytical equation for aquifer-test analysis for about 30 years.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.060.jpg"
   },
   {
@@ -57833,6 +57904,7 @@
    "body": "Theis أضاف الخزن فسمح باختبارات أقصر بكثير؛ أما ثيم فيحتاج استقراراً قد لا يأتي في الخزان.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 5",
    "quote": "The Thiem formula endured as the analytical equation for aquifer-test analysis for about 30 years. The Theis (1935) equation represents a highly significant improvement in the technology of ground-water flow because an effective mathematical description of nonsteady ground-water flow accounting for storage was introduced.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.061.jpg"
   },
   {
@@ -57855,7 +57927,8 @@
    "title": "أين يظهر المخروط",
    "body": "فقد المنسوب قرب البئر هو أكبر فقد في المنظومة، وهو ما يجعل شكل المخروط أهم من أي تفصيل آخر.",
    "source_ref": "كود 57 · USGS TWRI 3-B2 - Introduction to Ground-Water Hydraulics - Programed Text (Bennett 1976) · القسم III · ص 35",
-   "quote": "It is in fact the dominant feature of such problems, since the head losses close to the well, within this 'cone of depression' are normally the largest head losses associated with the operation of a well."
+   "quote": "It is in fact the dominant feature of such problems, since the head losses close to the well, within this 'cone of depression' are normally the largest head losses associated with the operation of a well.",
+   "quote_kind": "original"
   },
   {
    "id": "V9.5.065",
@@ -57864,6 +57937,7 @@
    "body": "Jacob أدخل معادلة السريان المستقر لخزان متسرب، أي خزان إحدى طبقتيه الحاجزتين أو كلتاهما منفذة.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 5",
    "quote": "Prior to 1946, equations were based on the assumption that confining beds above and below the aquifer had zero hydraulic conductivity. Jacob (1946) changed that by introducing the steady-flow equation for a “leaky” aquifer, an aquifer in which one or both of the confining beds are significantly permeable.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.065.jpg"
   },
   {
@@ -57873,6 +57947,7 @@
    "body": "قدّما حلاً للسريان غير المستقر في الخزان المتسرب بافتراض سريان مستقر مستمر في إحدى الطبقتين.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 5",
    "quote": "Hantush and Jacob (1955) advanced a solution for nonsteady flow in the leaky aquifer",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.066.jpg"
   },
   {
@@ -57880,7 +57955,10 @@
    "type": "concept",
    "title": "Hantush 1960",
    "body": "حل يشمل المساهمتين غير المستقرتين من الطبقتين الحاجزتين، ويُعد الأعم من كل ما قبله.",
-   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 6"
+   "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 6",
+   "quote": "Hantush (1960) presented equations for nonsteady contributions from both the upper and lower confining beds of an artesian aquifer.",
+   "quote_kind": "supporting",
+   "visual_image": "quote-visual-evidence/v9-ch05/V9.5.067.jpg"
   },
   {
    "id": "V9.5.068",
@@ -57889,6 +57967,7 @@
    "body": "عندما يكون معامل التسرب صفراً فالخزان محكم ومنحناه هو منحنى Theis نفسه؛ وكلما زاد المعامل زادت مساهمة الطبقات المنفذة في السريان.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 17",
    "quote": "The curve β=0 is for nonleaky artesian aquifers and is identical with the Theis type curve.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.068.jpg"
   },
   {
@@ -57897,7 +57976,8 @@
    "title": "Theis على خزان متسرب",
    "body": "تطبيق منحنى Theis دون تمييز قد يخطئ التوصيلية بمرتبة كاملة، ويكون الخطأ في معامل الخزن أكبر إذا كانت الطبقات منفذة.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 19",
-   "quote": "It is easily seen that if the Theis type curve is applied to data without discrimination, errors in T may easily be as much as an order of magnitude, while the computed value of S can be in greater error if the confining beds are permeable."
+   "quote": "It is easily seen that if the Theis type curve is applied to data without discrimination, errors in T may easily be as much as an order of magnitude, while the computed value of S can be in greater error if the confining beds are permeable.",
+   "quote_kind": "original"
   },
   {
    "id": "V9.5.070",
@@ -57927,6 +58007,7 @@
    "body": "إحداث تغيير مفاجئ في منسوب البئر، بإضافة ماء أو إخراجه أو إزاحة، ثم تسجيل عودة المنسوب إلى سكونه.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 367",
    "quote": "Where the water level is shallow and clean water is readily available, water injection or bailing is often the easiest method.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.073.jpg"
   },
   {
@@ -57936,6 +58017,7 @@
    "body": "الاختيار حسب الموقع: الحقن أو سحب الماء حيث الماء قريب ونظيف، والإزاحة أو حقن الهواء حيث الماء عميق أو الموقع بعيد أو التخلص من الماء مشكلة.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 367",
    "quote": "Causing a rapid rise by displacing water in the well by dropping a pipe or weight or injecting air may be preferable at remote sites where clean water may not be readily available.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.074.jpg"
   },
   {
@@ -57945,6 +58027,7 @@
    "body": "نظّف التجويف، وسجّل طوله وقطره بدقة، وقِس المنسوب الساكن، وابدأ القياس فوراً بعد إدخال الإزاحة.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 367",
    "quote": "Prior to introducing the slug, the well bore or test cavity needs to be as clean as possible to remove anything that will impede movement of water from the cavity to the surrounding aquifer material. The cavity length and diameter need to be recorded as accurately as possible. The static water level should then be carefully measured and recorded. Water-level measurements must begin immediately following introduction of the slug.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.075.jpg"
   },
   {
@@ -57954,6 +58037,7 @@
    "body": "الطريقة الأكثر موثوقية مِجس ضغط مع مسجل بيانات، لأنها تعطي قياسات أكثر تكراراً ودقة من القياس اليدوي.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 367",
    "quote": "However, the most reliable method is to use a pressure transducer connected to an automatic data logger. This method permits much more frequent and precise measurements and leads to greater reliability of estimates of hydraulic conductivity.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.076.jpg"
   },
   {
@@ -57963,6 +58047,7 @@
    "body": "Hvorslev (1951)، وBouwer–Rice (1989)، وCooper–Bredehoeft–Papadopulos (1967)، مع طرق خاصة بالخزانات المشققة.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 367",
    "quote": "These methods include Hvorslev (1951), Bouwer and Rice (1989), and Cooper, Bredehoeft, and Papadopulos (1967).",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.077.jpg"
   },
   {
@@ -57972,6 +58057,7 @@
    "body": "يُرسَم تغير منسوب البئر على مقياس نصف لوغاريتمي، ويُقرأ الزمن الأساسي عند نسبة ٠٫٣٧، ثم تُحسب التوصيلية من أبعاد التجويف وعامل الشكل.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 368",
    "quote": "Plotting this field data on a semi-log graph (with [H-h]/[H-H₀] on the y axis as a log scale) should approximate a straight line (figure 10-17b). At the point where (H-h)/(H-H₀) = 0.37, the corresponding time value on the x axis is equal to T₀, which is defined by Hvorslev as the basic time lag",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.078.jpg"
   },
   {
@@ -57988,6 +58074,7 @@
    "body": "طريقة Hvorslev تُهمل خزن البئر وقد تفقد دقتها عند وجود تغليف حصوي؛ وطريقة Bouwer تفترض خزناً بئرياً محدوداً بلا خزن في الخزان.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 367",
    "quote": "It neglects wellbore storage and thus may not be as accurate where a gravel pack is present.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.080.jpg"
   },
   {
@@ -57998,6 +58085,7 @@
    "figure": "V9_F20.svg",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 299",
    "quote": "Usually the tests are started at a low step, such as 25 percent of design capacity, and increased in three or four incremental steps, such as 50, 75, 100, and 125 percent of capacity.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.081.jpg"
   },
   {
@@ -58007,6 +58095,7 @@
    "body": "المرحلة الأولى تستمر حتى شبه استقرار المنسوب، عادة من ساعة إلى أربع ساعات، وكل مرحلة تالية بنفس المدة.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 299",
    "quote": "The first step is continued until the water level reaches approximate stabilization. This usually is reached within a period ranging from 1 to 4 hours. Subsequent steps are run for the same length of time as the first.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.082.jpg"
   },
   {
@@ -58016,6 +58105,7 @@
    "body": "السعة النوعية المقارنة، أي التصريف مقابل الهبوط عند تصريفات مختلفة، لتحديد أنسب سعة تشغيل وضبط المضخة.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 299",
    "quote": "Step tests are used principally to determine the comparative specific capacity (i.e., yield versus drawdown, of a well at different rates of discharge).",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.083.jpg"
   },
   {
@@ -58024,7 +58114,8 @@
    "title": "سعة نوعية تزيد مع التصريف",
    "body": "إن ظهر ذلك في بئر جديد فالاستنتاج أن تطوير البئر غير كافٍ، لا أن البئر أفضل عند تصريف أعلى.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 299",
-   "quote": "If a step test of a new well shows increasing specific capacity with increasing discharge, it probably indicates that the well is continuing to develop and that the original development was inadequate."
+   "quote": "If a step test of a new well shows increasing specific capacity with increasing discharge, it probably indicates that the well is continuing to develop and that the original development was inadequate.",
+   "quote_kind": "original"
   },
   {
    "id": "V9.5.085",
@@ -58033,6 +58124,7 @@
    "body": "Jacob (1947) وRorabaugh (1953) استخدما تحليل اختبارات المراحل لتقدير كفاءة البئر، وMogg (1968) يرى أن الأساس هو السعة النوعية النظرية.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 299",
    "quote": "Analyses of data from step tests of discharging wells have been used by Jacob (1947) and Rorabaugh (1953) to determine the efficiency of wells.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.085.jpg"
   },
   {
@@ -58050,6 +58142,7 @@
    "body": "من الناحية المثالية تتبع كل مرحلة فترة استرجاع، لكن كلفة ذلك قد لا تبرر، ولذلك تُجرى الاختبارات عادة بلا توقف.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 299",
    "quote": "Ideally, a recovery period should follow each step, but the costs of such a procedure often cannot be justified.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.087.jpg"
   },
   {
@@ -58066,6 +58159,7 @@
    "body": "ارسم أعماق المناسيب والتصريف مقابل الزمن لكل نقطة رصد، ودوّن على المنحنيات مصادر الشواذ.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 17",
    "quote": "The first step is to plot observed depths to water and discharge as a function of time for each observation point.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.089.jpg"
   },
   {
@@ -58075,6 +58169,7 @@
    "body": "Jacob (١٩٦٣) بيّن أن طرح s²/٢b من الهبوط يجعل معادلات السريان الأرتيزي صالحة، ويُرسَم s − s²/٢b مقابل الزمن.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 17",
    "quote": "Jacob’s corrections for dewatering apply only if flow is predominantly radial.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.090.jpg"
   },
   {
@@ -58084,6 +58179,7 @@
    "body": "S = S'·(b − s)/b، حيث s الهبوط التقريبي عند المتوسط الهندسي لأنصاف أقطار آبار المراقبة في نهاية الضخ.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 17",
    "quote": "The value of S is determined by adjusting S′ as follows: S = (b − s)S′/b (10) where s is the approximate drawdown at the geometric mean radius of all observation wells at the end of pumping.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.091.jpg"
   },
   {
@@ -58100,6 +58196,7 @@
    "body": "التصحيح يصلح للسريان الشعاعي الغالب فقط، ولا يُعتمد قرب بئر جزئي الاختراق أو في الأزمنة المبكرة.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 17",
    "quote": "Therefore they should not be relied on to produce exact adjustment where vertical flow components are dominant, such as near a partially penetrating pumping well or at early times in unconfined systems.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.093.jpg"
   },
   {
@@ -58123,6 +58220,7 @@
    "body": "اسأل: هل الشاذة من الخزان أم من نقطة القياس أو التصريف أو الضغط الجوي؟ التصحيح يسبق التفسير.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 17",
    "quote": "Notes are made on the resulting hydrographs to indicate sources of aberrations in depth to water, and those which might be adjusted are identified.",
+   "quote_kind": "supporting",
    "visual_image": "quote-visual-evidence/v9-ch05/V9.5.096.jpg"
   },
   {
@@ -58131,7 +58229,9 @@
    "title": "تخطيط الاختبار قبل تنفيذه",
    "body": "اختبار الضخ ليس إجراءً ميدانيًّا يُدار بالحدس، بل تجربة تُصمم: ما الهدف؟ ما الخصائص المطلوبة؟ ما دقة الأرقام المطلوبة؟ من الإجابات تُشتق مدة الاختبار ومعدل الضخ ومواقع آبار المراقبة. اختبار بلا هدف واضح يعطي بيانات لا تُحلَّل. هذا يحدد ما يجب قياسه.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 3",
-   "quote": "the analysis of the problem in the design phase contains uncertainties"
+   "quote": "the analysis of the problem in the design phase contains uncertainties",
+   "quote_kind": "original",
+   "visual_image": "quote-visual-evidence/v9-ch05/V9.5.006.jpg"
   },
   {
    "id": "V9.5.098",
@@ -58139,7 +58239,8 @@
    "title": "مراقبة المنسوب أثناء الاختبار",
    "body": "القياسات في بئر المراقبة هي ما يعطي خصائص الطبقة، أما القياس في بئر الضخ فيتأثر بفقد الضغط حول المصفاة. الاعتماد على بئر الضخ وحده يعطي نفاذية أقل من الحقيقية، لأن جزءًا من الهبوط يستهلكه البئر نفسه.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 14",
-   "quote": "Float-operated recorders are convenient if the test is to be of long duration"
+   "quote": "Float-operated recorders are convenient if the test is to be of long duration",
+   "quote_kind": "original"
   },
   {
    "id": "V9.5.099",
@@ -58147,7 +58248,8 @@
    "title": "ضبط معدل الضخ",
    "body": "معدل الضخ يجب أن يبقى ثابتًا خلال الاختبار، لأن المعادلات تفترض ثباته. أي تغير يجب أن يُسجل بوقته، ويُعالج في التحليل. الاختبار الذي يتغير معدله بلا توثيق يعطي منحنى لا يمكن تفسيره بثقة. وفي الميدان، يُستخدم خزان معايرة وتُقاس الكمية دوريًّا، لأن الاعتماد على تقدير المضخة وحدها ليس قياسًا.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 17",
-   "quote": "variations produce aberrations in drawdowns that are difficult to treat in data analysis"
+   "quote": "variations produce aberrations in drawdowns that are difficult to treat in data analysis",
+   "quote_kind": "original"
   },
   {
    "id": "V9.5.100",
@@ -58155,7 +58257,8 @@
    "title": "تطبيق منحنيات النوع",
    "body": "منحنيات النوع طريقة لمطابقة البيانات المقاسة بمنحنى نظري معروف، للحصول على خصائص الطبقة. تُستخدم عند عدم توفر حل مباشر أو عند الحاجة إلى التحقق من شكل المنحنى. المطابقة تحتاج اختيار الجزء الصحيح من البيانات، وهذا هو موضع الخطأ الأكثر شيوعًا.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 19",
-   "quote": "if the Theis type curve is applied to data without discrimination"
+   "quote": "if the Theis type curve is applied to data without discrimination",
+   "quote_kind": "original"
   },
   {
    "id": "V9.5.101",
@@ -58163,7 +58266,8 @@
    "title": "الخزانات الحرة والتعامل معها",
    "body": "في الخزان الحر يتغير الجزء المشبع أثناء الضخ، فتصير السماكة متغيرة، وهذا يخالف افتراض المعادلات. الحل العملي تصحيح الهبوط إلى ما يعادل خزانًا محبوسًا، ثم تحليل البيانات. إغفال التصحيح يعطي معامل خزن مبالغًا فيه.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 23",
-   "quote": "would better define specific yield and its variation with time"
+   "quote": "would better define specific yield and its variation with time",
+   "quote_kind": "original"
   },
   {
    "id": "V9.5.102",
@@ -58185,7 +58289,8 @@
    "title": "اختبارات الآبار وتقدير الإنتاجية",
    "body": "اختبار الضخ هو الطريقة العملية لتقدير النفاذية ومعامل الخزن من الموقع نفسه. يُضخ البئر بمعدل ثابت وتُسجل الهبوطات في البئر وفي آبار المراقبة مع الزمن، ثم يُحلّل المنحنى بطريقة تناسب نوع الخزان وحدوده. النتيجة تُستخدم في تصميم البئر ومعدل الضخ الآمن، وهي أدق من أي تقدير نظري من وصف الطبقة. من الأخطاء العملية إنهاء الاختبار بسرعة عند ثبات الهبوط في البئر فقط، دون مراقبة، فيصير الناتج وصفًا للبئر لا للخزان. وجود بئر مراقبة واحد على الأقل هو ما يجعل التفسير ممكنًا، وهو ما يغيب في كثير من الآبار المنفردة.",
    "source_ref": "كود 186 · 186-USGS-WSP-2220-Basic-Ground-Water-Hydrology-Heath-2004 · ص 34",
-   "quote": "Determining the yield of ground-water systems"
+   "quote": "Determining the yield of ground-water systems",
+   "quote_kind": "original"
   },
   {
    "id": "V9.5.105",
@@ -58193,7 +58298,8 @@
    "title": "حساب التصرف الآمن للبئر",
    "body": "التَّصَرُّف الآمن هو أعلى تصرف يمكن سحبه دون أن يهبط المَنْسُوب إلى حد يضر بالبئر أو بالجيران أو بنوعية الماء. يُحسب من نتائج اختبار الضخ مع هامش، ويُقارن بالتَّغْذِيَة السنوية للخزان.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 598",
-   "quote": "All these factors should be considered in estimating probable maximum and minimum pumping levels"
+   "quote": "All these factors should be considered in estimating probable maximum and minimum pumping levels",
+   "quote_kind": "original"
   },
   {
    "id": "V9.5.106",
@@ -58201,7 +58307,8 @@
    "title": "معامل الخزن ومعناه",
    "body": "في الخزانات المحبوسة يكون صغيرًا جدًا لأن الماء يأتي من انضغاط الماء والصخور، وفي الخزانات الحرة يقترب من المحصول النوعي. الفرق بين الحالتين يفسر لماذا يستجيب خزان محبوس للضخ بسرعة وبمخزون قليل، بينما يعطي خزان حر ماءً أكثر بهبوط أبطأ.",
    "source_ref": "كود 57 · USGS TWRI 3-B2 - Introduction to Ground-Water Hydraulics - Programed Text (Bennett 1976) · ص 55",
-   "quote": "the storage coefficient of the artesian zone will probably be smaller"
+   "quote": "the storage coefficient of the artesian zone will probably be smaller",
+   "quote_kind": "original"
   },
   {
    "id": "V9.5.107",
@@ -58209,7 +58316,8 @@
    "title": "التراكب: آبار متعددة وحدود",
    "body": "لأن المعادلات خطية، يمكن جمع تأثير عدة آبار بالتراكب: هبوط أي نقطة هو مجموع هبوطات الآبار المفردة. هذا يسمح بحساب تداخل الآبار وحقول الضخ.",
    "source_ref": "كود 57 · USGS TWRI 3-B2 - Introduction to Ground-Water Hydraulics - Programed Text (Bennett 1976) · ص 112",
-   "quote": "h and the various derivatives of h occur only in the first power"
+   "quote": "h and the various derivatives of h occur only in the first power",
+   "quote_kind": "original"
   },
   {
    "id": "V9.5.108",
@@ -58231,7 +58339,8 @@
    "title": "قراءة منحنى الهبوط مع الزمن",
    "body": "منحنى الهَبُوط على ورقة نصف لوغاريتمية أو لوغاريتمية يكشف نوع الخزان: خط مستقيم في نطاق معين يدل على خزان محبوس، وانحناء متأخر يدل على تغذية أو تسرب. تحليل المنحنى يحتاج اختيار الجزء الصحيح من البيانات، لأن بداية الضخ مضطربة ونهايته قد تتأثر بحدود.",
    "source_ref": "كود 57 · USGS TWRI 3-B2 - Introduction to Ground-Water Hydraulics - Programed Text (Bennett 1976) · ص 35",
-   "quote": "is actually the drawdown in the pumping well"
+   "quote": "is actually the drawdown in the pumping well",
+   "quote_kind": "original"
   }
  ],
  "9/ch06": [

@@ -118,8 +118,8 @@ for (const [k, n] of vqVol) {
 }
 
 // ٦) نوع الاقتباس
-const badKind = cards.filter((c) => c.quote_kind && !["original", "supporting"].includes(String(c.quote_kind)));
-const supNoQuote = cards.filter((c) => String(c.quote_kind) === "supporting" && !(c.quote || "").trim());
+const badKind = cards.filter((c) => c.quote_kind && !["original", "supporting", "supporting-partial"].includes(String(c.quote_kind)));
+const supNoQuote = cards.filter((c) => String(c.quote_kind || "").startsWith("supporting") && !(c.quote || "").trim());
 const attributedCount = cards.filter(attributed).length;
 const attributedPrev = typeof snapshot.attributed_count === "number" ? snapshot.attributed_count : null;
 const attributedDrop = attributedPrev !== null && attributedCount < attributedPrev ? { was: attributedPrev, now: attributedCount } : null;
