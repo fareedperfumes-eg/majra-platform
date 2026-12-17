@@ -42,7 +42,7 @@ if (!fs.existsSync(SRC)) {
 }
 
 // \b في JS بيعتبر الحرف العربي «مش حرف»، فـ«\bص» مايتطابقش أبدًا — كان بيسقط كل صفحة عربية ويعدّ ٦٩ بدل ١٢٢٧.
-const PAGE = /p\.\s*\d+|ص\s*[0-9٠-٩]+/;
+const PAGE = /p\.\s*\d+|ص\s*[0-9٠-٩]+|PDF\s*[0-9٠-٩]+/i;
 const CLAIM_FULL = new Set(["page_image", "pdf_layer", "decoded_text", "official_web"]);
 const fp = (c) => crypto.createHash("sha1").update(`${c.unit_id}|${(c.quote || "").trim()}`).digest("hex").slice(0, 16);
 

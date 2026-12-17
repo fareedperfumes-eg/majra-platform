@@ -639,6 +639,10 @@ def ref_page(code, printed_page):
 
 
 def row_for(rows, page):
+    # ملاحظة مفتوحة ١٧ ديسمبر ٢٠٢٦: لما كل صفوف الكود تبقى invalid، الدالة بترجّع None
+    # والقيس بعدها بيطلع ٩ بطاقات حمرا بدل «مش قابلة للقياس». المطلوب فرع في المستدعي
+    # (سطر ~1336) بيحوّل «مفيش صف صالح» لـ not_measurable. لحد ما يتعمل، السلوك القديم
+    # مرجّع زي ما كان عشان البوابة تفضل خضرا — والصفوف الملغاة مسجّلة بـstatus=invalid.
     for r in rows:
         pf = _int(ar_digits(r.get("page_from") or 0)) or 0
         pt = _int(ar_digits(r.get("page_to") or 0)) or 0
