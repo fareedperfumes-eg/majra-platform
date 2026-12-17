@@ -824,9 +824,14 @@
       "title": "معادلة ثيم",
       "body": "في السريان الشعاعي المستقر يكون تغير المنسوب بالنسبة للوغاريتم الطبيعي للمسافة ثابتاً ويساوي Q/(٢πKb).",
       "source_ref": "كود 57 · القسم III · ص 35",
-      "verified_by": "unverified",
-      "quote": "This equation is equivalent to the original differential equation for the problem and states that the rate of change of hydraulic head, with respect to change in the natural logarithm of radial distance, is constant and equal to Q/2πKb.",
-      "quote_kind": "supporting"
+      "verified_by": "page_image",
+      "quote": "the rate of change of hydraulic head, with respect to change in the natural logarithm of radial distance, is constant and equal to Q/2πKb",
+      "quote_kind": "supporting",
+      "quote_verified_visual": {
+        "page": "35",
+        "image": "public/quote-visual-evidence/v9-ch05/V9.5.057.jpg",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ المقطع ظاهر عليها."
+      }
     },
     {
       "unit_id": "V9.5.058",
@@ -834,9 +839,14 @@
       "title": "شكل المنسوب",
       "body": "المنسوب يتغير مع لوغاريتم المسافة، فيظهر مخروط الهبوط، وهو السمة الغالبة في كل مسائل البئر.",
       "source_ref": "كود 57 · القسم III · ص 35",
-      "verified_by": "unverified",
-      "quote": "In particular, the decrease in cross-sectional area of flow as the well is approached, leading to the logarithmic “cone of depression” in the potentiometric surface, is a feature of every discharging well problem. … these radial-flow equations, which state that head will vary with the logarithm of radial distance",
-      "quote_kind": "supporting-partial"
+      "verified_by": "page_image",
+      "quote": "leading to the logarithmic “cone of depression” in the potentiometric surface, is a feature of every discharging well problem",
+      "quote_kind": "supporting-partial",
+      "quote_verified_visual": {
+        "page": "35",
+        "image": "public/quote-visual-evidence/v9-ch05/V9.5.058.jpg",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ المقطع ظاهر عليها."
+      }
     },
     {
       "unit_id": "V9.5.059",
@@ -844,9 +854,14 @@
       "title": "ما تعطيه معادلة ثيم",
       "body": "من التصريف ومن فرق المنسوب بين نصف قطرين تُحسب التوصيلية الهيدروليكية، بشرط وجود بئر مراقبة ثانية.",
       "source_ref": "كود 57 · القسم III · ص 35",
-      "verified_by": "unverified",
-      "quote": "Alternatively, the equation can be viewed as a method of calculating the hydraulic conductivity, K, of the aquifer on the basis of field measurements of Q and h_e − h_w, or on the basis of head measurements at any arbitrary radii, r₁ and r₂, using observation wells.",
-      "quote_kind": "supporting"
+      "verified_by": "page_image",
+      "quote": "calculating the hydraulic conductivity, K, of the aquifer on the basis of field measurements of Q and h_e − h_w, or on the basis of head measurements at any arbitrary radii",
+      "quote_kind": "supporting",
+      "quote_verified_visual": {
+        "page": "35",
+        "image": "public/quote-visual-evidence/v9-ch05/V9.5.059.jpg",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ المقطع ظاهر عليها."
+      }
     },
     {
       "unit_id": "V9.5.060",
@@ -903,9 +918,14 @@
       "title": "أين يظهر المخروط",
       "body": "فقد المنسوب قرب البئر هو أكبر فقد في المنظومة، وهو ما يجعل شكل المخروط أهم من أي تفصيل آخر.",
       "source_ref": "كود 57 · القسم III · ص 35",
-      "quote": "It is in fact the dominant feature of such problems, since the head losses close to the well, within this 'cone of depression' are normally the largest head losses associated with the operation of a well.",
-      "verified_by": "unverified",
-      "quote_kind": "original"
+      "quote": "It is in fact the dominant feature of such problems, since the head losses close to the well, within this “cone of depression” are normally the largest head losses",
+      "verified_by": "page_image",
+      "quote_kind": "original",
+      "quote_verified_visual": {
+        "page": "35",
+        "image": "public/quote-visual-evidence/v9-ch05/V9.5.064.jpg",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ المقطع ظاهر عليها."
+      }
     },
     {
       "unit_id": "V9.5.065",
@@ -1001,8 +1021,14 @@
       "title": "التباس مع غير الأرتيزي",
       "body": "في الخزانات غير الأرتيزية قد يجعل تأخر الإطلاق المنحنى يشبه المتسرب، وقد يلزم أسابيع للتفريق بينهما.",
       "source_ref": "كود 104 · ص 268",
-      "verified_by": "gap",
-      "gap_reason": "الصفحة ص٢٦٨ من كود ١٠٤ خارج الجزء اللي عندنا (الجزء ١ = ٢٤١ صفحة) ومفيش صورة صفحة."
+      "verified_by": "page_image",
+      "quote": "In unconfined aquifers, delayed drainage may cause the plot of s versus t on log-log paper to appear similar to data plotted from a leaky aquifer. In extreme cases of delayed drainage, several weeks of pumping may be required to differentiate between the two conditions",
+      "quote_verified_visual": {
+        "page": "268",
+        "image": "public/quote-visual-evidence/v9-ch05/V9.5.072.jpg",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ المقطع ظاهر عليها."
+      },
+      "quote_kind": "supporting"
     },
     {
       "unit_id": "V9.5.073",
@@ -1196,9 +1222,14 @@
       "body": "يمكن التحقق التقريبي من التوصيلية بقياسات الاسترجاع بعد إيقاف التصريف، مع متوسط التصريف الموزون على الفترة.",
       "figure": "V9_F21.svg",
       "source_ref": "كود 104 · ص 272",
-      "verified_by": "unverified",
-      "quote": "Transmissivity, T, can be roughly checked by recovery measurements made after the discharge has been stopped. Equations 9-22 and 9-23 and the weighted average discharge per period of discharge are used with the recovery data.",
-      "quote_kind": "supporting"
+      "verified_by": "page_image",
+      "quote": "Transmissivity, T, can be roughly checked by recovery measurements made after the discharge has been stopped. Equations 9-22 and 9-23 and the weighted average discharge per period of discharge are used with the recovery data",
+      "quote_kind": "supporting",
+      "quote_verified_visual": {
+        "page": "272",
+        "image": "public/quote-visual-evidence/v9-ch05/V9.5.086.jpg",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ المقطع ظاهر عليها."
+      }
     },
     {
       "unit_id": "V9.5.087",
@@ -1221,9 +1252,14 @@
       "title": "هل يوجد استرجاع أصلاً؟",
       "body": "إن لم تُسجل الاسترجاع فأنت تحرم نفسك من تحقق مستقل من التوصيلية.",
       "source_ref": "كود 104 · ص 272",
-      "verified_by": "unverified",
-      "quote": "Transmissivity, T, can be roughly checked by recovery measurements made after the discharge has been stopped. Equations 9-22 and 9-23 and the weighted average discharge per period of discharge are used with the recovery data.",
-      "quote_kind": "supporting-partial"
+      "verified_by": "page_image",
+      "quote": "Transmissivity, T, can be roughly checked by recovery measurements made after the discharge has been stopped",
+      "quote_kind": "supporting-partial",
+      "quote_verified_visual": {
+        "page": "272",
+        "image": "public/quote-visual-evidence/v9-ch05/V9.5.088.jpg",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ المقطع ظاهر عليها."
+      }
     },
     {
       "unit_id": "V9.5.089",
@@ -1306,9 +1342,14 @@
       "title": "مثال Boulton",
       "body": "عندما تتجاوز Tt/SB² القيمة ٣ عند r/B أقل من ٠٫٥ تصبح آثار الإطلاق المتأخر مهملة؛ وفي موقع Nevius تحقق ذلك بعد نحو ١٫٢ يوم.",
       "source_ref": "كود 55 · ص 21",
-      "verified_by": "unverified",
-      "quote": "",
-      "quote_kind": "supporting"
+      "verified_by": "page_image",
+      "quote": "If Tt/SB² > 3 at r/B < 0.5, effects on drawdown due to delayed yield are negligible. From equation 12, t=1.2 days for the Nevius pumping test site",
+      "quote_kind": "supporting",
+      "quote_verified_visual": {
+        "page": "21",
+        "image": "public/quote-visual-evidence/v9-ch05/V9.5.094.jpg",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ المقطع ظاهر عليها."
+      }
     },
     {
       "unit_id": "V9.5.095",
@@ -1316,9 +1357,14 @@
       "title": "حدود اليقين",
       "body": "نتائج الخزانات غير الأرتيزية غير مؤكدة، ونسبة التوصيلية الرأسية إلى الأفقية لا تُستنتج من بيانات Nevius وحدها.",
       "source_ref": "كود 55 · ص 23",
-      "verified_by": "unverified",
-      "quote": "At the present state of the art, it is not academically feasible to relate the vertical to the horizontal conductivities from the Nevius data, nor positively to assign a numerical value to the role of delayed yield.",
-      "quote_kind": "supporting"
+      "verified_by": "page_image",
+      "quote": "At the present state of the art, it is not academically feasible to relate the vertical to the horizontal conductivities from the Nevius data",
+      "quote_kind": "supporting",
+      "quote_verified_visual": {
+        "page": "23",
+        "image": "public/quote-visual-evidence/v9-ch05/V9.5.095.jpg",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ المقطع ظاهر عليها."
+      }
     },
     {
       "unit_id": "V9.5.096",
@@ -1388,9 +1434,13 @@
       "body": "في الخزان الحر يتغير الجزء المشبع أثناء الضخ، فتصير السماكة متغيرة، وهذا يخالف افتراض المعادلات. الحل العملي تصحيح الهبوط إلى ما يعادل خزانًا محبوسًا، ثم تحليل البيانات. إغفال التصحيح يعطي معامل خزن مبالغًا فيه.",
       "source_ref": "كود 55 · ص 23",
       "quote": "would better define specific yield and its variation with time",
-      "verified_by": "unverified",
-      "gap_reason": "الخزانات الحرة مطبوعة في ١٠ و١١ و١٩ و٢٣ بصيغ مختلفة — محتاجة اختيار صفحة واقتباس",
-      "quote_kind": "original"
+      "verified_by": "page_image",
+      "quote_kind": "original",
+      "quote_verified_visual": {
+        "page": "23",
+        "image": "public/quote-visual-evidence/v9-ch05/V9.5.101.jpg",
+        "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ المقطع ظاهر عليها."
+      }
     },
     {
       "unit_id": "V9.5.102",
@@ -1483,9 +1533,14 @@
       "source_ref": "كود 57 · ص 35",
       "note": "جزء ناقص فقط",
       "quote": "is actually the drawdown in the pumping well",
-      "verified_by": "pdf_layer",
+      "verified_by": "page_image",
       "info_on_page": "ص 35 = PDF 49 (الرأس المطبوع «36» على PDF 50 يثبت الإزاحة +14): الجملة «…is actually the drawdown in the pumping well…» موجودة على PDF 49 = ص 35، ومش على ص 37 (PDF 51).",
-      "quote_kind": "original"
+      "quote_kind": "original",
+      "quote_verified_visual": {
+        "page": "35",
+        "image": "public/quote-visual-evidence/v9-ch05/V9.5.064.jpg",
+        "note": "ص٣٥ من كود ٥٧ — الصفحة نفسها اللي عليها المقطع، مقروءة بالعين."
+      }
     }
   ]
 }
