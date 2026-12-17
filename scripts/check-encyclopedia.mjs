@@ -462,7 +462,9 @@ if (!argTarget || argTarget === "--all") {
     if (fs.existsSync(pd)) fs.writeFileSync(path.join(pd, "encyclopedia-gate.json"), gj);
   } catch (e) { console.log("تحذير: public/data/encyclopedia-gate.json مش اتكتب — " + e.message); }
   console.log(`RESULT: ${hardRed ? "FAIL" : incomplete.length ? "INCOMPLETE" : nomesAll ? "NOT_MEASURED" : "OK"} (known ${redChapters.length - newRed.length} · new ${newRed.length} · debt-4h ${debtAll}${incomplete.length ? ` · incomplete: ${incomplete.join(" · ")}` : ""}) (checker ${oSha} on commit ${oCommit})`);
-  process.exit(hardRed || incomplete.length ? 1 : 0);
+  // قرار المالك ١٧/١٢/٢٠٢٦: NOT_MEASURED = exit 2. بوابة بتعدّي وهي مش بتقيس أسوأ من بوابة فاشلة.
+  const _nomes = !hardRed && !incomplete.length && !!nomesAll;
+  process.exit(hardRed || incomplete.length ? 1 : _nomes ? 2 : 0);
 }
 const target = argTarget;
 const [vol, ch] = target.split("/");
