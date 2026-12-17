@@ -502,7 +502,7 @@
     },
     {
       "unit_id": "V2.17.050",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Minimum legible unit",
       "body": "Minimum legible unit\nأصغر وحدة مقروءة\nأصغر عرض يُرى على الورق، نحو 0.5 مم مضروبة في المقام",
       "source_ref": "مؤلَّف · بلا مصدر مطبوع",

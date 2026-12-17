@@ -431,7 +431,7 @@
   },
   {
    "unit_id": "V7.3.052",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Return period",
    "body": "Return period\nفترة العودة\nمتوسط الزمن بين حدثين متساويين أو أكبر، ومقلوبها هو الاحتمال السنوي للتجاوز.",
    "source_ref": "كود 70 · ص 2",
@@ -439,7 +439,7 @@
   },
   {
    "unit_id": "V7.3.053",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Annual exceedance probability",
    "body": "Annual exceedance probability\nالاحتمال السنوي للتجاوز\nاحتمال أن يتجاوز الحدث قيمة معينة في أي سنة، ويساوي مقلوب فترة العودة.",
    "source_ref": "كود 70 · ص 3",
@@ -447,7 +447,7 @@
   },
   {
    "unit_id": "V7.3.054",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Flood extent",
    "body": "Flood extent\nامتداد الغمر\nالمساحة التي يصل إليها الماء عند فترة عودة محددة.",
    "source_ref": "كود 50 · ص 230",
@@ -455,7 +455,7 @@
   },
   {
    "unit_id": "V7.3.055",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Flood level map",
    "body": "Flood level map\nخريطة المنسوب\nخريطة المنسوب المطلق للماء، تُقارن مباشرة بمناسيب الأرضيات والطرق.",
    "source_ref": "كود 50 · ص 230",
@@ -463,7 +463,7 @@
   },
   {
    "unit_id": "V7.3.056",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Weighted hazard index",
    "body": "Weighted hazard index\nمؤشر خطر موزون\nمجموع فئة الخطر في كل نطاق مضروبة في احتمال النطاق، للمقارنة بين المواقع.",
    "source_ref": "كود 254 · ص 4",

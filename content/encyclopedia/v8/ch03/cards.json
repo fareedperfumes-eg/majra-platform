@@ -799,7 +799,7 @@
   },
   {
    "unit_id": "V8.3.080",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Retention basin",
    "body": "Retention basin\nحوض احتجاز\nحوض يخزن ماء العاصفة ويطلقه ببطء أو يتسرب إلى الأرض.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -809,7 +809,7 @@
   },
   {
    "unit_id": "V8.3.081",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Floodway",
    "body": "Floodway\nمسار فيضان محمي\nشريط أرضي يُمنع البناء فيه لأنه مسار الماء.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -819,7 +819,7 @@
   },
   {
    "unit_id": "V8.3.082",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Room for the River",
    "body": "Room for the River\nإعطاء النهر مساحة\nفلسفة تخفض المنسوب بزيادة مقطع الجريان لا برفع الجسور.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -829,7 +829,7 @@
   },
   {
    "unit_id": "V8.3.083",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Sponge city",
    "body": "Sponge city\nمدينة إسفنجية\nإطار يجعل المدينة تمتص ماءها وتخزنه بدل تصريفه سريعاً.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -839,7 +839,7 @@
   },
   {
    "unit_id": "V8.3.084",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Design philosophy",
    "body": "Design philosophy\nفلسفة التصميم\nالمبدأ الذي يقرر ماذا نفعل بالماء: نسرّعه، أو نبطئه، أو نعطيه مساحة.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -849,7 +849,7 @@
   },
   {
    "unit_id": "V8.3.085",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Transferability",
    "body": "Transferability\nقابلية النقل\nمدى صلاحية حل من سياق آخر في سياقنا بشروطه.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",

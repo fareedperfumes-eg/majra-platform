@@ -394,7 +394,7 @@
     },
     {
       "unit_id": "V7.11.043",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Floodplain zoning",
       "body": "Floodplain zoning\nتقسيم مناطق الفيضان\nتقسيم الأرض بحسب الخطر مع استخدامات مسموحة.",
       "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -404,7 +404,7 @@
     },
     {
       "unit_id": "V7.11.044",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Floodway",
       "body": "Floodway\nمجرى الفيضان\nالجزء الذي يجب أن يبقى مفتوحاً لمرور الماء.",
       "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -414,7 +414,7 @@
     },
     {
       "unit_id": "V7.11.045",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Freeboard",
       "body": "Freeboard\nهامش الارتفاع\nارتفاع إضافي فوق منسوب الفيضان التصميمي.",
       "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -424,7 +424,7 @@
     },
     {
       "unit_id": "V7.11.046",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Evacuation plan",
       "body": "Evacuation plan\nخطة الإخلاء\nخطة تحدد المسارات والملاجئ والأزمنة.",
       "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -434,7 +434,7 @@
     },
     {
       "unit_id": "V7.11.047",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Continuity of operations",
       "body": "Continuity of operations\nاستمرارية العمل\nقدرة المنشأة الحيوية على العمل أثناء الحدث.",
       "source_ref": "مؤلَّف · بلا مصدر مطبوع",

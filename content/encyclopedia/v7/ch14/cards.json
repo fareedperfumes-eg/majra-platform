@@ -351,7 +351,7 @@
   },
   {
    "unit_id": "V7.14.041",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Governance",
    "body": "Governance — الحوكمة: من يقرر، ومن يموّل، ومن يُحاسَب، وبأي نص. وهي ليست الهيكل الإداري وحده، بل توزيع الصلاحية والمال والمساءلة على المراحل.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -361,7 +361,7 @@
   },
   {
    "unit_id": "V7.14.042",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Institutional mandate",
    "body": "Institutional mandate\nالاختصاص المؤسسي\nما تملكه جهة بنص رسمي من قرار ومسؤولية.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -371,7 +371,7 @@
   },
   {
    "unit_id": "V7.14.043",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Coordination mechanism",
    "body": "Coordination mechanism\nآلية التنسيق\nترتيب معلن لتبادل البيانات وحل التعارض.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -381,7 +381,7 @@
   },
   {
    "unit_id": "V7.14.044",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Maintenance funding",
    "body": "Maintenance funding\nتمويل الصيانة\nتخصيص سنوي ثابت لإبقاء المنشأة صالحة.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -391,7 +391,7 @@
   },
   {
    "unit_id": "V7.14.045",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Accountability",
    "body": "Accountability\nالمساءلة\nربط النتيجة بجهة مسؤولة تقدم تقريراً.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",

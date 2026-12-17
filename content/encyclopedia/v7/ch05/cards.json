@@ -466,7 +466,7 @@
   },
   {
    "unit_id": "V7.5.052",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Multi-criteria evaluation",
    "body": "Multi-criteria evaluation\nالتقييم متعدد المعايير\nجمع طبقات مختلفة في درجة واحدة بعد تطبيعها ووزنها.",
    "source_ref": "كود 288 · ص 20",
@@ -474,7 +474,7 @@
   },
   {
    "unit_id": "V7.5.053",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Normalisation",
    "body": "Normalisation\nالتطبيع\nتحويل طبقات بمقاييس مختلفة إلى مقياس واحد مشترك قبل جمعها.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -484,7 +484,7 @@
   },
   {
    "unit_id": "V7.5.054",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — AHP",
    "body": "AHP\nالتحليل الهرمي\nطريقة لاستخراج أوزان من مقارنات ثنائية بين الطبقات مع قياس اتساقها.",
    "source_ref": "كود 288 · ص 26",
@@ -492,7 +492,7 @@
   },
   {
    "unit_id": "V7.5.055",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Weight",
    "body": "Weight\nالوزن\nقيمة تعبّر عن أهمية طبقة في الدرجة المركبة، ومجموعها واحد بعد التطبيع.",
    "source_ref": "كود 288 · ص 65",
@@ -500,7 +500,7 @@
   },
   {
    "unit_id": "V7.5.056",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Sensitivity analysis",
    "body": "Sensitivity analysis\nتحليل الحساسية\nإعادة الحساب بأوزان أو مدخلات مختلفة لقياس هل يتغير الترتيب.",
    "source_ref": "كود 288 · ص 68",

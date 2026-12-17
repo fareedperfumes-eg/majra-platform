@@ -472,7 +472,7 @@
     },
     {
       "unit_id": "V2.14.048",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Early run",
       "body": "Early run\nالنسخة السريعة\nأسرع إصدار وأقلها دقة، للإنذار",
       "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -482,7 +482,7 @@
     },
     {
       "unit_id": "V2.14.049",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Final run",
       "body": "Final run\nالنسخة النهائية\nأدق إصدار وأبطأه، للمشروع والتقييم",
       "source_ref": "مؤلَّف · بلا مصدر مطبوع",

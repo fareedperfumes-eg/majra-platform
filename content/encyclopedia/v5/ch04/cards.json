@@ -211,7 +211,7 @@
     },
     {
       "unit_id": "V5.4.026",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Detention basin",
       "body": "Detention basin\nحوض احتجاز\nيحجز الماء مؤقتاً ويُخرجه بمخرج محسوب، ويعود فارغاً.",
       "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس",
@@ -219,7 +219,7 @@
     },
     {
       "unit_id": "V5.4.027",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Retention basin",
       "body": "Retention basin\nحوض احتباس\nيحتفظ بجزء من الماء دائماً أو يسمح بتسربه إلى الأرض.",
       "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس",
@@ -227,7 +227,7 @@
     },
     {
       "unit_id": "V5.4.028",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Stage-storage curve",
       "body": "Stage-storage curve\nمنحنى السعة والمنسوب\nعلاقة بين منسوب الماء في الحوض والحجم المخزون عنده.",
       "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس",
@@ -235,7 +235,7 @@
     },
     {
       "unit_id": "V5.4.029",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Outlet control",
       "body": "Outlet control\nالتحكم في المخرج\nتحديد تصريف الخروج بفتحة أو أنبوب أو منظم.",
       "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس",
@@ -243,7 +243,7 @@
     },
     {
       "unit_id": "V5.4.030",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Coefficient of discharge",
       "body": "Coefficient of discharge\nمعامل التصريف\nمعامل يحوّل التصريف النظري للفتحة إلى تصريف فعلي.",
       "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس",
@@ -251,7 +251,7 @@
     },
     {
       "unit_id": "V5.4.031",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Freeboard",
       "body": "Freeboard\nالمسافة الحرة\nما بين أقصى منسوب تصميمي وحافة الحوض.",
       "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس",

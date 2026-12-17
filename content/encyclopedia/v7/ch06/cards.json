@@ -379,7 +379,7 @@
   },
   {
    "unit_id": "V7.6.044",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — General circulation model (GCM)",
    "body": "General circulation model (GCM)\nنموذج المناخ العالمي\nنموذج يحاكي المناخ على شبكة خشنة تغطي الأرض.",
    "source_ref": "كود 309 · ص 3 · تعريف GCM ودقته",
@@ -387,7 +387,7 @@
   },
   {
    "unit_id": "V7.6.045",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Regional climate model (RCM)",
    "body": "Regional climate model (RCM)\nنموذج المناخ الإقليمي\nنموذج يحاكي منطقة أصغر بدقة أعلى بحدود من نموذج عالمي.",
    "source_ref": "كود 310 · ص 2 · تعريف النموذج الإقليمي ودقته",
@@ -395,7 +395,7 @@
   },
   {
    "unit_id": "V7.6.046",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Downscaling",
    "body": "Downscaling\nالتنزيل\nنقل المعلومة المناخية من مقياس خشن إلى مقياس الحوض.",
    "source_ref": "كود 309 · ص 3 · التنزيل من المقياس الخشن إلى المحلي",
@@ -403,7 +403,7 @@
   },
   {
    "unit_id": "V7.6.047",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Bias correction",
    "body": "Bias correction\nتصحيح التحيز\nتحويل يقرّب المحاكى من المرصود في فترة مشتركة.",
    "source_ref": "كود 310 · ص 11 · مطابقة التوزيع بين المحاكى والمرصود",
@@ -411,7 +411,7 @@
   },
   {
    "unit_id": "V7.6.048",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Ensemble",
    "body": "Ensemble\nمجموعة نماذج\nعدة نماذج أو تشغيلات تُقرأ معاً لإظهار عدم اليقين.",
    "source_ref": "كود 310 · ص 2 · معنى مجموعة النماذج",

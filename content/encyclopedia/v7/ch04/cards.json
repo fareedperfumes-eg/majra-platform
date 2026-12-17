@@ -394,7 +394,7 @@
   },
   {
    "unit_id": "V7.4.049",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Critical infrastructure",
    "body": "Critical infrastructure\nالبنية التحتية الحيوية\nأصول يؤدي توقفها إلى أثر فوري على الأرواح أو على خدمة لا بديل لها في الساعات الأولى.",
    "source_ref": "كود 286 · ص 12",
@@ -402,7 +402,7 @@
   },
   {
    "unit_id": "V7.4.050",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Asset register",
    "body": "Asset register\nسجل الأصول\nقائمة موثقة بالأصول ومواقعها ومصادرها وتواريخها ودرجة الثقة في كل منها.",
    "source_ref": "كود 194 · ص 10",
@@ -410,7 +410,7 @@
   },
   {
    "unit_id": "V7.4.051",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Exposure indicator",
    "body": "Exposure indicator\nمؤشر التعرض\nقياس كمي لما هو داخل نطاق الخطر: نسبة أصل، أو عدد مستفيدين، أو طول شبكة.",
    "source_ref": "إرشاد · بلا إسناد",
@@ -418,7 +418,7 @@
   },
   {
    "unit_id": "V7.4.052",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Dependency map",
    "body": "Dependency map\nمخطط الاعتماد\nرسم لعقد الأصول وأسهم الاعتماد بينها، يُستخدم لإيجاد نقاط الاختناق.",
    "source_ref": "كود 286 · ص 12",
@@ -426,7 +426,7 @@
   },
   {
    "unit_id": "V7.4.053",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Resilience duration",
    "body": "Resilience duration\nمدة الصمود\nعدد الساعات التي يعمل فيها الأصل بلا مصدره المعتاد.",
    "source_ref": "كود 286 · ص 22",

@@ -363,7 +363,7 @@
     },
     {
       "unit_id": "V7.9.042",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Warning message",
       "body": "Warning message\nرسالة التحذير\nرسالة تحدد الخطر والمكان والفعل المطلوب.",
       "source_ref": "كود 290 · ص 7",
@@ -371,7 +371,7 @@
     },
     {
       "unit_id": "V7.9.043",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Warning level",
       "body": "Warning level\nمستوى الإنذار\nدرجة متفق عليها لها معنى وفعل ثابتان.",
       "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -381,7 +381,7 @@
     },
     {
       "unit_id": "V7.9.044",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Dissemination channel",
       "body": "Dissemination channel\nقناة النشر\nالوسيلة التي تصل بها الرسالة إلى الجمهور.",
       "source_ref": "كود 290 · ص 7",
@@ -389,7 +389,7 @@
     },
     {
       "unit_id": "V7.9.045",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Response plan",
       "body": "Response plan\nخطة الاستجابة\nخطة تحدد الأدوار والموارد لكل مستوى إنذار.",
       "source_ref": "كود 290 · ص 8",
@@ -397,7 +397,7 @@
     },
     {
       "unit_id": "V7.9.046",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Exercise",
       "body": "Exercise — تمرين: اختبار دوري لقياس زمن النظام الفعلي من لحظة التجاوز إلى وصول الرسالة وبدء الحركة، ويُقارَن بالزمن المطلوب لا بالزمن المفترض على الورق.",
       "source_ref": "كود 290 · ص 8",

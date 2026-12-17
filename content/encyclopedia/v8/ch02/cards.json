@@ -728,7 +728,7 @@
   },
   {
    "unit_id": "V8.2.075",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Alluvial fan",
    "body": "Alluvial fan\nمروح فيضي\nجسم رسوبي عند مصب وادٍ يوزع الماء والرواسب على السهل.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -738,7 +738,7 @@
   },
   {
    "unit_id": "V8.2.076",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Residual risk",
    "body": "Residual risk\nالخطر المتبقي\nما يبقى بعد تنفيذ التدبير، ويُعلن ويُدار ولا يُنكر.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -748,7 +748,7 @@
   },
   {
    "unit_id": "V8.2.077",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Dam safety",
    "body": "Dam safety\nسلامة السدود\nمنظومة تفتيش وتشغيل وطوارئ تحفظ السد كتدبير لا كخطر.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -758,7 +758,7 @@
   },
   {
    "unit_id": "V8.2.078",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Design storm",
    "body": "Design storm\nالعاصفة التصميمية\nهطول اصطناعي يمثل حالة معينة اختيرت بمعيار مخاطرة.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -768,7 +768,7 @@
   },
   {
    "unit_id": "V8.2.079",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Record period",
    "body": "Record period\nطول السجل\nعدد سنوات القياس التي بُني عليها التحليل الإحصائي.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -778,7 +778,7 @@
   },
   {
    "unit_id": "V8.2.080",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Flash flood guidance",
    "body": "Flash flood guidance\nعتبات التوجيه\nقيم مطر أو رطوبة تسبق الجريان بفترة قصيرة تُستخدم للتحذير.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",

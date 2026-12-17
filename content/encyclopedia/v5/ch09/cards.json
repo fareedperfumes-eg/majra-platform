@@ -667,7 +667,7 @@
     },
     {
       "unit_id": "V5.9.083",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Inlet control",
       "body": "المصطلح (EN): Inlet control\nالمقابل العربي: تحكم المدخل\nالتعريف داخل السياق: حالة لا يجري فيها البرميل ممتلئاً ويحكم شكل الفتحة التصريف.",
       "source_ref": "كود 264 · ص 3.2 · Ch 3 Culvert Hydraulic Design",
@@ -675,7 +675,7 @@
     },
     {
       "unit_id": "V5.9.084",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Outlet control",
       "body": "المصطلح (EN): Outlet control\nالمقابل العربي: تحكم المخرج\nالتعريف داخل السياق: حالة يجري فيها البرميل ممتلئاً ويحكم منسوب الذيل والفواقد التصريف.",
       "source_ref": "كود 264 · ص 3.5 · Ch 3 Culvert Hydraulic Design",

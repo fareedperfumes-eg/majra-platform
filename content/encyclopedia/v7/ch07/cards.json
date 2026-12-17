@@ -388,7 +388,7 @@
   },
   {
    "unit_id": "V7.7.043",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Non-stationarity",
    "body": "Non-stationarity\nعدم الثبات\nتغير خصائص التوزيع الإحصائي مع الزمن.",
    "source_ref": "كود 297 · ص 2",
@@ -396,7 +396,7 @@
   },
   {
    "unit_id": "V7.7.044",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Safety margin",
    "body": "Safety margin\nهامش الأمان\nزيادة معلنة فوق القيمة المحسوبة لتغطية ما لا نعرفه.",
    "source_ref": "كود 294 · ص 6-3",
@@ -404,7 +404,7 @@
   },
   {
    "unit_id": "V7.7.045",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Robustness",
    "body": "Robustness\nالمرونة\nقدرة المنشأة على تحمل حدث أكبر من التصميم دون انهيار مفاجئ.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -414,7 +414,7 @@
   },
   {
    "unit_id": "V7.7.046",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Uplift factor",
    "body": "Uplift factor\nعامل الزيادة\nمعامل يُضرب في تصريف التصميم ليمثل سيناريو معلناً.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -424,7 +424,7 @@
   },
   {
    "unit_id": "V7.7.047",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Adaptive pathway",
    "body": "Adaptive pathway\nمسار تكيفي\nقرارات على مراحل تُطلقها مؤشرات محددة مسبقاً.",
    "source_ref": "كود 297 · ص 11",

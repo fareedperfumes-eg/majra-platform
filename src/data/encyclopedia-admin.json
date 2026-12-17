@@ -7456,7 +7456,7 @@
   },
   {
    "id": "V2.8.057",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Flow direction",
    "body": "Flow direction\nاتجاه الجريان\nالخلايا الثماني التي يخرج منها الماء من كل خلية",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
@@ -8386,7 +8386,7 @@
   },
   {
    "id": "V2.10.055",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Mixed pixel",
    "body": "Mixed pixel\nالخلية المختلطة\nخلية تغطي أكثر من سطح واحد بحكم واحد",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
@@ -9708,14 +9708,14 @@
   },
   {
    "id": "V2.13.051",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Optical sensor",
    "body": "Optical sensor\nمستشعر بصري\nيسجل الضوء المنعكس ويحتاج سماء صافية",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V2.13.052",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — SAR",
    "body": "SAR\nرادار الفتحة الصناعية\nيرسل موجته ويستقبلها، يرى ليلاً وفي السحاب",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
@@ -10150,14 +10150,14 @@
   },
   {
    "id": "V2.14.048",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Early run",
    "body": "Early run\nالنسخة السريعة\nأسرع إصدار وأقلها دقة، للإنذار",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V2.14.049",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Final run",
    "body": "Final run\nالنسخة النهائية\nأدق إصدار وأبطأه، للمشروع والتقييم",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
@@ -10974,7 +10974,7 @@
   },
   {
    "id": "V2.17.050",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Minimum legible unit",
    "body": "Minimum legible unit\nأصغر وحدة مقروءة\nأصغر عرض يُرى على الورق، نحو 0.5 مم مضروبة في المقام",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
@@ -12536,35 +12536,35 @@
   },
   {
    "id": "V3.1.071",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — فيضان التصميم",
    "body": "التصريف أو المنسوب الذي تُحسب عليه أبعاد المنشأة، ويُكتب معه فترة العودة أو الاحتمال السنوي وطريقة التقدير وفترة الثقة وأساس الهامش. — وهذا حكمنا، لا نص الوثيقة.",
    "source_ref": "كود 254 · USGS-Bulletin-17C-TM4B5 · ص 3"
   },
   {
    "id": "V3.1.072",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — الاحتمال السنوي للتجاوز",
    "body": "احتمال تجاوز الحدث في أي سنة، ومقلوبه فترة العودة. يُستعمل في معادلة الخطر، ويُعرض دائمًا مع المدة التي يُحسب عليها.",
    "source_ref": "كود 254 · USGS-Bulletin-17C-TM4B5 · ص 5"
   },
   {
    "id": "V3.1.073",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — فترة العودة",
    "body": "عدد السنوات الذي يقابله احتمال سنوي مقداره 1/T، وهي وصف تكرار إحصائي لا موعد متوقع ولا عمر منشأة.",
    "source_ref": "كود 70 · USGS TWRI 4-A2 - Frequency Curves (Riggs 1968) · ص 13"
   },
   {
    "id": "V3.1.074",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — خطر التجاوز",
    "body": "احتمال تجاوز الحدث مرة على الأقل خلال مدة معلومة، محسوبًا بمعادلة الخطر تحت افتراض استقلال السنوات وثبات التوزيع.",
    "source_ref": "كود 254 · USGS-Bulletin-17C-TM4B5 · ص 5"
   },
   {
    "id": "V3.1.075",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — التصريف المرصود",
    "body": "تصريف حدث وقع، يُقاس أو يُقدَّر من آثاره بعد الحادث، ويُستعمل دليلًا على أداء المنشأة ودخلًا في تحسين التقدير القادم. — وهذا حكمنا، لا نص الوثيقة.",
    "source_ref": "كود 254 · USGS-Bulletin-17C-TM4B5 · ص 82"
@@ -12867,28 +12867,28 @@
   },
   {
    "id": "V3.2.043",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — السنة الكاملة",
    "body": "سنة تسجيل لا تنقص فيها بيانات كافية لتحديد القيمة القصوى. عدد السنوات الكاملة هو طول السلسلة المستعمل في التحليل.",
    "source_ref": "كود 255 · Awadallah-2017-Egyptian-Code-rainfall-intensity-AMET-9496787 · ص 3"
   },
   {
    "id": "V3.2.044",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — حد الإدراك",
    "body": "أصغر قيمة يُضمن تسجيل كل ما تجاوزها في فترة تاريخية. يُكتب مع السجل التاريخي ليُعرف أي السنوات تُدخل في التحليل.",
    "source_ref": "كود 254 · USGS-Bulletin-17C-TM4B5 · ص 14"
   },
   {
    "id": "V3.2.045",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — الفجوة",
    "body": "سنة أو فترة بلا بيانات كافية. تُعلن بعددها وأثرها على الطول، ولا تُملأ بتقدير داخلي يخفي ضعف السلسلة.",
    "source_ref": "كود 174 · WMO-168-Vol-II-Guide-to-Hydrological-Practices · ص 5-16 (الباب II.5 · المطبوع II.5-16)"
   },
   {
    "id": "V3.2.046",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — التحول المفاجئ",
    "body": "تغير في مستوى السلسلة أو في طريقة قياسها عند تاريخ معروف. يُفصل عن الاتجاه التدريجي لأنه يستدعي قرارًا مختلفًا.",
    "source_ref": "كود 254 · USGS-Bulletin-17C-TM4B5 · ص 21"
@@ -14867,35 +14867,35 @@
   },
   {
    "id": "V3.8.041",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — المطر الأقصى المحتمل",
    "body": "أقصى عمق مطر يمكن أن يحدث في موقع ومدة، يُقدَّر بطرق أرصادية، ولا يعطي تقديرًا احتماليًا لتقييم الخطر.",
    "source_ref": "كود 174 · WMO-168-Vol-II-Guide-to-Hydrological-Practices · ص 5-15 (الباب II.5 · المطبوع II.5-15)"
   },
   {
    "id": "V3.8.042",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — الفيضان الأقصى المحتمل",
    "body": "أكبر فيضان يمكن توقعه في موقع بعد أخذ عوامل الموقع والأرصاد والهيدرولوجيا والتضاريس، ويُختار لمنع كارثة كبرى.",
    "source_ref": "كود 174 · WMO-168-Vol-II-Guide-to-Hydrological-Practices · ص 5-45 (الباب II.5 · المطبوع II.5-45)"
   },
   {
    "id": "V3.8.043",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — الفيضان القياسي للمشروع",
    "body": "فيضان من أشد تركيب أرصادي وهيدرولوجي معتاد في المنطقة باستثناء التركيبات النادرة جدًا، وله فترة عودة طويلة غير محددة.",
    "source_ref": "كود 174 · WMO-168-Vol-II-Guide-to-Hydrological-Practices · ص 5-45 (الباب II.5 · المطبوع II.5-45)"
   },
   {
    "id": "V3.8.044",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — فيضان تصميم المفيض",
    "body": "الفيضان الذي يجب أن يمرره المفيض لتحقيق درجة الحماية المطلوبة للسد، ويُحدد بمستوى الحماية لا بالطريقة المتاحة.",
    "source_ref": "كود 174 · WMO-168-Vol-II-Guide-to-Hydrological-Practices · ص 5-45 (الباب II.5 · المطبوع II.5-45)"
   },
   {
    "id": "V3.8.045",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — فترة التحليل",
    "body": "المدة التي يُتوقع أن تعمل فيها المنشأة في ظروف قابلة للاستشراف بدقة معقولة، وتُستبعد منها الآفاق البعيدة عالية عدم اليقين.",
    "source_ref": "كود 174 · WMO-168-Vol-II-Guide-to-Hydrological-Practices · ص 5-46 (الباب II.5 · المطبوع II.5-46)"
@@ -15655,28 +15655,28 @@
   },
   {
    "id": "V3.10.048",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — الطريقة العقلانية",
    "body": "معادلة تجمع معامل التصريف والشدة والمساحة لتقدير ذروة حوض صغير، بـ5 افتراضات معلنة وحد مساحة 80 هكتارًا.",
    "source_ref": "كود 39 · ص 3-5 · طبعة مؤرشفة — استُبدلت بـHEC-22 الرابعة (فبراير ٢٠٢٤)"
   },
   {
    "id": "V3.10.049",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — الانحدار الإقليمي",
    "body": "معادلة تربط إحصائية تصريف بخصائص حوض ومناخ، تُقدَّر معاملاتها بانحدار متعدد على مواقع المنطقة، وتصلح داخل مداها فقط.",
    "source_ref": "كود 174 · WMO-168-Vol-II-Guide-to-Hydrological-Practices · ص 5-36 (الباب II.5 · المطبوع II.5-36)"
   },
   {
    "id": "V3.10.050",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — منحنى الغلاف",
    "body": "منحنى يحيط بأقصى التصريفات المشاهدة لمساحات مختلفة، يُستعمل حدًّا للفحص لا توزيعًا احتماليًا ولا رقم تصميم.",
    "source_ref": "كود 254 · USGS-Bulletin-17C-TM4B5 · ص 14"
   },
   {
    "id": "V3.10.051",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — زمن التركيز",
    "body": "الزمن اللازم لوصول الماء من أبعد نقطة في الحوض إلى المخرج، ويُحسب مجموعًا لأزمنة الانتقال على مقاطع المسار.",
    "source_ref": "كود 39 · ص 3-8 · طبعة مؤرشفة — استُبدلت بـHEC-22 الرابعة (فبراير ٢٠٢٤)"
@@ -16289,28 +16289,28 @@
   },
   {
    "id": "V3.12.035",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — الثبات",
    "body": "خاصية العملية العشوائية المولدة للفيضان: معالم توزيعها لا تتغير بالزمن. ليست خاصية للبيانات المشاهدة ولا تُثبت من رسم سلسلة.",
    "source_ref": "كود 254 · USGS-Bulletin-17C-TM4B5 · ص 21"
   },
   {
    "id": "V3.12.036",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — عدم الثبات",
    "body": "تغير معالم التوزيع بالزمن، ويصعب كشفه في سلاسل الذروة، ويجعل توزيعًا منفردًا على السجل كله وصفًا غير كافٍ.",
    "source_ref": "كود 254 · USGS-Bulletin-17C-TM4B5 · ص 21"
   },
   {
    "id": "V3.12.037",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — الاستمرار طويل الأمد",
    "body": "مفهوم يفترض ارتباطًا بين قيم متباعدة زمنيًا، ويُذكر خيارًا عند الاشتباه في عدم الثبات بدل افتراض استقلال تام.",
    "source_ref": "كود 254 · USGS-Bulletin-17C-TM4B5 · ص 21"
   },
   {
    "id": "V3.12.038",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — السيناريو",
    "body": "فرضية معلنة عن تغير المعالم تُحسب عليها النتائج وتُعرض بأرقامها، ويُترك اختيارها للمالك أو للكود المحلي.",
    "source_ref": "كود 254 · USGS-Bulletin-17C-TM4B5 · ص 5"
@@ -16718,21 +16718,21 @@
   },
   {
    "id": "V3.13.058",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — خطر التجاوز",
    "body": "احتمال تجاوز الحدث التصميمي مرة على الأقل خلال مدة معلومة، محسوبًا بمعادلة الخطر تحت افتراض استقلال السنوات وثبات التوزيع.",
    "source_ref": "كود 254 · USGS-Bulletin-17C-TM4B5 · ص 5"
   },
   {
    "id": "V3.13.059",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — التصريف التصميمي",
    "body": "التصريف الذي صُممت عليه المنشأة، محسوبًا من توزيع أو من معيار كود، ويُذكر معه التوزيع وطريقة التقدير وفترة الثقة.",
    "source_ref": "كود 254 · USGS-Bulletin-17C-TM4B5 · ص 28"
   },
   {
    "id": "V3.13.060",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — التصريف المتحقق",
    "body": "تصريف تُثبت القياسات أن المنشأة مرّت به دون فشل، ويُستعمل دليلًا على الأداء ودخلًا في تحسين التقدير القادم.",
    "source_ref": "كود 254 · USGS-Bulletin-17C-TM4B5 · ص 82"
@@ -17210,35 +17210,35 @@
   },
   {
    "id": "V3.14.045",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — EMA",
    "body": "طريقة العزوم المتوقعة: تقدير معالم التوزيع بفترات تصريف وحدود إدراك بدل قيم مضبوطة، فتعالج البيانات التاريخية والمقصوصة في إطار موحّد.",
    "source_ref": "كود 254 · USGS-Bulletin-17C-TM4B5 · ص 3"
   },
   {
    "id": "V3.14.046",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — PILF",
    "body": "قيمة فيضان منخفضة مؤثرة: مشاهدة صغيرة أو صفرية قد تغيّر الميل وتقدير تصريف 1% تغييرًا غير مبرر، ويُكشفها اختبار MGBT.",
    "source_ref": "كود 254 · USGS-Bulletin-17C-TM4B5 · ص 78"
   },
   {
    "id": "V3.14.047",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — فترة الثقة",
    "body": "مدى حول تقدير يُبنى بحيث يشمل المعلمة الحقيقية بنسبة معلومة عند تكرار المعاينة، ولا يعني أن المعلمة تقع داخله بذلك الاحتمال في حالة بعينها.",
    "source_ref": "كود 71 · USGS TM 4-A3 - Statistical Methods in Water Resources (Helsel et al 2020) · ص 59"
   },
   {
    "id": "V3.14.048",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — فترة التنبؤ",
    "body": "مدى يُتوقع أن تشتمل مشاهدة جديدة باحتمال معلوم، وهو أوسع من فترة الثقة على المتوسط لأنه يجمع عدم يقين التقدير وتشتت المشاهدة.",
    "source_ref": "كود 71 · USGS TM 4-A3 - Statistical Methods in Water Resources (Helsel et al 2020) · ص 58"
   },
   {
    "id": "V3.14.049",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — منحنى الاستمرارية",
    "body": "رسم للتصريفات اليومية على ورق لوغاريتمي يصف توزيع ما حدث ويُتوقع تكراره، ولا يُقرأ كمنحنى احتمال لأن القيم اليومية مترابطة وغير متجانسة خلال السنة.",
    "source_ref": "كود 70 · USGS TWRI 4-A2 - Frequency Curves (Riggs 1968) · ص 14"
@@ -21827,14 +21827,14 @@
   },
   {
    "id": "V5.1.030",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — البديل الهيكلي",
    "body": "Structural measure ⏎ بديل هيكلي ⏎ إنشاء فيزيائي أو تقنية هندسية تقلل أثر الشدة أو تقاومه، مثل السد أو الحائط الساتر أو القناة أو العبارة.",
    "source_ref": "كود 286 · UNDRR-Terminology-A-71-644 · ص 23"
   },
   {
    "id": "V5.1.031",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — البديل غير الهيكلي",
    "body": "Non-structural measure ⏎ بديل غير هيكلي ⏎ إجراء بلا إنشاء فيزيائي يعتمد المعرفة والاتفاق: تشريعات البناء، وتخطيط استخدام الأرض، والتوعية، والتدريب، والإنذار المبكر.",
    "source_ref": "كود 286 · UNDRR-Terminology-A-71-644 · ص 23"
@@ -22119,7 +22119,7 @@
   },
   {
    "id": "V5.2.032",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — المسافة الحرة",
    "body": "Freeboard ⏎ المسافة الحرة ⏎ ما بين منسوب الماء التصميمي ومنسوب القمة، وتُبنى من إعداد الريح وصعود الموج؛ والهبوط المتوقع يُعالج بحَدَبة في الجسم لا بزيادة فيها.",
    "source_ref": "كود 294 · USBR Design Standards No. 13, Chapter 6: Freeboard (DS-13(6)-2.1, June 2021) · ص 6-11"
@@ -22154,7 +22154,7 @@
   },
   {
    "id": "V5.2.037",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Factor of safety",
    "body": "Factor of safety\nمعامل الأمان\nنسبة المقاومة إلى المؤثر، ويُحدد حده بحسب نوع المنشأ وحالة التحميل.",
    "source_ref": "كود 110 · USACE EM 1110-2-1902 - Slope Stability (208 ص) · البند 3-1 General · ص 3-1"
@@ -22410,42 +22410,42 @@
   },
   {
    "id": "V5.3.029",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Manning equation",
    "body": "Manning equation\nمعادلة مانينغ\nعلاقة تجريبية بين السرعة والميل ونصف القطر الهيدروليكي والخشونة.",
    "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس"
   },
   {
    "id": "V5.3.030",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Hydraulic radius",
    "body": "Hydraulic radius\nنصف القطر الهيدروليكي\nمساحة المقطع المبلل مقسومة على المحيط المبلل.",
    "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس"
   },
   {
    "id": "V5.3.031",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Permissible velocity",
    "body": "Permissible velocity\nالسرعة المسموحة\nأعلى سرعة لا تنتزع بها الماء مادة القناة.",
    "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس"
   },
   {
    "id": "V5.3.032",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Tractive stress",
    "body": "Tractive stress\nإجهاد القص\nقوة الماء المماسية على وحدة مساحة من الجدار، وتقارن بمسموح المادة.",
    "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس"
   },
   {
    "id": "V5.3.033",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Freeboard",
    "body": "Freeboard\nالمسافة الحرة\nما بين أعلى منسوب تصميمي وقمة الجدار.",
    "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس"
   },
   {
    "id": "V5.3.034",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Gabion",
    "body": "Gabion\nجابيون\nأقفاص معدنية مملوءة بالحجر، تتحمل الحركة والهبوط.",
    "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس"
@@ -22687,42 +22687,42 @@
   },
   {
    "id": "V5.4.026",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Detention basin",
    "body": "Detention basin\nحوض احتجاز\nيحجز الماء مؤقتاً ويُخرجه بمخرج محسوب، ويعود فارغاً.",
    "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس"
   },
   {
    "id": "V5.4.027",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Retention basin",
    "body": "Retention basin\nحوض احتباس\nيحتفظ بجزء من الماء دائماً أو يسمح بتسربه إلى الأرض.",
    "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس"
   },
   {
    "id": "V5.4.028",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Stage-storage curve",
    "body": "Stage-storage curve\nمنحنى السعة والمنسوب\nعلاقة بين منسوب الماء في الحوض والحجم المخزون عنده.",
    "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس"
   },
   {
    "id": "V5.4.029",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Outlet control",
    "body": "Outlet control\nالتحكم في المخرج\nتحديد تصريف الخروج بفتحة أو أنبوب أو منظم.",
    "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس"
   },
   {
    "id": "V5.4.030",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Coefficient of discharge",
    "body": "Coefficient of discharge\nمعامل التصريف\nمعامل يحوّل التصريف النظري للفتحة إلى تصريف فعلي.",
    "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس"
   },
   {
    "id": "V5.4.031",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Freeboard",
    "body": "Freeboard\nالمسافة الحرة\nما بين أقصى منسوب تصميمي وحافة الحوض.",
    "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس"
@@ -22956,42 +22956,42 @@
   },
   {
    "id": "V5.5.027",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Embankment dam",
    "body": "Embankment dam\nسد ترابي\nسد من مواد حبيبية مدكوكة، يقبل أساساً أضعف: «It may be more economical to flatten embankment slopes to attain the desired stability than to excavate weak materials to a firm foundation» (§4-3 ص 4-3). ويخشى الفائض، لأن أكثر أسباب الفشل في الولايات المتحدة هو الفائض نتيجة قلة سعة المسيل (§4-1 ص 4-1).",
    "source_ref": "كود 308 · Earth and Rock-Fill Dams - General Design and Construction Considerations (EM 1110-2-2300) · §4-3 · ص 4-3"
   },
   {
    "id": "V5.5.028",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Rockfill dam",
    "body": "Rockfill dam\nسد صخري\nسد من صخور متدرجة بغشاء أو نواة، يُختار حيث الوادي ضيق بجدران صخرية عالية ويتوفر الصخر: «A relatively narrow valley with high, rocky walls would suggest a rock fill or concrete dam» (308 §2-7 ص 2-7). ولا يُبنى عليه أمانٌ من الفائض: أكثر أسباب الفشل في الولايات المتحدة هو الفائض نتيجة قلة سعة المسيل (§4-1 ص 4-1).",
    "source_ref": "كود 308 · Earth and Rock-Fill Dams - General Design and Construction Considerations (EM 1110-2-2300) · §2-7 · ص 2-7"
   },
   {
    "id": "V5.5.029",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — RCC",
    "body": "RCC\nالخرسانة المدكوكة\nخرسانة جافة تُفرش وتُدك بالجرافات، تُستعمل في السدود المتوسطة.",
    "source_ref": "مش ادعاء · مصطلح قاموس الفصل"
   },
   {
    "id": "V5.5.030",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Core",
    "body": "Core\nالنواة\nالمنطقة الأقل نفاذاً في جسم السد التي تُطيل مسار التسلل.",
    "source_ref": "مش ادعاء · مصطلح قاموس الفصل"
   },
   {
    "id": "V5.5.031",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Piping",
    "body": "Piping\nالأنبوبية\nتكوّن نفق داخل الجسم أو الأساس بجرّ الحبيبات.",
    "source_ref": "مش ادعاء · مصطلح قاموس الفصل"
   },
   {
    "id": "V5.5.032",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Instrumentation",
    "body": "Instrumentation\nأجهزة المراقبة\nقياسات الهبوط وضغط الماء والرشح التي تُرصد دورياً.",
    "source_ref": "مش ادعاء · مصطلح قاموس الفصل"
@@ -25148,14 +25148,14 @@
   },
   {
    "id": "V5.9.083",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Inlet control",
    "body": "المصطلح (EN): Inlet control\nالمقابل العربي: تحكم المدخل\nالتعريف داخل السياق: حالة لا يجري فيها البرميل ممتلئاً ويحكم شكل الفتحة التصريف.",
    "source_ref": "كود 264 · ص 3.2 · Ch 3 Culvert Hydraulic Design"
   },
   {
    "id": "V5.9.084",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Outlet control",
    "body": "المصطلح (EN): Outlet control\nالمقابل العربي: تحكم المخرج\nالتعريف داخل السياق: حالة يجري فيها البرميل ممتلئاً ويحكم منسوب الذيل والفواقد التصريف.",
    "source_ref": "كود 264 · ص 3.5 · Ch 3 Culvert Hydraulic Design"
@@ -29732,56 +29732,56 @@
   },
   {
    "id": "V5.16.078",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Water harvesting",
    "body": "شرح تعليمي — مش مسند لمرجع في المكتبة. Water harvesting\nالحصاد المائي\nتجميع ماء المطر والفيضان للانتفاع به أو لتغذية الطبقة الجوفية.",
    "source_ref": "مفهوم · شرح تعليمي بلا مصدر خارجي"
   },
   {
    "id": "V5.16.079",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Spreading basin",
    "body": "شرح تعليمي — مش مسند لمرجع في المكتبة. Spreading basin\nحوض نشر\nمساحة مستوية محاطة بسواتر يُحوَّل إليها الفيضان ليتسلل إلى الطبقة الجوفية.",
    "source_ref": "مفهوم · شرح تعليمي بلا مصدر خارجي"
   },
   {
    "id": "V5.16.080",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Managed aquifer recharge",
    "body": "شرح تعليمي — مش مسند لمرجع في المكتبة. Managed aquifer recharge\nالتغذية الاصطناعية المراقَبة\nإدخال ماء سطحي إلى طبقة حاملة بقصد التخزين، بمراقبة.",
    "source_ref": "مفهوم · شرح تعليمي بلا مصدر خارجي"
   },
   {
    "id": "V5.16.081",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Recharge well",
    "body": "شرح تعليمي — مش مسند لمرجع في المكتبة. Recharge well\nبئر تغذية\nبئر يصب الماء في الطبقة الحاملة بالجاذبية أو بالضغط.",
    "source_ref": "مفهوم · شرح تعليمي بلا مصدر خارجي"
   },
   {
    "id": "V5.16.082",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Trap efficiency",
    "body": "شرح تعليمي — مش مسند لمرجع في المكتبة. Trap efficiency\nكفاءة الحجز\nنسبة الطمي المحتجز في المنشأة إلى الطمي الواصل إليها.",
    "source_ref": "مفهوم · شرح تعليمي بلا مصدر خارجي"
   },
   {
    "id": "V5.16.083",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Gravel pack",
    "body": "شرح تعليمي — مش مسند لمرجع في المكتبة. Gravel pack\nكيس حصى\nحصى حول مصافي البئر يمنع وصول حبيبات الطبقة الحاملة إلى المصافي.",
    "source_ref": "مفهوم · شرح تعليمي بلا مصدر خارجي"
   },
   {
    "id": "V5.16.084",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Specific capacity",
    "body": "شرح تعليمي — مش مسند لمرجع في المكتبة. Specific capacity\nالسعة النوعية\nتصريف البئر لكل متر هبوط في منسوبه.",
    "source_ref": "مفهوم · شرح تعليمي بلا مصدر خارجي"
   },
   {
    "id": "V5.16.085",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Performance ratio",
    "body": "شرح تعليمي — مش مسند لمرجع في المكتبة. Performance ratio\nنسبة الأداء\nالحجم المتسلل فعلاً مقسوماً على الحجم الداخل إلى المنظومة.",
    "source_ref": "مفهوم · شرح تعليمي بلا مصدر خارجي"
@@ -30527,56 +30527,56 @@
   },
   {
    "id": "V5.17.100",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Design sheet",
    "body": "Design sheet\nلوحة تصميم\nلوحة تجمع المسقط والمقطع والمناسيب والأبعاد لمشروع واحد.",
    "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس"
   },
   {
    "id": "V5.17.101",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Freeboard",
    "body": "Freeboard\nعلو الأمان\nالفرق بين أعلى منسوب ماء وقمة المنشأ، ويشمل الأمواج وصعود الماء وهامشاً.",
    "source_ref": "كود 74 · ص 255 · الفصل 6.21 Freeboard"
   },
   {
    "id": "V5.17.102",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Broad-crested weir",
    "body": "Broad-crested weir\nعتبة عريضة القمة\nمسيل تُحسب سعته بالعلاقة Q = C L H^(3/2). المصدر المطلوب: صفحة معادلة عريض القمة في 74 (ص 370).",
    "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس"
   },
   {
    "id": "V5.17.103",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Wing wall",
    "body": "Wing wall\nجناح\nجدار عند مدخل العبارة أو مخرجها يمنع التفاف الماء حولها.",
    "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس"
   },
   {
    "id": "V5.17.104",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Stilling basin",
    "body": "Stilling basin\nحوض تهدئة\nحوض يهدر طاقة الماء الخارج من المسيل قبل دخوله المجرى.",
    "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس"
   },
   {
    "id": "V5.17.105",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — BOQ",
    "body": "BOQ\nجدول الكميات\nجدول بنود التنفيذ بوحداتها وكمياتها ومصدر حسابها.",
    "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس"
   },
   {
    "id": "V5.17.106",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Tolerance",
    "body": "Tolerance\nالفارق المسموح\nحد الانحراف المقبول عن البعد أو المنسوب في الرسم.",
    "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس"
   },
   {
    "id": "V5.17.107",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Acceptance criterion",
    "body": "Acceptance criterion\nمعيار القبول\nرقم يُقبل به العمل أو يُرفض، مكتوب في المواصفة.",
    "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس"
@@ -41739,56 +41739,56 @@
   },
   {
    "id": "V7.1.065",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Hazard",
    "body": "Hazard\nالخطر\nظاهرة فيزيائية بشدة ومكان وتكرار، وليست في ذاتها خسارة.",
    "source_ref": "كود 286 · UNDRR-Terminology-A-71-644 · ص 18"
   },
   {
    "id": "V7.1.066",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Exposure",
    "body": "Exposure\nالتعرض\nوجود أشخاص وأصول وأنشطة داخل نطاق الخطر، ويُحصر بسنة مرجعية.",
    "source_ref": "كود 286 · UNDRR-Terminology-A-71-644 · ص 18"
   },
   {
    "id": "V7.1.067",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Vulnerability",
    "body": "Vulnerability\nالهشاشة\nقابلية المتعرض للضرر عند وصول الخطر إليه؛ مادية واجتماعية ومؤسسية.",
    "source_ref": "كود 286 · UNDRR-Terminology-A-71-644 · ص 24"
   },
   {
    "id": "V7.1.068",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Consequence",
    "body": "Consequence\nالعاقبة\nالخسارة الناتجة: أرواح وإصابات وأضرار أصول وانقطاع خدمة.",
    "source_ref": "كود 286 · UNDRR-Terminology-A-71-644 · ص 11"
   },
   {
    "id": "V7.1.069",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Risk",
    "body": "Risk\nالمخاطرة\nتركيب احتمال الخطر مع عاقبته على مدى زمني معلن.",
    "source_ref": "كود 286 · UNDRR-Terminology-A-71-644 · ص 14"
   },
   {
    "id": "V7.1.070",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — EAD",
    "body": "EAD الخسارة السنوية المتوقعة: تكامل دالة الضرر-الاحتمال، أي متوسط الضرر على كل القيم الممكنة، بوحدة عملة في السنة.",
    "source_ref": "كود 291 · 291-USACE-HEC-FDA-Users-Manual-CPD-72-v1.4.1 · ص B-5 · الملحق B"
   },
   {
    "id": "V7.1.071",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Residual risk",
    "body": "Residual risk\nالمخاطرة المتبقية\nما يبقى بعد التدبير، ويُعلن صراحةً ولا يُفترض صفراً.",
    "source_ref": "كود 286 · UNDRR-Terminology-A-71-644 · ص 14"
   },
   {
    "id": "V7.1.072",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Acceptance criterion",
    "body": "Acceptance criterion\nمعيار القبول\nالحد المكتوب الذي تُقبل عنده المخاطرة، بمصدره وسنة اعتماده وجهة اعتماده.",
    "source_ref": "كود 286 · UNDRR-Terminology-A-71-644 · ص 14"
@@ -42295,35 +42295,35 @@
   },
   {
    "id": "V7.2.066",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Depth-velocity product",
    "body": "Depth-velocity product\nحاصل العمق×السرعة\nمقياس بقوة دفع الماء على وحدة العرض، وحدته متر مربع في الثانية.",
    "source_ref": "كود 287 · 287-Defra-EA-Flood-Risks-to-People-Phase2-FD2321-TR1-2006 · ص 9"
   },
   {
    "id": "V7.2.067",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Hazard class",
    "body": "Hazard class\nفئة الخطر\nنطاق من العمق والسرعة يُعطى اسماً وحدوداً معلنة، ويُقرأ بحسب الفئة المتعرضة.",
    "source_ref": "كود 287 · 287-Defra-EA-Flood-Risks-to-People-Phase2-FD2321-TR1-2006 · ص 8"
   },
   {
    "id": "V7.2.068",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Debris",
    "body": "Debris\nالحطام\nأجسام يحملها الماء فتزيد خطرها بما لا تصفه مصفوفة العمق والسرعة.",
    "source_ref": "كود 287 · 287-Defra-EA-Flood-Risks-to-People-Phase2-FD2321-TR1-2006 · ص 10"
   },
   {
    "id": "V7.2.069",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Buoyancy",
    "body": "Buoyancy\nالطفو\nقوة رفع الماء على الجسم المغمور، وهي التي ترفع المركبات قبل غمرها الكامل.",
    "source_ref": "كود 287 · 287-Defra-EA-Flood-Risks-to-People-Phase2-FD2321-TR1-2006 · ص 9"
   },
   {
    "id": "V7.2.070",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Local matrix",
    "body": "Local matrix\nمصفوفة محلية\nمصفوفة حدودها معتمدة من جهة محلية مختصة بمحضر وتاريخ، لا منقولة من مرجع أجنبي.",
    "source_ref": "كود 287 · 287-Defra-EA-Flood-Risks-to-People-Phase2-FD2321-TR1-2006 · ص 36"
@@ -42732,35 +42732,35 @@
   },
   {
    "id": "V7.3.052",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Return period",
    "body": "Return period\nفترة العودة\nمتوسط الزمن بين حدثين متساويين أو أكبر، ومقلوبها هو الاحتمال السنوي للتجاوز.",
    "source_ref": "كود 70 · USGS TWRI 4-A2 - Frequency Curves (Riggs 1968) · ص 2"
   },
   {
    "id": "V7.3.053",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Annual exceedance probability",
    "body": "Annual exceedance probability\nالاحتمال السنوي للتجاوز\nاحتمال أن يتجاوز الحدث قيمة معينة في أي سنة، ويساوي مقلوب فترة العودة.",
    "source_ref": "كود 70 · USGS TWRI 4-A2 - Frequency Curves (Riggs 1968) · ص 3"
   },
   {
    "id": "V7.3.054",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Flood extent",
    "body": "Flood extent\nامتداد الغمر\nالمساحة التي يصل إليها الماء عند فترة عودة محددة.",
    "source_ref": "كود 50 · HEC-RAS 6.6 - 2D User's Manual · ص 230"
   },
   {
    "id": "V7.3.055",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Flood level map",
    "body": "Flood level map\nخريطة المنسوب\nخريطة المنسوب المطلق للماء، تُقارن مباشرة بمناسيب الأرضيات والطرق.",
    "source_ref": "كود 50 · HEC-RAS 6.6 - 2D User's Manual · ص 230"
   },
   {
    "id": "V7.3.056",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Weighted hazard index",
    "body": "Weighted hazard index\nمؤشر خطر موزون\nمجموع فئة الخطر في كل نطاق مضروبة في احتمال النطاق، للمقارنة بين المواقع.",
    "source_ref": "كود 254 · USGS-Bulletin-17C-TM4B5 · ص 4"
@@ -43148,35 +43148,35 @@
   },
   {
    "id": "V7.4.049",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Critical infrastructure",
    "body": "Critical infrastructure\nالبنية التحتية الحيوية\nأصول يؤدي توقفها إلى أثر فوري على الأرواح أو على خدمة لا بديل لها في الساعات الأولى.",
    "source_ref": "كود 286 · UNDRR-Terminology-A-71-644 · ص 12"
   },
   {
    "id": "V7.4.050",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Asset register",
    "body": "Asset register\nسجل الأصول\nقائمة موثقة بالأصول ومواقعها ومصادرها وتواريخها ودرجة الثقة في كل منها.",
    "source_ref": "كود 194 · 194-FGDC-STD-001-1998-Content-Standard-for-Digital-Geospatial-Metadata · ص 10"
   },
   {
    "id": "V7.4.051",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Exposure indicator",
    "body": "Exposure indicator\nمؤشر التعرض\nقياس كمي لما هو داخل نطاق الخطر: نسبة أصل، أو عدد مستفيدين، أو طول شبكة.",
    "source_ref": "إرشاد · بلا إسناد"
   },
   {
    "id": "V7.4.052",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Dependency map",
    "body": "Dependency map\nمخطط الاعتماد\nرسم لعقد الأصول وأسهم الاعتماد بينها، يُستخدم لإيجاد نقاط الاختناق.",
    "source_ref": "كود 286 · UNDRR-Terminology-A-71-644 · ص 12"
   },
   {
    "id": "V7.4.053",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Resilience duration",
    "body": "Resilience duration\nمدة الصمود\nعدد الساعات التي يعمل فيها الأصل بلا مصدره المعتاد.",
    "source_ref": "كود 286 · UNDRR-Terminology-A-71-644 · ص 22"
@@ -43585,35 +43585,35 @@
   },
   {
    "id": "V7.5.052",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Multi-criteria evaluation",
    "body": "Multi-criteria evaluation\nالتقييم متعدد المعايير\nجمع طبقات مختلفة في درجة واحدة بعد تطبيعها ووزنها.",
    "source_ref": "كود 288 · 288-MCDA-Multi-criteria-analysis-a-manual-DCLG-2009 · ص 20"
   },
   {
    "id": "V7.5.053",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Normalisation",
    "body": "Normalisation\nالتطبيع\nتحويل طبقات بمقاييس مختلفة إلى مقياس واحد مشترك قبل جمعها.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V7.5.054",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — AHP",
    "body": "AHP\nالتحليل الهرمي\nطريقة لاستخراج أوزان من مقارنات ثنائية بين الطبقات مع قياس اتساقها.",
    "source_ref": "كود 288 · 288-MCDA-Multi-criteria-analysis-a-manual-DCLG-2009 · ص 26"
   },
   {
    "id": "V7.5.055",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Weight",
    "body": "Weight\nالوزن\nقيمة تعبّر عن أهمية طبقة في الدرجة المركبة، ومجموعها واحد بعد التطبيع.",
    "source_ref": "كود 288 · 288-MCDA-Multi-criteria-analysis-a-manual-DCLG-2009 · ص 65"
   },
   {
    "id": "V7.5.056",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Sensitivity analysis",
    "body": "Sensitivity analysis\nتحليل الحساسية\nإعادة الحساب بأوزان أو مدخلات مختلفة لقياس هل يتغير الترتيب.",
    "source_ref": "كود 288 · 288-MCDA-Multi-criteria-analysis-a-manual-DCLG-2009 · ص 68"
@@ -43980,35 +43980,35 @@
   },
   {
    "id": "V7.6.044",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — General circulation model (GCM)",
    "body": "General circulation model (GCM)\nنموذج المناخ العالمي\nنموذج يحاكي المناخ على شبكة خشنة تغطي الأرض.",
    "source_ref": "كود 309 · ص 3 · تعريف GCM ودقته"
   },
   {
    "id": "V7.6.045",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Regional climate model (RCM)",
    "body": "Regional climate model (RCM)\nنموذج المناخ الإقليمي\nنموذج يحاكي منطقة أصغر بدقة أعلى بحدود من نموذج عالمي.",
    "source_ref": "كود 310 · ص 2 · تعريف النموذج الإقليمي ودقته"
   },
   {
    "id": "V7.6.046",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Downscaling",
    "body": "Downscaling\nالتنزيل\nنقل المعلومة المناخية من مقياس خشن إلى مقياس الحوض.",
    "source_ref": "كود 309 · ص 3 · التنزيل من المقياس الخشن إلى المحلي"
   },
   {
    "id": "V7.6.047",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Bias correction",
    "body": "Bias correction\nتصحيح التحيز\nتحويل يقرّب المحاكى من المرصود في فترة مشتركة.",
    "source_ref": "كود 310 · ص 11 · مطابقة التوزيع بين المحاكى والمرصود"
   },
   {
    "id": "V7.6.048",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Ensemble",
    "body": "Ensemble\nمجموعة نماذج\nعدة نماذج أو تشغيلات تُقرأ معاً لإظهار عدم اليقين.",
    "source_ref": "كود 310 · ص 2 · معنى مجموعة النماذج"
@@ -44361,35 +44361,35 @@
   },
   {
    "id": "V7.7.043",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Non-stationarity",
    "body": "Non-stationarity\nعدم الثبات\nتغير خصائص التوزيع الإحصائي مع الزمن.",
    "source_ref": "كود 297 · 297-USACE-ECB-2026-1-Incorporating-Resilience-to-Nonstationary-Hydrometeorological-Conditions · ص 2"
   },
   {
    "id": "V7.7.044",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Safety margin",
    "body": "Safety margin\nهامش الأمان\nزيادة معلنة فوق القيمة المحسوبة لتغطية ما لا نعرفه.",
    "source_ref": "كود 294 · USBR Design Standards No. 13, Chapter 6: Freeboard (DS-13(6)-2.1, June 2021) · ص 6-3"
   },
   {
    "id": "V7.7.045",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Robustness",
    "body": "Robustness\nالمرونة\nقدرة المنشأة على تحمل حدث أكبر من التصميم دون انهيار مفاجئ.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V7.7.046",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Uplift factor",
    "body": "Uplift factor\nعامل الزيادة\nمعامل يُضرب في تصريف التصميم ليمثل سيناريو معلناً.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V7.7.047",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Adaptive pathway",
    "body": "Adaptive pathway\nمسار تكيفي\nقرارات على مراحل تُطلقها مؤشرات محددة مسبقاً.",
    "source_ref": "كود 297 · 297-USACE-ECB-2026-1-Incorporating-Resilience-to-Nonstationary-Hydrometeorological-Conditions · ص 11"
@@ -44940,35 +44940,35 @@
   },
   {
    "id": "V7.9.042",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Warning message",
    "body": "Warning message\nرسالة التحذير\nرسالة تحدد الخطر والمكان والفعل المطلوب.",
    "source_ref": "كود 290 · 290-UNISDR-Developing-Early-Warning-Systems-A-Checklist-2006 · ص 7"
   },
   {
    "id": "V7.9.043",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Warning level",
    "body": "Warning level\nمستوى الإنذار\nدرجة متفق عليها لها معنى وفعل ثابتان.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V7.9.044",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Dissemination channel",
    "body": "Dissemination channel\nقناة النشر\nالوسيلة التي تصل بها الرسالة إلى الجمهور.",
    "source_ref": "كود 290 · 290-UNISDR-Developing-Early-Warning-Systems-A-Checklist-2006 · ص 7"
   },
   {
    "id": "V7.9.045",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Response plan",
    "body": "Response plan\nخطة الاستجابة\nخطة تحدد الأدوار والموارد لكل مستوى إنذار.",
    "source_ref": "كود 290 · 290-UNISDR-Developing-Early-Warning-Systems-A-Checklist-2006 · ص 8"
   },
   {
    "id": "V7.9.046",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Exercise",
    "body": "Exercise — تمرين: اختبار دوري لقياس زمن النظام الفعلي من لحظة التجاوز إلى وصول الرسالة وبدء الحركة، ويُقارَن بالزمن المطلوب لا بالزمن المفترض على الورق.",
    "source_ref": "كود 290 · 290-UNISDR-Developing-Early-Warning-Systems-A-Checklist-2006 · ص 8"
@@ -45286,35 +45286,35 @@
   },
   {
    "id": "V7.10.040",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Integrated flood management",
    "body": "Integrated flood management\nالإدارة المتكاملة للفيضان\nإدارة بأنواع تدابير متعددة منسقة على مستوى الحوض.\nما تقوله الوثيقة: الإدارة المتكاملة تتجنب النظرة المعزولة، وتنظر للموقف ككل، وتختار مزيجًا من التدابير. وما يلزم منه: التعريف في القاموس صياغة الفصل لنفس المعنى.",
    "source_ref": "كود 304 · ص 17 · معنى الإدارة المتكاملة للفيضان"
   },
   {
    "id": "V7.10.041",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Structural measure",
    "body": "Structural measure — تدبير هيكلي: منشأة مادية تخفض الخطر (سد أو قناة أو حائط)، ويُقاس أثرها بخطر متبقٍّ لا بحجمها، لأن المنشأة الكبيرة التي تنقل الخطر إلى أسفل المجرى لا تخفضه.\nما تقوله الوثيقة: الإدارة التقليدية استخدمت تدخلات هيكلية وغير هيكلية، ومن الهيكلية السدود والحوائط وأحواض الاحتجاز. وما يلزم منه: تعريف «منشأة مادية» صياغة الفصل.",
    "source_ref": "كود 304 · ص 9 · التدخلات الهيكلية وغير الهيكلية"
   },
   {
    "id": "V7.10.042",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Non-structural measure",
    "body": "Non-structural measure\nتدبير غير هيكلي\nتنظيم أو إنذار أو تأمين دون منشأة.\nما تقوله الوثيقة: التدابير غير الهيكلية تشمل التنظيم والإنذار (ص 19 و21). وما يلزم منه: إضافة التأمين استنتاج فصل غير مذكور في الوثيقة.",
    "source_ref": "كود 304 · ص 9 · التدخلات غير الهيكلية"
   },
   {
    "id": "V7.10.043",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Nature-based solution",
    "body": "Nature-based solution\nحل قائم على الطبيعة\nاستعادة وظائف الحوض الطبيعية لتبطئ الجريان.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V7.10.044",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Performance indicator",
    "body": "Performance indicator — مؤشر أداء: قياس بقيمة أساس وهدف ومالك، ويُقرأ على فترة لا على لحظة، لأن مؤشراً بلا قيمة أساس لا يقول هل تحسّن الأداء أم لا.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
@@ -45674,35 +45674,35 @@
   },
   {
    "id": "V7.11.043",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Floodplain zoning",
    "body": "Floodplain zoning\nتقسيم مناطق الفيضان\nتقسيم الأرض بحسب الخطر مع استخدامات مسموحة.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V7.11.044",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Floodway",
    "body": "Floodway\nمجرى الفيضان\nالجزء الذي يجب أن يبقى مفتوحاً لمرور الماء.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V7.11.045",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Freeboard",
    "body": "Freeboard\nهامش الارتفاع\nارتفاع إضافي فوق منسوب الفيضان التصميمي.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V7.11.046",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Evacuation plan",
    "body": "Evacuation plan\nخطة الإخلاء\nخطة تحدد المسارات والملاجئ والأزمنة.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V7.11.047",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Continuity of operations",
    "body": "Continuity of operations\nاستمرارية العمل\nقدرة المنشأة الحيوية على العمل أثناء الحدث.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
@@ -46027,35 +46027,35 @@
   },
   {
    "id": "V7.12.040",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — High-water mark (HWM)",
    "body": "High-water mark (HWM)\nأثر المياه العليا\nعلامة تدل على أعلى منسوب بلغه الماء.",
    "source_ref": "كود 313 · Identifying and Preserving High-Water Mark Data (USGS Techniques and Methods 3-A24) · ص 1"
   },
   {
    "id": "V7.12.041",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — RTK",
    "body": "RTK\nالتثبيت الحركي اللحظي\nتقنية تحديد موقع بدقة عالية للنقاط المسحية.\nما تقوله الوثيقة: ٣١٣ تذكر GNSS عمومًا في مسح العلامات. وما يلزم منه: RTK حالة خاصة من GNSS، وهي غير مذكورة بالاسم في الصفحة.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V7.12.042",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — UAV survey",
    "body": "UAV survey\nمسح بالدرون\nتصوير جوي لرسم نطاق الغمر والارتفاعات.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V7.12.043",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Damage ratio",
    "body": "Damage ratio\nنسبة الضرر\nالضرر منسوباً إلى قيمة الأصول المعرَّضة.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V7.12.044",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Post-event validation",
    "body": "Post-event validation\nالتحقق بعد الحدث\nمقارنة النموذج بالحدث الفعلي.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
@@ -46372,35 +46372,35 @@
   },
   {
    "id": "V7.13.039",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — CAPEX",
    "body": "CAPEX — الكلفة الرأسمالية: ما يُنفق عند الإنشاء (أعمال مدنية ومعدات)، وتُقارَن بكلفة التشغيل على عمر المنشأة لا وحدها، لأن التصميم الأرخص إنشاءً قد يكون الأغلى عمراً.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V7.13.040",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — OPEX",
    "body": "OPEX — الكلفة التشغيلية: ما يُنفق سنوياً على التشغيل والصيانة والطاقة، وتُخصم مع CAPEX إلى الحاضر، لأن إغفالها يجعل المقارنة بين بديلين مقارنة إنشاء فقط.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V7.13.041",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Damage curve",
    "body": "Damage curve — منحنى الضرر: علاقة بين عمق الغمر ونسبة الضرر لكل نوع أصل، وتُبنى من بيانات محلية أو تُستعار مع إعلان المصدر وفرق الظروف.",
    "source_ref": "كود 291 · 291-USACE-HEC-FDA-Users-Manual-CPD-72-v1.4.1 · ص E-1 · الملحق E"
   },
   {
    "id": "V7.13.042",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Benefit-cost ratio (BCR)",
    "body": "Benefit-cost ratio (BCR)\nنسبة العائد إلى التكلفة\nقيمة المنافع المخصومة على قيمة التكاليف المخصومة.\nما تقوله الوثيقة: الملحق D يستخدم المنافع والتكاليف وصافي المنافع والقيمة الحالية (كود 305 · ص D-6 · الملحق D). وما يلزم منه: تعريف النسبة في القاموس صياغة الفصل لنفس العلاقة.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V7.13.043",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Net present value (NPV)",
    "body": "Net present value (NPV)\nالقيمة الحالية الصافية\nالفرق بين قيمة المنافع وقيمة التكاليف بعد الخصم.\nما تقوله الوثيقة: الملحق D يستخدم القيمة الحالية والمكافئات السنوية (كود 305 · ص D-6 · الملحق D). وما يلزم منه: تعريف القيمة الحالية الصافية صياغة الفصل.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
@@ -46731,35 +46731,35 @@
   },
   {
    "id": "V7.14.041",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Governance",
    "body": "Governance — الحوكمة: من يقرر، ومن يموّل، ومن يُحاسَب، وبأي نص. وهي ليست الهيكل الإداري وحده، بل توزيع الصلاحية والمال والمساءلة على المراحل.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V7.14.042",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Institutional mandate",
    "body": "Institutional mandate\nالاختصاص المؤسسي\nما تملكه جهة بنص رسمي من قرار ومسؤولية.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V7.14.043",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Coordination mechanism",
    "body": "Coordination mechanism\nآلية التنسيق\nترتيب معلن لتبادل البيانات وحل التعارض.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V7.14.044",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Maintenance funding",
    "body": "Maintenance funding\nتمويل الصيانة\nتخصيص سنوي ثابت لإبقاء المنشأة صالحة.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V7.14.045",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Accountability",
    "body": "Accountability\nالمساءلة\nربط النتيجة بجهة مسؤولة تقدم تقريراً.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
@@ -47752,42 +47752,42 @@
   },
   {
    "id": "V8.1.109",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Flash flood",
    "body": "Flash flood\nسيل مفاجئ\nارتفاع سريع في التصرف بعد عاصفة على حوض جاف.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V8.1.110",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Transmission loss",
    "body": "Transmission loss\nفاقد النقل\nماء يتسرب إلى قاع المجرى أثناء جريانه فيقل الحجم والذروة.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V8.1.111",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Time of concentration",
    "body": "Time of concentration\nزمن التركيز\nالزمن من نهاية المطر الفعال إلى نهاية الجريان عند المخرج؛ ويُستخدم هنا كمقياس لزمن الاستجابة.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V8.1.112",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Lead time",
    "body": "Lead time\nزمن الإنذار المتاح\nالزمن بين إمكان إصدار التحذير ووصول الماء إلى المكان المستهدف.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V8.1.113",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Design criterion",
    "body": "Design criterion\nالمعيار التصميمي\nفترة العودة أو الأداء المتفق عليه الذي صُممت عليه المنشأة.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V8.1.114",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Compound disaster",
    "body": "Compound disaster\nكارثة مركّبة\nحادثة يتفاعل فيها خطر طبيعي مع منشأة خطرة فتتضاعف العواقب.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
@@ -48363,42 +48363,42 @@
   },
   {
    "id": "V8.2.075",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Alluvial fan",
    "body": "Alluvial fan\nمروح فيضي\nجسم رسوبي عند مصب وادٍ يوزع الماء والرواسب على السهل.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V8.2.076",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Residual risk",
    "body": "Residual risk\nالخطر المتبقي\nما يبقى بعد تنفيذ التدبير، ويُعلن ويُدار ولا يُنكر.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V8.2.077",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Dam safety",
    "body": "Dam safety\nسلامة السدود\nمنظومة تفتيش وتشغيل وطوارئ تحفظ السد كتدبير لا كخطر.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V8.2.078",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Design storm",
    "body": "Design storm\nالعاصفة التصميمية\nهطول اصطناعي يمثل حالة معينة اختيرت بمعيار مخاطرة.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V8.2.079",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Record period",
    "body": "Record period\nطول السجل\nعدد سنوات القياس التي بُني عليها التحليل الإحصائي.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V8.2.080",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Flash flood guidance",
    "body": "Flash flood guidance\nعتبات التوجيه\nقيم مطر أو رطوبة تسبق الجريان بفترة قصيرة تُستخدم للتحذير.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
@@ -49037,42 +49037,42 @@
   },
   {
    "id": "V8.3.080",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Retention basin",
    "body": "Retention basin\nحوض احتجاز\nحوض يخزن ماء العاصفة ويطلقه ببطء أو يتسرب إلى الأرض.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V8.3.081",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Floodway",
    "body": "Floodway\nمسار فيضان محمي\nشريط أرضي يُمنع البناء فيه لأنه مسار الماء.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V8.3.082",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Room for the River",
    "body": "Room for the River\nإعطاء النهر مساحة\nفلسفة تخفض المنسوب بزيادة مقطع الجريان لا برفع الجسور.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V8.3.083",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Sponge city",
    "body": "Sponge city\nمدينة إسفنجية\nإطار يجعل المدينة تمتص ماءها وتخزنه بدل تصريفه سريعاً.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V8.3.084",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Design philosophy",
    "body": "Design philosophy\nفلسفة التصميم\nالمبدأ الذي يقرر ماذا نفعل بالماء: نسرّعه، أو نبطئه، أو نعطيه مساحة.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"
   },
   {
    "id": "V8.3.085",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Transferability",
    "body": "Transferability\nقابلية النقل\nمدى صلاحية حل من سياق آخر في سياقنا بشروطه.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع"

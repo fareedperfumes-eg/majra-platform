@@ -246,7 +246,7 @@
     },
     {
       "unit_id": "V5.3.029",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Manning equation",
       "body": "Manning equation\nمعادلة مانينغ\nعلاقة تجريبية بين السرعة والميل ونصف القطر الهيدروليكي والخشونة.",
       "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس",
@@ -254,7 +254,7 @@
     },
     {
       "unit_id": "V5.3.030",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Hydraulic radius",
       "body": "Hydraulic radius\nنصف القطر الهيدروليكي\nمساحة المقطع المبلل مقسومة على المحيط المبلل.",
       "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس",
@@ -262,7 +262,7 @@
     },
     {
       "unit_id": "V5.3.031",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Permissible velocity",
       "body": "Permissible velocity\nالسرعة المسموحة\nأعلى سرعة لا تنتزع بها الماء مادة القناة.",
       "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس",
@@ -270,7 +270,7 @@
     },
     {
       "unit_id": "V5.3.032",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Tractive stress",
       "body": "Tractive stress\nإجهاد القص\nقوة الماء المماسية على وحدة مساحة من الجدار، وتقارن بمسموح المادة.",
       "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس",
@@ -278,7 +278,7 @@
     },
     {
       "unit_id": "V5.3.033",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Freeboard",
       "body": "Freeboard\nالمسافة الحرة\nما بين أعلى منسوب تصميمي وقمة الجدار.",
       "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس",
@@ -286,7 +286,7 @@
     },
     {
       "unit_id": "V5.3.034",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Gabion",
       "body": "Gabion\nجابيون\nأقفاص معدنية مملوءة بالحجر، تتحمل الحركة والهبوط.",
       "source_ref": "مش ادعاء · سؤال مراجعة أو قاموس",

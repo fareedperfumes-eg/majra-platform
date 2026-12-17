@@ -341,7 +341,7 @@
     },
     {
       "unit_id": "V7.12.040",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — High-water mark (HWM)",
       "body": "High-water mark (HWM)\nأثر المياه العليا\nعلامة تدل على أعلى منسوب بلغه الماء.",
       "source_ref": "كود 313 · ص 1",
@@ -349,7 +349,7 @@
     },
     {
       "unit_id": "V7.12.041",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — RTK",
       "body": "RTK\nالتثبيت الحركي اللحظي\nتقنية تحديد موقع بدقة عالية للنقاط المسحية.\nما تقوله الوثيقة: ٣١٣ تذكر GNSS عمومًا في مسح العلامات. وما يلزم منه: RTK حالة خاصة من GNSS، وهي غير مذكورة بالاسم في الصفحة.",
       "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -359,7 +359,7 @@
     },
     {
       "unit_id": "V7.12.042",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — UAV survey",
       "body": "UAV survey\nمسح بالدرون\nتصوير جوي لرسم نطاق الغمر والارتفاعات.",
       "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -369,7 +369,7 @@
     },
     {
       "unit_id": "V7.12.043",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Damage ratio",
       "body": "Damage ratio\nنسبة الضرر\nالضرر منسوباً إلى قيمة الأصول المعرَّضة.",
       "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -379,7 +379,7 @@
     },
     {
       "unit_id": "V7.12.044",
-      "type": "rule",
+      "type": "concept",
       "title": "قاموس الفصل — Post-event validation",
       "body": "Post-event validation\nالتحقق بعد الحدث\nمقارنة النموذج بالحدث الفعلي.",
       "source_ref": "مؤلَّف · بلا مصدر مطبوع",

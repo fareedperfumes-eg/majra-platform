@@ -1087,7 +1087,7 @@
   },
   {
    "unit_id": "V8.1.109",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Flash flood",
    "body": "Flash flood\nسيل مفاجئ\nارتفاع سريع في التصرف بعد عاصفة على حوض جاف.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -1097,7 +1097,7 @@
   },
   {
    "unit_id": "V8.1.110",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Transmission loss",
    "body": "Transmission loss\nفاقد النقل\nماء يتسرب إلى قاع المجرى أثناء جريانه فيقل الحجم والذروة.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -1107,7 +1107,7 @@
   },
   {
    "unit_id": "V8.1.111",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Time of concentration",
    "body": "Time of concentration\nزمن التركيز\nالزمن من نهاية المطر الفعال إلى نهاية الجريان عند المخرج؛ ويُستخدم هنا كمقياس لزمن الاستجابة.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -1117,7 +1117,7 @@
   },
   {
    "unit_id": "V8.1.112",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Lead time",
    "body": "Lead time\nزمن الإنذار المتاح\nالزمن بين إمكان إصدار التحذير ووصول الماء إلى المكان المستهدف.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -1127,7 +1127,7 @@
   },
   {
    "unit_id": "V8.1.113",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Design criterion",
    "body": "Design criterion\nالمعيار التصميمي\nفترة العودة أو الأداء المتفق عليه الذي صُممت عليه المنشأة.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -1137,7 +1137,7 @@
   },
   {
    "unit_id": "V8.1.114",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Compound disaster",
    "body": "Compound disaster\nكارثة مركّبة\nحادثة يتفاعل فيها خطر طبيعي مع منشأة خطرة فتتضاعف العواقب.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",

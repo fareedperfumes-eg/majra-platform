@@ -218,7 +218,7 @@
   },
   {
    "unit_id": "V5.5.027",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Embankment dam",
    "body": "Embankment dam\nسد ترابي\nسد من مواد حبيبية مدكوكة، يقبل أساساً أضعف: «It may be more economical to flatten embankment slopes to attain the desired stability than to excavate weak materials to a firm foundation» (§4-3 ص 4-3). ويخشى الفائض، لأن أكثر أسباب الفشل في الولايات المتحدة هو الفائض نتيجة قلة سعة المسيل (§4-1 ص 4-1).",
    "source_ref": "كود 308 · §4-3 · ص 4-3",
@@ -226,7 +226,7 @@
   },
   {
    "unit_id": "V5.5.028",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Rockfill dam",
    "body": "Rockfill dam\nسد صخري\nسد من صخور متدرجة بغشاء أو نواة، يُختار حيث الوادي ضيق بجدران صخرية عالية ويتوفر الصخر: «A relatively narrow valley with high, rocky walls would suggest a rock fill or concrete dam» (308 §2-7 ص 2-7). ولا يُبنى عليه أمانٌ من الفائض: أكثر أسباب الفشل في الولايات المتحدة هو الفائض نتيجة قلة سعة المسيل (§4-1 ص 4-1).",
    "source_ref": "كود 308 · §2-7 · ص 2-7",
@@ -234,7 +234,7 @@
   },
   {
    "unit_id": "V5.5.029",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — RCC",
    "body": "RCC\nالخرسانة المدكوكة\nخرسانة جافة تُفرش وتُدك بالجرافات، تُستعمل في السدود المتوسطة.",
    "source_ref": "مش ادعاء · مصطلح قاموس الفصل",
@@ -242,7 +242,7 @@
   },
   {
    "unit_id": "V5.5.030",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Core",
    "body": "Core\nالنواة\nالمنطقة الأقل نفاذاً في جسم السد التي تُطيل مسار التسلل.",
    "source_ref": "مش ادعاء · مصطلح قاموس الفصل",
@@ -250,7 +250,7 @@
   },
   {
    "unit_id": "V5.5.031",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Piping",
    "body": "Piping\nالأنبوبية\nتكوّن نفق داخل الجسم أو الأساس بجرّ الحبيبات.",
    "source_ref": "مش ادعاء · مصطلح قاموس الفصل",
@@ -258,7 +258,7 @@
   },
   {
    "unit_id": "V5.5.032",
-   "type": "rule",
+   "type": "concept",
    "title": "قاموس الفصل — Instrumentation",
    "body": "Instrumentation\nأجهزة المراقبة\nقياسات الهبوط وضغط الماء والرشح التي تُرصد دورياً.",
    "source_ref": "مش ادعاء · مصطلح قاموس الفصل",
