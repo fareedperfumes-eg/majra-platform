@@ -48,9 +48,12 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
   // التنقّل بترقيم الوحدة جوه السلسلة، مش بترتيب اللي موجود على الموقع.
   // لو الوحدة اللي قبلها أو بعدها مش مكتوبة لسه، مفيش وصلة أصلاً — مفيش وصلة أحسن من وصلة غلط.
   const siblings = [...(season ? season.episodes : allEpisodes)].sort((a, b) => a.n - b.n);
-  const byNumber = (k: number) => siblings.find((e) => e.n === ep.n + k) ?? null;
-  const prevEp = byNumber(-1);
-  const nextEp = byNumber(1);
+  // ١٧ ديسمبر ٢٠٢٦: الجار بيتحدد بموضعه في الترتيب مش بـ n±1.
+  // سلسلة فيها فجوة في الترقيم (hs-s1: مفيش 16) كانت بتخلّي الحلقة 15 تقول «آخر حلقة منشورة»
+  // و17 موجودة بعدها. الترتيب هو المرجع، مش الحساب.
+  const idx = siblings.findIndex((e) => e.id === ep.id);
+  const prevEp = idx > 0 ? siblings[idx - 1] : null;
+  const nextEp = idx >= 0 && idx < siblings.length - 1 ? siblings[idx + 1] : null;
   const fromEp = ep.comes_from ?? (prevEp ? { series: "", ep: prevEp.n, title: prevEp.title } : null);
   const toEp = ep.leads_to ?? (nextEp ? { series: "", ep: nextEp.n, title: nextEp.title } : null);
   const fromId = ep.comes_from ? `${ep.comes_from.series}-e${ep.comes_from.ep}` : (prevEp ? prevEp.id : null);
