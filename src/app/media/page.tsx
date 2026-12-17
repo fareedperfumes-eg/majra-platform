@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import mediaRaw from "@/data/media.json";
+import Link from "next/link";
 import { ar } from "@/lib/ar";
+import { formatClock } from "@/lib/format";
 import { ResumeVideo } from "@/components/local/ResumeVideo";
+import { allEpisodes, episodesWithVideo, seasons } from "@/data/series";
 
 const media = mediaRaw as unknown as {
   videos: { file: string; mb: number; dir?: string }[];
@@ -24,8 +27,9 @@ export default function MediaPage() {
         <p className="eyebrow">المكتبة</p>
         <h1 className="section-title mt-1">الوسائط</h1>
         <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
-          {ar(media.videos.length)} فيديو و{ar(media.images.length)} صورة من مكتبة المصدر، كل ملف على
-          مساره الحقيقي على المنصة — مش مخزّن في git ومش متحكيله. الصور المعروضة {ar(media.baseImages.length)}{" "}
+          {ar(media.videos.length)} ملف فيديو و{ar(media.images.length)} صورة من مكتبة المصدر، كل ملف على
+          مساره الحقيقي على المنصة — مش مخزّن في git ومش متحكيله. وفوقهم {ar(episodesWithVideo)} حلقة من{" "}
+          {ar(allEpisodes.length)} ليها فيديو، مجموعة تحت بالسلاسل. الصور المعروضة {ar(media.baseImages.length)}{" "}
           مشهدًا؛ نسخة أصغر وأخرى أكبر من نفس المشهد متاحة على مسارها لمن يحتاجها.
         </p>
       </header>
@@ -66,6 +70,39 @@ export default function MediaPage() {
                 {i.file}
               </figcaption>
             </figure>
+          ))}
+        </div>
+      </section>
+
+      <section className="space-y-4">
+        <h2 className="font-display text-lg font-bold text-ink">فيديو الحلقات</h2>
+        <p className="max-w-3xl text-[11px] leading-7 text-muted">
+          {ar(episodesWithVideo)} حلقة من {ar(allEpisodes.length)} ليها فيديو، على {ar(seasons.length)} سلسلة.
+          الفيديو بيتفرّج على صفحة الحلقة نفسها، جنب نصها الكامل. الترتيب هنا بترتيب السلاسل، مش بترتيب النشر.
+        </p>
+        <div className="space-y-3">
+          {seasons.map((s) => (
+            <div key={s.id} className="card p-3">
+              <div className="flex items-baseline justify-between gap-3">
+                <h3 className="font-display text-base font-bold text-ink">
+                  <Link href={`/series/${s.episodes[0]?.id ?? ""}`} className="hover:underline">
+                    {s.title}
+                  </Link>
+                </h3>
+                <span className="shrink-0 text-[11px] text-muted">{ar(s.episodes.length)} حلقة</span>
+              </div>
+              <ul className="mt-2 grid gap-x-6 gap-y-1 md:grid-cols-2">
+                {s.episodes.map((e) => (
+                  <li key={e.id} className="flex items-baseline gap-2 text-[12px] leading-6">
+                    <span className="num w-6 shrink-0 text-muted">{ar(e.n)}</span>
+                    <Link href={`/series/${e.id}`} className="flex-1 text-ink hover:underline">
+                      {e.title}
+                    </Link>
+                    <span className="num shrink-0 text-[10px] text-muted">{formatClock(e.durationS)}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
           ))}
         </div>
       </section>
