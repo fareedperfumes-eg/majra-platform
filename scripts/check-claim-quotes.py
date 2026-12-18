@@ -179,7 +179,10 @@ pair_detail = {}
 for path in chapter_files():
     ch = chapter_key(path)
     cards = load(path)
-    for kind, field, minw in (("quote", "quote", 5), ("body", "body", 10)):
+    # قرار المالك (١٨ ديسمبر ٢٠٢٦): التكرار الحقيقي هو تطابق المتن (نسخ ولصق).
+    # اقتباس متطابق مع متن مختلف = بطاقتان مختلفتان بتستشهدان بنفس جملة الوثيقة — استشهاد سليم، مش تكرار.
+    # البوابة كانت بتعاقب الاستشهاد المشترك، وده أنتج ١٤ إنذار كاذب في يوم واحد.
+    for kind, field, minw in (("body", "body", 10),):
         bucket = collections.defaultdict(list)
         for c in cards:
             t = norm(c.get(field) or "")
