@@ -12,7 +12,7 @@
 // يا صف لكل بطاقة، يا كوميت منفصل للترقيم بس (متن مش بيتغيّر فيه) عشان يعدّي نضيف.
 
 import fs from "node:fs";
-import { emitCoverage } from "./lib/coverage.mjs";
+import { emitCoverage } from "./lib/gate-coverage.mjs";
 import { readCsvObjectsMulti } from "./lib/csv.mjs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";

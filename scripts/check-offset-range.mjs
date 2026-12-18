@@ -2,7 +2,7 @@
 // السؤال: كل صفحة مطبوعة في البطاقة قابلة للوصول من صف إزاحة واحد بالظبط،
 // بعد ما نعرف صيغة ترقيمها: book_page / section_page / appendix_page / unclear.
 import fs from "node:fs";
-import { emitCoverage } from "./lib/coverage.mjs";
+import { emitCoverage } from "./lib/gate-coverage.mjs";
 import { parseCsvLine } from "./lib/csv.mjs";
 import path from "node:path";
 import { notMeasured } from "./lib/gate.mjs";

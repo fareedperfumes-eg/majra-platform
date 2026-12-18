@@ -10,7 +10,7 @@
  * `unknown` مش حالة مقبولة — المكان اللي الغلط بيتخبى فيه.
  */
 import fs from "node:fs";
-import { emitCoverage } from "./lib/coverage.mjs";
+import { emitCoverage } from "./lib/gate-coverage.mjs";
 import path from "node:path";
 
 const ROOT = process.cwd();

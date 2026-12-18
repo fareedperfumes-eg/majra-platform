@@ -3,7 +3,7 @@
 // الاستخدام: node scripts/check-encyclopedia.mjs v8/ch04
 // كل بند يطبع نتيجته، والملف يخرج بغير صفر عند أول فشل، وينتهي بـ RESULT: OK.
 import crypto from "node:crypto";
-import { emitCoverage } from "./lib/coverage.mjs";
+import { emitCoverage } from "./lib/gate-coverage.mjs";
 import { parseCsvLine } from "./lib/csv.mjs";
 import fs from "node:fs";
 import { hasNumericRange } from "./lib/dash-rule.mjs";

@@ -24,7 +24,7 @@
  *   node scripts/check-attribution-guard.mjs --write   ← يحدّث اللقطات بعد تشغيل نضيف
  */
 import fs from "node:fs";
-import { emitCoverage } from "./lib/coverage.mjs";
+import { emitCoverage } from "./lib/gate-coverage.mjs";
 import path from "node:path";
 import crypto from "node:crypto";
 

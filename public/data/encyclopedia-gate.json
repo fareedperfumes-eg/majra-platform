@@ -260,7 +260,7 @@
  ],
  "citation_only": 1,
  "origin_main_sha": "e297cdd9a28104a8e7809082c0853beac5b4d64d",
- "checker_sha256": "3b5de2ae89faead568a258d0e2d598dbbf14ad319cd380e420a128baeacdb108",
+ "checker_sha256": "794145e991af6b8ec7fa0cd2081caee064ea8aa8571ba7fe7379774043957a5d",
  "baselines": {
   "check-offsets": {
    "fail": 424,

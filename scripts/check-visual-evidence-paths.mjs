@@ -9,7 +9,7 @@
  * الخروج: 0 = OK · 1 = FAIL · 2 = NOT_MEASURED
  */
 import fs from "node:fs";
-import { emitCoverage } from "./lib/coverage.mjs";
+import { emitCoverage } from "./lib/gate-coverage.mjs";
 import path from "node:path";
 import crypto from "node:crypto";
 

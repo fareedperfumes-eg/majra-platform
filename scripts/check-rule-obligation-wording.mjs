@@ -7,7 +7,7 @@
 // وسقف مش حيطة: الدين القديم متسجّل في docs/rule-obligation-wording-baseline.txt،
 // والبوابة بتفشّل البطاقة الجديدة بس، وبتنزل بالرقم لوحدها لما حد يصلّح.
 import fs from "node:fs";
-import { emitCoverage } from "./lib/coverage.mjs";
+import { emitCoverage } from "./lib/gate-coverage.mjs";
 import { parseCsvLine } from "./lib/csv.mjs";
 import path from "node:path";
 import crypto from "node:crypto";

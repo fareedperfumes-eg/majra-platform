@@ -57815,7 +57815,7 @@
    "id": "V9.5.056",
    "type": "mistake",
    "title": "تقريب على بيانات مبكرة",
-   "body": "التقريب يصلح لما u أصغر من ٠٫٠١: عندها تُهمَل الحدود اللي بعد أول حدين في متسلسلة W(u)، وتُستبدل معادلة السلسلة بالتقريب المبسّط اللي بعدها.",
+   "body": "التقريب يصلح لما u أصغر من ٠٫٠١: عندها تُهمَل الحدود اللي بعد أول حدين في متسلسلة W(u).",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 249",
    "quote": "When the value of u in equation 9-8 is less than 0.01 (i.e., when r²/t becomes very small), the terms following the first two terms of the series equation for W(u) may be neglected and equation 9-9 may then be approximated by:",
    "quote_kind": "original"
@@ -58392,7 +58392,7 @@
    "id": "V9.6.013",
    "type": "number",
    "title": "ما تقوله التجربة",
-   "body": "العائد يتناسب مع مقلوب لوغاريتم نسبة نصف قطر التأثير إلى نصف قطر البئر، فمضاعفة نصف القطر مكسبها صغير ومتضائل؛ وفي ظروف مواتية قد يصل المكسب إلى ٢٥%، ويُعزى الفرق إلى تقليل الاضطراب وزيادة مساحة الدخول وعوامل تقلل فواقد البئر.",
+   "body": "العائد يتناسب مع مقلوب لوغاريتم نسبة نصف قطر التأثير إلى نصف قطر البئر، فمضاعفة **قطر** البئر مكسبها صغير ومتضائل؛ وفي ظروف مواتية قد يصل المكسب إلى ٢٥%، ويُعزى الفرق إلى تقليل الاضطراب وزيادة مساحة الدخول وعوامل تقلل فواقد البئر.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 168 إلى 169",
    "quote": "Experience has indicated, however, that doubling the diameter of wells will, in some instances, result in an increase in yield of as much as 25 percent."
   },
