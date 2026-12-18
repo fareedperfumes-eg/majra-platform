@@ -911,12 +911,13 @@
       "unit_id": "V9.5.056",
       "type": "mistake",
       "title": "تقريب على بيانات مبكرة",
-      "body": "التقريب يصلح لما u أصغر من ٠٫٠١: عندها تُهمَل الحدود اللي بعد أول حدين في متسلسلة W(u)، وتُستبدل معادلة السلسلة بالتقريب المبسّط اللي بعدها.",
+      "body": "التقريب يصلح لما u أصغر من ٠٫٠١: عندها تُهمَل الحدود اللي بعد أول حدين في متسلسلة W(u).",
       "source_ref": "كود 104 · ص 249",
       "quote": "When the value of u in equation 9-8 is less than 0.01 (i.e., when r²/t becomes very small), the terms following the first two terms of the series equation for W(u) may be neglected and equation 9-9 may then be approximated by:",
       "verified_by": "unverified",
-      "authored_addendum": "تطبيق التقريب على قياسات تكون u فيها أكبر من ٠٫٠١ يعطي خطاً غير مستقيم، والتوصيلية من ميله غير صحيحة.",
-      "quote_kind": "original"
+      "authored_addendum": "استنتاج: تُستبدل معادلة السلسلة بالتقريب المبسّط اللي بعدها، وتطبيق التقريب على قياسات تكون u فيها أكبر من ٠٫٠١ يعطي خطاً غير مستقيم، والتوصيلية من ميله غير صحيحة.",
+      "quote_kind": "original",
+      "derivation": "authored"
     },
     {
       "unit_id": "V9.5.057",
