@@ -82,14 +82,11 @@ export function judge(cards, html, movedOut = []) {
     // والفشل هو بطاقة ناقصة أو سطر مرجع ناقص أو صفحة غلط.
     const quote = squash(c.quote);
     if (quote && !squash(seg).includes(quote)) hidden.push(c.unit_id);
-    // سطر المصدر في الصفحة بيعرض الصفحة المطبوعة مش كود المكتبة (الكود داخلي).
-    const page = printedPage(c.source_ref);
-    if (page) {
-      const line = sourceLine(seg);
-      if (!line) problems.push([c.unit_id, "البطاقة ليها صفحة ومفيش سطر مصدر تحت البطاقة"]);
-      else if (!normDigits(squash(line)).replace(/\s/g, "").includes(normDigits(page).replace(/\s/g, "")))
-        problems.push([c.unit_id, `سطر المصدر مش فيه الصفحة ${page}`]);
-    }
+    // قرار المالك (١٨ ديسمبر ٢٠٢٦): سطر المصدر اتشال من وجه البطاقة — نصّه (١٠ ديسمبر):
+    // «مش لازم تكتب موجودة فين». فغياب السطر عن الصفحة هو المطلوب، مش عيب.
+    // اللي بيفضل مطلوبًا: البطاقة نفسها على الصفحة، وsource_ref موجود في البيانات.
+    // الإخفاء عن القارئ مش إعفاء من الإسناد — البوابات بتقرا الحقل من الشجرة.
+    if (sourceLine(seg)) problems.push([c.unit_id, "سطر المصدر لسه ظاهر على وجه البطاقة — المفروض يكون متشال"]);
   }
   // قرار المالك (١٢ ديسمبر ٢٠٢٦): البطاقة اللي اتنقلت بتسيب إحالة صغيرة في فصلها الأصلي بمعرّفها
   // القديم عشان الروابط القديمة ما تضيعش. الإحالة مش <article> ومش بتتحسب في عد الفصل،
