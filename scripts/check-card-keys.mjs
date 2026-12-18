@@ -33,6 +33,8 @@ const SCHEMA = {
   quote_verified_visual: "الإعفاء البصري {note, page, image}",
   visual_hidden: "الصورة ممنوع تنشر على الموقع العام (ترخيص المصدر مش صريح) — قرار المالك ١٨ ديسمبر ٢٠٢٦",
   visual_hidden_reason: "سبب إخفاء الصورة: الترخيص مش صريح بالسماح بإعادة النشر",
+  verified_at: "تاريخ التحقق (YYYY-MM-DD) — إجباري لأي verified_by غير none/unverified/gap",
+  verified_by_who: "مين أكد: writer · library · platform · وكيل بالاسم — إجباري مع verified_at",
   visual_evidence_missing: "قالب: كان مكتوب page_image ومفيش صورة في الشجرة — السبب مكتوب والبطاقة اتحوّلت unverified",
   needs_page_relocation: "الصفحة المذكورة في البطاقة مش فيها اللي البطاقة بتقوله — محتاجة إعادة تحديد صفحة (مش اقتباس ناقص)",
   source_file_state: "حالة ملف المصدر على جهاز المنصة: on_disk · not_on_disk (قرار المالك ١٧ ديسمبر ٢٠٢٦)",

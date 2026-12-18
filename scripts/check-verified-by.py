@@ -88,11 +88,40 @@ def main():
                 full = rel if os.path.isabs(rel) else os.path.join(ROOT, rel)
                 if not os.path.exists(full):
                     missing_images.append((str(c.get('unit_id') or ''), str(c.get('ref') or ''), rel))
-    for unit, ref, rel in missing_images[:20]:
-        print('✗ %s %s · دليل بصري مش موجود: %s' % (unit, ref, rel))
-    if bad_value or missing or contradictions or missing_images:
+    # حقلا التحقق: مين أكد وإمتى. مش موجودين تاريخيًا، فالبطاقات القديمة في خط أساس مسمّى
+    # (docs/verified-fields-baseline.txt). أي تحقق جديد بلا الحقلين = FAIL. مفيش تعبئة رجعية.
+    base_path = os.path.join(ROOT, 'docs/verified-fields-baseline.txt')
+    baseline = set()
+    try:
+        for line in open(base_path, encoding='utf-8'):
+            line = line.strip()
+            if line and not line.startswith('#'):
+                baseline.add(line)
+    except Exception:
+        baseline = set()
+    CLAIM = {'page_image', 'pdf_layer', 'decoded_text', 'official_web'}
+    no_fields = []
+    for _p in sorted(glob.glob(os.path.join(ROOT, 'content/encyclopedia/*/*/cards.json'))):
+        _doc = json.load(io.open(_p, encoding='utf-8'))
+        for c in _doc.get('cards') or []:
+            if str(c.get('verified_by') or '') not in CLAIM:
+                continue
+            if c.get('verified_at') and c.get('verified_by_who'):
+                continue
+            if str(c.get('unit_id') or '') in baseline:
+                continue
+            no_fields.append(str(c.get('unit_id') or ''))
+    if no_fields:
+        print('✗ تحقق جديد بلا verified_at/verified_by_who: %d — %s' % (len(no_fields), ' · '.join(no_fields[:8])))
+    print('حقول التحقق: %d بطاقة في خط الأساس بلا الحقلين (نقص مخطط تاريخي، مش ادعاء) · %d جديدة بلا الحقلين'
+          % (len(baseline), len(no_fields)))
+    if bad_value or missing or contradictions or missing_images or no_fields:
         print('RESULT: FAIL — verified_by: %d قيمة غلط · %d بطاقة باقتباس بلا حقل · %d تناقض دليل/نشر · %d دليل بصري مفقود'
               % (len(bad_value), len(missing), len(contradictions), len(missing_images)))
+        if no_fields:
+            print('RESULT: FAIL — verified_by: %d قيمة غلط · %d باقتباس بلا حقل · %d تناقض · %d دليل مفقود · %d تحقق جديد بلا تاريخ/مؤكِّد'
+                  % (len(bad_value), len(missing), len(contradictions), len(missing_images), len(no_fields)))
+            return 1
         return 1
     print('RESULT: OK — كل بطاقة ليها verified_by، وكل بطاقة عليها اقتباس ليها طريقة تحقق مسجّلة')
     return 0
