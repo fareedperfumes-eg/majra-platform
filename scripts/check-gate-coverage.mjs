@@ -57,6 +57,7 @@ function coverageOf(name, out) {
 }
 
 let pass = 0, partial = 0, fail = 0, nm = 0;
+const debtOf = {};
 const lines = [];
 for (const g of GATES) {
   const r = spawnSync(g.cmd[0], g.cmd.slice(1), { encoding: "utf8", timeout: 300000 });
@@ -98,6 +99,15 @@ for (const g of GATES) {
   else if (verdict === "PARTIAL") partial++;
   else if (verdict === "FAIL") fail++;
   else nm++;
+  // الدَين الظاهر: رقم مش مقاس أو محكوم على جزء — بيتطبع في سطر واحد آخر التقرير.
+  // السبب: FAIL 0 بيتقرا «كله تمام»، والـ٨٤٦ صف اللي مش مقاسين بيختفوا وراه.
+  {
+    const dm =
+      (g.name === "attribution-guard" && /الدَّين القائم\s+(\d+)/.exec(out)) ||
+      (g.name === "offset-range" && /(\d+)\s*صف بلا إزاحة/.exec(out)) ||
+      (g.name === "quote-verbatim" && /ناقص\s+(\d+)/.exec(out));
+    if (dm) debtOf[g.name] = Number(dm[1]);
+  }
   const pct = cov ? Math.round((cov[0] / cov[1]) * 100) : 100;
   const covTxt = verdict === "NOT_MEASURED"
     ? `مش مقاس — ${g.domain}${cov ? ` (المتاح ${cov[0]} من ${cov[1]})` : ""}`
@@ -106,5 +116,18 @@ for (const g of GATES) {
 }
 console.log("تغطية البوابات — كل بوابة بسطرها");
 for (const l of lines) console.log(l);
+const debt = {
+  attribution: debtOf["attribution-guard"] ?? null,
+  "offset-unrecorded": debtOf["offset-range"] ?? null,
+  "quote-unverifiable": debtOf["quote-verbatim"] ?? null,
+};
+const debtVals = Object.values(debt).filter((v) => typeof v === "number");
+const debtTotal = debtVals.length === Object.keys(debt).length ? debtVals.reduce((a, b) => a + b, 0) : null;
+console.log(`DEBT ${JSON.stringify({ ...debt, total: debtTotal })}`);
 console.log(`RESULT: ${fail ? "FAIL" : partial || nm ? "PARTIAL" : "PASS"} — ${GATES.length} بوابة · PASS ${pass} · PARTIAL ${partial} · FAIL ${fail} · NOT_MEASURED ${nm}`);
-process.exit(fail ? 1 : 0);
+if (debtTotal === null) {
+  console.log("⚠️ رقم دَين مش مقروء — مش صفر. الحقل الغايب = مش عارف.");
+  process.exit(3);
+}
+// ٠ = نجاح تام · ٣ = البوابات كلها عدّت بس فيه دَين معلن · ١ = فشل
+process.exit(fail ? 1 : debtTotal > 0 ? 3 : 0);
