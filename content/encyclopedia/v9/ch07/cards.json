@@ -5,7 +5,7 @@
   "kicker": "الموديول السابع",
   "title_ar": "النمذجة الجوفية",
   "title_en": "Groundwater Modeling",
-  "count": 130,
+  "count": 133,
   "cards": [
     {
       "unit_id": "V9.7.001",
@@ -73,9 +73,7 @@
         "image": "docs/quote-visual-evidence/v63-p16.jpg",
         "note": "USGS TWRI 3-B8 ص ١٦ (PDF ٢٤، إزاحة +٨) مطبوعة ومقروءة بالعين على رندر ١٥٠dpi. الجملة اللي فيها 656/200 و3280/1 كم هي اللي بعد جملة الاقتباس مباشرة — متجاورتين. الوحدتان (قدم ومتر) مطبوعتان مع بعض، مفيش تحويل مننا."
       },
-      "verified_by": "page_image",
-      "visual_hidden": true,
-      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 63: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
+      "verified_by": "page_image"
     },
     {
       "unit_id": "V9.7.008",
@@ -177,7 +175,7 @@
     },
     {
       "unit_id": "V9.7.019",
-      "type": "concept",
+      "type": "number",
       "title": "سبع حالات حدّية، والجدول ١ يجمع خمسًا منها في ثلاث فئات",
       "body": "التقرير يعدّد سبع حالات حدّية شائعة. الجدول ١ يجمع الخمس الأولى في ثلاث فئات رياضية: منسوب محدَّد (نوع ١، ديريكليه)، وتدفق محدَّد (نوع ٢، نويمان)، وحدّ مختلط (نوع ٣، كوشي). والسطح الحر والسطح المتسرب حالتان إضافيتان خاصتان بسريان الماء، ومالهما مقابل في أنظمة انتقال الحرارة أو التيار الكهربي.",
       "source_ref": "كود 61 · ص 6",
@@ -285,7 +283,7 @@
     },
     {
       "unit_id": "V9.7.031",
-      "type": "concept",
+      "type": "rule",
       "title": "الحدود البديلة وثلاث مزايا",
       "body": "الحدّ البديل حدّ يستخدمه الباحث في النموذج غير المجهد بدل الحدّ الذي يستخدمه في النموذج المجهد أو العابر لنفس النظام. مزاياه: تفسير أسهل للنتائج، وإمكانية نمذجة جزء من النظام بدل النظام كله، وإدخال أبسط في النموذج الرقمي. وهو في الغالب لا يصلح إلا في المحاكاة المستقرة غير المجهدة، ولازم يتوافق مع تصوّر الباحث للنظام الطبيعي.",
       "source_ref": "كود 61 · ص 9",
@@ -338,7 +336,7 @@
     },
     {
       "unit_id": "V9.7.037",
-      "type": "concept",
+      "type": "rule",
       "title": "الشرط الابتدائي شرط حلّ لا تفصيلة إدخال",
       "body": "في المسائل العابرة التي لا تحتوي حدودًا ثابتة المنسوب، المناسيب الابتدائية هي ما يجعل الحل وحيدًا. بدونها لا يوجد حل واحد للمسألة.",
       "source_ref": "كود 61 · ص 10",
@@ -365,7 +363,7 @@
     },
     {
       "unit_id": "V9.7.040",
-      "type": "concept",
+      "type": "rule",
       "title": "ابنِ الشرط الابتدائي من محاكاة مستقرة",
       "body": "في المسألة العابرة، الأصح أن يُحدَّد الشرط الابتدائي من محاكاة مستقرة لنفس النظام، ثم تُشغَّل العابرة من نتيجتها.",
       "source_ref": "كود 61 · ص 11",
@@ -393,9 +391,7 @@
         "image": "docs/quote-visual-evidence/v63-p08.jpg",
         "note": "USGS TWRI 3-B8: جملتا ٢٠ و١٠٠ متر مطبوعتان في ص ٨ (PDF ١٦، إزاحة +٨) ومقروءتان بالعين، وبينهم «…». والرقمان ١٫٩٣ و١٫٤٦ متر خلايا في «Table 2. Heads calculated…» المطبوعة في ص ٩ (PDF ١٧) — العمودين «initial head at 20. m» و«initial head at 100. m»، الصف «Node 2». فالإحالة على الصفحتين والاقتباس من صفحة واحدة زي القاعدة."
       },
-      "verified_by": "page_image",
-      "visual_hidden": true,
-      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 63: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
+      "verified_by": "page_image"
     },
     {
       "unit_id": "V9.7.043",
@@ -772,9 +768,7 @@
         "image": "docs/quote-visual-evidence/v63-p19.jpg",
         "note": "USGS TWRI 3-B8 ص ١٩ (PDF ٢٧، إزاحة +٨) — جدول ٣ «Simulated annual water budgets… for predevelopment and 1994» مطبوع ومقروء بالعين على رندر ١٥٠dpi. الأرقام كلها خلايا في الجدول: صف التسرب ١٤١٬٠٠٠ و٨٬١٧٠ (قبل التطور) و٢٤٧٬٠٠٠ و٤٤٬٤٠٠ (١٩٩٤)، والسنة ١٩٩٤ في رأس العمود. الاقتباس بيسرد صفوف الجدول حرفيًا بترتيبها."
       },
-      "verified_by": "page_image",
-      "visual_hidden": true,
-      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 63: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
+      "verified_by": "page_image"
     },
     {
       "unit_id": "V9.7.084",
@@ -788,9 +782,7 @@
         "image": "docs/quote-visual-evidence/v63-p23.jpg",
         "note": "USGS TWRI 3-B8 ص ٢٣ (PDF ٣١، إزاحة +٨) — جدول ٤ «…for predevelopment and the period of 1968-1983» مطبوع ومقروء بالعين. الأرقام خلايا جدول: الضخ ٤٠٧ · تصريف الأنهار ٤٦٠ ثم ٣٢٥ · التصريف عند الشاطئ ٥٨٥ ثم ٥٠٣ · والفترة ١٩٦٨–١٩٨٣ في رأس العمود."
       },
-      "verified_by": "page_image",
-      "visual_hidden": true,
-      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 63: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
+      "verified_by": "page_image"
     },
     {
       "unit_id": "V9.7.085",
@@ -1205,6 +1197,36 @@
       "source_ref": "كود 59 · ص 4",
       "quote": "Water levels measured in wells in use may contain unknown amounts of residual drawdown",
       "verified_by": "unverified"
+    },
+    {
+      "unit_id": "V9.7.131",
+      "type": "concept",
+      "title": "نموذج مزدوج: MODFLOW للسريان وMT3DMS لانتقال الملوث",
+      "body": "في دراسة مصرف بحر البقر، اتبنى نموذج عددي للسريان الجوفي بـMODFLOW، وموديل تاني لانتقال المواد الذائبة بـMT3DMS من المصرف الملوث للمياه الجوفية. الفصل بين الموديلين مقصود: السريان بيحدد الاتجاهات والسرعات، وانتقال الملوث بيحدد التركيز. المصدر: Abd-Elaty et al..",
+      "source_ref": "مرجع خارجي · Abd-Elaty et al. (2021) Water 13(12):1705 · CC BY 4.0 · PDF page 1",
+      "verified_by": "pdf-text",
+      "derivation": "source",
+      "quote": "MODFLOW was used to create a numerical model to simulate groundwater flow in an aquifer and MT3DS was used to simulate solute transport from the open contaminated Bahr El Baqar drain to the groundwater."
+    },
+    {
+      "unit_id": "V9.7.132",
+      "type": "concept",
+      "title": "نتيجة مهمة: نقل الملوث حساس جدًا لمخططات الضخ",
+      "body": "خلاصة النموذج إن انتقال المواد الذائبة من المصارف المفتوحة للخزان الجوفي حساس جدًا لتغيرات مخططات الضخ. معناها العملي إن قرار الضخ مش قرار تشغيل — هو قرار جودة مياه، وزيادة السحب بتغيّر مسار الملوث مش بس منسوب الماء. المصدر: Abd-Elaty et al..",
+      "source_ref": "مرجع خارجي · Abd-Elaty et al. (2021) Water 13(12):1705 · CC BY 4.0 · PDF page 2",
+      "verified_by": "pdf-text",
+      "derivation": "source",
+      "quote": "The model results indicated that solute transport from open drains to groundwater aquifers is very sensitive to changes in the pumping schemes [14]."
+    },
+    {
+      "unit_id": "V9.7.133",
+      "type": "number",
+      "title": "ثلاث سيناريوهات سحب: ١٥٪ و٣٤٪ و٧٠٪",
+      "body": "الدراسة حسبت ثلاث نسب زيادة في السحب: 15% و34% و70%، مرتبطة بزيادة السكان في 2010 و2025 و2040. والنتيجة إن قيم الأملاح الذائبة الكلية زادت بنسب 18.23% و23.29% و19.24% على الترتيب. الأرقام دي بتدي علاقة كمية بين السحب والملوحة، مش مجرد تحذير. المصدر: Abd-Elaty et al..",
+      "source_ref": "مرجع خارجي · Abd-Elaty et al. (2021) Water 13(12):1705 · CC BY 4.0 · PDF page 1",
+      "verified_by": "pdf-text",
+      "derivation": "source",
+      "quote": "The results showed that the TDS values increased by 18.23%, 23.29%, and 19.24% with increased abstraction rates of 15%, 34%, and 70%, resulting from population increases in 2010, 2025, and 2040, respectively"
     }
   ]
 }

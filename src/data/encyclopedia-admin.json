@@ -59172,7 +59172,7 @@
   },
   {
    "id": "V9.7.019",
-   "type": "concept",
+   "type": "number",
    "title": "سبع حالات حدّية، والجدول ١ يجمع خمسًا منها في ثلاث فئات",
    "body": "التقرير يعدّد سبع حالات حدّية شائعة. الجدول ١ يجمع الخمس الأولى في ثلاث فئات رياضية: منسوب محدَّد (نوع ١، ديريكليه)، وتدفق محدَّد (نوع ٢، نويمان)، وحدّ مختلط (نوع ٣، كوشي). والسطح الحر والسطح المتسرب حالتان إضافيتان خاصتان بسريان الماء، ومالهما مقابل في أنظمة انتقال الحرارة أو التيار الكهربي.",
    "source_ref": "كود 61 · USGS TWRI 3-B5 - Definition of Boundary and Initial Conditions in Ground-Water Flow Analysis (Franke et al 1987) · ص 6"
@@ -59267,7 +59267,7 @@
   },
   {
    "id": "V9.7.031",
-   "type": "concept",
+   "type": "rule",
    "title": "الحدود البديلة وثلاث مزايا",
    "body": "الحدّ البديل حدّ يستخدمه الباحث في النموذج غير المجهد بدل الحدّ الذي يستخدمه في النموذج المجهد أو العابر لنفس النظام. مزاياه: تفسير أسهل للنتائج، وإمكانية نمذجة جزء من النظام بدل النظام كله، وإدخال أبسط في النموذج الرقمي. وهو في الغالب لا يصلح إلا في المحاكاة المستقرة غير المجهدة، ولازم يتوافق مع تصوّر الباحث للنظام الطبيعي.",
    "source_ref": "كود 61 · USGS TWRI 3-B5 - Definition of Boundary and Initial Conditions in Ground-Water Flow Analysis (Franke et al 1987) · ص 9",
@@ -59314,7 +59314,7 @@
   },
   {
    "id": "V9.7.037",
-   "type": "concept",
+   "type": "rule",
    "title": "الشرط الابتدائي شرط حلّ لا تفصيلة إدخال",
    "body": "في المسائل العابرة التي لا تحتوي حدودًا ثابتة المنسوب، المناسيب الابتدائية هي ما يجعل الحل وحيدًا. بدونها لا يوجد حل واحد للمسألة.",
    "source_ref": "كود 61 · USGS TWRI 3-B5 - Definition of Boundary and Initial Conditions in Ground-Water Flow Analysis (Franke et al 1987) · ص 10",
@@ -59338,7 +59338,7 @@
   },
   {
    "id": "V9.7.040",
-   "type": "concept",
+   "type": "rule",
    "title": "ابنِ الشرط الابتدائي من محاكاة مستقرة",
    "body": "في المسألة العابرة، الأصح أن يُحدَّد الشرط الابتدائي من محاكاة مستقرة لنفس النظام، ثم تُشغَّل العابرة من نتيجتها.",
    "source_ref": "كود 61 · USGS TWRI 3-B5 - Definition of Boundary and Initial Conditions in Ground-Water Flow Analysis (Franke et al 1987) · ص 11",
@@ -60061,6 +60061,30 @@
    "body": "لا توجد طريقة إحصائية تعوّض بيانات رديئة. الفجوات، والقيم الشاذة، وتغير طريقة القياس: كلها تؤثر في النتيجة أكثر من اختيار الطريقة. وفي الممارسة، تُحفظ نسخة من البيانات الأصلية قبل أي تعديل، لأن الرجوع إليها قد يكون ضروريًّا.",
    "source_ref": "كود 59 · USGS TWRI 3-B4 - Regression Modeling of Ground-Water Flow (Cooley and Naff 1990) · ص 4",
    "quote": "Water levels measured in wells in use may contain unknown amounts of residual drawdown"
+  },
+  {
+   "id": "V9.7.131",
+   "type": "concept",
+   "title": "نموذج مزدوج: MODFLOW للسريان وMT3DMS لانتقال الملوث",
+   "body": "في دراسة مصرف بحر البقر، اتبنى نموذج عددي للسريان الجوفي بـMODFLOW، وموديل تاني لانتقال المواد الذائبة بـMT3DMS من المصرف الملوث للمياه الجوفية. الفصل بين الموديلين مقصود: السريان بيحدد الاتجاهات والسرعات، وانتقال الملوث بيحدد التركيز. المصدر: Abd-Elaty et al..",
+   "source_ref": "مرجع خارجي · Abd-Elaty et al. (2021) Water 13(12):1705 · CC BY 4.0 · PDF page 1",
+   "quote": "MODFLOW was used to create a numerical model to simulate groundwater flow in an aquifer and MT3DS was used to simulate solute transport from the open contaminated Bahr El Baqar drain to the groundwater."
+  },
+  {
+   "id": "V9.7.132",
+   "type": "concept",
+   "title": "نتيجة مهمة: نقل الملوث حساس جدًا لمخططات الضخ",
+   "body": "خلاصة النموذج إن انتقال المواد الذائبة من المصارف المفتوحة للخزان الجوفي حساس جدًا لتغيرات مخططات الضخ. معناها العملي إن قرار الضخ مش قرار تشغيل — هو قرار جودة مياه، وزيادة السحب بتغيّر مسار الملوث مش بس منسوب الماء. المصدر: Abd-Elaty et al..",
+   "source_ref": "مرجع خارجي · Abd-Elaty et al. (2021) Water 13(12):1705 · CC BY 4.0 · PDF page 2",
+   "quote": "The model results indicated that solute transport from open drains to groundwater aquifers is very sensitive to changes in the pumping schemes [14]."
+  },
+  {
+   "id": "V9.7.133",
+   "type": "number",
+   "title": "ثلاث سيناريوهات سحب: ١٥٪ و٣٤٪ و٧٠٪",
+   "body": "الدراسة حسبت ثلاث نسب زيادة في السحب: 15% و34% و70%، مرتبطة بزيادة السكان في 2010 و2025 و2040. والنتيجة إن قيم الأملاح الذائبة الكلية زادت بنسب 18.23% و23.29% و19.24% على الترتيب. الأرقام دي بتدي علاقة كمية بين السحب والملوحة، مش مجرد تحذير. المصدر: Abd-Elaty et al..",
+   "source_ref": "مرجع خارجي · Abd-Elaty et al. (2021) Water 13(12):1705 · CC BY 4.0 · PDF page 1",
+   "quote": "The results showed that the TDS values increased by 18.23%, 23.29%, and 19.24% with increased abstraction rates of 15%, 34%, and 70%, resulting from population increases in 2010, 2025, and 2040, respectively"
   }
  ],
  "9/ch08": [
@@ -60076,42 +60100,48 @@
    "type": "concept",
    "title": "القبول جزء من الجودة لا زينة عليها",
    "body": "الماء الذي يُرفض شكله أو طعمه أو رائحته يدفع الناس إلى مصدر آخر أقل أمانًا. لذلك يُتعامل مع العكارة واللون والطعم كأسباب حقيقية لفقد الثقة في المصدر، لا كتفاصيل تجميلية.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 237 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 265 · ص 237",
+   "quote": "The provision of drinking-water that is not only safe but also acceptable in appearance, taste and odour is of high priority."
   },
   {
    "id": "V9.8.003",
    "type": "number",
    "title": "حد قبول: العكارة ٤ وحدات قياس عكارة",
    "body": "الماء الذي لا تتجاوز عكارته ٤ وحدات قياس عكارة لا تُرى عكارته بالعين، وما زاد عن ذلك يُرى. هذا حد قبول تعبيري عن المظهر، وليس حدًّا صحيًّا.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 246 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 274 · ص 246",
+   "quote": "Below 4 NTU, turbidity can be detected only using instruments, but at 4 NTU and above, a milky-white, muddy, red-brown or black suspension can be visible."
   },
   {
    "id": "V9.8.004",
    "type": "number",
    "title": "قيمة تشغيلية: ٠٫٥ و٠٫٢ وحدة قبل التعقيم وفي المتوسط",
    "body": "في الإمدادات الكبيرة يُطلب أن تكون العكارة أقل من ٠٫٥ وحدة قبل التعقيم، وبمتوسط لا يزيد على ٠٫٢ وحدة. هذان رقمان تشغيليان لضمان فعالية التعقيم، وليسا حدًّا صحيًّا.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 246 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 274 · ص 246",
+   "quote": "Large municipal supplies should consistently produce water with no visible turbidity (and should be able to achieve 0.5 NTU before disinfection at all times and average 0.2 NTU or less)."
   },
   {
    "id": "V9.8.005",
    "type": "concept",
    "title": "العكارة مؤشر على خلل في المصدر أو الشبكة",
    "body": "العكارة نفسها قد لا تحمل خطرًا صحيًّا مباشرًا، لكنها مؤشر على وجود جزيئات تحمي الأحياء الدقيقة أو على خلل في المصدر أو في الشبكة. لذلك تُقرأ كإنذار تشغيلي.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 246–247 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 274 · ص 246",
+   "quote": "Turbidity can be caused by poor source water quality, poor treatment and, within distribution systems, disturbance of sediments and biofilms or the ingress of dirty water through main breaks and other faults."
   },
   {
    "id": "V9.8.006",
    "type": "example",
    "title": "مثال · بئر ماء صافٍ يعكر بعد التخزين",
    "body": "بئر في مياه جوفية لا هوائية يعطي ماءً صافيًا بلا لون عند الضخ، ويحمل حديدًا حرًّا بتركيزات عدة ملغم/لتر. بعد التخزين يتلامس الماء مع الهواء فيتأكسد الحديد ويظهر اللون والعكارة. القراءة الصحيحة: المشكلة ليست في العينة لحظة السحب، بل في التغيّر بعدها.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 244 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 272 · ص 244",
+   "quote": "Anaerobic groundwater may contain ferrous iron at concentrations up to several milligrams per litre without discoloration or turbidity in the water when directly pumped from a well. On exposure to the atmosphere, however, the ferrous iron oxidizes to ferric iron, giving an objectionable reddish-brown colour to the water."
   },
   {
    "id": "V9.8.007",
    "type": "number",
    "title": "حد قبول: كبريتيد الهيدروجين ٠٫٠٥–٠٫١ ملغم/لتر",
    "body": "عند هذا المدى تبدأ رائحة «البيض الفاسد» في الماء. التصنيف: حد قبول سببه الرائحة، ولا حد صحيًّا مشتقًّا لهذه المادة.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 244 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 272 · ص 244",
+   "quote": "The taste and odour thresholds of hydrogen sulfide in water are estimated to be between 0.05 and 0.1 mg/l."
   },
   {
    "id": "V9.8.008",
@@ -60140,28 +60170,32 @@
    "type": "concept",
    "title": "القيمة المؤقتة تُكتب بحرفها",
    "body": "في الجداول قيم مؤقتة، وتُعلَّم بحرف. والمعاني مختلفة: (P) مؤقت بسبب عدم يقين في قاعدة البيانات الصحية، و(A) مؤقت لأن القيمة المحسوبة أقل من مستوى القياس الممكن، و(T) مؤقت لأن القيمة المحسوبة أقل مما يمكن الوصول إليه بالمعالجة العملية. فنقل قيمة مؤقتة كأنها نهائية خطأ، وقراءة (P) كأنها قيد قياس خطأ آخر.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 192 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 220 · ص 192",
+   "quote": "A, provisional guideline value because calculated guideline value is below the achievable quantification level; P, provisional guideline value because of uncertainties in the health database; T, provisional guideline value because calculated guideline value is below the level that can be achieved throu"
   },
   {
    "id": "V9.8.012",
    "type": "number",
    "title": "حد صحي: الكروم ٠٫٠٥ ملغم/لتر",
    "body": "قيمة الكروم في جدول المواد ذات المنشأ الطبيعي ٥٠ ميكروغرام/لتر أي ٠٫٠٥ ملغم/لتر، وهي حد صحي. وللزرنيخ والفلورايد بطاقتاهما، فلا تُجمع ثلاث مواد في بطاقة رقم واحدة.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 192 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 220 · ص 192",
+   "quote": "Arsenic Barium Boron Chromium Fluoride 10 (A, T) 1300 2400 50 1500 0.01 (A, T) 1.3 2.4 0.05 1.5"
   },
   {
    "id": "V9.8.013",
    "type": "concept",
    "title": "ما لا حد صحي له في جدول واحد",
    "body": "الجدول المخصص لما لا حد صحي له يضم المواد الذائبة الكلية، والعسرة، والأس الهيدروجيني، والحديد، والكلوريد، والكبريتات، والصوديوم. غياب الحد هنا مقصود وليس نقصًا في البيانات.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 191 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 219 · ص 191",
+   "quote": "Table 8.8 Naturally occurring chemicals for which guideline values have not been established"
   },
   {
    "id": "V9.8.014",
    "type": "concept",
    "title": "جدول منفصل لما يأتي من الزراعة",
    "body": "المواد ذات الأصل الزراعي — ومنها النترات والنتريت — لها جدول خاص. الرقم يُقرأ من هذا الجدول، لا من جدول المواد الطبيعية.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 198 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 226 · ص 198",
+   "quote": "Table 8.14 Guideline values for chemicals from agricultural activities that are of health significance in drinking-water"
   },
   {
    "id": "V9.8.015",
@@ -60182,35 +60216,40 @@
    "type": "concept",
    "title": "ما تعنيه المواد الذائبة الكلية",
    "body": "المواد الذائبة الكلية مجموع ما يحمله الماء ذائبًا. أثرها المباشر على المستخدم ليس الطعم وحده: التركيزات العالية تسبب ترسيبًا زائدًا في المواسير والسخانات والغلايات والأجهزة المنزلية.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 246 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 274 · ص 246",
+   "quote": "The palatability of water with a total dissolved solids (TDS) level of less than about 600 mg/l is generally considered to be good; drinking-water becomes significantly and increasingly unpalatable at TDS levels greater than about 1000 mg/l."
   },
   {
    "id": "V9.8.018",
    "type": "number",
    "title": "حد القبول في الطعم: ٦٠٠ ملغم/لتر",
    "body": "نوع الحد: قبول. ماء بمواد ذائبة كلية أقل من نحو ٦٠٠ ملغم/لتر يُعد طعمه مقبولًا عمومًا. والماء يصبح غير مستساغ بدرجة واضحة ومتزايدة فوق نحو ١٠٠٠ ملغم/لتر.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 246 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 274 · ص 246",
+   "quote": "The palatability of water with a total dissolved solids (TDS) level of less than about 600 mg/l is generally considered to be good;"
   },
   {
    "id": "V9.8.019",
    "type": "concept",
    "title": "لا حد صحي للمواد الذائبة الكلية",
    "body": "نوع الحد: لا حد صحي. المواد الذائبة الكلية مصنّفة ضمن ما لا يُسبب قلقًا صحيًا عند المستويات الموجودة في مياه الشرب، ويحيل أثرها إلى القبول لا إلى الصحة.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 246 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 274 · ص 246",
+   "quote": "No health-based guideline value for TDS has been proposed (see sections 8.5.1 and 12.1)."
   },
   {
    "id": "V9.8.020",
    "type": "mistake",
    "title": "رقم المواد الذائبة يُكتب كأنه حد صحي",
    "body": "أكثر خطأ متوقع في هذا البند: بطاقة أو جدول يقول «الحد ١٠٠٠ ملغم/لتر» بلا نوع الحد. الرقم هنا عتبة قبول في الطعم، لا حدًّا صحيًّا، وخلطهما يجعل القارئ يظن أن ما فوقه خطر صحي وهو ليس كذلك.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 246 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 274 · ص 246",
+   "quote": "The palatability of water with a total dissolved solids (TDS) level of less than about 600 mg/l is generally considered to be good; … No health-based guideline value for TDS has been proposed (see sections 8.5.1 and 12.1)."
   },
   {
    "id": "V9.8.021",
    "type": "concept",
    "title": "الوحدة التي تُكتب بها",
    "body": "المواد الذائبة الكلية تُكتب بملغم/لتر. ووحدة «جزء في المليون» تُستخدم في تقارير قديمة، وهي في الماء قريبة من ملغم/لتر، لكن الخلط بين الوحدتين في جدول واحد يجعل الأرقام غير قابلة للمقارنة.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 246 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 274 · ص 246",
+   "quote": "Turbidity, typically expressed as nephelometric turbidity units (NTU) … The palatability of water with a total dissolved solids (TDS) level of less than about 600 mg/l is generally considered to be good;"
   },
   {
    "id": "V9.8.022",
@@ -60317,49 +60356,56 @@
    "type": "concept",
    "title": "الأس الهيدروجيني معامل تشغيلي",
    "body": "الأس الهيدروجيني من أهم معاملات الجودة التشغيلية، وأثره المباشر على المستهلك قليل. قيمته تُقرأ لفهم سلوك المعالجة والشبكة.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 245 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 273 · ص 245",
+   "quote": "Although pH usually has no direct impact on consumers, it is one of the most important operational water quality parameters."
   },
   {
    "id": "V9.8.036",
    "type": "number",
    "title": "قيمة تشغيلية: الأس الهيدروجيني أقل من ٨ للكلورة الفعالة",
    "body": "لكي يكون التعقيم بالكلور فعالًا، يُفضَّل أن يكون الأس الهيدروجيني أقل من ٨. الرقم هنا شرط تشغيلي للتعقيم.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 245 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 273 · ص 245",
+   "quote": "For effective disinfection with chlorine, the pH should preferably be less than 8; however, low er-pH water (approximately pH 7 or less) is more likely to be corrosive."
   },
   {
    "id": "V9.8.037",
    "type": "number",
    "title": "قيمة تشغيلية: ٧ أو أقل يزيد احتمال التآكل",
    "body": "الماء الذي يقترب أسّه الهيدروجيني من ٧ أو ينزل تحته أكثر عرضة لأن يكون مسببًا للتآكل في المواسير والتوصيلات المنزلية.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 245 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 273 · ص 245",
+   "quote": "For effective disinfection with chlorine, the pH should preferably be less than 8; however, low er-pH water (approximately pH 7 or less) is more likely to be corrosive."
   },
   {
    "id": "V9.8.038",
    "type": "rule",
    "title": "الأس الهيدروجيني يُضبط عند دخول الماء إلى الشبكة",
    "body": "الضبط لا يقتصر على لحظة المعالجة. الأس الهيدروجيني للماء الداخل إلى شبكة التوزيع يجب أن يُضبط لتقليل تآكل المواسير.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 245 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 273 · ص 245",
+   "quote": "The pH of the water entering the distribution system must be controlled to minimize the corrosion of water mains and pipes in household water systems."
   },
   {
    "id": "V9.8.039",
    "type": "concept",
    "title": "لماذا لا حد صحي للأس الهيدروجيني",
    "body": "الأس الهيدروجيني لا يُظهر أثرًا صحيًّا مباشرًا عند القيم المعتادة، ولذلك لا يُدرج كحد صحي. إدراجه في جدول ما لا حد له ليس إهمالًا بل تصنيفًا.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 245 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 273 · ص 245",
+   "quote": "Although pH usually has no direct impact on consumers, it is one of the most important operational water quality parameters."
   },
   {
    "id": "V9.8.040",
    "type": "concept",
    "title": "الأس الهيدروجيني لا يعمل وحده",
    "body": "ضبط الأس الهيدروجيني يرتبط بالقلوية وإدارة الكالسيوم في الماء. قراءة الأس الهيدروجيني بمعزل عن العسرة والقلوية تعطي صورة ناقصة عن خطر التآكل.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 245 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 273 · ص 245",
+   "quote": "Although pH usually has no direct impact on consumers, it is one of the most important operational water quality parameters."
   },
   {
    "id": "V9.8.041",
    "type": "mistake",
    "title": "خطأ: كتابة الأس الهيدروجيني كأنه حد صحي",
    "body": "بطاقة تقول «الحد الصحي للأس الهيدروجيني» خطأ تصنيفًا. الصواب أن يُقال إنه قيمة تشغيلية، مع سبب الضبط.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 245 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 273 · ص 245",
+   "quote": "Although pH usually has no direct impact on consumers, it is one of the most important operational water quality parameters."
   },
   {
    "id": "V9.8.042",
@@ -60373,49 +60419,56 @@
    "type": "concept",
    "title": "العسرة من الكالسيوم والمغنيسيوم",
    "body": "العسرة تُنسب أساسًا إلى الكالسيوم والمغنيسيوم في الماء. قياسها يعبّر عن سلوك الماء في التسخين والترسيب، لا عن خطره الصحي.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 243 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 271 · ص 243",
+   "quote": "Hardness caused by calcium and magnesium is usually indicated by precipitation of soap scum and the need for excess use of soap to achieve cleaning."
   },
   {
    "id": "V9.8.044",
    "type": "number",
    "title": "حد قبول: طعم الكالسيوم ١٠٠–٣٠٠ ملغم/لتر",
    "body": "في هذا المدى يبدأ أثر الكالسيوم على الطعم. الرقم تعبيري عن القبول، لا حد صحي.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 243 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 271 · ص 243",
+   "quote": "The taste threshold for the calcium ion is in the range of 100–300 mg/l, depending on the associated anion, and the taste threshold for magnesium is probably lower than that for calcium."
   },
   {
    "id": "V9.8.045",
    "type": "example",
    "title": "عسرة أعلى من ٢٠٠ ملغم/لتر: ترسّبات",
    "body": "عسرة أعلى من ٢٠٠ ملغم/لتر تسبب ترسّبات في السخانات والمواسير. التصنيف: حد قبول. لا يُكتب في التقرير أنه تجاوز حدًّا صحيًّا.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 243 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 271 · ص 243",
+   "quote": "Depending on the interaction of other factors, such as pH and alkalinity, water with a hardness above approximately 200 mg/l may cause scale depos"
   },
   {
    "id": "V9.8.046",
    "type": "number",
    "title": "حد قبول: أقل من ١٠٠ ملغم/لتر قد يزيد التآكل",
    "body": "الماء المنخفض العسرة قد يكون أكثر تآكلًا للمواسير. الرقم حد قبول وتشغيل معًا، ويُقرأ مع الأس الهيدروجيني.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 243 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 271 · ص 243",
+   "quote": "In some instances, consumers tolerate water hardness in excess of 500 mg/l."
   },
   {
    "id": "V9.8.047",
    "type": "concept",
    "title": "لا حد صحي للعسرة",
    "body": "لا حدّ صحيّ للعسرة. من يكتب لها «حدًّا صحيًّا» يستعير رقمًا من مجال آخر.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 243 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 271 · ص 243",
+   "quote": "no health-based guideline value is proposed for hardness in drinking-water"
   },
   {
    "id": "V9.8.048",
    "type": "concept",
    "title": "تحمّل المستهلكين يتفاوت",
    "body": "تحمّل الطعم يختلف بين المستهلكين، وأن بعضهم قد يتقبل عسرة أعلى من العتبات المذكورة. لذلك تُقرأ الأرقام كعتبات قبول إرشادية.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 243 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 271 · ص 243",
+   "quote": "Public acceptability of the degree of hardness of water may vary considerably from one community to another."
   },
   {
    "id": "V9.8.049",
    "type": "mistake",
    "title": "خطأ: تحويل العسرة إلى قضية صحية",
    "body": "العسرة مسألة قبول وتشغيل: ترسيب وتآكل وطعم. تقديمها كخطر صحي مباشر يضلل القارئ ويصرف الانتباه عن الحدود الصحية الحقيقية.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 243 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 271 · ص 243",
+   "quote": "Hardness caused by calcium and magnesium is usually indicated by precipitation of soap scum and the need for excess use of soap to achieve cleaning. Consumers are likely to notice changes in hardness. Public acceptability of the degree of hardness of water may vary considerably from one community to another."
   },
   {
    "id": "V9.8.050",
@@ -60498,21 +60551,24 @@
    "type": "concept",
    "title": "النترات من الأنشطة الزراعية",
    "body": "النترات والنتريت مصنّفتان ضمن المواد ذات الأصل الزراعي التي لها دلالة صحية في مياه الشرب.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 195 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 223 · ص 195",
+   "quote": "Nitrate may be present as a consequence of tillage when there is no growth to take up nitrate released from decomposing plants, from the application of excess inorganic or organic fertilizer and in slurry from animal production."
   },
   {
    "id": "V9.8.061",
    "type": "number",
    "title": "حد صحي: النترات ٥٠ ملغم/لتر كـ NO3",
    "body": "قيمة النترات ٥٠ ملغم/لتر كـ NO3، من جدول المواد ذات الأصل الزراعي. القيمة مبنية على أثر قصير المدى وهي حامية للأثر طويل المدى، وأساسها دراسات لم تُظهر أثرًا صحيًّا عند الرضّع تحت هذا التركيز.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 198 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 226 · ص 198",
+   "quote": "Nitrate (as NO3−) 50 000 50 Based on short-term effects, but protective for long-term effects"
   },
   {
    "id": "V9.8.062",
    "type": "number",
    "title": "حد صحي: النتريت ٣ ملغم/لتر كـ NO2",
    "body": "قيمة النتريت ٣ ملغم/لتر كـ NO2، مبنية على أثر قصير المدى (الميثيموغلوبينية عند الرضّع) وحامية للأثر طويل المدى، ومحسوبة على أكثر الفئات حساسية: الرضّع تحت ٦ أشهر المعتمدون على الحليب المجفف.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 198 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 226 · ص 198",
+   "quote": "Nitrite (as NO2−) 3 000 3 Based on short-term effects, but protective for long-term effects"
   },
   {
    "id": "V9.8.063",
@@ -60520,14 +60576,16 @@
    "title": "الرقم يُنسب إلى صيغته دائمًا",
    "body": "الرقم نفسه يعني أشياء مختلفة بحسب الصيغة التي نُسب إليها: NO3 أم NO2 أم النتروجين. القاعدة: اكتب الصيغة مع الرقم في كل بطاقة وكل جدول.",
    "figure": "V9_F33.svg",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 198 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 226 · ص 198",
+   "quote": "Nitrate (as NO3−) 50 000 50 … Nitrite (as NO2−) 3 000 3"
   },
   {
    "id": "V9.8.064",
    "type": "number",
    "title": "حد صحي مؤقت: السيلينيوم ٠٫٠٤ ملغم/لتر",
    "body": "قيمة السيلينيوم في جدول المواد ذات المنشأ الطبيعي ٤٠ ميكروغرام/لتر أي ٠٫٠٤ ملغم/لتر، وهي قيمة مؤقتة معلَّمة بحرف (P).",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 192 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 220 · ص 192",
+   "quote": "Selenium Uranium 40 (P) 30 (P) 0.04 (P) 0.03 (P)"
   },
   {
    "id": "V9.8.065",
@@ -60541,7 +60599,8 @@
    "type": "concept",
    "title": "النترات والنتريت لا يُخلطان في بطاقة واحدة",
    "body": "بطاقة واحدة تحمل رقمين لصيغتين تُنتج خطأ قراءة شبه مؤكد. لكل صيغة بطاقتها ووحدتها وحدّها.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 198 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 226 · ص 198",
+   "quote": "Table 8.14 Guideline values for chemicals from agricultural activities that are of health significance in drinking-water"
   },
   {
    "id": "V9.8.067",
@@ -60555,21 +60614,24 @@
    "type": "number",
    "title": "حد صحي: الفلورايد ١٫٥ ملغم/لتر",
    "body": "قيمة الفلورايد في جدول المواد ذات المنشأ الطبيعي ١٫٥ ملغم/لتر. الرقم حد صحي، ويُكتب مع وحدته في العنوان نفسه.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 192 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 220 · ص 192",
+   "quote": "Arsenic Barium Boron Chromium Fluoride 10 (A, T) 1300 2400 50 1500 0.01 (A, T) 1.3 2.4 0.05 1.5"
   },
   {
    "id": "V9.8.069",
    "type": "concept",
    "title": "المدخول الكلي لا ماء الشرب وحده",
    "body": "عند هذه القيمة: الماء ليس المصدر الوحيد للفلورايد. الحد الوطني يُبنى على مجموع المدخول، لا على كوب الماء وحده.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 192 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 220 · ص 192",
+   "quote": "Volume of water consumed and intake from other sources should be considered when setting national standards"
   },
   {
    "id": "V9.8.070",
    "type": "concept",
    "title": "الفلورايد في خانة المنشأ الطبيعي",
    "body": "الجدول الذي ترد فيه قيمة الفلورايد مخصص للمواد التي تصل إلى الماء من الصخور والتربة. لذلك يُتوقع وجودها في مياه جوفية دون أي نشاط بشري.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 192 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 220 · ص 192",
+   "quote": "Table 8.9 Guideline values for naturally occurring chemicals that are of health significance in drinking-water"
   },
   {
    "id": "V9.8.071",
@@ -60583,7 +60645,8 @@
    "type": "concept",
    "title": "القيمة نهائية لا مؤقتة",
    "body": "سطر الفلورايد في الجدول لا يحمل علامة القيمة المؤقتة. هذا فرق عملي: القيمة تُنقل كحد نهائي، بخلاف القيم المعلَّمة بحرف (P).",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 192 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 220 · ص 192",
+   "quote": "Arsenic Barium Boron Chromium Fluoride 10 (A, T) 1300 2400 50 1500 0.01 (A, T) 1.3 2.4 0.05 1.5"
   },
   {
    "id": "V9.8.073",
@@ -60597,7 +60660,8 @@
    "type": "concept",
    "title": "الرقم يُقرأ مع سطر ملاحظاته",
    "body": "سطور الجداول تحمل ملاحظات تُغيّر معنى الرقم، مثل مراعاة المدخول الكلي أو أساس اشتقاق القيمة. قراءة العمود وحده تُسقط نصف المعلومة.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 192 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 220 · ص 192",
+   "quote": "For total manganese. Aesthetic as well as health aspects should be considered when setting national standards"
   },
   {
    "id": "V9.8.075",
@@ -60611,7 +60675,8 @@
    "type": "concept",
    "title": "لا حد صحي للحديد",
    "body": "الحديد في جدول ما لا حد صحي له. سببه أن القيم التي تسبب مشاكل مظهر وطعم تسبق أي أثر صحي معروف.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 191 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 219 · ص 191",
+   "quote": "Iron Not of health concern at levels causing acceptability problems in drinking-water May affect acceptability of drinkingwater"
   },
   {
    "id": "V9.8.077",
@@ -60626,7 +60691,8 @@
    "type": "number",
    "title": "حد صحي مؤقت: المنجنيز ٠٫٠٨ ملغم/لتر",
    "body": "قيمة المنجنيز ٠٫٠٨ ملغم/لتر (٨٠ ميكروغرام/لتر) للشكل الكلي، وهي قيمة مؤقتة كما ينص الجدول. الرقم مأخوذ من النسخة المصحَّحة ٢٠٢٣.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 192 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 220 · ص 192",
+   "quote": "Manganese 80 (P) 0.08 (P)"
   },
   {
    "id": "V9.8.079",
@@ -60640,7 +60706,8 @@
    "type": "concept",
    "title": "الحد للمنجنيز الكلي",
    "body": "سطر المنجنيز في الجدول محدد بأنه للمنجنيز الكلي، أي مجموع صوره في الماء، لا لصورة واحدة مقاسة.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 192 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 220 · ص 192",
+   "quote": "For total manganese."
   },
   {
    "id": "V9.8.081",
@@ -60654,7 +60721,8 @@
    "type": "concept",
    "title": "الحد الصحي وحد القبول يُراعيان معًا",
    "body": "في حالة المنجنيز يحتاج واضع الحد الوطني إلى النظر في الحد الصحي المؤقت وفي عتبة الشكوى على المظهر في الوقت نفسه. الاعتماد على أحدهما وحده يعطي قرارًا ناقصًا.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 192 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 220 · ص 192",
+   "quote": "Aesthetic as well as health aspects should be considered when setting national standards"
   },
   {
    "id": "V9.8.083",
@@ -60675,7 +60743,8 @@
    "type": "number",
    "title": "حد صحي: الزرنيخ ٠٫٠١ ملغم/لتر",
    "body": "قيمة الزرنيخ في جدول المواد ذات المنشأ الطبيعي ١٠ ميكروغرام/لتر أي ٠٫٠١ ملغم/لتر.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 192 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 220 · ص 192",
+   "quote": "Arsenic Barium Boron Chromium Fluoride 10 (A, T) 1300 2400 50 1500 0.01 (A, T) 1.3 2.4 0.05 1.5"
   },
   {
    "id": "V9.8.086",
@@ -60710,7 +60779,8 @@
    "type": "number",
    "title": "حد صحي للنحاس ٢ ملغم/لتر، والتلوين عتبة قبول أدنى",
    "body": "قيمة النحاس ٢ ملغم/لتر، وهي الحد الصحي، والماء عنده مقبول طعمًا. أما التلوين فيبدأ عند تركيزات أعلى من ١ ملغم/لتر، وفوق ٥ ملغم/لتر يظهر لون وطعم مر. ومصدر النحاس في الشبكة غالبًا تآكل المواسير، وتركيزه في الماء الراكد أعلى منه في الماء الجاري. فلا تُقرأ القيمة كأنها عتبة مظهر.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 243، 369، 525"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 271 · ص 243",
+   "quote": "Although copper can give rise to taste, it should be acceptable at the health-based guideline value of 2 mg/l"
   },
   {
    "id": "V9.8.091",
@@ -60724,14 +60794,16 @@
    "type": "concept",
    "title": "التلوث يُقرأ من مصدره لا من رقمه",
    "body": "قبل أن تقرأ التركيز، حدّد المصدر المحتمل: صرف صحي، صناعة، نشاط زراعي، تعدين. كل مصدر يترك بصمة مختلفة في مجموعة المواد المرفوعة.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 195 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 223 · ص 195",
+   "quote": "Contamination can result from application and subsequent movement following rainfall or from inappropriate disposal methods."
   },
   {
    "id": "V9.8.093",
    "type": "concept",
    "title": "ارتفاع النترات مؤشر على تلوث من السطح",
    "body": "النترات المرتفعة في مياه جوفية ضحلة مؤشر على تلوث من نشاط بشري في السطح. النترات تصل إلى المياه الجوفية من النشاط الزراعي، ومن التخلص من مياه الصرف، ومن أكسدة الفضلات النيتروجينية. التركيز يحمل معلومة عن المسار بقدر ما يحمل معلومة عن الكمية.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 195 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 223 · ص 195",
+   "quote": "Nitrate may be present as a consequence of tillage when there is no growth to take up nitrate released from decomposing plants, from the application of excess inorganic or organic fertilizer and in slurry from animal production."
   },
   {
    "id": "V9.8.094",
@@ -60973,6 +61045,54 @@
    "body": "بعد الأخذ، تبدأ رحلة العينة: تبريد، وتظليم، وتسليم سريع، وتوثيق. كل مادة لها شروط حفظ وحد زمني، وتجاوزها يؤدي إلى تغير التركيب. العينة التي تُحفظ جيدًا لكن تُسلَّم متأخرة أسوأ من عينة بسيطة تُسلَّم في وقتها.",
    "source_ref": "كود 65 · USGS TWRI 1-D2 - Guidelines for Collection and Field Analysis of Ground-Water Samples (Wood 1976) · ص 1",
    "quote": "requires special collection procedures and field analysis immediately after collection"
+  },
+  {
+   "id": "V9.8.126",
+   "type": "number",
+   "title": "تبطين المصرف: الجيوميمبران ٩٤٫٣٥٪ والخرسانة ٩٥٫٠٢٪ بتكلفة أعلى",
+   "body": "مقارنة مواد التبطين لمصرف بحر البقر: الجيوميمبران قلل الأملاح الذائبة الكلية بنسبة 94.35% وبتكلفة منخفضة، والخرسانة قللت 95.02% لكن بتكلفة عالية. الفرق في الأداء أقل من واحد بالمئة، والفرق في التكلفة هو اللي بيحكم القرار. المصدر: Abd-Elaty et al..",
+   "source_ref": "مرجع خارجي · Abd-Elaty et al. (2021) Water 13(12):1705 · CC BY 4.0 · PDF page 17",
+   "quote": "that geomembrane was the best material to use for lining the Bahr El Baqar drain as it decreased the TDS by 94.35% with a low cost as compared with concrete that reduced the TDS by 95.02% but with a high cost."
+  },
+  {
+   "id": "V9.8.127",
+   "type": "concept",
+   "title": "مصادر تغذية الخزان: تسرب الترع والمصارف والري الزائد",
+   "body": "تغذية الخزان الجوفي في دلتا النيل بتيجي من مصادر متعددة: تسرب من الأنهار والترع وشبكات الصرف، وتسرب لأسفل من مياه الري الزائدة، والتسرب من الشبكات وتقاطعها مع الماء الجوفي، والتدفق بين الخزانات، وتسرب المطر. والتصريف بيشمل الرجوع للترع والمصارف والسحب المباشر والبخر-نتح. المصدر: Abd-Elaty et al..",
+   "source_ref": "مرجع خارجي · Abd-Elaty et al. (2021) Water 13(12):1705 · CC BY 4.0 · PDF page 2",
+   "quote": "Groundwater is recharged from different sources which include leakage from rivers, canals, and drainage systems; downward leakage from excess irrigation; leaks and groundwater intersection; inter-aquifer flow; and rainfall infiltration."
+  },
+  {
+   "id": "V9.8.128",
+   "type": "concept",
+   "title": "خزان غرب الدلتا الرباعي مهدد بالتداخل البحري",
+   "body": "الخزان الرباعي في غرب دلتا النيل مهدد بالتداخل البحري، والدراسة بتحاول تحدد العمليات الجيوكيميائية وأثر التداخل عليه بدمج تقنيات هيدروكيميائية وإحصائية ورسومية. الفايدة إن الحكم على التداخل مش من رقم ملوحة واحد، لكن من نمط كامل للكيمياء. المصدر: Hasan et al..",
+   "source_ref": "مرجع خارجي · Hasan, Salem & Sefelnasr (2023) Water 15(10):1803 · CC BY 4.0 · PDF page 1",
+   "quote": "The Quaternary aquifer in the western Nile Delta is threatened by seawater intrusion. Few studies have integrated diverse techniques for the assessment of seawater intrusion in this aquifer. The present study aims to determine the geochemical processes and impact of seawater intrusion on this aquifer."
+  },
+  {
+   "id": "V9.8.129",
+   "type": "number",
+   "title": "٢٠٪ من سكان العالم على السواحل والاستغلال الجائر بيزود الهشاشة",
+   "body": "حوالي 20% من سكان العالم بيعيشوا في المناطق الساحلية، والسحب الجائر لمواجهة الطلب المتزايد بيخليها عرضة للتداخل البحري، وتغير المناخ وارتفاع منسوب البحر متوقعين يزودوا الهشاشة. والنتيجة إن إدارة المياه الجوفية الساحلية بتعقيد أكبر لما كل العوامل دي تتجمع. المصدر: Hasan et al..",
+   "source_ref": "مرجع خارجي · Hasan, Salem & Sefelnasr (2023) Water 15(10):1803 · CC BY 4.0 · PDF page 2",
+   "quote": "Globally, the coastal areas are occupied by about 20% of the world’s population [12]. However, due to groundwater overexploitation to face the increasing water demand associ- ated with population expansion and fast urban development, these locations are vulnerable to seawater intrusion."
+  },
+  {
+   "id": "V9.8.130",
+   "type": "concept",
+   "title": "مخطط جيبس: تفاعل صخر-ماء وترسيب وتبخر",
+   "body": "مخططات جيبس بتوضح العملية الطبيعية الأساسية في كيمياء الماء الجوفي: تجوية الصخور، وترسيب المعادن، والتبخر. تركيز عالي من الكالسيوم والبيكربونات بيشير لتفاعل صخر-ماء، ووجود نمط تاني بيشير لعملية مختلفة. فالمخطط أداة تشخيص قبل أي حكم على تداخل بحري. المصدر: Hasan et al..",
+   "source_ref": "مرجع خارجي · Hasan, Salem & Sefelnasr (2023) Water 15(10):1803 · CC BY 4.0 · PDF page 6",
+   "quote": "Gibbs diagrams show the groundwater chemistry’s main natural process. It shows how rock weathering, mineral precipitation, and evaporation affect groundwater chem- istry [73]. High concentration of Ca2+ and HCO3 − reveals rock–water interaction."
+  },
+  {
+   "id": "V9.8.131",
+   "type": "concept",
+   "title": "مجموعتا G1 وG2: تداخل بحري وتبخر وتبادل أيوني",
+   "body": "المجموعتان G1 وG2 في الدراسة متأثرتان أساسًا بالتداخل البحري والتبخر وميكانيزم التبادل الأيوني، بالإضافة لتجوية السيليكات والمعادن الغنية بالكالسيوم. يعني التداخل البحري مش بيدخل لوحده — بيدخل مع عمليات تانية بتغيّر التوقيع الكيميائي. المصدر: Hasan et al..",
+   "source_ref": "مرجع خارجي · Hasan, Salem & Sefelnasr (2023) Water 15(10):1803 · CC BY 4.0 · PDF page 9",
+   "quote": "G1 and G2 groups are primarily influenced by seawater incursion, evaporation, and the ion exchange"
   }
  ],
  "9/ch09": [
@@ -67594,6 +67714,120 @@
    "source_ref": "كود 02 · التغذية بمياه الشرب في القرى والمجتمعات المنعزلة (وإزالة العسر) · ص 155"
   }
  ],
+ "10/ch07": [
+  {
+   "id": "V10.7.001",
+   "type": "concept",
+   "title": "الكربون المنشط الحبيبي: امتزاز على سطح مسامي",
+   "body": "الكربون المنشط الحبيبي وسط امتزازي مسامي بمساحة سطح داخلية عالية جدًا، بيتصنع من الفحم القيري واللجنيت والخث والخشب وقشور جوز الهند وغيرها. الماء بيعدي على أعمدة أو فرش من الكربون، والملوثات الذائبة بتفصل بالامتزاز على سطح المسام. وفي حالة PFAS، الأدبيات بتقول إن آليات الامتزاز الأساسية تفاعلات كارهة للماء وكهروستاتيكية. المصدر: تقرير EPA.",
+   "source_ref": "مرجع خارجي · US EPA (2024) 815R24011 «PFAS BAT/SSCT» · public domain · PDF page 16",
+   "quote": "GAC is a porous adsorptive media with extremely high internal surface area. … When water is treated with GAC, it passes through treatment columns or beds containing GAC. The process separates dissolved contaminants from the water through adsorption to the surfaces in the pores of the GAC. In the case of PFAS, the literature suggests that the primary mechanisms of adsorption include both hydrophobic and electrostatic interactions"
+  },
+  {
+   "id": "V10.7.002",
+   "type": "concept",
+   "title": "الكربون المنشط مش بس لـPFAS: بيشيل طعم ورائحة ومواد عضوية",
+   "body": "بجانب إزالة PFAS، الكربون المنشط بيشيل ملوثات تانية: مركبات الطعم والرائحة، والمواد العضوية الطبيعية، والمركبات العضوية المتطايرة، والمركبات العضوية الصناعية، وسلائف نواتج التطهير بالكلور. الفايدة الاقتصادية إن نفس الوسيط بيخدم أكتر من هدف، والعيب إن سعة الامتزاز بتتقسم على الملوثات كلها. المصدر: تقرير EPA.",
+   "source_ref": "مرجع خارجي · US EPA (2024) 815R24011 «PFAS BAT/SSCT» · public domain · PDF page 16",
+   "quote": "In addition to removing PFAS, GAC can remove contaminants including taste and odor compounds, natural organic matter, volatile organic compounds, synthetic organic compounds, disinfection byproduct precursors, and radon."
+  },
+  {
+   "id": "V10.7.003",
+   "type": "number",
+   "title": "التناضح العكسي والنانو: إزالة أعلى من ٩٩٪ لـPFOA وPFOS",
+   "body": "قاعدة بيانات EPA لمعالجة مياه الشرب فيها بيانات واسعة عن إزالة PFAS بالتناضح العكسي والنانو ترشيح، من المعمل والبايلوت والمحطات الكاملة. وكفاءة الإزالة لكثير من مركبات PFAS في التسعينات العليا وتحت حدود الكشف التحليلي، وبالنسبة لـPFOA وPFOS أقصى كفاءة إزالة أكبر من 99% وتحت حدود الكشف. المصدر: تقرير EPA.",
+   "source_ref": "مرجع خارجي · US EPA (2024) 815R24011 «PFAS BAT/SSCT» · public domain · PDF page 34",
+   "quote": "The literature demonstrates PFAS removal efficiencies for many PFAS compounds in the high 90 percent range and to levels below analytical detection limits. For PFOA and PFOS, maximum removal efficiencies are greater than 99 percent, also to below analytical detection limits and lower than the regulatory thresholds currently under consideration."
+  },
+  {
+   "id": "V10.7.004",
+   "type": "number",
+   "title": "محلول الأغشية: من ٨ إلى ١٥٪ من التغذية وتركيز PFAS من ٦ إلى ١٢ ضعف",
+   "body": "محلول الأغشية المركّز بيمثل من 8 إلى 15% من مياه التغذية (يعني 100% ناقص نسبة الاسترجاع). وبافتراض كفاءة إزالة 95%، تركيز PFAS في هذا التيار بيبقى حوالي 6 إلى 12 ضعف تركيزه في مياه الدخول. الرقم ده هو اللي بيحكم خيارات التخلص، مش تركيز الماء المنتج. المصدر: تقرير EPA.",
+   "source_ref": "مرجع خارجي · US EPA (2024) 815R24011 «PFAS BAT/SSCT» · public domain · PDF page 37",
+   "quote": "flows at these facilities would account for 8 to 15 percent of influent (i.e., 100 percent minus the recovery rate). … Assuming these facilities achieve 95 percent removal efficiency, PFAS concentrations in this waste stream would be approximately 6 to 12 times the concentration in influent water."
+  },
+  {
+   "id": "V10.7.005",
+   "type": "concept",
+   "title": "التخلص من محلول الأغشية: تصريف سطحي أو صرف صحي والحقن العميق في فلوريدا",
+   "body": "لمعظم الأنظمة، التخلص من محلول الأغشية بيتم بالتصريف لمياه سطحية أو على شبكة الصرف الصحي، والحقن في بئر عميق شائع في فلوريدا، ونسبة صغيرة بتستخدم الري أو أحواض التبخير أو إعادة التدوير. والحجم الكبير للمخلفات عائق معروف لتبني فصل الأغشية عمومًا، وتركيز PFAS العالي في المخلفات ممكن يحدد خيارات التخلص أو يفرض معالجة إضافية حسب اللوائح المحلية. المصدر: تقرير EPA.",
+   "source_ref": "مرجع خارجي · US EPA (2024) 815R24011 «PFAS BAT/SSCT» · public domain · PDF page 37",
+   "quote": "For disposal of membrane concentrate, most systems use surface water discharge or discharge to sanitary sewer. Deep well injection is common in Florida. A small percentage of systems use land application, evaporation ponds, or recycling (Mickley, 2018). The large volume of residuals is a well-known obstacle to adoption of membrane separation technology, in general."
+  },
+  {
+   "id": "V10.7.006",
+   "type": "concept",
+   "title": "خلاصة EPA: الكربون المنشط والتبادل الأيوني مرشحان لتقنية متاحة أفضل",
+   "body": "خلاصة تقييم EPA: الكربون المنشط الحبيبي مرشح لأن يكون تقنية متاحة أفضل، لأنه بيحقق كفاءة إزالة عالية وهو تكنولوجيا ناضجة ومستخدمة على نطاق كامل في محطات كتير. والتبادل الأيوني بالراتنج الانتقائي لـPFAS مرشح لنفس السبب. المصدر: تقرير EPA.",
+   "source_ref": "مرجع خارجي · US EPA (2024) 815R24011 «PFAS BAT/SSCT» · public domain · PDF page 41",
+   "quote": "• GAC is a potential BAT. It has been shown to achieve high removal efficiency for PFAS. It is a mature and established technology in general and has been used for full-scale treatment of PFAS at many facilities. … • IX is a potential BAT. PFAS-selective resin has been shown to achieve high removal efficiency for PFAS. IX is a mature and established technology in general and PFASselective resin has been used for full-scale treatment at several facilities."
+  },
+  {
+   "id": "V10.7.007",
+   "type": "concept",
+   "title": "تكنولوجيات الامتثال للأنظمة الصغيرة: الكربون والتبادل والتناضح",
+   "body": "التكنولوجيا لازم تكون فعّالة وميسورة عشان تتسمى تقنية امتثال للأنظمة الصغيرة. والتكنولوجيات اللي بتوفي شرط الفعالية هي نفسها المسمى كتقنية متاحة أفضل: الكربون المنشط الحبيبي، والتبادل الأيوني الانتقائي لـPFAS، والتناضح العكسي. المصدر: تقرير EPA.",
+   "source_ref": "مرجع خارجي · US EPA (2024) 815R24011 «PFAS BAT/SSCT» · public domain · PDF page 43",
+   "quote": "logy must be both effective and affordable to be designated as an SSCT. Technologies that meet the effectiveness criterion include those designated as BATs for the rule: GAC, PFASselective IX, and RO."
+  },
+  {
+   "id": "V10.7.008",
+   "type": "number",
+   "title": "حد الـ٧٠ نانوجرام: ليه التناضح المنزلي مش خيار امتثال",
+   "body": "التناضح العكسي المنزلي مش خيار امتثال حاليًا، لأن الخيارات التنظيمية قيد النظر بتطلب معالجة لتركيزات أقل من 70 نانوجرام/لتر إجمالي PFOA وPFOS، وده المعيار الحالي لشهادات أجهزة المعالجة المنزلية. ومن المتوقع إنه يبقى خيار امتثال للأنظمة الصغيرة لو اتطور معيار شهادة جديد يطابق المعيار التنظيمي. المصدر: تقرير EPA.",
+   "source_ref": "مرجع خارجي · US EPA (2024) 815R24011 «PFAS BAT/SSCT» · public domain · PDF page 43",
+   "quote": "POU RO is not currently a compliance option because the regulatory options under consideration require treatment to concentrations below 70 ng/L total of PFOA and PFOS, the current certification standard for POU devices."
+  },
+  {
+   "id": "V10.7.009",
+   "type": "number",
+   "title": "الترسيب المسبق بيشيل من ٥٠ إلى ٩٠٪ من المواد الصلبة",
+   "body": "أحواض الترسيب المسبق بتشيل من 50 إلى 90% من المواد الصلبة الداخلة، والنسبة بتعتمد على تركيب المواد نفسها. الرمل والحصى بيترسبوا بسرعة (حبيبة رمل 600 ميكرون بترسب بمعدل 900 متر في الساعة)، بينما الطين والمواد العضوية بتترسب ببطء شديد (حبيبة طين 2 ميكرون بمعدل 10 ملليمتر في الساعة). المصدر: تقرير EPA عن مخلفات المحطات.",
+   "source_ref": "مرجع خارجي · US EPA (2011) 820-R-11-003 «Treatment Plant Residuals Management» · public domain · PDF page 159",
+   "quote": "Depending on the composition, settling basins can remove between 50 and 90 percent of the influent solids (U.S. EPA, 1999). … Silt also has a slow settling velocity; 2-micron silt particles settle at a rate of 10 millimeters per hour (0.4 inches per hour). Sand and grit settle more rapidly; 600-micron sand particles settle at a rate of 900 meters per hour (50 feet per minute)"
+  },
+  {
+   "id": "V10.7.010",
+   "type": "number",
+   "title": "حمأة التيسير الكيميائي بتتراص ضعيف: من ٠٫٥ إلى ٢٪ مواد صلبة",
+   "body": "حمأة الشبّة والحديد بتتراص بشكل ضعيف، ونسبة المواد الصلبة فيها من 0.5 إلى 2%، وده اللي يفسر ليه حجم الحمأة كبير جدًا مقارنة بكمية المواد الصلبة الجافة. لو المصدر فيه مواد عالقة عالية، الحمأة بتحتوي نسبة أعلى من المرسبات الهلامية. المصدر: تقرير EPA عن مخلفات المحطات.",
+   "source_ref": "مرجع خارجي · US EPA (2011) 820-R-11-003 «Treatment Plant Residuals Management» · public domain · PDF page 161",
+   "quote": "The alum and ferric (or iron) sludge exhibit poor compaction traits, ranging from 0.5 to 2 percent solids"
+  },
+  {
+   "id": "V10.7.011",
+   "type": "number",
+   "title": "مثال من جدول: محطة ١٠٠١ إلى ٣٣٠٠ مليون جالون/يوم بحمأة ٧٧٠ جالون/يوم",
+   "body": "في جدول EPA لحجوم الحمأة: لمحطة بتصرف من 1,001 إلى 3,300 مليون جالون في اليوم، مدى الحمأة من 7 إلى 2,600 جالون في اليوم، والمتوسط 770. ولما التصرف يزيد لأكبر من مليون مليون جالون في اليوم، المتوسط يوصل 473,500 جالون في اليوم. المدى الواسع في كل صف معناه إن الحمأة بتتأثر بجودة المصدر والمعالجة مش بالتصرف لوحده. المصدر: تقرير EPA عن مخلفات المحطات.",
+   "source_ref": "مرجع خارجي · US EPA (2011) 820-R-11-003 «Treatment Plant Residuals Management» · public domain · PDF page 161",
+   "quote": "1,001 to 3,300 0.23 0.7 7 – 2,600 770 … Greater than 1,000,000 270 430 4,300 – 1,596,900 473,500"
+  },
+  {
+   "id": "V10.7.012",
+   "type": "concept",
+   "title": "مخلفات الفلاتر: فقد الضغط هو المؤشر على نهاية التشغيل",
+   "body": "الترشيح بيشيل المواد العالقة وهي بتتراكم في مسام الوسط، وكل ما التشغيل يكمل بيصعب على الماء إنه يعدي، والحالة دي اسمها فقد الضغط وبتعتبر مؤشر على ضعف أداء الفلتر. يعني غسيل الفلتر مش على جدول زمني ثابت، هو على فقد الضغط. المصدر: تقرير EPA عن مخلفات المحطات.",
+   "source_ref": "مرجع خارجي · US EPA (2011) 820-R-11-003 «Treatment Plant Residuals Management» · public domain · PDF page 163",
+   "quote": "As the filter run continues and more particles are removed, it becomes more difficult for the inlet water to easily make its way through the filter. This condition is called filter head loss and is an indication of waning filter perf"
+  },
+  {
+   "id": "V10.7.013",
+   "type": "number",
+   "title": "مخلفات التناضح: تنظيف الأغشية من ٠٫٢ إلى ٠٫٤٪ من التغذية يوميًا",
+   "body": "لمحطات الأغشية، مخلفات التنظيف الكيميائي في المكان بتطلع أقل من 0.05% من تصرف التغذية شهريًا، ومخلفات التنظيف الخلفي اليومي ممكن تكون من 0.2 إلى 0.4% من تصرف التغذية. يعني الحمل مش من التنظيف نفسه، الحمل من مياه الغسيل اليومية. المصدر: تقرير EPA عن مخلفات المحطات.",
+   "source_ref": "مرجع خارجي · US EPA (2011) 820-R-11-003 «Treatment Plant Residuals Management» · public domain · PDF page 166",
+   "quote": "Monthly CIP wastes normally <0.05% of plant feed flow rate. Daily CEBW wastes might be 0.2 to 0.4% of plant feed flow rate."
+  },
+  {
+   "id": "V10.7.014",
+   "type": "number",
+   "title": "كيماويات تنظيف الأغشية: هيبوكلوريت ٥٠٠ إلى ١٠٠٠ ملجم/لتر",
+   "body": "الكيماويات الشائعة في تنظيف الأغشية: هيبوكلوريت الصوديوم من 500 إلى 1,000 ملجم/لتر ككلور، وحمض ستريك أو هيدروكلوريك بأس هيدروجيني من 1 إلى 2، وصودا كاوية بأس من 12 إلى 13، ومادة سطحية نشطة بنسبة 0.1% بالوزن. ومحاليل التنظيف المستهلكة بتبقى بأس هيدروجيني من 2 إلى 14، ومواد عالقة لحد 500 ملجم/لتر. المصدر: تقرير EPA عن مخلفات المحطات.",
+   "source_ref": "مرجع خارجي · US EPA (2011) 820-R-11-003 «Treatment Plant Residuals Management» · public domain · PDF page 166",
+   "quote": "Sodium hypochlorite – 500 to 1,000 mg/L as Cl2. Citric or hydrochloric acid – pH 1 to 2. Caustic soda – pH 12 to 13. Surfactant – 0.1% by weight. … pH from 2 to 14. Chlorine residual up to 1,000 mg/L as Cl2. Low concentrations of surfactants. TSS up to 500 mg/L"
+  }
+ ],
  "11/ch01": [
   {
    "id": "V11.1.001",
@@ -68622,7 +68856,7 @@
   },
   {
    "id": "V13.1.005",
-   "type": "concept",
+   "type": "rule",
    "title": "التعبئة السريعة تنحر جسم القناة",
    "body": "تحدد الوثيقة ما يحدث عند ملء القناة بسرعة: موجات كبيرة تعمل نحرًا في جسم القناة.\nوالتعبئة البطيئة ليست احتياطًا زائدًا، بل وسيلة للتأكد من أن العناصر الجديدة تعمل كما صُممت.\nفالسرعة في الملء تكسب وقتًا وتخسر مقطعًا.\nوالقاعدة أن الملء يُقاس بما تحمله الجدران، لا بما تسمح به البوابة.",
    "source_ref": "كود 184 · USBR Canal Operator Manual · Operations: Running Smoothly · ص 7",
@@ -68667,6 +68901,62 @@
    "body": "تقرر الوثيقة أن المقاطع الجدولية تمثل قنوات وترعًا أنشأها المكتب أو اقترحها، وأنها قابلة للانحراف عند اختلاف الظروف المحلية.\nوالمتغير الحاكم هو التربة: دراسة تربة الموقع تحدد هل تكون ميول الجانب المبلول ١٫٥:١ أو ١٫٧٥:١ أو أفلح، من أجل الاستقرار.\nفالمقطع ليس شكلًا قياسيًا يُنسخ، بل نتيجة قراءة تربة.\nوالقاعدة أن الميل الأشد يوفّر حفرًا، والأفلح يشتري ثباتًا، والتربة هي التي تحكم بينهما.",
    "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §General · ص 15",
    "quote": "A study of the soils in which the proposed canal is to be excavated will assist in determination of whether, for stability, the wetted slopes of the section should be 1-1/2:1, 1-3/4:1 or flatter."
+  },
+  {
+   "id": "V13.1.011",
+   "type": "concept",
+   "title": "حوض التنظيم: بيقلل الفرق بين الطلب أسفل والقدرة أعلى",
+   "body": "حوض التنظيم بيتعمل إما خارج مسار القناة أو داخله، ووظيفته الأساسية تقليل عدم التطابق بين الطلبات في أسفل النظام والمياه الجاية من أعلى، عشان التشغيل يفضل متوازن. من غير حوض تنظيم، أي تغير في الطلب بيوصل للقناة كلها كموجة تغير في التصرف. المصدر: دليل أتمتة الترع USBR.",
+   "source_ref": "مرجع خارجي · USBR «Canal Systems Automation Manual» · public domain · PDF page 20",
+   "quote": "The main purpose of the regulation reservoir is to reduce the mismatch between downstream demands and upstream water supply to maintain a balanced operation."
+  },
+  {
+   "id": "V13.1.012",
+   "type": "number",
+   "title": "بوابة التحكم: من بوابة واحدة لخمس بوابات على الترع الكبيرة",
+   "body": "بوابة التحكم (check gate) هي منشأ التحكم الرئيسي في نظام الترعة، وبتحافظ على المناسيب أعلى منها وبتنظم التصرف للبوابات والمآخذ أسفلها. والقاعدة المنشورة: منشأ التحكم لازم يكون فيه بوابة واحدة على الأقل، وممكن يوصل لخمس بوابات على أنظمة الترع الكبيرة. والمحرك الرأسي بيستخدم للترع الصغيرة بقدرة أقل من 100 قدم مكعب في الثانية، أي حوالي 2.8 متر مكعب في الثانية. المصدر: دليل أتمتة الترع USBR.",
+   "source_ref": "مرجع خارجي · USBR «Canal Systems Automation Manual» · public domain · PDF page 20",
+   "quote": "Canal check gate structure—This is the principal control structure on a canal system. … Usually, check structures should have at least one gate and sometimes as many as five gates on larger canal systems. … Usually, a vertical lift gate is used for small canals having a flow capacity less than 100 cubic feet per second (2.8 m³/s)."
+  },
+  {
+   "id": "V13.1.013",
+   "type": "concept",
+   "title": "الفرجة الهوائية: ارتفاع التبطين فوق منسوب التصميم",
+   "body": "الفرجة الهوائية في القناة هي كمية التبطين المتاحة فوق أقصى عمق ماء تصميمي. وظيفتها الأساسية منع تآكل الجسر الترابي بفعل موجات الريح على سطح الماء، وبعدها أمان لارتفاع منسوب الماء بسبب الترسيب في القناة أو تشغيل غير عادي أو مطر غزير أو معاملات خشونة أعلى من التصميم. يعني الفرجة مش ترف، هي مساحة أمان ضد أربع حالات مختلفة. المصدر: دليل أتمتة الترع USBR.",
+   "source_ref": "مرجع خارجي · USBR «Canal Systems Automation Manual» · public domain · PDF page 20",
+   "quote": "Canal freeboard—The amount of canal lining available above the maximum design water depth (fig. 1-3). The primary purpose of canal freeboard is to prevent embankment erosion caused by wind waves on the water surface. Additionally, it is a safety feature to provide for higher than normal water surfaces caused by sedimentation in the canal, temporary abnormal operations, excess flows caused by storm runoff entering the canal, or higher friction coefficients than determined in the design."
+  },
+  {
+   "id": "V13.1.014",
+   "type": "concept",
+   "title": "أربع طرق للتحكم في القناة: يدوي ومحلي آلي وإشرافي ومدمج",
+   "body": "التحكم في نظام الترعة ممكن يتم بأربع طرق: تحكم يدوي محلي بحضور مشغّل في الموقع، وتحكم آلي محلي بمعدات في الموقع من غير تدخل بشري، وتحكم إشرافي من مركز رئيسي بيستقبل بيانات من محطات طرفية ويبعت أوامر، وتحكم مدمج بيجمع أكتر من طريقة. والاختيار بينهم مش تفضيل — هو اللي بيحدد حجم الكوادر ومستوى المخاطرة. المصدر: دليل أتمتة الترع USBR.",
+   "source_ref": "مرجع خارجي · USBR «Canal Systems Automation Manual» · public domain · PDF page 20, 21",
+   "quote": "Local manual—Control is onsite by a human operator (ditchrider). Local automatic—Control is onsite by control equipment without human intervention. … Supervisory control.—Supervisory control is the operation of the canal system by the watermaster from a central location referred to as the headquarters or master station. … Combined—A combination of the above methods is used."
+  },
+  {
+   "id": "V13.1.015",
+   "type": "concept",
+   "title": "التحكم الآلي المحلي: بيشتغل بخوارزميات ومحتاج خبرة المشغّل",
+   "body": "في التحكم الآلي المحلي، المعدات في الموقع بتراقب مناسيب الماء ومواضع البوابات، والقراءات بتتفسر بخوارزميات محسوبة بتحدد التعديلات المطلوبة لضبط البوابات. وبناء الطريقة دي محتاج دمج معرفة نظرية التحكم مع خبرة عمليات فعلية، لأن خوارزميات التحكم ومعاملاتها بتتعمل بواسطة مهندسين بيعرفوا النظرية وبالاعتماد على خبرة مشغّل القناة والموزعين. المصدر: دليل أتمتة الترع USBR.",
+   "source_ref": "مرجع خارجي · USBR «Canal Systems Automation Manual» · public domain · PDF page 21",
+   "quote": "The sensed information is interpreted by specially developed equations referred to as control algorithms. The algorithms are designed to calculate adjustments required to position the canal check gates and to satisfy the actual operating needs. … Control algorithms and control parameters are developed by engineers having knowledge of control theory. Their procedures depend upon the experience of the canal watermaster and ditchriders."
+  },
+  {
+   "id": "V13.1.016",
+   "type": "concept",
+   "title": "التحكم الإشرافي: نقل مهام المشغّل من الحقل للمركز",
+   "body": "في التحكم الإشرافي، التشغيل بيتم من مركز رئيسي بيجمع البيانات من محطات طرفية عن المناسيب ومواضع البوابات وحالة المعدات، ويعرضها بشكل يسمح بقرار. والمركز بيبعت أوامر للمحطات الطرفية اللي بتضبط البوابة، فالنظام محتاج قناة اتصال ثنائية الاتجاه. وأهم أثر إداري: مهام المشغّل بتنتقل من الحقل للمركز، والتغير في جزء من النظام بيبان فورًا وبيتصرف عليه. المصدر: دليل أتمتة الترع USBR.",
+   "source_ref": "مرجع خارجي · USBR «Canal Systems Automation Manual» · public domain · PDF page 21",
+   "quote": "Direct control of the canal system is the watermaster's responsibility at the headquarters. Effectively, many ditchrider's duties are transferred from the field location to a centralized location. Supervisory control enables all required information from the entire canal system to be centralized at one location. Changes in one portion of the system can be recognized promptly and appropriate control action initiated."
+  },
+  {
+   "id": "V13.1.017",
+   "type": "concept",
+   "title": "فوايد الأتمتة: خدمة أفضل ونقل مياه أكفأ وتقليل تكاليف وتقليل التصريف للهدارات",
+   "body": "الغرض الأساسي من أتمتة نظام الترعة هو رفع مستوى التشغيل، والفوايد المنشورة أربعة: خدمة أفضل لمستخدم الماء، ونقل مياه أكفأ، وتقليل تكاليف التشغيل، وتقليل التحويلات للهدارات. والمشروع لازم يدي فوايد تشغيلية حتى لو التوفير المالي بيغطي تكلفة الأتمتة بس، لأن الفوايد غير الملموسة في خدمة المياه كبيرة ولو صعب تقييمها ماليًا. المصدر: دليل أتمتة الترع USBR.",
+   "source_ref": "مرجع خارجي · USBR «Canal Systems Automation Manual» · public domain · PDF page 22",
+   "quote": "The primary purpose of canal system automation is to upgrade a canal operation. … • Better service to the water user • Efficient transfer of water • Reduction in operating costs • Minimizes diversions into wasteways"
   }
  ],
  "13/ch02": [
@@ -71262,6 +71552,246 @@
    "body": "اختلاف الريح بيغيّر المقاومة الأيروديناميكية للمحصول وبالتالي معامله، خصوصًا للمحاصيل اللي أطول بكتير من العشب المرجعي. والمدى المتوقع للتغير صغير في المحاصيل القصيرة وكبير في الطويلة، لأن الفرق في الخصائص الأيروديناميكية مش خاص بالمحصول بس، ده كمان بيتغير بالطقس. المصدر: FAO-56.",
    "source_ref": "مرجع خارجي · FAO-56 فصل 5 «Introduction to crop evapotranspiration» — استشهاد فقط بلا استضافة",
    "quote": "Variations in wind alter the aerodynamic resistance of the crops and hence their crop coefficients, especially for those crops that are substantially taller than the hypothetical grass reference. … The ranges expected in K c as climate and weather conditions change are quite small for short crops but are larg"
+  },
+  {
+   "id": "V13.11.102",
+   "type": "number",
+   "title": "جدول تحمّل المحاصيل: عتبة لكل محصول ونزول بعدها",
+   "body": "جدول تحمّل المحاصيل بيدي لكل محصول ملوحة عند إنتاجية كاملة، وبعدها قيم الملوحة عند نسب إنتاجية أقل. ولاحظ إن المعيار المذكور إن ملوحة أقل من 0.7 dS/m بيدي إنتاج كامل لتقريبًا كل المحاصيل — وده اللي يربط جدول التحمّل بدرجات القيود في جدول التقييم. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 2 Table 4 «Crop tolerance and yield potential» — استشهاد فقط بلا استضافة",
+   "quote": "For example, the tolerance data of Table 4 indicate that a full yield potential should be obtainable for nearly all crops when using a water which has a salinity less than 0.7 dS/m."
+  },
+  {
+   "id": "V13.11.103",
+   "type": "concept",
+   "title": "لو الدورة الزراعية مش معروفة: احسب الغسيل على أقل محصول تحملًا",
+   "body": "بيانات التحمّل بتستخدم في حساب نسبة الغسيل. ولو نمط المحاصيل أو الدورة الزراعية مش معروف لمنطقة جديدة، نسبة الغسيل لازم تتبني على أقل المحاصيل تحملًا ضمن المحاصيل المحتملة — مش على المتوسط ولا على أفضل محصول. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 2 Table 4 «Crop tolerance and yield potential» — استشهاد فقط بلا استضافة",
+   "quote": "The salt tolerance data of Table 4 are used in the calculation of the leaching requirement. … If the exact cropping patterns or rotations are not known for a new area, the leaching requirement must be based on the least tolerant of the crops ad"
+  },
+  {
+   "id": "V13.11.104",
+   "type": "number",
+   "title": "الشعير: أعلى تحمّل في الجدول — إنتاج كامل عند ٨",
+   "body": "الشعير أعلى المحاصيل المذكورة تحملًا: ملوحة مستخلص التشبع 8.0 عند إنتاجية كاملة، و10 عند تسعين بالمئة، و13 عند خمسة وسبعين بالمئة، و18 عند خمسين بالمئة. يعني في أرض ملوحتها عالية، الشعير بيحافظ على إنتاج كامل عند مستوى توقف عنده محصول تاني خالص. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 2 Table 4 «Crop tolerance and yield potential» — استشهاد فقط بلا استضافة",
+   "quote": "| Barley (Hordeum vulgare) 4 | 8.0 | 5.3 | 10 | 6.7 | 13 | 8.7 | 18 | 12 | 28 | 19 |"
+  },
+  {
+   "id": "V13.11.105",
+   "type": "number",
+   "title": "القطن: إنتاج كامل عند ٧٫٧ و٩٠٪ عند ٩٫٦",
+   "body": "القطن: 7.7 عند إنتاجية كاملة، و9.6 عند تسعين بالمئة، و13 عند خمسة وسبعين بالمئة، و17 عند خمسين بالمئة. الرقم 7.7 يعني إن القطن من أعلى المحاصيل الحقلية تحملًا، وده يفسر انتشاره في الأراضي المتأثرة بالملوحة. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 2 Table 4 «Crop tolerance and yield potential» — استشهاد فقط بلا استضافة",
+   "quote": "| Cotton (Gossypium hirsutum) | 7.7 | 5.1 | 9.6 | 6.4 | 13 | 8.4 | 17 | 12 | 27 | 18 |"
+  },
+  {
+   "id": "V13.11.106",
+   "type": "number",
+   "title": "القمح: إنتاج كامل عند ٦٫٠ و٩٠٪ عند ٧٫٤",
+   "body": "القمح: 6.0 عند إنتاجية كاملة، و7.4 عند تسعين بالمئة، و9.5 عند خمسة وسبعين بالمئة، و13 عند خمسين بالمئة. القمح أقل تحملًا من الشعير والقطن، فالخلط بينهم في تخطيط الدورة على أرض مالحة بيفرق في المحصول النهائي. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 2 Table 4 «Crop tolerance and yield potential» — استشهاد فقط بلا استضافة",
+   "quote": "| Wheat (Triticum aestivum) 4, 6 | 6.0 | 4.0 | 7.4 | 4.9 | 9.5 | 6.3 | 13 | 8.7 | 20 | 13 |"
+  },
+  {
+   "id": "V13.11.107",
+   "type": "number",
+   "title": "الأرز: إنتاج كامل عند ٣٫٠ فقط",
+   "body": "الأرز من أقل المحاصيل تحملًا في الجدول: 3.0 عند إنتاجية كاملة، و3.8 عند تسعين بالمئة، و5.1 عند خمسة وسبعين بالمئة، و7.2 عند خمسين بالمئة. يعني نفس الماء اللي بيدي قمح بإنتاج كامل ممكن ينزل بالأرز لمنطقة خسارة، فاختيار الأرز في أرض مالحة قرار مكلف. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 2 Table 4 «Crop tolerance and yield potential» — استشهاد فقط بلا استضافة",
+   "quote": "| Rice (paddy) (Oriza sativa) | 3.0 | 2.0 | 3.8 | 2.6 | 5.1 | 3.4 | 7.2 | 4.8 | 11 | 7.6 |"
+  },
+  {
+   "id": "V13.11.108",
+   "type": "number",
+   "title": "الطماطم: إنتاج كامل عند ٢٫٥ — من الأقل تحملًا",
+   "body": "الطماطم: 2.5 عند إنتاجية كاملة، و3.5 عند تسعين بالمئة، و5.0 عند خمسة وسبعين بالمئة، و7.6 عند خمسين بالمئة. الرقم 2.5 من أقل العتبات في المحاصيل المذكورة، فلو ماء الري ملوحته فوق كده، خطة الطماطم محتاجة غسيل أكتر أو مصدر أفضل. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 2 Table 4 «Crop tolerance and yield potential» — استشهاد فقط بلا استضافة",
+   "quote": "| Tomato (Lycopersicon esculentum) | 2.5 | 1.7 | 3.5 | 2.3 | 5.0 | 3.4 | 7.6 | 5.0 | 13 | 8.4 |"
+  },
+  {
+   "id": "V13.11.109",
+   "type": "number",
+   "title": "نخيل التمر: إنتاج كامل عند ٤٫٠ ويستحمل لحد ١٨ بنصف إنتاج",
+   "body": "نخيل التمر: 4.0 عند إنتاجية كاملة، و6.8 عند تسعين بالمئة، و11 عند خمسة وسبعين بالمئة، و18 عند خمسين بالمئة. الرقم الأخير مهم لواحات النخيل في الأراضي المالحة: ممكن تفضل شغالة بنصف إنتاج عند ملوحة 18، لكن ده قرار اقتصادي مش زراعي بس. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 2 Table 4 «Crop tolerance and yield potential» — استشهاد فقط بلا استضافة",
+   "quote": "| Date palm (phoenix dactylifera) | 4.0 | 2.7 | 6.8 | 4.5 | 11 | 7.3 | 18 | 12 | 32 | 21 |"
+  },
+  {
+   "id": "V13.11.110",
+   "type": "number",
+   "title": "قصب السكر: أقل تحمّل — إنتاج كامل عند ١٫٧",
+   "body": "قصب السكر أقل المحاصيل المذكورة تحملًا: 1.7 عند إنتاجية كاملة، و3.4 عند تسعين بالمئة، و5.9 عند خمسة وسبعين بالمئة، و10 عند خمسين بالمئة. رقم 1.7 قريب جدًا من عتبة «مفيش قيود» في تقييم جودة المياه، فقصب السكر في أرض مالحة محتاج ماء نوعيته عالية أو غسيل كبير. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 2 Table 4 «Crop tolerance and yield potential» — استشهاد فقط بلا استضافة",
+   "quote": "| Sugarcane (Saccharum officinarum) | 1.7 | 1.1 | 3.4 | 2.3 | 5.9 | 4.0 | 10 | 6.8 | 19 | 12 |"
+  },
+  {
+   "id": "V13.11.111",
+   "type": "number",
+   "title": "الذرة الرفيعة: إنتاج كامل عند ٦٫٨ ونزول بطيء بعده",
+   "body": "الذرة الرفيعة: 6.8 عند إنتاجية كاملة، و7.4 عند تسعين بالمئة، و8.4 عند خمسة وسبعين بالمئة، و9.9 عند خمسين بالمئة. لاحظ إن النزول من 6.8 لـ9.9 بيدي خمسين بالمئة إنتاج فقط، يعني المحصول بيتحمل العتبة لكن مش بيتحمل الزيادة الكبيرة بعدها. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 2 Table 4 «Crop tolerance and yield potential» — استشهاد فقط بلا استضافة",
+   "quote": "| Sorghum (Sorghum bicolor) | 6.8 | 4.5 | 7.4 | 5.0 | 8.4 | 5.6 | 9.9 | 6.7 | 13 | 8.7 |"
+  },
+  {
+   "id": "V13.11.112",
+   "type": "number",
+   "title": "الجدول بيدي الرقم بعمقين: ملوحة تربة وملوحة ماء ري",
+   "body": "الجدول بيدي لكل نسبة إنتاجية رقمين: ملوحة مستخلص التشبع للتربة وملوحة ماء الري المكافئة. الفرق بين العمودين هو نسبة التركيز بين ماء الري وماء التربة — فلو بتقيس ماء الري عندك، خد عمود ماء الري؛ ولو بتقيس التربة، خد عمود التربة. الخلط بينهم بيغيّر التوصية. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 2 Table 4 «Crop tolerance and yield potential» — استشهاد فقط بلا استضافة",
+   "quote": "| | EC e | EC w | EC e | EC w | EC e | EC w | EC e | EC w | EC e | EC w |"
+  },
+  {
+   "id": "V13.11.113",
+   "type": "concept",
+   "title": "تصنيف التحمل النسبي هو اللي بنى درجات القيود في جدول التقييم",
+   "body": "درجات القيود في جدول تقييم جودة المياه اتبنت على تصنيف التحمّل النسبي للمحاصيل: الماء اللي ملوحته أقل من عتبة «مفيش قيود» بيدي إنتاج كامل لتقريبًا كل المحاصيل، فدرجة «مفيش قيود» مبنية على أضعف محصول مش على المتوسط. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 2 Table 4 «Crop tolerance and yield potential» — استشهاد فقط بلا استضافة",
+   "quote": "The relative crop tolerance ratings were considered in setting the degrees of ‘restriction on use’ in the guidelines of Table 1."
+  },
+  {
+   "id": "V13.11.114",
+   "type": "number",
+   "title": "حدود العناصر النادرة مبنية على معدل إضافة ١٠٠٠٠ متر مكعب للهكتار في السنة",
+   "body": "الحد الأقصى الموصى به لكل عنصر نادر مش رقم في الفراغ: هو محسوب على معدل إضافة ماء متوافق مع ممارسات ري جيدة، والمعدل المذكور 10 000 متر مكعب للهكتار في السنة. لو معدل الإضافة أكبر بكتير من كده، الحدود نفسها لازم تتعدل لأسفل. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 5 «Miscellaneous problems» — استشهاد فقط بلا استضافة",
+   "quote": "The maximum concentration is based on a water application rate which is consistent with goodirrigation practices (10 000 m 3 per hectare per year). If the water application rate greatly exceeds thi"
+  },
+  {
+   "id": "V13.11.115",
+   "type": "number",
+   "title": "الكادميوم: حد ٠٫٠١ ملجم/لتر — الأشد في الجدول",
+   "body": "الكادميوم من أشد العناصر في الجدول: الحد الموصى به 0.01 ملجم/لتر. السبب إنه سام للفاصوليا والبنجر واللفت بتركيزات منخفضة جدًا في المحاليل المغذية، والحدود متحفظة بسبب احتمالية تراكمه في النبات والتربة. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 5 «Miscellaneous problems» — استشهاد فقط بلا استضافة",
+   "quote": "| Cd (cadmium) | 0.01 | Toxic to beans, beets and turnips at concentrations as low as 0.1 mg/l in nutrient solutions. Conservative limits recommended due to its potential for accumulation in plants an"
+  },
+  {
+   "id": "V13.11.116",
+   "type": "number",
+   "title": "السيلينيوم: ٠٫٠٢ للنبات وخطر على الماشية عبر العلف",
+   "body": "السيلينيوم حده 0.02 ملجم/لتر، وسام للنبات بتركيزات توصل 0.025، وكمان سام للماشية لو العلف اتربى في تربة غنية بالسيلينيوم. يعني نفس العنصر بيمثل خطرين: على المحصول وعلى الحيوان اللي بياكل المحصول. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 5 «Miscellaneous problems» — استشهاد فقط بلا استضافة",
+   "quote": "| Se (selenium) | 0.02 | Toxic to plants at concentrations as low as 0.025 mg/l and toxic to livestock if forage is grown in soils with relatively high levels of added selenium."
+  },
+  {
+   "id": "V13.11.117",
+   "type": "number",
+   "title": "الزرنيخ: حد ٠٫١ والتفاوت بين المحاصيل واسع جدًا",
+   "body": "الزرنيخ حده 0.10 ملجم/لتر، لكن سُميته بتتفاوت بشكل واسع بين المحاصيل: من 12 ملجم/لتر لحشيشة السودان لأقل من 0.05 للأرز. الرقم الواحد في الجدول حدّ أمان عام، لكن محصولك ممكن يكون في الطرف الحساس منه. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 5 «Miscellaneous problems» — استشهاد فقط بلا استضافة",
+   "quote": "| As (arsenic) | 0.10 | Toxicity to plants varies widely, ranging from 12 mg/l for Sudan grass to less than 0.05 mg/l for rice. |"
+  },
+  {
+   "id": "V13.11.118",
+   "type": "number",
+   "title": "الرصاص ٥٫٠ والحديد ٥٫٠ — الحدود الأعلى في الجدول",
+   "body": "الرصاص حده 5.0 ملجم/لتر، والحديد 5.0 كمان. الرصاص بيثبط نمو خلايا النبات عند التركيزات العالية جدًا، والحديد مش سام للنبات في التربة المهواة لكنه بيساهم في حمضية التربة وفقدان إتاحة الفوسفور والموليبدينوم. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 5 «Miscellaneous problems» — استشهاد فقط بلا استضافة",
+   "quote": "| Pd (lead) | 5.0 | Can inhibit plant cell growth at very high concentrations. | … | Fe (iron) | 5.0 | Not toxic to plants in aerated soils, but can contribute to soil acidification and loss of availability of essential phosphorus and molybdenum."
+  },
+  {
+   "id": "V13.11.119",
+   "type": "number",
+   "title": "النحاس ٠٫٢ والموليبدينوم ٠٫٠١",
+   "body": "النحاس حده 0.2 ملجم/لتر، وسام لعدد من النباتات بتركيزات من 0.1 إلى 1.0 في المحاليل المغذية. الموليبدينوم حده 0.01، ومش سام للنبات عند التركيزات الطبيعية لكنه ممكن يبقى سام للماشية لو العلف اتربى في تربة غنية بالموليبدينوم المتاح. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 5 «Miscellaneous problems» — استشهاد فقط بلا استضافة",
+   "quote": "| Cu (copper) | 0.20 | Toxic to a number of plants at 0.1 to 1.0 mg/l in nutrient solutions. | … | Mo (molybdenum) | 0.01 | Not toxic to plants at normal concentrations in soil and water. Can be toxic to livestock if forage is grown in soils with high concentrations of available molybdenum. |"
+  },
+  {
+   "id": "V13.11.120",
+   "type": "number",
+   "title": "الليثيوم ٢٫٥ وسام للحمضيات عند أقل من ٠٫٠٧٥",
+   "body": "الليثيوم حده 2.5 ملجم/لتر، وأغلب المحاصيل بتتحمله لحد 5، لكنه سام للحمضيات بتركيزات منخفضة أقل من 0.075. يعني متوسط البستان ممكن يعدي، والحمضيات في نفس البستان تتضرر — فحد واحد لكل المحاصيل مش كفاية. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 5 «Miscellaneous problems» — استشهاد فقط بلا استضافة",
+   "quote": "| Li (lithium) | 2.5 | Tolerated by most crops up to 5 mg/l; mobile in soil. Toxic to citrus at low concentrations (<0.075 mg/l). Acts similarly to boron. |"
+  },
+  {
+   "id": "V13.11.121",
+   "type": "concept",
+   "title": "الحدود متحفظة لأن الخبرة الحقلية الطويلة محدودة",
+   "body": "المصدر بيعترف إن الإرشادات مبنية على معلومات متاحة لكن مدعومة بخبرة حقلية طويلة محدودة، فبالتالي هي متحفظة بطبيعتها. معناها إن تعديلها لفوق محتاج دليل محلي، مش مجرد إن أرضك عدّت الحد. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 5 «Miscellaneous problems» — استشهاد فقط بلا استضافة",
+   "quote": "The guidelines reflect the current information available but as they are supported by only limited, long-term field experience, they are necessarily conservative"
+  },
+  {
+   "id": "V13.11.122",
+   "type": "number",
+   "title": "انسداد التنقيط — المواد العالقة: ٥٠ و١٠٠ ملجم/لتر",
+   "body": "لأنظمة الري الموضعي (التنقيط) جدول منفصل لخطر الانسداد: المواد العالقة أقل من 50 ملجم/لتر مفيش قيود، ومن 50 إلى 100 قيود خفيفة إلى متوسطة، وأكبر من 100 قيود شديدة. المصدر بيقول صريح إن الخبرة مع التنقيط مش كفاية للتنبؤ بدقة، فالجدول مقياس نسبي مش حكم قاطع. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 5 «Miscellaneous problems» — استشهاد فقط بلا استضافة",
+   "quote": "| Suspended Solids | mg/l | < 50 | 50 – 100 | > 100 |"
+  },
+  {
+   "id": "V13.11.123",
+   "type": "number",
+   "title": "انسداد التنقيط — الكيمياء: pH ومواد ذائبة وحديد ومنجنيز",
+   "body": "الجزء الكيميائي من جدول الانسداد: الأس الهيدروجيني أقل من 7.0 مفيش قيود ومن 7.0 إلى 8.0 متوسط وأكبر من 8.0 شديد؛ المواد الذائبة أقل من 500 ومن 500 إلى 2000 وأكبر من 2000 ملجم/لتر؛ والحديد والمنجنيز كل واحد أقل من 0.1 ومن 0.1 إلى 1.5 وأكبر من 1.5 ملجم/لتر. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 5 «Miscellaneous problems» — استشهاد فقط بلا استضافة",
+   "quote": "| pH | | < 7.0 | 7.0 – 8.0 | > 8.0 | … | Dissolved Solids | mg/l | < 500 | 500 – 2000 | > 2000 | … | Manganese 2 | mg/l | < 0.1 | 0.1 – 1.5 | > 1.5 | … | Iron 3 | mg/l | < 0.1 | 0.1 – 1.5 | > 1.5 |"
+  },
+  {
+   "id": "V13.11.124",
+   "type": "number",
+   "title": "انسداد التنقيط — البكتيريا: ١٠ آلاف و٥٠ ألف في المليلتر",
+   "body": "الجزء البيولوجي من جدول الانسداد بيقيس أعداد البكتيريا في المليلتر: أقل من 10 000 مفيش قيود، ومن 10 000 إلى 50 000 قيود متوسطة، وأكبر من 50 000 قيود شديدة. المخاط البكتيري بيسد النقاطات، وده خطر ما بيظهرش في تحليل الملوحة العادي. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 5 «Miscellaneous problems» — استشهاد فقط بلا استضافة",
+   "quote": "| Bacterial populations | maximum number/ml | <10 000 | 10 000 – 50 000 | >50 000 |"
+  },
+  {
+   "id": "V13.11.125",
+   "type": "number",
+   "title": "مياه الشرب للماشية: أقل من ١٫٥ ديسي سيمنز/م ممتازة",
+   "body": "جدول جودة المياه للماشية والدواجن بيقسم الملوحة لدرجات: أقل من 1.5 dS/m ممتازة وصالحة لكل أنواع الماشية والدواجن. لاحظ إن الرقم ده أعلى من عتبة الري (عتبة الري للاستخدام بدون قيود)، وده اللي يخلي الماء الصالح للحيوان مش بالضرورة صالح للري. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 6 «Water quality for livestock and poultry» — استشهاد فقط بلا استضافة",
+   "quote": "| <1.5 | Excellent | Usable for all classes of livestock and poultry. |"
+  },
+  {
+   "id": "V13.11.126",
+   "type": "number",
+   "title": "من ١٫٥ إلى ٥٫٠: مُرضية جدًا مع إسهال مؤقت",
+   "body": "من 1.5 إلى 5.0 dS/m التقييم «مُرضٍ جدًا» وصالحة لكل أنواع الماشية والدواجن، لكنها ممكن تسبب إسهال مؤقت في الحيوانات غير المعتادة على الماء ده، وفضلات مائية في الدواجن. يعني المشكلة تعوّد وإدارة مش سمية. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 6 «Water quality for livestock and poultry» — استشهاد فقط بلا استضافة",
+   "quote": "| 1.5 – 5.0 | Very Satisfactory | Usable for all classes of livestock and poultry. May cause temporary diarrhoea in livestock not accustomed to such water; watery droppings in poultry. |"
+  },
+  {
+   "id": "V13.11.127",
+   "type": "number",
+   "title": "من ٥٫٠ إلى ٨٫٠: مقبولة للماشية وغير صالحة للدواجن",
+   "body": "من 5.0 إلى 8.0 dS/m التقييم «مقبولة للماشية» و«غير صالحة للدواجن»: الماشية ممكن ترفضها في الأول أو يحصل إسهال مؤقت، والدواجن بتحصل لها فضلات مائية وزيادة نفوق ونقص نمو، خصوصًا الرومي. الفصل بين الحيوان والطير هنا حقيقي ومبني على نوع. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 6 «Water quality for livestock and poultry» — استشهاد فقط بلا استضافة",
+   "quote": "| 5.0 – 8.0 | Satisfactory for Livestock | May cause temporary diarrhoea or be refused at first by animals not accustomed to such water. | … | | Unfit for Poultry | Often causes watery faeces, increased mortality and decreased growth, especially in turkeys. |"
+  },
+  {
+   "id": "V13.11.128",
+   "type": "number",
+   "title": "من ٨٫٠ إلى ١١٫٠: استخدام محدود وتجنب الحوامل والمرضعات",
+   "body": "من 8.0 إلى 11.0 dS/m استخدام محدود للماشية: ممكن تستخدم بأمان معقول للأبقار الحلابة واللحم والغنم والخنازير والخيول، لكن يجب تجنب استخدامها للحيوانات الحامل أو المرضع. وللدواجن غير مقبولة خالص في المدى ده. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 6 «Water quality for livestock and poultry» — استشهاد فقط بلا استضافة",
+   "quote": "| 8.0 – 11.0 | Limited Use for Livestock | Usable with reasonable safety for dairy and beef cattle, sheep, swine and horses. Avoid use for pregnant or lactating animals. | … | | Unfit for Poultry | Not acceptable for poultry. |"
+  },
+  {
+   "id": "V13.11.129",
+   "type": "number",
+   "title": "من ١١٫٠ إلى ١٦٫٠: خطر كبير ويُتجنب عمومًا",
+   "body": "من 11.0 إلى 16.0 dS/m الاستخدام محدود جدًا: غير صالح للدواجن وعلى الأرجح غير صالح للخنازير، وفيه خطر كبير على الأبقار الحوامل والمرضع والخيول والغنم وصغارها. عمومًا يُتجنب الاستخدام رغم إن الحيوانات الكبيرة في السن ممكن تتعايش على الماء ده. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 6 «Water quality for livestock and poultry» — استشهاد فقط بلا استضافة",
+   "quote": "| 11.0 – 16.0 | Very Limited Use | Unfit for poultry and probably unfit for swine. Considerable risk in using for pregnant or lactating cows, horses or sheep, or for the young of these species."
+  },
+  {
+   "id": "V13.11.130",
+   "type": "number",
+   "title": "أكبر من ١٦ ديسي سيمنز/م: غير موصى به تحت أي ظرف",
+   "body": "أكبر من 16.0 dS/m التقييم «غير موصى به»: المخاطر عالية لدرجة إنه مش ممكن التوصية باستخدامه تحت أي ظروف. الرقم ده سقف عملي لأي مصدر ماء بيفكر يستخدمه للحيوان. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 6 «Water quality for livestock and poultry» — استشهاد فقط بلا استضافة",
+   "quote": "| >16.0 | Not Recommended | Risks with such highly saline water are so great that it cannot be recommended for use under any conditions. |"
+  },
+  {
+   "id": "V13.11.131",
+   "type": "concept",
+   "title": "العوامل المحلية بتغلب الجدول: تبخر وتركيز",
+   "body": "الجداول هي الدليل الأساسي لصلاحية مصدر ماء لشرب الحيوان، لكن العوامل المحلية لازم تتاخد في الحساب، وأهمها التبخر والتركيز. وأحيانًا مفيش بديل عن ماء ضعيف لفترات طويلة، فالواجب وقتها تقليل أثره على صحة الحيوان مش البحث عن ماء مثالي. المصدر: FAO-29.",
+   "source_ref": "مرجع خارجي · FAO-29 فصل 6 «Water quality for livestock and poultry» — استشهاد فقط بلا استضافة",
+   "quote": "Tables 28 and 29 are the basic guides for determining the suitability of a particular water supply for drinking water for animals, but local factors, especially effects of evaporation and concentration, must be considered. There may be no alternative to using poor or marginal water for extended periods; therefore, efforts should be directed toward minimizing their effects on animal health."
   }
  ],
  "14/ch01": [
@@ -74903,148 +75433,228 @@
  ],
  "15/ch01": [
   {
-   "id": "V15.1.001",
+   "id": "V15.3.001",
    "type": "number",
    "title": "استرجاع 45٪ هو أساس تقديرات التكلفة في الدليل",
    "body": "تقديرات التكلفة في الدليل بتحسب استرجاع التناضح العكسي لمياه البحر 45٪، ومعاها ترشيح مزدوج خشن ومصقول كمعالجة مسبقة. الرقم ده مش توصية تصميم — ده الفرض اللي التكلفة اتحسبت عليه، فأي مقارنة مع أرقام الدليل لازم تكون على نفس الفرض.",
    "source_ref": "كود 171 · USBR Desalting Handbook for Planners (3rd ed., 2003) · §7 · ص 156"
   },
   {
-   "id": "V15.1.002",
+   "id": "V15.3.002",
    "type": "rule",
    "title": "حد الاسترجاع في مياه البحر يحكمه الناتج مش المضخة",
    "body": "عند ملوحة بحر قياسية 35,000 mg/L، الاسترجاع 50٪ أو أقل بيدي ناتج أقل من 500 mg/L. وكل ما ملوحة التغذية تزيد، يجب أن يقل الاسترجاع عشان الناتج يفضل تحت الحد. يعني سقف الاسترجاع في مياه البحر بيحدده الناتج، وفي المياه المالحة بيحدده كيمياء الترسيب.",
    "source_ref": "كود 171 · 171-USBR-Desalting-Handbook-for-Planners-3rd-ed-2003 · §7.2 · ص 137"
   },
   {
-   "id": "V15.1.003",
+   "id": "V15.3.003",
    "type": "number",
    "title": "حالة تامبا باي: استرجاع 57٪ وخلط المركز قبل الصرف",
    "body": "محطة تامبا باي (94,625 m³/يوم (25 mgd) تتوسع لـ132,475 m³/يوم (35 mgd)) بتسحب مياه بحر من محطة تبريد مجاورة، والاسترجاع المتوقع 57٪، والمركز بيتخلط مع مياه التبريد قبل ما يتصرف في الخليج — وملوحته أكتر من ضعف ملوحة البحر. الحالة دي بتوري إن الاسترجاع فوق 50٪ ممكن، بس بشرط تصريف محسوب.",
    "source_ref": "كود 171 · 171-USBR-Desalting-Handbook-for-Planners-3rd-ed-2003 · §2 · ص 18"
   },
   {
-   "id": "V15.1.004",
+   "id": "V15.3.004",
    "type": "concept",
    "title": "الاسترجاع في المياه المالحة محدود بحد الترسيب مش بالضغط",
    "body": "في الأنظمة المالحة، الاسترجاع محدود بكيمياء المياه (خطر ترسيب الأملاح على الغشاء)؛ وفي أنظمة مياه البحر محدود بمتطلبات الضغط. وده الفرق العملي بين تصميمين بنفس الغشاء.",
    "source_ref": "كود 171 · 171-USBR-Desalting-Handbook-for-Planners-3rd-ed-2003 · §4.10.5 · ص 97"
   },
   {
-   "id": "V15.1.005",
+   "id": "V15.3.005",
    "type": "number",
    "title": "عامل تركيز الأملاح بيتزايد مع الاسترجاع بشكل غير خطي",
    "body": "الشكل 4-37 بيرسم عامل تركيز المذاب كدالة لنسبة الاسترجاع من 0 لـ100٪، والمحور الرأسي من 0 لـ50. يعني عند استرجاع عالي، تركيز المركز بيتضاعف مرات — وده اللي بيحوّل الترسيب من احتمال لخطر.",
    "source_ref": "كود 171 · 171-USBR-Desalting-Handbook-for-Planners-3rd-ed-2003 · §4.10.5 · ص 97"
   },
   {
-   "id": "V15.1.006",
-   "type": "concept",
+   "id": "V15.3.006",
+   "type": "rule",
    "title": "أربع متغيرات بتتحكم في تصميم المصفوفة غير الاسترجاع",
    "body": "الاسترجاع لوحده مش كفاية: الفيض (flux) بيحدد مساحة الغشاء وضغط التغذية ومعدل الاتساخ؛ معدل التغذية لكل وعاء بيحدد الهبوط واستقطاب التركيز؛ الحد الأدنى لتدفق المركز بيحمي الغشاء من الاستقطاب؛ وجودة الناتج المطلوبة بتقفل التصميم.",
    "source_ref": "كود 171 · 171-USBR-Desalting-Handbook-for-Planners-3rd-ed-2003 · §4.10.5 · ص 97"
   },
   {
-   "id": "V15.1.007",
+   "id": "V15.3.007",
    "type": "concept",
    "title": "أربع صور لتجميع الأغشية، وواحدة بس هي السائدة في مياه الشرب",
    "body": "الملفوف الحلزوني (spiral wound) هو السائد لمياه الشرب؛ الألياف المجوفة (HFF) تراجعت لخروج الموردين من السوق؛ الأنبوبي (tubular) بيسمح بتنظيف ميكانيكي ويتحمل عوالق أعلى؛ والصفيحة والإطار (plate and frame) مش مستخدم في مياه الشرب إلا في حالات صناعية ضيقة وبأعلى تكلفة لكل وحدة سعة.",
    "source_ref": "كود 171 · 171-USBR-Desalting-Handbook-for-Planners-3rd-ed-2003 · §4.10.3 · ص 91–92"
   },
   {
-   "id": "V15.1.008",
+   "id": "V15.3.008",
    "type": "number",
    "title": "رفض RO: 99.5٪ لكلوريد الصوديوم و99.99٪ لكلوريد الكالسيوم",
    "body": "أغشية التناضح العكسي عادة بترفض 99.5٪ من NaCl و99.99٪ من CaCl₂. والفرق بين الرقمين مش تفصيل: الأيون ثنائي التكافؤ بيترفض أعلى بكتير، وده اللي بيفسّر ليه إزالة العسر بالغشاء أسهل من إزالة الصوديوم.",
    "source_ref": "كود 172 · USBR Desalting and Water Treatment Membrane Manual (R-93-15، سبتمبر 1993) · §4 · ص 20"
   },
   {
-   "id": "V15.1.009",
+   "id": "V15.3.009",
    "type": "number",
    "title": "النانو فيلترة: 75٪ للصوديوم و99.5٪ للأملاح الثنائية",
    "body": "غشاء النانو فيلترة ممكن يرفض 75٪ من NaCl و99.5٪ من CaCl₂ والأملاح الثنائية التكافؤ. وده اللي بيخليه «RO رخو»: بيشيل العسر والجزيئات الكبيرة ويسيب جزء من الصوديوم — مطلوب في حالات ومش مطلوب في حالات.",
    "source_ref": "كود 172 · USBR Desalting and Water Treatment Membrane Manual (R-93-15، سبتمبر 1993) · §4 · ص 20"
   },
   {
-   "id": "V15.1.010",
+   "id": "V15.3.010",
    "type": "derived",
    "title": "الضغط الأسموزي بيزيد 69 kPa لكل 1000 mg/L ملوحة",
    "body": "قاعدة كمية في الوثيقة: الضغط الأسموزي للماء بيزيد حوالي 69 kPa لكل 1000 mg/L من المواد الصلبة الذائبة. المدخلات: 69 kPa لكل 1000 mg/L (منقولة، §4.1 ص21) وملوحة 35,000 mg/L (قيمة بحر قياسية مذكورة في §7.2 ص137). العملية: 35 × 69 = 2,415 kPa ≈ 2.4 ميجا باسكال. الحساب من إعداد الوكيل — مش رقم منطوق في المصدر.",
    "source_ref": "كود 172 · USBR Desalting and Water Treatment Membrane Manual (R-93-15، سبتمبر 1993) · §4.1 · ص 21"
   },
   {
-   "id": "V15.1.011",
+   "id": "V15.3.011",
    "type": "number",
    "title": "أقطار الأيونات: المغنيسيوم 0.65 والكلوريد 1.81 أنجستروم",
    "body": "جدول 4.1 بيقول أقطار الأيونات: الصوديوم 0.95، الكلوريد 1.81، الكالسيوم 0.99، المغنيسيوم 0.65، فلوريد الهيدروجين 1.73، وجزيء الماء 2.14 أنجستروم. الأرقام دي بتفسّر ليه الماء بيعدّي والملح بيترفض — أقطار الأيونات أصغر من جزيء الماء نفسه.",
    "source_ref": "كود 172 · USBR Desalting and Water Treatment Membrane Manual (R-93-15، سبتمبر 1993) · Table 4.1 · ص 21"
   },
   {
-   "id": "V15.1.012",
+   "id": "V15.3.012",
    "type": "concept",
    "title": "الجزيئات غير المتفككة بتعدّي مع الماء — وغير القطبية مش بترفض خالص",
    "body": "الجزيئات غير المتفككة مش جزء من المصفوفة الأيونية، فبتتغسل مع الماء؛ والجزيئات القطبية الصغيرة بتلاقي مقاومة، لكن غير القطبية مش بترفض خالص إلا لو أكبر من فراغات الغشاء. يعني «رفض الأملاح» مش «رفض كل حاجة».",
    "source_ref": "كود 172 · USBR Desalting and Water Treatment Membrane Manual (R-93-15، سبتمبر 1993) · §4.1 · ص 21"
   },
   {
-   "id": "V15.1.013",
-   "type": "concept",
+   "id": "V15.3.013",
+   "type": "rule",
    "title": "شحنات الأيونات لازم تتوازن على جنبي الغشاء",
    "body": "بعض الأملاح الذائبة ممكن تعدّي الغشاء، بس يجب أن تتوازن الشحنات على جنبيه: كمية مكافئة من الأنيونات والكاتيونات لازم تعدّي في نفس الوقت. الاحتمال ده أعلى في النانو فيلترة لأن فراغاتها أكبر من RO.",
    "source_ref": "كود 172 · USBR Desalting and Water Treatment Membrane Manual (R-93-15، سبتمبر 1993) · §4.1 · ص 21"
+  },
+  {
+   "id": "V15.1.014",
+   "type": "number",
+   "title": "العناصر في الوعاء: من ٦ إلى ٨ على التوالي",
+   "body": "غشاء التناضح العكسي بيتحط جوه وعاء ضغط، والوعاء بيشيل عادة من ستة إلى ثمانية عناصر على التوالي. في محطة تحلية مياه بحر، التكوين الأساسي مرور واحد ومرحلة واحدة، وبيترتب عدد أوعية كبير على التوازي حسب السعة. والمحلول الملحي الخارج من عنصر بيغذي العنصر اللي بعده، فتركيز الملح بيزيد مع التدفق. المصدر: ورقة Membranes 11(2):138.",
+   "source_ref": "مرجع خارجي · Takabatake, Taniguchi & Kurihara (2021) Membranes 11(2):138 · CC BY 4.0 · PDF page 9",
+   "quote": "RO elements are installed in a pressure vessel, usually six to eight elements in series, as shown in Figure 3b. In a seawater desalination plant, single pass and single stage is the basic configuration, and depending on its capacity, many pressure vessels are arranged in parallel [48] (see Figure 3)."
+  },
+  {
+   "id": "V15.1.015",
+   "type": "number",
+   "title": "البورون: رفع الأس الهيدروجيني بيزود رفضه",
+   "body": "البورون في مياه البحر في صورة حمض بوريك، ورفع الأس الهيدروجيني بيزود نسبة الصورة المتأينة اللي الغشاء بيرفضها أكتر بفعل التنافر الكهربي على سطح الغشاء. يعني التحكم في البورون قرار كيمياء قبل ما يكون قرار ضغط. المصدر: ورقة Membranes 11(2):138.",
+   "source_ref": "مرجع خارجي · Takabatake, Taniguchi & Kurihara (2021) Membranes 11(2):138 · CC BY 4.0 · PDF page 12",
+   "quote": "Higher pH raises the ratio of B(OH)4 − , which enhances rejection due to the electric repulsion effect of the RO membrane surface."
+  },
+  {
+   "id": "V15.1.016",
+   "type": "number",
+   "title": "نظام المرحلتين: استرجاع أعلى وجودة أقل",
+   "body": "في نظام المرحلتين، المحلول الملحي من المرحلة الأولى بيتعالج تاني، فبتحصل على مياه محلاة إضافية من مياه مالحة أصلًا. المكسب استرجاع أعلى واستغلال أفضل لمياه التغذية، والثمن جودة مياه أقل من نظام المرحلة الواحدة. المصدر: ورقة Membranes 11(2):138.",
+   "source_ref": "مرجع خارجي · Takabatake, Taniguchi & Kurihara (2021) Membranes 11(2):138 · CC BY 4.0 · PDF page 12",
+   "quote": "In the two-stage system, the RO brine can be treated further at the single stage. The two-stage system acquires the permeate from concentrated seawater, which makes the permeate quality poorer than that of the single stage but achieves a higher recovery ratio to efficiently use the pre-treated water."
+  },
+  {
+   "id": "V15.1.017",
+   "type": "number",
+   "title": "التناضح العميق: الضغط أقل ونصف تكلفة الضخ",
+   "body": "النظام المغمور في أعماق البحر بيتشغل باسترجاع منخفض، وله ثلاث مزايا متوقعة: ضغط أقل على الغشاء، وضخ المياه المحلاة بس للساحل (بتكلفة أقل من النصف)، ومعالجة مسبقة أقل لأن مياه التغذية جاية من مياه عميقة. المصدر: ورقة Membranes 11(2):138.",
+   "source_ref": "مرجع خارجي · Takabatake, Taniguchi & Kurihara (2021) Membranes 11(2):138 · CC BY 4.0 · PDF page 15",
+   "quote": "A deep-sea RO system is operated under the sea with a low recovery ratio, which has several expectable advantages: (1) it reduces the pressure applied on the RO membrane, (2) only permeate is required to pump up to the land (i.e., pumping cost is less than half), and (3) pre-treatment is expected to be less due to the feedwater being obtained from deep seawater as mentioned above."
   }
  ],
  "15/ch02": [
   {
-   "id": "V15.2.001",
-   "type": "concept",
+   "id": "V15.4.001",
+   "type": "rule",
    "title": "المرشح الخرطوشي 5–10 ميكرون مش فلتر تشغيل — ده صمام أمان",
    "body": "الترشيح الدقيق في التناضح العكسي بيتعمل بخراطيش بـ5–10 ميكرون احتجاز اسمي. وظيفتها مش الفلترة الروتينية، بل منع أي اضطراب مفاجئ في جودة التغذية من إتلاف المضخة أو الأغشية. ولو حطيتها بعد مضخة التغذية، يجب تركيب مصفاة خشنة قبلها لحماية المضخة.",
    "source_ref": "كود 171 · 171-USBR-Desalting-Handbook-for-Planners-3rd-ed-2003 · §4.10.6 · ص 98"
   },
   {
-   "id": "V15.2.002",
+   "id": "V15.4.002",
    "type": "concept",
    "title": "كل منظومة عكسية تقريبًا محتاجة مانع ترسيب، وبعضها محتاج حامض",
    "body": "لأن مكوّن واحد على الأقل في التغذية هيكون فوق التشبع في المركز، فمعظم المنظومات بتحتاج مانع ترسيب، وأحيانًا حامض، للتحكم في الترسيب داخل المصفوفة. اختيار المانع مش تفصيل كيميائي — ده اللي بيحدد سقف الاسترجاع.",
    "source_ref": "كود 171 · 171-USBR-Desalting-Handbook-for-Planners-3rd-ed-2003 · §4.10.6 · ص 98"
   },
   {
-   "id": "V15.2.003",
+   "id": "V15.4.003",
    "type": "number",
    "title": "إزالة الملوحة بالـEDR بتاكل طاقة بنسبة للملح المشال",
    "body": "في EDR، حوالي 2 kWh بتتصرف لنقل الأيونات لكل 3.785 m³ ناتج لكل 1000 mg/L نقص في الملوحة. يعني الطاقة دالة على كمية الملح المشالة، مش على حجم المياه — وده اللي بيخلي EDR اقتصادي للمياه المالحة قليلة الملوحة وغالي في العالية.",
    "source_ref": "كود 171 · 171-USBR-Desalting-Handbook-for-Planners-3rd-ed-2003 · §4.8.3 · ص 164"
   },
   {
-   "id": "V15.2.004",
+   "id": "V15.4.004",
    "type": "number",
    "title": "كل درجة حرارة أقل من 21°م بتزود استهلاك الطاقة 1٪",
    "body": "قاعدة عملية في EDR: كل ارتفاع 0.5°م فوق 21°م بيقلل الطاقة 1٪، وكل درجة تحت 21°م بتزودها 1٪. الأغشية المتاحة محدودة بتغذية 38°م كحد أقصى، والحد العملي الأدنى 10°م.",
    "source_ref": "كود 171 · 171-USBR-Desalting-Handbook-for-Planners-3rd-ed-2003 · §4.8.3 · ص 164"
+  },
+  {
+   "id": "V15.2.005",
+   "type": "number",
+   "title": "مأخذ مياه البحر: عمق أكبر من ١٠ م و٥ م فوق القاع",
+   "body": "المأخذ السطحي هو الأكثر شيوعًا لسهولته، لكن موضعه محكوم: يفضل على عمق أكبر من 10 متر وعلى مسافة حوالي 5 متر فوق قاع البحر، عشان ما يشفطش رمل وطين من القاع حتى مع تغير التيارات. والمسافة المعتادة من الشاطئ من 0.1 إلى 1 كيلومتر لكبح أثر الاضطرابات والتلوث، والابتعاد أكتر بيكلف أكتر. المصدر: ورقة Membranes 11(2):138.",
+   "source_ref": "مرجع خارجي · Takabatake, Taniguchi & Kurihara (2021) Membranes 11(2):138 · CC BY 4.0 · PDF page 4",
+   "quote": "The seawater intake is preferably set at a depth of more than 10 m and at approximately 5 m above the seabed in order to avoid sand and sludge from the seabed getting sucked in, even when tidal currents change [11]. It is usual to locate the intake point at a distance of 0.1–1 km from the shore to suppress the impact of such disturbances and pollution."
+  },
+  {
+   "id": "V15.2.006",
+   "type": "number",
+   "title": "حوض ترسيب قبل المحطة: يوم كامل على الأقل",
+   "body": "لو الجغرافيا بتسمح، يفضل حجز مياه البحر يوم أو أكتر في حوض أو بحيرة قبل المحطة، عشان الرسوبيات تترسب والكائنات الدقيقة والمواد العضوية تتحلل. الفايدة مزدوجة: تقليل الأثر البيئي وضمان مأخذ مستقر. المصدر: ورقة Membranes 11(2):138.",
+   "source_ref": "مرجع خارجي · Takabatake, Taniguchi & Kurihara (2021) Membranes 11(2):138 · CC BY 4.0 · PDF page 5",
+   "quote": "Where geographically possible, it is preferable to retain seawater for 1 day or more in a seawater reservoir or lagoon so that sediment settles and microorganisms and organic matter degrade. This helps to reduce the environmental impact and ensure a stable seawater intake [11]."
+  },
+  {
+   "id": "V15.2.007",
+   "type": "concept",
+   "title": "دور المعالجة المسبقة: إزالة اللي بيسدّ الغشاء",
+   "body": "المعالجة المسبقة وظيفتها إزالة المواد اللي بتسبب الاتساخ: المواد العالقة والمواد العضوية. من غيرها التشغيل مش مستقر، والطرق المعتادة: ترشيح رملي، ترشيح غشائي، تخثير وترسيب، تعويم بالهواء المذاب، أو توليفات منها. المصدر: ورقة Membranes 11(2):138.",
+   "source_ref": "مرجع خارجي · Takabatake, Taniguchi & Kurihara (2021) Membranes 11(2):138 · CC BY 4.0 · PDF page 5",
+   "quote": "The main role of pre-treatment is to remove RO foulants, which are the substances such as suspended solids and organic matters that cause RO membrane fouling. Thus, the pre-treatment process is very important to achieve stable operation of the subsequent RO process. Typical pre-treatment processes are sand filtration, membrane filtration, coagulation and sedimentation, dissolved air floatation (DAF), and their combin"
+  },
+  {
+   "id": "V15.2.008",
+   "type": "number",
+   "title": "الترشيح الرملي: أنثراسيت ١ مم ورمل ٠٫٥ مم فوق حصى",
+   "body": "أكثر طريقة مثبتة هي الترشيح الرملي بمرشحات متعددة الوسائط. والمرشحات الثنائية الشائعة بتبنى من أنثراسيت بقطر 1 مم ورمل سيليكات بقطر 0.5 مم فوق طبقة حصى، وممكن يضاف وسيط تقيل زي العقيق كطبقة تالتة لتحسين الجودة لكنه مش شائع بسبب التكلفة. والترشيح الرملي لازم معاه تخثير وتلبد، مش ترشيح لوحده. المصدر: ورقة Membranes 11(2):138.",
+   "source_ref": "مرجع خارجي · Takabatake, Taniguchi & Kurihara (2021) Membranes 11(2):138 · CC BY 4.0 · PDF page 6",
+   "quote": "The most proven method is sand filtration, where multi-media filters (MMF) using a combination of various filtration media of different sizes and densities are commonly used [11]. Many plants apply dual media filters (DMF), which are usually 1 mm diameter anthracite (rarely pumice) and 0.5 mm diameter silicate sand stacked on gravel."
   }
  ],
  "15/ch03": [
   {
-   "id": "V15.3.001",
+   "id": "V15.5.001",
    "type": "number",
    "title": "استرجاع الطاقة بيرجّع 25–35٪ من طاقة الدخل في مياه البحر",
    "body": "أجهزة استرجاع الطاقة بقت شبه قياسية في أنظمة التناضح العكسي لمياه البحر، والطاقة المسترجعة بين 25 و35٪ من طاقة الدخل. الرقم ده هو اللي بيفرق بين SWRO عند 4 kWh/m³ وعند أقل من 3.",
    "source_ref": "كود 171 · 171-USBR-Desalting-Handbook-for-Planners-3rd-ed-2003 · §4.10.5 · ص 95"
   },
   {
-   "id": "V15.3.002",
+   "id": "V15.5.002",
    "type": "concept",
    "title": "أربعة أنواع لأجهزة استرجاع الطاقة وكفاءة كل واحد",
    "body": "عجلة بلتون (Pelton) — كفاءة أعلى من 80٪ في السعات الكبيرة 454 m³/س وأكثر؛ مبادل الضغط (pressure exchanger) — كفاءة أعلى من 90٪ ومستخدم في الأنظمة الأصغر؛ مبادل الشغل (work exchanger)؛ والشاحن الهيدروليكي (turbocharger) — كفاءة 60–70٪ ومحدود بالسعة. اختيار الجهاز قرار سعة وكفاءة معًا.",
    "source_ref": "كود 171 · 171-USBR-Desalting-Handbook-for-Planners-3rd-ed-2003 · §4.10.5 · ص 95"
   },
   {
-   "id": "V15.3.003",
+   "id": "V15.5.003",
    "type": "number",
    "title": "أمثلة طاقة مضخة التغذية من محطات حقيقية",
    "body": "جدول 4-9 بيوري أرقام محطات: كيب كورال 0.454 kWh/m³ عند استرجاع 85٪ وملوحة 1,300 mg/L؛ جوبيتر 1.125 عند 75٪؛ سانتا باربرا 3.5–4.0 لمياه بحر بدون/مع استرجاع محدود؛ كي وست 4.0–4.5. الفرق بين 0.45 و4.5 هو الملوحة والاسترجاع واسترجاع الطاقة — مش جودة الغشاء.",
    "source_ref": "كود 171 · 171-USBR-Desalting-Handbook-for-Planners-3rd-ed-2003 · §4.10.4 · Table 4-9 · ص 94–95"
+  },
+  {
+   "id": "V15.5.004",
+   "type": "number",
+   "title": "استرجاع الطاقة: DWEER في سنغافورة بسعة ١٣٦ ألف م٣/يوم",
+   "body": "أجهزة استرجاع الطاقة أنواع. الـDWEER بيفصل مياه التغذية عن المحلول الملحي فيزيائيًا، وده ميزة لأنه بيحد من تلوث مياه التغذية. ومن أمثلة استخدامه محطة Tuas في سنغافورة بسعة 136,000 متر مكعب في اليوم. المصدر: ورقة Membranes 11(2):138.",
+   "source_ref": "مرجع خارجي · Takabatake, Taniguchi & Kurihara (2021) Membranes 11(2):138 · CC BY 4.0 · PDF page 11",
+   "quote": "to the RO vessels, but it is an advantage that RO feedwater and brine are physically separated and limits the contamination of feedwater and brine [55,59]. DWEER was adopted at the Tuas Desalination Plant (136,000 m3 /day) in Singapore, for example."
+  },
+  {
+   "id": "V15.5.005",
+   "type": "number",
+   "title": "مبادل الضغط PX: محطات ١٦٠ و٢٠٠ و٢٧٤ ألف م٣/يوم",
+   "body": "مبادل الضغط الدوّار بينقل ضغط المحلول الملحي لمياه التغذية، وبيعمل بخرطوشة سيراميك دوّارة. عيبه إن جزء من المحلول الملحي بيلمس مياه التغذية مباشرة، فبيزوّد ضغط التشغيل شوية. ومع كده المحطات الكبيرة بتستخدمه: Perth في أستراليا 160,000 متر مكعب في اليوم، وHamma في الجزائر 200,000، وHadera في إسرائيل 274,000. المصدر: ورقة Membranes 11(2):138.",
+   "source_ref": "مرجع خارجي · Takabatake, Taniguchi & Kurihara (2021) Membranes 11(2):138 · CC BY 4.0 · PDF page 11",
+   "quote": "PX transfers RO brine pressure to feedwater in a lotus-root-shape ceramic cartridge rotating at high speed. … However, many large seawater desalination plants such as Perth in Australia (160,000 m3 /day), Hamma in Algeria (200,000 m3 /day) and Hadera in Israel (274,000 m3 /day) adopt PX be"
   }
  ],
  "15/ch04": [
@@ -75132,32 +75742,80 @@
  ],
  "15/ch07": [
   {
-   "id": "V15.7.001",
+   "id": "V15.10.001",
    "type": "number",
    "title": "مركز SWRO بيوصل 70,000–80,000 mg/L TDS",
    "body": "المركز الخارج من محطات التناضح العكسي لمياه البحر عادة عند 70,000–80,000 mg/L TDS، وممكن يحمل نواتج تآكل، وpH بين 7 و9، وأكسجين منخفض، وعكارة متغيرة. ومركز المحطات المالحة ممكن يكون عالي الحديد والكبريتيد وعديم الأكسجين ويحتاج تهوية قبل الصرف.",
    "source_ref": "كود 171 · 171-USBR-Desalting-Handbook-for-Planners-3rd-ed-2003 · §7.5.2 · ص 147"
   },
   {
-   "id": "V15.7.002",
+   "id": "V15.10.002",
    "type": "rule",
    "title": "تصريف المركز قيد تصميم من أول يوم مش ملحق في الآخر",
    "body": "في حالة الحقن في آبار عميقة، تكلفة تصريف المركز ممكن تبقى جزء كبير من تكلفة التحلية كلها، فلازم تتحسب في التصميم الأولي للمحطة. الوثيقة بتقول كده صريح، وبتشترط تقييم موقع لكل حالة.\nالحكم في الوثيقة خاص بالحقن في آبار عميقة (ص ١٤٨)، مش بتصريف المركز بكل طرقه.",
    "source_ref": "كود 171 · 171-USBR-Desalting-Handbook-for-Planners-3rd-ed-2003 · §7.5.2.2 · ص 148"
   },
   {
-   "id": "V15.7.003",
+   "id": "V15.10.003",
    "type": "concept",
    "title": "أربع طرق سائدة لتصريف المركز وحدود كل واحدة",
    "body": "الصرف على المياه السطحية (نهر/بحيرة/مجرى) — مقيّد بيئيًا وقانونيًا؛ الحقن في آبار عميقة — شائع في المواقع الداخلية وممنوع في بعض الولايات؛ أحواض التبخير — مناسبة للمحطات الداخلية في مناطق حارة جافة بأرض رخيصة؛ والطريقة الرابعة في نفس القسم. كل واحدة ليها تكلفة وقيود مختلفة تمامًا.",
    "source_ref": "كود 171 · 171-USBR-Desalting-Handbook-for-Planners-3rd-ed-2003 · §7.5.2 · ص 147–149"
   },
   {
-   "id": "V15.7.004",
+   "id": "V15.10.004",
    "type": "derived",
    "title": "كمية المركز لكل لتر عذب — رقم محسوب مش منقول",
    "body": "الوثيقة بتنقل الاسترجاع، والكمية بتتحسب منه. المدخلات: استرجاع 45٪ (§7 ص156) و57٪ لتامبا (§2 ص18). العملية: لتر مركز لكل لتر ناتج = (1 ÷ الاسترجاع) − 1 → 1.22 لتر عند 45٪، و0.75 عند 57٪. الحساب من إعداد الوكيل — مش رقم منطوق ولا مقيس في المصدر.",
    "source_ref": "حساب داخلي · من كود 171 §7 ص156 و§2 ص18"
+  },
+  {
+   "id": "V15.7.005",
+   "type": "concept",
+   "title": "ترتيب طرق التخلص من المحلول الملحي بحسب الاستخدام",
+   "body": "التقرير بيرتب طرق التخلص من المحلول الملحي بحسب تكرار الاستخدام: تصريف لمياه سطحية، ثم صرف على شبكة الصرف الصحي، ثم حقن في بئر عميق، ثم أحواض تبخير، ثم ري بالرش، ثم تصريف سائل صفري. الترتيب ده من واقع المسح الأمريكي، مش توصية هندسية. المصدر: USBR Report 123.",
+   "source_ref": "مرجع خارجي · Mickley & Associates (2006) USBR Report 123 «Membrane Concentrate Disposal» · public domain · PDF page 21",
+   "quote": "osal methods (listed in order of decreasing frequency of use) include: • Surface water discharge • Discharge to sewer • Deep well injection • Evaporation ponds • Spray irrigation • Zero liquid discharge"
+  },
+  {
+   "id": "V15.7.006",
+   "type": "number",
+   "title": "الحقن في بئر عميق: الطريقة الكبيرة الوحيدة في فلوريدا",
+   "body": "الحقن في بئر عميق بيستخدم أساسًا للمحطات الكبيرة (أكبر من مليون جالون في اليوم)، وبيتعمل في ولاية فلوريدا فقط تقريبًا. أما الصرف على الشبكة وأحواض التبخير والري فبيستخدموا أكتر في المحطات الصغيرة (أقل من مليون جالون في اليوم). المصدر: USBR Report 123.",
+   "source_ref": "مرجع خارجي · Mickley & Associates (2006) USBR Report 123 «Membrane Concentrate Disposal» · public domain · PDF page 24",
+   "quote": "• Disposal to sewer is used more frequently for smaller sized plants (< 1 mgd product). • Disposal to deep well injection is primarily used for larger plants (> 1 mgd). • Disposal via evaporation pond and land applications is used primarily with smaller plants (< 1 mgd). … deep well disposal of concentrate has been practiced only in the State of Florida"
+  },
+  {
+   "id": "V15.7.007",
+   "type": "concept",
+   "title": "الصرف على الشبكة: أرخص لأن مفيش تصريح",
+   "body": "في مثال ولاية واحدة على الأقل: التخلص في شبكة صرف موجودة هو الخيار الأكثر شيوعًا ومش محتاج تصريح، بينما التصريف المباشر لمياه سطحية محتاج تصريح NPDES. وده يفسر ليه الترتيب في المسح بيبدأ بالتصريف السطحي لكن القرار الفعلي في محطات كتير بيروح للشبكة. المصدر: USBR Report 123.",
+   "source_ref": "مرجع خارجي · Mickley & Associates (2006) USBR Report 123 «Membrane Concentrate Disposal» · public domain · PDF page 21",
+   "quote": "In the event of surface discharge, an NPDES permit is required. The most common disposal option is to discharge into an existing sewer system for which no permit is required."
+  },
+  {
+   "id": "V15.7.008",
+   "type": "number",
+   "title": "تكلفة الطرح البحري: أغلبها خط الأنابيب تحت الماء",
+   "body": "في معظم أنظمة الطرح، أكبر بند تكلفة فوق حجم صغير هو إنشاء وتركيب خط الأنابيب تحت الماء، مش الناشر نفسه. والناشر على الأنظمة الصغيرة مش أغلى بكتير من طول مواسير عادي. المصدر: USBR Report 123.",
+   "source_ref": "مرجع خارجي · Mickley & Associates (2006) USBR Report 123 «Membrane Concentrate Disposal» · public domain · PDF page 21",
+   "quote": "in most outfall systems above a relatively small size is the construction and installation of the underwater pipeline. The cost of the actual diffuser on smaller systems is not much more than standard pipe length."
+  },
+  {
+   "id": "V15.7.009",
+   "type": "number",
+   "title": "التصريف السائل الصفري: الطاقة هي التكلفة الحقيقية",
+   "body": "في أنظمة التصريف السائل الصفري، عناصر التكلفة الرأسمالية الأساسية هي المكثف والبلّوري، لكن تكلفة الطاقة السنوية بتساوي جزء كبير من التكلفة الرأسمالية، وعلى أساس سنوي (بعمر معدات من 20 إلى 30 سنة) الطاقة بتطلع أكبر عنصر تكلفة بفارق كبير. المصدر: USBR Report 123.",
+   "source_ref": "مرجع خارجي · Mickley & Associates (2006) USBR Report 123 «Membrane Concentrate Disposal» · public domain · PDF page 24",
+   "quote": "The major capital cost elements are the installed equipment costs of the brine concentrator and crystallizer. However, the high annual energy cost is usually equal to a sizable portion of the capital cost; thus, on an annualized cost basis (assuming an equipment life of 20 to 30 years), the energy cost is, by far, the major element."
+  },
+  {
+   "id": "V15.7.010",
+   "type": "number",
+   "title": "مخلفات غسيل الأغشية: ٦١٪ على الشبكة و٢٢٪ للمياه السطحية",
+   "body": "مسح مخلفات غسيل الأغشية في محطات الأغشية: 61% بتتصرف على شبكة الصرف، و22% على مياه سطحية، و7% على الأرض، و6% بالحقن، و2% أحواض تبخير، و1% إعادة تدوير، و1% نقل. وفي 59% من الحالات، المخلفات بتتصرف بنفس طريقة المحلول الملحي. المصدر: USBR Report 123.",
+   "source_ref": "مرجع خارجي · Mickley & Associates (2006) USBR Report 123 «Membrane Concentrate Disposal» · public domain · PDF page 24",
+   "quote": "the means of disposal of membrane cleaning wastes included: • Sewer 61% • Surface water 22 • Land application 7 • Injection 6 • Evaporation pond 2 • Recycle 1 • Hauling 1 ♦ In 59% of the cases, cleaning wastes were disposed in the same manner as the concentrate."
   }
  ],
  "15/ch08": [

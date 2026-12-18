@@ -156,6 +156,19 @@ if (v9Up.length) {
   problems.push(`FAIL · ${v9Up.length} فصل في v9 زاد فيه none فوق السقف:`);
   for (const e of v9Up.slice(0, 10)) console.log(`  ✗ سقف المجلد · ${e.chapter} · كان ${e.was} → ${e.now} — ده عدّ مجلد، مش بطاقة`);
 }
+// تناقض: بطاقة بتقول «اقتباسي اتشال» وبتقول «اقتباسي هنا» في نفس الوقت.
+// فحص حقل واحد بيمرّيها، فالتناقض لازم يتفحص صراحة (قرار ١٨ ديسمبر ٢٠٢٦).
+const contradictory = [];
+for (const c of cards) {
+  const qr = String(c.quote_removed || "").trim();
+  const q = String(c.quote || c.quote_text || "").trim();
+  if (qr && q) contradictory.push(c);
+}
+if (contradictory.length) {
+  problems.push(`FAIL · ${contradictory.length} بطاقة فيها quote_removed واقتباس في نفس الوقت (تناقض)`);
+  for (const c of contradictory.slice(0, 10)) console.log(`  ✗ ${c.unit_id} (${c._file}) · quote_removed + quote`);
+}
+
 if (qnNew.length) {
   problems.push(`FAIL · ${qnNew.length} بطاقة جديدة باقتباس بلا أي طريقة تحقق:`);
   for (const c of qnNew.slice(0, 10)) console.log(`  ✗ ${c.unit_id} (${c._file}) · اقتباس وverified_by=none`);

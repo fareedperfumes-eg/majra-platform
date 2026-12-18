@@ -1,38 +1,58 @@
 {
-  "volume": 15,
-  "chapter": "ch03",
-  "order": 3,
-  "kicker": "الفصل 3",
-  "title_ar": "استرجاع الطاقة",
-  "title_en": "",
-  "count": 3,
-  "cards": [
-    {
-      "unit_id": "V15.3.001",
-      "type": "number",
-      "title": "استرجاع الطاقة بيرجّع 25–35٪ من طاقة الدخل في مياه البحر",
-      "body": "أجهزة استرجاع الطاقة بقت شبه قياسية في أنظمة التناضح العكسي لمياه البحر، والطاقة المسترجعة بين 25 و35٪ من طاقة الدخل. الرقم ده هو اللي بيفرق بين SWRO عند 4 kWh/m³ وعند أقل من 3.",
-      "source_ref": "كود 171 · §4.10.5 · ص 95",
-      "verified_by": "unverified",
-      "quote_status": "pending_quote"
-    },
-    {
-      "unit_id": "V15.3.002",
-      "type": "concept",
-      "title": "أربعة أنواع لأجهزة استرجاع الطاقة وكفاءة كل واحد",
-      "body": "عجلة بلتون (Pelton) — كفاءة أعلى من 80٪ في السعات الكبيرة 454 m³/س وأكثر؛ مبادل الضغط (pressure exchanger) — كفاءة أعلى من 90٪ ومستخدم في الأنظمة الأصغر؛ مبادل الشغل (work exchanger)؛ والشاحن الهيدروليكي (turbocharger) — كفاءة 60–70٪ ومحدود بالسعة. اختيار الجهاز قرار سعة وكفاءة معًا.",
-      "source_ref": "كود 171 · §4.10.5 · ص 95",
-      "verified_by": "unverified",
-      "quote_status": "pending_quote"
-    },
-    {
-      "unit_id": "V15.3.003",
-      "type": "number",
-      "title": "أمثلة طاقة مضخة التغذية من محطات حقيقية",
-      "body": "جدول 4-9 بيوري أرقام محطات: كيب كورال 0.454 kWh/m³ عند استرجاع 85٪ وملوحة 1,300 mg/L؛ جوبيتر 1.125 عند 75٪؛ سانتا باربرا 3.5–4.0 لمياه بحر بدون/مع استرجاع محدود؛ كي وست 4.0–4.5. الفرق بين 0.45 و4.5 هو الملوحة والاسترجاع واسترجاع الطاقة — مش جودة الغشاء.",
-      "source_ref": "كود 171 · §4.10.4 · Table 4-9 · ص 94–95",
-      "verified_by": "unverified",
-      "quote_status": "pending_quote"
-    }
-  ]
+ "volume": 15,
+ "chapter": "ch03",
+ "order": 3,
+ "kicker": "الفصل 3",
+ "title_ar": "استرجاع الطاقة",
+ "title_en": "",
+ "count": 5,
+ "cards": [
+  {
+   "unit_id": "V15.5.001",
+   "type": "number",
+   "title": "استرجاع الطاقة بيرجّع 25–35٪ من طاقة الدخل في مياه البحر",
+   "body": "أجهزة استرجاع الطاقة بقت شبه قياسية في أنظمة التناضح العكسي لمياه البحر، والطاقة المسترجعة بين 25 و35٪ من طاقة الدخل. الرقم ده هو اللي بيفرق بين SWRO عند 4 kWh/m³ وعند أقل من 3.",
+   "source_ref": "كود 171 · §4.10.5 · ص 95",
+   "verified_by": "unverified",
+   "quote_status": "pending_quote"
+  },
+  {
+   "unit_id": "V15.5.002",
+   "type": "concept",
+   "title": "أربعة أنواع لأجهزة استرجاع الطاقة وكفاءة كل واحد",
+   "body": "عجلة بلتون (Pelton) — كفاءة أعلى من 80٪ في السعات الكبيرة 454 m³/س وأكثر؛ مبادل الضغط (pressure exchanger) — كفاءة أعلى من 90٪ ومستخدم في الأنظمة الأصغر؛ مبادل الشغل (work exchanger)؛ والشاحن الهيدروليكي (turbocharger) — كفاءة 60–70٪ ومحدود بالسعة. اختيار الجهاز قرار سعة وكفاءة معًا.",
+   "source_ref": "كود 171 · §4.10.5 · ص 95",
+   "verified_by": "unverified",
+   "quote_status": "pending_quote"
+  },
+  {
+   "unit_id": "V15.5.003",
+   "type": "number",
+   "title": "أمثلة طاقة مضخة التغذية من محطات حقيقية",
+   "body": "جدول 4-9 بيوري أرقام محطات: كيب كورال 0.454 kWh/m³ عند استرجاع 85٪ وملوحة 1,300 mg/L؛ جوبيتر 1.125 عند 75٪؛ سانتا باربرا 3.5–4.0 لمياه بحر بدون/مع استرجاع محدود؛ كي وست 4.0–4.5. الفرق بين 0.45 و4.5 هو الملوحة والاسترجاع واسترجاع الطاقة — مش جودة الغشاء.",
+   "source_ref": "كود 171 · §4.10.4 · Table 4-9 · ص 94–95",
+   "verified_by": "unverified",
+   "quote_status": "pending_quote"
+  },
+  {
+   "unit_id": "V15.5.004",
+   "type": "number",
+   "title": "استرجاع الطاقة: DWEER في سنغافورة بسعة ١٣٦ ألف م٣/يوم",
+   "body": "أجهزة استرجاع الطاقة أنواع. الـDWEER بيفصل مياه التغذية عن المحلول الملحي فيزيائيًا، وده ميزة لأنه بيحد من تلوث مياه التغذية. ومن أمثلة استخدامه محطة Tuas في سنغافورة بسعة 136,000 متر مكعب في اليوم. المصدر: ورقة Membranes 11(2):138.",
+   "source_ref": "مرجع خارجي · Takabatake, Taniguchi & Kurihara (2021) Membranes 11(2):138 · CC BY 4.0 · PDF page 11",
+   "verified_by": "pdf-text",
+   "derivation": "source",
+   "quote": "to the RO vessels, but it is an advantage that RO feedwater and brine are physically separated and limits the contamination of feedwater and brine [55,59]. DWEER was adopted at the Tuas Desalination Plant (136,000 m3 /day) in Singapore, for example."
+  },
+  {
+   "unit_id": "V15.5.005",
+   "type": "number",
+   "title": "مبادل الضغط PX: محطات ١٦٠ و٢٠٠ و٢٧٤ ألف م٣/يوم",
+   "body": "مبادل الضغط الدوّار بينقل ضغط المحلول الملحي لمياه التغذية، وبيعمل بخرطوشة سيراميك دوّارة. عيبه إن جزء من المحلول الملحي بيلمس مياه التغذية مباشرة، فبيزوّد ضغط التشغيل شوية. ومع كده المحطات الكبيرة بتستخدمه: Perth في أستراليا 160,000 متر مكعب في اليوم، وHamma في الجزائر 200,000، وHadera في إسرائيل 274,000. المصدر: ورقة Membranes 11(2):138.",
+   "source_ref": "مرجع خارجي · Takabatake, Taniguchi & Kurihara (2021) Membranes 11(2):138 · CC BY 4.0 · PDF page 11",
+   "verified_by": "pdf-text",
+   "derivation": "source",
+   "quote": "PX transfers RO brine pressure to feedwater in a lotus-root-shape ceramic cartridge rotating at high speed. … However, many large seawater desalination plants such as Perth in Australia (160,000 m3 /day), Hamma in Algeria (200,000 m3 /day) and Hadera in Israel (274,000 m3 /day) adopt PX be"
+  }
+ ]
 }

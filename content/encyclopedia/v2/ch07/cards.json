@@ -364,7 +364,7 @@
       "title": "الموقف: اثنا عشر حوضاً وميزانية تدريب محدودة",
       "body": "الورقة تطبق سلسلة كاملة على حوضين في جنوب شرق القاهرة: فواقد بطريقة منحنى الاستخلاص الزراعي ثم تحويل المطر لجريان ثم نموذج هيدروليكي للعمق والسرعة. المهم للفصل إن السلسلة دي مش نظرية — مطبقة على بيئة صحراوية مصرية، لكن بلا سلسلة قياس تصريف طويلة.",
       "source_ref": "مرجع خارجي · El-Bagoury & Gad (2024) Water 16(2):356 · CC BY 4.0 · ص 1",
-      "verified_by": "pdf_layer",
+      "verified_by": "pdf-text",
       "derivation": "source",
       "quote": "We employed meteorological and morphological data analyses, incorporating the soil conservation service (SCS) curve number method for precipitation losses and the SCS-Hydrograph for runoff transformation."
     },
@@ -481,7 +481,7 @@
       "title": "ما تدعمه الورقة في هذا الفصل",
       "body": "الورقة تدعم إن الدمج بين معطيات الأرصاد والمورفومترية بيدي تقييم خطر قابل للاستخدام، وإن التوصية النهائية كانت إجراء تخفيف ملموس (سدود تخزين). الحد: النتائج من نموذج على معطيات مناخية، مش من قياس تصريف ميداني.",
       "source_ref": "مرجع خارجي · El-Bagoury & Gad (2024) Water 16(2):356 · CC BY 4.0 · ص 1",
-      "verified_by": "pdf_layer",
+      "verified_by": "pdf-text",
       "derivation": "source",
       "quote": "This integrated approach can be applied to flood risk assessment and mitigation in comparable regions."
     },
