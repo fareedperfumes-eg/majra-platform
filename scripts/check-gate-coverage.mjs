@@ -33,6 +33,16 @@ function coverageOf(name, out) {
     const a = num(/اتقاس\s+(\d+)/), b = num(/مش قابل(?:ة)? للقياس\s+(\d+)/);
     if (a && b) return [a[1], a[1] + b[1]];
   }
+  if (name === "card-ids") {
+    // «السجل: 901 صف · الشجرة: 901 بطاقة برقم C-0xxx» — التغطية = المسجّل من الموجود
+    const m = num(/السجل:\s*(\d+)\s*صف\s*·\s*الشجرة:\s*(\d+)/);
+    if (m) return [m[1], m[2]];
+  }
+  if (name === "visual-evidence") {
+    // «مسار موجود 1025 · مسار مفقود 0 · … · بلا مسار 0» — التغطية = الموجود + المفقود
+    const a = num(/مسار موجود\s+(\d+)/), b = num(/مسار مفقود\s+(\d+)/);
+    if (a && b) return [a[1], a[1] + b[1]];
+  }
   if (name === "card-keys") {
     const m = num(/(\d+)\s+بطاقة في\s+(\d+)\s+ملف/);
     if (m) return [m[1], m[1]];
