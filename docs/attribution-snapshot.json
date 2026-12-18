@@ -1462,6 +1462,7 @@
   "5a5e78fbc1cb6d00": "unverified",
   "d78f653aba238da4": "unverified",
   "d8941f882d437e76": "unverified",
+  "414300d418c64d18": "pdf_layer",
   "0f9c6f139ff981de": "unverified",
   "9c6f8163b8fd7408": "unverified",
   "119d3d47a339b7c9": "unverified",
@@ -1842,6 +1843,6 @@
   "f89c7f40e6522774",
   "fc77b55df1d626f8"
  ],
- "attributed_count": 1312,
- "verified_attribution": 938
+ "attributed_count": 1313,
+ "verified_attribution": 939
 }

@@ -1,14 +1,14 @@
 {
  "generated_from": "content/encyclopedia/*/*/cards.json",
- "head_sha": "9078c7e09e83e635332009298177383da57140cd",
- "cards_hash": "4a44df6503a1758e6f790ae634572c8f781c259ea79a34250e1308f6f7c8e29c",
+ "head_sha": "a91ff88843704c38df629771e4088af28e035e09",
+ "cards_hash": "7b10516fcd6681b5dd4893e49b08526ff6f13e7253d311bf7533d754a518d3c3",
  "total": 11495,
- "parsed": 8014,
- "not_document": 2818,
+ "parsed": 8013,
+ "not_document": 2819,
  "unresolved": 663,
  "malformed": 0,
  "by_scheme": {
-  "section_page": 1832,
+  "section_page": 1831,
   "book_page": 5988,
   "composite": 91,
   "appendix_page": 48,
@@ -17,14 +17,14 @@
   "roman_page": 1
  },
  "by_source_kind": {
-  "authored": 1381,
-  "gap": 397,
-  "guidance": 45,
+  "authored": 1188,
+  "gap": 398,
+  "guidance": 34,
   "self-reference-placeholder": 8,
   "not-a-claim": 555,
   "internal-measurement": 274,
-  "advisory": 2,
-  "concept-explainer": 146,
+  "advisory": 208,
+  "concept-explainer": 144,
   "absence": 10
  },
  "by_reason": {
@@ -44709,7 +44709,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V2.7.013",
@@ -44723,7 +44723,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V2.7.014",
@@ -44737,7 +44737,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V2.7.015",
@@ -44751,7 +44751,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V2.7.016",
@@ -44765,7 +44765,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V2.7.017",
@@ -44779,7 +44779,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V2.7.018",
@@ -45631,7 +45631,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V2.8.012",
@@ -45645,7 +45645,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V2.8.013",
@@ -45659,7 +45659,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V2.8.014",
@@ -45673,7 +45673,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V2.8.015",
@@ -45687,7 +45687,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V2.8.016",
@@ -48262,7 +48262,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V2.11.003",
@@ -48276,7 +48276,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V2.11.004",
@@ -48290,7 +48290,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V2.11.005",
@@ -48304,7 +48304,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V2.11.006",
@@ -52521,7 +52521,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V2.17.005",
@@ -52535,7 +52535,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V2.17.006",
@@ -52549,7 +52549,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V2.17.007",
@@ -52563,7 +52563,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V2.17.008",
@@ -52577,7 +52577,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V2.17.009",
@@ -52591,7 +52591,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V2.17.010",
@@ -52703,7 +52703,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V2.17.018",
@@ -66419,7 +66419,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V4.B.003",
@@ -66433,7 +66433,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V4.B.004",
@@ -66447,7 +66447,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V4.B.005",
@@ -66618,7 +66618,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V4.B.018",
@@ -70290,7 +70290,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V4.8.004",
@@ -70304,7 +70304,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V4.8.005",
@@ -70318,7 +70318,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V4.8.006",
@@ -71172,7 +71172,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V4.9.003",
@@ -71186,7 +71186,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V4.9.004",
@@ -71214,7 +71214,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V4.9.006",
@@ -71270,7 +71270,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V4.10.001",
@@ -88136,7 +88136,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "concept-explainer"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V5.16.031",
@@ -88150,7 +88150,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "concept-explainer"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V5.16.032",
@@ -91932,7 +91932,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V6.1.068",
@@ -91946,7 +91946,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V6.1.069",
@@ -91960,7 +91960,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V6.1.070",
@@ -93791,7 +93791,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V6.3.064",
@@ -96501,7 +96501,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V6.6.066",
@@ -97245,7 +97245,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V6.7.056",
@@ -97259,7 +97259,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V6.7.057",
@@ -97490,7 +97490,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V6.8.006",
@@ -97572,7 +97572,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V6.8.012",
@@ -98289,7 +98289,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V6.8.067",
@@ -98465,7 +98465,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V6.8.080",
@@ -99365,7 +99365,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V6.9.067",
@@ -99379,7 +99379,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V6.9.068",
@@ -113552,7 +113552,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "guidance"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.4.016",
@@ -113579,7 +113579,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "guidance"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.4.018",
@@ -113607,7 +113607,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "guidance"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.4.020",
@@ -113950,7 +113950,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "guidance"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.4.045",
@@ -114640,7 +114640,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.5.037",
@@ -114654,7 +114654,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.5.038",
@@ -114668,7 +114668,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.5.039",
@@ -114682,7 +114682,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.5.040",
@@ -114696,7 +114696,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.5.041",
@@ -115417,7 +115417,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.6.030",
@@ -115431,7 +115431,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.6.031",
@@ -115471,7 +115471,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.6.034",
@@ -116151,7 +116151,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.7.029",
@@ -116165,7 +116165,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.7.030",
@@ -116179,7 +116179,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.7.031",
@@ -116193,7 +116193,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.7.032",
@@ -116207,7 +116207,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.7.033",
@@ -117245,7 +117245,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.9.028",
@@ -117259,7 +117259,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.9.029",
@@ -117273,7 +117273,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.9.030",
@@ -117287,7 +117287,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.9.031",
@@ -117301,7 +117301,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.9.032",
@@ -117900,7 +117900,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.10.026",
@@ -117914,7 +117914,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.10.027",
@@ -117928,7 +117928,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.10.028",
@@ -117942,7 +117942,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.10.029",
@@ -117956,7 +117956,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.10.030",
@@ -118657,7 +118657,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.11.030",
@@ -118671,7 +118671,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.11.031",
@@ -118685,7 +118685,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.11.032",
@@ -118699,7 +118699,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.11.033",
@@ -119338,7 +119338,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.12.027",
@@ -119352,7 +119352,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.12.028",
@@ -119379,7 +119379,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.12.030",
@@ -120000,7 +120000,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.13.026",
@@ -120014,7 +120014,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.13.027",
@@ -120028,7 +120028,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.13.028",
@@ -120042,7 +120042,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.13.029",
@@ -120672,7 +120672,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.14.027",
@@ -120686,7 +120686,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.14.028",
@@ -120700,7 +120700,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.14.029",
@@ -120714,7 +120714,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.14.030",
@@ -120728,7 +120728,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V7.14.031",
@@ -121435,7 +121435,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.005",
@@ -121449,7 +121449,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.006",
@@ -121463,7 +121463,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.007",
@@ -121477,7 +121477,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.008",
@@ -121491,7 +121491,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.009",
@@ -121505,7 +121505,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.010",
@@ -121603,7 +121603,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.017",
@@ -121617,7 +121617,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.018",
@@ -121631,7 +121631,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.019",
@@ -121645,7 +121645,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.020",
@@ -121659,7 +121659,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.021",
@@ -121953,7 +121953,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.042",
@@ -121967,7 +121967,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.043",
@@ -121981,7 +121981,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.044",
@@ -122369,7 +122369,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.072",
@@ -122383,7 +122383,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.073",
@@ -122397,7 +122397,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.074",
@@ -122439,7 +122439,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.077",
@@ -122453,7 +122453,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.078",
@@ -122467,7 +122467,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.079",
@@ -122481,7 +122481,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.080",
@@ -122495,7 +122495,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.081",
@@ -122537,7 +122537,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.084",
@@ -122551,7 +122551,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.085",
@@ -122565,7 +122565,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.086",
@@ -122579,7 +122579,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.087",
@@ -122593,7 +122593,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.088",
@@ -122635,7 +122635,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.091",
@@ -122649,7 +122649,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.092",
@@ -122663,7 +122663,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.093",
@@ -122677,7 +122677,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.094",
@@ -122691,7 +122691,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.095",
@@ -122733,7 +122733,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.098",
@@ -122747,7 +122747,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.099",
@@ -122761,7 +122761,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.100",
@@ -122775,7 +122775,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.101",
@@ -122789,7 +122789,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.102",
@@ -122803,7 +122803,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.1.103",
@@ -123167,7 +123167,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.2.008",
@@ -123181,7 +123181,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.2.009",
@@ -123195,7 +123195,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.2.010",
@@ -123209,7 +123209,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.2.011",
@@ -123223,7 +123223,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.2.012",
@@ -123411,7 +123411,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.2.026",
@@ -123425,7 +123425,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.2.027",
@@ -123439,7 +123439,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.2.028",
@@ -123453,7 +123453,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.2.029",
@@ -123507,7 +123507,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.2.033",
@@ -123521,7 +123521,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.2.034",
@@ -123535,7 +123535,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.2.035",
@@ -123549,7 +123549,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.2.036",
@@ -123775,7 +123775,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.2.053",
@@ -123789,7 +123789,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.2.054",
@@ -123803,7 +123803,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.2.055",
@@ -123817,7 +123817,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.2.056",
@@ -123943,7 +123943,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.2.065",
@@ -123957,7 +123957,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.2.066",
@@ -123971,7 +123971,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.2.067",
@@ -123985,7 +123985,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.2.068",
@@ -123999,7 +123999,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.2.069",
@@ -124013,7 +124013,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.2.070",
@@ -124875,7 +124875,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.3.041",
@@ -124889,7 +124889,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.3.042",
@@ -124903,7 +124903,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.3.043",
@@ -124917,7 +124917,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.3.044",
@@ -124931,7 +124931,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.3.045",
@@ -124987,7 +124987,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.3.049",
@@ -125001,7 +125001,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.3.050",
@@ -125015,7 +125015,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.3.051",
@@ -125029,7 +125029,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.3.052",
@@ -125043,7 +125043,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.3.053",
@@ -125085,7 +125085,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.3.056",
@@ -125099,7 +125099,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.3.057",
@@ -125113,7 +125113,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.3.058",
@@ -125127,7 +125127,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.3.059",
@@ -125141,7 +125141,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.3.060",
@@ -125295,7 +125295,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.3.071",
@@ -125309,7 +125309,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.3.072",
@@ -125323,7 +125323,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.3.073",
@@ -125337,7 +125337,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.3.074",
@@ -125351,7 +125351,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.3.075",
@@ -130403,14 +130403,15 @@
    "card_id": "V8.6.074",
    "volume": "v8",
    "chapter": "ch06",
-   "source_ref": "كود 174 · ص II.5-45",
-   "printed_page_raw": "II.5-45",
+   "source_ref": "فجوة · لا تعريف Spillway باقتباس في المكتبة",
+   "printed_page_raw": "",
    "printed_page_kind": "page",
-   "code": "174",
-   "printed_page": "II.5-45",
-   "page_scheme": "section_page",
-   "parse_status": "parsed",
-   "unresolved_reason": ""
+   "code": "",
+   "printed_page": "",
+   "page_scheme": "",
+   "parse_status": "not_document",
+   "unresolved_reason": "",
+   "source_kind": "gap"
   },
   {
    "card_id": "V8.6.075",
@@ -132673,7 +132674,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.9.004",
@@ -132687,7 +132688,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.9.005",
@@ -132701,7 +132702,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.9.006",
@@ -132715,7 +132716,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.9.007",
@@ -132729,7 +132730,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.9.008",
@@ -132837,7 +132838,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.9.016",
@@ -132865,7 +132866,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.9.018",
@@ -132879,7 +132880,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.9.019",
@@ -132893,7 +132894,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.9.020",
@@ -132907,7 +132908,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.9.021",
@@ -132921,7 +132922,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.9.022",
@@ -132935,7 +132936,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.9.023",
@@ -132962,7 +132963,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.9.025",
@@ -132976,7 +132977,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.9.026",
@@ -132990,7 +132991,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.9.027",
@@ -133004,7 +133005,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.9.028",
@@ -133018,7 +133019,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.9.029",
@@ -133059,7 +133060,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.9.032",
@@ -133206,7 +133207,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.9.043",
@@ -133220,7 +133221,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.9.044",
@@ -133400,7 +133401,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.10.003",
@@ -133414,7 +133415,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.10.004",
@@ -133850,7 +133851,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.10.037",
@@ -133864,7 +133865,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.10.038",
@@ -133878,7 +133879,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.10.039",
@@ -133892,7 +133893,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.10.040",
@@ -133906,7 +133907,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "authored"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.10.041",
@@ -134068,7 +134069,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "guidance"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.11.006",
@@ -134277,7 +134278,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "guidance"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.11.022",
@@ -134291,7 +134292,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "guidance"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.11.023",
@@ -134686,7 +134687,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "guidance"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.11.053",
@@ -134700,7 +134701,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "guidance"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.11.054",
@@ -134988,7 +134989,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "guidance"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.12.001",
@@ -135348,7 +135349,7 @@
    "page_scheme": "",
    "parse_status": "not_document",
    "unresolved_reason": "",
-   "source_kind": "guidance"
+   "source_kind": "advisory"
   },
   {
    "card_id": "V8.12.027",
