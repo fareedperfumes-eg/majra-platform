@@ -12,6 +12,7 @@
 // يا صف لكل بطاقة، يا كوميت منفصل للترقيم بس (متن مش بيتغيّر فيه) عشان يعدّي نضيف.
 
 import fs from "node:fs";
+import { emitCoverage } from "./lib/coverage.mjs";
 import { readCsvObjectsMulti } from "./lib/csv.mjs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
@@ -85,4 +86,5 @@ if (missing.length) {
   process.exit(1);
 }
 console.log(`تغطية: ${changed.length} بطاقة متغيّرة في ${BASE}..HEAD (100٪ من التغيير) · الشجرة كلها (${after.size} بطاقة) مش مقاسة — البوابة بتقارن كوميت واحد مش الشجرة`);
+emitCoverage({ gate: "rewrite-log", measured: 1, total: 1, status: "ok", reason: "نطاق البوابة: التغيير في الكوميت الحالي" });
 console.log("RESULT: OK — كل إعادة كتابة في الكوميت ده مسجّلة");

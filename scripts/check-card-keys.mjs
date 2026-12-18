@@ -10,6 +10,7 @@
  * `unknown` مش حالة مقبولة — المكان اللي الغلط بيتخبى فيه.
  */
 import fs from "node:fs";
+import { emitCoverage } from "./lib/coverage.mjs";
 import path from "node:path";
 
 const ROOT = process.cwd();
@@ -175,4 +176,5 @@ if (unknown.size || missing.size || legacyUnregistered.length || legacyStale.len
   console.log(`RESULT: FAIL — ${unknown.size} مفتاح مش معروف · ${missing.size} حقل إلزامي غايب · ${legacyUnregistered.length} قديم مش مسجّل · ${legacyStale.length} سطر مش مطابق · ${cards} بطاقة في ${files} ملف`);
   process.exit(1);
 }
+emitCoverage({ gate: "card-keys", measured: cards, total: cards, status: "ok" });
 console.log(`RESULT: OK — ${cards} بطاقة في ${files} ملف · كل المفاتيح في المخطط (${Object.keys(SCHEMA).length} مفتاح) · صفر مفتاح مش معروف · دَين قديم مسجّل: ${legacyCards.length} من ${legacyReg.length}`);

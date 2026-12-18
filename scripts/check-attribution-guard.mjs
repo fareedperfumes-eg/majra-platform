@@ -24,6 +24,7 @@
  *   node scripts/check-attribution-guard.mjs --write   ← يحدّث اللقطات بعد تشغيل نضيف
  */
 import fs from "node:fs";
+import { emitCoverage } from "./lib/coverage.mjs";
 import path from "node:path";
 import crypto from "node:crypto";
 
@@ -223,5 +224,6 @@ if (WRITE) {
 }
 
 console.log(`تغطية: ${cards.length} بطاقة (100٪) · الحكم يخص الدَّين الجديد بس — الدَّين القائم ${quotedNone.length + vbNoQuote.length} (${quotedNone.length} اقتباس بلا طريقة · ${vbNoQuote.length} ادعاء بلا نص)`);
+emitCoverage({ gate: "attribution-guard", measured: cards.length, total: cards.length, status: "ok" });
 console.log(`RESULT: OK — صفر إسناد ممسوح · سقف none في v9 محترم · ${quotedNone.length} اقتباس بلا طريقة (دَين مسجّل) · ${vbNoQuote.length} ادعاء بلا نص (دَين مسجّل، صفر جديد) · اقتباس+مرجع صفحة ${attributedCount} · إسناد متحقق ${verifiedAttrCount}${allowDrop ? ` · نزول مُبرَّر: ${allowDrop}` : ""} (checker ${sha})`);
 process.exit(0);

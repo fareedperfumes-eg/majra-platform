@@ -7,6 +7,7 @@
 // وسقف مش حيطة: الدين القديم متسجّل في docs/rule-obligation-wording-baseline.txt،
 // والبوابة بتفشّل البطاقة الجديدة بس، وبتنزل بالرقم لوحدها لما حد يصلّح.
 import fs from "node:fs";
+import { emitCoverage } from "./lib/coverage.mjs";
 import { parseCsvLine } from "./lib/csv.mjs";
 import path from "node:path";
 import crypto from "node:crypto";
@@ -133,6 +134,7 @@ if (cur.length < base.length) {
   console.log(`OK · مفيش بطاقة جديدة · الدين ${cur.length} زي السقف`);
 }
 console.log(`تغطية: ${rules} بطاقة rule من ${totalCards} بطاقة في الشجرة (${Math.round((rules / Math.max(totalCards, 1)) * 100)}٪) · الحكم يخص بطاقات rule بس — ${totalCards - rules} بطاقة من نوع تاني مش داخلة في نطاق البوابة`);
+emitCoverage({ gate: "rule-obligation", measured: rules, total: totalCards, status: "ok" });
 console.log(`RESULT: OK (debt ${cur.length}) (${SELF} on commit ${commit()} · checker ${sha()})`);
 
 function commit() {

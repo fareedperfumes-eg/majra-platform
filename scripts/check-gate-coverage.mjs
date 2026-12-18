@@ -61,13 +61,28 @@ for (const g of GATES) {
   const out = `${r.stdout || ""}\n${r.stderr || ""}`;
   const resultLine = (out.match(/^RESULT:.*$/m) || [""])[0];
   const rc = r.status;
-  const cov = coverageOf(g.name, out);
+  // المصدر الأول: سطر COVERAGE المنظّم اللي البوابة بتطبعه (أرقام في حقول، مش جُمل).
+  // لو مش موجود: NOT_MEASURED — مش ١٠٠٪. الحقل الغايب = مش مقاس.
+  let cov = null, covStatus = null, covReason = "";
+  const covLine = (out.split("\n").reverse().find((l) => l.startsWith("COVERAGE ")) || "").trim();
+  if (covLine) {
+    try {
+      const j = JSON.parse(covLine.slice("COVERAGE ".length));
+      covStatus = j.status || null;
+      covReason = j.reason || "";
+      if (Number.isFinite(j.measured) && Number.isFinite(j.total)) cov = [j.measured, j.total];
+    } catch { cov = null; }
+  }
+  if (!cov) cov = coverageOf(g.name, out);
+
   // البوابة نفسها بتعلن حدود نطاقها: «مش مقاسة» أو «مش داخلة في نطاق» أو «الحكم يخص» → PARTIAL مش PASS
   const selfLimited = /تغطية:.*(مش مقاسة|مش داخلة في نطاق|الحكم يخص)/.test(out);
   let verdict;
   const prefix = (resultLine.match(/^RESULT:\s*(OK|FAIL|NOT_MEASURED)/) || [, ""])[1];
   if (rc === 1 || prefix === "FAIL") verdict = "FAIL";
   else if (rc === 2 || prefix === "NOT_MEASURED") verdict = "NOT_MEASURED";
+  else if (covStatus === "not_measured") verdict = "NOT_MEASURED";
+  else if (covStatus === "fail") verdict = "FAIL";
   else if (cov && cov[0] < cov[1]) verdict = "PARTIAL";
   else if (selfLimited) verdict = "PARTIAL";
   else if (!cov) verdict = "NOT_MEASURED";   // مفيش رقم تغطية مفهوم = مش مقاس، مش PASS

@@ -2,6 +2,7 @@
 // السؤال: كل صفحة مطبوعة في البطاقة قابلة للوصول من صف إزاحة واحد بالظبط،
 // بعد ما نعرف صيغة ترقيمها: book_page / section_page / appendix_page / unclear.
 import fs from "node:fs";
+import { emitCoverage } from "./lib/coverage.mjs";
 import { parseCsvLine } from "./lib/csv.mjs";
 import path from "node:path";
 import { notMeasured } from "./lib/gate.mjs";
@@ -1132,7 +1133,8 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
   for (const [name, list] of why) {
     console.log(`  ${name}: ${list.length}${list.length ? " — " + list.slice(0, 5).join(" · ") : ""}`);
   }
-  console.log(`RESULT: ${fails ? "FAIL" : "OK للشريحة المقاسة"} · مقاس ${measured} من ${skipped + measured} · ${skipped} صف بلا إزاحة مسجّلة (NOT_MEASURED)`
+  emitCoverage({ gate: "offset-range", measured: measured, total: skipped + measured, status: fails ? "fail" : "ok" });
+console.log(`RESULT: ${fails ? "FAIL" : "OK للشريحة المقاسة"} · مقاس ${measured} من ${skipped + measured} · ${skipped} صف بلا إزاحة مسجّلة (NOT_MEASURED)`
     + ` · مدى متداخل بإزاحتين: ${st.dupClash || 0} · بره المدى جديد: ${st.outsideNew || 0} · تداخل جديد: ${st.overlapNew || 0}`
     + ` · إحالة مسجّلة على صفحة مش في الوثيقة (جديدة): ${st.notInDocNew || 0}`
     + ` · صفحة أكبر من مجموع صفحات الوثيقة: ${overDoc} · تسمية مطبوعة: ${labelFmt}`);

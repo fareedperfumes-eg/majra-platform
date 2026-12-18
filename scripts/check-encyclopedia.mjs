@@ -3,6 +3,7 @@
 // الاستخدام: node scripts/check-encyclopedia.mjs v8/ch04
 // كل بند يطبع نتيجته، والملف يخرج بغير صفر عند أول فشل، وينتهي بـ RESULT: OK.
 import crypto from "node:crypto";
+import { emitCoverage } from "./lib/coverage.mjs";
 import { parseCsvLine } from "./lib/csv.mjs";
 import fs from "node:fs";
 import { hasNumericRange } from "./lib/dash-rule.mjs";
@@ -1873,6 +1874,7 @@ const stamp = `(checker ${selfSha} on commit ${selfCommit})`;
   else ok(14, `طبقة المعادلة مسجّلة لـ${eqFilled} كود، والباقي مش مسجّل (مش «نص» وليس «صورة»)`);
 }
 
+emitCoverage({ gate: "encyclopedia", measured: (typeof chaptersCounted === "number" ? chaptersCounted : null), total: (typeof chAll === "number" ? chAll : null), status: fail.length ? "fail" : "ok" });
 if (fail.length) { console.log(`RESULT: FAIL (${fail.length}) — ${fail.join(", ")} ${stamp}`); process.exit(1); }
 if (notMeasured.length) { console.log(`RESULT: NOT_MEASURED (${notMeasured.length}) — ${notMeasured.join(", ")} — مفيش رقم غلط، بس فيه حاجة مش مقاسة ${stamp}`); process.exit(0); }
 console.log(`RESULT: OK ${stamp}`);

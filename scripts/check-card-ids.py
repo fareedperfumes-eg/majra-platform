@@ -94,6 +94,8 @@ def main():
     if bad:
         print('RESULT: FAIL — أرقام البطاقات: %d مخالفة' % len(bad))
         return 1
+    import json as _j
+    print('COVERAGE ' + _j.dumps({'gate': 'card-ids', 'measured': len(tree_ids), 'total': len(tree_ids), 'status': 'ok', 'reason': ''}, ensure_ascii=False))
     print('RESULT: OK — كل رقم C-0xxx في الشجرة مسجّل مرة واحدة، ومفيش تكرار ولا تعارض وحدة')
     return 0
 
