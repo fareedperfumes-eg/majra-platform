@@ -160,7 +160,7 @@
     },
     {
       "unit_id": "V9.6.019",
-      "type": "rule",
+      "type": "concept",
       "title": "في غير الأرتيزي",
       "body": "الزيادة في السعة النوعية محدودة، وقدرها يتوقف على مقدار الهبوط، ويُفضّل ألا يتجاوز الهبوط ٦٠ إلى ٦٥% من سماكة الخزان.",
       "source_ref": "كود 104 · ص 169",
@@ -360,7 +360,7 @@
       "unit_id": "V9.6.042",
       "type": "rule",
       "title": "لا تُضف حصى بلا سبب",
-      "body": "التغليف يزيد كلفة البئر وصعوبة إنشائه، فلا يُستخدم إلا إذا جعلت ظروف الخزان استخدامه مفيداً.",
+      "body": "لا يجوز استخدام التغليف الحصوي إلا إذا جعلت ظروف الخزان استخدامه مفيدًا استثنائيًا، لأنه يزيد كلفة البئر وصعوبة إنشائه.",
       "source_ref": "كود 104 · ص 473",
       "quote": "A gravel pack normally should not be used unless aquifer conditions make pack use unusually advantageous. Use of a pack usually increases the cost and difficulty of constructing a well.",
       "verified_by": "unverified"
@@ -394,7 +394,7 @@
       "unit_id": "V9.6.046",
       "type": "rule",
       "title": "مواصفة الحبيبات",
-      "body": "حبيبات الحصى منتظمة، وأكبر ما يمكن بما لا يخل بتثبيت الخزان وسهولة التركيب.",
+      "body": "يجب أن تكون حبيبات الحصى منتظمة وأكبر ما يمكن بما لا يخل بتثبيت الخزان وسهولة التركيب.",
       "source_ref": "كود 104 · ص 175",
       "quote": "Where gravel packing is required, the grain size of the pack should be uniform and as large as possible commensurate with stabilization of the aquifer and ease of installation.",
       "verified_by": "unverified"

@@ -249,7 +249,7 @@
       "unit_id": "V9.7.027",
       "type": "rule",
       "title": "ميّز حدّ الطبيعة من حدّ النموذج",
-      "body": "حدود النظام الطبيعي وحدود النموذج ليسا الشيء نفسه في الغالب، والخلط بينهما خطأ شائع. تمثيل حدّ في النموذج لا يعني أنه حدّ في الطبيعة.",
+      "body": "يجب التمييز بعناية بين حدود النظام الطبيعي وحدود النموذج، لأنهما في الغالب ليسا الشيء نفسه: تمثيل حدّ في النموذج لا يعني أنه حدّ في الطبيعة.",
       "source_ref": "كود 61 · ص 7",
       "quote": "it is essential to distinguish carefully between the “physical” boundaries of the natural system and the boundaries of the model… they are often not the same",
       "verified_by": "unverified"
@@ -588,7 +588,7 @@
       "unit_id": "V9.7.064",
       "type": "rule",
       "title": "الجبر لا يفترض، والتحليل الإحصائي يفترض",
-      "body": "الانحدار كعملية جبرية لا يحمل افتراضات إضافية. لكن تحليل النتائج والتنبؤات إحصائيًا يحتاج افتراضات صريحة، وإن لم تُذكر صار كل استنتاج مبنيًا عليها بلا إعلان.",
+      "body": "الانحدار كعملية جبرية لا يحمل افتراضات إضافية، لكن تحليل النتائج إحصائيًا يجب أن يُبنى على افتراضات معلنة، وإن لم تُذكر صار كل استنتاج مبنيًا عليها بلا إعلان.",
       "source_ref": "كود 59 · القسم ٥ · ص 163",
       "quote": "As a purely algebraic process, regression contains no assumptions… However, to statistically analyze results… additional assumptions must be made",
       "verified_by": "unverified"
@@ -624,7 +624,7 @@
       "unit_id": "V9.7.068",
       "type": "rule",
       "title": "الإحصاءات مؤشر أولي، والبواقي هي الفحص",
-      "body": "فحص الإحصاءات يعطي مؤشرًا أوليًا فقط. الحكم على الافتراضات يحتاج فحص البواقي، لأنه هو ما يكشف الأنماط التي لا تُظهرها الأرقام المجملة.",
+      "body": "فحص الإحصاءات يعطي مؤشرًا أوليًا فقط، ويجب فحص البواقي للحكم على صلاحية الافتراضات، لأنه هو ما يكشف الأنماط التي لا تُظهرها الأرقام المجملة.",
       "source_ref": "كود 59 · القسم ٥ · ص 167",
       "quote": "Examination of the statistics… should give a preliminary indication… However, a thorough analysis of residuals is necessary in order to examine the validity of the assumptions",
       "verified_by": "unverified"

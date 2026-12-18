@@ -38,7 +38,7 @@
       "unit_id": "V9.4.004",
       "type": "rule",
       "title": "خطة الدراسة",
-      "body": "التخطيط ينتهي بوثيقة تحدد المهام كلها: العمل الميداني المطلوب، وحجم منطقة الدراسة، والجدول الزمني، ومستوى الدراسة، والمشاكل الخاصة كالتصاريح والوصول والمواد الخطرة.",
+      "body": "يجب كتابة خطة دراسة (POS) عند إتمام مرحلة التخطيط، تحدد كل المهام اللازمة لإنتاج الناتج النهائي: العمل الميداني المطلوب، وحجم منطقة الدراسة، والجدول الزمني، ومستوى الدراسة، والمشاكل الخاصة كالتصاريح والوصول والمواد الخطرة.",
       "source_ref": "كود 104 · ص 45",
       "quote": "To complete the planning stage, a plan of study (POS) that defines all of the tasks that will need to be completed to produce the final product should be written",
       "verified_by": "unverified"
@@ -665,7 +665,7 @@
       "unit_id": "V9.4.078",
       "type": "rule",
       "title": "تباعد الثقوب",
-      "body": "في الظروف المتجانسة يجوز توزيع الثقوب على شبكة منتظمة، وفي الظروف غير المتجانسة تُوزَّع تبعاً للتباين المحلي. وتقليل التباعد يزيد التفصيل ويزيد الكلفة.",
+      "body": "يجب أن تُوزَّع آبار الرصد بما يطابق التباين المحلي حين تكون الظروف غير متجانسة، ويجوز في الظروف المتجانسة توزيعها على شبكة منتظمة؛ وتقليل التباعد يزيد التفصيل ويزيد الكلفة.",
       "source_ref": "كود 104 · ص 95",
       "support": "partial",
       "quote": "Where conditions are uniform, it may be satisfactory to install observation holes on a grid with holes spaced at uniform intervals. Where conditions are not uniform, wells should be located to conform to the local variations in conditions. … for a detailed study, the spacing must be reduced to provide the necessary detail.",
