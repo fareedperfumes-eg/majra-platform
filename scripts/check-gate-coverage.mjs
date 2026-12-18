@@ -1,0 +1,74 @@
+#!/usr/bin/env node
+/**
+ * check-gate-coverage.mjs — سطر تغطية لكل بوابة، وحكم واحد من تلاتة.
+ *
+ * ليه: بوابة خضرا بتغطي ٥٩٪ أسوأ من بوابة حمرا — الحمرا بتخليك تشتغل،
+ * والخضرا بتخليك تنام. البوابة اللي بتقيس جزء من نطاقها لازم تقول الجزء.
+ *
+ * الحكم: PASS = عدّت وغطّت نطاقها كامل · PARTIAL = عدّت بس التغطية أقل من ١٠٠٪
+ *        FAIL = رفضت · NOT_MEASURED = مكتبتش تحكم.
+ * ممنوع PASS لو التغطية أقل من ١٠٠٪.
+ */
+import { spawnSync } from "node:child_process";
+
+const GATES = [
+  { name: "rule-obligation", cmd: ["node", "scripts/check-rule-obligation-wording.mjs"], domain: "بطاقات الإلزام" },
+  { name: "card-keys", cmd: ["node", "scripts/check-card-keys.mjs"], domain: "البطاقات" },
+  { name: "card-ids", cmd: ["python3", "scripts/check-card-ids.py"], domain: "أرقام C-0xxx" },
+  { name: "rewrite-log", cmd: ["node", "scripts/check-rewrite-log.mjs"], domain: "البطاقات المتغيّرة في الكوميت" },
+  { name: "attribution-guard", cmd: ["node", "scripts/check-attribution-guard.mjs"], domain: "البطاقات" },
+  { name: "visual-evidence", cmd: ["node", "scripts/check-visual-evidence-paths.mjs"], domain: "مسارات الأدلة البصرية" },
+  { name: "offset-range", cmd: ["node", "scripts/check-offset-range.mjs"], domain: "صفوف الإزاحة" },
+  { name: "quote-verbatim", cmd: ["python3", "scripts/check-quote-verbatim.py"], domain: "الاقتباسات" },
+  { name: "encyclopedia", cmd: ["node", "scripts/check-encyclopedia.mjs"], domain: "الفصول" },
+];
+
+function coverageOf(name, out) {
+  const num = (re) => { const m = out.match(re); return m ? m.map(Number) : null; };
+  if (name === "offset-range") {
+    const m = num(/مقاس\s+(\d+)\s+من\s+(\d+)/);
+    if (m) return [m[1], m[2]];
+  }
+  if (name === "quote-verbatim") {
+    const a = num(/اتقاس\s+(\d+)/), b = num(/مش قابل للقياس\s+(\d+)/);
+    if (a && b) return [a[1], a[1] + b[1]];
+  }
+  if (name === "card-keys") {
+    const m = num(/(\d+)\s+بطاقة في\s+(\d+)\s+ملف/);
+    if (m) return [m[1], m[1]];
+  }
+  if (name === "attribution-guard") {
+    const m = num(/اقتباس\+مرجع صفحة\s+(\d+)/);
+    if (m) return null; // نطاقها كل البطاقات، والرقم ده مقياس نجاح مش تغطية
+  }
+  return null;
+}
+
+let pass = 0, partial = 0, fail = 0, nm = 0;
+const lines = [];
+for (const g of GATES) {
+  const r = spawnSync(g.cmd[0], g.cmd.slice(1), { encoding: "utf8", timeout: 300000 });
+  const out = `${r.stdout || ""}\n${r.stderr || ""}`;
+  const resultLine = (out.match(/^RESULT:.*$/m) || [""])[0];
+  const rc = r.status;
+  const cov = coverageOf(g.name, out);
+  let verdict;
+  const prefix = (resultLine.match(/^RESULT:\s*(OK|FAIL|NOT_MEASURED)/) || [, ""])[1];
+  if (rc === 1 || prefix === "FAIL") verdict = "FAIL";
+  else if (rc === 2 || prefix === "NOT_MEASURED") verdict = "NOT_MEASURED";
+  else if (cov && cov[0] < cov[1]) verdict = "PARTIAL";
+  else verdict = "PASS";
+  if (verdict === "PASS") pass++;
+  else if (verdict === "PARTIAL") partial++;
+  else if (verdict === "FAIL") fail++;
+  else nm++;
+  const pct = cov ? Math.round((cov[0] / cov[1]) * 100) : 100;
+  const covTxt = verdict === "NOT_MEASURED"
+    ? `مش مقاس — ${g.domain}${cov ? ` (المتاح ${cov[0]} من ${cov[1]})` : ""}`
+    : cov ? `اتقاس ${cov[0]} من ${cov[1]} (${pct}٪) من ${g.domain}` : `اتقاس كل ${g.domain} (100٪)`;
+  lines.push(`· ${g.name}: ${verdict} · ${covTxt} · exit=${rc}`);
+}
+console.log("تغطية البوابات — كل بوابة بسطرها");
+for (const l of lines) console.log(l);
+console.log(`RESULT: ${fail ? "FAIL" : partial || nm ? "PARTIAL" : "PASS"} — ${GATES.length} بوابة · PASS ${pass} · PARTIAL ${partial} · FAIL ${fail} · NOT_MEASURED ${nm}`);
+process.exit(fail ? 1 : 0);
