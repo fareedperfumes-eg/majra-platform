@@ -833,8 +833,10 @@
       "body": "التدهور ظاهرة زمنية: إنتاجية أغلب الآبار تقل مع الاستخدام بسبب تدهور عام في البئر — ترسيب على المصفاة، وانسداد الخزان والحصى — فلا يكشفه قياس واحد في لحظة واحدة.",
       "source_ref": "كود 104 · ص 299",
       "authored_addendum": "قياس منسوب واحد أو تصريف واحد لا يكشف اتجاهاً",
-      "verified_by": "none",
-      "quote": "The yield of most wells declines with use because of general deterioration of the well through buildup of encrustation on screens, plugging of aquifers and gravel packs, and other similar factors."
+      "verified_by": "pdf_layer",
+      "quote": "The yield of most wells declines with use because of general deterioration of the well through buildup of encrustation on screens, plugging of aquifers and gravel packs, and other similar factors.",
+      "quote_kind": "supporting",
+      "note": "اتأكد على طبقة PDF: كود 104 صفحة PDF 332 = المطبوعة 299 (إزاحة +33) — الاقتباس مطابق حرفيًا"
     },
     {
       "unit_id": "V9.6.096",

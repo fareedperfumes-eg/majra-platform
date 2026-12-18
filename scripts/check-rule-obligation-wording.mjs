@@ -64,6 +64,7 @@ const vols = fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) 
 const offenders = [];
 const byVol = new Map();
 const unreadable = [];
+let totalCards = 0;
 let rules = 0;
 for (const v of vols.sort((a, b) => Number(a.slice(1)) - Number(b.slice(1)))) {
   const vd = path.join(ROOT, "content/encyclopedia", v);
