@@ -30,7 +30,7 @@ function coverageOf(name, out) {
     if (m) return [m[1], m[2]];
   }
   if (name === "quote-verbatim") {
-    const a = num(/اتقاس\s+(\d+)/), b = num(/مش قابل للقياس\s+(\d+)/);
+    const a = num(/اتقاس\s+(\d+)/), b = num(/مش قابل(?:ة)? للقياس\s+(\d+)/);
     if (a && b) return [a[1], a[1] + b[1]];
   }
   if (name === "card-keys") {
@@ -52,11 +52,15 @@ for (const g of GATES) {
   const resultLine = (out.match(/^RESULT:.*$/m) || [""])[0];
   const rc = r.status;
   const cov = coverageOf(g.name, out);
+  // البوابة نفسها بتعلن حدود نطاقها: «مش مقاسة» أو «مش داخلة في نطاق» أو «الحكم يخص» → PARTIAL مش PASS
+  const selfLimited = /تغطية:.*(مش مقاسة|مش داخلة في نطاق|الحكم يخص)/.test(out);
   let verdict;
   const prefix = (resultLine.match(/^RESULT:\s*(OK|FAIL|NOT_MEASURED)/) || [, ""])[1];
   if (rc === 1 || prefix === "FAIL") verdict = "FAIL";
   else if (rc === 2 || prefix === "NOT_MEASURED") verdict = "NOT_MEASURED";
   else if (cov && cov[0] < cov[1]) verdict = "PARTIAL";
+  else if (selfLimited) verdict = "PARTIAL";
+  else if (!cov) verdict = "NOT_MEASURED";   // مفيش رقم تغطية مفهوم = مش مقاس، مش PASS
   else verdict = "PASS";
   if (verdict === "PASS") pass++;
   else if (verdict === "PARTIAL") partial++;
