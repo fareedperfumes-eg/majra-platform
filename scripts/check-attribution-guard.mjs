@@ -241,7 +241,7 @@ if (WRITE) {
   }
 }
 
-console.log(`تغطية: ${cards.length} بطاقة (100٪) · الحكم يخص الدَّين الجديد بس — الدَّين القائم ${quotedNone.length + vbNoQuote.length} (${quotedNone.length} اقتباس بلا طريقة · ${vbNoQuote.length} ادعاء بلا نص)`);
+console.log(`تغطية: ${cards.length} بطاقة (100٪) · الحكم يخص الدَّين الجديد بس — الدَّين القائم ${quotedNone.length + vbNoQuote.length} (${quotedNone.length} اقتباس بلا طريقة · ${vbNoQuote.length - declaredCount} ادعاء بلا نص بعد استثناء ${declaredCount} إزالة معلنة)`);
 emitCoverage({ gate: "attribution-guard", measured: cards.length, total: cards.length, status: "ok", reason: `الحكم يخص الدَّين الجديد بس — الدَّين القائم ${quotedNone.length + vbNoQuote.length}` });
-console.log(`RESULT: OK — صفر إسناد ممسوح · سقف none في v9 محترم · ${quotedNone.length} اقتباس بلا طريقة (دَين مسجّل) · ${vbNoQuote.length} ادعاء بلا نص (دَين مسجّل، صفر جديد) · اقتباس+مرجع صفحة ${attributedCount} · إسناد متحقق ${verifiedAttrCount}${allowDrop ? ` · نزول مُبرَّر: ${allowDrop}` : ""} · إزالة معلنة بقرار ترخيص ${declaredCount} (quote_removed + info_on_page، مش عيب) (checker ${sha})`);
+console.log(`RESULT: OK — صفر إسناد ممسوح · سقف none في v9 محترم · ${quotedNone.length} اقتباس بلا طريقة (دَين مسجّل) · ${vbNoQuote.length - declaredCount} ادعاء بلا نص (دَين مسجّل، صفر جديد — بعد استثناء ${declaredCount} إزالة معلنة) · اقتباس+مرجع صفحة ${attributedCount} · إسناد متحقق ${verifiedAttrCount}${allowDrop ? ` · نزول مُبرَّر: ${allowDrop}` : ""} · إزالة معلنة بقرار ترخيص ${declaredCount} (quote_removed + info_on_page، مش عيب) (checker ${sha})`);
 process.exit(0);
