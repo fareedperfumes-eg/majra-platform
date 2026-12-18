@@ -161,6 +161,16 @@ export default async function EncyclopediaPage({ params }: { params: Promise<{ s
 
               </div>
 
+              {!readerId && v.file && canServeFile(v) ? (
+                <p className="mt-2 text-[11px] leading-6 text-muted">
+                  نسخة مجمعة للتنزيل — اقرأ {v.of === 7 ? "المجلدات السبعة" : "المجلدات المفردة"} من{" "}
+                  <Link href="/read/" className="font-bold text-accent-strong underline decoration-dotted underline-offset-4">
+                    القارئ
+                  </Link>
+                  .
+                </p>
+              ) : null}
+
               {chs.length ? (
                 <ol className="mt-3 grid gap-1 sm:grid-cols-2">
                   {chs.map((c) => (
