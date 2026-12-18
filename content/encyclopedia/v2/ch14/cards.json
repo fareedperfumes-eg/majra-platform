@@ -133,7 +133,7 @@
       "title": "أرقام منشورة من بيئة جافة — ١: ثلاث نسخ وستة مقاييس",
       "body": "الورقة بتقارن ثلاث نسخ من منتج IMERG ضد بيانات مقياس أرضي في ثلاثة أودية بالإمارات، والمقارنة في جدول واحد بيجمع متوسط الخطأ المطلق وجذر متوسط مربع الخطأ وخطأ الذروة وخطأ الحجم. خلاصة الجدول إن النسخة النهائية هي الأفضل في التلاتة.",
       "source_ref": "مرجع خارجي · Hamouda et al. (2023) Remote Sensing 15(16):3991 · CC BY 4.0 · ص 13",
-      "verified_by": "pdf_layer",
+      "verified_by": "pdf-text",
       "derivation": "source",
       "quote": "Table 5 summarize quantitative accuracy of the three IMERG products against the gauge data in drivin GSSHA model for all three wadis."
     },
@@ -164,7 +164,7 @@
       "title": "متوسط الخطأ المطلق للمنتج نفسه في ثلاثة",
       "body": "قيم متوسط الخطأ المطلق للنسخة النهائية في الأودية التلاتة: 1.5 و2.37 و0.5. والورقة بتضيف علاقة مهمة: أداء النموذج كان مرتبطًا إيجابيًا بحجم الحوض — الحوض الأكبر أخطاؤه أقل.",
       "source_ref": "مرجع خارجي · Hamouda et al. (2023) Remote Sensing 15(16):3991 · CC BY 4.0 · ص 1",
-      "verified_by": "pdf_layer",
+      "verified_by": "pdf-text",
       "derivation": "source",
       "quote": "The simulation of the flash flood event showed that the IMERG final product outperformed the other two products, closely matching the model output of the gauge rainfall data with mean absolute error (MAE) of 1.5, 2.37, and 0.5 for Wadi Ham, Wadi Taween, and Wadi Maidaq, respectively. … The model’s performance was positively correlated with the size of the watershed."
     },
@@ -222,7 +222,7 @@
       "title": "مثال 2.14 — ١: المعطيات والمطلوب",
       "body": "المعطيات: جدول دقة النسخ التلاتة في الأودية التلاتة، والمرجع هو المقياس الأرضي. المطلوب: ترتيب النسخ، ثم نسبة أسوأ وادٍ لأفضله من قيم الخطأ المنشورة، ثم قرار أي نسخة تدخل النموذج. اللي مينفعش: أرقام ذروة أو حجم مش في الورقة — الجدول هو المرجع الوحيد.",
       "source_ref": "مرجع خارجي · Hamouda et al. (2023) Remote Sensing 15(16):3991 · CC BY 4.0 · ص 13",
-      "verified_by": "pdf_layer",
+      "verified_by": "pdf-text",
       "derivation": "source",
       "quote": "Table 5 summarize quantitative accuracy of the three IMERG products against the gauge data in drivin GSSHA model for all three wadis."
     },
@@ -232,7 +232,7 @@
       "title": "مثال 2.14 — ٢: التفاوت وخطأ الذروة",
       "body": "التفاوت بين الأودية هو المعلومة الحقيقية في الجدول، لأن نفس المنتج بيتفاوت في الخطأ من وادٍ لوادٍ. فالاختيار مش «أي منتج أفضل» بشكل عام، الاختيار هو أي منتج أفضل في الحوض اللي بتشتغل عليه.",
       "source_ref": "مرجع خارجي · Hamouda et al. (2023) Remote Sensing 15(16):3991 · CC BY 4.0 · ص 1",
-      "verified_by": "pdf_layer",
+      "verified_by": "pdf-text",
       "derivation": "source",
       "quote": "The simulation of the flash flood event showed that the IMERG final product outperformed the other two products, closely matching the model output of the gauge rainfall data with mean absolute error (MAE) of 1.5, 2.37, and 0.5 for Wadi Ham, Wadi Taween, and Wadi Maidaq, respectively."
     },
@@ -252,7 +252,7 @@
       "title": "مثال 2.14 — ٤: حدود المثال",
       "body": "حدود المثال: منتج أمطار واحد بثلاث نسخ، ثلاثة أودية، والحدث المدروس هو الأثقل في السجل. النتيجة عن دقة الأمطار الساتلية، مش عن دقة النموذج الهيدرولوجي، لأن النموذج اشتغل بنفس الإعدادات في كل الحالات.",
       "source_ref": "مرجع خارجي · Hamouda et al. (2023) Remote Sensing 15(16):3991 · CC BY 4.0 · ص 1",
-      "verified_by": "pdf_layer",
+      "verified_by": "pdf-text",
       "derivation": "source",
       "quote": "The model’s performance was positively correlated with the size of the watershed."
     },
@@ -440,7 +440,7 @@
       "title": "ملخص حالات فشل متكررة — ١: خلاصة الفصل",
       "body": "خلاصة الفصل من الورقة: الاتجاه العام في المنطقة بيزيد الأمطار والأيام الرطبة المتتالية، وده معناه ارتفاع مخاطر السيول. النقطة العملية: اتجاه متزايد معناه إن سجل التصميم القديم مش كفاية لوحده.",
       "source_ref": "مرجع خارجي · Hamouda et al. (2023) Remote Sensing 15(16):3991 · CC BY 4.0 · ص 1",
-      "verified_by": "pdf_layer",
+      "verified_by": "pdf-text",
       "derivation": "source",
       "quote": "the trend analysis results indicated an increasing trend of total precipitation (mm) and consecutive wet days, which suggests a rise in the risk of flash floods."
     },

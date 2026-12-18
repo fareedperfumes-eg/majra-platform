@@ -1,10 +1,10 @@
 {
  "chapters": {
-  "total": 241,
+  "total": 242,
   "ok": 0,
-  "not_measured": 235,
-  "fail": 6,
-  "known_fail": 6
+  "not_measured": 233,
+  "fail": 9,
+  "known_fail": 9
  },
  "not_measured_detail": [
   "v1/ch00 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
@@ -166,6 +166,7 @@
   "v10/ch04 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
   "v10/ch05 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
   "v10/ch06 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
+  "v10/ch07 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
   "v11/ch01 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
   "v11/ch02 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
   "v11/ch03 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
@@ -207,10 +208,6 @@
   "v14/ch10 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
   "v14/ch11 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
   "v14/ch12 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
-  "v15/ch01 · 4. إزاحة مش قابلة للتمثيل في صف واحد: 1 كود (172) — الكود ليه أكتر من ملف أو صفه «جزئي»، فالصف مش بيمثل الكود. محتاج صف لكل ملف بالبصمة.",
-  "v15/ch01 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
-  "v15/ch02 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
-  "v15/ch03 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
   "v15/ch04 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
   "v15/ch05 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 1 قيمة في 1 صف — «محمي (استشهاد فقط)»",
   "v15/ch06 · 4. إزاحة مش قابلة للتمثيل في صف واحد: 1 كود (172) — الكود ليه أكتر من ملف أو صفه «جزئي»، فالصف مش بيمثل الكود. محتاج صف لكل ملف بالبصمة.",
@@ -255,6 +252,9 @@
   "v2/ch17",
   "v8/ch01",
   "v8/ch02",
+  "v15/ch01",
+  "v15/ch02",
+  "v15/ch03",
   "v15/ch07",
   "v15/ch11"
  ],

@@ -1,236 +1,267 @@
 {
-  "order": 1,
-  "title_ar": "القناة ونظمها",
-  "cards": [
-    {
-      "id": "V13.1.001",
-      "volume": "v13",
-      "chapter": "ch01",
-      "chapter_title": "القناة ونظمها",
-      "unit_id": "V13.1.001",
-      "ref": "C-1145",
-      "type": "number",
-      "title": "حجم الشبكة: ٨٠٠٠ ميل قناة و٢٥٠٠٠ ميل ترعة",
-      "body": "تعطي الوثيقة مقياس الشبكة التي يعمل فيها المشغّل: نحو ٨٠٠٠ ميل من القنوات، و٢٥٠٠٠ ميل من الترع الفرعية للتوزيع، في غرب الولايات المتحدة.\nوتضيف أن ثلثي هذه المرافق انتقلت إلى جهات تشغيل غير فيدرالية تتولى التشغيل والصيانة والاستبدال.\nفالمشغّل الذي يفتح بوابة واحدة لا يتعامل مع مقطع، بل مع شبكة طولها عشرات الآلاف من الأميال.\nوالقاعدة أن الصيانة الروتينية واليقظة المستمرة تقلّلان الأعطال المكلفة، وتمنعان انهيار القناة.",
-      "source_ref": "كود 184 · USBR Canal Operator Manual · Why This Manual Matters · ص 1",
-      "quote": "Reclamation has constructed approximately 8,000 miles of canal, with 25,000 miles of distribution laterals in the Western United States.",
-      "quote_form": "long_sentence",
-      "verified_by": "page_image",
-      "quote_verified_visual": {
-        "image": "docs/quote-visual-evidence/V13.1.001.jpg",
-        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-      },
-      "source_file_state": "not_on_disk",
-      "source_file_note": "كود 184 — ملف المصدر مش على جهاز المنصة؛ صورة الصفحة دليل، والمصدر نفسه مش متاح للتأكيد",
-      "visual_hidden": true,
-      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 184: «unknown (إشارة في المتن فقط)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
-    },
-    {
-      "id": "V13.1.002",
-      "volume": "v13",
-      "chapter": "ch01",
-      "chapter_title": "القناة ونظمها",
-      "unit_id": "V13.1.002",
-      "ref": "C-1146",
-      "type": "concept",
-      "title": "الزحف العمراني غيّر عمل المشغّل",
-      "body": "بُنيت معظم قنوات المكتب في مناطق نائية، ثم زحف العمران إليها: نحو ١٠٠٠ ميل من القنوات أصبحت داخل مناطق حضرية.\nوالنتيجة التي تذكرها الوثيقة صريحة: عمل مشغّل القناة صار أهم وأصعب من أي وقت مضى.\nفالمشغّل لم يعد يعمل في فراغ زراعي، بل بجوار بيوت وطرق تحتاج الحماية نفسها.\nوالقاعدة أن القناة التي يتغيّر جوارها تتغيّر أولويات تشغيلها معه.",
-      "source_ref": "كود 184 · USBR Canal Operator Manual · Why This Manual Matters · ص 1",
-      "quote": "As a result of this urbanization, a canal operator's job is more important—and more challenging—than ever.",
-      "quote_form": "long_sentence",
-      "verified_by": "page_image",
-      "quote_verified_visual": {
-        "image": "docs/quote-visual-evidence/V13.1.002.jpg",
-        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-      },
-      "source_file_state": "not_on_disk",
-      "source_file_note": "كود 184 — ملف المصدر مش على جهاز المنصة؛ صورة الصفحة دليل، والمصدر نفسه مش متاح للتأكيد",
-      "visual_hidden": true,
-      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 184: «unknown (إشارة في المتن فقط)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
-    },
-    {
-      "id": "V13.1.003",
-      "volume": "v13",
-      "chapter": "ch01",
-      "chapter_title": "القناة ونظمها",
-      "unit_id": "V13.1.003",
-      "ref": "C-1147",
-      "type": "number",
-      "title": "ما الذي يفعله الماء الذي تنقله القناة",
-      "body": "تربط الوثيقة عمل المشغّل بالحجم الذي يخدمه: ماء المكتب يروي ١٠ ملايين فدان، ويخدم واحدًا من كل خمسة مزارعين في الغرب.\nويستخدمه ٣١ مليون شخص في أغراض بلدية وسكنية وصناعية.\nفالتسليم الذي يتوقف ساعة لا يتوقف عند بوابة، بل عند مدن ومزارع.\nوالقاعدة أن المشغّل يحمل مسؤولية حجم لا يظهر في مقطع القناة.",
-      "source_ref": "كود 184 · USBR Canal Operator Manual · Why Your Work Is Important · ص 3",
-      "quote": "Reclamation water irrigates 10 million acres of farmland and serves one in five western farmers. 31 million people use 10 trillion gallons of Reclamation water for municipal, residential, and industrial, uses.",
-      "quote_form": "long_sentence",
-      "verified_by": "page_image",
-      "quote_verified_visual": {
-        "image": "docs/quote-visual-evidence/V13.1.003.jpg",
-        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-      },
-      "source_file_state": "not_on_disk",
-      "source_file_note": "كود 184 — ملف المصدر مش على جهاز المنصة؛ صورة الصفحة دليل، والمصدر نفسه مش متاح للتأكيد",
-      "visual_hidden": true,
-      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 184: «unknown (إشارة في المتن فقط)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
-    },
-    {
-      "id": "V13.1.004",
-      "volume": "v13",
-      "chapter": "ch01",
-      "chapter_title": "القناة ونظمها",
-      "unit_id": "V13.1.004",
-      "ref": "C-1148",
-      "type": "concept",
-      "title": "منع الانهيار هو المهمة الثانية",
-      "body": "تسمّي الوثيقة أربعة آثار لانهيار القناة: قطع تسليم الماء، وإتلاف الممتلكات، وتعريض الناس للخطر، وزيادة التكاليف.\nوتضع في مقابلها أداتين: التشغيل اليقظ، والصيانة النشطة.\nفالانهيار ليس حادثًا منفصلًا عن العمل اليومي، بل نتيجة تُبنى أو تُمنع فيه.\nوالقاعدة أن الصيانة النشطة أرخص من إصلاح ما بعد الانهيار.",
-      "source_ref": "كود 184 · USBR Canal Operator Manual · Why Your Work Is Important · ص 3",
-      "quote": "Diligent operation and active maintenance (O&M) of the canal system are your tools to defend against these potential impacts.",
-      "quote_form": "long_sentence",
-      "verified_by": "page_image",
-      "quote_verified_visual": {
-        "image": "docs/quote-visual-evidence/V13.1.004.jpg",
-        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-      },
-      "source_file_state": "not_on_disk",
-      "source_file_note": "كود 184 — ملف المصدر مش على جهاز المنصة؛ صورة الصفحة دليل، والمصدر نفسه مش متاح للتأكيد",
-      "visual_hidden": true,
-      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 184: «unknown (إشارة في المتن فقط)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
-    },
-    {
-      "id": "V13.1.005",
-      "volume": "v13",
-      "chapter": "ch01",
-      "chapter_title": "القناة ونظمها",
-      "unit_id": "V13.1.005",
-      "ref": "C-1149",
-      "type": "concept",
-      "title": "التعبئة السريعة تنحر جسم القناة",
-      "body": "تحدد الوثيقة ما يحدث عند ملء القناة بسرعة: موجات كبيرة تعمل نحرًا في جسم القناة.\nوالتعبئة البطيئة ليست احتياطًا زائدًا، بل وسيلة للتأكد من أن العناصر الجديدة تعمل كما صُممت.\nفالسرعة في الملء تكسب وقتًا وتخسر مقطعًا.\nوالقاعدة أن الملء يُقاس بما تحمله الجدران، لا بما تسمح به البوابة.",
-      "source_ref": "كود 184 · USBR Canal Operator Manual · Operations: Running Smoothly · ص 7",
-      "quote": "Filling the canal too fast can cause large waves that can cause scour damage to the canal prism.",
-      "quote_form": "long_sentence",
-      "verified_by": "page_image",
-      "quote_verified_visual": {
-        "image": "docs/quote-visual-evidence/V13.1.005.jpg",
-        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-      },
-      "source_file_state": "not_on_disk",
-      "source_file_note": "كود 184 — ملف المصدر مش على جهاز المنصة؛ صورة الصفحة دليل، والمصدر نفسه مش متاح للتأكيد",
-      "visual_hidden": true,
-      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 184: «unknown (إشارة في المتن فقط)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
-    },
-    {
-      "id": "V13.1.006",
-      "volume": "v13",
-      "chapter": "ch01",
-      "chapter_title": "القناة ونظمها",
-      "unit_id": "V13.1.006",
-      "ref": "C-1150",
-      "type": "concept",
-      "title": "القناة سلسلة أطوال محكومة تفصلها منشآت تحكم",
-      "body": "تنقل القناة الماء في سلسلة من الأطوال المحكومة، تفصلها منشآت تحكم تُسمّى checks.\nوتخدم هذه المنشآت غرضين: تنظيم منسوب الماء داخل الطول، والحد من كمية الماء الخارجة عند حدوث فشل.\nولها جزآن: بوابات تصنع تعديلات صغيرة وتتيح التشغيل الآلي، وهدارات وستوب لوجز تصنع تعديلات أكبر تحتاج تخطيطًا.\nوالقاعدة أن التشغيل اليومي موازنة بين ماء يكفي التسليم وماء لا يتجاوز الفريهورد.",
-      "source_ref": "كود 184 · USBR Canal Operator Manual · Operations: Running Smoothly · ص 8",
-      "quote": "Canals convey water downstream through a series of controlled canal reaches, separated by check structures",
-      "quote_form": "long_sentence",
-      "verified_by": "page_image",
-      "quote_verified_visual": {
-        "image": "docs/quote-visual-evidence/V13.1.006.jpg",
-        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-      },
-      "source_file_state": "not_on_disk",
-      "source_file_note": "كود 184 — ملف المصدر مش على جهاز المنصة؛ صورة الصفحة دليل، والمصدر نفسه مش متاح للتأكيد",
-      "visual_hidden": true,
-      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 184: «unknown (إشارة في المتن فقط)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
-    },
-    {
-      "id": "V13.1.007",
-      "volume": "v13",
-      "chapter": "ch01",
-      "chapter_title": "القناة ونظمها",
-      "unit_id": "V13.1.007",
-      "ref": "C-1151",
-      "type": "concept",
-      "title": "الطول المحكوم: تعريفه وما داخله",
-      "body": "الطول المحكوم هو قطاع القناة الذي يحدده الماء المحتجز بين المنشآت، ومنها منشآت التحكم والمصارف الزائدة وسدود التحويل.\nوتُستخدم هذه المنشآت للتحكم في معدلات التصرف أو في مناسيب سطح الماء المطلوبة، وللحد من الماء المصروف عند الفشل.\nوداخل كل طول توجد مآخذ (turnouts) تغذّي قنوات أصغر وترعًا خاصة، ومصارف زائدة (wasteways) تصرف الفائض إلى مجرى طبيعي أو منشأ حماية للقناة والجوار.\nوالقاعدة أن المشغّل لا يعرف القناة إلا بعدد أطوالها المحكومة ومواضع منشآتها.",
-      "source_ref": "كود 184 · USBR Canal Operator Manual · Operations: Running Smoothly · ص 9",
-      "quote": "A controlled reach is that section of the canal identified by the water contained between structures, including checks, wasteways, diversion dams, etc., where the structures are used to control flow rates or required water surface elevations.",
-      "quote_form": "long_sentence",
-      "verified_by": "page_image",
-      "quote_verified_visual": {
-        "image": "docs/quote-visual-evidence/V13.1.007.jpg",
-        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-      },
-      "source_file_state": "not_on_disk",
-      "source_file_note": "كود 184 — ملف المصدر مش على جهاز المنصة؛ صورة الصفحة دليل، والمصدر نفسه مش متاح للتأكيد",
-      "visual_hidden": true,
-      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 184: «unknown (إشارة في المتن فقط)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
-    },
-    {
-      "id": "V13.1.008",
-      "volume": "v13",
-      "chapter": "ch01",
-      "chapter_title": "القناة ونظمها",
-      "unit_id": "V13.1.008",
-      "ref": "C-1152",
-      "type": "rule",
-      "title": "ميزان الماء: الخارج يساوي الداخل ناقص التسليمات والفاقد",
-      "body": "تختصر الوثيقة ميزان التشغيل في سطر واحد: الماء الخارج يساوي الماء الداخل ناقص التسليمات والفاقد.\nويجب على المشغّل أن يدير الوارد ويخطط التسليمات مع مشرف الماء ومديره، حتى يبقى العمق في الأطوال ثابتًا.\nوالوسائل هي البوابات والمآخذ والمصارف الزائدة، ووظيفتها إبقاء العمق ثابتًا وتقليل الماء الذيلية والهدر.\nوالقاعدة أن أي زيادة في طول لا تُصرَّف في طول أدنى تصبح خطرًا في الطول الأعلى.",
-      "source_ref": "كود 184 · USBR Canal Operator Manual · Operations: Running Smoothly · ص 10",
-      "quote": "Water out equals water in minus deliveries and losses.",
-      "quote_form": "short_item",
-      "verified_by": "page_image",
-      "quote_verified_visual": {
-        "image": "docs/quote-visual-evidence/V13.1.008.jpg",
-        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-      },
-      "source_file_state": "not_on_disk",
-      "source_file_note": "كود 184 — ملف المصدر مش على جهاز المنصة؛ صورة الصفحة دليل، والمصدر نفسه مش متاح للتأكيد",
-      "visual_hidden": true,
-      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 184: «unknown (إشارة في المتن فقط)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
-    },
-    {
-      "id": "V13.1.009",
-      "volume": "v13",
-      "chapter": "ch01",
-      "chapter_title": "القناة ونظمها",
-      "unit_id": "V13.1.009",
-      "ref": "C-1153",
-      "type": "concept",
-      "title": "الفريهورد: خلوص رأسي محسوب فوق أعلى منسوب تصميم",
-      "body": "تعرف الوثيقة الفريهورد بأنه الخلوص الرأسي المصمَّم فوق أعلى منسوب ماء تصميمي.\nووظيفته الأولى منع نحر البنك بفعل موجات الريح، والثانية أنه عنصر أمان لمياه أعلى من الطبيعي بسبب الترسيب في القناة أو تشغيل شاذ مؤقت أو تصرفات زائدة من جريان العواصف.\nوتضيف أن الماء فوق الفريهورد يسبب نحر البنك واحتمال طفح القناة.\nوالقاعدة أن كل متر فريهورد يُشترى بالتكلفة، ويُدفع ثمن فقدانه بالانهيار.",
-      "source_ref": "كود 184 · USBR Canal Operator Manual · Operations: Running Smoothly · ص 11",
-      "quote": "Freeboard is the designed vertical clearance above the maximum design water surface",
-      "quote_form": "short_item",
-      "verified_by": "page_image",
-      "quote_verified_visual": {
-        "image": "docs/quote-visual-evidence/V13.1.009.jpg",
-        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-      },
-      "source_file_state": "not_on_disk",
-      "source_file_note": "كود 184 — ملف المصدر مش على جهاز المنصة؛ صورة الصفحة دليل، والمصدر نفسه مش متاح للتأكيد",
-      "visual_hidden": true,
-      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 184: «unknown (إشارة في المتن فقط)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
-    },
-    {
-      "id": "V13.1.010",
-      "volume": "v13",
-      "chapter": "ch01",
-      "chapter_title": "القناة ونظمها",
-      "unit_id": "V13.1.010",
-      "ref": "C-1154",
-      "type": "concept",
-      "title": "مقطع القناة يتبع تربة موقعها",
-      "body": "تقرر الوثيقة أن المقاطع الجدولية تمثل قنوات وترعًا أنشأها المكتب أو اقترحها، وأنها قابلة للانحراف عند اختلاف الظروف المحلية.\nوالمتغير الحاكم هو التربة: دراسة تربة الموقع تحدد هل تكون ميول الجانب المبلول ١٫٥:١ أو ١٫٧٥:١ أو أفلح، من أجل الاستقرار.\nفالمقطع ليس شكلًا قياسيًا يُنسخ، بل نتيجة قراءة تربة.\nوالقاعدة أن الميل الأشد يوفّر حفرًا، والأفلح يشتري ثباتًا، والتربة هي التي تحكم بينهما.",
-      "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §General · ص 15",
-      "quote": "A study of the soils in which the proposed canal is to be excavated will assist in determination of whether, for stability, the wetted slopes of the section should be 1-1/2:1, 1-3/4:1 or flatter.",
-      "quote_form": "long_sentence",
-      "verified_by": "page_image",
-      "quote_verified_visual": {
-        "image": "docs/quote-visual-evidence/V13.1.010.jpg",
-        "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
-      },
-      "source_file_state": "not_on_disk",
-      "source_file_note": "كود 164 — ملف المصدر مش على جهاز المنصة؛ صورة الصفحة دليل، والمصدر نفسه مش متاح للتأكيد",
-      "visual_hidden": true,
-      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 164: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
-    }
-  ]
+ "order": 1,
+ "title_ar": "القناة ونظمها",
+ "cards": [
+  {
+   "id": "V13.1.001",
+   "volume": "v13",
+   "chapter": "ch01",
+   "chapter_title": "القناة ونظمها",
+   "unit_id": "V13.1.001",
+   "ref": "C-1145",
+   "type": "number",
+   "title": "حجم الشبكة: ٨٠٠٠ ميل قناة و٢٥٠٠٠ ميل ترعة",
+   "body": "تعطي الوثيقة مقياس الشبكة التي يعمل فيها المشغّل: نحو ٨٠٠٠ ميل من القنوات، و٢٥٠٠٠ ميل من الترع الفرعية للتوزيع، في غرب الولايات المتحدة.\nوتضيف أن ثلثي هذه المرافق انتقلت إلى جهات تشغيل غير فيدرالية تتولى التشغيل والصيانة والاستبدال.\nفالمشغّل الذي يفتح بوابة واحدة لا يتعامل مع مقطع، بل مع شبكة طولها عشرات الآلاف من الأميال.\nوالقاعدة أن الصيانة الروتينية واليقظة المستمرة تقلّلان الأعطال المكلفة، وتمنعان انهيار القناة.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · Why This Manual Matters · ص 1",
+   "quote": "Reclamation has constructed approximately 8,000 miles of canal, with 25,000 miles of distribution laterals in the Western United States.",
+   "quote_form": "long_sentence",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "image": "docs/quote-visual-evidence/V13.1.001.jpg",
+    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+   }
+  },
+  {
+   "id": "V13.1.002",
+   "volume": "v13",
+   "chapter": "ch01",
+   "chapter_title": "القناة ونظمها",
+   "unit_id": "V13.1.002",
+   "ref": "C-1146",
+   "type": "concept",
+   "title": "الزحف العمراني غيّر عمل المشغّل",
+   "body": "بُنيت معظم قنوات المكتب في مناطق نائية، ثم زحف العمران إليها: نحو ١٠٠٠ ميل من القنوات أصبحت داخل مناطق حضرية.\nوالنتيجة التي تذكرها الوثيقة صريحة: عمل مشغّل القناة صار أهم وأصعب من أي وقت مضى.\nفالمشغّل لم يعد يعمل في فراغ زراعي، بل بجوار بيوت وطرق تحتاج الحماية نفسها.\nوالقاعدة أن القناة التي يتغيّر جوارها تتغيّر أولويات تشغيلها معه.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · Why This Manual Matters · ص 1",
+   "quote": "As a result of this urbanization, a canal operator's job is more important—and more challenging—than ever.",
+   "quote_form": "long_sentence",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "image": "docs/quote-visual-evidence/V13.1.002.jpg",
+    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+   }
+  },
+  {
+   "id": "V13.1.003",
+   "volume": "v13",
+   "chapter": "ch01",
+   "chapter_title": "القناة ونظمها",
+   "unit_id": "V13.1.003",
+   "ref": "C-1147",
+   "type": "number",
+   "title": "ما الذي يفعله الماء الذي تنقله القناة",
+   "body": "تربط الوثيقة عمل المشغّل بالحجم الذي يخدمه: ماء المكتب يروي ١٠ ملايين فدان، ويخدم واحدًا من كل خمسة مزارعين في الغرب.\nويستخدمه ٣١ مليون شخص في أغراض بلدية وسكنية وصناعية.\nفالتسليم الذي يتوقف ساعة لا يتوقف عند بوابة، بل عند مدن ومزارع.\nوالقاعدة أن المشغّل يحمل مسؤولية حجم لا يظهر في مقطع القناة.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · Why Your Work Is Important · ص 3",
+   "quote": "Reclamation water irrigates 10 million acres of farmland and serves one in five western farmers. 31 million people use 10 trillion gallons of Reclamation water for municipal, residential, and industrial, uses.",
+   "quote_form": "long_sentence",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "image": "docs/quote-visual-evidence/V13.1.003.jpg",
+    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+   }
+  },
+  {
+   "id": "V13.1.004",
+   "volume": "v13",
+   "chapter": "ch01",
+   "chapter_title": "القناة ونظمها",
+   "unit_id": "V13.1.004",
+   "ref": "C-1148",
+   "type": "concept",
+   "title": "منع الانهيار هو المهمة الثانية",
+   "body": "تسمّي الوثيقة أربعة آثار لانهيار القناة: قطع تسليم الماء، وإتلاف الممتلكات، وتعريض الناس للخطر، وزيادة التكاليف.\nوتضع في مقابلها أداتين: التشغيل اليقظ، والصيانة النشطة.\nفالانهيار ليس حادثًا منفصلًا عن العمل اليومي، بل نتيجة تُبنى أو تُمنع فيه.\nوالقاعدة أن الصيانة النشطة أرخص من إصلاح ما بعد الانهيار.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · Why Your Work Is Important · ص 3",
+   "quote": "Diligent operation and active maintenance (O&M) of the canal system are your tools to defend against these potential impacts.",
+   "quote_form": "long_sentence",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "image": "docs/quote-visual-evidence/V13.1.004.jpg",
+    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+   }
+  },
+  {
+   "id": "V13.1.005",
+   "volume": "v13",
+   "chapter": "ch01",
+   "chapter_title": "القناة ونظمها",
+   "unit_id": "V13.1.005",
+   "ref": "C-1149",
+   "type": "rule",
+   "title": "التعبئة السريعة تنحر جسم القناة",
+   "body": "تحدد الوثيقة ما يحدث عند ملء القناة بسرعة: موجات كبيرة تعمل نحرًا في جسم القناة.\nوالتعبئة البطيئة ليست احتياطًا زائدًا، بل وسيلة للتأكد من أن العناصر الجديدة تعمل كما صُممت.\nفالسرعة في الملء تكسب وقتًا وتخسر مقطعًا.\nوالقاعدة أن الملء يُقاس بما تحمله الجدران، لا بما تسمح به البوابة.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · Operations: Running Smoothly · ص 7",
+   "quote": "Filling the canal too fast can cause large waves that can cause scour damage to the canal prism.",
+   "quote_form": "long_sentence",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "image": "docs/quote-visual-evidence/V13.1.005.jpg",
+    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+   }
+  },
+  {
+   "id": "V13.1.006",
+   "volume": "v13",
+   "chapter": "ch01",
+   "chapter_title": "القناة ونظمها",
+   "unit_id": "V13.1.006",
+   "ref": "C-1150",
+   "type": "concept",
+   "title": "القناة سلسلة أطوال محكومة تفصلها منشآت تحكم",
+   "body": "تنقل القناة الماء في سلسلة من الأطوال المحكومة، تفصلها منشآت تحكم تُسمّى checks.\nوتخدم هذه المنشآت غرضين: تنظيم منسوب الماء داخل الطول، والحد من كمية الماء الخارجة عند حدوث فشل.\nولها جزآن: بوابات تصنع تعديلات صغيرة وتتيح التشغيل الآلي، وهدارات وستوب لوجز تصنع تعديلات أكبر تحتاج تخطيطًا.\nوالقاعدة أن التشغيل اليومي موازنة بين ماء يكفي التسليم وماء لا يتجاوز الفريهورد.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · Operations: Running Smoothly · ص 8",
+   "quote": "Canals convey water downstream through a series of controlled canal reaches, separated by check structures",
+   "quote_form": "long_sentence",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "image": "docs/quote-visual-evidence/V13.1.006.jpg",
+    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+   }
+  },
+  {
+   "id": "V13.1.007",
+   "volume": "v13",
+   "chapter": "ch01",
+   "chapter_title": "القناة ونظمها",
+   "unit_id": "V13.1.007",
+   "ref": "C-1151",
+   "type": "concept",
+   "title": "الطول المحكوم: تعريفه وما داخله",
+   "body": "الطول المحكوم هو قطاع القناة الذي يحدده الماء المحتجز بين المنشآت، ومنها منشآت التحكم والمصارف الزائدة وسدود التحويل.\nوتُستخدم هذه المنشآت للتحكم في معدلات التصرف أو في مناسيب سطح الماء المطلوبة، وللحد من الماء المصروف عند الفشل.\nوداخل كل طول توجد مآخذ (turnouts) تغذّي قنوات أصغر وترعًا خاصة، ومصارف زائدة (wasteways) تصرف الفائض إلى مجرى طبيعي أو منشأ حماية للقناة والجوار.\nوالقاعدة أن المشغّل لا يعرف القناة إلا بعدد أطوالها المحكومة ومواضع منشآتها.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · Operations: Running Smoothly · ص 9",
+   "quote": "A controlled reach is that section of the canal identified by the water contained between structures, including checks, wasteways, diversion dams, etc., where the structures are used to control flow rates or required water surface elevations.",
+   "quote_form": "long_sentence",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "image": "docs/quote-visual-evidence/V13.1.007.jpg",
+    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+   }
+  },
+  {
+   "id": "V13.1.008",
+   "volume": "v13",
+   "chapter": "ch01",
+   "chapter_title": "القناة ونظمها",
+   "unit_id": "V13.1.008",
+   "ref": "C-1152",
+   "type": "rule",
+   "title": "ميزان الماء: الخارج يساوي الداخل ناقص التسليمات والفاقد",
+   "body": "تختصر الوثيقة ميزان التشغيل في سطر واحد: الماء الخارج يساوي الماء الداخل ناقص التسليمات والفاقد.\nويجب على المشغّل أن يدير الوارد ويخطط التسليمات مع مشرف الماء ومديره، حتى يبقى العمق في الأطوال ثابتًا.\nوالوسائل هي البوابات والمآخذ والمصارف الزائدة، ووظيفتها إبقاء العمق ثابتًا وتقليل الماء الذيلية والهدر.\nوالقاعدة أن أي زيادة في طول لا تُصرَّف في طول أدنى تصبح خطرًا في الطول الأعلى.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · Operations: Running Smoothly · ص 10",
+   "quote": "Water out equals water in minus deliveries and losses.",
+   "quote_form": "short_item",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "image": "docs/quote-visual-evidence/V13.1.008.jpg",
+    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+   }
+  },
+  {
+   "id": "V13.1.009",
+   "volume": "v13",
+   "chapter": "ch01",
+   "chapter_title": "القناة ونظمها",
+   "unit_id": "V13.1.009",
+   "ref": "C-1153",
+   "type": "concept",
+   "title": "الفريهورد: خلوص رأسي محسوب فوق أعلى منسوب تصميم",
+   "body": "تعرف الوثيقة الفريهورد بأنه الخلوص الرأسي المصمَّم فوق أعلى منسوب ماء تصميمي.\nووظيفته الأولى منع نحر البنك بفعل موجات الريح، والثانية أنه عنصر أمان لمياه أعلى من الطبيعي بسبب الترسيب في القناة أو تشغيل شاذ مؤقت أو تصرفات زائدة من جريان العواصف.\nوتضيف أن الماء فوق الفريهورد يسبب نحر البنك واحتمال طفح القناة.\nوالقاعدة أن كل متر فريهورد يُشترى بالتكلفة، ويُدفع ثمن فقدانه بالانهيار.",
+   "source_ref": "كود 184 · USBR Canal Operator Manual · Operations: Running Smoothly · ص 11",
+   "quote": "Freeboard is the designed vertical clearance above the maximum design water surface",
+   "quote_form": "short_item",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "image": "docs/quote-visual-evidence/V13.1.009.jpg",
+    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+   }
+  },
+  {
+   "id": "V13.1.010",
+   "volume": "v13",
+   "chapter": "ch01",
+   "chapter_title": "القناة ونظمها",
+   "unit_id": "V13.1.010",
+   "ref": "C-1154",
+   "type": "concept",
+   "title": "مقطع القناة يتبع تربة موقعها",
+   "body": "تقرر الوثيقة أن المقاطع الجدولية تمثل قنوات وترعًا أنشأها المكتب أو اقترحها، وأنها قابلة للانحراف عند اختلاف الظروف المحلية.\nوالمتغير الحاكم هو التربة: دراسة تربة الموقع تحدد هل تكون ميول الجانب المبلول ١٫٥:١ أو ١٫٧٥:١ أو أفلح، من أجل الاستقرار.\nفالمقطع ليس شكلًا قياسيًا يُنسخ، بل نتيجة قراءة تربة.\nوالقاعدة أن الميل الأشد يوفّر حفرًا، والأفلح يشتري ثباتًا، والتربة هي التي تحكم بينهما.",
+   "source_ref": "كود 164 · USBR Design Standards No.3: Canals and Related Structures · §General · ص 15",
+   "quote": "A study of the soils in which the proposed canal is to be excavated will assist in determination of whether, for stability, the wetted slopes of the section should be 1-1/2:1, 1-3/4:1 or flatter.",
+   "quote_form": "long_sentence",
+   "verified_by": "page_image",
+   "quote_verified_visual": {
+    "image": "docs/quote-visual-evidence/V13.1.010.jpg",
+    "note": "مقروءة بالعين من صورة الصفحة المطبوعة (JPEG 1400px q82)"
+   }
+  },
+  {
+   "unit_id": "V13.1.011",
+   "type": "concept",
+   "title": "حوض التنظيم: بيقلل الفرق بين الطلب أسفل والقدرة أعلى",
+   "body": "حوض التنظيم بيتعمل إما خارج مسار القناة أو داخله، ووظيفته الأساسية تقليل عدم التطابق بين الطلبات في أسفل النظام والمياه الجاية من أعلى، عشان التشغيل يفضل متوازن. من غير حوض تنظيم، أي تغير في الطلب بيوصل للقناة كلها كموجة تغير في التصرف. المصدر: دليل أتمتة الترع USBR.",
+   "quote": "The main purpose of the regulation reservoir is to reduce the mismatch between downstream demands and upstream water supply to maintain a balanced operation.",
+   "source_ref": "مرجع خارجي · USBR «Canal Systems Automation Manual» · public domain · PDF page 20",
+   "verified_by": "page-image",
+   "derivation": "source"
+  },
+  {
+   "unit_id": "V13.1.012",
+   "type": "number",
+   "title": "بوابة التحكم: من بوابة واحدة لخمس بوابات على الترع الكبيرة",
+   "body": "بوابة التحكم (check gate) هي منشأ التحكم الرئيسي في نظام الترعة، وبتحافظ على المناسيب أعلى منها وبتنظم التصرف للبوابات والمآخذ أسفلها. والقاعدة المنشورة: منشأ التحكم لازم يكون فيه بوابة واحدة على الأقل، وممكن يوصل لخمس بوابات على أنظمة الترع الكبيرة. والمحرك الرأسي بيستخدم للترع الصغيرة بقدرة أقل من 100 قدم مكعب في الثانية، أي حوالي 2.8 متر مكعب في الثانية. المصدر: دليل أتمتة الترع USBR.",
+   "quote": "Canal check gate structure—This is the principal control structure on a canal system. … Usually, check structures should have at least one gate and sometimes as many as five gates on larger canal systems. … Usually, a vertical lift gate is used for small canals having a flow capacity less than 100 cubic feet per second (2.8 m³/s).",
+   "source_ref": "مرجع خارجي · USBR «Canal Systems Automation Manual» · public domain · PDF page 20",
+   "verified_by": "page-image",
+   "derivation": "source"
+  },
+  {
+   "unit_id": "V13.1.013",
+   "type": "concept",
+   "title": "الفرجة الهوائية: ارتفاع التبطين فوق منسوب التصميم",
+   "body": "الفرجة الهوائية في القناة هي كمية التبطين المتاحة فوق أقصى عمق ماء تصميمي. وظيفتها الأساسية منع تآكل الجسر الترابي بفعل موجات الريح على سطح الماء، وبعدها أمان لارتفاع منسوب الماء بسبب الترسيب في القناة أو تشغيل غير عادي أو مطر غزير أو معاملات خشونة أعلى من التصميم. يعني الفرجة مش ترف، هي مساحة أمان ضد أربع حالات مختلفة. المصدر: دليل أتمتة الترع USBR.",
+   "quote": "Canal freeboard—The amount of canal lining available above the maximum design water depth (fig. 1-3). The primary purpose of canal freeboard is to prevent embankment erosion caused by wind waves on the water surface. Additionally, it is a safety feature to provide for higher than normal water surfaces caused by sedimentation in the canal, temporary abnormal operations, excess flows caused by storm runoff entering the canal, or higher friction coefficients than determined in the design.",
+   "source_ref": "مرجع خارجي · USBR «Canal Systems Automation Manual» · public domain · PDF page 20",
+   "verified_by": "page-image",
+   "derivation": "source"
+  },
+  {
+   "unit_id": "V13.1.014",
+   "type": "concept",
+   "title": "أربع طرق للتحكم في القناة: يدوي ومحلي آلي وإشرافي ومدمج",
+   "body": "التحكم في نظام الترعة ممكن يتم بأربع طرق: تحكم يدوي محلي بحضور مشغّل في الموقع، وتحكم آلي محلي بمعدات في الموقع من غير تدخل بشري، وتحكم إشرافي من مركز رئيسي بيستقبل بيانات من محطات طرفية ويبعت أوامر، وتحكم مدمج بيجمع أكتر من طريقة. والاختيار بينهم مش تفضيل — هو اللي بيحدد حجم الكوادر ومستوى المخاطرة. المصدر: دليل أتمتة الترع USBR.",
+   "quote": "Local manual—Control is onsite by a human operator (ditchrider). Local automatic—Control is onsite by control equipment without human intervention. … Supervisory control.—Supervisory control is the operation of the canal system by the watermaster from a central location referred to as the headquarters or master station. … Combined—A combination of the above methods is used.",
+   "source_ref": "مرجع خارجي · USBR «Canal Systems Automation Manual» · public domain · PDF page 20, 21",
+   "verified_by": "page-image",
+   "derivation": "source"
+  },
+  {
+   "unit_id": "V13.1.015",
+   "type": "concept",
+   "title": "التحكم الآلي المحلي: بيشتغل بخوارزميات ومحتاج خبرة المشغّل",
+   "body": "في التحكم الآلي المحلي، المعدات في الموقع بتراقب مناسيب الماء ومواضع البوابات، والقراءات بتتفسر بخوارزميات محسوبة بتحدد التعديلات المطلوبة لضبط البوابات. وبناء الطريقة دي محتاج دمج معرفة نظرية التحكم مع خبرة عمليات فعلية، لأن خوارزميات التحكم ومعاملاتها بتتعمل بواسطة مهندسين بيعرفوا النظرية وبالاعتماد على خبرة مشغّل القناة والموزعين. المصدر: دليل أتمتة الترع USBR.",
+   "quote": "The sensed information is interpreted by specially developed equations referred to as control algorithms. The algorithms are designed to calculate adjustments required to position the canal check gates and to satisfy the actual operating needs. … Control algorithms and control parameters are developed by engineers having knowledge of control theory. Their procedures depend upon the experience of the canal watermaster and ditchriders.",
+   "source_ref": "مرجع خارجي · USBR «Canal Systems Automation Manual» · public domain · PDF page 21",
+   "verified_by": "page-image",
+   "derivation": "source"
+  },
+  {
+   "unit_id": "V13.1.016",
+   "type": "concept",
+   "title": "التحكم الإشرافي: نقل مهام المشغّل من الحقل للمركز",
+   "body": "في التحكم الإشرافي، التشغيل بيتم من مركز رئيسي بيجمع البيانات من محطات طرفية عن المناسيب ومواضع البوابات وحالة المعدات، ويعرضها بشكل يسمح بقرار. والمركز بيبعت أوامر للمحطات الطرفية اللي بتضبط البوابة، فالنظام محتاج قناة اتصال ثنائية الاتجاه. وأهم أثر إداري: مهام المشغّل بتنتقل من الحقل للمركز، والتغير في جزء من النظام بيبان فورًا وبيتصرف عليه. المصدر: دليل أتمتة الترع USBR.",
+   "quote": "Direct control of the canal system is the watermaster's responsibility at the headquarters. Effectively, many ditchrider's duties are transferred from the field location to a centralized location. Supervisory control enables all required information from the entire canal system to be centralized at one location. Changes in one portion of the system can be recognized promptly and appropriate control action initiated.",
+   "source_ref": "مرجع خارجي · USBR «Canal Systems Automation Manual» · public domain · PDF page 21",
+   "verified_by": "page-image",
+   "derivation": "source"
+  },
+  {
+   "unit_id": "V13.1.017",
+   "type": "concept",
+   "title": "فوايد الأتمتة: خدمة أفضل ونقل مياه أكفأ وتقليل تكاليف وتقليل التصريف للهدارات",
+   "body": "الغرض الأساسي من أتمتة نظام الترعة هو رفع مستوى التشغيل، والفوايد المنشورة أربعة: خدمة أفضل لمستخدم الماء، ونقل مياه أكفأ، وتقليل تكاليف التشغيل، وتقليل التحويلات للهدارات. والمشروع لازم يدي فوايد تشغيلية حتى لو التوفير المالي بيغطي تكلفة الأتمتة بس، لأن الفوايد غير الملموسة في خدمة المياه كبيرة ولو صعب تقييمها ماليًا. المصدر: دليل أتمتة الترع USBR.",
+   "quote": "The primary purpose of canal system automation is to upgrade a canal operation. … • Better service to the water user • Efficient transfer of water • Reduction in operating costs • Minimizes diversions into wasteways",
+   "source_ref": "مرجع خارجي · USBR «Canal Systems Automation Manual» · public domain · PDF page 22",
+   "verified_by": "page-image",
+   "derivation": "source"
+  }
+ ],
+ "count": 17
 }

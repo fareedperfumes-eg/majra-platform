@@ -113,7 +113,7 @@
       "title": "توزيع شداد الرادار لسطحين مختلفين، وعتبة واحدة",
       "body": "الورقة بتستبدل التصنيف الثنائي (غرق أو لا) بخريطة احتمال مبنية على عتبات محلية من صور Sentinel-1 مع بيانات الغطاء الأرضي. الفكرة المهمة: العتبة الواحدة لا تصلح لكل الأسطح، لأن سلوك إشارة الرادار يختلف بنوع الغطاء، فالورقة تعاير لكل سطح وتسمح بتعديل العتبة بمعرفة ميدانية.",
       "source_ref": "مرجع خارجي · Liang et al. (2025) Remote Sensing 17(10):1747 · CC BY 4.0 · ص 1",
-      "verified_by": "pdf_layer",
+      "verified_by": "pdf-text",
       "derivation": "source",
       "quote": "To address these limitations, we propose a rapid probabilistic inundation mapping method that integrates local thresholds derived from Sentinel-1 SAR images and land cover data to estimate surface water probabilities."
     },

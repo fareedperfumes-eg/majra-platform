@@ -113,7 +113,7 @@
       "title": "الأوراق التي بُني عليها — El-Bagoury & Gad 2024",
       "body": "الورقة: El-Bagoury & Gad في Water. تعمل إيه: نموذج متكامل لحوضين جنوب شرق القاهرة، مع توصية بسدود تخزين. حدودها: النتائج من نموذج على معطيات مناخية ومورفومترية، ومش من قياس تصريف.",
       "source_ref": "مرجع خارجي · El-Bagoury & Gad (2024) Water 16(2):356 · CC BY 4.0 · ص 1",
-      "verified_by": "pdf_layer",
+      "verified_by": "pdf-text",
       "derivation": "source",
       "quote": "The applied model revealed that 25-, 50-, and 100-year storms produced runoff volumes of 2461.8 × 103 , 4299.6 × 103 , and 5204.5 × 103 m3 for An-Nawayah and 6212 × 103 , 8129.4 × 103 , and 10,330.6 × 103 m3 for Al-Rashrash, respectively."
     },
@@ -139,7 +139,7 @@
       "title": "الأوراق التي بُني عليها — Liang et al. 2025",
       "body": "الورقة: Liang et al. في Remote Sensing. تعمل إيه: خرائط احتمال غرق من رادار Sentinel-1 بعتبات محلية على Google Earth Engine بدل التصنيف الثنائي. حدودها كما تقولها: العينات المناسبة شرط، والدقة بتتغير بنوع الغطاء الأرضي — والغيوم مش قيد على الرادار.",
       "source_ref": "مرجع خارجي · Liang et al. (2025) Remote Sensing 17(10):1747 · CC BY 4.0 · ص 1",
-      "verified_by": "pdf_layer",
+      "verified_by": "pdf-text",
       "derivation": "source",
       "quote": "VV (vertical transmit and vertical receive) polarization, given appropriate samples, yielded strong results. … To address these limitations, we propose a rapid probabilistic inundation mapping method that integrates local thresholds derived from Sentinel-1 SAR images and land cover data to estimate surface water probabilities."
     },
@@ -165,7 +165,7 @@
       "title": "الأوراق التي بُني عليها — Mashaly & Ghoneim 2018",
       "body": "الورقة: Mashaly & Ghoneim في Remote Sensing. تعمل إيه: تقييم خطر السيول في وادي الأمبجي بالصحراء الشرقية المصرية بدمج ارتفاع رقمي عام وزوج صور تجارية مع بيانات بصرية ورادارية. حدودها: منطقة نادرة البيانات، والنتائج سيناريوهات تصميمية على عاصفتين موثقتين.",
       "source_ref": "مرجع خارجي · Mashaly & Ghoneim (2018) Remote Sensing 10(8):1204 · CC BY 4.0 · ص1 · ملخص",
-      "verified_by": "pdf_layer",
+      "verified_by": "pdf-text",
       "derivation": "source",
       "quote": "This wadi is home to one of the few road networks which connects the Nile River Valley to the Red Sea Coast."
     },
@@ -175,7 +175,7 @@
       "title": "الأوراق التي بُني عليها — Hamouda et al. 2023",
       "body": "الورقة: Hamouda et al. في Remote Sensing. تعمل إيه: تقييم موثوقية منتجات IMERG في نمذجة السيول لثلاثة أودية بالإمارات، مع تحليل اتجاهات الأمطار. حدودها: الأداء بيتحسن مع كبر الحوض، والحدث المدروس هو الأثقل في السجل.",
       "source_ref": "مرجع خارجي · Hamouda et al. (2023) Remote Sensing 15(16):3991 · CC BY 4.0 · ص 1",
-      "verified_by": "pdf_layer",
+      "verified_by": "pdf-text",
       "derivation": "source",
       "quote": "Arid regions are prone to unprecedented extreme rainfall events that often result in severe flash floods."
     },
@@ -378,7 +378,7 @@
       "title": "• الأوراق التي قُرئت في هذا المجلد",
       "body": "اللي اتقرأ فعلاً في الدفعة دي: خمس أوراق كلها وصول مفتوح برخصة CC BY. كل رقم في البطاقات دي متحقق من نص الورقة نفسها، ومفيش رقم منقول من ملخص ثانوي أو من دراسة تالتة.",
       "source_ref": "مرجع خارجي · Mashaly & Ghoneim (2018) Remote Sensing 10(8):1204 · CC BY 4.0 · ص1 · ملخص",
-      "verified_by": "pdf_layer",
+      "verified_by": "pdf-text",
       "derivation": "source",
       "quote": "Flash floods are classified among the Earth’s most deadly and destructive natural hazards, particularly in arid regions."
     },
@@ -388,7 +388,7 @@
       "title": "ما تدعمه في هذا الفصل",
       "body": "الدفعة دي بتدعم الفصل في نقطة واحدة: الأرقام المنشورة في بيئات جافة مماثلة موجودة ومتاحة مجانًا، لكن كل ورقة بتشتغل على حوضها وبمعطياتها. فنقل الرقم من ورقة لحديث الفصل لازم يبقى معاه شرط الحوض والسيناريو.",
       "source_ref": "مرجع خارجي · El-Bagoury & Gad (2024) Water 16(2):356 · CC BY 4.0 · ص 1",
-      "verified_by": "pdf_layer",
+      "verified_by": "pdf-text",
       "derivation": "source",
       "quote": "The study highlighted that the areas closer to the Nile River mouth faced greater flood impacts from torrential rain."
     },

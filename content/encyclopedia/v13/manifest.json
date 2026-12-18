@@ -1,111 +1,111 @@
 {
-  "volume": 13,
-  "title_ar": "أعمال الري والصرف",
-  "title_en": "Irrigation and Drainage Works",
-  "language": "ar",
-  "direction": "rtl",
-  "base_path": "/encyclopedia/v13/",
-  "schema": [
-    "unit_id",
-    "type",
-    "title",
-    "body",
-    "source_ref",
-    "quote"
-  ],
-  "types": [
-    "checklist",
-    "concept",
-    "definition",
-    "formula",
-    "number",
-    "procedure",
-    "rule",
-    "spec",
-    "table",
-    "worked-example"
-  ],
-  "chapter_count": 11,
-  "card_count": 332,
-  "chapters": [
-    {
-      "order": 1,
-      "file": "ch01/cards.json",
-      "count": 10,
-      "title_ar": "القناة ونظمها",
-      "path": "ch01/"
-    },
-    {
-      "order": 2,
-      "file": "ch02/cards.json",
-      "count": 25,
-      "title_ar": "السعة والميول",
-      "path": "ch02/"
-    },
-    {
-      "order": 3,
-      "file": "ch03/cards.json",
-      "count": 27,
-      "title_ar": "المنشآت — أسس التصميم",
-      "path": "ch03/"
-    },
-    {
-      "order": 4,
-      "file": "ch04/cards.json",
-      "count": 20,
-      "title_ar": "السيفونات والهدارات والمنحدرات وأحواض التهدئة",
-      "path": "ch04/"
-    },
-    {
-      "order": 5,
-      "file": "ch05/cards.json",
-      "count": 18,
-      "title_ar": "شبكات التوزيع بالأنابيب",
-      "path": "ch05/"
-    },
-    {
-      "order": 6,
-      "file": "ch06/cards.json",
-      "count": 26,
-      "title_ar": "المنشآت — الكباري",
-      "path": "ch06/"
-    },
-    {
-      "order": 7,
-      "file": "ch07/cards.json",
-      "count": 22,
-      "title_ar": "الصرف — التسمية وتصميم التباعد",
-      "path": "ch07/"
-    },
-    {
-      "order": 8,
-      "file": "ch08/cards.json",
-      "count": 17,
-      "title_ar": "الصرف — منشآت المجاري ومقاومة المواسير",
-      "path": "ch08/"
-    },
-    {
-      "order": 9,
-      "file": "ch09/cards.json",
-      "count": 22,
-      "title_ar": "التشغيل والصيانة والقياس",
-      "path": "ch09/"
-    },
-    {
-      "order": 10,
-      "file": "ch10/cards.json",
-      "count": 44,
-      "title_ar": "قياس مياه الري — الأجهزة والدقة والأخطاء",
-      "path": "ch10/"
-    },
-    {
-      "order": 11,
-      "path": "ch11/",
-      "file": "ch11/cards.json",
-      "title_ar": "احتياجات المحاصيل المائية وجدولة الري",
-      "title_en": "Crop Water Requirements and Irrigation Scheduling",
-      "count": 101
-    }
-  ],
-  "note": "المجلد ١٣ مش معروض على المنصة قبل كده. كل بطاقة باقتباس حرفي إنجليزي من الصفحة، ومؤكَّد بصريًا من صورة الصفحة."
+ "volume": 13,
+ "title_ar": "أعمال الري والصرف",
+ "title_en": "Irrigation and Drainage Works",
+ "language": "ar",
+ "direction": "rtl",
+ "base_path": "/encyclopedia/v13/",
+ "schema": [
+  "unit_id",
+  "type",
+  "title",
+  "body",
+  "source_ref",
+  "quote"
+ ],
+ "types": [
+  "checklist",
+  "concept",
+  "definition",
+  "formula",
+  "number",
+  "procedure",
+  "rule",
+  "spec",
+  "table",
+  "worked-example"
+ ],
+ "chapter_count": 11,
+ "card_count": 369,
+ "chapters": [
+  {
+   "order": 1,
+   "file": "ch01/cards.json",
+   "count": 17,
+   "title_ar": "القناة ونظمها",
+   "path": "ch01/"
+  },
+  {
+   "order": 2,
+   "file": "ch02/cards.json",
+   "count": 25,
+   "title_ar": "السعة والميول",
+   "path": "ch02/"
+  },
+  {
+   "order": 3,
+   "file": "ch03/cards.json",
+   "count": 27,
+   "title_ar": "المنشآت — أسس التصميم",
+   "path": "ch03/"
+  },
+  {
+   "order": 4,
+   "file": "ch04/cards.json",
+   "count": 20,
+   "title_ar": "السيفونات والهدارات والمنحدرات وأحواض التهدئة",
+   "path": "ch04/"
+  },
+  {
+   "order": 5,
+   "file": "ch05/cards.json",
+   "count": 18,
+   "title_ar": "شبكات التوزيع بالأنابيب",
+   "path": "ch05/"
+  },
+  {
+   "order": 6,
+   "file": "ch06/cards.json",
+   "count": 26,
+   "title_ar": "المنشآت — الكباري",
+   "path": "ch06/"
+  },
+  {
+   "order": 7,
+   "file": "ch07/cards.json",
+   "count": 22,
+   "title_ar": "الصرف — التسمية وتصميم التباعد",
+   "path": "ch07/"
+  },
+  {
+   "order": 8,
+   "file": "ch08/cards.json",
+   "count": 17,
+   "title_ar": "الصرف — منشآت المجاري ومقاومة المواسير",
+   "path": "ch08/"
+  },
+  {
+   "order": 9,
+   "file": "ch09/cards.json",
+   "count": 22,
+   "title_ar": "التشغيل والصيانة والقياس",
+   "path": "ch09/"
+  },
+  {
+   "order": 10,
+   "file": "ch10/cards.json",
+   "count": 44,
+   "title_ar": "قياس مياه الري — الأجهزة والدقة والأخطاء",
+   "path": "ch10/"
+  },
+  {
+   "order": 11,
+   "path": "ch11/",
+   "file": "ch11/cards.json",
+   "title_ar": "احتياجات المحاصيل المائية وجدولة الري",
+   "title_en": "Crop Water Requirements and Irrigation Scheduling",
+   "count": 131
+  }
+ ],
+ "note": "المجلد ١٣ مش معروض على المنصة قبل كده. كل بطاقة باقتباس حرفي إنجليزي من الصفحة، ومؤكَّد بصريًا من صورة الصفحة."
 }

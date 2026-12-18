@@ -23,7 +23,7 @@
   "derived"
  ],
  "chapter_count": 11,
- "card_count": 637,
+ "card_count": 653,
  "figures_dir": "figures/",
  "note": "الطبعة الكاملة للتحلية — بطاقات مسنَدة لصفحات مطبوعة، والأرقام الحسابية معلنة كحساب.",
  "chapters": [
@@ -33,7 +33,7 @@
    "file": "ch01/cards.json",
    "title_ar": "التناضح العكسي: الاسترجاع والتصميم",
    "title_en": "",
-   "count": 13
+   "count": 17
   },
   {
    "order": 2,
@@ -41,7 +41,7 @@
    "file": "ch02/cards.json",
    "title_ar": "التشغيل: الترسيب والاتساخ والمعالجة المسبقة",
    "title_en": "",
-   "count": 4
+   "count": 8
   },
   {
    "order": 3,
@@ -49,7 +49,7 @@
    "file": "ch03/cards.json",
    "title_ar": "استرجاع الطاقة",
    "title_en": "",
-   "count": 3
+   "count": 5
   },
   {
    "order": 4,
@@ -81,7 +81,7 @@
    "file": "ch07/cards.json",
    "title_ar": "المحلول الملحي: الملوحة والتصرف",
    "title_en": "",
-   "count": 4
+   "count": 10
   },
   {
    "order": 8,
@@ -105,7 +105,8 @@
    "file": "ch10/cards.json",
    "title_ar": "كيمياء المياه: الأساس اللي بيحدد المعالجة",
    "title_en": "",
-   "count": 0
+   "count": 0,
+   "empty": true
   },
   {
    "order": 11,
