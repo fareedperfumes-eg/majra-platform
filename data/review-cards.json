@@ -1,9 +1,9 @@
 {
  "generated_by": "scripts/build-review-cards.mjs",
  "rule": "كل بطاقة مراجعة أصلها بطاقة موسوعة عندها دليل (اقتباس أو مراجعة بصرية) ومرجع صفحة في source_ref",
- "total_cards": 1428,
+ "total_cards": 1432,
  "skipped": {
-  "no_evidence": 9551,
+  "no_evidence": 9547,
   "no_page": 532
  },
  "items": [
@@ -16926,6 +16926,54 @@
    "evidence": "the formulas have generally proved of doubtful value, and proof of feasibility by the use of formulas is not attempted by the Bureau",
    "source_ref": "كود 75 · §IX.71 · ص 134",
    "href": "/encyclopedia/v14/ch12/"
+  },
+  {
+   "id": "V15.11.496",
+   "vol": "v15",
+   "chapter": "ch11",
+   "type": "concept",
+   "front": "تعريف اختبار السلامة المباشر: اختبار فيزيائي يحدد ويعزل مواضع الخلل",
+   "back": "Direct Integrity Test كما يعرّفه LT2ESWTR: اختبار فيزيائي يُطبّق على وحدة أغشية لتحديد وعزل مواضع الخلل في السلامة Integrity Breaches. ولكي تحصل العملية على رصيد إزالة للكريبتوسبوريديوم يجب التحقق من كفاءة الإزالة دوريًا أثناء التشغيل باختبار السلامة المباشر. والاختبار يجب أن يُطبّق على العناصر الفيزيائية للوحدة كلها: الأغشية، والحشوات Seals، ومادة التثبيت Potting، والصمامات والمواسير المرتبطة، وأي مكوّن آخر قد يلوّث المرشّح في ظروف التدهور (40 CFR 141.719(b)(3)(i)).",
+   "evidence_kind": "quote",
+   "evidence": "The direct integrity test must be applied to the physical elements of the entire membrane unit, including membranes, seals, potting material, associated valves and piping, and all other components which could result in contamination of the filtrate under compromised conditions",
+   "source_ref": "كود 233 · Membrane Filtration Guidance Manual (EPA 815-R-06-009) — USEPA (نوفمبر 2005) · 4-1 · ص 4-1",
+   "href": "/encyclopedia/v15/ch11/"
+  },
+  {
+   "id": "V15.11.497",
+   "vol": "v15",
+   "chapter": "ch11",
+   "type": "concept",
+   "front": "فئتان من اختبارات السلامة: ضغطية ومؤشّرية",
+   "back": "هناك فئتان عامتان من اختبارات السلامة المباشرة: الاختبارات الضغطية Pressure-Based، وتقوم على نظرية نقطة الفقاعة Bubble Point Theory، وتُطبّق ضغطًا أو تفريغًا على أحد جانبي الغشاء وتراقب فقد الضغط أو إزاحة الهواء أو الماء؛ ومنها اختبار تحلّل الضغط، وتحلّل التفريغ، والتدفق الهوائي الانتشاري، وإزاحة الماء. والاختبارات المؤشّرية Marker-Based تستخدم جسيمًا أو جزيئًا مضافًا للتحقق من الإزالة مباشرة، شبه اختبار التحدّي.",
+   "evidence_kind": "quote",
+   "evidence": "The pressure-based tests are based on bubble point theory (as described in Appendix B) and involve applying a pressure or vacuum (i.e., negative pressure) to one side of a membrane barrier and monitoring for parameters such as pressure loss or the displacement of air or water in order to establish whether the membrane system is integral",
+   "source_ref": "كود 233 · Membrane Filtration Guidance Manual (EPA 815-R-06-009) — USEPA (نوفمبر 2005) · 4-1 · ص 4-1",
+   "href": "/encyclopedia/v15/ch11/"
+  },
+  {
+   "id": "V15.11.498",
+   "vol": "v15",
+   "chapter": "ch11",
+   "type": "number",
+   "front": "ثلاثة معايير أداء إلزامية: دقة ٣ ميكرومتر وحساسية وحدة يوميًا",
+   "back": "معايير الأداء لاختبار السلامة المباشر: الدقة Resolution: يجب أن يستجيب الاختبار لخلل في حدود 3 ميكرومتر أو أقل (40 CFR 141.719(b)(3)(ii)). الحساسية Sensitivity: يجب أن يتحقق الاختبار من قيمة إزالة لوغاريتمية LRV مساوية أو أكبر من رصيد الإزالة الممنوح للعملية (141.719(b)(3)(iii)). التكرار Frequency: لا يقل عن مرة كل يوم تشغيل للوحدة (141.719(b)(3)(vi)).",
+   "evidence_kind": "quote",
+   "evidence": "These criteria include requirements for resolution, sensitivity, and frequency (40 CFR 141.719(b)(3)): • Resolution: The direct integrity test must be applied in a manner such that a 3 µm breach contributes to the response from the test.",
+   "source_ref": "كود 233 · Membrane Filtration Guidance Manual (EPA 815-R-06-009) — USEPA (نوفمبر 2005) · 4-1 · ص 1-6",
+   "href": "/encyclopedia/v15/ch11/"
+  },
+  {
+   "id": "V15.11.501",
+   "vol": "v15",
+   "chapter": "ch11",
+   "type": "number",
+   "front": "معادلة ضغط الاختبار الأدنى: Ptest = 0.193·κ·σ·cosθ + BPmax",
+   "back": "لتحقيق دقة 3 ميكرومتر بالاختبارات الضغطية يجب أن يكون الضغط الصافي المطبّق كافيًا للتغلب على القوى الشعرية في ثقب قطره 3 ميكرومتر، وبالتالي أي خلل يسمح بمرور الحويصلات سيمرّر الهواء أثناء الاختبار. والضغط الأدنى يُحسب بالمعادلة 4.1: Ptest = (0.193 · κ · σ · cos θ) + BPmax، حيث Ptest الضغط الأدنى (psi)، وκ معامل تصحيح شكل المسام، وσ التوتر السطحي عند سطح تماس الهواء والسائل (داين/سم)، وθ زاوية تماس السائل مع الغشاء، وBPmax أقصى ضغط مرتد على النظام أثناء الاختبار، والثابت 0.193 يشمل قطر الخلل (3 ميكرومتر) وعوامل تحويل الوحدات.",
+   "evidence_kind": "quote",
+   "evidence": "The minimum applied test pressure necessary to achieve a resolution of 3 µm is calculated using Equation 4.1: Ptest = (0.193 • κ • σ • cos θ ) + BPmax",
+   "source_ref": "كود 233 · Membrane Filtration Guidance Manual (EPA 815-R-06-009) — USEPA (نوفمبر 2005) · 4-3 · ص 4-3",
+   "href": "/encyclopedia/v15/ch11/"
   },
   {
    "id": "V16.13.001",
