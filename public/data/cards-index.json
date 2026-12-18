@@ -1,7 +1,7 @@
 {
  "generated_from": "content/encyclopedia/*/*/cards.json",
- "head_sha": "a91ff88843704c38df629771e4088af28e035e09",
- "cards_hash": "7b10516fcd6681b5dd4893e49b08526ff6f13e7253d311bf7533d754a518d3c3",
+ "head_sha": "3d43cea409ece9a8f2b559cb6e6322f4d965a714",
+ "cards_hash": "d63c7e5d9bfc3f4d01e2ab01c7d7badd8689440cac6e1e10f21c5bf20433ec6f",
  "total": 11495,
  "parsed": 8013,
  "not_document": 2819,
@@ -28045,7 +28045,7 @@
    "source_kind": "gap"
   },
   {
-   "card_id": "V15.3.001",
+   "card_id": "V15.1.001",
    "volume": "v15",
    "chapter": "ch01",
    "source_ref": "كود 171 · USBR Desalting Handbook for Planners (3rd ed., 2003) · §7 · ص 156",
@@ -28058,7 +28058,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.3.002",
+   "card_id": "V15.1.002",
    "volume": "v15",
    "chapter": "ch01",
    "source_ref": "كود 171 · §7.2 · ص 137",
@@ -28071,7 +28071,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.3.003",
+   "card_id": "V15.1.003",
    "volume": "v15",
    "chapter": "ch01",
    "source_ref": "كود 171 · §2 · ص 18",
@@ -28084,7 +28084,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.3.004",
+   "card_id": "V15.1.004",
    "volume": "v15",
    "chapter": "ch01",
    "source_ref": "كود 171 · §4.10.5 · ص 97",
@@ -28097,7 +28097,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.3.005",
+   "card_id": "V15.1.005",
    "volume": "v15",
    "chapter": "ch01",
    "source_ref": "كود 171 · §4.10.5 · ص 97",
@@ -28110,7 +28110,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.3.006",
+   "card_id": "V15.1.006",
    "volume": "v15",
    "chapter": "ch01",
    "source_ref": "كود 171 · §4.10.5 · ص 97",
@@ -28123,7 +28123,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.3.007",
+   "card_id": "V15.1.007",
    "volume": "v15",
    "chapter": "ch01",
    "source_ref": "كود 171 · §4.10.3 · ص 91-92",
@@ -28136,7 +28136,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.3.008",
+   "card_id": "V15.1.008",
    "volume": "v15",
    "chapter": "ch01",
    "source_ref": "كود 172 · USBR Desalting and Water Treatment Membrane Manual (R-93-15، سبتمبر 1993) · §4 · ص 20",
@@ -28149,7 +28149,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.3.009",
+   "card_id": "V15.1.009",
    "volume": "v15",
    "chapter": "ch01",
    "source_ref": "كود 172 · USBR Desalting and Water Treatment Membrane Manual (R-93-15، سبتمبر 1993) · §4 · ص 20",
@@ -28162,7 +28162,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.3.010",
+   "card_id": "V15.1.010",
    "volume": "v15",
    "chapter": "ch01",
    "source_ref": "كود 172 · USBR Desalting and Water Treatment Membrane Manual (R-93-15، سبتمبر 1993) · §4.1 · ص 21",
@@ -28175,7 +28175,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.3.011",
+   "card_id": "V15.1.011",
    "volume": "v15",
    "chapter": "ch01",
    "source_ref": "كود 172 · USBR Desalting and Water Treatment Membrane Manual (R-93-15، سبتمبر 1993) · Table 4.1 · ص 21",
@@ -28188,7 +28188,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.3.012",
+   "card_id": "V15.1.012",
    "volume": "v15",
    "chapter": "ch01",
    "source_ref": "كود 172 · USBR Desalting and Water Treatment Membrane Manual (R-93-15، سبتمبر 1993) · §4.1 · ص 21",
@@ -28201,7 +28201,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.3.013",
+   "card_id": "V15.1.013",
    "volume": "v15",
    "chapter": "ch01",
    "source_ref": "كود 172 · USBR Desalting and Water Treatment Membrane Manual (R-93-15، سبتمبر 1993) · §4.1 · ص 21",
@@ -28214,7 +28214,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.4.001",
+   "card_id": "V15.2.001",
    "volume": "v15",
    "chapter": "ch02",
    "source_ref": "كود 171 · §4.10.6 · ص 98",
@@ -28227,7 +28227,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.4.002",
+   "card_id": "V15.2.002",
    "volume": "v15",
    "chapter": "ch02",
    "source_ref": "كود 171 · §4.10.6 · ص 98",
@@ -28240,7 +28240,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.4.003",
+   "card_id": "V15.2.003",
    "volume": "v15",
    "chapter": "ch02",
    "source_ref": "كود 171 · §4.8.3 · ص 164",
@@ -28253,7 +28253,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.4.004",
+   "card_id": "V15.2.004",
    "volume": "v15",
    "chapter": "ch02",
    "source_ref": "كود 171 · §4.8.3 · ص 164",
@@ -28266,7 +28266,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.5.001",
+   "card_id": "V15.3.001",
    "volume": "v15",
    "chapter": "ch03",
    "source_ref": "كود 171 · §4.10.5 · ص 95",
@@ -28279,7 +28279,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.5.002",
+   "card_id": "V15.3.002",
    "volume": "v15",
    "chapter": "ch03",
    "source_ref": "كود 171 · §4.10.5 · ص 95",
@@ -28292,7 +28292,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.5.003",
+   "card_id": "V15.3.003",
    "volume": "v15",
    "chapter": "ch03",
    "source_ref": "كود 171 · §4.10.4 · Table 4-9 · ص 94-95",
@@ -28305,7 +28305,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.7.001",
+   "card_id": "V15.4.001",
    "volume": "v15",
    "chapter": "ch04",
    "source_ref": "كود 171 · §4.5 · ص 61",
@@ -28318,7 +28318,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.7.002",
+   "card_id": "V15.4.002",
    "volume": "v15",
    "chapter": "ch04",
    "source_ref": "كود 171 · §7 · Table 7-7 · ص 163",
@@ -28331,7 +28331,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.7.003",
+   "card_id": "V15.4.003",
    "volume": "v15",
    "chapter": "ch04",
    "source_ref": "كود 171 · §4.5.1 · ص 61",
@@ -28344,7 +28344,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.8.001",
+   "card_id": "V15.5.001",
    "volume": "v15",
    "chapter": "ch05",
    "source_ref": "كود 171 · §4.4 · Table 4-1 · ص 59",
@@ -28357,7 +28357,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.8.002",
+   "card_id": "V15.5.002",
    "volume": "v15",
    "chapter": "ch05",
    "source_ref": "كود 171 · §4.4 · Table 4-1 · ص 59",
@@ -28396,7 +28396,59 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.10.001",
+   "card_id": "V15.6.001",
+   "volume": "v15",
+   "chapter": "ch06",
+   "source_ref": "كود 172 · USBR Desalting and Water Treatment Membrane Manual (R-93-15، سبتمبر 1993) · §5 · ص 29-30",
+   "printed_page_raw": "29–30",
+   "printed_page_kind": "page",
+   "code": "172",
+   "printed_page": "29-30",
+   "page_scheme": "section_page",
+   "parse_status": "parsed",
+   "unresolved_reason": ""
+  },
+  {
+   "card_id": "V15.6.002",
+   "volume": "v15",
+   "chapter": "ch06",
+   "source_ref": "كود 172 · USBR Desalting and Water Treatment Membrane Manual (R-93-15، سبتمبر 1993) · §5.1.1 · ص 30",
+   "printed_page_raw": "30",
+   "printed_page_kind": "page",
+   "code": "172",
+   "printed_page": "30",
+   "page_scheme": "book_page",
+   "parse_status": "parsed",
+   "unresolved_reason": ""
+  },
+  {
+   "card_id": "V15.6.003",
+   "volume": "v15",
+   "chapter": "ch06",
+   "source_ref": "كود 172 · USBR Desalting and Water Treatment Membrane Manual (R-93-15، سبتمبر 1993) · §5.1.1 · ص 30",
+   "printed_page_raw": "30",
+   "printed_page_kind": "page",
+   "code": "172",
+   "printed_page": "30",
+   "page_scheme": "book_page",
+   "parse_status": "parsed",
+   "unresolved_reason": ""
+  },
+  {
+   "card_id": "V15.6.004",
+   "volume": "v15",
+   "chapter": "ch06",
+   "source_ref": "كود 172 · USBR Desalting and Water Treatment Membrane Manual (R-93-15، سبتمبر 1993) · §5.1.1 · ص 30",
+   "printed_page_raw": "30",
+   "printed_page_kind": "page",
+   "code": "172",
+   "printed_page": "30",
+   "page_scheme": "book_page",
+   "parse_status": "parsed",
+   "unresolved_reason": ""
+  },
+  {
+   "card_id": "V15.7.001",
    "volume": "v15",
    "chapter": "ch07",
    "source_ref": "كود 171 · §7.5.2 · ص 147",
@@ -28409,7 +28461,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.10.002",
+   "card_id": "V15.7.002",
    "volume": "v15",
    "chapter": "ch07",
    "source_ref": "كود 171 · §7.5.2.2 · ص 148",
@@ -28422,7 +28474,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.10.003",
+   "card_id": "V15.7.003",
    "volume": "v15",
    "chapter": "ch07",
    "source_ref": "كود 171 · §7.5.2 · ص 147-149",
@@ -28435,7 +28487,7 @@
    "unresolved_reason": ""
   },
   {
-   "card_id": "V15.10.004",
+   "card_id": "V15.7.004",
    "volume": "v15",
    "chapter": "ch07",
    "source_ref": "حساب داخلي · من كود 171 §7 ص156 و§2 ص18",
@@ -36273,58 +36325,6 @@
    "page_scheme": "",
    "parse_status": "unresolved",
    "unresolved_reason": "unrecognized-shape:A"
-  },
-  {
-   "card_id": "V15.6.001",
-   "volume": "v15",
-   "chapter": "ch12",
-   "source_ref": "كود 172 · USBR Desalting and Water Treatment Membrane Manual (R-93-15، سبتمبر 1993) · §5 · ص 29-30",
-   "printed_page_raw": "29–30",
-   "printed_page_kind": "page",
-   "code": "172",
-   "printed_page": "29-30",
-   "page_scheme": "section_page",
-   "parse_status": "parsed",
-   "unresolved_reason": ""
-  },
-  {
-   "card_id": "V15.6.002",
-   "volume": "v15",
-   "chapter": "ch12",
-   "source_ref": "كود 172 · USBR Desalting and Water Treatment Membrane Manual (R-93-15، سبتمبر 1993) · §5.1.1 · ص 30",
-   "printed_page_raw": "30",
-   "printed_page_kind": "page",
-   "code": "172",
-   "printed_page": "30",
-   "page_scheme": "book_page",
-   "parse_status": "parsed",
-   "unresolved_reason": ""
-  },
-  {
-   "card_id": "V15.6.003",
-   "volume": "v15",
-   "chapter": "ch12",
-   "source_ref": "كود 172 · USBR Desalting and Water Treatment Membrane Manual (R-93-15، سبتمبر 1993) · §5.1.1 · ص 30",
-   "printed_page_raw": "30",
-   "printed_page_kind": "page",
-   "code": "172",
-   "printed_page": "30",
-   "page_scheme": "book_page",
-   "parse_status": "parsed",
-   "unresolved_reason": ""
-  },
-  {
-   "card_id": "V15.6.004",
-   "volume": "v15",
-   "chapter": "ch12",
-   "source_ref": "كود 172 · USBR Desalting and Water Treatment Membrane Manual (R-93-15، سبتمبر 1993) · §5.1.1 · ص 30",
-   "printed_page_raw": "30",
-   "printed_page_kind": "page",
-   "code": "172",
-   "printed_page": "30",
-   "page_scheme": "book_page",
-   "parse_status": "parsed",
-   "unresolved_reason": ""
   },
   {
    "card_id": "V16.1.001",
