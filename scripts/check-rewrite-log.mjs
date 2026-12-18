@@ -84,4 +84,5 @@ if (missing.length) {
   console.log(`RESULT: FAIL — ${missing.length} إعادة كتابة مش مسجّلة`);
   process.exit(1);
 }
+console.log(`تغطية: ${changed.length} بطاقة متغيّرة في ${BASE}..HEAD (100٪ من التغيير) · الشجرة كلها (${after.size} بطاقة) مش مقاسة — البوابة بتقارن كوميت واحد مش الشجرة`);
 console.log("RESULT: OK — كل إعادة كتابة في الكوميت ده مسجّلة");

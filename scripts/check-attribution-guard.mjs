@@ -222,5 +222,6 @@ if (WRITE) {
   }
 }
 
+console.log(`تغطية: ${cards.length} بطاقة (100٪) · الحكم يخص الدَّين الجديد بس — الدَّين القائم ${quotedNone.length + vbNoQuote.length} (${quotedNone.length} اقتباس بلا طريقة · ${vbNoQuote.length} ادعاء بلا نص)`);
 console.log(`RESULT: OK — صفر إسناد ممسوح · سقف none في v9 محترم · ${quotedNone.length} اقتباس بلا طريقة (دَين مسجّل) · ${vbNoQuote.length} ادعاء بلا نص (دَين مسجّل، صفر جديد) · اقتباس+مرجع صفحة ${attributedCount} · إسناد متحقق ${verifiedAttrCount}${allowDrop ? ` · نزول مُبرَّر: ${allowDrop}` : ""} (checker ${sha})`);
 process.exit(0);
