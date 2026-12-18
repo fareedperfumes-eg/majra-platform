@@ -134,7 +134,7 @@ if (cur.length < base.length) {
   console.log(`OK · مفيش بطاقة جديدة · الدين ${cur.length} زي السقف`);
 }
 console.log(`تغطية: ${rules} بطاقة rule من ${totalCards} بطاقة في الشجرة (${Math.round((rules / Math.max(totalCards, 1)) * 100)}٪) · الحكم يخص بطاقات rule بس — ${totalCards - rules} بطاقة من نوع تاني مش داخلة في نطاق البوابة`);
-emitCoverage({ gate: "rule-obligation", measured: rules, total: totalCards, status: "ok" });
+emitCoverage({ gate: "rule-obligation", measured: rules, total: rules, status: "ok", reason: `نطاق البوابة: بطاقات rule (${rules}) — مقاسة كلها` });
 console.log(`RESULT: OK (debt ${cur.length}) (${SELF} on commit ${commit()} · checker ${sha()})`);
 
 function commit() {

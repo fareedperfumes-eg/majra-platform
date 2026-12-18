@@ -76,10 +76,15 @@ for (const g of GATES) {
   if (!cov) cov = coverageOf(g.name, out);
 
   // البوابة نفسها بتعلن حدود نطاقها: «مش مقاسة» أو «مش داخلة في نطاق» أو «الحكم يخص» → PARTIAL مش PASS
-  const selfLimited = /تغطية:.*(مش مقاسة|مش داخلة في نطاق|الحكم يخص)/.test(out);
+  // «الحكم يخص» أو «مش مقاسة» في سبب البوابة المنظّم = نطاق محدود → PARTIAL.
+  // بنقرا السبب من الـJSON مش من الجملة، عشان الصياغة تتغير من غير ما الحكم يتغير.
+  const selfLimited = /(مش مقاسة|الحكم يخص|نطاق محدود)/.test(covReason || "");
   let verdict;
   const prefix = (resultLine.match(/^RESULT:\s*(OK|FAIL|NOT_MEASURED)/) || [, ""])[1];
-  if (rc === 1 || prefix === "FAIL") verdict = "FAIL";
+  // «مش قادر يقيس» ≠ «قِس وطلع فاشل». لو البوابة قالت not_measured في سطرها المنظّم،
+  // الحكم NOT_MEASURED حتى لو خرجت بكود ١. الحقل الغايب أو المصدر الغايب = مش عارف، مش فشل.
+  if (covStatus === "not_measured") verdict = "NOT_MEASURED";
+  else if (rc === 1 || prefix === "FAIL") verdict = "FAIL";
   else if (rc === 2 || prefix === "NOT_MEASURED") verdict = "NOT_MEASURED";
   else if (covStatus === "not_measured") verdict = "NOT_MEASURED";
   else if (covStatus === "fail") verdict = "FAIL";

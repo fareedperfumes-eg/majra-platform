@@ -424,10 +424,19 @@ def ref_pairs(card):
 def load_offsets():
     rows = list(csv.DictReader(open(OFFSETS, encoding="utf-8-sig")))
     by_code = {}
+    _annulled = 0
     for r in rows:
         code = (r.get("code") or "").strip()
+        # ١٨ ديسمبر ٢٠٢٦: الصف الملغي (invalid / «بلا ترقيم مطبوع») ممنوع يتستعمل في القياس.
+        # إزاحته مش صالحة، فاستخدامه بيقيس على صفحة غلط. الكود اللي كل صفوفه ملغاة بيبقى
+        # بلا صفوف → البطاقة بتتحسب «مش قابلة للقياس» بدل ما تطلع حمرا على صفحة غلط.
+        if (r.get("status") or "").strip() in ("invalid", "بلا ترقيم مطبوع"):
+            _annulled += 1
+            continue
         if code:
             by_code.setdefault(code, []).append(r)
+    if _annulled:
+        print(f"صفوف إزاحة ملغاة مستبعدة من القياس: {_annulled} (status=invalid أو بلا ترقيم مطبوع)")
     return by_code
 
 
@@ -1302,6 +1311,13 @@ def main(selftest=False):
         code = code_of(c)
         pg = printed_page(c)
         rows = by_code.get(code) or []
+        if not rows:
+            # الكود كله ملغي أو مش مسجّل في page-offsets: مفيش نظام إحداثيات نستشهد بيه،
+            # فالبطاقة «مش قابلة للقياس» — مش حمرا. الحمرا معناها «الاقتباس مش في الصفحة»،
+            # ومش معانا صفحة أصلًا.
+            not_measured += 1
+            _nm_by_code[code] = _nm_by_code.get(code, 0) + 1
+            continue
         # ترقيم «فصل-صفحة» (ص 4-71): الرقم الأول فصل، والتاني هو الصفحة المطبوعة.
         # صف الإزاحة بيتطابق على رقم الصفحة، وصف الفصل بيقول الإزاحة الصح للفصل ده.
         row = None
