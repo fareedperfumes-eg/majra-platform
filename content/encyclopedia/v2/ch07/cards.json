@@ -119,7 +119,7 @@
     },
     {
       "unit_id": "V2.7.012",
-      "type": "rule",
+      "type": "advisory",
       "title": "الأدوات التي تُنجز السلسلة — تعبئة المنخفضات",
       "body": "Wang and Liu fill sinks\nالعمق المسموح للتعبئة يُسجل مع النتيجة",
       "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -129,7 +129,7 @@
     },
     {
       "unit_id": "V2.7.013",
-      "type": "rule",
+      "type": "advisory",
       "title": "الأدوات التي تُنجز السلسلة — اتجاه الجريان والتراكم",
       "body": "r.watershed (GRASS)\nعتبة المساهمة تُحدد قبل التشغيل لا بعده",
       "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -139,7 +139,7 @@
     },
     {
       "unit_id": "V2.7.014",
-      "type": "rule",
+      "type": "advisory",
       "title": "الأدوات التي تُنجز السلسلة — ترتيب المجاري",
       "body": "r.stream.order (GRASS)\nطريقة الترتيب (Strahler أو Shreve) تُذكر",
       "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -149,7 +149,7 @@
     },
     {
       "unit_id": "V2.7.015",
-      "type": "rule",
+      "type": "advisory",
       "title": "الأدوات التي تُنجز السلسلة — حدود الأحواض",
       "body": "r.water.outlet أو Watershed basin\nنقطة المخرج تُثبت بإحداثياتها",
       "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -159,7 +159,7 @@
     },
     {
       "unit_id": "V2.7.016",
-      "type": "rule",
+      "type": "advisory",
       "title": "الأدوات التي تُنجز السلسلة — الميل",
       "body": "Slope (GDAL)\nالوحدة: نسبة أم درجة",
       "source_ref": "مؤلَّف · بلا مصدر مطبوع",
@@ -169,7 +169,7 @@
     },
     {
       "unit_id": "V2.7.017",
-      "type": "rule",
+      "type": "advisory",
       "title": "الأدوات التي تُنجز السلسلة — إحصاءات مناطقية",
       "body": "Zonal statistics\nالخلايا الحدودية تُحسب كاملة أو جزئية",
       "source_ref": "مؤلَّف · بلا مصدر مطبوع",
