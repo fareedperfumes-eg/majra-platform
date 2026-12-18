@@ -114,7 +114,9 @@
       "verified_by": "page_image",
       "moved_from": "v10/ch04",
       "moved_to": "v4/ch10",
-      "moved_on": "2026-12-12"
+      "moved_on": "2026-12-12",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 282: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V4.11.012",

@@ -410,7 +410,9 @@
         "image": "docs/quote-visual-evidence/v104-p473.jpg",
         "note": "كود ١٠٤ الجزء ٣ (إزاحة +447) ص ٤٧٣ (PDF ٢٦) مطبوعة ومقروءة بالعين. الجمل التلاتة متتالية: 5 percent و9 millimeters (3/8 inch) و100-millimeter (4-inch)."
       },
-      "verified_by": "page_image"
+      "verified_by": "page_image",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 104: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.6.048",
@@ -682,7 +684,9 @@
         "image": "docs/quote-visual-evidence/v104-p171.jpg",
         "note": "كود ١٠٤ (٣ أجزاء) — الجزء ١ إزاحة +33. ص ١٧١ (PDF ٢٠٤) مطبوعة ومقروءة بالعين: الجملتين متجاورتين وفيها 0.03 meter (0.1 foot). وجملة «This velocity may be obtained by increasing the diameter or length of the screen…» مطبوعة في ص ١٧٢ — الإحالة على الصفحتين والاقتباس من صفحة واحدة."
       },
-      "verified_by": "page_image"
+      "verified_by": "page_image",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 104: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.6.079",

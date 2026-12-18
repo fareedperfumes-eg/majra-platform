@@ -17,10 +17,12 @@
       "quote": "An aquifer test is a controlled field experiment made to determine the hydraulic properties of water-bearing and associated rocks.",
       "quote_verified_visual": {
         "page": "1",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.001.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.001.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.002",
@@ -33,9 +35,11 @@
       "quote_kind": "supporting",
       "quote_verified_visual": {
         "page": "3",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.006.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.006.jpg",
         "note": "صورة الصفحة في الشجرة؛ المقطع مقروء عليها بالعين."
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.003",
@@ -47,10 +51,12 @@
       "quote": "Aquifer tests require three phases as follows: DESIGN.",
       "quote_verified_visual": {
         "page": "2",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.003.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.003.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.004",
@@ -62,10 +68,12 @@
       "quote": "chart the progress made with artesian situations, wherein the discharging well fully penetrates a homogeneous isotropic aquifer of infinite areal extent and the discharge is changed in amount Q at time t=0.",
       "quote_verified_visual": {
         "page": "5",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.004.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.004.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.005",
@@ -77,10 +85,12 @@
       "quote": "DESIGN. This phase is probably the most important but least recognized aspect of aquifer tests.",
       "quote_verified_visual": {
         "page": "2",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.005.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.005.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.006",
@@ -92,10 +102,12 @@
       "quote": "At every test site the boundary conditions and hydraulic properties are unknown prior to testing; therefore, the analysis of the problem in the design phase contains uncertainties.",
       "quote_verified_visual": {
         "page": "3",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.006.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.006.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.007",
@@ -116,10 +128,12 @@
       "quote": "In the absence of any data, assume T=100,000 gpd per ft (gallons per day per foot) =13,000 ft² per day; artesian storage coefficient =1×10⁻⁶× aquifer thickness, in feet; specific yield = 0.20 in unconfined systems; conductivity to vertical flow =1.3 ft per day.",
       "quote_verified_visual": {
         "page": "8",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.008.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.008.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.009",
@@ -131,10 +145,12 @@
       "quote": "The importance of making the pretest site evaluation cannot be overstressed.",
       "quote_verified_visual": {
         "page": "8",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.009.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.009.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.010",
@@ -146,10 +162,12 @@
       "quote": "If it is to be pumped, the control well must be equipped with reliable power, pump, and discharge-control equipment.",
       "quote_verified_visual": {
         "page": "8",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.010.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.010.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.011",
@@ -161,10 +179,12 @@
       "quote": "Response of all wells to changing water stages should be tested by injecting a known volume of water into each well and measuring the subsequent decline of water level.",
       "quote_verified_visual": {
         "page": "8",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.011.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.011.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.012",
@@ -176,10 +196,12 @@
       "quote": "Estimates of transmissivity and storage coefficient should be made. Also, if leaky confining beds are suspected, leakage coefficients should be estimated.",
       "quote_verified_visual": {
         "page": "8",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.012.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.012.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.013",
@@ -191,10 +213,12 @@
       "quote": "To ignore such an evaluation is to invite failure of the test.",
       "quote_verified_visual": {
         "page": "8",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.013.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.013.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.014",
@@ -206,10 +230,12 @@
       "quote": "The water discharged must be conducted away from the control well so it cannot return to the aquifer during the test.",
       "quote_verified_visual": {
         "page": "8",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.014.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.014.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.015",
@@ -221,10 +247,12 @@
       "quote": "Information required in the design phase is as follows: A. The geologic and hydraulic setting of the flow system is known in sufficient detail so that the boundary conditions controlling flow are known explicitly. B. Response curves ... C. Equipment ... D. Available and (or) installed observation equipment will produce a definitive set of measurements",
       "quote_verified_visual": {
         "page": "2",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.015.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.015.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.016",
@@ -236,10 +264,12 @@
       "quote": "Normally, unless aquifer conditions are simple and uniform or are well known, such a test should be continued at a uniform rate for a minimum of 72 hours.",
       "quote_verified_visual": {
         "page": "300",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.016.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.016.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 104: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.017",
@@ -251,10 +281,12 @@
       "quote": "If the pumping test is to provide accurate values of both T and S, drawdowns must be observed over both the steep and flat parts of the type curve.",
       "quote_verified_visual": {
         "page": "10",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.017.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.017.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.018",
@@ -266,10 +298,12 @@
       "quote": "Many test configurations are rescued from failure by the simple expedient of drilling only one observation well at a key point in the system.",
       "quote_verified_visual": {
         "page": "10",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.018.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.018.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.019",
@@ -281,10 +315,12 @@
       "quote": "From the Theis type curve, we find the time scale is proportional to r². To produce a detectable drawdown of 0.01 foot 2 minutes after pumping starts, the time scale should be shifted about two orders of magnitude to the right in figure 2.",
       "quote_verified_visual": {
         "page": "10",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.019.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.019.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.020",
@@ -296,10 +332,12 @@
       "quote": "Where several wells are available, predicted response should be plotted as t/r² or r²/t for all wells on one sheet of graph paper.",
       "quote_verified_visual": {
         "page": "10",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.020.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.020.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.021",
@@ -311,10 +349,12 @@
       "quote": "Artesian or confined systems are generally more amenable to testing than unconfined systems.",
       "quote_verified_visual": {
         "page": "10",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.021.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.021.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.022",
@@ -326,10 +366,12 @@
       "quote": "vertical flow components in unconfined aquifers significantly affect response when t<5bS/K_z, in the region 0<r/b<0.2",
       "quote_verified_visual": {
         "page": "11",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.022.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.022.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.023",
@@ -341,10 +383,12 @@
       "quote": "For b=100 feet, S=0.2, and K_z=10 feet per day, we find response is affected by vertical flow for as long as t=5×100×0.2/10=10 days near the pumped well.",
       "quote_verified_visual": {
         "page": "11",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.023.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.023.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.024",
@@ -366,10 +410,12 @@
       "quote": "1. Control-well discharge (±10 percent). 2. Depth to water in wells below measuring point (±0.01 ft). 3. Distance from control well to each observation well (±0.5 percent). 4. Synchronous time (±1 percent of time since control effected).",
       "quote_verified_visual": {
         "page": "11",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.025.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.025.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.026",
@@ -391,10 +437,12 @@
       "quote": "Measurements made before the test will identify the extent to which such effects control the depth to water at the test site.",
       "quote_verified_visual": {
         "page": "16",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.027.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.027.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.028",
@@ -406,10 +454,12 @@
       "quote": "Depth to water in all wells should be measured with sufficient frequency that each logarithmic cycle in time on the data plots contains at least 10 data points spread through the cycle.",
       "quote_verified_visual": {
         "page": "16",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.028.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.028.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.029",
@@ -421,10 +471,12 @@
       "quote": "Depth to water in all wells should be measured with sufficient frequency that each logarithmic cycle in time on the data plots contains at least 10 data points spread through the cycle.",
       "quote_verified_visual": {
         "page": "16",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.029.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.029.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.030",
@@ -436,10 +488,12 @@
       "quote": "Pretest observations are compared with records of barometric pressure to find whether corrections are needed.",
       "quote_verified_visual": {
         "page": "17",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.030.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.030.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.031",
@@ -451,10 +505,12 @@
       "quote": "The measuring point at each observation well is a reference point, and as such, should be stable. More than one observer is generally employed on pumping tests, and unless measuring points are clearly marked on the casing or other firm structure, each observer is likely to find his own.",
       "quote_verified_visual": {
         "page": "15",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.031.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.031.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.032",
@@ -466,10 +522,12 @@
       "quote": "Significant effects due to nearby wells can ordinarily be removed from the data with accuracy if the on-off times of the wells are monitored before and during the test.",
       "quote_verified_visual": {
         "page": "16",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.032.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.032.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.033",
@@ -481,10 +539,12 @@
       "quote": "1. Control-well discharge (±10 percent).",
       "quote_verified_visual": {
         "page": "11",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.033.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.033.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.034",
@@ -496,10 +556,12 @@
       "quote": "The discharge rate should never be allowed to vary more than ±10 percent, if practicable, because such variations produce aberrations in drawdowns that are difficult to treat in data analysis.",
       "quote_verified_visual": {
         "page": "17",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.034.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.034.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.035",
@@ -511,10 +573,12 @@
       "quote": "Pumps powered by electric motors produce the most constant discharge. Engines, even though equipped with automatic speed control, produce discharge varying as much as 25-50 percent between day and night.",
       "quote_verified_visual": {
         "page": "16",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.035.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.035.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.036",
@@ -536,10 +600,12 @@
       "quote": "Output from electrically driven equipment nominally requires measurement, and possibly adjustment, at 5, 10, 20, 30, 60, 120, 240, 480, 720, and 1,440 minutes after the pump is started and daily thereafter.",
       "quote_verified_visual": {
         "page": "16",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.037.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.037.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.038",
@@ -551,10 +617,12 @@
       "quote": "If the test requires a step change in discharge, a valve in the discharge line is partly closed before starting the pump.",
       "quote_verified_visual": {
         "page": "16",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.038.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.038.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.039",
@@ -566,10 +634,12 @@
       "quote": "Where there is doubt about control of discharge, the observer should continuously monitor the test until experience indicates drift rates; then measurement frequency can be established accordingly.",
       "quote_verified_visual": {
         "page": "17",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.039.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.039.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.040",
@@ -581,10 +651,12 @@
       "quote": "Therefore it is good practice to install a reliable gage, one that has recently been calibrated, prior to the test.",
       "quote_verified_visual": {
         "page": "15",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.040.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.040.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.041",
@@ -596,10 +668,12 @@
       "quote": "Rearranging equations 1 and 2 there follows: s = [Q/(4πT)] W(u) (3)",
       "quote_verified_visual": {
         "page": "4",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.041.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.041.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.042",
@@ -611,10 +685,12 @@
       "quote": "Graphical analysis of drawdown is centered around a type curve-here a curve of u versus W (u)-plotted on log paper.",
       "quote_verified_visual": {
         "page": "4",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.042.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.042.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.043",
@@ -627,10 +703,12 @@
       "quote": "Graphical analysis of drawdown is centered around a type curve-here a curve of u versus W (u)-plotted on log paper.",
       "quote_verified_visual": {
         "page": "4",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.043.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.043.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.044",
@@ -642,10 +720,12 @@
       "quote": "Thus a general form of equation 1 may be written as follows: s = Q/σT f(r²S/Tt, α, β, ...) (5) where the constant C and the function f are dependent on the shape of the aquifer and on the distribution and nature of hydraulic coefficients of the rocks.",
       "quote_verified_visual": {
         "page": "4",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.044.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.044.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.045",
@@ -667,10 +747,12 @@
       "quote": "Many descriptions of data analysis have stressed the use of special types of graph paper, intercepts, and asymptotic forms of each type curve. In the writer's experience, none of these techniques enhances the hydraulic data obtained.",
       "quote_verified_visual": {
         "page": "4",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.046.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.046.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.047",
@@ -682,10 +764,12 @@
       "quote": "If the pumping test is to provide accurate values of both T and S, drawdowns must be observed over both the steep and flat parts of the type curve.",
       "quote_verified_visual": {
         "page": "10",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.047.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.047.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.048",
@@ -697,10 +781,12 @@
       "quote": "It is easily seen that if the Theis type curve is applied to data without discrimination, errors in T may easily be as much as an order of magnitude, while the computed value of S can be in greater error if the confining beds are permeable.",
       "quote_verified_visual": {
         "page": "19",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.048.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.048.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.049",
@@ -712,10 +798,12 @@
       "quote": "When the value of u in equation 9-8 is less than 0.01 (i.e., when r²/t becomes very small), the terms following the first two terms of the series equation for W(u) may be neglected",
       "quote_verified_visual": {
         "page": "249",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.049.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.049.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 104: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.050",
@@ -727,10 +815,12 @@
       "quote": "s = (2.303Q/4πT)(log 2.25Tt/r²S)",
       "quote_verified_visual": {
         "page": "250",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.050.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.050.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 104: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.051",
@@ -745,7 +835,9 @@
         "note": "كود ١٠٤ الجزء ٢ (إزاحة +207) ص ٢٥٠ (PDF ٤٣) مطبوعة ومقروءة بالعين. المعادلة مطبوعة كسرًا رأسيًا «T = 2.303Q على 2πΔs» وكتبتها سطرًا واحدًا بنفس الأرقام والرموز. وجملة «the straight-line portion…» من نفس الصفحة."
       },
       "verified_by": "page_image",
-      "quote_kind": "original"
+      "quote_kind": "original",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 104: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.052",
@@ -757,10 +849,12 @@
       "quote": "T = 2.303Q / 2πΔs",
       "quote_verified_visual": {
         "page": "250",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.052.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.052.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 104: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.053",
@@ -772,10 +866,12 @@
       "quote": "S = 2.25Tt / r₀²",
       "quote_verified_visual": {
         "page": "250",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.053.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.053.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 104: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.054",
@@ -787,10 +883,12 @@
       "quote": "Q = 1210 gal/min = 161.8 ft³/min · Δs = 1.90 − 1.0 = 0.90 · T₁ = 29.65/0.90 = 33.0 ft²/min · AVG. T = 33.3 ft²/min · Average S = 0.056",
       "quote_verified_visual": {
         "page": "247",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.054.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.054.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 104: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.055",
@@ -802,10 +900,12 @@
       "quote": "Q = 1210 gal/min = 161.8 ft³/min · Δs = 2.17 − 0.33 = 1.84 ft · r₀ = 1510 ft · T = 372.6/2π × 1.84 = 32.2 ft²/min · S = 2.25Tt/r₀² = 0.065",
       "quote_verified_visual": {
         "page": "248",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.055.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.055.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 104: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.056",
@@ -829,9 +929,11 @@
       "quote_kind": "supporting",
       "quote_verified_visual": {
         "page": "35",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.057.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.057.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ المقطع ظاهر عليها."
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 57: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.058",
@@ -844,9 +946,11 @@
       "quote_kind": "supporting-partial",
       "quote_verified_visual": {
         "page": "35",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.058.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.058.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ المقطع ظاهر عليها."
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 57: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.059",
@@ -859,9 +963,11 @@
       "quote_kind": "supporting",
       "quote_verified_visual": {
         "page": "35",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.059.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.059.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ المقطع ظاهر عليها."
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 57: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.060",
@@ -873,10 +979,12 @@
       "quote": "Gunther Thiem is credited with first developing, in 1906, the response equation for steady radial flow (Ferris and others, 1962). The Thiem formula endured as the analytical equation for aquifer-test analysis for about 30 years.",
       "quote_verified_visual": {
         "page": "5",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.060.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.060.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.061",
@@ -889,10 +997,12 @@
       "quote": "The Thiem formula endured as the analytical equation for aquifer-test analysis for about 30 years. The Theis (1935) equation represents a highly significant improvement in the technology of ground-water flow because an effective mathematical description of nonsteady ground-water flow accounting for storage was introduced.",
       "quote_verified_visual": {
         "page": "5",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.061.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.061.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.062",
@@ -923,9 +1033,11 @@
       "quote_kind": "original",
       "quote_verified_visual": {
         "page": "35",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.064.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.064.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ المقطع ظاهر عليها."
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 57: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.065",
@@ -937,10 +1049,12 @@
       "quote": "Prior to 1946, equations were based on the assumption that confining beds above and below the aquifer had zero hydraulic conductivity. Jacob (1946) changed that by introducing the steady-flow equation for a “leaky” aquifer, an aquifer in which one or both of the confining beds are significantly permeable.",
       "quote_verified_visual": {
         "page": "5",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.065.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.065.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.066",
@@ -952,10 +1066,12 @@
       "quote": "Hantush and Jacob (1955) advanced a solution for nonsteady flow in the leaky aquifer",
       "quote_verified_visual": {
         "page": "5",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.066.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.066.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.067",
@@ -967,10 +1083,12 @@
       "quote": "Hantush (1960) presented equations for nonsteady contributions from both the upper and lower confining beds of an artesian aquifer.",
       "quote_verified_visual": {
         "page": "6",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.067.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.067.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.068",
@@ -982,10 +1100,12 @@
       "quote": "The curve β=0 is for nonleaky artesian aquifers and is identical with the Theis type curve.",
       "quote_verified_visual": {
         "page": "17",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.068.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.068.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.069",
@@ -1025,10 +1145,12 @@
       "quote": "In unconfined aquifers, delayed drainage may cause the plot of s versus t on log-log paper to appear similar to data plotted from a leaky aquifer. In extreme cases of delayed drainage, several weeks of pumping may be required to differentiate between the two conditions",
       "quote_verified_visual": {
         "page": "268",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.072.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.072.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ المقطع ظاهر عليها."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 104: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.073",
@@ -1040,10 +1162,12 @@
       "quote": "Where the water level is shallow and clean water is readily available, water injection or bailing is often the easiest method.",
       "quote_verified_visual": {
         "page": "367",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.073.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.073.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 104: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.074",
@@ -1055,10 +1179,12 @@
       "quote": "Causing a rapid rise by displacing water in the well by dropping a pipe or weight or injecting air may be preferable at remote sites where clean water may not be readily available.",
       "quote_verified_visual": {
         "page": "367",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.074.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.074.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 104: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.075",
@@ -1070,10 +1196,12 @@
       "quote": "Prior to introducing the slug, the well bore or test cavity needs to be as clean as possible to remove anything that will impede movement of water from the cavity to the surrounding aquifer material. The cavity length and diameter need to be recorded as accurately as possible. The static water level should then be carefully measured and recorded. Water-level measurements must begin immediately following introduction of the slug.",
       "quote_verified_visual": {
         "page": "367",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.075.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.075.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 104: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.076",
@@ -1085,10 +1213,12 @@
       "quote": "However, the most reliable method is to use a pressure transducer connected to an automatic data logger. This method permits much more frequent and precise measurements and leads to greater reliability of estimates of hydraulic conductivity.",
       "quote_verified_visual": {
         "page": "367",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.076.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.076.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 104: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.077",
@@ -1100,10 +1230,12 @@
       "quote": "These methods include Hvorslev (1951), Bouwer and Rice (1989), and Cooper, Bredehoeft, and Papadopulos (1967).",
       "quote_verified_visual": {
         "page": "367",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.077.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.077.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 104: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.078",
@@ -1115,10 +1247,12 @@
       "quote": "Plotting this field data on a semi-log graph (with [H-h]/[H-H₀] on the y axis as a log scale) should approximate a straight line (figure 10-17b). At the point where (H-h)/(H-H₀) = 0.37, the corresponding time value on the x axis is equal to T₀, which is defined by Hvorslev as the basic time lag",
       "quote_verified_visual": {
         "page": "368",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.078.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.078.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 104: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.079",
@@ -1139,10 +1273,12 @@
       "quote": "It neglects wellbore storage and thus may not be as accurate where a gravel pack is present.",
       "quote_verified_visual": {
         "page": "367",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.080.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.080.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 104: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.081",
@@ -1155,10 +1291,12 @@
       "quote": "Usually the tests are started at a low step, such as 25 percent of design capacity, and increased in three or four incremental steps, such as 50, 75, 100, and 125 percent of capacity.",
       "quote_verified_visual": {
         "page": "299",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.081.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.081.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 104: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.082",
@@ -1170,10 +1308,12 @@
       "quote": "The first step is continued until the water level reaches approximate stabilization. This usually is reached within a period ranging from 1 to 4 hours. Subsequent steps are run for the same length of time as the first.",
       "quote_verified_visual": {
         "page": "299",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.082.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.082.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 104: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.083",
@@ -1185,10 +1325,12 @@
       "quote": "Step tests are used principally to determine the comparative specific capacity (i.e., yield versus drawdown, of a well at different rates of discharge).",
       "quote_verified_visual": {
         "page": "299",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.083.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.083.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 104: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.084",
@@ -1210,10 +1352,12 @@
       "quote": "Analyses of data from step tests of discharging wells have been used by Jacob (1947) and Rorabaugh (1953) to determine the efficiency of wells.",
       "quote_verified_visual": {
         "page": "299",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.085.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.085.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 104: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.086",
@@ -1227,9 +1371,11 @@
       "quote_kind": "supporting",
       "quote_verified_visual": {
         "page": "272",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.086.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.086.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ المقطع ظاهر عليها."
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 104: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.087",
@@ -1241,10 +1387,12 @@
       "quote": "Ideally, a recovery period should follow each step, but the costs of such a procedure often cannot be justified.",
       "quote_verified_visual": {
         "page": "299",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.087.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.087.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 104: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.088",
@@ -1257,9 +1405,11 @@
       "quote_kind": "supporting-partial",
       "quote_verified_visual": {
         "page": "272",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.088.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.088.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ المقطع ظاهر عليها."
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 104: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.089",
@@ -1271,10 +1421,12 @@
       "quote": "The first step is to plot observed depths to water and discharge as a function of time for each observation point.",
       "quote_verified_visual": {
         "page": "17",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.089.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.089.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.090",
@@ -1286,10 +1438,12 @@
       "quote": "Jacob’s corrections for dewatering apply only if flow is predominantly radial.",
       "quote_verified_visual": {
         "page": "17",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.090.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.090.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.091",
@@ -1301,10 +1455,12 @@
       "quote": "The value of S is determined by adjusting S′ as follows: S = (b − s)S′/b (10) where s is the approximate drawdown at the geometric mean radius of all observation wells at the end of pumping.",
       "quote_verified_visual": {
         "page": "17",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.091.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.091.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.092",
@@ -1317,9 +1473,11 @@
       "quote_kind": "supporting",
       "quote_verified_visual": {
         "page": "19",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.048.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.048.jpg",
         "note": "صورة الصفحة في الشجرة؛ المقطع مقروء عليها بالعين."
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.093",
@@ -1331,10 +1489,12 @@
       "quote": "Therefore they should not be relied on to produce exact adjustment where vertical flow components are dominant, such as near a partially penetrating pumping well or at early times in unconfined systems.",
       "quote_verified_visual": {
         "page": "17",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.093.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.093.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.094",
@@ -1347,9 +1507,11 @@
       "quote_kind": "supporting",
       "quote_verified_visual": {
         "page": "21",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.094.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.094.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ المقطع ظاهر عليها."
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.095",
@@ -1362,9 +1524,11 @@
       "quote_kind": "supporting",
       "quote_verified_visual": {
         "page": "23",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.095.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.095.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ المقطع ظاهر عليها."
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.096",
@@ -1376,10 +1540,12 @@
       "quote": "Notes are made on the resulting hydrographs to indicate sources of aberrations in depth to water, and those which might be adjusted are identified.",
       "quote_verified_visual": {
         "page": "17",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.096.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.096.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ الاقتباس ظاهر عليها حرفيًا."
       },
-      "quote_kind": "supporting"
+      "quote_kind": "supporting",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.097",
@@ -1391,10 +1557,12 @@
       "verified_by": "page_image",
       "quote_verified_visual": {
         "page": "3",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.006.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.006.jpg",
         "note": "الاقتباس جزء من جملة ص٣؛ الصورة هي نفس صورة الصفحة (V9.5.006.jpg) — الصورة المرسلة باسم البطاقة كانت ص٢ وهي غلط."
       },
-      "quote_kind": "original"
+      "quote_kind": "original",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.098",
@@ -1438,9 +1606,11 @@
       "quote_kind": "original",
       "quote_verified_visual": {
         "page": "23",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.101.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.101.jpg",
         "note": "الصفحة مطبوعة ومقروءة بالعين على صورة الصفحة في الشجرة؛ المقطع ظاهر عليها."
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 55: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.102",
@@ -1538,9 +1708,11 @@
       "quote_kind": "original",
       "quote_verified_visual": {
         "page": "35",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.064.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.064.jpg",
         "note": "ص٣٥ من كود ٥٧ — الصفحة نفسها اللي عليها المقطع، مقروءة بالعين."
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 57: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.5.111",
@@ -1553,9 +1725,11 @@
       "quote_kind": "original",
       "quote_verified_visual": {
         "page": "268",
-        "image": "public/quote-visual-evidence/v9-ch05/V9.5.072.jpg",
+        "image": "docs/quote-visual-evidence/hidden/v9-ch05/V9.5.072.jpg",
         "note": "ص٢٦٨ — هيدر «268 · GROUND WATER MANUAL» مقروء بالعين؛ الفقرة في وسط الصفحة بعد أرقام المثال T=23.4 ft²/min وS=0.004، وقبل «9-9 Constant Drawdown Solutions»."
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 104: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     }
   ]
 }

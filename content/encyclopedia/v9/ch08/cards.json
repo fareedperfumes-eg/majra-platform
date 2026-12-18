@@ -346,7 +346,9 @@
         "page": "30",
         "image": "docs/quote-visual-evidence/V9.8.033-p30.png",
         "note": "ص٣٠ على الرندر: «LR = leaching requirement in percent» · «ECiw = electrical conductivity of irrigation water … in millimhos per centimeter» · «ECdw = electrical conductivity of drainage water in mmho/cm». الطبقة النصية لكود ٧٨ ملزوقة الكلمات (leachingrequirementin percent) فالبوابة مش شايفاها."
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 78: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.8.034",
@@ -551,7 +553,9 @@
         "page": "30",
         "image": "docs/quote-visual-evidence/V9.8.054-p30.png",
         "note": "ص٣٠ على الرندر: «For planning purposes, the leaching requirement may be determined from the equation» + المعادلة LR = ECiw/ECdw × 100. الطبقة النصية لكود ٧٨ ملزوقة الكلمات."
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 78: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.8.055",
@@ -565,7 +569,9 @@
         "page": "34",
         "image": "docs/quote-visual-evidence/v9-p034.jpg",
         "note": "ص ٣٤ المطبوعة (PDF ٥٣) من كود ٧٨ (USBR Drainage Manual 1978, M-0325) مقروءة بالعين على رندر ١٥٠dpi. المعادلة المطبوعة سطر واحد فيه الـ24٪ والـ105، والسطر اللي بعده فيه 105-80=25 — متجاورين، مفيش «…»."
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 78: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.8.056",
@@ -579,7 +585,9 @@
         "page": "30",
         "image": "docs/quote-visual-evidence/V9.8.056-p30.png",
         "note": "ص٣٠ على الرندر، تحت تعريفات المعادلة: «The value for ECdw is determined from the relative salt tolerance of the least salt-tolerant crop to be grown in the area.»"
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 78: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.8.057",

@@ -52,7 +52,9 @@
         "page": "8",
         "image": "docs/quote-visual-evidence/V9.10.005-p8.png",
         "note": "ص٨ على الرندر، بند 1–7 Drainage Nomenclature: «Drains may be either surface or subsurface, open or pipe, constructed concurrently with project development or deferred. They sometimes consist of wells (recharge, relief, or pumped) and may fall within various functional classifications.»"
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 78: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.10.006",
@@ -116,7 +118,9 @@
         "page": "30",
         "image": "docs/quote-visual-evidence/V9.10.012-p30.png",
         "note": "ص٣٠ على الرندر: جملة ECdw نفسها + «Except for some specialty crops, a 25-percent yield reduction for the least salt-tolerant principal crop can be used.»"
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 78: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.10.013",
@@ -162,7 +166,9 @@
         "page": "31",
         "image": "docs/quote-visual-evidence/V9.10.017-p31.png",
         "note": "ص٣١ على الرندر: شكل 2–5 «Salt tolerance for field, vegetable, and forage crops» والدليل بأربع فئات: no yield · 10 · 25 · 50 percent."
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 78: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.10.018",
@@ -642,7 +648,9 @@
         "image": "docs/quote-visual-evidence/v104-p575.jpg",
         "note": "كود ١٠٤ الجزء ٣ (إزاحة +447) ص ٥٧٥ (PDF ١٢٨) مطبوعة ومقروءة بالعين: «as much as 50 percent». جملة التناسب العكسي مع التوصيلية مطبوعة في ص ٥٧٣ (PDF ١٢٦) — صفحتان في الإحالة، والاقتباس من صفحة واحدة."
       },
-      "verified_by": "page_image"
+      "verified_by": "page_image",
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 104: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.10.073",
@@ -1117,7 +1125,9 @@
         "page": "82",
         "image": "docs/quote-visual-evidence/V9.10.126-p82.png",
         "note": "ص٨٢ على الرندر، شكل 3–11: «Assume R = 500 x r for most cases.» — الصيغة K نفسها مرسومة في الشكل، فمش مقتبسة كنص."
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 78: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.10.127",
@@ -1228,7 +1238,9 @@
         "page": "112",
         "image": "docs/quote-visual-evidence/V9.10.139-p112.png",
         "note": "ص١١٢ على الرندر: «This seal should be a minimum of 0.6 meter (2 feet) thick vertically when grout is used and a minimum of 1.5 meters (5 feet) thick when the bentonite-soil mixture is used.»"
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 78: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.10.140",
@@ -1274,7 +1286,9 @@
         "page": "148",
         "image": "docs/quote-visual-evidence/V9.10.144-p148.png",
         "note": "ص١٤٨ على الرندر، بند 5–3 Background of the Method: الجملتين موجودتين حرفيًا. الجملة اللي بينهم (year-round cropping) كانت متشالة بدون علامة، فاتحطّ «…» مكانها."
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 78: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.10.145",
@@ -1304,7 +1318,9 @@
         "page": "155",
         "image": "docs/quote-visual-evidence/V9.10.147-p155.png",
         "note": "ص١٥٥ على الرندر: «These curves were developed for an effective drain radius, r, of 0.18 meter (0.6 foot) and should cover most pipe drain conditions…»"
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 78: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.10.148",
@@ -1350,7 +1366,9 @@
         "page": "171",
         "image": "docs/quote-visual-evidence/V9.10.152-p171.png",
         "note": "ص١٧١ على الرندر: «Using Donnan's formula: L2 = (4)(3.05)(1.49)/0.0009 = 20,200 m2 (217,000 ft2) and L = 142 meters (466 feet)» — كل الأرقام مطابقة."
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 78: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.10.153",
@@ -1388,7 +1406,9 @@
         "page": "175",
         "image": "docs/quote-visual-evidence/V9.10.156-p175.png",
         "note": "ص١٧٥ على الرندر، بند 5–14 Introduction: الجملتين حرفيتين، والاختصار معلَّم بـ«…»."
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 78: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.10.157",
@@ -1418,7 +1438,9 @@
         "page": "186",
         "image": "docs/quote-visual-evidence/V9.10.159-p186.png",
         "note": "ص١٨٦ على الرندر: «The size of the first drain should be designed to handle all deep percolating water between the upper edge of the field plus normal flow from the downslope side—or about 1.5 times as much as a normal spaced drain.» — الطبقة النصية بتقراها «fast drain» و«deeppercalatingwater»."
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 78: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.10.160",
@@ -1432,7 +1454,9 @@
         "page": "192",
         "image": "docs/quote-visual-evidence/V9.10.160-p192.png",
         "note": "ص١٩٢ على الرندر: نطاقات السرعة 0.2–0.3 · 0.5–0.6 · 0.8 م/ث (0.75–1.0 · 1.5–2.0 · 2.5 قدم/ث) مطابقة."
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 78: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.10.161",
@@ -1470,7 +1494,9 @@
         "page": "200",
         "image": "docs/quote-visual-evidence/V9.10.164-p200.png",
         "note": "ص٢٠٠ على الرندر، جدول (b) Drops and Chutes: 0–0.6 · 0.3–1.5 · 1.5 and over — مطابقة."
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 78: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.10.165",
@@ -1492,7 +1518,9 @@
         "page": "205",
         "image": "docs/quote-visual-evidence/V9.10.166-p205.png",
         "note": "ص٢٠٥ على الرندر: 38°C (100°F) · ساعتين · 17°C (30°F)/ساعة · 5°C (40°F) · 6.5% اختبار غليان ٥ ساعات · تجفيف ٣٠ يومًا — كلها مطابقة."
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 78: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.10.167",
@@ -1522,7 +1550,9 @@
         "page": "213",
         "image": "docs/quote-visual-evidence/V9.10.169-p213.png",
         "note": "ص٢١٣ على الرندر: «From borings taken about every 180 meters (600 feet)…» و«The gradation requirements should not be changed…»"
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 78: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.10.170",
@@ -1561,7 +1591,9 @@
         "page": "243",
         "image": "docs/quote-visual-evidence/V9.10.173-p243.png",
         "note": "ص٢٤٣ على الرندر، جدول Known: 259 هكتار (640 فدان) · L=183 م (600 قدم) · K=0.37 م/يوم (1.2 قدم) · d'=5.5 م (18 قدم) · y₀=1.5 م (5 قدم) · D'=6.25 م (20.5 قدم) — كلها مطابقة."
-      }
+      },
+      "visual_hidden": true,
+      "visual_hidden_reason": "مخفي من الموقع العام: ترخيص المصدر مش صريح بالسماح بإعادة النشر (كود 78: «unknown (مفيش أي جملة حقوق)») — الصورة باقية في الشجرة كدليل، ومش بتُنشر"
     },
     {
       "unit_id": "V9.10.174",
