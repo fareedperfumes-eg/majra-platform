@@ -122,7 +122,9 @@ for (const dir of vols) {
         practiceSeen.add(c.unit_id);
         practiceCount += 1;
       }
-      if (c.type === "advisory" && c.source_ref) fail(`${where}: advisory معاها source_ref`);
+      // القاعدة كانت تمنع advisory + source_ref؛ اتشالت ١٨ ديسمبر ٢٠٢٦ لأن attribution-guard
+      // بيغطي الخطر الحقيقي (المصدر بيسند البطاقة ولا لأ)، ومنع التركيب بيمنع حالة مشروعة:
+      // «BS EN 806-3 بيوصي بـ٠٫٦–٢٫٠ م/ث» إرشاد ومصدره معروف.
       // جسم فاضي مسموح بس لو البطاقة شكل (figure) — ٨٥ بطاقة في الموسوعة كده.
       if (!c.body && !c.figure) fail(`${where}: جسم فاضي ومفيش شكل`);
       const rt = resolveCardType(c.type);
