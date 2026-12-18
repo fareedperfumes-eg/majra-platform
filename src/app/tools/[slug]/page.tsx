@@ -30,6 +30,9 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
         <p className="mt-2 text-[12px] text-muted">
           <a href={full} className="link-underline">افتح الأداة في صفحة كاملة</a>
         </p>
+        <p className="mt-2 max-w-3xl rounded-md border border-dashed px-3 py-2 text-[12px] leading-7 text-muted">
+          بيانات الأسئلة جوّه الأداة دي من النسخة القديمة للمنصة، ومش متزامنة مع الموسوعة. الأداة شغالة على بياناتها الأصلية زي ما كانت.
+        </p>
       </header>
       <LegacyFrame src={full} title={tool.title} minHeight={760} />
     </article>
