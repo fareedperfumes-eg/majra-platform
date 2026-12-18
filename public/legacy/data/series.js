@@ -26966,7 +26966,7 @@ window.SERIES = {
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-oc-s1-e1-3decfc1d.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -27435,7 +27435,7 @@ window.SERIES = {
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-oc-s1-e2-10751b46.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -27900,7 +27900,7 @@ window.SERIES = {
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-oc-s1-e3-93be7535.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -28578,7 +28578,7 @@ window.SERIES = {
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-oc-s1-e4-8d003f78.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -29167,7 +29167,7 @@ window.SERIES = {
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-oc-s1-e5-dee78a88.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -29680,7 +29680,7 @@ window.SERIES = {
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-oc-s1-e6-a7f65ddf.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -30301,7 +30301,7 @@ window.SERIES = {
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-oc-s1-e7-fa2eb86d.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -30753,7 +30753,7 @@ window.SERIES = {
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-oc-s1-e8-a889140a.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -31182,7 +31182,7 @@ window.SERIES = {
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-oc-s1-e9-79c112fe.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -31602,7 +31602,7 @@ window.SERIES = {
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-oc-s1-e10-8533c56a.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -31988,7 +31988,7 @@ window.SERIES = {
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-oc-s1-e11-262779a3.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -32337,7 +32337,7 @@ window.SERIES = {
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-oc-s1-e12-793f09ff.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -32717,7 +32717,7 @@ window.SERIES = {
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-oc-s1-e13-6eb8f670.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -33117,7 +33117,7 @@ window.SERIES = {
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-oc-s1-e14-418eefbc.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -33509,7 +33509,7 @@ window.SERIES = {
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-oc-s1-e15-0d5ed393.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -85103,7 +85103,7 @@ window.SERIES = {
      "poster": "https://github.com/fareedperfumes-eg/rafid/releases/download/thumbs-v2/majra-dr-s1-e1-f3127e1f.mp4.jpg",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-dr-s1-e1-f3127e1f.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -85674,7 +85674,7 @@ window.SERIES = {
      "poster": "https://github.com/fareedperfumes-eg/rafid/releases/download/thumbs-v2/majra-dr-s1-e2-5e87c2b8.mp4.jpg",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-dr-s1-e2-5e87c2b8.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -86049,7 +86049,7 @@ window.SERIES = {
      "poster": "https://github.com/fareedperfumes-eg/rafid/releases/download/thumbs-v2/majra-dr-s1-e3-8398e170.mp4.jpg",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-dr-s1-e3-8398e170.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -86439,7 +86439,7 @@ window.SERIES = {
      "poster": "https://github.com/fareedperfumes-eg/rafid/releases/download/thumbs-v2/majra-dr-s1-e4-abff0396.mp4.jpg",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-dr-s1-e4-abff0396.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -86860,7 +86860,7 @@ window.SERIES = {
      "poster": "https://github.com/fareedperfumes-eg/rafid/releases/download/thumbs-v2/majra-dr-s1-e5-e1a61bdf.mp4.jpg",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-dr-s1-e5-e1a61bdf.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -87200,7 +87200,7 @@ window.SERIES = {
      "poster": "https://github.com/fareedperfumes-eg/rafid/releases/download/thumbs-v2/majra-dr-s1-e6-f64fce34.mp4.jpg",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-dr-s1-e6-f64fce34.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -87712,7 +87712,7 @@ window.SERIES = {
      "poster": "https://github.com/fareedperfumes-eg/rafid/releases/download/thumbs-v2/majra-dr-s1-e7-8e1db457.mp4.jpg",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-dr-s1-e7-8e1db457.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -88097,7 +88097,7 @@ window.SERIES = {
      "poster": "https://github.com/fareedperfumes-eg/rafid/releases/download/thumbs-v2/majra-dr-s1-e8-666a0056.mp4.jpg",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-dr-s1-e8-666a0056.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -88535,7 +88535,7 @@ window.SERIES = {
      "poster": "https://github.com/fareedperfumes-eg/rafid/releases/download/thumbs-v2/majra-dr-s1-e9-4d6d6b5a.mp4.jpg",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-dr-s1-e9-4d6d6b5a.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -89077,7 +89077,7 @@ window.SERIES = {
      "poster": "https://github.com/fareedperfumes-eg/rafid/releases/download/thumbs-v2/majra-dr-s1-e10-6f9fbf59.mp4.jpg",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-dr-s1-e10-6f9fbf59.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -89603,7 +89603,7 @@ window.SERIES = {
      "poster": "https://github.com/fareedperfumes-eg/rafid/releases/download/thumbs-v2/majra-dr-s1-e11-3f3d7f13.mp4.jpg",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-dr-s1-e11-3f3d7f13.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -90220,7 +90220,7 @@ window.SERIES = {
      "poster": "https://github.com/fareedperfumes-eg/rafid/releases/download/thumbs-v2/majra-dr-s1-e12-7abd2fd9.mp4.jpg",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-dr-s1-e12-7abd2fd9.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -90841,7 +90841,7 @@ window.SERIES = {
      "poster": "https://github.com/fareedperfumes-eg/rafid/releases/download/thumbs-v2/majra-dr-s1-e13-45229141.mp4.jpg",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-dr-s1-e13-45229141.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -91288,7 +91288,7 @@ window.SERIES = {
      "poster": "https://github.com/fareedperfumes-eg/rafid/releases/download/thumbs-v2/majra-dr-s1-e14-dabc7da4.mp4.jpg",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-dr-s1-e14-dabc7da4.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -91842,7 +91842,7 @@ window.SERIES = {
      "poster": "https://github.com/fareedperfumes-eg/rafid/releases/download/thumbs-v2/majra-dr-s1-e15-a4a37e7c.mp4.jpg",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-dr-s1-e15-a4a37e7c.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [
@@ -92265,7 +92265,7 @@ window.SERIES = {
      "poster": "https://github.com/fareedperfumes-eg/rafid/releases/download/thumbs-v2/majra-dr-s1-e16-c2cb900d.mp4.jpg",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-dr-s1-e16-c2cb900d.mp4",
      "audio": "",
-     "status": "draft",
+     "status": "available",
      "comes_from": null,
      "leads_to": null,
      "transcript": [

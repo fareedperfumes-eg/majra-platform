@@ -1,0 +1,193 @@
+{
+ "gates": [
+  {
+   "cmd": "node scripts/check-json-duplicate-keys.mjs"
+  },
+  {
+   "cmd": "node scripts/check-hours.mjs"
+  },
+  {
+   "cmd": "node scripts/check-counts.mjs"
+  },
+  {
+   "cmd": "node scripts/gen-seo.mjs"
+  },
+  {
+   "cmd": "node scripts/check-links.mjs"
+  },
+  {
+   "cmd": "node scripts/check-library-index.mjs"
+  },
+  {
+   "cmd": "node scripts/check-library-no-file-links.mjs"
+  },
+  {
+   "cmd": "node scripts/check-coverage.mjs"
+  },
+  {
+   "cmd": "node scripts/check-unit-coverage.mjs"
+  },
+  {
+   "cmd": "node scripts/check-sitemap.mjs"
+  },
+  {
+   "cmd": "node scripts/check-csv-readers.mjs"
+  },
+  {
+   "cmd": "node scripts/check-license-governance.mjs"
+  },
+  {
+   "cmd": "node scripts/check-license-exposure-fresh.mjs"
+  },
+  {
+   "cmd": "node scripts/check-serve-rights.mjs"
+  },
+  {
+   "cmd": "node scripts/check-manifest-fingerprint.mjs"
+  },
+  {
+   "cmd": "node scripts/check-manifest-measured-sha.mjs"
+  },
+  {
+   "cmd": "node scripts/check-manifest-disk-parity.mjs",
+   "library": true
+  },
+  {
+   "cmd": "node scripts/check-claim-artifact.mjs"
+  },
+  {
+   "cmd": "node scripts/check-domains-consistency.mjs"
+  },
+  {
+   "cmd": "node scripts/check-domains-total.mjs"
+  },
+  {
+   "cmd": "node scripts/check-debt-file-format.mjs"
+  },
+  {
+   "cmd": "node scripts/run-encyclopedia-warn.mjs"
+  },
+  {
+   "cmd": "node scripts/check-encyclopedia-display.mjs"
+  },
+  {
+   "cmd": "node scripts/check-card-keys.mjs"
+  },
+  {
+   "cmd": "node scripts/check-unit-id-unique.mjs"
+  },
+  {
+   "cmd": "node scripts/check-source-identity.mjs"
+  },
+  {
+   "cmd": "node scripts/check-csv-shape.mjs docs/page-offsets.csv docs/card-rewrites.csv"
+  },
+  {
+   "cmd": "node scripts/check-offset-range.mjs"
+  },
+  {
+   "cmd": "node scripts/check-offset-multi.mjs"
+  },
+  {
+   "cmd": "node scripts/check-offset-kind.mjs"
+  },
+  {
+   "cmd": "node scripts/check-rule-obligation-wording.mjs"
+  },
+  {
+   "cmd": "node scripts/check-review-cards.mjs"
+  },
+  {
+   "cmd": "node scripts/check-selfcheck-no-score.mjs"
+  },
+  {
+   "cmd": "node scripts/build-cards-index.mjs --check"
+  },
+  {
+   "cmd": "node scripts/check-map-fresh.mjs"
+  },
+  {
+   "cmd": "node scripts/check-material-numbers.mjs"
+  },
+  {
+   "cmd": "node scripts/check-new-material-numbers.mjs"
+  },
+  {
+   "cmd": "node scripts/check-direction-quote.mjs"
+  },
+  {
+   "cmd": "python3 scripts/check-quote-verbatim.py",
+   "library": true
+  },
+  {
+   "cmd": "python3 scripts/check-claim-quotes.py",
+   "library": true
+  },
+  {
+   "cmd": "python3 scripts/check-quote-coverage.py",
+   "library": true
+  },
+  {
+   "cmd": "python3 scripts/check-card-ids.py"
+  },
+  {
+   "cmd": "python3 scripts/check-body-numbers.py"
+  },
+  {
+   "cmd": "node scripts/check-unit-conversions.mjs"
+  },
+  {
+   "cmd": "python3 scripts/check-verified-by.py"
+  },
+  {
+   "cmd": "python3 scripts/check-card-padding.py"
+  },
+  {
+   "cmd": "node scripts/check-page-edition.mjs"
+  },
+  {
+   "cmd": "node scripts/check-series.mjs"
+  },
+  {
+   "cmd": "node scripts/check-video-manifest-shape.mjs"
+  },
+  {
+   "cmd": "node scripts/check-episode-durations.mjs"
+  },
+  {
+   "cmd": "node scripts/check-series-index.mjs"
+  },
+  {
+   "cmd": "node scripts/check-digits.mjs"
+  },
+  {
+   "cmd": "node scripts/check-hardcoded-colors.mjs"
+  },
+  {
+   "cmd": "node scripts/check-primary-source-license.mjs"
+  },
+  {
+   "cmd": "node scripts/check-card-removals.mjs"
+  },
+  {
+   "cmd": "node scripts/check-rewrite-log.mjs"
+  },
+  {
+   "cmd": "node scripts/check-number-loss.mjs"
+  },
+  {
+   "cmd": "node scripts/check-offsets-file-presence.mjs",
+   "library": true
+  },
+  {
+   "cmd": "node scripts/check-displayed-numbers.mjs"
+  },
+  {
+   "cmd": "node scripts/check-visual-evidence-paths.mjs",
+   "library": true
+  },
+  {
+   "cmd": "node scripts/check-episode-nav.mjs"
+  }
+ ]
+}
