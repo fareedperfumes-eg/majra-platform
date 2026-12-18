@@ -59045,7 +59045,7 @@
   },
   {
    "id": "V9.7.003",
-   "type": "rule",
+   "type": "concept",
    "title": "هدف الدراسة يحكم التصوّر",
    "body": "هدف الدراسة يحدّد مساحة الاهتمام وعمقها وحجم شبكة التقطيع وطريقة تمثيل الحدود. نموذج بُني لمنطقة لهدف معيّن قد لا يصلح لنفس المنطقة بهدف آخر.",
    "source_ref": "كود 63 · USGS TWRI 3-B8 - System and Boundary Conceptualization in Ground-Water Flow Simulation (Reilly 2001) · ص 2",
@@ -59061,7 +59061,7 @@
   },
   {
    "id": "V9.7.005",
-   "type": "rule",
+   "type": "concept",
    "title": "الحدّ الواحد له أكثر من تمثيل رياضي",
    "body": "كثير من المعالم المائية التي تحدّ النظام يمكن تمثيلها رياضيًا بأكثر من طريقة، والاختيار بينها يتبع هدف الدراسة.",
    "source_ref": "كود 63 · USGS TWRI 3-B8 - System and Boundary Conceptualization in Ground-Water Flow Simulation (Reilly 2001) · ص 2",
@@ -59108,7 +59108,7 @@
   },
   {
    "id": "V9.7.011",
-   "type": "rule",
+   "type": "concept",
    "title": "ست صور رياضية للنهر",
    "body": "النهر يُمثَّل بست صور: منسوب ثابت، أو تدفق ثابت، أو تدفق معتمد على المنسوب، أو مصرف لا يقبل ماءً من النهر (إذا نزل منسوب الخزان تحت قاعه توقف الدخل تمامًا)، أو تدفق ثابت يسمح بانفصال النهر عن المنطقة المشبعة (الفقد يُثبَّت على قيمة واحدة تحت قاع النهر)، أو نموذج نهر مقترن بنموذج المياه الجوفية يُحسب منسوبه داخل الحل. والرسم المقابل يرسم الخمس الأبسط؛ السادسة (النموذج المقترن) بلا رسم.",
    "figure": "V9_F27.svg",
@@ -59117,7 +59117,7 @@
   },
   {
    "id": "V9.7.012",
-   "type": "rule",
+   "type": "concept",
    "title": "متى يصلح منسوب النهر الثابت",
    "body": "يصلح للأنهار الكبيرة، أو للأنهار جيدة الاتصال بالخزان حين لا يُتوقع تغيّر منسوب النهر أثناء المحاكاة.",
    "source_ref": "كود 63 · USGS TWRI 3-B8 - System and Boundary Conceptualization in Ground-Water Flow Simulation (Reilly 2001) · ص 5",
@@ -59125,7 +59125,7 @@
   },
   {
    "id": "V9.7.013",
-   "type": "rule",
+   "type": "concept",
    "title": "متى يصلح تدفق النهر الثابت",
    "body": "يصلح حين يكون معدل الكسب أو الفقد معروفًا، أو لنهر منفصل عن النظام كأنهار المرتفعات التي تفقد ماءها عند دخول رواسب الوادي، أو في محاكاة مستقرة قيست فيها المناقلة جيدًا.",
    "source_ref": "كود 63 · USGS TWRI 3-B8 - System and Boundary Conceptualization in Ground-Water Flow Simulation (Reilly 2001) · ص 5",
@@ -59172,7 +59172,7 @@
   },
   {
    "id": "V9.7.019",
-   "type": "rule",
+   "type": "number",
    "title": "سبع حالات حدّية، والجدول ١ يجمع خمسًا منها في ثلاث فئات",
    "body": "التقرير يعدّد سبع حالات حدّية شائعة. الجدول ١ يجمع الخمس الأولى في ثلاث فئات رياضية: منسوب محدَّد (نوع ١، ديريكليه)، وتدفق محدَّد (نوع ٢، نويمان)، وحدّ مختلط (نوع ٣، كوشي). والسطح الحر والسطح المتسرب حالتان إضافيتان خاصتان بسريان الماء، ومالهما مقابل في أنظمة انتقال الحرارة أو التيار الكهربي.",
    "source_ref": "كود 61 · USGS TWRI 3-B5 - Definition of Boundary and Initial Conditions in Ground-Water Flow Analysis (Franke et al 1987) · ص 6"
@@ -59219,7 +59219,7 @@
   },
   {
    "id": "V9.7.025",
-   "type": "rule",
+   "type": "concept",
    "title": "لكل حدّ معتمد على المنسوب حدٌّ عملي",
    "body": "في معظم حالات التدفق المعتمد على المنسوب يوجد حدّ عملي بعد تجاوزه لا يتغيّر التدفق بتغيّر المنسوب. مثال ذلك انخفاض المنسوب في الخزان تحت سقف الخزان فيصير غير محصور، ويبقى التدفق عبر الطبقة شبه الكاتمة ثابتًا عند قيمة يحددها منسوب قاع تلك الطبقة.",
    "source_ref": "كود 61 · USGS TWRI 3-B5 - Definition of Boundary and Initial Conditions in Ground-Water Flow Analysis (Franke et al 1987) · ص 5",
@@ -59283,7 +59283,7 @@
   },
   {
    "id": "V9.7.033",
-   "type": "rule",
+   "type": "concept",
    "title": "الحدّ يتبع حالة الإجهاد",
    "body": "نفس النظام يحتاج حدودًا مختلفة في الحالة غير المجهدة والحالة المجهدة. ما يصلح في محاكاة مستقرة غير مجهدة قد لا يصلح في محاكاة عابرة مجهدة.",
    "source_ref": "كود 61 · USGS TWRI 3-B5 - Definition of Boundary and Initial Conditions in Ground-Water Flow Analysis (Franke et al 1987) · ص 9",
@@ -59457,7 +59457,7 @@
   },
   {
    "id": "V9.7.055",
-   "type": "rule",
+   "type": "concept",
    "title": "طريقتان للمعايرة",
    "body": "المعايرة تجري بالمحاولة والخطأ، أو بطرق التحسين التي تصغّر دالة هدف رسمية. الطريقتان تستخدمان نفس البيانات وتختلفان في التنظيم لا في الهدف.",
    "source_ref": "كود 59 · USGS TWRI 3-B4 - Regression Modeling of Ground-Water Flow (Cooley and Naff 1990) · القسم ١ · ص 5",
@@ -59481,7 +59481,7 @@
   },
   {
    "id": "V9.7.058",
-   "type": "rule",
+   "type": "concept",
    "title": "إشارة الدالة تحدد اتجاه التحسين",
    "body": "تصغير أي من دوال الهدف بالنسبة لمعاملات النموذج يعطي حلاً هو أفضل تطابق مع البيانات وفق تلك الدالة. ولو غُيّرت إشارات الدوال، فإن التكبير يعطي النتيجة نفسها.",
    "source_ref": "كود 59 · USGS TWRI 3-B4 - Regression Modeling of Ground-Water Flow (Cooley and Naff 1990) · القسم ١ · ص 5–6",
@@ -59610,7 +59610,7 @@
   },
   {
    "id": "V9.7.074",
-   "type": "rule",
+   "type": "concept",
    "title": "ثلاث حزم لتقطيع الشبكة",
    "body": "الشبكة تُعرَّف بواحدة من ثلاث حزم: تقطيع منظم بطبقات وصفوف وأعمدة، أو تقطيع بالرؤوس لشبكات غير منظمة ذات طبقات، أو تقطيع عام غير منظم يحدد الخلايا وخصائص اتصالاتها.",
    "source_ref": "كود 52 · MODFLOW 6 - Documentation (USGS TM 6-A55) · ص 1–7",
@@ -59650,7 +59650,7 @@
   },
   {
    "id": "V9.7.079",
-   "type": "rule",
+   "type": "concept",
    "title": "الجدول يجمع الحزم واختصاراتها وفئاتها",
    "body": "الجدول في التقرير يسرد حزم نموذج السريان كلها باختصار كل حزمة من ثلاثة أحرف وفئتها. والفئات أربع: داخلية هيدرولوجية (DIS/DISV/DISU · IC · NPF · HFB · GNC · STO)، وإجهادية هيدرولوجية (CHD · WEL · RCH · RIV · GHB · DRN · EVT)، وإجهادية متقدمة (SFR · LAK · MAW · UZF · MVR)، ومخرجات (OBS · OC).",
    "source_ref": "كود 52 · MODFLOW 6 - Documentation (USGS TM 6-A55) · ص 1–4",
@@ -59769,7 +59769,7 @@
   },
   {
    "id": "V9.7.094",
-   "type": "rule",
+   "type": "concept",
    "title": "معامل ماركوارت يضبط اتجاه الخطوة وحجمها",
    "body": "نيوتن-غاوس لا يتقارب دائمًا. إضافة معامل ماركوارت الموجب إلى القطر الرئيسي لمصفوفة المعاملات تغيّر اتجاه الخطوة وتقلّل مقدارها، فتُستعاد الاستقرارية.",
    "source_ref": "كود 59 · USGS TWRI 3-B4 - Regression Modeling of Ground-Water Flow (Cooley and Naff 1990) · القسم ٣ · ص 63",
@@ -59832,7 +59832,7 @@
   },
   {
    "id": "V9.7.102",
-   "type": "rule",
+   "type": "concept",
    "title": "عدة نقاط معًا تعني فاصلًا أوسع",
    "body": "عند حساب فاصل لعدة نقاط في الوقت نفسه، يزيد احتمال أن يقع خطأ كبير في إحداها، فيُستخدم فاصل مشترك أوسع. وفي الغالب يُحسب فاصل التنبؤ لنقطة واحدة.",
    "source_ref": "كود 59 · USGS TWRI 3-B4 - Regression Modeling of Ground-Water Flow (Cooley and Naff 1990) · القسم ٥ · ص 176",
@@ -60100,42 +60100,48 @@
    "type": "concept",
    "title": "القبول جزء من الجودة لا زينة عليها",
    "body": "الماء الذي يُرفض شكله أو طعمه أو رائحته يدفع الناس إلى مصدر آخر أقل أمانًا. لذلك يُتعامل مع العكارة واللون والطعم كأسباب حقيقية لفقد الثقة في المصدر، لا كتفاصيل تجميلية.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 237 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 265 · ص 237",
+   "quote": "The provision of drinking-water that is not only safe but also acceptable in appearance, taste and odour is of high priority."
   },
   {
    "id": "V9.8.003",
    "type": "number",
    "title": "حد قبول: العكارة ٤ وحدات قياس عكارة",
    "body": "الماء الذي لا تتجاوز عكارته ٤ وحدات قياس عكارة لا تُرى عكارته بالعين، وما زاد عن ذلك يُرى. هذا حد قبول تعبيري عن المظهر، وليس حدًّا صحيًّا.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 246 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 274 · ص 246",
+   "quote": "Below 4 NTU, turbidity can be detected only using instruments, but at 4 NTU and above, a milky-white, muddy, red-brown or black suspension can be visible."
   },
   {
    "id": "V9.8.004",
    "type": "number",
    "title": "قيمة تشغيلية: ٠٫٥ و٠٫٢ وحدة قبل التعقيم وفي المتوسط",
    "body": "في الإمدادات الكبيرة يُطلب أن تكون العكارة أقل من ٠٫٥ وحدة قبل التعقيم، وبمتوسط لا يزيد على ٠٫٢ وحدة. هذان رقمان تشغيليان لضمان فعالية التعقيم، وليسا حدًّا صحيًّا.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 246 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 274 · ص 246",
+   "quote": "Large municipal supplies should consistently produce water with no visible turbidity (and should be able to achieve 0.5 NTU before disinfection at all times and average 0.2 NTU or less)."
   },
   {
    "id": "V9.8.005",
    "type": "concept",
    "title": "العكارة مؤشر على خلل في المصدر أو الشبكة",
    "body": "العكارة نفسها قد لا تحمل خطرًا صحيًّا مباشرًا، لكنها مؤشر على وجود جزيئات تحمي الأحياء الدقيقة أو على خلل في المصدر أو في الشبكة. لذلك تُقرأ كإنذار تشغيلي.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 246–247 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 274 · ص 246",
+   "quote": "Turbidity can be caused by poor source water quality, poor treatment and, within distribution systems, disturbance of sediments and biofilms or the ingress of dirty water through main breaks and other faults."
   },
   {
    "id": "V9.8.006",
    "type": "example",
    "title": "مثال · بئر ماء صافٍ يعكر بعد التخزين",
    "body": "بئر في مياه جوفية لا هوائية يعطي ماءً صافيًا بلا لون عند الضخ، ويحمل حديدًا حرًّا بتركيزات عدة ملغم/لتر. بعد التخزين يتلامس الماء مع الهواء فيتأكسد الحديد ويظهر اللون والعكارة. القراءة الصحيحة: المشكلة ليست في العينة لحظة السحب، بل في التغيّر بعدها.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 244 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 272 · ص 244",
+   "quote": "Anaerobic groundwater may contain ferrous iron at concentrations up to several milligrams per litre without discoloration or turbidity in the water when directly pumped from a well. On exposure to the atmosphere, however, the ferrous iron oxidizes to ferric iron, giving an objectionable reddish-brown colour to the water."
   },
   {
    "id": "V9.8.007",
    "type": "number",
    "title": "حد قبول: كبريتيد الهيدروجين ٠٫٠٥–٠٫١ ملغم/لتر",
    "body": "عند هذا المدى تبدأ رائحة «البيض الفاسد» في الماء. التصنيف: حد قبول سببه الرائحة، ولا حد صحيًّا مشتقًّا لهذه المادة.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 244 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 272 · ص 244",
+   "quote": "The taste and odour thresholds of hydrogen sulfide in water are estimated to be between 0.05 and 0.1 mg/l."
   },
   {
    "id": "V9.8.008",
@@ -60164,28 +60170,32 @@
    "type": "concept",
    "title": "القيمة المؤقتة تُكتب بحرفها",
    "body": "في الجداول قيم مؤقتة، وتُعلَّم بحرف. والمعاني مختلفة: (P) مؤقت بسبب عدم يقين في قاعدة البيانات الصحية، و(A) مؤقت لأن القيمة المحسوبة أقل من مستوى القياس الممكن، و(T) مؤقت لأن القيمة المحسوبة أقل مما يمكن الوصول إليه بالمعالجة العملية. فنقل قيمة مؤقتة كأنها نهائية خطأ، وقراءة (P) كأنها قيد قياس خطأ آخر.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 192 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 220 · ص 192",
+   "quote": "A, provisional guideline value because calculated guideline value is below the achievable quantification level; P, provisional guideline value because of uncertainties in the health database; T, provisional guideline value because calculated guideline value is below the level that can be achieved throu"
   },
   {
    "id": "V9.8.012",
    "type": "number",
    "title": "حد صحي: الكروم ٠٫٠٥ ملغم/لتر",
    "body": "قيمة الكروم في جدول المواد ذات المنشأ الطبيعي ٥٠ ميكروغرام/لتر أي ٠٫٠٥ ملغم/لتر، وهي حد صحي. وللزرنيخ والفلورايد بطاقتاهما، فلا تُجمع ثلاث مواد في بطاقة رقم واحدة.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 192 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 220 · ص 192",
+   "quote": "Arsenic Barium Boron Chromium Fluoride 10 (A, T) 1300 2400 50 1500 0.01 (A, T) 1.3 2.4 0.05 1.5"
   },
   {
    "id": "V9.8.013",
    "type": "concept",
    "title": "ما لا حد صحي له في جدول واحد",
    "body": "الجدول المخصص لما لا حد صحي له يضم المواد الذائبة الكلية، والعسرة، والأس الهيدروجيني، والحديد، والكلوريد، والكبريتات، والصوديوم. غياب الحد هنا مقصود وليس نقصًا في البيانات.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 191 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 219 · ص 191",
+   "quote": "Table 8.8 Naturally occurring chemicals for which guideline values have not been established"
   },
   {
    "id": "V9.8.014",
    "type": "concept",
    "title": "جدول منفصل لما يأتي من الزراعة",
    "body": "المواد ذات الأصل الزراعي — ومنها النترات والنتريت — لها جدول خاص. الرقم يُقرأ من هذا الجدول، لا من جدول المواد الطبيعية.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 198 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 226 · ص 198",
+   "quote": "Table 8.14 Guideline values for chemicals from agricultural activities that are of health significance in drinking-water"
   },
   {
    "id": "V9.8.015",
@@ -60206,35 +60216,40 @@
    "type": "concept",
    "title": "ما تعنيه المواد الذائبة الكلية",
    "body": "المواد الذائبة الكلية مجموع ما يحمله الماء ذائبًا. أثرها المباشر على المستخدم ليس الطعم وحده: التركيزات العالية تسبب ترسيبًا زائدًا في المواسير والسخانات والغلايات والأجهزة المنزلية.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 246 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 274 · ص 246",
+   "quote": "The palatability of water with a total dissolved solids (TDS) level of less than about 600 mg/l is generally considered to be good; drinking-water becomes significantly and increasingly unpalatable at TDS levels greater than about 1000 mg/l."
   },
   {
    "id": "V9.8.018",
    "type": "number",
    "title": "حد القبول في الطعم: ٦٠٠ ملغم/لتر",
    "body": "نوع الحد: قبول. ماء بمواد ذائبة كلية أقل من نحو ٦٠٠ ملغم/لتر يُعد طعمه مقبولًا عمومًا. والماء يصبح غير مستساغ بدرجة واضحة ومتزايدة فوق نحو ١٠٠٠ ملغم/لتر.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 246 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 274 · ص 246",
+   "quote": "The palatability of water with a total dissolved solids (TDS) level of less than about 600 mg/l is generally considered to be good;"
   },
   {
    "id": "V9.8.019",
    "type": "concept",
    "title": "لا حد صحي للمواد الذائبة الكلية",
    "body": "نوع الحد: لا حد صحي. المواد الذائبة الكلية مصنّفة ضمن ما لا يُسبب قلقًا صحيًا عند المستويات الموجودة في مياه الشرب، ويحيل أثرها إلى القبول لا إلى الصحة.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 246 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 274 · ص 246",
+   "quote": "No health-based guideline value for TDS has been proposed (see sections 8.5.1 and 12.1)."
   },
   {
    "id": "V9.8.020",
    "type": "mistake",
    "title": "رقم المواد الذائبة يُكتب كأنه حد صحي",
    "body": "أكثر خطأ متوقع في هذا البند: بطاقة أو جدول يقول «الحد ١٠٠٠ ملغم/لتر» بلا نوع الحد. الرقم هنا عتبة قبول في الطعم، لا حدًّا صحيًّا، وخلطهما يجعل القارئ يظن أن ما فوقه خطر صحي وهو ليس كذلك.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 246 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 274 · ص 246",
+   "quote": "The palatability of water with a total dissolved solids (TDS) level of less than about 600 mg/l is generally considered to be good; … No health-based guideline value for TDS has been proposed (see sections 8.5.1 and 12.1)."
   },
   {
    "id": "V9.8.021",
    "type": "concept",
    "title": "الوحدة التي تُكتب بها",
    "body": "المواد الذائبة الكلية تُكتب بملغم/لتر. ووحدة «جزء في المليون» تُستخدم في تقارير قديمة، وهي في الماء قريبة من ملغم/لتر، لكن الخلط بين الوحدتين في جدول واحد يجعل الأرقام غير قابلة للمقارنة.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 246 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 274 · ص 246",
+   "quote": "Turbidity, typically expressed as nephelometric turbidity units (NTU) … The palatability of water with a total dissolved solids (TDS) level of less than about 600 mg/l is generally considered to be good;"
   },
   {
    "id": "V9.8.022",
@@ -60341,49 +60356,56 @@
    "type": "concept",
    "title": "الأس الهيدروجيني معامل تشغيلي",
    "body": "الأس الهيدروجيني من أهم معاملات الجودة التشغيلية، وأثره المباشر على المستهلك قليل. قيمته تُقرأ لفهم سلوك المعالجة والشبكة.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 245 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 273 · ص 245",
+   "quote": "Although pH usually has no direct impact on consumers, it is one of the most important operational water quality parameters."
   },
   {
    "id": "V9.8.036",
    "type": "number",
    "title": "قيمة تشغيلية: الأس الهيدروجيني أقل من ٨ للكلورة الفعالة",
    "body": "لكي يكون التعقيم بالكلور فعالًا، يُفضَّل أن يكون الأس الهيدروجيني أقل من ٨. الرقم هنا شرط تشغيلي للتعقيم.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 245 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 273 · ص 245",
+   "quote": "For effective disinfection with chlorine, the pH should preferably be less than 8; however, low er-pH water (approximately pH 7 or less) is more likely to be corrosive."
   },
   {
    "id": "V9.8.037",
    "type": "number",
    "title": "قيمة تشغيلية: ٧ أو أقل يزيد احتمال التآكل",
    "body": "الماء الذي يقترب أسّه الهيدروجيني من ٧ أو ينزل تحته أكثر عرضة لأن يكون مسببًا للتآكل في المواسير والتوصيلات المنزلية.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 245 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 273 · ص 245",
+   "quote": "For effective disinfection with chlorine, the pH should preferably be less than 8; however, low er-pH water (approximately pH 7 or less) is more likely to be corrosive."
   },
   {
    "id": "V9.8.038",
    "type": "rule",
    "title": "الأس الهيدروجيني يُضبط عند دخول الماء إلى الشبكة",
    "body": "الضبط لا يقتصر على لحظة المعالجة. الأس الهيدروجيني للماء الداخل إلى شبكة التوزيع يجب أن يُضبط لتقليل تآكل المواسير.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 245 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 273 · ص 245",
+   "quote": "The pH of the water entering the distribution system must be controlled to minimize the corrosion of water mains and pipes in household water systems."
   },
   {
    "id": "V9.8.039",
    "type": "concept",
    "title": "لماذا لا حد صحي للأس الهيدروجيني",
    "body": "الأس الهيدروجيني لا يُظهر أثرًا صحيًّا مباشرًا عند القيم المعتادة، ولذلك لا يُدرج كحد صحي. إدراجه في جدول ما لا حد له ليس إهمالًا بل تصنيفًا.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 245 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 273 · ص 245",
+   "quote": "Although pH usually has no direct impact on consumers, it is one of the most important operational water quality parameters."
   },
   {
    "id": "V9.8.040",
    "type": "concept",
    "title": "الأس الهيدروجيني لا يعمل وحده",
    "body": "ضبط الأس الهيدروجيني يرتبط بالقلوية وإدارة الكالسيوم في الماء. قراءة الأس الهيدروجيني بمعزل عن العسرة والقلوية تعطي صورة ناقصة عن خطر التآكل.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 245 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 273 · ص 245",
+   "quote": "Although pH usually has no direct impact on consumers, it is one of the most important operational water quality parameters."
   },
   {
    "id": "V9.8.041",
    "type": "mistake",
    "title": "خطأ: كتابة الأس الهيدروجيني كأنه حد صحي",
    "body": "بطاقة تقول «الحد الصحي للأس الهيدروجيني» خطأ تصنيفًا. الصواب أن يُقال إنه قيمة تشغيلية، مع سبب الضبط.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 245 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 273 · ص 245",
+   "quote": "Although pH usually has no direct impact on consumers, it is one of the most important operational water quality parameters."
   },
   {
    "id": "V9.8.042",
@@ -60397,49 +60419,56 @@
    "type": "concept",
    "title": "العسرة من الكالسيوم والمغنيسيوم",
    "body": "العسرة تُنسب أساسًا إلى الكالسيوم والمغنيسيوم في الماء. قياسها يعبّر عن سلوك الماء في التسخين والترسيب، لا عن خطره الصحي.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 243 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 271 · ص 243",
+   "quote": "Hardness caused by calcium and magnesium is usually indicated by precipitation of soap scum and the need for excess use of soap to achieve cleaning."
   },
   {
    "id": "V9.8.044",
    "type": "number",
    "title": "حد قبول: طعم الكالسيوم ١٠٠–٣٠٠ ملغم/لتر",
    "body": "في هذا المدى يبدأ أثر الكالسيوم على الطعم. الرقم تعبيري عن القبول، لا حد صحي.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 243 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 271 · ص 243",
+   "quote": "The taste threshold for the calcium ion is in the range of 100–300 mg/l, depending on the associated anion, and the taste threshold for magnesium is probably lower than that for calcium."
   },
   {
    "id": "V9.8.045",
    "type": "example",
    "title": "عسرة أعلى من ٢٠٠ ملغم/لتر: ترسّبات",
    "body": "عسرة أعلى من ٢٠٠ ملغم/لتر تسبب ترسّبات في السخانات والمواسير. التصنيف: حد قبول. لا يُكتب في التقرير أنه تجاوز حدًّا صحيًّا.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 243 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 271 · ص 243",
+   "quote": "Depending on the interaction of other factors, such as pH and alkalinity, water with a hardness above approximately 200 mg/l may cause scale depos"
   },
   {
    "id": "V9.8.046",
    "type": "number",
    "title": "حد قبول: أقل من ١٠٠ ملغم/لتر قد يزيد التآكل",
    "body": "الماء المنخفض العسرة قد يكون أكثر تآكلًا للمواسير. الرقم حد قبول وتشغيل معًا، ويُقرأ مع الأس الهيدروجيني.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 243 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 271 · ص 243",
+   "quote": "In some instances, consumers tolerate water hardness in excess of 500 mg/l."
   },
   {
    "id": "V9.8.047",
    "type": "concept",
    "title": "لا حد صحي للعسرة",
    "body": "لا حدّ صحيّ للعسرة. من يكتب لها «حدًّا صحيًّا» يستعير رقمًا من مجال آخر.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 243 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 271 · ص 243",
+   "quote": "no health-based guideline value is proposed for hardness in drinking-water"
   },
   {
    "id": "V9.8.048",
    "type": "concept",
    "title": "تحمّل المستهلكين يتفاوت",
    "body": "تحمّل الطعم يختلف بين المستهلكين، وأن بعضهم قد يتقبل عسرة أعلى من العتبات المذكورة. لذلك تُقرأ الأرقام كعتبات قبول إرشادية.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 243 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 271 · ص 243",
+   "quote": "Public acceptability of the degree of hardness of water may vary considerably from one community to another."
   },
   {
    "id": "V9.8.049",
    "type": "mistake",
    "title": "خطأ: تحويل العسرة إلى قضية صحية",
    "body": "العسرة مسألة قبول وتشغيل: ترسيب وتآكل وطعم. تقديمها كخطر صحي مباشر يضلل القارئ ويصرف الانتباه عن الحدود الصحية الحقيقية.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 243 · الباب 10 — Acceptability aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 271 · ص 243",
+   "quote": "Hardness caused by calcium and magnesium is usually indicated by precipitation of soap scum and the need for excess use of soap to achieve cleaning. Consumers are likely to notice changes in hardness. Public acceptability of the degree of hardness of water may vary considerably from one community to another."
   },
   {
    "id": "V9.8.050",
@@ -60522,21 +60551,24 @@
    "type": "concept",
    "title": "النترات من الأنشطة الزراعية",
    "body": "النترات والنتريت مصنّفتان ضمن المواد ذات الأصل الزراعي التي لها دلالة صحية في مياه الشرب.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 195 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 223 · ص 195",
+   "quote": "Nitrate may be present as a consequence of tillage when there is no growth to take up nitrate released from decomposing plants, from the application of excess inorganic or organic fertilizer and in slurry from animal production."
   },
   {
    "id": "V9.8.061",
    "type": "number",
    "title": "حد صحي: النترات ٥٠ ملغم/لتر كـ NO3",
    "body": "قيمة النترات ٥٠ ملغم/لتر كـ NO3، من جدول المواد ذات الأصل الزراعي. القيمة مبنية على أثر قصير المدى وهي حامية للأثر طويل المدى، وأساسها دراسات لم تُظهر أثرًا صحيًّا عند الرضّع تحت هذا التركيز.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 198 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 226 · ص 198",
+   "quote": "Nitrate (as NO3−) 50 000 50 Based on short-term effects, but protective for long-term effects"
   },
   {
    "id": "V9.8.062",
    "type": "number",
    "title": "حد صحي: النتريت ٣ ملغم/لتر كـ NO2",
    "body": "قيمة النتريت ٣ ملغم/لتر كـ NO2، مبنية على أثر قصير المدى (الميثيموغلوبينية عند الرضّع) وحامية للأثر طويل المدى، ومحسوبة على أكثر الفئات حساسية: الرضّع تحت ٦ أشهر المعتمدون على الحليب المجفف.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 198 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 226 · ص 198",
+   "quote": "Nitrite (as NO2−) 3 000 3 Based on short-term effects, but protective for long-term effects"
   },
   {
    "id": "V9.8.063",
@@ -60544,14 +60576,16 @@
    "title": "الرقم يُنسب إلى صيغته دائمًا",
    "body": "الرقم نفسه يعني أشياء مختلفة بحسب الصيغة التي نُسب إليها: NO3 أم NO2 أم النتروجين. القاعدة: اكتب الصيغة مع الرقم في كل بطاقة وكل جدول.",
    "figure": "V9_F33.svg",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 198 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 226 · ص 198",
+   "quote": "Nitrate (as NO3−) 50 000 50 … Nitrite (as NO2−) 3 000 3"
   },
   {
    "id": "V9.8.064",
    "type": "number",
    "title": "حد صحي مؤقت: السيلينيوم ٠٫٠٤ ملغم/لتر",
    "body": "قيمة السيلينيوم في جدول المواد ذات المنشأ الطبيعي ٤٠ ميكروغرام/لتر أي ٠٫٠٤ ملغم/لتر، وهي قيمة مؤقتة معلَّمة بحرف (P).",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 192 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 220 · ص 192",
+   "quote": "Selenium Uranium 40 (P) 30 (P) 0.04 (P) 0.03 (P)"
   },
   {
    "id": "V9.8.065",
@@ -60565,7 +60599,8 @@
    "type": "concept",
    "title": "النترات والنتريت لا يُخلطان في بطاقة واحدة",
    "body": "بطاقة واحدة تحمل رقمين لصيغتين تُنتج خطأ قراءة شبه مؤكد. لكل صيغة بطاقتها ووحدتها وحدّها.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 198 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 226 · ص 198",
+   "quote": "Table 8.14 Guideline values for chemicals from agricultural activities that are of health significance in drinking-water"
   },
   {
    "id": "V9.8.067",
@@ -60579,21 +60614,24 @@
    "type": "number",
    "title": "حد صحي: الفلورايد ١٫٥ ملغم/لتر",
    "body": "قيمة الفلورايد في جدول المواد ذات المنشأ الطبيعي ١٫٥ ملغم/لتر. الرقم حد صحي، ويُكتب مع وحدته في العنوان نفسه.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 192 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 220 · ص 192",
+   "quote": "Arsenic Barium Boron Chromium Fluoride 10 (A, T) 1300 2400 50 1500 0.01 (A, T) 1.3 2.4 0.05 1.5"
   },
   {
    "id": "V9.8.069",
    "type": "concept",
    "title": "المدخول الكلي لا ماء الشرب وحده",
    "body": "عند هذه القيمة: الماء ليس المصدر الوحيد للفلورايد. الحد الوطني يُبنى على مجموع المدخول، لا على كوب الماء وحده.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 192 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 220 · ص 192",
+   "quote": "Volume of water consumed and intake from other sources should be considered when setting national standards"
   },
   {
    "id": "V9.8.070",
    "type": "concept",
    "title": "الفلورايد في خانة المنشأ الطبيعي",
    "body": "الجدول الذي ترد فيه قيمة الفلورايد مخصص للمواد التي تصل إلى الماء من الصخور والتربة. لذلك يُتوقع وجودها في مياه جوفية دون أي نشاط بشري.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 192 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 220 · ص 192",
+   "quote": "Table 8.9 Guideline values for naturally occurring chemicals that are of health significance in drinking-water"
   },
   {
    "id": "V9.8.071",
@@ -60607,7 +60645,8 @@
    "type": "concept",
    "title": "القيمة نهائية لا مؤقتة",
    "body": "سطر الفلورايد في الجدول لا يحمل علامة القيمة المؤقتة. هذا فرق عملي: القيمة تُنقل كحد نهائي، بخلاف القيم المعلَّمة بحرف (P).",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 192 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 220 · ص 192",
+   "quote": "Arsenic Barium Boron Chromium Fluoride 10 (A, T) 1300 2400 50 1500 0.01 (A, T) 1.3 2.4 0.05 1.5"
   },
   {
    "id": "V9.8.073",
@@ -60621,7 +60660,8 @@
    "type": "concept",
    "title": "الرقم يُقرأ مع سطر ملاحظاته",
    "body": "سطور الجداول تحمل ملاحظات تُغيّر معنى الرقم، مثل مراعاة المدخول الكلي أو أساس اشتقاق القيمة. قراءة العمود وحده تُسقط نصف المعلومة.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 192 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 220 · ص 192",
+   "quote": "For total manganese. Aesthetic as well as health aspects should be considered when setting national standards"
   },
   {
    "id": "V9.8.075",
@@ -60635,7 +60675,8 @@
    "type": "concept",
    "title": "لا حد صحي للحديد",
    "body": "الحديد في جدول ما لا حد صحي له. سببه أن القيم التي تسبب مشاكل مظهر وطعم تسبق أي أثر صحي معروف.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 191 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 219 · ص 191",
+   "quote": "Iron Not of health concern at levels causing acceptability problems in drinking-water May affect acceptability of drinkingwater"
   },
   {
    "id": "V9.8.077",
@@ -60650,7 +60691,8 @@
    "type": "number",
    "title": "حد صحي مؤقت: المنجنيز ٠٫٠٨ ملغم/لتر",
    "body": "قيمة المنجنيز ٠٫٠٨ ملغم/لتر (٨٠ ميكروغرام/لتر) للشكل الكلي، وهي قيمة مؤقتة كما ينص الجدول. الرقم مأخوذ من النسخة المصحَّحة ٢٠٢٣.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 192 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 220 · ص 192",
+   "quote": "Manganese 80 (P) 0.08 (P)"
   },
   {
    "id": "V9.8.079",
@@ -60664,7 +60706,8 @@
    "type": "concept",
    "title": "الحد للمنجنيز الكلي",
    "body": "سطر المنجنيز في الجدول محدد بأنه للمنجنيز الكلي، أي مجموع صوره في الماء، لا لصورة واحدة مقاسة.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 192 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 220 · ص 192",
+   "quote": "For total manganese."
   },
   {
    "id": "V9.8.081",
@@ -60678,7 +60721,8 @@
    "type": "concept",
    "title": "الحد الصحي وحد القبول يُراعيان معًا",
    "body": "في حالة المنجنيز يحتاج واضع الحد الوطني إلى النظر في الحد الصحي المؤقت وفي عتبة الشكوى على المظهر في الوقت نفسه. الاعتماد على أحدهما وحده يعطي قرارًا ناقصًا.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 192 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 220 · ص 192",
+   "quote": "Aesthetic as well as health aspects should be considered when setting national standards"
   },
   {
    "id": "V9.8.083",
@@ -60699,7 +60743,8 @@
    "type": "number",
    "title": "حد صحي: الزرنيخ ٠٫٠١ ملغم/لتر",
    "body": "قيمة الزرنيخ في جدول المواد ذات المنشأ الطبيعي ١٠ ميكروغرام/لتر أي ٠٫٠١ ملغم/لتر.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 192 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 220 · ص 192",
+   "quote": "Arsenic Barium Boron Chromium Fluoride 10 (A, T) 1300 2400 50 1500 0.01 (A, T) 1.3 2.4 0.05 1.5"
   },
   {
    "id": "V9.8.086",
@@ -60734,7 +60779,8 @@
    "type": "number",
    "title": "حد صحي للنحاس ٢ ملغم/لتر، والتلوين عتبة قبول أدنى",
    "body": "قيمة النحاس ٢ ملغم/لتر، وهي الحد الصحي، والماء عنده مقبول طعمًا. أما التلوين فيبدأ عند تركيزات أعلى من ١ ملغم/لتر، وفوق ٥ ملغم/لتر يظهر لون وطعم مر. ومصدر النحاس في الشبكة غالبًا تآكل المواسير، وتركيزه في الماء الراكد أعلى منه في الماء الجاري. فلا تُقرأ القيمة كأنها عتبة مظهر.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 243، 369، 525"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 271 · ص 243",
+   "quote": "Although copper can give rise to taste, it should be acceptable at the health-based guideline value of 2 mg/l"
   },
   {
    "id": "V9.8.091",
@@ -60748,14 +60794,16 @@
    "type": "concept",
    "title": "التلوث يُقرأ من مصدره لا من رقمه",
    "body": "قبل أن تقرأ التركيز، حدّد المصدر المحتمل: صرف صحي، صناعة، نشاط زراعي، تعدين. كل مصدر يترك بصمة مختلفة في مجموعة المواد المرفوعة.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 195 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 223 · ص 195",
+   "quote": "Contamination can result from application and subsequent movement following rainfall or from inappropriate disposal methods."
   },
   {
    "id": "V9.8.093",
    "type": "concept",
    "title": "ارتفاع النترات مؤشر على تلوث من السطح",
    "body": "النترات المرتفعة في مياه جوفية ضحلة مؤشر على تلوث من نشاط بشري في السطح. النترات تصل إلى المياه الجوفية من النشاط الزراعي، ومن التخلص من مياه الصرف، ومن أكسدة الفضلات النيتروجينية. التركيز يحمل معلومة عن المسار بقدر ما يحمل معلومة عن الكمية.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 195 · الباب 8 — Chemical aspects"
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 223 · ص 195",
+   "quote": "Nitrate may be present as a consequence of tillage when there is no growth to take up nitrate released from decomposing plants, from the application of excess inorganic or organic fertilizer and in slurry from animal production."
   },
   {
    "id": "V9.8.094",
