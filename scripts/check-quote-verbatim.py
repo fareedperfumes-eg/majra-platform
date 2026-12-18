@@ -1701,7 +1701,9 @@ def main(selftest=False):
             _floor = None
     import json as _j
     _st = "ok" if measured > 0 else "not_measured"
-    _why = "" if measured > 0 else "مكتبة المصادر مش متاحة في هذه البيئة — صفر مقاس لأن مفيش وثائق، مش لأن مفيش اقتباسات"
+    _why = (f"المكتبة: {measured} مقاس من {_total_q} — الفرق وثائق مش على الديسك. "
+            if measured > 0 else
+            "مكتبة المصادر مش متاحة في هذه البيئة — صفر مقاس لأن مفيش وثائق، مش لأن مفيش اقتباسات")
     print("COVERAGE " + _j.dumps({"gate": "quote-verbatim", "measured": measured, "total": _total_q, "status": _st, "reason": _why}, ensure_ascii=False))
     print(f"COVERAGE: {measured} من {_total_q} ({_cov_pct}%) · ناقص {not_measured} على {len(_nm_by_code)} وثيقة مش موصولة")
     _repro_floor = None

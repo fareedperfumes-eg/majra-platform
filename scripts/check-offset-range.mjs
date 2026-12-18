@@ -1133,7 +1133,7 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
   for (const [name, list] of why) {
     console.log(`  ${name}: ${list.length}${list.length ? " — " + list.slice(0, 5).join(" · ") : ""}`);
   }
-  emitCoverage({ gate: "offset-range", measured: measured, total: skipped + measured, status: fails ? "fail" : "ok" });
+  emitCoverage({ gate: "offset-range", measured: measured, total: skipped + measured, status: fails ? "fail" : "ok", reason: `${skipped} صف بلا إزاحة مسجّلة — الحكم يخص الصفوف المقاسة` });
 console.log(`RESULT: ${fails ? "FAIL" : "OK للشريحة المقاسة"} · مقاس ${measured} من ${skipped + measured} · ${skipped} صف بلا إزاحة مسجّلة (NOT_MEASURED)`
     + ` · مدى متداخل بإزاحتين: ${st.dupClash || 0} · بره المدى جديد: ${st.outsideNew || 0} · تداخل جديد: ${st.overlapNew || 0}`
     + ` · إحالة مسجّلة على صفحة مش في الوثيقة (جديدة): ${st.notInDocNew || 0}`
