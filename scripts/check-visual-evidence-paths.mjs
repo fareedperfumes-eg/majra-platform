@@ -72,5 +72,6 @@ if (missing.length || empty.length || noPath.length) {
   process.exit(1);
 }
 
+console.log(`تغطية: ${withEvidence - missing.length - empty.length - noPath.length - descriptors.length} مسار موجود من ${withEvidence - descriptors.length} بطاقة عندها دليل · ${descriptors.length} وصف بلا مسار (دَين مسجّل) · ${missing.length} مفقود · ${empty.length} صفر بايت`);
 console.log(`RESULT: OK — كل مسار دليل بصري بيشاور على ملف موجود وحجمه أكبر من صفر (checker ${sha})`);
 process.exit(0);
