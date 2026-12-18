@@ -54371,7 +54371,7 @@
   },
   {
    "id": "V9.1.003",
-   "type": "rule",
+   "type": "concept",
    "title": "موضوع متعدد التخصصات",
    "body": "هندسة المياه الجوفية تستعين بعلوم التربة والهيدروليكا والهيدرولوجيا والصرف والجيوفيزياء والجيولوجيا والرياضيات والأجرونومي والميتالورجيا والبكتريولوجيا والهندسة الكهربية والميكانيكية والكيميائية، ولا يكفي فيها فرع واحد.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 1",
@@ -54429,7 +54429,7 @@
   },
   {
    "id": "V9.1.011",
-   "type": "rule",
+   "type": "concept",
    "title": "موازنة الخزان الجوفي",
    "body": "تغير المخزون الجوفي يساوي الفرق بين التغذية والتصريف. زيادة التغذية على التصريف ترفع المخزون، والعكس.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 4",
@@ -54581,7 +54581,7 @@
   },
   {
    "id": "V9.1.032",
-   "type": "rule",
+   "type": "concept",
    "title": "سمك النطاقين يتغير بالزمن",
    "body": "أثناء التغذية يزيد التشبع على حساب نطاق التهوية، وعندما يزيد التصريف على التغذية يقل التشبع ويزيد نطاق التهوية.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 10",
@@ -56541,7 +56541,7 @@
    "id": "V9.4.004",
    "type": "rule",
    "title": "خطة الدراسة",
-   "body": "التخطيط ينتهي بوثيقة تحدد المهام كلها: العمل الميداني المطلوب، وحجم منطقة الدراسة، والجدول الزمني، ومستوى الدراسة، والمشاكل الخاصة كالتصاريح والوصول والمواد الخطرة.",
+   "body": "يجب كتابة خطة دراسة (POS) عند إتمام مرحلة التخطيط، تحدد كل المهام اللازمة لإنتاج الناتج النهائي: العمل الميداني المطلوب، وحجم منطقة الدراسة، والجدول الزمني، ومستوى الدراسة، والمشاكل الخاصة كالتصاريح والوصول والمواد الخطرة.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 45",
    "quote": "To complete the planning stage, a plan of study (POS) that defines all of the tasks that will need to be completed to produce the final product should be written"
   },
@@ -57092,7 +57092,7 @@
    "id": "V9.4.078",
    "type": "rule",
    "title": "تباعد الثقوب",
-   "body": "في الظروف المتجانسة يجوز توزيع الثقوب على شبكة منتظمة، وفي الظروف غير المتجانسة تُوزَّع تبعاً للتباين المحلي. وتقليل التباعد يزيد التفصيل ويزيد الكلفة.",
+   "body": "يجب أن تُوزَّع آبار الرصد بما يطابق التباين المحلي حين تكون الظروف غير متجانسة، ويجوز في الظروف المتجانسة توزيعها على شبكة منتظمة؛ وتقليل التباعد يزيد التفصيل ويزيد الكلفة.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 95",
    "quote": "Where conditions are uniform, it may be satisfactory to install observation holes on a grid with holes spaced at uniform intervals. Where conditions are not uniform, wells should be located to conform to the local variations in conditions. … for a detailed study, the spacing must be reduced to provide the necessary detail.",
    "quote2": "for a detailed study, the spacing must be reduced to provide the necessary detail"
@@ -57330,7 +57330,7 @@
    "id": "V9.5.002",
    "type": "rule",
    "title": "أربعة عناصر قبل أي تنبؤ",
-   "body": "نوع التحكم ومقداره، ونصف قطر البئر والفواصل المفتوحة، وتوزيع التوصيلية في المنطقة المتأثرة، وخصائص الخزن.",
+   "body": "يجب تحديد أربعة عناصر قبل التنبؤ بتوزيع الرأس حول بئر محكوم: نوع التحكم ومقداره، ونصف قطر البئر والفواصل المفتوحة، وتوزيع التوصيلية في المنطقة المتأثرة، وخصائص الخزن.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 3",
    "quote": "To summarize, head distribution in the vicinity of a controlled well can be predicted if we know (1) the type (flow or head) and magnitude of control applied at the well, (2) the well radius, the depths at which the well bore is open to the aquifer, and the hydraulic conditions along the bore, (3) the three-dimensional distribution of hydraulic conductivity in the region affected by the well, and (4) the storage characteristics of the aquifer.",
    "quote_kind": "supporting"
@@ -57339,7 +57339,7 @@
    "id": "V9.5.003",
    "type": "rule",
    "title": "ثلاث مراحل",
-   "body": "تصميم، ثم رصد ميداني، ثم تحليل بيانات. التصميم أهمها وأقلها شهرة.",
+   "body": "يجب أن يمر اختبار الخزان بثلاث مراحل: التصميم، ثم الرصد الميداني، ثم تحليل البيانات؛ والتصميم أهمها وأقلها شهرة.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 2",
    "quote": "Aquifer tests require three phases as follows: DESIGN.",
    "quote_kind": "supporting"
@@ -57391,7 +57391,7 @@
    "id": "V9.5.009",
    "type": "rule",
    "title": "تقييم الموقع أولاً",
-   "body": "ابحث عن آبار إنتاج أو آبار مهجورة تصلح للاختبار قبل إنشاء آبار جديدة، فالغالب أن التركيبات القائمة غير صالحة للمراقبة.",
+   "body": "يجب تقييم الموقع قبل الاختبار: ابحث عن آبار إنتاج أو آبار مهجورة تصلح للاختبار قبل إنشاء آبار جديدة، فالغالب أن التركيبات القائمة غير صالحة للمراقبة.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 8",
    "quote": "The importance of making the pretest site evaluation cannot be overstressed.",
    "quote_kind": "supporting"
@@ -57400,7 +57400,7 @@
    "id": "V9.5.010",
    "type": "rule",
    "title": "متطلبات بئر التحكم",
-   "body": "طاقة ومضخة وتحكم تصريف موثوقة، وصرف المياه بعيداً عن الخزان، ووصول لرأس البئر، وإمكانية قياس العمق قبل الضخ وأثناءه وبعده.",
+   "body": "يجب أن يكون بئر التحكم مجهزًا بطاقة ومضخة وتحكم تصريف موثوقة، وأن تُصرَّف المياه بعيدًا عن الخزان، وأن يتوفر وصول لرأس البئر وقياس العمق قبل الضخ وأثناءه وبعده.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 8",
    "quote": "If it is to be pumped, the control well must be equipped with reliable power, pump, and discharge-control equipment.",
    "quote_kind": "supporting"
@@ -57409,7 +57409,7 @@
    "id": "V9.5.011",
    "type": "rule",
    "title": "متطلبات آبار المراقبة",
-   "body": "اختبار استجابة كل بئر بحقن حجم معروف، وتثبيت نقطة قياس، وقياس المسافة من بئر التحكم بدقة.",
+   "body": "يجب اختبار استجابة كل بئر بحقن حجم معروف من الماء وقياس الهبوط التالي، وتثبيت نقطة قياس، وقياس المسافة من بئر التحكم بدقة.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 8",
    "quote": "Response of all wells to changing water stages should be tested by injecting a known volume of water into each well and measuring the subsequent decline of water level.",
    "quote_kind": "supporting"
@@ -57470,7 +57470,7 @@
   },
   {
    "id": "V9.5.018",
-   "type": "rule",
+   "type": "concept",
    "title": "بئر واحد يكفي أحياناً",
    "body": "بئر مراقبة واحد على مسافة مناسبة يعطي بيانات حاسمة للتوصيلية والخزن، والمسافة هي التي تحدد أين يقع القياس على المنحنى.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 10",
@@ -57490,7 +57490,7 @@
    "id": "V9.5.020",
    "type": "rule",
    "title": "كل الآبار على ورقة واحدة",
-   "body": "ارسم الهبوط المتوقع لكل بئر مقابل t/r² على ورقة واحدة، ليكمل مجموع البيانات شكل المنحنى.",
+   "body": "يجب رسم الهبوط المتوقع لكل بئر مقابل t/r² على ورقة واحدة، ليكمل مجموع البيانات شكل المنحنى.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 10",
    "quote": "Where several wells are available, predicted response should be plotted as t/r² or r²/t for all wells on one sheet of graph paper.",
    "quote_kind": "supporting"
@@ -57506,7 +57506,7 @@
   },
   {
    "id": "V9.5.022",
-   "type": "rule",
+   "type": "concept",
    "title": "متى يفسد السريان العمودي القياس",
    "body": "في غير الأرتيزي يتأثر الهبوط بالسريان العمودي عندما يكون الزمن أقل من ٥bS/Kv في النطاق بين صفر و٠٫٢ لقيمة r/b.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 11",
@@ -57544,7 +57544,7 @@
    "id": "V9.5.026",
    "type": "rule",
    "title": "نقطة القياس",
-   "body": "نقطة مرجعية ثابتة وحدّ حاد بحيث لا يتجاوز عدم اليقين في منسوب العلامة ٠٫٠٠٣ ft، وتُعلَّم بطلاء ليقيس الراصد في الموضع نفسه.",
+   "body": "يجب أن تكون نقطة القياس عند كل بئر مرجعية ثابتة وحدّ حاد بحيث لا يتجاوز عدم اليقين في منسوب العلامة ٠٫٠٠٣ ft، وأن تُعلَّم بطلاء ليقيس الراصد في الموضع نفسه.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 15",
    "quote": "The measuring point at each observation well is a reference point, and as such, should be stable.",
    "quote_kind": "supporting"
@@ -57578,7 +57578,7 @@
   },
   {
    "id": "V9.5.030",
-   "type": "rule",
+   "type": "concept",
    "title": "التصحيح البارومتري",
    "body": "في الآبار الأرتيزية قد يصل أثر الضغط الجوي إلى قدم في أيام، فيُسجَّل الضغط الجوي بحساسية ٠٫٠١ inch of mercury ويُستخدم لتصحيح المناسيب.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 17",
@@ -57643,14 +57643,14 @@
    "id": "V9.5.037",
    "type": "rule",
    "title": "جدول قياس التصريف",
-   "body": "للمعدات الكهربائية: ٥، ١٠، ٢٠، ٣٠، ٦٠، ١٢٠، ٢٤٠، ٤٨٠، ٧٢٠، ١٤٤٠ دقيقة بعد بدء المضخة، ثم يومياً.",
+   "body": "يجب قياس التصريف للمعدات الكهربائية عند ٥، ١٠، ٢٠، ٣٠، ٦٠، ١٢٠، ٢٤٠، ٤٨٠، ٧٢٠، ١٤٤٠ دقيقة بعد بدء المضخة، ثم يوميًا.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 16",
    "quote": "Output from electrically driven equipment nominally requires measurement, and possibly adjustment, at 5, 10, 20, 30, 60, 120, 240, 480, 720, and 1,440 minutes after the pump is started and daily thereafter.",
    "quote_kind": "supporting"
   },
   {
    "id": "V9.5.038",
-   "type": "rule",
+   "type": "concept",
    "title": "اختبار المراحل وصمام التصريف",
    "body": "يُغلق الصمام جزئياً قبل التشغيل، ثم يُفتح تدريجياً كلما انخفض المنسوب للحفاظ على تصريف ثابت.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 16",
@@ -57677,7 +57677,7 @@
   },
   {
    "id": "V9.5.041",
-   "type": "rule",
+   "type": "concept",
    "title": "معادلة Theis",
    "body": "الهبوط s يُحسب بدلالة دالة البئر W(u)، والوسيط u = r²S/(٤Tt)، حيث r المسافة من البئر وt الزمن منذ بدء التصريف.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 4",
@@ -57695,7 +57695,7 @@
   },
   {
    "id": "V9.5.043",
-   "type": "rule",
+   "type": "concept",
    "title": "المطابقة اللوغاريتمية",
    "body": "ارسم s مقابل r²/t، أو مقابل ١/t لبئر واحدة، على ورق لوغاريتمي بنفس مقياس منحنى النوع، ثم حرّك الورقة بالتوازي حتى أفضل مطابقة.",
    "figure": "V9_F19.svg",
@@ -57714,7 +57714,7 @@
   },
   {
    "id": "V9.5.045",
-   "type": "rule",
+   "type": "concept",
    "title": "من أين تأتي التوصيلية والخزن",
    "body": "بعد المطابقة تُحسب التوصيلية من إزاحة المحور الرأسي، ومعامل الخزن من إزاحة المحور الأفقي، عند نقطة مطابقة واحدة.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 4",
@@ -57759,7 +57759,7 @@
   },
   {
    "id": "V9.5.050",
-   "type": "rule",
+   "type": "concept",
    "title": "صيغة التقريب",
    "body": "s = (٢٫٣٠٣Q/٤πT)·log(٢٫٢٥Tt/r²S). والثابت ٢٫٣٠٣ ناتج تحويل اللوغاريتم الطبيعي إلى عشري.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 250",
@@ -57768,7 +57768,7 @@
   },
   {
    "id": "V9.5.051",
-   "type": "rule",
+   "type": "concept",
    "title": "التوصيلية من ميل الزمن",
    "body": "في مخطط الهبوط مقابل الزمن: T = ٢٫٣٠٣Q/(٤πΔs)، حيث Δs الفرق في الهبوط على دورة لوغاريتمية كاملة.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 250، 251",
@@ -57777,7 +57777,7 @@
   },
   {
    "id": "V9.5.052",
-   "type": "rule",
+   "type": "concept",
    "title": "التوصيلية من ميل المسافة",
    "body": "في مخطط الهبوط مقابل المسافة عند زمن واحد: T = ٢٫٣٠٣Q/(٢πΔs)؛ لاحظ أن المقام ٢π لا ٤π.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 250",
@@ -57786,7 +57786,7 @@
   },
   {
    "id": "V9.5.053",
-   "type": "rule",
+   "type": "concept",
    "title": "الخزن من التقاطع",
    "body": "S = ٢٫٢٥T·t₀/r²، حيث t₀ زمن التقاطع مع محور الهبوط الصفري؛ وعند استخدام نصف قطر البئر تُوضع r_w مكان r.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 250",
@@ -57822,7 +57822,7 @@
   },
   {
    "id": "V9.5.057",
-   "type": "rule",
+   "type": "concept",
    "title": "معادلة ثيم",
    "body": "في السريان الشعاعي المستقر يكون تغير المنسوب بالنسبة للوغاريتم الطبيعي للمسافة ثابتاً ويساوي Q/(٢πKb).",
    "source_ref": "كود 57 · USGS TWRI 3-B2 - Introduction to Ground-Water Hydraulics - Programed Text (Bennett 1976) · القسم III · ص 35",
@@ -57978,7 +57978,7 @@
    "id": "V9.5.075",
    "type": "rule",
    "title": "قبل الإطلاق",
-   "body": "نظّف التجويف، وسجّل طوله وقطره بدقة، وقِس المنسوب الساكن، وابدأ القياس فوراً بعد إدخال الإزاحة.",
+   "body": "يجب تنظيف التجويف قبل إدخال الإزاحة، وتسجيل طوله وقطره بدقة، وقياس المنسوب الساكن، والبدء في القياس فورًا بعد إدخال الإزاحة.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 367",
    "quote": "Prior to introducing the slug, the well bore or test cavity needs to be as clean as possible to remove anything that will impede movement of water from the cavity to the surrounding aquifer material. The cavity length and diameter need to be recorded as accurately as possible. The static water level should then be carefully measured and recorded. Water-level measurements must begin immediately following introduction of the slug.",
    "quote_kind": "supporting"
@@ -58028,7 +58028,7 @@
   },
   {
    "id": "V9.5.081",
-   "type": "rule",
+   "type": "concept",
    "title": "خطوات اختبار المراحل",
    "body": "يبدأ عند ٢٥% من السعة التصميمية، ثم يُزاد في ثلاث أو أربع درجات مثل ٥٠ و٧٥ و١٠٠ و١٢٥%.",
    "figure": "V9_F20.svg",
@@ -58104,7 +58104,7 @@
    "id": "V9.5.089",
    "type": "rule",
    "title": "أول خطوة في التحليل",
-   "body": "ارسم أعماق المناسيب والتصريف مقابل الزمن لكل نقطة رصد، ودوّن على المنحنيات مصادر الشواذ.",
+   "body": "يجب أن يبدأ التحليل برسم أعماق المناسيب والتصريف مقابل الزمن لكل نقطة رصد، وتدوين مصادر الشواذ على المنحنيات.",
    "source_ref": "كود 55 · USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · ص 17",
    "quote": "The first step is to plot observed depths to water and discharge as a function of time for each observation point.",
    "quote_kind": "supporting"
@@ -58433,7 +58433,7 @@
   },
   {
    "id": "V9.6.019",
-   "type": "rule",
+   "type": "concept",
    "title": "في غير الأرتيزي",
    "body": "الزيادة في السعة النوعية محدودة، وقدرها يتوقف على مقدار الهبوط، ويُفضّل ألا يتجاوز الهبوط ٦٠ إلى ٦٥% من سماكة الخزان.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 169",
@@ -58609,7 +58609,7 @@
    "id": "V9.6.042",
    "type": "rule",
    "title": "لا تُضف حصى بلا سبب",
-   "body": "التغليف يزيد كلفة البئر وصعوبة إنشائه، فلا يُستخدم إلا إذا جعلت ظروف الخزان استخدامه مفيداً.",
+   "body": "لا يجوز استخدام التغليف الحصوي إلا إذا جعلت ظروف الخزان استخدامه مفيدًا استثنائيًا، لأنه يزيد كلفة البئر وصعوبة إنشائه.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 473",
    "quote": "A gravel pack normally should not be used unless aquifer conditions make pack use unusually advantageous. Use of a pack usually increases the cost and difficulty of constructing a well."
   },
@@ -58639,7 +58639,7 @@
    "id": "V9.6.046",
    "type": "rule",
    "title": "مواصفة الحبيبات",
-   "body": "حبيبات الحصى منتظمة، وأكبر ما يمكن بما لا يخل بتثبيت الخزان وسهولة التركيب.",
+   "body": "يجب أن تكون حبيبات الحصى منتظمة وأكبر ما يمكن بما لا يخل بتثبيت الخزان وسهولة التركيب.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 175",
    "quote": "Where gravel packing is required, the grain size of the pack should be uniform and as large as possible commensurate with stabilization of the aquifer and ease of installation."
   },
@@ -59237,7 +59237,7 @@
    "id": "V9.7.027",
    "type": "rule",
    "title": "ميّز حدّ الطبيعة من حدّ النموذج",
-   "body": "حدود النظام الطبيعي وحدود النموذج ليسا الشيء نفسه في الغالب، والخلط بينهما خطأ شائع. تمثيل حدّ في النموذج لا يعني أنه حدّ في الطبيعة.",
+   "body": "يجب التمييز بعناية بين حدود النظام الطبيعي وحدود النموذج، لأنهما في الغالب ليسا الشيء نفسه: تمثيل حدّ في النموذج لا يعني أنه حدّ في الطبيعة.",
    "source_ref": "كود 61 · USGS TWRI 3-B5 - Definition of Boundary and Initial Conditions in Ground-Water Flow Analysis (Franke et al 1987) · ص 7",
    "quote": "it is essential to distinguish carefully between the “physical” boundaries of the natural system and the boundaries of the model… they are often not the same"
   },
@@ -59531,7 +59531,7 @@
    "id": "V9.7.064",
    "type": "rule",
    "title": "الجبر لا يفترض، والتحليل الإحصائي يفترض",
-   "body": "الانحدار كعملية جبرية لا يحمل افتراضات إضافية. لكن تحليل النتائج والتنبؤات إحصائيًا يحتاج افتراضات صريحة، وإن لم تُذكر صار كل استنتاج مبنيًا عليها بلا إعلان.",
+   "body": "الانحدار كعملية جبرية لا يحمل افتراضات إضافية، لكن تحليل النتائج إحصائيًا يجب أن يُبنى على افتراضات معلنة، وإن لم تُذكر صار كل استنتاج مبنيًا عليها بلا إعلان.",
    "source_ref": "كود 59 · USGS TWRI 3-B4 - Regression Modeling of Ground-Water Flow (Cooley and Naff 1990) · القسم ٥ · ص 163",
    "quote": "As a purely algebraic process, regression contains no assumptions… However, to statistically analyze results… additional assumptions must be made"
   },
@@ -59563,7 +59563,7 @@
    "id": "V9.7.068",
    "type": "rule",
    "title": "الإحصاءات مؤشر أولي، والبواقي هي الفحص",
-   "body": "فحص الإحصاءات يعطي مؤشرًا أوليًا فقط. الحكم على الافتراضات يحتاج فحص البواقي، لأنه هو ما يكشف الأنماط التي لا تُظهرها الأرقام المجملة.",
+   "body": "فحص الإحصاءات يعطي مؤشرًا أوليًا فقط، ويجب فحص البواقي للحكم على صلاحية الافتراضات، لأنه هو ما يكشف الأنماط التي لا تُظهرها الأرقام المجملة.",
    "source_ref": "كود 59 · USGS TWRI 3-B4 - Regression Modeling of Ground-Water Flow (Cooley and Naff 1990) · القسم ٥ · ص 167",
    "quote": "Examination of the statistics… should give a preliminary indication… However, a thorough analysis of residuals is necessary in order to examine the validity of the assumptions"
   },
@@ -60293,7 +60293,7 @@
    "id": "V9.8.027",
    "type": "rule",
    "title": "التوصيل يُقاس في الميدان",
-   "body": "قيمة التوصيل تتغيّر بتغيّر الظروف بين لحظة أخذ العينة ولحظة التحليل. الحصول على قيمة ميدانية دقيقة أمر جوهري لا رفاهية.",
+   "body": "قيمة التوصيل تتغيّر بتغيّر الظروف بين لحظة أخذ العينة ولحظة التحليل، فيجب الحصول على قيمة ميدانية دقيقة، وليست رفاهية.",
    "source_ref": "كود 65 · USGS TWRI 1-D2 - Guidelines for Collection and Field Analysis of Ground-Water Samples (Wood 1976) · ص 10",
    "quote": "it is essential to obtain an accurate field determination"
   },
@@ -60884,7 +60884,7 @@
   },
   {
    "id": "V9.8.103",
-   "type": "rule",
+   "type": "concept",
    "title": "خذ العينة قرب رأس البئر",
    "body": "الجمع قرب رأس البئر يقلّل ثلاثة أخطاء في وقت واحد: احتمال التلوث، وترسيب المواد الذائبة، وفقد الغازات الذائبة.",
    "source_ref": "كود 65 · USGS TWRI 1-D2 - Guidelines for Collection and Field Analysis of Ground-Water Samples (Wood 1976) · ص 4",
@@ -62437,7 +62437,7 @@
    "id": "V9.10.071",
    "type": "rule",
    "title": "عمق الاستكشاف وسلامة العينات في حفر النزح",
-   "body": "عمق ثقوب الاستكشاف في نطاق الحفر والمنطقة المجاورة من ١ إلى ٢ × عمق الحفر المقترح، وتُسجَّل الثقوب بعناية وتُؤخذ العينات على مسافات ١٫٥ م أو عند كل تغيّر في التكوين أيهما أقل، وتُجرى تحاليل ميكانيكية على عينات الطمي والمواد الأخشن. وعند وجود أكثر من طبقة حاملة تُقاس المناسيب الساكنة في كل طبقة بمناسيب منفصلة، وتُنفَّذ تجارب ضخ لتحديد النفاذية والمخزون وظروف الحدود.",
+   "body": "يجب أن تُحفر ثقوب الاستكشاف في نطاق الحفر والمنطقة المجاورة إلى عمق من ١ إلى ٢ × عمق الحفر المقترح، وأن تُسجَّل الثقوب بعناية وتُؤخذ العينات على مسافات ١٫٥ م أو عند كل تغيّر في التكوين أيهما أقل، وأن تُجرى تحاليل ميكانيكية على عينات الطمي والمواد الأخشن. وعند وجود أكثر من طبقة حاملة تُقاس المناسيب الساكنة في كل طبقة بمناسيب منفصلة، وتُنفَّذ تجارب ضخ لتحديد النفاذية والمخزون وظروف الحدود.",
    "source_ref": "كود 104 · USBR Ground Water Manual - الجزء 1 من 3 · ص 570 · الجزء ٣",
    "quote": "In and adjacent to the area of excavation, exploration holes should be drilled to a depth 1 to 2 times the proposed depth of the excavation. The holes should be carefully logged and, ideally, samples should be taken at 1.5-meter (5-foot) intervals or at each change in formation, whichever is less. Mechanical analyses should be made on samples consisting of silt or coarser materials."
   },
