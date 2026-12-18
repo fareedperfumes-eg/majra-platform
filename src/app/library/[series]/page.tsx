@@ -163,7 +163,7 @@ export default async function EncyclopediaPage({ params }: { params: Promise<{ s
 
               {!readerId && v.file && canServeFile(v) ? (
                 <p className="mt-2 text-[11px] leading-6 text-muted">
-                  نسخة مجمعة للتنزيل — اقرأ {v.of === 7 ? "المجلدات السبعة" : "المجلدات المفردة"} من{" "}
+                  نسخة مجمعة للتنزيل — اقرأ المجلدات المفردة من{" "}
                   <Link href="/read/" className="font-bold text-accent-strong underline decoration-dotted underline-offset-4">
                     القارئ
                   </Link>
