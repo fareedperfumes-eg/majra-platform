@@ -15,6 +15,7 @@ const GATES = [
   { name: "rule-obligation", cmd: ["node", "scripts/check-rule-obligation-wording.mjs"], domain: "بطاقات الإلزام" },
   { name: "card-keys", cmd: ["node", "scripts/check-card-keys.mjs"], domain: "البطاقات" },
   { name: "unit-id-unique", cmd: ["node", "scripts/check-unit-id-unique.mjs"], domain: "البطاقات" },
+  { name: "cards-index", cmd: ["node", "scripts/build-cards-index.mjs", "--check"], domain: "البطاقات" },
   { name: "card-ids", cmd: ["python3", "scripts/check-card-ids.py"], domain: "أرقام C-0xxx" },
   { name: "rewrite-log", cmd: ["node", "scripts/check-rewrite-log.mjs"], domain: "البطاقات المتغيّرة في الكوميت" },
   { name: "attribution-guard", cmd: ["node", "scripts/check-attribution-guard.mjs"], domain: "البطاقات" },

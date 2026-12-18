@@ -20,6 +20,7 @@
  * الاستخدام: node scripts/build-cards-index.mjs [--check]
  */
 import fs from "node:fs";
+import { emitCoverage } from "./lib/gate-coverage.mjs";
 import { execSync } from "node:child_process";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -333,7 +334,9 @@ if (process.argv.includes("--check")) {
     process.exit(1);
   }
   console.log(`cards-index.json محدّث: ${doc.total} بطاقة (${doc.parsed} parsed · ${doc.not_document} not_document · ${doc.unresolved} unresolved · ${doc.malformed} malformed).`);
-  process.exit(0);
+    emitCoverage({ gate: "cards-index", measured: doc.total, total: doc.total, status: doc.total ? "ok" : "not_measured",
+    reason: `نطاق البوابة: كل بطاقة في الشجرة (${doc.total}) — parsed ${doc.parsed} · not_document ${doc.not_document} · unresolved ${doc.unresolved} · malformed ${doc.malformed}` });
+process.exit(0);
 }
 
 fs.mkdirSync(path.dirname(OUT), { recursive: true });
