@@ -1,89 +1,89 @@
 {
- "volume": 15,
- "chapter": "ch02",
- "order": 2,
- "kicker": "الفصل 2",
- "title_ar": "التشغيل: الترسيب والاتساخ والمعالجة المسبقة",
- "title_en": "",
- "count": 8,
- "cards": [
-  {
-   "unit_id": "V15.4.001",
-   "type": "rule",
-   "title": "المرشح الخرطوشي 5–10 ميكرون مش فلتر تشغيل — ده صمام أمان",
-   "body": "الترشيح الدقيق في التناضح العكسي بيتعمل بخراطيش بـ5–10 ميكرون احتجاز اسمي. وظيفتها مش الفلترة الروتينية، بل منع أي اضطراب مفاجئ في جودة التغذية من إتلاف المضخة أو الأغشية. ولو حطيتها بعد مضخة التغذية، يجب تركيب مصفاة خشنة قبلها لحماية المضخة.",
-   "source_ref": "كود 171 · §4.10.6 · ص 98",
-   "verified_by": "unverified",
-   "quote_status": "pending_quote"
-  },
-  {
-   "unit_id": "V15.4.002",
-   "type": "concept",
-   "title": "كل منظومة عكسية تقريبًا محتاجة مانع ترسيب، وبعضها محتاج حامض",
-   "body": "لأن مكوّن واحد على الأقل في التغذية هيكون فوق التشبع في المركز، فمعظم المنظومات بتحتاج مانع ترسيب، وأحيانًا حامض، للتحكم في الترسيب داخل المصفوفة. اختيار المانع مش تفصيل كيميائي — ده اللي بيحدد سقف الاسترجاع.",
-   "source_ref": "كود 171 · §4.10.6 · ص 98",
-   "verified_by": "unverified",
-   "quote_status": "pending_quote"
-  },
-  {
-   "unit_id": "V15.4.003",
-   "type": "number",
-   "title": "إزالة الملوحة بالـEDR بتاكل طاقة بنسبة للملح المشال",
-   "body": "في EDR، حوالي 2 kWh بتتصرف لنقل الأيونات لكل 3.785 m³ ناتج لكل 1000 mg/L نقص في الملوحة. يعني الطاقة دالة على كمية الملح المشالة، مش على حجم المياه — وده اللي بيخلي EDR اقتصادي للمياه المالحة قليلة الملوحة وغالي في العالية.",
-   "source_ref": "كود 171 · §4.8.3 · ص 164",
-   "verified_by": "unverified",
-   "quote_status": "pending_quote",
-   "derivation": "arithmetic_on_page_data",
-   "computed_note": "رقم محسوب على معطيات الصفحة المذكورة — مش منقول حرفيًا"
-  },
-  {
-   "unit_id": "V15.4.004",
-   "type": "number",
-   "title": "كل درجة حرارة أقل من 21°م بتزود استهلاك الطاقة 1٪",
-   "body": "قاعدة عملية في EDR: كل ارتفاع 0.5°م فوق 21°م بيقلل الطاقة 1٪، وكل درجة تحت 21°م بتزودها 1٪. الأغشية المتاحة محدودة بتغذية 38°م كحد أقصى، والحد العملي الأدنى 10°م.",
-   "source_ref": "كود 171 · §4.8.3 · ص 164",
-   "verified_by": "unverified",
-   "quote_status": "pending_quote"
-  },
-  {
-   "unit_id": "V15.2.005",
-   "type": "number",
-   "title": "مأخذ مياه البحر: عمق أكبر من ١٠ م و٥ م فوق القاع",
-   "body": "المأخذ السطحي هو الأكثر شيوعًا لسهولته، لكن موضعه محكوم: يفضل على عمق أكبر من 10 متر وعلى مسافة حوالي 5 متر فوق قاع البحر، عشان ما يشفطش رمل وطين من القاع حتى مع تغير التيارات. والمسافة المعتادة من الشاطئ من 0.1 إلى 1 كيلومتر لكبح أثر الاضطرابات والتلوث، والابتعاد أكتر بيكلف أكتر. المصدر: ورقة Membranes 11(2):138.",
-   "source_ref": "مرجع خارجي · Takabatake, Taniguchi & Kurihara (2021) Membranes 11(2):138 · CC BY 4.0 · PDF page 4",
-   "verified_by": "pdf-text",
-   "derivation": "source",
-   "quote": "The seawater intake is preferably set at a depth of more than 10 m and at approximately 5 m above the seabed in order to avoid sand and sludge from the seabed getting sucked in, even when tidal currents change [11]. It is usual to locate the intake point at a distance of 0.1–1 km from the shore to suppress the impact of such disturbances and pollution."
-  },
-  {
-   "unit_id": "V15.2.006",
-   "type": "number",
-   "title": "حوض ترسيب قبل المحطة: يوم كامل على الأقل",
-   "body": "لو الجغرافيا بتسمح، يفضل حجز مياه البحر يوم أو أكتر في حوض أو بحيرة قبل المحطة، عشان الرسوبيات تترسب والكائنات الدقيقة والمواد العضوية تتحلل. الفايدة مزدوجة: تقليل الأثر البيئي وضمان مأخذ مستقر. المصدر: ورقة Membranes 11(2):138.",
-   "source_ref": "مرجع خارجي · Takabatake, Taniguchi & Kurihara (2021) Membranes 11(2):138 · CC BY 4.0 · PDF page 5",
-   "verified_by": "pdf-text",
-   "derivation": "source",
-   "quote": "Where geographically possible, it is preferable to retain seawater for 1 day or more in a seawater reservoir or lagoon so that sediment settles and microorganisms and organic matter degrade. This helps to reduce the environmental impact and ensure a stable seawater intake [11]."
-  },
-  {
-   "unit_id": "V15.2.007",
-   "type": "concept",
-   "title": "دور المعالجة المسبقة: إزالة اللي بيسدّ الغشاء",
-   "body": "المعالجة المسبقة وظيفتها إزالة المواد اللي بتسبب الاتساخ: المواد العالقة والمواد العضوية. من غيرها التشغيل مش مستقر، والطرق المعتادة: ترشيح رملي، ترشيح غشائي، تخثير وترسيب، تعويم بالهواء المذاب، أو توليفات منها. المصدر: ورقة Membranes 11(2):138.",
-   "source_ref": "مرجع خارجي · Takabatake, Taniguchi & Kurihara (2021) Membranes 11(2):138 · CC BY 4.0 · PDF page 5",
-   "verified_by": "pdf-text",
-   "derivation": "source",
-   "quote": "The main role of pre-treatment is to remove RO foulants, which are the substances such as suspended solids and organic matters that cause RO membrane fouling. Thus, the pre-treatment process is very important to achieve stable operation of the subsequent RO process. Typical pre-treatment processes are sand filtration, membrane filtration, coagulation and sedimentation, dissolved air floatation (DAF), and their combin"
-  },
-  {
-   "unit_id": "V15.2.008",
-   "type": "number",
-   "title": "الترشيح الرملي: أنثراسيت ١ مم ورمل ٠٫٥ مم فوق حصى",
-   "body": "أكثر طريقة مثبتة هي الترشيح الرملي بمرشحات متعددة الوسائط. والمرشحات الثنائية الشائعة بتبنى من أنثراسيت بقطر 1 مم ورمل سيليكات بقطر 0.5 مم فوق طبقة حصى، وممكن يضاف وسيط تقيل زي العقيق كطبقة تالتة لتحسين الجودة لكنه مش شائع بسبب التكلفة. والترشيح الرملي لازم معاه تخثير وتلبد، مش ترشيح لوحده. المصدر: ورقة Membranes 11(2):138.",
-   "source_ref": "مرجع خارجي · Takabatake, Taniguchi & Kurihara (2021) Membranes 11(2):138 · CC BY 4.0 · PDF page 6",
-   "verified_by": "pdf-text",
-   "derivation": "source",
-   "quote": "The most proven method is sand filtration, where multi-media filters (MMF) using a combination of various filtration media of different sizes and densities are commonly used [11]. Many plants apply dual media filters (DMF), which are usually 1 mm diameter anthracite (rarely pumice) and 0.5 mm diameter silicate sand stacked on gravel."
-  }
- ]
+  "volume": 15,
+  "chapter": "ch02",
+  "order": 2,
+  "kicker": "الفصل 2",
+  "title_ar": "التشغيل: الترسيب والاتساخ والمعالجة المسبقة",
+  "title_en": "",
+  "count": 8,
+  "cards": [
+    {
+      "unit_id": "V15.4.001",
+      "type": "rule",
+      "title": "المرشح الخرطوشي 5–10 ميكرون مش فلتر تشغيل — ده صمام أمان",
+      "body": "الترشيح الدقيق في التناضح العكسي بيتعمل بخراطيش بـ5–10 ميكرون احتجاز اسمي. وظيفتها مش الفلترة الروتينية، بل منع أي اضطراب مفاجئ في جودة التغذية من إتلاف المضخة أو الأغشية. ولو حطيتها بعد مضخة التغذية، يجب تركيب مصفاة خشنة قبلها لحماية المضخة.",
+      "source_ref": "كود 171 · §4.10.6 · ص 98",
+      "verified_by": "unverified",
+      "quote_status": "pending_quote"
+    },
+    {
+      "unit_id": "V15.4.002",
+      "type": "concept",
+      "title": "كل منظومة عكسية تقريبًا محتاجة مانع ترسيب، وبعضها محتاج حامض",
+      "body": "لأن مكوّن واحد على الأقل في التغذية هيكون فوق التشبع في المركز، فمعظم المنظومات بتحتاج مانع ترسيب، وأحيانًا حامض، للتحكم في الترسيب داخل المصفوفة. اختيار المانع مش تفصيل كيميائي — ده اللي بيحدد سقف الاسترجاع.",
+      "source_ref": "كود 171 · §4.10.6 · ص 98",
+      "verified_by": "unverified",
+      "quote_status": "pending_quote"
+    },
+    {
+      "unit_id": "V15.4.003",
+      "type": "number",
+      "title": "إزالة الملوحة بالـEDR بتاكل طاقة بنسبة للملح المشال",
+      "body": "في EDR، حوالي 2 kWh بتتصرف لنقل الأيونات لكل 3.785 m³ ناتج لكل 1000 mg/L نقص في الملوحة. يعني الطاقة دالة على كمية الملح المشالة، مش على حجم المياه — وده اللي بيخلي EDR اقتصادي للمياه المالحة قليلة الملوحة وغالي في العالية.",
+      "source_ref": "كود 171 · §4.8.3 · ص 164",
+      "verified_by": "unverified",
+      "quote_status": "pending_quote",
+      "derivation": "arithmetic_on_page_data",
+      "computed_note": "رقم محسوب على معطيات الصفحة المذكورة — مش منقول حرفيًا"
+    },
+    {
+      "unit_id": "V15.4.004",
+      "type": "number",
+      "title": "كل درجة حرارة أقل من 21°م بتزود استهلاك الطاقة 1٪",
+      "body": "قاعدة عملية في EDR: كل ارتفاع 0.5°م فوق 21°م بيقلل الطاقة 1٪، وكل درجة تحت 21°م بتزودها 1٪. الأغشية المتاحة محدودة بتغذية 38°م كحد أقصى، والحد العملي الأدنى 10°م.",
+      "source_ref": "كود 171 · §4.8.3 · ص 164",
+      "verified_by": "unverified",
+      "quote_status": "pending_quote"
+    },
+    {
+      "unit_id": "V15.2.005",
+      "type": "number",
+      "title": "مأخذ مياه البحر: عمق أكبر من ١٠ م و٥ م فوق القاع",
+      "body": "المأخذ السطحي هو الأكثر شيوعًا لسهولته، لكن موضعه محكوم: يفضل على عمق أكبر من 10 متر وعلى مسافة حوالي 5 متر فوق قاع البحر، عشان ما يشفطش رمل وطين من القاع حتى مع تغير التيارات. والمسافة المعتادة من الشاطئ من 0.1 إلى 1 كيلومتر لكبح أثر الاضطرابات والتلوث، والابتعاد أكتر بيكلف أكتر. المصدر: ورقة Membranes 11(2):138.",
+      "source_ref": "مرجع خارجي · Takabatake, Taniguchi & Kurihara (2021) Membranes 11(2):138 · CC BY 4.0 · PDF page 4",
+      "verified_by": "pdf_layer",
+      "derivation": "source",
+      "quote": "The seawater intake is preferably set at a depth of more than 10 m and at approximately 5 m above the seabed in order to avoid sand and sludge from the seabed getting sucked in, even when tidal currents change [11]. It is usual to locate the intake point at a distance of 0.1–1 km from the shore to suppress the impact of such disturbances and pollution."
+    },
+    {
+      "unit_id": "V15.2.006",
+      "type": "number",
+      "title": "حوض ترسيب قبل المحطة: يوم كامل على الأقل",
+      "body": "لو الجغرافيا بتسمح، يفضل حجز مياه البحر يوم أو أكتر في حوض أو بحيرة قبل المحطة، عشان الرسوبيات تترسب والكائنات الدقيقة والمواد العضوية تتحلل. الفايدة مزدوجة: تقليل الأثر البيئي وضمان مأخذ مستقر. المصدر: ورقة Membranes 11(2):138.",
+      "source_ref": "مرجع خارجي · Takabatake, Taniguchi & Kurihara (2021) Membranes 11(2):138 · CC BY 4.0 · PDF page 5",
+      "verified_by": "pdf_layer",
+      "derivation": "source",
+      "quote": "Where geographically possible, it is preferable to retain seawater for 1 day or more in a seawater reservoir or lagoon so that sediment settles and microorganisms and organic matter degrade. This helps to reduce the environmental impact and ensure a stable seawater intake [11]."
+    },
+    {
+      "unit_id": "V15.2.007",
+      "type": "concept",
+      "title": "دور المعالجة المسبقة: إزالة اللي بيسدّ الغشاء",
+      "body": "المعالجة المسبقة وظيفتها إزالة المواد اللي بتسبب الاتساخ: المواد العالقة والمواد العضوية. من غيرها التشغيل مش مستقر، والطرق المعتادة: ترشيح رملي، ترشيح غشائي، تخثير وترسيب، تعويم بالهواء المذاب، أو توليفات منها. المصدر: ورقة Membranes 11(2):138.",
+      "source_ref": "مرجع خارجي · Takabatake, Taniguchi & Kurihara (2021) Membranes 11(2):138 · CC BY 4.0 · PDF page 5",
+      "verified_by": "pdf_layer",
+      "derivation": "source",
+      "quote": "The main role of pre-treatment is to remove RO foulants, which are the substances such as suspended solids and organic matters that cause RO membrane fouling. Thus, the pre-treatment process is very important to achieve stable operation of the subsequent RO process. Typical pre-treatment processes are sand filtration, membrane filtration, coagulation and sedimentation, dissolved air floatation (DAF), and their combin"
+    },
+    {
+      "unit_id": "V15.2.008",
+      "type": "number",
+      "title": "الترشيح الرملي: أنثراسيت ١ مم ورمل ٠٫٥ مم فوق حصى",
+      "body": "أكثر طريقة مثبتة هي الترشيح الرملي بمرشحات متعددة الوسائط. والمرشحات الثنائية الشائعة بتبنى من أنثراسيت بقطر 1 مم ورمل سيليكات بقطر 0.5 مم فوق طبقة حصى، وممكن يضاف وسيط تقيل زي العقيق كطبقة تالتة لتحسين الجودة لكنه مش شائع بسبب التكلفة. والترشيح الرملي لازم معاه تخثير وتلبد، مش ترشيح لوحده. المصدر: ورقة Membranes 11(2):138.",
+      "source_ref": "مرجع خارجي · Takabatake, Taniguchi & Kurihara (2021) Membranes 11(2):138 · CC BY 4.0 · PDF page 6",
+      "verified_by": "pdf_layer",
+      "derivation": "source",
+      "quote": "The most proven method is sand filtration, where multi-media filters (MMF) using a combination of various filtration media of different sizes and densities are commonly used [11]. Many plants apply dual media filters (DMF), which are usually 1 mm diameter anthracite (rarely pumice) and 0.5 mm diameter silicate sand stacked on gravel."
+    }
+  ]
 }

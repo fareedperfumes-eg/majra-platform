@@ -183,7 +183,7 @@
       "title": "أصغر عرض يظهر على الورق مقابل مقياس",
       "body": "الورقة توزّع الأوزان على تسعة عوامل بعد استبعاد عشرة بتحليل المكونات الرئيسية: المطر أعلى وزن 0.310 ثم الميل 0.221 ثم كثافة التصريف 0.158، وأقل الأوزان لانحناء الخريطة ومؤشر قوة المجرى 0.022. القرار هنا اجتهاد موزون، مش قياس.",
       "source_ref": "مرجع خارجي · Shawky & Hassan (2023) Remote Sensing 15(10):2561 · CC BY 4.0 · ص 1",
-      "verified_by": "pdf-text",
+      "verified_by": "pdf_layer",
       "derivation": "source",
       "quote": "The resulting weights were as follows: rainfall (RF = 0.310), slope (S = 0.221), drainage density (DD = 0.158), geology (G = 0.107), height above nearest drainage network (HAND = 0.074), landforms (LF = 0.051), Melton ruggedness number (MRN = 0.035), plan curvature (PnC = 0.022), and stream power index (SPI = 0.022)."
     },
@@ -237,7 +237,7 @@
       "title": "مثال 2.17 — ١: المعطيات المنشورة",
       "body": "المعطيات: تسعة عوامل بأوزانها، وتصنيف للمنطقة بدرجات خطر، ودقة نموذج مقاسة بمنحنى ROC. النسب المنشورة: 59.2% خطر منخفض جدًا ومنخفض، 21% مرتفع جدًا ومرتفع، 19.8% متوسط.",
       "source_ref": "مرجع خارجي · Shawky & Hassan (2023) Remote Sensing 15(10):2561 · CC BY 4.0 · ص 1",
-      "verified_by": "pdf-text",
+      "verified_by": "pdf_layer",
       "derivation": "source",
       "quote": "The study found that 59.2% of the area assessed was at very low and low risk of a flash flood, 21% was at very high and high risk, and 19.8% was at moderate risk."
     },
@@ -287,7 +287,7 @@
       "title": "مثال 2.17 — ٦: ما يضيع من القرار",
       "body": "دقة النموذج المنشورة 91.6% بمساحة تحت منحنى ROC. الرقم ده بيوصف قدرة النموذج على ترتيب المناطق حسب الحساسية، مش قدرته على تحديد عمق مياه أو تصريف — فقرار التصميم الهيدروليكي خارج نطاق الورقة.",
       "source_ref": "مرجع خارجي · Shawky & Hassan (2023) Remote Sensing 15(10):2561 · CC BY 4.0 · ص 1, 19",
-      "verified_by": "pdf-text",
+      "verified_by": "pdf_layer",
       "derivation": "source",
       "quote": "Using the area under the receiver operating characteristic curve (AUC ROC) as a statistical evaluation metric, the GIS-based AHP model developed demonstrated excellent predictive accuracy, achieving a score of 91.6%."
     },
@@ -297,7 +297,7 @@
       "title": "مثال 2.17 — ٧: حدود المثال",
       "body": "حدود المثال كما تقولها الورقة: النموذج بيشتغل في مناطق بلا مقاييس، وده مصدر قوته وشكه في نفس الوقت. والعوامل اتنقّت بمراجعة أدبيات وخبرة باحثين قبل التحليل الإحصائي، فالذاتية اتقللت مش اتشالت.",
       "source_ref": "مرجع خارجي · Shawky & Hassan (2023) Remote Sensing 15(10):2561 · CC BY 4.0 · ص 1",
-      "verified_by": "pdf-text",
+      "verified_by": "pdf_layer",
       "derivation": "source",
       "quote": "The current research proved that AHP, among the most dependable methods for multi-criteria decision-making (MCDM), can effectively classify the degree of flash flood risk in ungauged arid areas."
     },
@@ -458,7 +458,7 @@
       "title": "ما تدعمه الورقة في هذا الفصل",
       "body": "الورقة تدعم إن خرائط حساسية السيول ممكن تتبني من بيانات ساتلية وعوامل مورفومترية في منطقة جافة، وبأدوات متاحة (GIS وتحليل قرار متعدد المعايير). الحد: المخرجات خرائط حساسية نسبية، مش تصريف ولا عمق.",
       "source_ref": "مرجع خارجي · Shawky & Hassan (2023) Remote Sensing 15(10):2561 · CC BY 4.0 · ص 1",
-      "verified_by": "pdf-text",
+      "verified_by": "pdf_layer",
       "derivation": "source",
       "quote": "The current study aims to map and predict flash flood prone areas utilizing a spatial analytic hierarchy process (AHP) that integrates GIS capabilities, remote sensing datasets, the NASA Giovanni web tool application, and principal component analysis (PCA)."
     },
@@ -488,7 +488,7 @@
       "title": "ملخص حالات فشل متكررة — ٢: ما عرضه الفصل",
       "body": "الفصل عرض تسعة عوامل وأوزانها وتصنيفًا للمنطقة ودقة. حالة الفشل اللي لازم تتحفظ: الأوزان نفسها نتيجة اجتهاد موزون على مراجعة أدبيات وخبرة، فنقلها لمنطقة تانية بدون إعادة معايرة بيسرق منك أصل القرار.",
       "source_ref": "مرجع خارجي · Shawky & Hassan (2023) Remote Sensing 15(10):2561 · CC BY 4.0 · ص 1",
-      "verified_by": "pdf-text",
+      "verified_by": "pdf_layer",
       "derivation": "source",
       "quote": "By reducing the dimensionality of the data, we eliminated ten explanatory variables, and only nine relatively less correlated factors were retained, which prevented the creation of an ill-structured model."
     },

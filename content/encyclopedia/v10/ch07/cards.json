@@ -1,152 +1,152 @@
 {
- "volume": 10,
- "chapter": "ch07",
- "order": 7,
- "kicker": "PFAS ومخلفات المعالجة",
- "title_ar": "إزالة PFAS ومخلفات محطات المعالجة",
- "title_en": "PFAS removal and treatment plant residuals",
- "count": 14,
- "cards": [
-  {
-   "unit_id": "V10.7.001",
-   "type": "concept",
-   "title": "الكربون المنشط الحبيبي: امتزاز على سطح مسامي",
-   "body": "الكربون المنشط الحبيبي وسط امتزازي مسامي بمساحة سطح داخلية عالية جدًا، بيتصنع من الفحم القيري واللجنيت والخث والخشب وقشور جوز الهند وغيرها. الماء بيعدي على أعمدة أو فرش من الكربون، والملوثات الذائبة بتفصل بالامتزاز على سطح المسام. وفي حالة PFAS، الأدبيات بتقول إن آليات الامتزاز الأساسية تفاعلات كارهة للماء وكهروستاتيكية. المصدر: تقرير EPA.",
-   "quote": "GAC is a porous adsorptive media with extremely high internal surface area. … When water is treated with GAC, it passes through treatment columns or beds containing GAC. The process separates dissolved contaminants from the water through adsorption to the surfaces in the pores of the GAC. In the case of PFAS, the literature suggests that the primary mechanisms of adsorption include both hydrophobic and electrostatic interactions",
-   "source_ref": "مرجع خارجي · US EPA (2024) 815R24011 «PFAS BAT/SSCT» · public domain · PDF page 16",
-   "verified_by": "pdf-text",
-   "derivation": "source"
-  },
-  {
-   "unit_id": "V10.7.002",
-   "type": "concept",
-   "title": "الكربون المنشط مش بس لـPFAS: بيشيل طعم ورائحة ومواد عضوية",
-   "body": "بجانب إزالة PFAS، الكربون المنشط بيشيل ملوثات تانية: مركبات الطعم والرائحة، والمواد العضوية الطبيعية، والمركبات العضوية المتطايرة، والمركبات العضوية الصناعية، وسلائف نواتج التطهير بالكلور. الفايدة الاقتصادية إن نفس الوسيط بيخدم أكتر من هدف، والعيب إن سعة الامتزاز بتتقسم على الملوثات كلها. المصدر: تقرير EPA.",
-   "quote": "In addition to removing PFAS, GAC can remove contaminants including taste and odor compounds, natural organic matter, volatile organic compounds, synthetic organic compounds, disinfection byproduct precursors, and radon.",
-   "source_ref": "مرجع خارجي · US EPA (2024) 815R24011 «PFAS BAT/SSCT» · public domain · PDF page 16",
-   "verified_by": "pdf-text",
-   "derivation": "source"
-  },
-  {
-   "unit_id": "V10.7.003",
-   "type": "number",
-   "title": "التناضح العكسي والنانو: إزالة أعلى من ٩٩٪ لـPFOA وPFOS",
-   "body": "قاعدة بيانات EPA لمعالجة مياه الشرب فيها بيانات واسعة عن إزالة PFAS بالتناضح العكسي والنانو ترشيح، من المعمل والبايلوت والمحطات الكاملة. وكفاءة الإزالة لكثير من مركبات PFAS في التسعينات العليا وتحت حدود الكشف التحليلي، وبالنسبة لـPFOA وPFOS أقصى كفاءة إزالة أكبر من 99% وتحت حدود الكشف. المصدر: تقرير EPA.",
-   "quote": "The literature demonstrates PFAS removal efficiencies for many PFAS compounds in the high 90 percent range and to levels below analytical detection limits. For PFOA and PFOS, maximum removal efficiencies are greater than 99 percent, also to below analytical detection limits and lower than the regulatory thresholds currently under consideration.",
-   "source_ref": "مرجع خارجي · US EPA (2024) 815R24011 «PFAS BAT/SSCT» · public domain · PDF page 34",
-   "verified_by": "pdf-text",
-   "derivation": "source"
-  },
-  {
-   "unit_id": "V10.7.004",
-   "type": "number",
-   "title": "محلول الأغشية: من ٨ إلى ١٥٪ من التغذية وتركيز PFAS من ٦ إلى ١٢ ضعف",
-   "body": "محلول الأغشية المركّز بيمثل من 8 إلى 15% من مياه التغذية (يعني 100% ناقص نسبة الاسترجاع). وبافتراض كفاءة إزالة 95%، تركيز PFAS في هذا التيار بيبقى حوالي 6 إلى 12 ضعف تركيزه في مياه الدخول. الرقم ده هو اللي بيحكم خيارات التخلص، مش تركيز الماء المنتج. المصدر: تقرير EPA.",
-   "quote": "flows at these facilities would account for 8 to 15 percent of influent (i.e., 100 percent minus the recovery rate). … Assuming these facilities achieve 95 percent removal efficiency, PFAS concentrations in this waste stream would be approximately 6 to 12 times the concentration in influent water.",
-   "source_ref": "مرجع خارجي · US EPA (2024) 815R24011 «PFAS BAT/SSCT» · public domain · PDF page 37",
-   "verified_by": "pdf-text",
-   "derivation": "source"
-  },
-  {
-   "unit_id": "V10.7.005",
-   "type": "concept",
-   "title": "التخلص من محلول الأغشية: تصريف سطحي أو صرف صحي والحقن العميق في فلوريدا",
-   "body": "لمعظم الأنظمة، التخلص من محلول الأغشية بيتم بالتصريف لمياه سطحية أو على شبكة الصرف الصحي، والحقن في بئر عميق شائع في فلوريدا، ونسبة صغيرة بتستخدم الري أو أحواض التبخير أو إعادة التدوير. والحجم الكبير للمخلفات عائق معروف لتبني فصل الأغشية عمومًا، وتركيز PFAS العالي في المخلفات ممكن يحدد خيارات التخلص أو يفرض معالجة إضافية حسب اللوائح المحلية. المصدر: تقرير EPA.",
-   "quote": "For disposal of membrane concentrate, most systems use surface water discharge or discharge to sanitary sewer. Deep well injection is common in Florida. A small percentage of systems use land application, evaporation ponds, or recycling (Mickley, 2018). The large volume of residuals is a well-known obstacle to adoption of membrane separation technology, in general.",
-   "source_ref": "مرجع خارجي · US EPA (2024) 815R24011 «PFAS BAT/SSCT» · public domain · PDF page 37",
-   "verified_by": "pdf-text",
-   "derivation": "source"
-  },
-  {
-   "unit_id": "V10.7.006",
-   "type": "concept",
-   "title": "خلاصة EPA: الكربون المنشط والتبادل الأيوني مرشحان لتقنية متاحة أفضل",
-   "body": "خلاصة تقييم EPA: الكربون المنشط الحبيبي مرشح لأن يكون تقنية متاحة أفضل، لأنه بيحقق كفاءة إزالة عالية وهو تكنولوجيا ناضجة ومستخدمة على نطاق كامل في محطات كتير. والتبادل الأيوني بالراتنج الانتقائي لـPFAS مرشح لنفس السبب. المصدر: تقرير EPA.",
-   "quote": "• GAC is a potential BAT. It has been shown to achieve high removal efficiency for PFAS. It is a mature and established technology in general and has been used for full-scale treatment of PFAS at many facilities. … • IX is a potential BAT. PFAS-selective resin has been shown to achieve high removal efficiency for PFAS. IX is a mature and established technology in general and PFASselective resin has been used for full-scale treatment at several facilities.",
-   "source_ref": "مرجع خارجي · US EPA (2024) 815R24011 «PFAS BAT/SSCT» · public domain · PDF page 41",
-   "verified_by": "pdf-text",
-   "derivation": "source"
-  },
-  {
-   "unit_id": "V10.7.007",
-   "type": "concept",
-   "title": "تكنولوجيات الامتثال للأنظمة الصغيرة: الكربون والتبادل والتناضح",
-   "body": "التكنولوجيا لازم تكون فعّالة وميسورة عشان تتسمى تقنية امتثال للأنظمة الصغيرة. والتكنولوجيات اللي بتوفي شرط الفعالية هي نفسها المسمى كتقنية متاحة أفضل: الكربون المنشط الحبيبي، والتبادل الأيوني الانتقائي لـPFAS، والتناضح العكسي. المصدر: تقرير EPA.",
-   "quote": "logy must be both effective and affordable to be designated as an SSCT. Technologies that meet the effectiveness criterion include those designated as BATs for the rule: GAC, PFASselective IX, and RO.",
-   "source_ref": "مرجع خارجي · US EPA (2024) 815R24011 «PFAS BAT/SSCT» · public domain · PDF page 43",
-   "verified_by": "pdf-text",
-   "derivation": "source"
-  },
-  {
-   "unit_id": "V10.7.008",
-   "type": "number",
-   "title": "حد الـ٧٠ نانوجرام: ليه التناضح المنزلي مش خيار امتثال",
-   "body": "التناضح العكسي المنزلي مش خيار امتثال حاليًا، لأن الخيارات التنظيمية قيد النظر بتطلب معالجة لتركيزات أقل من 70 نانوجرام/لتر إجمالي PFOA وPFOS، وده المعيار الحالي لشهادات أجهزة المعالجة المنزلية. ومن المتوقع إنه يبقى خيار امتثال للأنظمة الصغيرة لو اتطور معيار شهادة جديد يطابق المعيار التنظيمي. المصدر: تقرير EPA.",
-   "quote": "POU RO is not currently a compliance option because the regulatory options under consideration require treatment to concentrations below 70 ng/L total of PFOA and PFOS, the current certification standard for POU devices.",
-   "source_ref": "مرجع خارجي · US EPA (2024) 815R24011 «PFAS BAT/SSCT» · public domain · PDF page 43",
-   "verified_by": "pdf-text",
-   "derivation": "source"
-  },
-  {
-   "unit_id": "V10.7.009",
-   "type": "number",
-   "title": "الترسيب المسبق بيشيل من ٥٠ إلى ٩٠٪ من المواد الصلبة",
-   "body": "أحواض الترسيب المسبق بتشيل من 50 إلى 90% من المواد الصلبة الداخلة، والنسبة بتعتمد على تركيب المواد نفسها. الرمل والحصى بيترسبوا بسرعة (حبيبة رمل 600 ميكرون بترسب بمعدل 900 متر في الساعة)، بينما الطين والمواد العضوية بتترسب ببطء شديد (حبيبة طين 2 ميكرون بمعدل 10 ملليمتر في الساعة). المصدر: تقرير EPA عن مخلفات المحطات.",
-   "quote": "Depending on the composition, settling basins can remove between 50 and 90 percent of the influent solids (U.S. EPA, 1999). … Silt also has a slow settling velocity; 2-micron silt particles settle at a rate of 10 millimeters per hour (0.4 inches per hour). Sand and grit settle more rapidly; 600-micron sand particles settle at a rate of 900 meters per hour (50 feet per minute)",
-   "source_ref": "مرجع خارجي · US EPA (2011) 820-R-11-003 «Treatment Plant Residuals Management» · public domain · PDF page 159",
-   "verified_by": "pdf-text",
-   "derivation": "source"
-  },
-  {
-   "unit_id": "V10.7.010",
-   "type": "number",
-   "title": "حمأة التيسير الكيميائي بتتراص ضعيف: من ٠٫٥ إلى ٢٪ مواد صلبة",
-   "body": "حمأة الشبّة والحديد بتتراص بشكل ضعيف، ونسبة المواد الصلبة فيها من 0.5 إلى 2%، وده اللي يفسر ليه حجم الحمأة كبير جدًا مقارنة بكمية المواد الصلبة الجافة. لو المصدر فيه مواد عالقة عالية، الحمأة بتحتوي نسبة أعلى من المرسبات الهلامية. المصدر: تقرير EPA عن مخلفات المحطات.",
-   "quote": "The alum and ferric (or iron) sludge exhibit poor compaction traits, ranging from 0.5 to 2 percent solids",
-   "source_ref": "مرجع خارجي · US EPA (2011) 820-R-11-003 «Treatment Plant Residuals Management» · public domain · PDF page 161",
-   "verified_by": "pdf-text",
-   "derivation": "source"
-  },
-  {
-   "unit_id": "V10.7.011",
-   "type": "number",
-   "title": "مثال من جدول: محطة ١٠٠١ إلى ٣٣٠٠ مليون جالون/يوم بحمأة ٧٧٠ جالون/يوم",
-   "body": "في جدول EPA لحجوم الحمأة: لمحطة بتصرف من 1,001 إلى 3,300 مليون جالون في اليوم، مدى الحمأة من 7 إلى 2,600 جالون في اليوم، والمتوسط 770. ولما التصرف يزيد لأكبر من مليون مليون جالون في اليوم، المتوسط يوصل 473,500 جالون في اليوم. المدى الواسع في كل صف معناه إن الحمأة بتتأثر بجودة المصدر والمعالجة مش بالتصرف لوحده. المصدر: تقرير EPA عن مخلفات المحطات.",
-   "quote": "1,001 to 3,300 0.23 0.7 7 – 2,600 770 … Greater than 1,000,000 270 430 4,300 – 1,596,900 473,500",
-   "source_ref": "مرجع خارجي · US EPA (2011) 820-R-11-003 «Treatment Plant Residuals Management» · public domain · PDF page 161",
-   "verified_by": "pdf-text",
-   "derivation": "source"
-  },
-  {
-   "unit_id": "V10.7.012",
-   "type": "concept",
-   "title": "مخلفات الفلاتر: فقد الضغط هو المؤشر على نهاية التشغيل",
-   "body": "الترشيح بيشيل المواد العالقة وهي بتتراكم في مسام الوسط، وكل ما التشغيل يكمل بيصعب على الماء إنه يعدي، والحالة دي اسمها فقد الضغط وبتعتبر مؤشر على ضعف أداء الفلتر. يعني غسيل الفلتر مش على جدول زمني ثابت، هو على فقد الضغط. المصدر: تقرير EPA عن مخلفات المحطات.",
-   "quote": "As the filter run continues and more particles are removed, it becomes more difficult for the inlet water to easily make its way through the filter. This condition is called filter head loss and is an indication of waning filter perf",
-   "source_ref": "مرجع خارجي · US EPA (2011) 820-R-11-003 «Treatment Plant Residuals Management» · public domain · PDF page 163",
-   "verified_by": "pdf-text",
-   "derivation": "source"
-  },
-  {
-   "unit_id": "V10.7.013",
-   "type": "number",
-   "title": "مخلفات التناضح: تنظيف الأغشية من ٠٫٢ إلى ٠٫٤٪ من التغذية يوميًا",
-   "body": "لمحطات الأغشية، مخلفات التنظيف الكيميائي في المكان بتطلع أقل من 0.05% من تصرف التغذية شهريًا، ومخلفات التنظيف الخلفي اليومي ممكن تكون من 0.2 إلى 0.4% من تصرف التغذية. يعني الحمل مش من التنظيف نفسه، الحمل من مياه الغسيل اليومية. المصدر: تقرير EPA عن مخلفات المحطات.",
-   "quote": "Monthly CIP wastes normally <0.05% of plant feed flow rate. Daily CEBW wastes might be 0.2 to 0.4% of plant feed flow rate.",
-   "source_ref": "مرجع خارجي · US EPA (2011) 820-R-11-003 «Treatment Plant Residuals Management» · public domain · PDF page 166",
-   "verified_by": "pdf-text",
-   "derivation": "source"
-  },
-  {
-   "unit_id": "V10.7.014",
-   "type": "number",
-   "title": "كيماويات تنظيف الأغشية: هيبوكلوريت ٥٠٠ إلى ١٠٠٠ ملجم/لتر",
-   "body": "الكيماويات الشائعة في تنظيف الأغشية: هيبوكلوريت الصوديوم من 500 إلى 1,000 ملجم/لتر ككلور، وحمض ستريك أو هيدروكلوريك بأس هيدروجيني من 1 إلى 2، وصودا كاوية بأس من 12 إلى 13، ومادة سطحية نشطة بنسبة 0.1% بالوزن. ومحاليل التنظيف المستهلكة بتبقى بأس هيدروجيني من 2 إلى 14، ومواد عالقة لحد 500 ملجم/لتر. المصدر: تقرير EPA عن مخلفات المحطات.",
-   "quote": "Sodium hypochlorite – 500 to 1,000 mg/L as Cl2. Citric or hydrochloric acid – pH 1 to 2. Caustic soda – pH 12 to 13. Surfactant – 0.1% by weight. … pH from 2 to 14. Chlorine residual up to 1,000 mg/L as Cl2. Low concentrations of surfactants. TSS up to 500 mg/L",
-   "source_ref": "مرجع خارجي · US EPA (2011) 820-R-11-003 «Treatment Plant Residuals Management» · public domain · PDF page 166",
-   "verified_by": "pdf-text",
-   "derivation": "source"
-  }
- ],
- "conflicts": []
+  "volume": 10,
+  "chapter": "ch07",
+  "order": 7,
+  "kicker": "PFAS ومخلفات المعالجة",
+  "title_ar": "إزالة PFAS ومخلفات محطات المعالجة",
+  "title_en": "PFAS removal and treatment plant residuals",
+  "count": 14,
+  "cards": [
+    {
+      "unit_id": "V10.7.001",
+      "type": "concept",
+      "title": "الكربون المنشط الحبيبي: امتزاز على سطح مسامي",
+      "body": "الكربون المنشط الحبيبي وسط امتزازي مسامي بمساحة سطح داخلية عالية جدًا، بيتصنع من الفحم القيري واللجنيت والخث والخشب وقشور جوز الهند وغيرها. الماء بيعدي على أعمدة أو فرش من الكربون، والملوثات الذائبة بتفصل بالامتزاز على سطح المسام. وفي حالة PFAS، الأدبيات بتقول إن آليات الامتزاز الأساسية تفاعلات كارهة للماء وكهروستاتيكية. المصدر: تقرير EPA.",
+      "quote": "GAC is a porous adsorptive media with extremely high internal surface area. … When water is treated with GAC, it passes through treatment columns or beds containing GAC. The process separates dissolved contaminants from the water through adsorption to the surfaces in the pores of the GAC. In the case of PFAS, the literature suggests that the primary mechanisms of adsorption include both hydrophobic and electrostatic interactions",
+      "source_ref": "مرجع خارجي · US EPA (2024) 815R24011 «PFAS BAT/SSCT» · public domain · PDF page 16",
+      "verified_by": "pdf_layer",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V10.7.002",
+      "type": "concept",
+      "title": "الكربون المنشط مش بس لـPFAS: بيشيل طعم ورائحة ومواد عضوية",
+      "body": "بجانب إزالة PFAS، الكربون المنشط بيشيل ملوثات تانية: مركبات الطعم والرائحة، والمواد العضوية الطبيعية، والمركبات العضوية المتطايرة، والمركبات العضوية الصناعية، وسلائف نواتج التطهير بالكلور. الفايدة الاقتصادية إن نفس الوسيط بيخدم أكتر من هدف، والعيب إن سعة الامتزاز بتتقسم على الملوثات كلها. المصدر: تقرير EPA.",
+      "quote": "In addition to removing PFAS, GAC can remove contaminants including taste and odor compounds, natural organic matter, volatile organic compounds, synthetic organic compounds, disinfection byproduct precursors, and radon.",
+      "source_ref": "مرجع خارجي · US EPA (2024) 815R24011 «PFAS BAT/SSCT» · public domain · PDF page 16",
+      "verified_by": "pdf_layer",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V10.7.003",
+      "type": "number",
+      "title": "التناضح العكسي والنانو: إزالة أعلى من ٩٩٪ لـPFOA وPFOS",
+      "body": "قاعدة بيانات EPA لمعالجة مياه الشرب فيها بيانات واسعة عن إزالة PFAS بالتناضح العكسي والنانو ترشيح، من المعمل والبايلوت والمحطات الكاملة. وكفاءة الإزالة لكثير من مركبات PFAS في التسعينات العليا وتحت حدود الكشف التحليلي، وبالنسبة لـPFOA وPFOS أقصى كفاءة إزالة أكبر من 99% وتحت حدود الكشف. المصدر: تقرير EPA.",
+      "quote": "The literature demonstrates PFAS removal efficiencies for many PFAS compounds in the high 90 percent range and to levels below analytical detection limits. For PFOA and PFOS, maximum removal efficiencies are greater than 99 percent, also to below analytical detection limits and lower than the regulatory thresholds currently under consideration.",
+      "source_ref": "مرجع خارجي · US EPA (2024) 815R24011 «PFAS BAT/SSCT» · public domain · PDF page 34",
+      "verified_by": "pdf_layer",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V10.7.004",
+      "type": "number",
+      "title": "محلول الأغشية: من ٨ إلى ١٥٪ من التغذية وتركيز PFAS من ٦ إلى ١٢ ضعف",
+      "body": "محلول الأغشية المركّز بيمثل من 8 إلى 15% من مياه التغذية (يعني 100% ناقص نسبة الاسترجاع). وبافتراض كفاءة إزالة 95%، تركيز PFAS في هذا التيار بيبقى حوالي 6 إلى 12 ضعف تركيزه في مياه الدخول. الرقم ده هو اللي بيحكم خيارات التخلص، مش تركيز الماء المنتج. المصدر: تقرير EPA.",
+      "quote": "flows at these facilities would account for 8 to 15 percent of influent (i.e., 100 percent minus the recovery rate). … Assuming these facilities achieve 95 percent removal efficiency, PFAS concentrations in this waste stream would be approximately 6 to 12 times the concentration in influent water.",
+      "source_ref": "مرجع خارجي · US EPA (2024) 815R24011 «PFAS BAT/SSCT» · public domain · PDF page 37",
+      "verified_by": "pdf_layer",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V10.7.005",
+      "type": "concept",
+      "title": "التخلص من محلول الأغشية: تصريف سطحي أو صرف صحي والحقن العميق في فلوريدا",
+      "body": "لمعظم الأنظمة، التخلص من محلول الأغشية بيتم بالتصريف لمياه سطحية أو على شبكة الصرف الصحي، والحقن في بئر عميق شائع في فلوريدا، ونسبة صغيرة بتستخدم الري أو أحواض التبخير أو إعادة التدوير. والحجم الكبير للمخلفات عائق معروف لتبني فصل الأغشية عمومًا، وتركيز PFAS العالي في المخلفات ممكن يحدد خيارات التخلص أو يفرض معالجة إضافية حسب اللوائح المحلية. المصدر: تقرير EPA.",
+      "quote": "For disposal of membrane concentrate, most systems use surface water discharge or discharge to sanitary sewer. Deep well injection is common in Florida. A small percentage of systems use land application, evaporation ponds, or recycling (Mickley, 2018). The large volume of residuals is a well-known obstacle to adoption of membrane separation technology, in general.",
+      "source_ref": "مرجع خارجي · US EPA (2024) 815R24011 «PFAS BAT/SSCT» · public domain · PDF page 37",
+      "verified_by": "pdf_layer",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V10.7.006",
+      "type": "concept",
+      "title": "خلاصة EPA: الكربون المنشط والتبادل الأيوني مرشحان لتقنية متاحة أفضل",
+      "body": "خلاصة تقييم EPA: الكربون المنشط الحبيبي مرشح لأن يكون تقنية متاحة أفضل، لأنه بيحقق كفاءة إزالة عالية وهو تكنولوجيا ناضجة ومستخدمة على نطاق كامل في محطات كتير. والتبادل الأيوني بالراتنج الانتقائي لـPFAS مرشح لنفس السبب. المصدر: تقرير EPA.",
+      "quote": "• GAC is a potential BAT. It has been shown to achieve high removal efficiency for PFAS. It is a mature and established technology in general and has been used for full-scale treatment of PFAS at many facilities. … • IX is a potential BAT. PFAS-selective resin has been shown to achieve high removal efficiency for PFAS. IX is a mature and established technology in general and PFASselective resin has been used for full-scale treatment at several facilities.",
+      "source_ref": "مرجع خارجي · US EPA (2024) 815R24011 «PFAS BAT/SSCT» · public domain · PDF page 41",
+      "verified_by": "pdf_layer",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V10.7.007",
+      "type": "concept",
+      "title": "تكنولوجيات الامتثال للأنظمة الصغيرة: الكربون والتبادل والتناضح",
+      "body": "التكنولوجيا لازم تكون فعّالة وميسورة عشان تتسمى تقنية امتثال للأنظمة الصغيرة. والتكنولوجيات اللي بتوفي شرط الفعالية هي نفسها المسمى كتقنية متاحة أفضل: الكربون المنشط الحبيبي، والتبادل الأيوني الانتقائي لـPFAS، والتناضح العكسي. المصدر: تقرير EPA.",
+      "quote": "logy must be both effective and affordable to be designated as an SSCT. Technologies that meet the effectiveness criterion include those designated as BATs for the rule: GAC, PFASselective IX, and RO.",
+      "source_ref": "مرجع خارجي · US EPA (2024) 815R24011 «PFAS BAT/SSCT» · public domain · PDF page 43",
+      "verified_by": "pdf_layer",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V10.7.008",
+      "type": "number",
+      "title": "حد الـ٧٠ نانوجرام: ليه التناضح المنزلي مش خيار امتثال",
+      "body": "التناضح العكسي المنزلي مش خيار امتثال حاليًا، لأن الخيارات التنظيمية قيد النظر بتطلب معالجة لتركيزات أقل من 70 نانوجرام/لتر إجمالي PFOA وPFOS، وده المعيار الحالي لشهادات أجهزة المعالجة المنزلية. ومن المتوقع إنه يبقى خيار امتثال للأنظمة الصغيرة لو اتطور معيار شهادة جديد يطابق المعيار التنظيمي. المصدر: تقرير EPA.",
+      "quote": "POU RO is not currently a compliance option because the regulatory options under consideration require treatment to concentrations below 70 ng/L total of PFOA and PFOS, the current certification standard for POU devices.",
+      "source_ref": "مرجع خارجي · US EPA (2024) 815R24011 «PFAS BAT/SSCT» · public domain · PDF page 43",
+      "verified_by": "pdf_layer",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V10.7.009",
+      "type": "number",
+      "title": "الترسيب المسبق بيشيل من ٥٠ إلى ٩٠٪ من المواد الصلبة",
+      "body": "أحواض الترسيب المسبق بتشيل من 50 إلى 90% من المواد الصلبة الداخلة، والنسبة بتعتمد على تركيب المواد نفسها. الرمل والحصى بيترسبوا بسرعة (حبيبة رمل 600 ميكرون بترسب بمعدل 900 متر في الساعة)، بينما الطين والمواد العضوية بتترسب ببطء شديد (حبيبة طين 2 ميكرون بمعدل 10 ملليمتر في الساعة). المصدر: تقرير EPA عن مخلفات المحطات.",
+      "quote": "Depending on the composition, settling basins can remove between 50 and 90 percent of the influent solids (U.S. EPA, 1999). … Silt also has a slow settling velocity; 2-micron silt particles settle at a rate of 10 millimeters per hour (0.4 inches per hour). Sand and grit settle more rapidly; 600-micron sand particles settle at a rate of 900 meters per hour (50 feet per minute)",
+      "source_ref": "مرجع خارجي · US EPA (2011) 820-R-11-003 «Treatment Plant Residuals Management» · public domain · PDF page 159",
+      "verified_by": "pdf_layer",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V10.7.010",
+      "type": "number",
+      "title": "حمأة التيسير الكيميائي بتتراص ضعيف: من ٠٫٥ إلى ٢٪ مواد صلبة",
+      "body": "حمأة الشبّة والحديد بتتراص بشكل ضعيف، ونسبة المواد الصلبة فيها من 0.5 إلى 2%، وده اللي يفسر ليه حجم الحمأة كبير جدًا مقارنة بكمية المواد الصلبة الجافة. لو المصدر فيه مواد عالقة عالية، الحمأة بتحتوي نسبة أعلى من المرسبات الهلامية. المصدر: تقرير EPA عن مخلفات المحطات.",
+      "quote": "The alum and ferric (or iron) sludge exhibit poor compaction traits, ranging from 0.5 to 2 percent solids",
+      "source_ref": "مرجع خارجي · US EPA (2011) 820-R-11-003 «Treatment Plant Residuals Management» · public domain · PDF page 161",
+      "verified_by": "pdf_layer",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V10.7.011",
+      "type": "number",
+      "title": "مثال من جدول: محطة ١٠٠١ إلى ٣٣٠٠ مليون جالون/يوم بحمأة ٧٧٠ جالون/يوم",
+      "body": "في جدول EPA لحجوم الحمأة: لمحطة بتصرف من 1,001 إلى 3,300 مليون جالون في اليوم، مدى الحمأة من 7 إلى 2,600 جالون في اليوم، والمتوسط 770. ولما التصرف يزيد لأكبر من مليون مليون جالون في اليوم، المتوسط يوصل 473,500 جالون في اليوم. المدى الواسع في كل صف معناه إن الحمأة بتتأثر بجودة المصدر والمعالجة مش بالتصرف لوحده. المصدر: تقرير EPA عن مخلفات المحطات.",
+      "quote": "1,001 to 3,300 0.23 0.7 7 – 2,600 770 … Greater than 1,000,000 270 430 4,300 – 1,596,900 473,500",
+      "source_ref": "مرجع خارجي · US EPA (2011) 820-R-11-003 «Treatment Plant Residuals Management» · public domain · PDF page 161",
+      "verified_by": "pdf_layer",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V10.7.012",
+      "type": "concept",
+      "title": "مخلفات الفلاتر: فقد الضغط هو المؤشر على نهاية التشغيل",
+      "body": "الترشيح بيشيل المواد العالقة وهي بتتراكم في مسام الوسط، وكل ما التشغيل يكمل بيصعب على الماء إنه يعدي، والحالة دي اسمها فقد الضغط وبتعتبر مؤشر على ضعف أداء الفلتر. يعني غسيل الفلتر مش على جدول زمني ثابت، هو على فقد الضغط. المصدر: تقرير EPA عن مخلفات المحطات.",
+      "quote": "As the filter run continues and more particles are removed, it becomes more difficult for the inlet water to easily make its way through the filter. This condition is called filter head loss and is an indication of waning filter perf",
+      "source_ref": "مرجع خارجي · US EPA (2011) 820-R-11-003 «Treatment Plant Residuals Management» · public domain · PDF page 163",
+      "verified_by": "pdf_layer",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V10.7.013",
+      "type": "number",
+      "title": "مخلفات التناضح: تنظيف الأغشية من ٠٫٢ إلى ٠٫٤٪ من التغذية يوميًا",
+      "body": "لمحطات الأغشية، مخلفات التنظيف الكيميائي في المكان بتطلع أقل من 0.05% من تصرف التغذية شهريًا، ومخلفات التنظيف الخلفي اليومي ممكن تكون من 0.2 إلى 0.4% من تصرف التغذية. يعني الحمل مش من التنظيف نفسه، الحمل من مياه الغسيل اليومية. المصدر: تقرير EPA عن مخلفات المحطات.",
+      "quote": "Monthly CIP wastes normally <0.05% of plant feed flow rate. Daily CEBW wastes might be 0.2 to 0.4% of plant feed flow rate.",
+      "source_ref": "مرجع خارجي · US EPA (2011) 820-R-11-003 «Treatment Plant Residuals Management» · public domain · PDF page 166",
+      "verified_by": "pdf_layer",
+      "derivation": "source"
+    },
+    {
+      "unit_id": "V10.7.014",
+      "type": "number",
+      "title": "كيماويات تنظيف الأغشية: هيبوكلوريت ٥٠٠ إلى ١٠٠٠ ملجم/لتر",
+      "body": "الكيماويات الشائعة في تنظيف الأغشية: هيبوكلوريت الصوديوم من 500 إلى 1,000 ملجم/لتر ككلور، وحمض ستريك أو هيدروكلوريك بأس هيدروجيني من 1 إلى 2، وصودا كاوية بأس من 12 إلى 13، ومادة سطحية نشطة بنسبة 0.1% بالوزن. ومحاليل التنظيف المستهلكة بتبقى بأس هيدروجيني من 2 إلى 14، ومواد عالقة لحد 500 ملجم/لتر. المصدر: تقرير EPA عن مخلفات المحطات.",
+      "quote": "Sodium hypochlorite – 500 to 1,000 mg/L as Cl2. Citric or hydrochloric acid – pH 1 to 2. Caustic soda – pH 12 to 13. Surfactant – 0.1% by weight. … pH from 2 to 14. Chlorine residual up to 1,000 mg/L as Cl2. Low concentrations of surfactants. TSS up to 500 mg/L",
+      "source_ref": "مرجع خارجي · US EPA (2011) 820-R-11-003 «Treatment Plant Residuals Management» · public domain · PDF page 166",
+      "verified_by": "pdf_layer",
+      "derivation": "source"
+    }
+  ],
+  "conflicts": []
 }

@@ -1204,7 +1204,7 @@
       "title": "نموذج مزدوج: MODFLOW للسريان وMT3DMS لانتقال الملوث",
       "body": "في دراسة مصرف بحر البقر، اتبنى نموذج عددي للسريان الجوفي بـMODFLOW، وموديل تاني لانتقال المواد الذائبة بـMT3DMS من المصرف الملوث للمياه الجوفية. الفصل بين الموديلين مقصود: السريان بيحدد الاتجاهات والسرعات، وانتقال الملوث بيحدد التركيز. المصدر: Abd-Elaty et al..",
       "source_ref": "مرجع خارجي · Abd-Elaty et al. (2021) Water 13(12):1705 · CC BY 4.0 · PDF page 1",
-      "verified_by": "pdf-text",
+      "verified_by": "pdf_layer",
       "derivation": "source",
       "quote": "MODFLOW was used to create a numerical model to simulate groundwater flow in an aquifer and MT3DS was used to simulate solute transport from the open contaminated Bahr El Baqar drain to the groundwater."
     },
@@ -1214,7 +1214,7 @@
       "title": "نتيجة مهمة: نقل الملوث حساس جدًا لمخططات الضخ",
       "body": "خلاصة النموذج إن انتقال المواد الذائبة من المصارف المفتوحة للخزان الجوفي حساس جدًا لتغيرات مخططات الضخ. معناها العملي إن قرار الضخ مش قرار تشغيل — هو قرار جودة مياه، وزيادة السحب بتغيّر مسار الملوث مش بس منسوب الماء. المصدر: Abd-Elaty et al..",
       "source_ref": "مرجع خارجي · Abd-Elaty et al. (2021) Water 13(12):1705 · CC BY 4.0 · PDF page 2",
-      "verified_by": "pdf-text",
+      "verified_by": "pdf_layer",
       "derivation": "source",
       "quote": "The model results indicated that solute transport from open drains to groundwater aquifers is very sensitive to changes in the pumping schemes [14]."
     },
@@ -1224,7 +1224,7 @@
       "title": "ثلاث سيناريوهات سحب: ١٥٪ و٣٤٪ و٧٠٪",
       "body": "الدراسة حسبت ثلاث نسب زيادة في السحب: 15% و34% و70%، مرتبطة بزيادة السكان في 2010 و2025 و2040. والنتيجة إن قيم الأملاح الذائبة الكلية زادت بنسب 18.23% و23.29% و19.24% على الترتيب. الأرقام دي بتدي علاقة كمية بين السحب والملوحة، مش مجرد تحذير. المصدر: Abd-Elaty et al..",
       "source_ref": "مرجع خارجي · Abd-Elaty et al. (2021) Water 13(12):1705 · CC BY 4.0 · PDF page 1",
-      "verified_by": "pdf-text",
+      "verified_by": "pdf_layer",
       "derivation": "source",
       "quote": "The results showed that the TDS values increased by 18.23%, 23.29%, and 19.24% with increased abstraction rates of 15%, 34%, and 70%, resulting from population increases in 2010, 2025, and 2040, respectively"
     }

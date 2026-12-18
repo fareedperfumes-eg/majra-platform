@@ -1,106 +1,106 @@
 {
- "volume": 15,
- "chapter": "ch07",
- "order": 7,
- "kicker": "الفصل 7",
- "title_ar": "المحلول الملحي: الملوحة والتصرف",
- "title_en": "",
- "count": 10,
- "cards": [
-  {
-   "unit_id": "V15.10.001",
-   "type": "number",
-   "title": "مركز SWRO بيوصل 70,000–80,000 mg/L TDS",
-   "body": "المركز الخارج من محطات التناضح العكسي لمياه البحر عادة عند 70,000–80,000 mg/L TDS، وممكن يحمل نواتج تآكل، وpH بين 7 و9، وأكسجين منخفض، وعكارة متغيرة. ومركز المحطات المالحة ممكن يكون عالي الحديد والكبريتيد وعديم الأكسجين ويحتاج تهوية قبل الصرف.",
-   "source_ref": "كود 171 · §7.5.2 · ص 147",
-   "verified_by": "unverified",
-   "quote_status": "pending_quote"
-  },
-  {
-   "unit_id": "V15.10.002",
-   "type": "rule",
-   "title": "تصريف المركز قيد تصميم من أول يوم مش ملحق في الآخر",
-   "body": "في حالة الحقن في آبار عميقة، تكلفة تصريف المركز ممكن تبقى جزء كبير من تكلفة التحلية كلها، فلازم تتحسب في التصميم الأولي للمحطة. الوثيقة بتقول كده صريح، وبتشترط تقييم موقع لكل حالة.\nالحكم في الوثيقة خاص بالحقن في آبار عميقة (ص ١٤٨)، مش بتصريف المركز بكل طرقه.",
-   "source_ref": "كود 171 · §7.5.2.2 · ص 148",
-   "verified_by": "unverified",
-   "quote_status": "pending_quote"
-  },
-  {
-   "unit_id": "V15.10.003",
-   "type": "concept",
-   "title": "أربع طرق سائدة لتصريف المركز وحدود كل واحدة",
-   "body": "الصرف على المياه السطحية (نهر/بحيرة/مجرى) — مقيّد بيئيًا وقانونيًا؛ الحقن في آبار عميقة — شائع في المواقع الداخلية وممنوع في بعض الولايات؛ أحواض التبخير — مناسبة للمحطات الداخلية في مناطق حارة جافة بأرض رخيصة؛ والطريقة الرابعة في نفس القسم. كل واحدة ليها تكلفة وقيود مختلفة تمامًا.",
-   "source_ref": "كود 171 · §7.5.2 · ص 147–149",
-   "verified_by": "unverified",
-   "quote_status": "pending_quote"
-  },
-  {
-   "unit_id": "V15.10.004",
-   "type": "derived",
-   "title": "كمية المركز لكل لتر عذب — رقم محسوب مش منقول",
-   "body": "الوثيقة بتنقل الاسترجاع، والكمية بتتحسب منه. المدخلات: استرجاع 45٪ (§7 ص156) و57٪ لتامبا (§2 ص18). العملية: لتر مركز لكل لتر ناتج = (1 ÷ الاسترجاع) − 1 → 1.22 لتر عند 45٪، و0.75 عند 57٪. الحساب من إعداد الوكيل — مش رقم منطوق ولا مقيس في المصدر.",
-   "source_ref": "حساب داخلي · من كود 171 §7 ص156 و§2 ص18",
-   "verified_by": "none"
-  },
-  {
-   "unit_id": "V15.7.005",
-   "type": "concept",
-   "title": "ترتيب طرق التخلص من المحلول الملحي بحسب الاستخدام",
-   "body": "التقرير بيرتب طرق التخلص من المحلول الملحي بحسب تكرار الاستخدام: تصريف لمياه سطحية، ثم صرف على شبكة الصرف الصحي، ثم حقن في بئر عميق، ثم أحواض تبخير، ثم ري بالرش، ثم تصريف سائل صفري. الترتيب ده من واقع المسح الأمريكي، مش توصية هندسية. المصدر: USBR Report 123.",
-   "source_ref": "مرجع خارجي · Mickley & Associates (2006) USBR Report 123 «Membrane Concentrate Disposal» · public domain · PDF page 21",
-   "verified_by": "pdf-text",
-   "derivation": "source",
-   "quote": "osal methods (listed in order of decreasing frequency of use) include: • Surface water discharge • Discharge to sewer • Deep well injection • Evaporation ponds • Spray irrigation • Zero liquid discharge"
-  },
-  {
-   "unit_id": "V15.7.006",
-   "type": "number",
-   "title": "الحقن في بئر عميق: الطريقة الكبيرة الوحيدة في فلوريدا",
-   "body": "الحقن في بئر عميق بيستخدم أساسًا للمحطات الكبيرة (أكبر من مليون جالون في اليوم)، وبيتعمل في ولاية فلوريدا فقط تقريبًا. أما الصرف على الشبكة وأحواض التبخير والري فبيستخدموا أكتر في المحطات الصغيرة (أقل من مليون جالون في اليوم). المصدر: USBR Report 123.",
-   "source_ref": "مرجع خارجي · Mickley & Associates (2006) USBR Report 123 «Membrane Concentrate Disposal» · public domain · PDF page 24",
-   "verified_by": "pdf-text",
-   "derivation": "source",
-   "quote": "• Disposal to sewer is used more frequently for smaller sized plants (< 1 mgd product). • Disposal to deep well injection is primarily used for larger plants (> 1 mgd). • Disposal via evaporation pond and land applications is used primarily with smaller plants (< 1 mgd). … deep well disposal of concentrate has been practiced only in the State of Florida"
-  },
-  {
-   "unit_id": "V15.7.007",
-   "type": "concept",
-   "title": "الصرف على الشبكة: أرخص لأن مفيش تصريح",
-   "body": "في مثال ولاية واحدة على الأقل: التخلص في شبكة صرف موجودة هو الخيار الأكثر شيوعًا ومش محتاج تصريح، بينما التصريف المباشر لمياه سطحية محتاج تصريح NPDES. وده يفسر ليه الترتيب في المسح بيبدأ بالتصريف السطحي لكن القرار الفعلي في محطات كتير بيروح للشبكة. المصدر: USBR Report 123.",
-   "source_ref": "مرجع خارجي · Mickley & Associates (2006) USBR Report 123 «Membrane Concentrate Disposal» · public domain · PDF page 21",
-   "verified_by": "pdf-text",
-   "derivation": "source",
-   "quote": "In the event of surface discharge, an NPDES permit is required. The most common disposal option is to discharge into an existing sewer system for which no permit is required."
-  },
-  {
-   "unit_id": "V15.7.008",
-   "type": "number",
-   "title": "تكلفة الطرح البحري: أغلبها خط الأنابيب تحت الماء",
-   "body": "في معظم أنظمة الطرح، أكبر بند تكلفة فوق حجم صغير هو إنشاء وتركيب خط الأنابيب تحت الماء، مش الناشر نفسه. والناشر على الأنظمة الصغيرة مش أغلى بكتير من طول مواسير عادي. المصدر: USBR Report 123.",
-   "source_ref": "مرجع خارجي · Mickley & Associates (2006) USBR Report 123 «Membrane Concentrate Disposal» · public domain · PDF page 21",
-   "verified_by": "pdf-text",
-   "derivation": "source",
-   "quote": "in most outfall systems above a relatively small size is the construction and installation of the underwater pipeline. The cost of the actual diffuser on smaller systems is not much more than standard pipe length."
-  },
-  {
-   "unit_id": "V15.7.009",
-   "type": "number",
-   "title": "التصريف السائل الصفري: الطاقة هي التكلفة الحقيقية",
-   "body": "في أنظمة التصريف السائل الصفري، عناصر التكلفة الرأسمالية الأساسية هي المكثف والبلّوري، لكن تكلفة الطاقة السنوية بتساوي جزء كبير من التكلفة الرأسمالية، وعلى أساس سنوي (بعمر معدات من 20 إلى 30 سنة) الطاقة بتطلع أكبر عنصر تكلفة بفارق كبير. المصدر: USBR Report 123.",
-   "source_ref": "مرجع خارجي · Mickley & Associates (2006) USBR Report 123 «Membrane Concentrate Disposal» · public domain · PDF page 24",
-   "verified_by": "pdf-text",
-   "derivation": "source",
-   "quote": "The major capital cost elements are the installed equipment costs of the brine concentrator and crystallizer. However, the high annual energy cost is usually equal to a sizable portion of the capital cost; thus, on an annualized cost basis (assuming an equipment life of 20 to 30 years), the energy cost is, by far, the major element."
-  },
-  {
-   "unit_id": "V15.7.010",
-   "type": "number",
-   "title": "مخلفات غسيل الأغشية: ٦١٪ على الشبكة و٢٢٪ للمياه السطحية",
-   "body": "مسح مخلفات غسيل الأغشية في محطات الأغشية: 61% بتتصرف على شبكة الصرف، و22% على مياه سطحية، و7% على الأرض، و6% بالحقن، و2% أحواض تبخير، و1% إعادة تدوير، و1% نقل. وفي 59% من الحالات، المخلفات بتتصرف بنفس طريقة المحلول الملحي. المصدر: USBR Report 123.",
-   "source_ref": "مرجع خارجي · Mickley & Associates (2006) USBR Report 123 «Membrane Concentrate Disposal» · public domain · PDF page 24",
-   "verified_by": "pdf-text",
-   "derivation": "source",
-   "quote": "the means of disposal of membrane cleaning wastes included: • Sewer 61% • Surface water 22 • Land application 7 • Injection 6 • Evaporation pond 2 • Recycle 1 • Hauling 1 ♦ In 59% of the cases, cleaning wastes were disposed in the same manner as the concentrate."
-  }
- ]
+  "volume": 15,
+  "chapter": "ch07",
+  "order": 7,
+  "kicker": "الفصل 7",
+  "title_ar": "المحلول الملحي: الملوحة والتصرف",
+  "title_en": "",
+  "count": 10,
+  "cards": [
+    {
+      "unit_id": "V15.10.001",
+      "type": "number",
+      "title": "مركز SWRO بيوصل 70,000–80,000 mg/L TDS",
+      "body": "المركز الخارج من محطات التناضح العكسي لمياه البحر عادة عند 70,000–80,000 mg/L TDS، وممكن يحمل نواتج تآكل، وpH بين 7 و9، وأكسجين منخفض، وعكارة متغيرة. ومركز المحطات المالحة ممكن يكون عالي الحديد والكبريتيد وعديم الأكسجين ويحتاج تهوية قبل الصرف.",
+      "source_ref": "كود 171 · §7.5.2 · ص 147",
+      "verified_by": "unverified",
+      "quote_status": "pending_quote"
+    },
+    {
+      "unit_id": "V15.10.002",
+      "type": "rule",
+      "title": "تصريف المركز قيد تصميم من أول يوم مش ملحق في الآخر",
+      "body": "في حالة الحقن في آبار عميقة، تكلفة تصريف المركز ممكن تبقى جزء كبير من تكلفة التحلية كلها، فلازم تتحسب في التصميم الأولي للمحطة. الوثيقة بتقول كده صريح، وبتشترط تقييم موقع لكل حالة.\nالحكم في الوثيقة خاص بالحقن في آبار عميقة (ص ١٤٨)، مش بتصريف المركز بكل طرقه.",
+      "source_ref": "كود 171 · §7.5.2.2 · ص 148",
+      "verified_by": "unverified",
+      "quote_status": "pending_quote"
+    },
+    {
+      "unit_id": "V15.10.003",
+      "type": "concept",
+      "title": "أربع طرق سائدة لتصريف المركز وحدود كل واحدة",
+      "body": "الصرف على المياه السطحية (نهر/بحيرة/مجرى) — مقيّد بيئيًا وقانونيًا؛ الحقن في آبار عميقة — شائع في المواقع الداخلية وممنوع في بعض الولايات؛ أحواض التبخير — مناسبة للمحطات الداخلية في مناطق حارة جافة بأرض رخيصة؛ والطريقة الرابعة في نفس القسم. كل واحدة ليها تكلفة وقيود مختلفة تمامًا.",
+      "source_ref": "كود 171 · §7.5.2 · ص 147–149",
+      "verified_by": "unverified",
+      "quote_status": "pending_quote"
+    },
+    {
+      "unit_id": "V15.10.004",
+      "type": "derived",
+      "title": "كمية المركز لكل لتر عذب — رقم محسوب مش منقول",
+      "body": "الوثيقة بتنقل الاسترجاع، والكمية بتتحسب منه. المدخلات: استرجاع 45٪ (§7 ص156) و57٪ لتامبا (§2 ص18). العملية: لتر مركز لكل لتر ناتج = (1 ÷ الاسترجاع) − 1 → 1.22 لتر عند 45٪، و0.75 عند 57٪. الحساب من إعداد الوكيل — مش رقم منطوق ولا مقيس في المصدر.",
+      "source_ref": "حساب داخلي · من كود 171 §7 ص156 و§2 ص18",
+      "verified_by": "none"
+    },
+    {
+      "unit_id": "V15.7.005",
+      "type": "concept",
+      "title": "ترتيب طرق التخلص من المحلول الملحي بحسب الاستخدام",
+      "body": "التقرير بيرتب طرق التخلص من المحلول الملحي بحسب تكرار الاستخدام: تصريف لمياه سطحية، ثم صرف على شبكة الصرف الصحي، ثم حقن في بئر عميق، ثم أحواض تبخير، ثم ري بالرش، ثم تصريف سائل صفري. الترتيب ده من واقع المسح الأمريكي، مش توصية هندسية. المصدر: USBR Report 123.",
+      "source_ref": "مرجع خارجي · Mickley & Associates (2006) USBR Report 123 «Membrane Concentrate Disposal» · public domain · PDF page 21",
+      "verified_by": "pdf_layer",
+      "derivation": "source",
+      "quote": "osal methods (listed in order of decreasing frequency of use) include: • Surface water discharge • Discharge to sewer • Deep well injection • Evaporation ponds • Spray irrigation • Zero liquid discharge"
+    },
+    {
+      "unit_id": "V15.7.006",
+      "type": "number",
+      "title": "الحقن في بئر عميق: الطريقة الكبيرة الوحيدة في فلوريدا",
+      "body": "الحقن في بئر عميق بيستخدم أساسًا للمحطات الكبيرة (أكبر من مليون جالون في اليوم)، وبيتعمل في ولاية فلوريدا فقط تقريبًا. أما الصرف على الشبكة وأحواض التبخير والري فبيستخدموا أكتر في المحطات الصغيرة (أقل من مليون جالون في اليوم). المصدر: USBR Report 123.",
+      "source_ref": "مرجع خارجي · Mickley & Associates (2006) USBR Report 123 «Membrane Concentrate Disposal» · public domain · PDF page 24",
+      "verified_by": "pdf_layer",
+      "derivation": "source",
+      "quote": "• Disposal to sewer is used more frequently for smaller sized plants (< 1 mgd product). • Disposal to deep well injection is primarily used for larger plants (> 1 mgd). • Disposal via evaporation pond and land applications is used primarily with smaller plants (< 1 mgd). … deep well disposal of concentrate has been practiced only in the State of Florida"
+    },
+    {
+      "unit_id": "V15.7.007",
+      "type": "concept",
+      "title": "الصرف على الشبكة: أرخص لأن مفيش تصريح",
+      "body": "في مثال ولاية واحدة على الأقل: التخلص في شبكة صرف موجودة هو الخيار الأكثر شيوعًا ومش محتاج تصريح، بينما التصريف المباشر لمياه سطحية محتاج تصريح NPDES. وده يفسر ليه الترتيب في المسح بيبدأ بالتصريف السطحي لكن القرار الفعلي في محطات كتير بيروح للشبكة. المصدر: USBR Report 123.",
+      "source_ref": "مرجع خارجي · Mickley & Associates (2006) USBR Report 123 «Membrane Concentrate Disposal» · public domain · PDF page 21",
+      "verified_by": "pdf_layer",
+      "derivation": "source",
+      "quote": "In the event of surface discharge, an NPDES permit is required. The most common disposal option is to discharge into an existing sewer system for which no permit is required."
+    },
+    {
+      "unit_id": "V15.7.008",
+      "type": "number",
+      "title": "تكلفة الطرح البحري: أغلبها خط الأنابيب تحت الماء",
+      "body": "في معظم أنظمة الطرح، أكبر بند تكلفة فوق حجم صغير هو إنشاء وتركيب خط الأنابيب تحت الماء، مش الناشر نفسه. والناشر على الأنظمة الصغيرة مش أغلى بكتير من طول مواسير عادي. المصدر: USBR Report 123.",
+      "source_ref": "مرجع خارجي · Mickley & Associates (2006) USBR Report 123 «Membrane Concentrate Disposal» · public domain · PDF page 21",
+      "verified_by": "pdf_layer",
+      "derivation": "source",
+      "quote": "in most outfall systems above a relatively small size is the construction and installation of the underwater pipeline. The cost of the actual diffuser on smaller systems is not much more than standard pipe length."
+    },
+    {
+      "unit_id": "V15.7.009",
+      "type": "number",
+      "title": "التصريف السائل الصفري: الطاقة هي التكلفة الحقيقية",
+      "body": "في أنظمة التصريف السائل الصفري، عناصر التكلفة الرأسمالية الأساسية هي المكثف والبلّوري، لكن تكلفة الطاقة السنوية بتساوي جزء كبير من التكلفة الرأسمالية، وعلى أساس سنوي (بعمر معدات من 20 إلى 30 سنة) الطاقة بتطلع أكبر عنصر تكلفة بفارق كبير. المصدر: USBR Report 123.",
+      "source_ref": "مرجع خارجي · Mickley & Associates (2006) USBR Report 123 «Membrane Concentrate Disposal» · public domain · PDF page 24",
+      "verified_by": "pdf_layer",
+      "derivation": "source",
+      "quote": "The major capital cost elements are the installed equipment costs of the brine concentrator and crystallizer. However, the high annual energy cost is usually equal to a sizable portion of the capital cost; thus, on an annualized cost basis (assuming an equipment life of 20 to 30 years), the energy cost is, by far, the major element."
+    },
+    {
+      "unit_id": "V15.7.010",
+      "type": "number",
+      "title": "مخلفات غسيل الأغشية: ٦١٪ على الشبكة و٢٢٪ للمياه السطحية",
+      "body": "مسح مخلفات غسيل الأغشية في محطات الأغشية: 61% بتتصرف على شبكة الصرف، و22% على مياه سطحية، و7% على الأرض، و6% بالحقن، و2% أحواض تبخير، و1% إعادة تدوير، و1% نقل. وفي 59% من الحالات، المخلفات بتتصرف بنفس طريقة المحلول الملحي. المصدر: USBR Report 123.",
+      "source_ref": "مرجع خارجي · Mickley & Associates (2006) USBR Report 123 «Membrane Concentrate Disposal» · public domain · PDF page 24",
+      "verified_by": "pdf_layer",
+      "derivation": "source",
+      "quote": "the means of disposal of membrane cleaning wastes included: • Sewer 61% • Surface water 22 • Land application 7 • Injection 6 • Evaporation pond 2 • Recycle 1 • Hauling 1 ♦ In 59% of the cases, cleaning wastes were disposed in the same manner as the concentrate."
+    }
+  ]
 }

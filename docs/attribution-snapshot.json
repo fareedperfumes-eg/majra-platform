@@ -894,6 +894,10 @@
   "03647b5603d851d3": "pdf-text",
   "e32a1b1fbc1b9128": "pdf-text",
   "f4fb254de81543c4": "pdf-text",
+  "7746a04e721501f8": "pdf_layer",
+  "11235fca71dac538": "pdf_layer",
+  "2bde28185fd68066": "pdf_layer",
+  "7c2b52e2f0ba801f": "pdf_layer",
   "dacb9da7c700776f": "none",
   "bfd069b3e3785deb": "none",
   "23de389d5b6c9af7": "none",
@@ -1978,6 +1982,6 @@
   "f89c7f40e6522774",
   "fc77b55df1d626f8"
  ],
- "attributed_count": 1372,
- "verified_attribution": 959
+ "attributed_count": 1376,
+ "verified_attribution": 963
 }
