@@ -58,6 +58,7 @@ function coverageOf(name, out) {
 
 let pass = 0, partial = 0, fail = 0, nm = 0;
 const debtOf = {};
+const debtDeclared = {};
 const lines = [];
 for (const g of GATES) {
   const r = spawnSync(g.cmd[0], g.cmd.slice(1), { encoding: "utf8", timeout: 300000 });
@@ -107,6 +108,10 @@ for (const g of GATES) {
       (g.name === "offset-range" && /(\d+)\s*صف بلا إزاحة/.exec(out)) ||
       (g.name === "quote-verbatim" && /ناقص\s+(\d+)/.exec(out));
     if (dm) debtOf[g.name] = Number(dm[1]);
+    if (g.name === "attribution-guard") {
+      const dd = /إزالة معلنة بقرار ترخيص\s+(\d+)/.exec(out);
+      if (dd) debtDeclared[g.name] = Number(dd[1]);
+    }
   }
   const pct = cov ? Math.round((cov[0] / cov[1]) * 100) : 100;
   const covTxt = verdict === "NOT_MEASURED"
@@ -116,18 +121,26 @@ for (const g of GATES) {
 }
 console.log("تغطية البوابات — كل بوابة بسطرها");
 for (const l of lines) console.log(l);
+// الدَين المفصول عن الإعلان: «إزالة معلنة بقرار ترخيص» مش دَين — هي إعلان.
+// رقم بيجمع الاتنين بيخلي الشغل يبان أسوأ من حقيقته، واللي بيبان أسوأ من حقيقته
+// بيخلي الناس تبطل تصدّق الرقم كله.
+const attrAll = debtOf["attribution-guard"] ?? null;
+const declaredRemoved = debtDeclared["attribution-guard"] ?? null;
+const attrReal = attrAll !== null && declaredRemoved !== null ? attrAll - declaredRemoved : null;
 const debt = {
-  attribution: debtOf["attribution-guard"] ?? null,
+  attribution: attrReal,
+  "attribution-declared-removed": declaredRemoved,
   "offset-unrecorded": debtOf["offset-range"] ?? null,
   "quote-unverifiable": debtOf["quote-verbatim"] ?? null,
 };
-const debtVals = Object.values(debt).filter((v) => typeof v === "number");
-const debtTotal = debtVals.length === Object.keys(debt).length ? debtVals.reduce((a, b) => a + b, 0) : null;
-console.log(`DEBT ${JSON.stringify({ ...debt, total: debtTotal })}`);
+const realParts = [debt.attribution, debt["offset-unrecorded"], debt["quote-unverifiable"]];
+const real = realParts.every((v) => typeof v === "number") ? realParts.reduce((a, b) => a + b, 0) : null;
+const total = real !== null && typeof declaredRemoved === "number" ? real + declaredRemoved : null;
+console.log(`DEBT ${JSON.stringify({ ...debt, real, declared: declaredRemoved, total })}`);
 console.log(`RESULT: ${fail ? "FAIL" : partial || nm ? "PARTIAL" : "PASS"} — ${GATES.length} بوابة · PASS ${pass} · PARTIAL ${partial} · FAIL ${fail} · NOT_MEASURED ${nm}`);
-if (debtTotal === null) {
+if (real === null) {
   console.log("⚠️ رقم دَين مش مقروء — مش صفر. الحقل الغايب = مش عارف.");
   process.exit(3);
 }
 // ٠ = نجاح تام · ٣ = البوابات كلها عدّت بس فيه دَين معلن · ١ = فشل
-process.exit(fail ? 1 : debtTotal > 0 ? 3 : 0);
+process.exit(fail ? 1 : real > 0 ? 3 : 0);
