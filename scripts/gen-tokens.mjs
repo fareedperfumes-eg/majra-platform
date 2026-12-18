@@ -86,7 +86,9 @@ console.log(`tokens.css written (${css.length} bytes)`);
 const manifestPath = resolve(root, "public/fonts/manifest.json");
 if (existsSync(manifestPath)) {
   const faces = JSON.parse(readFileSync(manifestPath, "utf8"));
-  const base = (process.env.NEXT_PUBLIC_BASE_PATH || "").replace(/\/$/, "");
+  // الموقع بينشر دايمًا تحت /majra-platform. لو المتغير مش متظبّط (زي ما بيحصل في prebuild)،
+  // البادئة الافتراضية هي مسار النشر — مش فاضي. مسار فاضي = خطوط 404 على الموقع المنشور.
+  const base = (process.env.NEXT_PUBLIC_BASE_PATH || "/majra-platform").replace(/\/$/, "");
 // البادئة الفاضية مش تفصيلة: مسارات الخطوط بتتكتب من غير /majra-platform/ فبترجع 404
 // على GitHub Pages، والصفحة بتقع على خط احتياطي — وcheck-links مش شايفها لأنها مسارات
 // جوّه CSS مش <a href>. فالتوليد بيقولها بصوت عالي بدل ما يسكت.
