@@ -1,9 +1,9 @@
 {
  "generated_by": "scripts/build-review-cards.mjs",
  "rule": "كل بطاقة مراجعة أصلها بطاقة موسوعة عندها دليل (اقتباس أو مراجعة بصرية) ومرجع صفحة في source_ref",
- "total_cards": 1418,
+ "total_cards": 1428,
  "skipped": {
-  "no_evidence": 9561,
+  "no_evidence": 9551,
   "no_page": 532
  },
  "items": [
@@ -5468,6 +5468,18 @@
    "href": "/encyclopedia/v9/ch08/"
   },
   {
+   "id": "V9.8.065",
+   "vol": "v9",
+   "chapter": "ch08",
+   "type": "concept",
+   "front": "النتريت والخطر الحاد",
+   "back": "حماية الرضع من الميثيموغلوبينية مرتبطة بقيمة النتريت، ولهذا تُبنى قيمة النتريت على أثر قصير المدى.",
+   "evidence_kind": "quote",
+   "evidence": "Nitrite: 3 mg/l as nitrite ion, to be protective against methaemoglobinaemia induced by nitrite from both endogenous and exogenous sources in bottle-fed infants, the most sensitive subpopulation, and, consequently, the general population",
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 466 · ص 438",
+   "href": "/encyclopedia/v9/ch08/"
+  },
+  {
    "id": "V9.8.066",
    "vol": "v9",
    "chapter": "ch08",
@@ -5552,6 +5564,18 @@
    "href": "/encyclopedia/v9/ch08/"
   },
   {
+   "id": "V9.8.077",
+   "vol": "v9",
+   "chapter": "ch08",
+   "type": "concept",
+   "front": "الحديد الثنائي لا يُرى في البئر",
+   "back": "مياه جوفية لا هوائية قد تحمل حديدًا حرًّا بتركيزات عدة ملغم/لتر دون لون ولا عكارة عند الضخ. التغيّر يبدأ بعد التلامس مع الهواء.",
+   "evidence_kind": "quote",
+   "evidence": "Anaerobic groundwater may contain ferrous iron at concentrations up to several milligrams per litre without discoloration or turbidity in the water when directly pumped from a well.",
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 272 · ص 244",
+   "href": "/encyclopedia/v9/ch08/"
+  },
+  {
    "id": "V9.8.078",
    "vol": "v9",
    "chapter": "ch08",
@@ -5561,6 +5585,18 @@
    "evidence_kind": "quote",
    "evidence": "Manganese 80 (P) 0.08 (P)",
    "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 220 · ص 192",
+   "href": "/encyclopedia/v9/ch08/"
+  },
+  {
+   "id": "V9.8.079",
+   "vol": "v9",
+   "chapter": "ch08",
+   "type": "concept",
+   "front": "تصحيح ٢٠٢٣: عمودا الوحدات في جدول المنجنيز كانا مقلوبين",
+   "back": "ملف التصحيحات ينص على أن عمودي الوحدات في سطر المنجنيز كانا متبادلين، وأن الصواب ٨٠ ميكروغرام/لتر أي ٠٫٠٨ ملغم/لتر. من ينقل الرقم من نسخة غير مصحَّحة يقلب المعنى بمعامل ألف.",
+   "evidence_kind": "quote",
+   "evidence": "Page 527, Table A3.3, columns 1–3, row 5 … Delete: Manganese 80 (P) [mg/l] 0.08 (P) [µg/l] … Insert: Manganese 0.08 (P) [mg/l] 80 (P) [µg/l]",
+   "source_ref": "مرجع خارجي · WHO (2023) Corrigenda 24 May 2023 لـ Guidelines for Drinking-water Quality 4th ed · PDF 2 · (الوثيقة صفحتان: التصحيحات على ص 93 و191 في PDF 1، وعلى ص 527 في PDF 2)",
    "href": "/encyclopedia/v9/ch08/"
   },
   {
@@ -5576,6 +5612,18 @@
    "href": "/encyclopedia/v9/ch08/"
   },
   {
+   "id": "V9.8.081",
+   "vol": "v9",
+   "chapter": "ch08",
+   "type": "example",
+   "front": "مثال · بقع منجنيز تحت الحد الصحي",
+   "back": "ماء بتركيز منجنيز أقل من الحد الصحي المؤقت قد يترك بقعًا على الغسيل والأدوات، لأن أكاسيد المنجنيز تترسب عند تركيزات منخفضة تصل إلى ٠٫٠٢ ملغم/لتر. الشكوى مظهرية، والقراءة تحتاج الحدين معًا.",
+   "evidence_kind": "quote",
+   "evidence": "At levels as low as 0.02 mg/l, manganese as insoluble manganese oxides in water supplies may cause discoloured water and staining of laundry and plumbing fixtures.",
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 272 · ص 244",
+   "href": "/encyclopedia/v9/ch08/"
+  },
+  {
    "id": "V9.8.082",
    "vol": "v9",
    "chapter": "ch08",
@@ -5585,6 +5633,18 @@
    "evidence_kind": "quote",
    "evidence": "Aesthetic as well as health aspects should be considered when setting national standards",
    "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 220 · ص 192",
+   "href": "/encyclopedia/v9/ch08/"
+  },
+  {
+   "id": "V9.8.083",
+   "vol": "v9",
+   "chapter": "ch08",
+   "type": "check",
+   "front": "سؤال: أي منجنيز وأي نسخة؟",
+   "back": "السؤالان يُطرحان معًا: هل الرقم للمنجنيز الكلي؟ وهل مصدره النسخة المصحَّحة ٢٠٢٣؟ إن غاب أحدهما فالبطاقة غير جاهزة.",
+   "evidence_kind": "quote",
+   "evidence": "In contrast, soluble manganese(II) is colourless and is visually undetectable at concentrations as high as 506 mg/l",
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 272 · ص 244",
    "href": "/encyclopedia/v9/ch08/"
   },
   {
@@ -5606,9 +5666,45 @@
    "type": "number",
    "front": "حد صحي: الكادميوم ٠٫٠٠٣ ملغم/لتر",
    "back": "قيمة الكادميوم ٣ ميكروغرام/لتر أي ٠٫٠٠٣ ملغم/لتر، وهي في جدول المواد الآتية من مصادر صناعية ومساكن بشرية (جدول ٨.١١)، لا في جدول المواد ذات المنشأ الطبيعي (جدول ٨.٩).",
-   "evidence_kind": "visual",
-   "evidence": "WHO Guidelines for Drinking-water Quality 4th ed (كود ٢٤٦) ص ١٩٤ (إزاحة +28) مطبوعة ومقروءة بالعين على مستخرج ٢٠٠dpi. الرقمان خلايا في جدول ٨.١١: صف «Cadmium» — عمود μg/l فيه 3 وعمود mg/l فيه 0.003. الاقتباس بيسرد عنوان الجدول وصف الكادميوم حرفيًا.",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 194 · الباب 8 — Chemical aspects",
+   "evidence_kind": "quote",
+   "evidence": "Cadmium 3 0.003",
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 222 · ص 194",
+   "href": "/encyclopedia/v9/ch08/"
+  },
+  {
+   "id": "V9.8.087",
+   "vol": "v9",
+   "chapter": "ch08",
+   "type": "number",
+   "front": "حد صحي: الرصاص ٠٫٠١ ملغم/لتر",
+   "back": "قيمة الرصاص ١٠ ميكروغرام/لتر أي ٠٫٠١ ملغم/لتر. الرقم يُنقل بعلامته التحذيرية من حيث المصدر: الرصاص قد يأتي من الشبكة لا من الماء الجوفي.",
+   "evidence_kind": "quote",
+   "evidence": "Lead 0.01 (A, T) µg/l Remarks 10 (A, T)",
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 555 · ص 527",
+   "href": "/encyclopedia/v9/ch08/"
+  },
+  {
+   "id": "V9.8.088",
+   "vol": "v9",
+   "chapter": "ch08",
+   "type": "number",
+   "front": "حد صحي: الزئبق ٠٫٠٠٦ ملغم/لتر",
+   "back": "قيمة الزئبق ٦ ميكروغرام/لتر أي ٠٫٠٠٦ ملغم/لتر، محددة للمركبات غير العضوية. الصيغة جزء من الحد.",
+   "evidence_kind": "quote",
+   "evidence": "Mercury 6 0.006 10a 0.01a For inorganic mercury",
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 222 · ص 194",
+   "href": "/encyclopedia/v9/ch08/"
+  },
+  {
+   "id": "V9.8.089",
+   "vol": "v9",
+   "chapter": "ch08",
+   "type": "number",
+   "front": "حد صحي: النيكل ٠٫٠٧ ملغم/لتر",
+   "back": "قيمة النيكل ٧٠ ميكروغرام/لتر أي ٠٫٠٧ ملغم/لتر، ومبنية على أثر طويل المدى.",
+   "evidence_kind": "quote",
+   "evidence": "Nickel 0.07 70 Based on long-term effects, but protective for short-term effects",
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 555 · ص 527",
    "href": "/encyclopedia/v9/ch08/"
   },
   {
@@ -5645,6 +5741,30 @@
    "evidence_kind": "quote",
    "evidence": "Nitrate may be present as a consequence of tillage when there is no growth to take up nitrate released from decomposing plants, from the application of excess inorganic or organic fertilizer and in slurry from animal production.",
    "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 223 · ص 195",
+   "href": "/encyclopedia/v9/ch08/"
+  },
+  {
+   "id": "V9.8.094",
+   "vol": "v9",
+   "chapter": "ch08",
+   "type": "example",
+   "front": "مثال · كلوريد مرتفع قرب الساحل",
+   "back": "بئر قريب من الساحل يعطي كلوريدًا مرتفعًا. الكلوريد له مصادر متعددة، منها تسرب المياه المالحة، فلا يُقرأ الرقم تلقائيًّا كتلوث من الصرف. القرار يحتاج عينات إضافية ومعلومات الموقع قبل نسبة المصدر إلى مصدره.",
+   "evidence_kind": "quote",
+   "evidence": "Chloride in drinking-water originates from natural sources, sewage and industrial effluents, urban runoff containing de-icing salt and saline intrusion.",
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 389 · ص 361",
+   "href": "/encyclopedia/v9/ch08/"
+  },
+  {
+   "id": "V9.8.096",
+   "vol": "v9",
+   "chapter": "ch08",
+   "type": "concept",
+   "front": "المراقبة التشغيلية تكشف التغيّر قبل الحد",
+   "back": "هناك فرق بين مراقبة تشغيلية مستمرة وقياس عند الحد. التغيّر في مؤشر تشغيلي يُنبّه قبل أن يصل أي رقم إلى حدّه.",
+   "evidence_kind": "quote",
+   "evidence": "operational monitoring parameters that can be measured and for which limits can be set to define the operational effectiveness of the activity",
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 90 · ص 62",
    "href": "/encyclopedia/v9/ch08/"
   },
   {

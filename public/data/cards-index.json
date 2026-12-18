@@ -1,15 +1,15 @@
 {
  "generated_from": "content/encyclopedia/*/*/cards.json",
- "head_sha": "dd9536f68b8b51bd6876563f0b46c52dbdc5e0d5",
- "cards_hash": "d3f664e16e96305a9272776c32d175a02d40ddc6e9be6b66f4be8906b118e48d",
+ "head_sha": "94a40274187bb7d8c24dd9d2f42a39508585e279",
+ "cards_hash": "8613b881f4ae95d7cf01372221dc1eb392a751fc5e1ec76e9391893b7899ae89",
  "total": 11571,
- "parsed": 7965,
+ "parsed": 7954,
  "not_document": 2819,
- "unresolved": 787,
+ "unresolved": 798,
  "malformed": 0,
  "by_scheme": {
   "section_page": 1830,
-  "book_page": 5941,
+  "book_page": 5930,
   "composite": 91,
   "appendix_page": 48,
   "sheet": 17,
@@ -28,13 +28,13 @@
   "absence": 10
  },
  "by_reason": {
-  "external-reference": 259,
+  "external-reference": 270,
   "no-page-field": 74,
   "unrecognized-shape:A": 30,
   "no-code": 424
  },
  "source_not_held": 0,
- "unverified_file_state": 781,
+ "unverified_file_state": 780,
  "cards": [
   {
    "card_id": "V1.0.001",
@@ -147051,14 +147051,14 @@
    "card_id": "V9.8.065",
    "volume": "v9",
    "chapter": "ch08",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 438 · الباب 12 - Chemical fact sheets",
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 466 · ص 438",
    "printed_page_raw": "438",
    "printed_page_kind": "page",
-   "code": "246",
+   "code": "",
    "printed_page": "438",
-   "page_scheme": "book_page",
-   "parse_status": "parsed",
-   "unresolved_reason": ""
+   "page_scheme": "",
+   "parse_status": "unresolved",
+   "unresolved_reason": "external-reference"
   },
   {
    "card_id": "V9.8.066",
@@ -147207,14 +147207,14 @@
    "card_id": "V9.8.077",
    "volume": "v9",
    "chapter": "ch08",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 244 · الباب 10 - Acceptability aspects",
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 272 · ص 244",
    "printed_page_raw": "244",
    "printed_page_kind": "page",
-   "code": "246",
+   "code": "",
    "printed_page": "244",
-   "page_scheme": "book_page",
-   "parse_status": "parsed",
-   "unresolved_reason": ""
+   "page_scheme": "",
+   "parse_status": "unresolved",
+   "unresolved_reason": "external-reference"
   },
   {
    "card_id": "V9.8.078",
@@ -147233,15 +147233,14 @@
    "card_id": "V9.8.079",
    "volume": "v9",
    "chapter": "ch08",
-   "source_ref": "كود 247 · ص 2",
-   "printed_page_raw": "2",
+   "source_ref": "مرجع خارجي · WHO (2023) Corrigenda 24 May 2023 لـ Guidelines for Drinking-water Quality 4th ed · PDF 2 · (الوثيقة صفحتان: التصحيحات على ص 93 و191 في PDF 1، وعلى ص 527 في PDF 2)",
+   "printed_page_raw": "93",
    "printed_page_kind": "page",
-   "code": "247",
-   "printed_page": "2",
-   "page_scheme": "book_page",
-   "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "code": "",
+   "printed_page": "93",
+   "page_scheme": "",
+   "parse_status": "unresolved",
+   "unresolved_reason": "external-reference"
   },
   {
    "card_id": "V9.8.080",
@@ -147260,14 +147259,14 @@
    "card_id": "V9.8.081",
    "volume": "v9",
    "chapter": "ch08",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 244 · الباب 10 - Acceptability aspects",
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 272 · ص 244",
    "printed_page_raw": "244",
    "printed_page_kind": "page",
-   "code": "246",
+   "code": "",
    "printed_page": "244",
-   "page_scheme": "book_page",
-   "parse_status": "parsed",
-   "unresolved_reason": ""
+   "page_scheme": "",
+   "parse_status": "unresolved",
+   "unresolved_reason": "external-reference"
   },
   {
    "card_id": "V9.8.082",
@@ -147286,14 +147285,14 @@
    "card_id": "V9.8.083",
    "volume": "v9",
    "chapter": "ch08",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 244",
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 272 · ص 244",
    "printed_page_raw": "244",
    "printed_page_kind": "page",
-   "code": "246",
+   "code": "",
    "printed_page": "244",
-   "page_scheme": "book_page",
-   "parse_status": "parsed",
-   "unresolved_reason": ""
+   "page_scheme": "",
+   "parse_status": "unresolved",
+   "unresolved_reason": "external-reference"
   },
   {
    "card_id": "V9.8.084",
@@ -147325,53 +147324,53 @@
    "card_id": "V9.8.086",
    "volume": "v9",
    "chapter": "ch08",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 194 · الباب 8 - Chemical aspects",
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 222 · ص 194",
    "printed_page_raw": "194",
    "printed_page_kind": "page",
-   "code": "246",
+   "code": "",
    "printed_page": "194",
-   "page_scheme": "book_page",
-   "parse_status": "parsed",
-   "unresolved_reason": ""
+   "page_scheme": "",
+   "parse_status": "unresolved",
+   "unresolved_reason": "external-reference"
   },
   {
    "card_id": "V9.8.087",
    "volume": "v9",
    "chapter": "ch08",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 527 · الباب ملحق 3 Chemical summary tables",
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 555 · ص 527",
    "printed_page_raw": "527",
    "printed_page_kind": "page",
-   "code": "246",
+   "code": "",
    "printed_page": "527",
-   "page_scheme": "book_page",
-   "parse_status": "parsed",
-   "unresolved_reason": ""
+   "page_scheme": "",
+   "parse_status": "unresolved",
+   "unresolved_reason": "external-reference"
   },
   {
    "card_id": "V9.8.088",
    "volume": "v9",
    "chapter": "ch08",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 194 · الباب 8 - Chemical aspects",
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 222 · ص 194",
    "printed_page_raw": "194",
    "printed_page_kind": "page",
-   "code": "246",
+   "code": "",
    "printed_page": "194",
-   "page_scheme": "book_page",
-   "parse_status": "parsed",
-   "unresolved_reason": ""
+   "page_scheme": "",
+   "parse_status": "unresolved",
+   "unresolved_reason": "external-reference"
   },
   {
    "card_id": "V9.8.089",
    "volume": "v9",
    "chapter": "ch08",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 527 · الباب ملحق 3 Chemical summary tables",
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 555 · ص 527",
    "printed_page_raw": "527",
    "printed_page_kind": "page",
-   "code": "246",
+   "code": "",
    "printed_page": "527",
-   "page_scheme": "book_page",
-   "parse_status": "parsed",
-   "unresolved_reason": ""
+   "page_scheme": "",
+   "parse_status": "unresolved",
+   "unresolved_reason": "external-reference"
   },
   {
    "card_id": "V9.8.090",
@@ -147429,14 +147428,14 @@
    "card_id": "V9.8.094",
    "volume": "v9",
    "chapter": "ch08",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 361 · الباب 12 - Chemical fact sheets",
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 389 · ص 361",
    "printed_page_raw": "361",
    "printed_page_kind": "page",
-   "code": "246",
+   "code": "",
    "printed_page": "361",
-   "page_scheme": "book_page",
-   "parse_status": "parsed",
-   "unresolved_reason": ""
+   "page_scheme": "",
+   "parse_status": "unresolved",
+   "unresolved_reason": "external-reference"
   },
   {
    "card_id": "V9.8.095",
@@ -147455,14 +147454,14 @@
    "card_id": "V9.8.096",
    "volume": "v9",
    "chapter": "ch08",
-   "source_ref": "كود 246 · WHO Guidelines for Drinking-water Quality, 4th ed · ص 62 · الباب 4 - Water safety plans",
+   "source_ref": "مرجع خارجي · WHO (2022) Guidelines for Drinking-water Quality, 4th ed + addenda · CC BY-NC-SA 3.0 IGO · PDF 90 · ص 62",
    "printed_page_raw": "62",
    "printed_page_kind": "page",
-   "code": "246",
+   "code": "",
    "printed_page": "62",
-   "page_scheme": "book_page",
-   "parse_status": "parsed",
-   "unresolved_reason": ""
+   "page_scheme": "",
+   "parse_status": "unresolved",
+   "unresolved_reason": "external-reference"
   },
   {
    "card_id": "V9.8.097",

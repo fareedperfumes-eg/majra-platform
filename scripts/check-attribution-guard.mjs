@@ -109,10 +109,15 @@ const qnNew = qnBase ? quotedNone.filter((c) => !qnBase.includes(fp(c))) : [];
 const CLAIM = new Set(["page_image", "pdf_layer", "decoded_text", "official_web"]);
 const vbNoQuote = cards.filter((c) => CLAIM.has(c.verified_by || "none") && !(c.quote || "").trim());
 const vqRows = Array.isArray(vqbase.rows) ? vqbase.rows : null;
-const vqNew = vqRows ? vbNoQuote.filter((c) => !vqRows.includes(fp(c))) : [];
+// ١٨ ديسمبر ٢٠٢٦: بطاقة اتشال اقتباسها بقرار ترخيص (quote_removed + info_on_page) مش «متحقق بلا اقتباس».
+// التحقق حصل، والنص مش منقول عن قصد. الحالة دي دَين معلن، مش عيب جديد.
+const declaredRemoval = (c) => String(c.quote_removed || "").trim() && String(c.info_on_page || "").trim();
+const declaredCount = vbNoQuote.filter(declaredRemoval).length;
+const vqNew = (vqRows ? vbNoQuote.filter((c) => !vqRows.includes(fp(c))) : []).filter((c) => !declaredRemoval(c));
 // الرقم لكل مجلد مش رقم واحد للموسوعة: مجلد بينزل ومجلد واقف مايتغطّاش
 const vqVol = new Map();
-for (const c of vbNoQuote) vqVol.set(c._vol, (vqVol.get(c._vol) || 0) + 1);
+// الإزالة المعلنة (quote_removed + info_on_page) مش «إسناد بلا نص» — متعدّش في سقف المجلد.
+for (const c of vbNoQuote) if (!declaredRemoval(c)) vqVol.set(c._vol, (vqVol.get(c._vol) || 0) + 1);
 const vqVolPrev = (vqbase.volumes && typeof vqbase.volumes === "object") ? vqbase.volumes : null;
 const vqVolUp = [];
 for (const [k, n] of vqVol) {
@@ -238,5 +243,5 @@ if (WRITE) {
 
 console.log(`تغطية: ${cards.length} بطاقة (100٪) · الحكم يخص الدَّين الجديد بس — الدَّين القائم ${quotedNone.length + vbNoQuote.length} (${quotedNone.length} اقتباس بلا طريقة · ${vbNoQuote.length} ادعاء بلا نص)`);
 emitCoverage({ gate: "attribution-guard", measured: cards.length, total: cards.length, status: "ok", reason: `الحكم يخص الدَّين الجديد بس — الدَّين القائم ${quotedNone.length + vbNoQuote.length}` });
-console.log(`RESULT: OK — صفر إسناد ممسوح · سقف none في v9 محترم · ${quotedNone.length} اقتباس بلا طريقة (دَين مسجّل) · ${vbNoQuote.length} ادعاء بلا نص (دَين مسجّل، صفر جديد) · اقتباس+مرجع صفحة ${attributedCount} · إسناد متحقق ${verifiedAttrCount}${allowDrop ? ` · نزول مُبرَّر: ${allowDrop}` : ""} (checker ${sha})`);
+console.log(`RESULT: OK — صفر إسناد ممسوح · سقف none في v9 محترم · ${quotedNone.length} اقتباس بلا طريقة (دَين مسجّل) · ${vbNoQuote.length} ادعاء بلا نص (دَين مسجّل، صفر جديد) · اقتباس+مرجع صفحة ${attributedCount} · إسناد متحقق ${verifiedAttrCount}${allowDrop ? ` · نزول مُبرَّر: ${allowDrop}` : ""} · إزالة معلنة بقرار ترخيص ${declaredCount} (quote_removed + info_on_page، مش عيب) (checker ${sha})`);
 process.exit(0);
