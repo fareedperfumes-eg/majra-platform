@@ -11,7 +11,7 @@ export type MediaEpisode = {
   title: string;
   seasonId: string;
   seasonTitle: string;
-  video: string;
+  video?: string;
   poster?: string;
   durationS: number;
 };
@@ -41,12 +41,18 @@ export function MediaBrowser({ episodes }: { episodes: MediaEpisode[] }) {
   return (
     <div className="space-y-4">
       <div className="card overflow-hidden p-0">
-        <ResumeVideo
-          key={current.id}
-          file={current.id}
-          src={current.video}
-          className="h-[260px] w-full bg-black object-contain md:h-[420px]"
-        />
+        {current.video ? (
+          <ResumeVideo
+            key={current.id}
+            file={current.id}
+            src={current.video}
+            className="h-[260px] w-full bg-black object-contain md:h-[420px]"
+          />
+        ) : (
+          <div className="flex h-[160px] w-full items-center justify-center bg-black/80 px-6 text-center text-[12px] leading-7 text-white/80 md:h-[200px]">
+            الحلقة دي مسجّلة في سجل السلاسل ومالهاش فيديو على المنصة — نصها وخطواتها في صفحة السلسلة.
+          </div>
+        )}
         <div className="flex items-baseline justify-between gap-3 px-4 py-3">
           <div>
             <p className="text-[11px] text-muted">{current.seasonTitle}</p>
@@ -83,7 +89,9 @@ export function MediaBrowser({ episodes }: { episodes: MediaEpisode[] }) {
                   >
                     {e.title}
                   </button>
-                  <span className="num shrink-0 text-[10px] text-muted">{formatClock(e.durationS)}</span>
+                  <span className="num shrink-0 text-[10px] text-muted">
+                    {e.video ? formatClock(e.durationS) : "بلا فيديو"}
+                  </span>
                 </li>
               ))}
             </ul>

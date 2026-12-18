@@ -22,18 +22,16 @@ const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const name = (f: string) => f.replace(/\.[a-z0-9]+$/i, "").replace(/[-_]/g, " ");
 
 const episodesWithPlayer: MediaEpisode[] = seasons.flatMap((s) =>
-  s.episodes
-    .filter((e) => !!e.video)
-    .map((e) => ({
-      id: e.id,
-      n: e.n,
-      title: e.title,
-      seasonId: s.id,
-      seasonTitle: s.title,
-      video: e.video as string,
-      poster: e.poster,
-      durationS: e.durationS,
-    })),
+  s.episodes.map((e) => ({
+    id: e.id,
+    n: e.n,
+    title: e.title,
+    seasonId: s.id,
+    seasonTitle: s.title,
+    video: (e.video as string | undefined) ?? undefined,
+    poster: e.poster,
+    durationS: e.durationS,
+  })),
 );
 
 export default function MediaPage() {
@@ -53,7 +51,7 @@ export default function MediaPage() {
       <section className="space-y-4">
         <h2 className="font-display text-lg font-bold text-ink">الحلقات</h2>
         <p className="max-w-3xl text-[11px] leading-7 text-muted">
-          {ar(episodesWithPlayer.length)} حلقة ليها فيديو، على {ar(seasons.length)} سلسلة. اختار حلقة من القائمة
+          {ar(episodesWithPlayer.length)} حلقة على {ar(seasons.length)} سلسلة — منها {ar(episodesWithVideo)} بفيديو والباقي نص مسجّل بلا فيديو. اختار حلقة من القائمة
           والمشغّل بيبدّل — مشغّل واحد بدل ما الصفحة تحمّل كل الحلقات مرة واحدة.
         </p>
         <MediaBrowser episodes={episodesWithPlayer} />
