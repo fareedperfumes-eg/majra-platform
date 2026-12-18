@@ -352,7 +352,8 @@
       "quote_verified_visual": {
         "page": "1-1",
         "image": "docs/quote-visual-evidence/v191-p1-1.jpg",
-        "note": "TM 5-818-5 ص ١-١ (PDF ٧) مطبوعة ومقروءة بالعين على رندر ١٥٠dpi: السطر المطبوع «maintained at least 2 to 3 feet below the slopes and bottom of an excavation in order to ensure “dry” working conditions» — الأقدام مطبوعة، والتحويل «٠٫٦ إلى ٠٫٩ م» حسابنا إحنا (authored_basis: computed). والرقم ٠٫٥ م مش من الكتاب: جاي من مذكرة النزح العربية (لا تقل عن ٠٫٥ م تحت قاع الحفر عند العمل بلا معدات ثقيلة) — اسم المذكرة مسجّل هنا لحد ما يضاف second_source_ref للمخطط."
+        "note": "TM 5-818-5 ص ١-١ (PDF ٧) مطبوعة ومقروءة بالعين على رندر ١٥٠dpi: السطر المطبوع «maintained at least 2 to 3 feet below the slopes and bottom of an excavation in order to ensure “dry” working conditions» — الأقدام مطبوعة، والتحويل «٠٫٦ إلى ٠٫٩ م» حسابنا إحنا (authored_basis: computed). والرقم ٠٫٥ م مش من الكتاب: جاي من مذكرة النزح العربية (لا تقل عن ٠٫٥ م تحت قاع الحفر عند العمل بلا معدات ثقيلة) — اسم المذكرة مسجّل هنا لحد ما يضاف second_source_ref للمخطط.",
+        "attribution": "TM 5-818-5 · Departments of the Army, the Navy and the Air Force, 1983 · public domain"
       },
       "verified_by": "page_image",
       "derivation": "source",
@@ -475,7 +476,8 @@
       "quote_verified_visual": {
         "page": "2-2",
         "image": "docs/quote-visual-evidence/v191-p2-2.jpg",
-        "note": "الاقتباس من ص ٢-٢ (PDF ١١) مطبوعة ومقروءة بالعين: فيها «more than 30 or 40 feet». التحويل «من ٩ إلى ١٢ م» مش مطبوع، ده حسابنا (authored_basis: computed). وجملة ص ٢-٤ المطبوعة هي «Wellpoints are more suitable than deep wells where the submergence available for the well screens is small (fig. 2-3) and close spacing is required to intercept seepage.» — الإحالة بقت على الصفحتين، والاقتباس من صفحة واحدة زي القاعدة."
+        "note": "الاقتباس من ص ٢-٢ (PDF ١١) مطبوعة ومقروءة بالعين: فيها «more than 30 or 40 feet». التحويل «من ٩ إلى ١٢ م» مش مطبوع، ده حسابنا (authored_basis: computed). وجملة ص ٢-٤ المطبوعة هي «Wellpoints are more suitable than deep wells where the submergence available for the well screens is small (fig. 2-3) and close spacing is required to intercept seepage.» — الإحالة بقت على الصفحتين، والاقتباس من صفحة واحدة زي القاعدة. وص ٢-٤ عندها صورة دليل محفوظة في docs/quote-visual-evidence/v191-p2-4.jpg، مش موصولة لأن الحقل بيشيل مسار واحد (قيد معروف).",
+        "attribution": "TM 5-818-5 · Departments of the Army, the Navy and the Air Force, 1983 · public domain"
       },
       "verified_by": "page_image",
       "derivation": "source",
