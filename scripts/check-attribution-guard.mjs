@@ -154,7 +154,7 @@ if (erased.length) {
 }
 if (v9Up.length) {
   problems.push(`FAIL · ${v9Up.length} فصل في v9 زاد فيه none فوق السقف:`);
-  for (const e of v9Up.slice(0, 10)) console.log(`  ✗ ${e.chapter} · كان ${e.was} → ${e.now}`);
+  for (const e of v9Up.slice(0, 10)) console.log(`  ✗ سقف المجلد · ${e.chapter} · كان ${e.was} → ${e.now} — ده عدّ مجلد، مش بطاقة`);
 }
 if (qnNew.length) {
   problems.push(`FAIL · ${qnNew.length} بطاقة جديدة باقتباس بلا أي طريقة تحقق:`);
