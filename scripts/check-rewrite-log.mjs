@@ -41,13 +41,22 @@ for (const r of registry) {
   known.get(id).push(r.commit || "");
 }
 
-function cardsOf(ref) {
+function cardsOf(ref, strict = false) {
   const files = git(["ls-tree", "-r", "--name-only", ref, "--", "content/encyclopedia"]).split("\n").filter((f) => f.endsWith("cards.json"));
   const map = new Map();
+  const dups = [];
   for (const f of files) {
     let doc;
     try { doc = JSON.parse(git(["show", `${ref}:${f}`])); } catch { continue; }
-    for (const c of doc.cards ?? []) map.set(c.unit_id, c);
+    for (const c of doc.cards ?? []) {
+      if (map.has(c.unit_id)) dups.push(`${c.unit_id} — ${f}`);
+      map.set(c.unit_id, c);
+    }
+  }
+  if (dups.length && strict) {
+    console.log(`FAIL · معرّف مكرر في ${ref} (${dups.length}): ${dups.slice(0, 10).join(" · ")}${dups.length > 10 ? ` … و${dups.length - 10}` : ""}`);
+    console.log("القاعدة: أداة بتفهرس على مفتاح لازم تشتكي لو المفتاح مش فريد — وإلا بتعدّ أقل من الحقيقة وبتسكت.");
+    process.exit(1);
   }
   return map;
 }
@@ -56,7 +65,7 @@ let before, after, headSha;
 try {
   headSha = git(["rev-parse", "--short", "HEAD"]).trim();
   before = cardsOf(BASE);
-  after = cardsOf("HEAD");
+  after = cardsOf("HEAD", true);
 } catch (e) {
   console.log(`▶ rewrite-log: متعذّر قراءة ${BASE} أو HEAD — البوابة ماتشغّلتش (${String(e.message).slice(0, 80)})`);
   console.log("RESULT: OK — مفيش مقارنة تتطلبها");
