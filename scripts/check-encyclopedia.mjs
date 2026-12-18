@@ -462,6 +462,7 @@ if (!argTarget || argTarget === "--all") {
     const pd = path.join(process.cwd(), "public/data");
     if (fs.existsSync(pd)) fs.writeFileSync(path.join(pd, "encyclopedia-gate.json"), gj);
   } catch (e) { console.log("تحذير: public/data/encyclopedia-gate.json مش اتكتب — " + e.message); }
+  emitCoverage({ gate: "encyclopedia", measured: Math.max(0, chAll - redChapters.length), total: chAll, status: hardRed ? "fail" : "ok", reason: redChapters.length ? `${redChapters.length} فصل أحمر (منها ${newRed.length} جديد) — الحكم يخص الفصول المقاسة` : "" });
   console.log(`RESULT: ${hardRed ? "FAIL" : incomplete.length ? "INCOMPLETE" : nomesAll ? "NOT_MEASURED" : "OK"} (known ${redChapters.length - newRed.length} · new ${newRed.length} · debt-4h ${debtAll}${incomplete.length ? ` · incomplete: ${incomplete.join(" · ")}` : ""}) (checker ${oSha} on commit ${oCommit})`);
   // قرار المالك ١٧/١٢/٢٠٢٦: NOT_MEASURED = exit 2. بوابة بتعدّي وهي مش بتقيس أسوأ من بوابة فاشلة.
   const _nomes = !hardRed && !incomplete.length && !!nomesAll;
@@ -1874,7 +1875,6 @@ const stamp = `(checker ${selfSha} on commit ${selfCommit})`;
   else ok(14, `طبقة المعادلة مسجّلة لـ${eqFilled} كود، والباقي مش مسجّل (مش «نص» وليس «صورة»)`);
 }
 
-emitCoverage({ gate: "encyclopedia", measured: (typeof chaptersCounted === "number" ? chaptersCounted : null), total: (typeof chAll === "number" ? chAll : null), status: fail.length ? "fail" : "ok" });
 if (fail.length) { console.log(`RESULT: FAIL (${fail.length}) — ${fail.join(", ")} ${stamp}`); process.exit(1); }
 if (notMeasured.length) { console.log(`RESULT: NOT_MEASURED (${notMeasured.length}) — ${notMeasured.join(", ")} — مفيش رقم غلط، بس فيه حاجة مش مقاسة ${stamp}`); process.exit(0); }
 console.log(`RESULT: OK ${stamp}`);
