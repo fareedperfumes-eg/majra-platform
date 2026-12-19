@@ -52,6 +52,7 @@ import { upgradingActivatedPondsLesson } from "@/data/lesson-upgrading-activated
 import { plantTypesAdvancedLesson } from "@/data/lesson-plant-types-advanced-treatment";
 import { siteLayoutLesson } from "@/data/lesson-site-preparation-plant-layout";
 import { plantHydraulicsLesson } from "@/data/lesson-plant-hydraulics-auxiliary-facilities";
+import { hydrostaticPressureLesson } from "@/data/lesson-hydrostatic-pressure";
 
 /**
  * The lesson catalogue. `manning` is the fully authored model lesson; the rest are
@@ -367,24 +368,7 @@ export const lessons: Lesson[] = [
       },
     ],
   },
-  {
-    slug: "hydrostatic-pressure",
-    trackId: "foundation",
-    title: "الضغط الهيدروستاتيكي: ليه بيزيد مع العمق؟",
-    subtitle: "الحلقة ٠١ في صورة درس مكتوب",
-    summary: "مقدمة تأسيسية للضغط وعلاقته بالعمق، بمعادلة واحدة وأمثلة من المزرعة.",
-    level: "LEVEL 1 · تمهيدي",
-    status: "DRAFT",
-    updatedAt: "2026-12-07",
-    published: false,
-    primarySrcId: "",
-    read: { intro: "", sections: [], symbols: [] },
-    watch: { chapters: [], note: "" },
-    solve: { problem: "", given: [], steps: [], answer: [] },
-    limits: [],
-    quiz: [],
-    claims: [],
-  },
+  hydrostaticPressureLesson,
   {
     slug: "weir-discharge",
     trackId: "professional",
