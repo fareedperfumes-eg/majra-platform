@@ -107,7 +107,8 @@
    "body": "فحص ترتيب التعابير على الصفحة: 215 سطراً حسابياً، منها 215 قورن بمصدره، و0 لم يمكن مقارنته، و0 عدم تطابق.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
    "verified_by": "none",
-   "derivation": "authored",
+   "derivation": "authored","derivation": "authored",
+"authored_basis": "own_measurement",
    "legacy_source_ref": "إحالة داخلية · V6.0.010"
   },
   {
@@ -177,7 +178,7 @@
    "unit_id": "V6.0.017",
    "type": "concept",
    "title": "المقدمة — 5. العيوب التي وُجدت",
-   "body": "5. العيوب التي وُجدت وأُصلحت.",
+   "body": "العيوب التي وُجدت وأُصلحت.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
    "verified_by": "none",
    "derivation": "authored",
@@ -190,7 +191,8 @@
    "body": "6. الأشكال. كل شكل في هذا المجلد (21 شكلاً) مرسوم أصلاً بصيغة SVG داخل الملف، ولم يُنسخ أو يُستنسخ أو يُترجم أي شكل من أي كتاب. لكل شكل رقم في سجل الأشكال العام والرقم داخل الفصل يعيد العد. كل شكل ثنائي اللغة، وقُرئت صفحته بالعين بدقة كاملة، لا في صفحة مصغرة.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
    "verified_by": "none",
-   "derivation": "authored",
+   "derivation": "authored","derivation": "authored",
+"authored_basis": "own_measurement",
    "legacy_source_ref": "إحالة داخلية · V6.0.018"
   },
   {

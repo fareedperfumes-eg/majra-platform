@@ -226,7 +226,8 @@
       "computed_value": "S = 25400 / 74 - 254 = 89.24 mm",
       "source_ref": "مؤلَّف · مثال توضيحي بمعطيات مفترضة",
       "verified_by": "none",
-      "derivation": "authored",
+      "derivation": "authored","derivation": "authored",
+"authored_basis": "exercise_data",
       "legacy_source_ref": "إحالة داخلية · V2.18.022"
     },
     {
@@ -237,7 +238,8 @@
       "computed_value": "V = 20.8 x (1 - 0.90) = 2.08 Mm3",
       "source_ref": "مؤلَّف · مثال توضيحي بمعطيات مفترضة",
       "verified_by": "none",
-      "derivation": "authored",
+      "derivation": "authored","derivation": "authored",
+"authored_basis": "exercise_data",
       "legacy_source_ref": "إحالة داخلية · V2.18.023"
     },
     {
@@ -247,7 +249,8 @@
       "body": "الخطوة 6: عدد خلايا الشبكة: n = 1540.4 x 1e6 / (30 x 30) (خلية) n = 1711556 (خلية) الخطوة 7: أصغر وحدة مرئية على ورقة التسليم: mu = 0.5 x 50000 / 1000 (متر) mu = 25 (متر) القراءة الهندسية: من 60 مم مطر بقي 2.08 مليون متر مكعب تصل نهاية الحوض، أي 96 متراً مكعباً في الثانية على مدى ست ساعات.\nالمعطيات افتراضية للتوضيح، والناتج حساب على هذه المعطيات.",
       "source_ref": "مؤلَّف · مثال توضيحي بمعطيات مفترضة",
       "verified_by": "none",
-      "derivation": "authored",
+      "derivation": "authored","derivation": "authored",
+"authored_basis": "exercise_data",
       "legacy_source_ref": "إحالة داخلية · V2.18.024"
     },
     {

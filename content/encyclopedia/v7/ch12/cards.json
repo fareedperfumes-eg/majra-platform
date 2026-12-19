@@ -412,7 +412,8 @@
       "body": "الإجابة: 8 ÷ 40 = 0.2، أي خمس القيمة المعرَّضة (نسبة بلا وحدة). ويُسجَّل معها منسوب الغمر الذي قُدِّر عنده الضرر، لأن النسبة بلا منسوبها لا تصلح نقطة على المنحنى.",
       "source_ref": "مؤلَّف · بلا مصدر مطبوع",
       "verified_by": "none",
-      "derivation": "authored",
+      "derivation": "authored","derivation": "authored",
+"authored_basis": "exercise_data",
       "legacy_source_ref": "إحالة داخلية · V7.12.047"
     },
     {

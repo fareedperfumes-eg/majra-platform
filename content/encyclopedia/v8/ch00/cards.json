@@ -95,7 +95,8 @@
    "body": "هذه القائمة للجداول المُعنونة (149)؛ وفي المجلد 13 جدولاً بلا كابشن (معجم كل فصل وسجل الأرقام) غير مسرودة هنا، فالمجموع 162.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
    "verified_by": "none",
-   "derivation": "authored",
+   "derivation": "authored","derivation": "authored",
+"authored_basis": "own_measurement",
    "legacy_source_ref": "إحالة داخلية · V8.0.009"
   },
   {
@@ -137,7 +138,8 @@
    "body": "فحص ترتيب التعابير على الصفحة: 222 سطراً حسابياً، منها 222 قورن بمصدره، و0 لم يمكن مقارنته، و0 عدم تطابق.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
    "verified_by": "none",
-   "derivation": "authored",
+   "derivation": "authored","derivation": "authored",
+"authored_basis": "own_measurement",
    "legacy_source_ref": "إحالة داخلية · V8.0.013"
   },
   {
@@ -196,7 +198,7 @@
    "unit_id": "V8.0.019",
    "type": "concept",
    "title": "المقدمة — 5. العيوب التي وُجدت",
-   "body": "5. العيوب التي وُجدت: ما أُصلح منها، وما بقي مكشوفاً.",
+   "body": "العيوب التي وُجدت: ما أُصلح منها، وما بقي مكشوفاً.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
    "verified_by": "none",
    "derivation": "authored",
@@ -209,7 +211,8 @@
    "body": "6. الأشكال والجداول والأمثلة. في هذا المجلد 11 شكلاً و162 جدولًا — والجدول هنا كل عنصر جدول في المتن (الفصول وسجل الأرقام)، ما عدا جداول سجل المصادر وجداول المقدمات (174 عنصرًا ناقص 12) — و9 مثالاً محلولاً، موزعة على 12 فصلاً. كل شكل مرسوم أصلاً بصيغة SVG داخل الملف، ولم يُنسخ أو يُستنسخ أو يُترجم أي شكل من أي كتاب.",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
    "verified_by": "none",
-   "derivation": "authored",
+   "derivation": "authored","derivation": "authored",
+"authored_basis": "own_measurement",
    "legacy_source_ref": "إحالة داخلية · V8.0.020"
   },
   {
