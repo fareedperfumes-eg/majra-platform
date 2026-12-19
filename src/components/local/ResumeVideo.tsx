@@ -1,7 +1,8 @@
 "use client";
 
 /** كل كام مللي ثانية بيتحفظ موضع التشغيل. */
-export const SAVE_EVERY_MS = 3000;
+export { SAVE_EVERY_MS } from "@/lib/local-constants";
+import { SAVE_EVERY_MS } from "@/lib/local-constants";
 import { useEffect, useRef, useState } from "react";
 import { clearVideoSpot, saveVideoSpot, videoSpots } from "@/lib/local";
 

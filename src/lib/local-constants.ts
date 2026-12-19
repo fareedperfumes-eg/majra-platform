@@ -5,3 +5,6 @@
  */
 export const ITER = 120000;
 export const BACKUP_REMINDER_DAYS = 7;
+
+/** كل كام مللي ثانية المشغّل بيحفظ موضع التشغيل. بيتعرض في /status كرقم ثواني. */
+export const SAVE_EVERY_MS = 3000;

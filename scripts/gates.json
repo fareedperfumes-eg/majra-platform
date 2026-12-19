@@ -188,6 +188,12 @@
   },
   {
    "cmd": "node scripts/check-episode-nav.mjs"
+  },
+  {
+   "cmd": "node scripts/check-client-import-in-server.mjs"
+  },
+  {
+   "cmd": "node scripts/check-no-react-error-leak.mjs"
   }
  ]
 }
