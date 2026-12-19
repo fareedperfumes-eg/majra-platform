@@ -51,7 +51,7 @@ for (const f of files) {
     const target = resolve(m[2], f);
     if (!target || !client.has(target)) continue;
     checked++;
-    const names = m[1].split(",").map((n) => n.trim()).filter(Boolean);
+    const names = m[1].split(/\s*,\s*/).map((n) => n.trim()).filter(Boolean);
     for (const n of names) {
       const local = n.split(/\s+as\s+/).pop().trim();
       if (/^type\s/.test(n)) continue;                      // نوع فقط
