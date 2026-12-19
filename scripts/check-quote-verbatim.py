@@ -19,6 +19,7 @@
 
   python3 scripts/check-quote-verbatim.py            # التشغيل العادي
   python3 scripts/check-quote-verbatim.py --selftest # اقتباس حرفي + اقتباس مستحيل
+  python3 scripts/check-quote-verbatim.py --lessons  # اقتباسات الدروس بس (src/data/lesson-*.ts)
 """
 import csv
 import glob
@@ -2073,8 +2074,340 @@ def main(selftest=False):
     return 0
 
 
+# ── الدروس: اقتباسات src/data/lesson-*.ts ───────────────────────────────────
+# البوابة كانت بتقرا content/encyclopedia بس. الدروس كانت خارج التغطية، ودرس
+# واحد (hydrostatic-pressure) طلع بـ٢١ اقتباس محدش بيتحقق منهم ميكانيكيًا.
+# الإضافة دي بتقرا ادعاءات الدروس وتفحص الاقتباس على نفس قاعدة الموسوعة:
+# الجملة إما في الصفحة المستشهد بها أو لأ. ومفيش إعفاء صامت — الاقتباس
+# المنسوخ من صورة (مش من طبقة النص) بيتطبع في عدّاد «بصري» ومحتاج عين.
+LESSON_GLOB = os.path.join(ROOT, "src/data/lesson-*.ts")
+LESSON_REGISTRY = os.path.join(ROOT, "src/data/lessons.ts")
+SOURCES_TS = os.path.join(ROOT, "src/data/sources.ts")
+
+_PDF_INDEX = None
+_DOC_TEXT = {}
+_SKIP_DIRS = {".git", "node_modules", ".next", "out", "tmp", "__pycache__"}
+
+
+def _ts_field(text, key):
+    """حقل نصي من كائن TS. بيرجّع None لو الحقل مش موجود."""
+    m = re.search(key + r':\s*"((?:[^"\\]|\\.)*)"', text)
+    if not m:
+        return None
+    return (m.group(1).replace('\\"', '"').replace("\\'", "'")
+            .replace("\\n", "\n").replace("\\\\", "\\"))
+
+
+def _ts_objects(src, start=0):
+    """كائنات {...} على المستوى الأول بعد start، بحساب الأقواس مع احترام النصوص."""
+    out, depth, begin, i, in_str, esc = [], 0, None, start, False, False
+    while i < len(src):
+        ch = src[i]
+        if in_str:
+            if esc:
+                esc = False
+            elif ch == "\\":
+                esc = True
+            elif ch == '"':
+                in_str = False
+        elif ch == '"':
+            in_str = True
+        elif ch == "{":
+            if depth == 0:
+                begin = i
+            depth += 1
+        elif ch == "}":
+            depth -= 1
+            if depth == 0 and begin is not None:
+                out.append(src[begin:i + 1])
+                begin = None
+        i += 1
+    return out
+
+
+def lesson_claims():
+    files = sorted(glob.glob(LESSON_GLOB))
+    if os.path.exists(LESSON_REGISTRY):
+        files.append(LESSON_REGISTRY)
+    claims = []
+    for f in files:
+        src = open(f, encoding="utf-8").read()
+        pos = src.find("claims:")
+        if pos < 0:
+            continue
+        arr = src.find("[", pos)
+        if arr < 0:
+            continue
+        rel = os.path.relpath(f, ROOT)
+        for obj in _ts_objects(src, arr):
+            cid = _ts_field(obj, "id")
+            if not cid or not cid.startswith("CLM"):
+                continue
+            claims.append({
+                "file": rel,
+                "id": cid,
+                "srcId": _ts_field(obj, "srcId") or "",
+                "pages": _ts_field(obj, "pages") or "",
+                "locator": _ts_field(obj, "locator") or "",
+                "quote": _ts_field(obj, "quote") or "",
+            })
+    return claims, len(files)
+
+
+def lesson_sources():
+    out = {}
+    if not os.path.exists(SOURCES_TS):
+        return out
+    src = open(SOURCES_TS, encoding="utf-8").read()
+    for obj in _ts_objects(src):
+        sid = _ts_field(obj, "srcId")
+        if not sid:
+            continue
+        out[sid] = {
+            "title": _ts_field(obj, "title") or "",
+            "location": _ts_field(obj, "location") or "",
+        }
+    return out
+
+
+def _pdf_index():
+    """فهرس اسم الملف → المسار، من جذور المكتبة المعلنة."""
+    global _PDF_INDEX
+    if _PDF_INDEX is not None:
+        return _PDF_INDEX
+    idx = {}
+    for root in LIBRARY_ROOTS:
+        if not os.path.isdir(root):
+            continue
+        for dirpath, dirs, files in os.walk(root):
+            dirs[:] = [d for d in dirs if d not in _SKIP_DIRS]
+            for f in files:
+                if f.lower().endswith(".pdf"):
+                    idx.setdefault(f.lower(), os.path.join(dirpath, f))
+    _PDF_INDEX = idx
+    return idx
+
+
+def _doc_for(src_id, rec):
+    """الوثيقة على الديسك: باسم الملف اللي في location، وإلا بكود المادة في المانيفست."""
+    loc = rec.get("location", "")
+    m = re.search(r"([^\s()]+\.pdf)", loc, re.I)
+    if m:
+        hit = _pdf_index().get(os.path.basename(m.group(1)).lower())
+        if hit:
+            return hit
+    m2 = re.search(r"(\d{1,3})\s*$", loc.strip())
+    if m2:
+        code = m2.group(1).lstrip("0") or "0"
+        man = MANIFEST.get(code)
+        if man and man.get("file"):
+            hit = _pdf_index().get(os.path.basename(man["file"]).lower())
+            if hit:
+                return hit
+    return None
+
+
+def _doc_pages(pdf):
+    """صفحات الوثيقة من استخراجين: -layout (بيحافظ على الجداول) و-raw (ترتيب العمود
+    الصح في الملفات بعمودين). الاقتباس السليم بيتكسر في واحد منهم، فالمطابقة على
+    الاتنين مع بعض — نفس قاعدة page_text() في مسار الموسوعة."""
+    if pdf in _DOC_TEXT:
+        return _DOC_TEXT[pdf]
+    pages = []
+    for mode in ("-layout", "-raw"):
+        try:
+            res = subprocess.run(["pdftotext", mode, pdf, "-"],
+                                 capture_output=True, timeout=240)
+            if res.returncode == 0:
+                txt = res.stdout.decode("utf-8", "ignore")
+                if txt.strip():
+                    chunks = txt.split("\f")
+                    if not pages:
+                        pages = chunks
+                    else:
+                        pages = [a + "\n" + b for a, b in zip(pages, chunks)]
+        except Exception:
+            continue
+    _DOC_TEXT[pdf] = pages
+    return pages
+
+
+def _alnum(s):
+    return re.sub(r"[^0-9a-z]+", "", norm(str(s or "")))
+
+
+def _within_one_edit(a, b, limit=1):
+    """مسافة تحرير محدودة — لتسامح أخطاء طبقة النص (H2O مقابل H2 0 مثلًا)."""
+    if abs(len(a) - len(b)) > limit:
+        return False
+    prev = list(range(len(b) + 1))
+    for i, ca in enumerate(a, 1):
+        cur = [i]
+        for j, cb in enumerate(b, 1):
+            cur.append(min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (ca != cb)))
+        if min(cur) > limit:
+            return False
+        prev = cur
+    return prev[-1] <= limit
+
+
+def _page_matches(page_norm, claim_pages):
+    """هل رقم الصفحة المطبوعة المذكور في الادعاء موجود في تذييل الصفحة؟"""
+    if not claim_pages:
+        return True  # مفيش صفحة مذكورة — مفيش حاجة تتقارن
+    parts = [p for p in re.split(r"–|—", claim_pages) if p.strip()]
+    for p in parts:
+        token = _alnum(p)
+        if token and token in page_norm:
+            return True
+    return False
+
+
+def lesson_check():
+    _load_manifest()
+    claims, nfiles = lesson_claims()
+    sources = lesson_sources()
+    if not claims:
+        print("▶ lesson-quotes: مفيش ادعاءات في src/data/lesson-*.ts")
+        return 0
+
+    no_quote, no_src = [], []
+    by_src = {}
+    for c in claims:
+        if not c["quote"].strip():
+            no_quote.append(c)
+        if not c["srcId"]:
+            no_src.append(c)
+        by_src.setdefault(c["srcId"], []).append(c)
+
+    docs, no_doc = {}, []
+    for sid in sorted(by_src):
+        rec = sources.get(sid)
+        if not rec:
+            no_doc.append(sid)
+            continue
+        p = _doc_for(sid, rec)
+        if p:
+            docs[sid] = p
+        else:
+            no_doc.append(sid)
+
+    matched, wrong_page, not_found, visual, no_text = [], [], [], [], []
+    for sid, rows in sorted(by_src.items()):
+        pdf = docs.get(sid)
+        pages = _doc_pages(pdf) if pdf else []
+        for c in rows:
+            if not c["quote"].strip():
+                continue
+            if not pdf or not pages:
+                no_text.append(c)
+                continue
+            q = _alnum(c["quote"])
+            if len(q) < 8:
+                not_found.append((c, "اقتباس قصير أوي — مش قابل للتحقق ميكانيكيًا"))
+                continue
+            hits = [i for i, pg in enumerate(pages) if q in _alnum(pg)]
+            if not hits:
+                # تسامح تعديل واحد على نافذة منزلقة: طبقة النص بتفكك الرموز
+                # (ftH2O بتطلع ftH2 0 · 10³ بتطلع 103 · ½ بتطلع 1 2).
+                for i, pg in enumerate(pages):
+                    pn = _alnum(pg)
+                    for size in (len(q), len(q) + 1, len(q) - 1):
+                        if size < 8:
+                            continue
+                        for start in range(0, max(1, len(pn) - size + 1)):
+                            if _within_one_edit(q, pn[start:start + size]):
+                                hits = [i]
+                                break
+                        if hits:
+                            break
+                    if hits:
+                        break
+            if not hits:
+                if "بصري" in c["locator"] or "بصري" in (c.get("note") or "") or "صورة الصفحة" in c["locator"]:
+                    visual.append(c)
+                else:
+                    not_found.append((c, "الجملة مش موجودة في نص الوثيقة"))
+                continue
+            ok_pages = [i for i in hits if _page_matches(_alnum(pages[i]), c["pages"])]
+            if ok_pages:
+                matched.append(c)
+            else:
+                seen = ", ".join(sorted({(pages[i].strip().splitlines() or [""])[-1].strip()
+                                         for i in hits})[:3])
+                wrong_page.append((c, f"الجملة موجودة، بس مش في الصفحة المذكورة · تذييل اللي لقيتها فيه: {seen}"))
+
+    def _line(tag, c, why=""):
+        print(f"  {tag} {c['file']} · {c['id']} · {c['srcId']} · ص {c['pages'] or '—'}"
+              + (f" — {why}" if why else ""))
+
+    for sid in no_doc:
+        print(f"  · {sid}: مفيش وثيقة على الديسك (ولا اسم ملف في location ولا كود في المانيفست)")
+    for c in no_quote:
+        _line("✗ بلا اقتباس", c)
+    for c in no_src:
+        _line("✗ بلا srcId", c)
+    for c, why in wrong_page:
+        _line("✗ صفحة غلط", c, why)
+    for c, why in not_found:
+        _line("✗ مش موجود", c, why)
+    for c in visual:
+        _line("👁 بصري", c, "منسوخ من صورة الصفحة، محتاج عين — مش فشل")
+    for c in no_text:
+        _line("· مش متقاس", c, "الوثيقة مش على الديسك أو ملهاش طبقة نص")
+
+    print(f"▶ lesson-quotes: {nfiles} ملف · {len(claims)} ادعاء · "
+          f"مطابق {len(matched)} · صفحة غلط {len(wrong_page)} · مش موجود {len(not_found)} · "
+          f"بصري {len(visual)} · مش متقاس {len(no_text)} · بلا اقتباس {len(no_quote)} · "
+          f"بلا مصدر {len(no_src)} · وثائق مش موجودة {len(no_doc)}")
+
+    # دَين اقتباس الدروس: ٥٤ درس منشور قبل ما البوابة تغطي الدروس، ومفيش فيهم quote.
+    # السقف مسجّل في ملف وبينزل بس — نفس قاعدة دَين الموسوعة. الزيادة = فشل.
+    debt = len(no_quote)
+    base_file = os.path.join(ROOT, "docs/lesson-quote-debt.txt")
+    ceiling = None
+    if os.path.exists(base_file):
+        try:
+            ceiling = int(re.search(r"^(\d+)", open(base_file, encoding="utf-8").read(), re.M).group(1))
+        except Exception:
+            ceiling = None
+    new_debt = 0
+    if ceiling is None:
+        with open(base_file, "w", encoding="utf-8") as fh:
+            fh.write(f"{debt}\n")
+        print(f"  lesson-quote-debt: {debt} — سقف اتسجّل (أول تشغيل)")
+    elif debt > ceiling:
+        new_debt = debt - ceiling
+        print(f"  ✗ دَين اقتباس الدروس زاد: {debt} فوق السقف {ceiling}")
+    else:
+        if debt < ceiling:
+            with open(base_file, "w", encoding="utf-8") as fh:
+                fh.write(f"{debt}\n")
+            print(f"  lesson-quote-debt نزل من {ceiling} إلى {debt}")
+        else:
+            print(f"  lesson-quote-debt: {debt} · السقف {ceiling}")
+
+    bad = len(wrong_page) + len(not_found) + len(no_src) + new_debt
+    if bad:
+        print(f"RESULT: FAIL — {bad} ادعاء في الدروس مش متحقق (صفحة غلط {len(wrong_page)} · "
+              f"مش موجود {len(not_found)} · بلا مصدر {len(no_src)} · دَين جديد {new_debt})")
+        return 1
+    if not matched and not visual:
+        print("RESULT: NOT_MEASURED — مفيش وثيقة درس قابلة للقياس على الديسك")
+        return 0
+    print(f"RESULT: OK — كل اقتباس في الدروس إما مطابق على صفحته ({len(matched)}) أو منسوخ بصريًا ({len(visual)})")
+    return 0
+
+
+if __name__ == "__main__" and "--lessons" in sys.argv:
+    sys.exit(lesson_check())
+
 if __name__ == "__main__" and "--library-check" in sys.argv:
     sys.exit(library_check())
 
 if __name__ == "__main__":
-    sys.exit(main("--selftest" in sys.argv))
+    _rc = main("--selftest" in sys.argv)
+    # الدروس بتتفحص على نفس القاعدة وفي نفس تشغيل البوابة. فشل أي جانب = فشل البوابة.
+    if "--selftest" not in sys.argv and "--library-check" not in sys.argv:
+        _rc = lesson_check() or _rc
+    sys.exit(_rc)
