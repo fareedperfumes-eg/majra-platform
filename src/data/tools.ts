@@ -1,5 +1,5 @@
 /** أدوات النسخة القديمة: ١٥ صفحة بتشتغل بمحركها القديم، منقولة كما هي. */
-export type LegacyTool = { slug: string; title: string; blurb: string; file: string };
+export type LegacyTool = { slug: string; title: string; blurb: string; file: string; newPath?: string };
 
 export const tools: LegacyTool[] = [
   {
@@ -12,7 +12,8 @@ export const tools: LegacyTool[] = [
     "slug": "account",
     "title": "الحساب وشهادة الإنجاز",
     "blurb": "حساب طالب وملفك وشهادة إنجاز من نتيجتك.",
-    "file": "account.html"
+    "file": "account.html",
+    "newPath": "/account/"
   },
   {
     "slug": "achievements",

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { AccountPanel } from "@/components/local/AccountPanel";
 import { ar } from "@/lib/ar";
-import { ITER } from "@/lib/local";
+import { ITER } from "@/lib/local-constants";
 
 export const metadata: Metadata = {
   title: "الحساب المحلي",

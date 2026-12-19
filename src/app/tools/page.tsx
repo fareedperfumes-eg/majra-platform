@@ -27,9 +27,10 @@ export default function ToolsPage() {
       <ul className="grid gap-2 md:grid-cols-2">
         {tools.map((tool) => (
           <li key={tool.slug} className="card card-hover px-4 py-3">
-            <Link href={`/tools/${tool.slug}/`} className="font-display text-[14px] font-bold text-ink hover:text-accent-strong">
+            <Link href={tool.newPath ?? `/tools/${tool.slug}/`} className="font-display text-[14px] font-bold text-ink hover:text-accent-strong">
               {tool.title}
             </Link>
+            {tool.newPath ? <span className="chip ms-2 text-[10px] text-accent-strong">الصفحة الجديدة</span> : null}
             <p className="mt-1 text-[11px] leading-6 text-muted">{tool.blurb}</p>
           </li>
         ))}

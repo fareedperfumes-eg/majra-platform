@@ -5,7 +5,7 @@ import { arDigits } from "@/lib/format";
 import { contentStats } from "@/lib/content-stats";
 import { circularInternalRefCards, foundationLessons, foundationPublishedLessons, totalCards } from "@/data/defect-stats";
 import { MIN_TOPIC_QUESTIONS, PER_ROUND } from "@/lib/quiz";
-import { BACKUP_REMINDER_DAYS, ITER } from "@/lib/local";
+import { BACKUP_REMINDER_DAYS, ITER } from "@/lib/local-constants";
 import { SAVE_EVERY_MS } from "@/components/local/ResumeVideo";
 import { ar } from "@/lib/ar";
 

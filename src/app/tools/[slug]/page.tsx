@@ -21,6 +21,26 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
   const tool = toolBySlug(slug);
   if (!tool) notFound();
   const full = `${BASE}/legacy/${tool.file}`;
+  if (tool.newPath) {
+    // تحويل: الأداة بقت صفحة جديدة بنفس الوظيفة. الصفحة القديمة باقية في public/legacy كما هي،
+    // والرابط ده بيفضل شغال كطريق رجوع لو الجديدة بوّظت حاجة.
+    return (
+      <article className="space-y-4">
+        <meta httpEquiv="refresh" content={`0; url=${BASE}${tool.newPath}`} />
+        <header>
+          <p className="eyebrow"><Link href="/tools/" className="hover:text-accent">الأدوات</Link></p>
+          <h1 className="font-display text-[18px] font-bold text-ink">{tool.title}</h1>
+          <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
+            الأداة دي بقت في صفحة جديدة على المحرك الحالي. لو مافتتحتش لوحدها،{" "}
+            <Link href={tool.newPath} className="link-underline">افتحها من هنا</Link>.
+          </p>
+          <p className="mt-2 text-[12px] text-muted">
+            النسخة القديمة لسه موجودة: <a href={full} className="link-underline">افتح الأداة القديمة</a>
+          </p>
+        </header>
+      </article>
+    );
+  }
   return (
     <article className="space-y-4">
       <header>
