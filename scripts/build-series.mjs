@@ -266,7 +266,7 @@ export type TranscriptBlock =
   | { t: "callout"; kind: string; title: string; ar: string };
 
 export type EpisodeNumber = {
-  v: string; what: string; type?: "source" | "given" | "derived" | "source_unheld" | "advisory" | "inference"; src?: string; printed?: string; external_source?: string;
+  v: string; what: string; type?: "source" | "given" | "derived" | "own" | "source_unheld" | "advisory" | "inference"; src?: string; printed?: string; external_source?: string;
   code?: string | number | null;
   code_source?: "registry" | "madda" | "lib_code" | "src_dash" | "sid_num" | "manifest_id";
   page?: string | number | null;

@@ -344,7 +344,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
                           {iso(String(n.src ?? "").split(/—\s*ص/)[0].trim())}
                         </>
                       ) : (
-                        iso(n.src ?? (n.type === "given" ? "معطى توضيحي، اختيار الكاتب" : n.type === "derived" ? "ناتج حساب من خطوات الحلقة" : "—"))
+                        iso(n.src ?? (n.type === "given" ? "معطى توضيحي، اختيار الكاتب" : n.type === "derived" ? "ناتج حساب من خطوات الحلقة" : n.type === "own" ? "مثال من عندنا، صفر نقل من المصدر" : "—"))
                       )}
                     </td>
                   </tr>
