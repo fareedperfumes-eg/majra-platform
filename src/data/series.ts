@@ -2214,7 +2214,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-6",
-            "binding": "not_comparable",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -3121,7 +3121,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-2",
-            "binding": "not_comparable",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -22999,8 +22999,8 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "المجلد: TM 3-34.70/MCRP 3-17.7E",
-            "binding": "mismatch",
-            "mismatch": true
+            "binding": "match",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -60243,7 +60243,7 @@ export const seasons: Season[] = [
             "pages": [
               "20"
             ],
-            "free": "SRC-170 · FAO Irrigation Manual Module 5 (Irrigation Pumping Plant, 2001)",
+            "free": "FAO Irrigation Manual Module 5 (Irrigation Pumping Plant, 2001)",
             "binding": "match",
             "mismatch": false
           }
@@ -61034,7 +61034,7 @@ export const seasons: Season[] = [
             "pages": [
               "20"
             ],
-            "free": "SRC-170 · FAO Irrigation Manual Module 5 (Irrigation Pumping Plant, 2001)",
+            "free": "FAO Irrigation Manual Module 5 (Irrigation Pumping Plant, 2001)",
             "binding": "match",
             "mismatch": false
           }
@@ -129076,7 +129076,7 @@ export const seasons: Season[] = [
               "60",
               "61"
             ],
-            "free": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987)",
+            "free": "USBR Design of Small Dams (3rd ed. 1987)",
             "binding": "match",
             "mismatch": false
           }
@@ -129489,7 +129489,7 @@ export const seasons: Season[] = [
               "192",
               "287"
             ],
-            "free": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987)",
+            "free": "USBR Design of Small Dams (3rd ed. 1987)",
             "binding": "match",
             "mismatch": false
           }
@@ -129883,7 +129883,7 @@ export const seasons: Season[] = [
               "3",
               "2"
             ],
-            "free": "SRC-135 · USBR Design of Arch Dams (1977)",
+            "free": "USBR Design of Arch Dams (1977)",
             "binding": "match",
             "mismatch": false
           },
@@ -129898,7 +129898,7 @@ export const seasons: Season[] = [
             "libSha256": "a1916bfca6b252019c18b463c77c49d803945957c5d60a717e7e2f7617d646bd",
             "status": "BOUND",
             "pages": [],
-            "free": "SRC-93 · USACE EM 1110-2-2200 Gravity Dam Design (1995)",
+            "free": "USACE EM 1110-2-2200 Gravity Dam Design (1995)",
             "binding": "match",
             "mismatch": false
           }
@@ -130246,7 +130246,7 @@ export const seasons: Season[] = [
               "70",
               "71"
             ],
-            "free": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987)",
+            "free": "USBR Design of Small Dams (3rd ed. 1987)",
             "binding": "match",
             "mismatch": false
           }
@@ -130656,7 +130656,7 @@ export const seasons: Season[] = [
               "30",
               "31"
             ],
-            "free": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987)",
+            "free": "USBR Design of Small Dams (3rd ed. 1987)",
             "binding": "match",
             "mismatch": false
           }
@@ -131008,8 +131008,8 @@ export const seasons: Season[] = [
             "libSha256": "f571866063f8143be3be8a6144e266f61cbbe19922163e2a369108faf9a5aee4",
             "status": "BOUND",
             "pages": [],
-            "free": "SRC-165 · USBR ACAP85",
-            "binding": "not_comparable",
+            "free": "USBR ACAP85",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -131347,7 +131347,7 @@ export const seasons: Season[] = [
             "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
             "status": "BOUND",
             "pages": [],
-            "free": "SRC-74 · USBR Design of Small Dams",
+            "free": "USBR Design of Small Dams",
             "binding": "match",
             "mismatch": false
           }
@@ -131680,7 +131680,7 @@ export const seasons: Season[] = [
             "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
             "status": "BOUND",
             "pages": [],
-            "free": "SRC-74 · USBR Design of Small Dams",
+            "free": "USBR Design of Small Dams",
             "binding": "match",
             "mismatch": false
           }
@@ -132068,7 +132068,7 @@ export const seasons: Season[] = [
             "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
             "status": "BOUND",
             "pages": [],
-            "free": "SRC-74 · USBR Design of Small Dams",
+            "free": "USBR Design of Small Dams",
             "binding": "match",
             "mismatch": false
           }
@@ -132503,7 +132503,7 @@ export const seasons: Season[] = [
             "libSha256": "a1916bfca6b252019c18b463c77c49d803945957c5d60a717e7e2f7617d646bd",
             "status": "BOUND",
             "pages": [],
-            "free": "SRC-93 · USACE EM 1110-2-2200 (Gravity Dam Design)",
+            "free": "USACE EM 1110-2-2200 (Gravity Dam Design)",
             "binding": "match",
             "mismatch": false
           }
@@ -132880,7 +132880,7 @@ export const seasons: Season[] = [
             "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
             "status": "BOUND",
             "pages": [],
-            "free": "SRC-74 · USBR Design of Small Dams",
+            "free": "USBR Design of Small Dams",
             "binding": "match",
             "mismatch": false
           }
@@ -133226,7 +133226,7 @@ export const seasons: Season[] = [
             "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
             "status": "BOUND",
             "pages": [],
-            "free": "SRC-74 · USBR Design of Small Dams",
+            "free": "USBR Design of Small Dams",
             "binding": "match",
             "mismatch": false
           }
@@ -133660,7 +133660,7 @@ export const seasons: Season[] = [
             "libSha256": "581a051f57d5e6d24b37b17f591b0bd5db49596abe9ae5185fcb67958c7722dd",
             "status": "BOUND",
             "pages": [],
-            "free": "SRC-156 · USBR Embankment Dam Instrumentation Manual",
+            "free": "USBR Embankment Dam Instrumentation Manual",
             "binding": "match",
             "mismatch": false
           }
@@ -134488,7 +134488,7 @@ export const seasons: Season[] = [
             "libSha256": "0ad29a0cfb4f0b3b93942921c08051689ad4fad7f1d26273b829e2f08acff245",
             "status": "BOUND",
             "pages": [],
-            "free": "SRC-107 · USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025)",
+            "free": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025)",
             "binding": "match",
             "mismatch": false
           }
@@ -134863,7 +134863,7 @@ export const seasons: Season[] = [
             "libSha256": "3fa30172b034b9b2ce0b3e7bec0dab79b67295f39f4770acd0509df95c83cc18",
             "status": "BOUND",
             "pages": [],
-            "free": "SRC-223 · USACE EP 1110-2-13 Dam Safety Preparedness (28 Jun 1996)",
+            "free": "USACE EP 1110-2-13 Dam Safety Preparedness (28 Jun 1996)",
             "binding": "match",
             "mismatch": false
           },
@@ -134878,8 +134878,8 @@ export const seasons: Season[] = [
             "libSha256": "ea4d075cc5127377a9d31d5f4bae9aa85f24d825db0b8eb41a9cea0593cb1886",
             "status": "BOUND",
             "pages": [],
-            "free": "SRC-229 · USBR Design Standards No. 13",
-            "binding": "not_comparable",
+            "free": "USBR Design Standards No. 13",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -135343,7 +135343,7 @@ export const seasons: Season[] = [
             "libSha256": "4102a22efa637a2b04bac49126c23b1a3eeab347cfec52917b6a8aeafdb43db6",
             "status": "BOUND",
             "pages": [],
-            "free": "SRC-162 · Michigan EGLE",
+            "free": "Michigan EGLE",
             "binding": "match",
             "mismatch": false
           }
@@ -135760,8 +135760,8 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-1100 (CEM)",
-            "binding": "mismatch",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -136133,8 +136133,8 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-1100 (CEM)",
-            "binding": "mismatch",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -136509,8 +136509,8 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-1100 (CEM)",
-            "binding": "mismatch",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -136865,8 +136865,8 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-1100 (CEM)",
-            "binding": "mismatch",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -137281,8 +137281,8 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-1100 (CEM)",
-            "binding": "mismatch",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -137621,8 +137621,8 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-1100 (CEM)",
-            "binding": "mismatch",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -137968,8 +137968,8 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-1100 (CEM)",
-            "binding": "mismatch",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -138353,8 +138353,8 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-1100 (CEM)",
-            "binding": "mismatch",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -138728,8 +138728,8 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-1100 (CEM)",
-            "binding": "mismatch",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -139070,8 +139070,8 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-1100 (CEM)",
-            "binding": "mismatch",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -139476,8 +139476,8 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-1100 (CEM)",
-            "binding": "mismatch",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -139863,8 +139863,8 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-1100 (CEM)",
-            "binding": "mismatch",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -140254,8 +140254,8 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-1100 (CEM)",
-            "binding": "mismatch",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           }
         ],
         "rules": [

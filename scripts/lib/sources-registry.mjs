@@ -140,7 +140,13 @@ export function docIds(s) {
   for (const m of text.matchAll(/\b(?:no\.?|رقم|الجزء|part|chapter|ch)\.?\s*(\d{1,4})\b/gi)) out.add(m[1]);
   for (const m of text.matchAll(/\b[A-Za-z]{1,6}[\s-]?\d[\dA-Za-z]*(?:[.\-/][\dA-Za-z]+)*/g)) {
     const v = m[0].toUpperCase().replace(/[^0-9A-Z]/g, "");
-    if (/\d/.test(v) && v.length >= 3) out.add(v);
+    if (/^(CH|PART|SEC|VOL|APP)\d+$/.test(v)) continue; // Ch-02 فصل من وثيقة، مش رقم وثيقة
+    if (/\d/.test(v) && v.length >= 3) {
+      out.add(v);
+      // «TM33470MCRP» و«TM33470FM334471…» نفس الرقم: الجزء الأساسي = حروف + أرقام + حرف واحد
+      const core = (v.match(/^[A-Z]{0,6}\d+/) || [null])[0];
+      if (core && core.length >= 4) out.add(core);
+    }
   }
   return out;
 }
@@ -167,6 +173,8 @@ export function classifyBinding(free, title) {
   const latA = LATIN(f), latB = LATIN(t);
   if (!latA.size || !latB.size) return "not_comparable";
   const sharedWord = [...latA].some((w) => latB.has(w));
+  // ملف باسم Part-I_Ch-02 بيمثل فصل من دليل كبير: مش رقم وثيقة مستقلة.
+  if (/^\s*(part|ch|chapter|vol|section|appendix)[\s._-]/i.test(t)) return "not_comparable";
   if (idA.size !== idB.size) return sharedWord ? "not_comparable" : "mismatch";
   if (idA.size && idB.size) return "mismatch";
   return sharedWord ? "match" : "not_comparable";

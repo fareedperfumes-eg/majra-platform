@@ -25,7 +25,7 @@ function sourcesOf(ep) {
     if (!map.has(r.label)) map.set(r.label, { ...r, pages: new Set(), free: new Set() });
     const e = map.get(r.label);
     if (x.page != null && String(x.page).trim() !== "") e.pages.add(String(x.page).trim());
-    const free = String(x.src ?? "").split("—")[0].trim();
+    const free = String(x.src ?? "").replace(/^\s*SRC-\d+\s*·\s*/, "").split("—")[0].trim();
     if (free) e.free.add(free);
   }
   return [...map.values()]
