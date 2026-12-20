@@ -17319,8 +17319,8 @@ export const seasons: Season[] = [
               "49"
             ],
             "free": "Continuum Mechanics",
-            "binding": "mismatch",
-            "mismatch": true
+            "binding": "match",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -22494,7 +22494,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "المجلد: NRCS National Engineering Handbook, Title 210",
-            "binding": "not_comparable",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -23559,7 +23559,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "المجلد: NRCS National Engineering Handbook, Title 210",
-            "binding": "not_comparable",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -24030,7 +24030,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "المجلد: NRCS National Engineering Handbook, Title 210",
-            "binding": "not_comparable",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -24445,7 +24445,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "المجلد: NRCS National Engineering Handbook, Title 210",
-            "binding": "not_comparable",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -55696,8 +55696,8 @@ export const seasons: Season[] = [
               "3"
             ],
             "free": "مجلد الهيدرولوجيا والموارد المائية",
-            "binding": "not_comparable",
-            "mismatch": false
+            "binding": "mismatch",
+            "mismatch": true
           }
         ],
         "rules": [],
@@ -110064,7 +110064,7 @@ export const seasons: Season[] = [
             "status": "REGISTERED",
             "pages": [],
             "free": "مثال من عندنا",
-            "binding": "not_comparable",
+            "binding": "match",
             "mismatch": false
           }
         ],

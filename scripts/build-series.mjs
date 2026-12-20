@@ -22,19 +22,34 @@ function sourcesOf(ep) {
     if (raw == null || String(raw).trim() === "") continue;
     const r = SOURCES.resolve(raw);
     if (!r.label) continue;
-    if (!map.has(r.label)) map.set(r.label, { ...r, pages: new Set(), free: new Set() });
+    if (!map.has(r.label)) map.set(r.label, { ...r, pages: new Set(), free: new Set(), full: new Set() });
     const e = map.get(r.label);
     if (x.page != null && String(x.page).trim() !== "") e.pages.add(String(x.page).trim());
-    const free = String(x.src ?? "").replace(/^\s*SRC-\d+\s*·\s*/, "").split("—")[0].trim();
+    const srcText = String(x.src ?? "").replace(/^\s*SRC-\d+\s*·\s*/, "").trim();
+    const free = srcText.split("—")[0].trim();
     if (free) e.free.add(free);
+    if (srcText) e.full.add(srcText);
   }
   return [...map.values()]
     .map((e) => {
       const freeText = [...e.free][0] ?? "";
+      const fullText = [...e.full][0] ?? freeText;
       const title = e.title ?? "";
       // اسم الملف في المانيفست بيبدأ بكود الصف نفسه («245-...»، «99-...») — الكود مش رقم وثيقة.
       const cleanTitle = String(title).replace(/^\s*\d{1,3}[\s-]+/, "");
-      const binding = e.unresolved ? "unresolved" : classifyBinding(freeText, cleanTitle);
+      // المقارنة بالنص الكامل مش بالجزء الأول: اسم الفصل بيجي بعد الشرطة
+      // («Continuum Mechanics — ... (Incompressible Non-Newtonian Fluid Flows)»).
+      // القاعدة: التطابق بيفوز — الخلاف لازم يبان في الجزء الأول والكامل،
+      // عشان اسم الفصل بعد الشرطة ميبقاش سبب اتهام بالغلط.
+      const b1 = classifyBinding(freeText, cleanTitle);
+      const b2 = classifyBinding(fullText, cleanTitle);
+      const binding = e.unresolved
+        ? "unresolved"
+        : b1 === "match" || b2 === "match"
+          ? "match"
+          : b1 === "mismatch" || b2 === "mismatch"
+            ? "mismatch"
+            : "not_comparable";
       const mismatch = binding === "mismatch";
       return {
         label: e.label,
