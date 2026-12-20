@@ -29,10 +29,11 @@
  "material": [
   {
    "n": 222,
-   "title": "توثيق SciPy v1.18.0 — integrate · interpolate · linalg · optimize — طبعة PDF داخلية، 33 صفحة، 732,630 بايت",
+   "title": "توثيق SciPy v1.18.0 — integrate · interpolate · linalg · optimize — استشهاد فقط: منهج وأسماء دوال، بلا نقل نص أو شكل · طبعة PDF داخلية ٣٣ صفحة",
    "topic": "",
    "n_verified": true,
-   "source_verified": true
+   "source_verified": true,
+   "cite_only": true
   }
  ],
  "topic": "tool-matlab",
@@ -346,5 +347,6 @@
    "a": 1,
    "why": "الاختيار في تقرير هندسي لازم يكون على أساس الدرجة والسلوك، مش على أساس وصف جمالي."
   }
- ]
+ ],
+ "cite_only": true
 }
