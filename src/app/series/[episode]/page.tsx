@@ -386,8 +386,10 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
                 </div>
                 {s.mismatch ? (
                   <p className="mt-1 text-[11.5px] leading-7 text-ink">
-                    <span className="font-bold">النص بيقول: </span>{iso(s.free)}
-                    <span className="font-bold"> · السجل بيقول: </span>{iso(s.title)}
+                    <span className="font-bold">النص بيقول: </span>
+                    <bdi dir="ltr">{iso(s.free)}</bdi>
+                    <span className="font-bold"> · السجل بيقول: </span>
+                    <bdi dir="ltr">{iso(s.title)}</bdi>
                   </p>
                 ) : null}
               </li>
