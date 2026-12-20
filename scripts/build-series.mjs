@@ -285,6 +285,8 @@ export type ScriptScene = { n: number; dur: number; vo: string; screen: string }
 export type EpisodeQuiz = { q: string; options: string[]; a: number; why: string };
 export type EpisodeUnit = { code: string; title: string; part: boolean; part_status?: string; declared_limit?: string };
 export type EpisodeLink = { series: string; ep: number; title: string };
+// إسناد منهج: مصدر اتبعتت طريقته، من غير نقل محتوى. مش مصدر أساسي ومش مادة (قرار ٢٠ ديسمبر ٢٠٢٦).
+export type MethodologyRef = { n: number | null; title: string; note?: string };
 
 export type Episode = {
   id: string; n: number; title: string; idea: string; durationS: number; topic: string;
@@ -295,6 +297,7 @@ export type Episode = {
   transcript: TranscriptBlock[];
   numbers: EpisodeNumber[];
   rules: EpisodeRule[];
+  methodology_ref?: MethodologyRef[];
   script: { scenes: ScriptScene[] };
   quiz: EpisodeQuiz[];
 };
