@@ -173,11 +173,11 @@
    "title": "المقياس وأصغر وحدة تُقرأ — ٢: قانون العرض على الأرض",
    "body": "mu[m] = u[mm] x S / 1000\nu = 0.5 مم على الورق، S = مقام المقياس",
    "source_ref": "مؤلَّف · بلا مصدر مطبوع",
-   "verified_by": "authored",
+   "verified_by": "none",
    "derivation": "authored",
    "legacy_source_ref": "إحالة داخلية · V2.17.017",
    "authored_basis": "own_plan",
-   "note": "١٩ ديسمبر ٢٠٢٦: تعريف تحويل وحدة — صيغتنا في قراءة المقياس، مش ادعاء عن العالم. علنّاها own_plan."
+   "note": "١٩ ديسمبر ٢٠٢٦: تعريف تحويل وحدة — صيغتنا في قراءة المقياس، مش ادعاء عن العالم. علنّاها own_plan. · ٢٠ ديسمبر ٢٠٢٦: القيمة كانت «authored» وهي مش من قاموس التحقق (pdf_layer · decoded_text · page_image · none · unverified · official_web · gap). البطاقة بلا اقتباس، فالقيمة الصح none."
   },
   {
    "unit_id": "V2.17.018",

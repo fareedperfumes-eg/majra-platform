@@ -353,11 +353,19 @@
    "title": "قاموس الفصل — RTK",
    "body": "RTK\nالتثبيت الحركي اللحظي\nتقنية تحديد موقع بدقة عالية للنقاط المسحية.\nما تقوله الوثيقة: ٣١٣ تذكر GNSS عمومًا في مسح العلامات. وما يلزم منه: RTK حالة خاصة من GNSS، وهي غير مذكورة بالاسم في الصفحة.",
    "source_ref": "كود 313 · ص 29",
-   "verified_by": "eye",
+   "verified_by": "page_image",
    "derivation": "source",
    "legacy_source_ref": "إحالة داخلية · V7.12.041",
    "info_on_page": "ص٢٩ (PDF ٣٩) — «…expand the surveyor’s options for choosing appropriate rod heights or Global Navigation Satellite Systems (GNSS) setups, depending on the survey method used»",
-   "note": "١٩ ديسمبر ٢٠٢٦: المصدر اتحدد من الوثيقة نفسها — كود ٣١٣ ص٢٩. البطاقة بتفضل تقول إن RTK نفسها مش مذكورة بالاسم، وده صح."
+   "note": "١٩ ديسمبر ٢٠٢٦: المصدر اتحدد من الوثيقة نفسها — كود ٣١٣ ص٢٩. البطاقة بتفضل تقول إن RTK نفسها مش مذكورة بالاسم، وده صح.",
+   "quote_verified_visual": {
+    "note": "جملة GNSS مقروءة بالعين على ص29؛ الترويسة «Preserving Data 29» مطابقة.",
+    "page": "ص29 (PDF 39)",
+    "image": "docs/quote-visual-evidence/v7-usgs-tm3a24-p29.png"
+   },
+   "verified_at": "2026-12-20",
+   "verified_by_who": "library",
+   "quote": "High-water marks in locations with unobstructed space overhead expand the surveyor’s options for choosing appropriate rod heights or Global Navigation Satellite Systems (GNSS) setups, depending on the survey method used."
   },
   {
    "unit_id": "V7.12.042",
