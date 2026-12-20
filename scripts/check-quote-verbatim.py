@@ -2394,7 +2394,7 @@ def lesson_check():
         return 1
     if not matched and not visual:
         print("RESULT: NOT_MEASURED — مفيش وثيقة درس قابلة للقياس على الديسك")
-        return 0
+        return 2
     print(f"RESULT: OK — كل اقتباس في الدروس إما مطابق على صفحته ({len(matched)}) أو منسوخ بصريًا ({len(visual)})")
     return 0
 
