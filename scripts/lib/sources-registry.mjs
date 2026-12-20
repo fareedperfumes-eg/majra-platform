@@ -115,7 +115,10 @@ export function loadSourcesRegistry() {
     const r = byLib.get(num);
     if (!r) return { label, unresolved: true, status: "UNRESOLVED", register: "library-manifest" };
     return {
-      label, register: "library-manifest", title: prettyFile(r.file),
+      // العنوان من عمود title لو المانيفست بقى فيه (اسم الكتاب/الوثيقة)،
+      // وإلا من اسم الملف. الترتيب مقصود: title الأول لأنه اللي القارئ بيدوّر بيه.
+      label, register: "library-manifest",
+      title: String(r.title ?? "").trim() || prettyFile(r.file),
       author: "", year: "", libFile: String(r.file ?? ""), libSha256: String(r.sha256 ?? ""),
       status: "BOUND", unresolved: false,
     };
