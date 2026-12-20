@@ -52,6 +52,8 @@ let withCodes = 0;
 let pagesMissing = 0;
 let blocksMissing = 0;
 let codesMissing = 0;
+let mismatches = 0;
+const badPages = [];
 const failures = [];
 
 for (const ep of episodes) {
@@ -86,6 +88,11 @@ for (const ep of episodes) {
     codesMissing++;
     failures.push(`${rel} · البلوك ناقص ${missing.length}: ${missing.slice(0, 6).join(", ")}`);
   }
+  const bad = (html.match(/الربط مش متطابق/g) || []).length;
+  if (bad) {
+    mismatches += bad;
+    if (badPages.length < 12) badPages.push(`${rel} · ${bad}`);
+  }
 }
 
 const coverage = {
@@ -96,6 +103,7 @@ const coverage = {
   blocks_missing: blocksMissing,
   blocks_incomplete: codesMissing,
   failing: failures.length,
+  binding_mismatch: mismatches,
   status: failures.length ? "fail" : withCodes ? "ok" : "not_measured",
 };
 line(`COVERAGE ${JSON.stringify(coverage)}`);
@@ -111,4 +119,17 @@ if (failures.length) {
 }
 
 line(`RESULT: OK — ${withCodes} حلقة فيها أكواد، وكلها عارضة بلوك مصادر مطابق`);
+
+// وسم «الربط مش متطابق»: تحذير لحد ما نصوص الإسناد تتصلح.
+// مع GATE_STRICT_BINDING=1 يبقى مانع — يتشغّل لما التحذير يوصل صفر.
+if (mismatches) {
+  const strict = process.env.GATE_STRICT_BINDING === "1";
+  line(`WARN: ${mismatches} وسم «الربط مش متطابق» في ${badPages.length} صفحة`);
+  for (const b of badPages) line(`  - ${b}`);
+  if (strict) {
+    line("RESULT: FAIL — ربط مش متطابق (GATE_STRICT_BINDING=1)");
+    process.exit(1);
+  }
+  line("RESULT: OK مع تحذير — الربط مش متطابق مش مانع لحد ما يتصلح");
+}
 process.exit(0);

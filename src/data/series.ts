@@ -540,7 +540,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-153",
             "register": "library-manifest",
-            "title": "153-USACE-Contractors-Guide-to-Contract-Administration-2002",
+            "title": "USACE Contractors Guide to Contract Administration 2002",
             "author": "",
             "year": "",
             "libId": "",
@@ -940,7 +940,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-120",
             "register": "library-manifest",
-            "title": "120 USACE EM 1110-1-1005 - Control and Topographic Surveying (498 ص)",
+            "title": "USACE EM 1110 1 1005 Control and Topographic Surveying (498 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -2205,7 +2205,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-192",
             "register": "library-manifest",
-            "title": "192-USACE-TM-5-818-4-Backfill-for-Subsurface-Structures-1983",
+            "title": "USACE TM 5 818 4 Backfill for Subsurface Structures 1983",
             "author": "",
             "year": "",
             "libId": "",
@@ -3112,7 +3112,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-191",
             "register": "library-manifest",
-            "title": "191-USACE-TM-5-818-5-Dewatering-and-Groundwater-Control-1983",
+            "title": "USACE TM 5 818 5 Dewatering and Groundwater Control 1983",
             "author": "",
             "year": "",
             "libId": "",
@@ -3523,7 +3523,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-251",
             "register": "library-manifest",
-            "title": "251-UFGS-03-30-00-Cast-In-Place-Concrete-2026-11",
+            "title": "UFGS 03 30 00 Cast In Place Concrete 2026 11",
             "author": "",
             "year": "",
             "libId": "",
@@ -4291,7 +4291,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-76",
             "register": "library-manifest",
-            "title": "76 USBR Joint Spacing for Concrete Structures (2016)",
+            "title": "USBR Joint Spacing for Concrete Structures (2016)",
             "author": "",
             "year": "",
             "libId": "",
@@ -4306,7 +4306,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-77",
             "register": "library-manifest",
-            "title": "77 USBR Concrete Manual (8th ed)",
+            "title": "USBR Concrete Manual (8th ed)",
             "author": "",
             "year": "",
             "libId": "",
@@ -4724,7 +4724,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-252",
             "register": "library-manifest",
-            "title": "252-UFGS-31-00-00-Earthwork-2023-08",
+            "title": "UFGS 31 00 00 Earthwork 2023 08",
             "author": "",
             "year": "",
             "libId": "",
@@ -4739,7 +4739,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-74",
             "register": "library-manifest",
-            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "title": "USBR Design of Small Dams (3rd ed)",
             "author": "",
             "year": "",
             "libId": "",
@@ -5472,7 +5472,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-151",
             "register": "library-manifest",
-            "title": "151-UFC-3-230-01-Water-Storage-and-Distribution-c3",
+            "title": "UFC 3 230 01 Water Storage and Distribution c3",
             "author": "",
             "year": "",
             "libId": "",
@@ -5491,7 +5491,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-177",
             "register": "library-manifest",
-            "title": "NRCS-NEH-Part634-Ch4-Pipe-Flow-2022",
+            "title": "NRCS NEH Part634 Ch4 Pipe Flow 2022",
             "author": "",
             "year": "",
             "libId": "",
@@ -5506,7 +5506,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-192",
             "register": "library-manifest",
-            "title": "192-USACE-TM-5-818-4-Backfill-for-Subsurface-Structures-1983",
+            "title": "USACE TM 5 818 4 Backfill for Subsurface Structures 1983",
             "author": "",
             "year": "",
             "libId": "",
@@ -5521,7 +5521,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-252",
             "register": "library-manifest",
-            "title": "252-UFGS-31-00-00-Earthwork-2023-08",
+            "title": "UFGS 31 00 00 Earthwork 2023 08",
             "author": "",
             "year": "",
             "libId": "",
@@ -6929,7 +6929,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-144",
             "register": "library-manifest",
-            "title": "144-FAO-Irrigation-Manual-Module-13-Construction-of-Irrigation-Schemes",
+            "title": "FAO Irrigation Manual Module 13 Construction of Irrigation Schemes",
             "author": "",
             "year": "",
             "libId": "",
@@ -7309,7 +7309,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-127",
             "register": "library-manifest",
-            "title": "127 USACE EM 1110-2-3102 - General Principles of Pumping Station Design and Layout (1999، 34 ص)",
+            "title": "USACE EM 1110 2 3102 General Principles of Pumping Station Design and Layout (1999، 34 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -7324,7 +7324,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-128",
             "register": "library-manifest",
-            "title": "128 USACE EM 1110-2-3105 - Mechanical and Electrical Design of Pumping Stations (1999، 171 ص)",
+            "title": "USACE EM 1110 2 3105 Mechanical and Electrical Design of Pumping Stations (1999، 171 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -7789,7 +7789,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-101",
             "register": "library-manifest",
-            "title": "101 USACE EM 1110-2-2104 - Strength Design for Reinforced Concrete Hydraulic Structures (2024، 135 ص)",
+            "title": "USACE EM 1110 2 2104 Strength Design for Reinforced Concrete Hydraulic Structures (2024، 135 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -7804,7 +7804,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-153",
             "register": "library-manifest",
-            "title": "153-USACE-Contractors-Guide-to-Contract-Administration-2002",
+            "title": "USACE Contractors Guide to Contract Administration 2002",
             "author": "",
             "year": "",
             "libId": "",
@@ -7819,7 +7819,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-99",
             "register": "library-manifest",
-            "title": "99-دليل-إدارة-وبرنامج-التفتيش-في-الإنشاءات-FHWA-2004",
+            "title": "دليل إدارة وبرنامج التفتيش في الإنشاءات FHWA 2004",
             "author": "",
             "year": "",
             "libId": "",
@@ -8187,7 +8187,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-228",
             "register": "library-manifest",
-            "title": "228-USDA-NRCS-NEH-645-Ch5-Construction-Surveying-and-Quantity-Computations",
+            "title": "USDA NRCS NEH 645 Ch5 Construction Surveying and Quantity Computations",
             "author": "",
             "year": "",
             "libId": "",
@@ -9026,7 +9026,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-151",
             "register": "library-manifest",
-            "title": "151-UFC-3-230-01-Water-Storage-and-Distribution-c3",
+            "title": "UFC 3 230 01 Water Storage and Distribution c3",
             "author": "",
             "year": "",
             "libId": "",
@@ -9041,7 +9041,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-153",
             "register": "library-manifest",
-            "title": "153-USACE-Contractors-Guide-to-Contract-Administration-2002",
+            "title": "USACE Contractors Guide to Contract Administration 2002",
             "author": "",
             "year": "",
             "libId": "",
@@ -9056,7 +9056,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-19",
             "register": "library-manifest",
-            "title": "19 شبكات مياه الشرب والري والصرف - العاصمة الإدارية - المجلد الأول - المواصفات الفنية",
+            "title": "شبكات مياه الشرب والري والصرف العاصمة الإدارية المجلد الأول المواصفات الفنية",
             "author": "",
             "year": "",
             "libId": "",
@@ -9071,7 +9071,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-252",
             "register": "library-manifest",
-            "title": "252-UFGS-31-00-00-Earthwork-2023-08",
+            "title": "UFGS 31 00 00 Earthwork 2023 08",
             "author": "",
             "year": "",
             "libId": "",
@@ -9427,7 +9427,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-153",
             "register": "library-manifest",
-            "title": "153-USACE-Contractors-Guide-to-Contract-Administration-2002",
+            "title": "USACE Contractors Guide to Contract Administration 2002",
             "author": "",
             "year": "",
             "libId": "",
@@ -10139,7 +10139,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-153",
             "register": "library-manifest",
-            "title": "153-USACE-Contractors-Guide-to-Contract-Administration-2002",
+            "title": "USACE Contractors Guide to Contract Administration 2002",
             "author": "",
             "year": "",
             "libId": "",
@@ -10545,7 +10545,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-153",
             "register": "library-manifest",
-            "title": "153-USACE-Contractors-Guide-to-Contract-Administration-2002",
+            "title": "USACE Contractors Guide to Contract Administration 2002",
             "author": "",
             "year": "",
             "libId": "",
@@ -10946,7 +10946,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-153",
             "register": "library-manifest",
-            "title": "153-USACE-Contractors-Guide-to-Contract-Administration-2002",
+            "title": "USACE Contractors Guide to Contract Administration 2002",
             "author": "",
             "year": "",
             "libId": "",
@@ -11346,7 +11346,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-220",
             "register": "library-manifest",
-            "title": "220-NYSDOT-Primavera-P6-CPM-Scheduling-Guide-2017",
+            "title": "NYSDOT Primavera P6 CPM Scheduling Guide 2017",
             "author": "",
             "year": "",
             "libId": "",
@@ -11770,7 +11770,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-146",
             "register": "library-manifest",
-            "title": "146-UFC-3-740-05-Handbook-Construction-Cost-Estimating",
+            "title": "UFC 3 740 05 Handbook Construction Cost Estimating",
             "author": "",
             "year": "",
             "libId": "",
@@ -12187,7 +12187,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-143",
             "register": "library-manifest",
-            "title": "143-FAO-Irrigation-Manual-Module-12-Tender-Documents",
+            "title": "FAO Irrigation Manual Module 12 Tender Documents",
             "author": "",
             "year": "",
             "libId": "",
@@ -12567,7 +12567,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-100",
             "register": "library-manifest",
-            "title": "100-دليل-صناعة الإنشاءات-OSHA 2202",
+            "title": "دليل صناعة الإنشاءات OSHA 2202",
             "author": "",
             "year": "",
             "libId": "",
@@ -12947,7 +12947,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-74",
             "register": "library-manifest",
-            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "title": "USBR Design of Small Dams (3rd ed)",
             "author": "",
             "year": "",
             "libId": "",
@@ -13385,7 +13385,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-99",
             "register": "library-manifest",
-            "title": "99-دليل-إدارة-وبرنامج-التفتيش-في-الإنشاءات-FHWA-2004",
+            "title": "دليل إدارة وبرنامج التفتيش في الإنشاءات FHWA 2004",
             "author": "",
             "year": "",
             "libId": "",
@@ -13957,7 +13957,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-202",
             "register": "library-manifest",
-            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "title": "OpenStax University Physics Volume 1 CC BY 4.0",
             "author": "",
             "year": "",
             "libId": "",
@@ -13974,7 +13974,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-203",
             "register": "library-manifest",
-            "title": "203-King-Handbook-of-Hydraulics-1918-PD",
+            "title": "King Handbook of Hydraulics 1918 PD",
             "author": "",
             "year": "",
             "libId": "",
@@ -14425,7 +14425,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-202",
             "register": "library-manifest",
-            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "title": "OpenStax University Physics Volume 1 CC BY 4.0",
             "author": "",
             "year": "",
             "libId": "",
@@ -14443,7 +14443,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-206",
             "register": "library-manifest",
-            "title": "206-USBR-Engineering-Monograph-41-Air-Water-Flow-PD",
+            "title": "USBR Engineering Monograph 41 Air Water Flow PD",
             "author": "",
             "year": "",
             "libId": "",
@@ -14460,7 +14460,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-210",
             "register": "library-manifest",
-            "title": "210-NACA-TM-1218-Boundary-Layer-Theory-Part2-Turbulent-1949-PD",
+            "title": "NACA TM 1218 Boundary Layer Theory Part2 Turbulent 1949 PD",
             "author": "",
             "year": "",
             "libId": "",
@@ -14986,7 +14986,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-137",
             "register": "library-manifest",
-            "title": "137-OpenStax-College-Physics-archive-copy",
+            "title": "OpenStax College Physics archive copy",
             "author": "",
             "year": "",
             "libId": "",
@@ -15005,7 +15005,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-202",
             "register": "library-manifest",
-            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "title": "OpenStax University Physics Volume 1 CC BY 4.0",
             "author": "",
             "year": "",
             "libId": "",
@@ -15393,7 +15393,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-202",
             "register": "library-manifest",
-            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "title": "OpenStax University Physics Volume 1 CC BY 4.0",
             "author": "",
             "year": "",
             "libId": "",
@@ -15776,7 +15776,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-203",
             "register": "library-manifest",
-            "title": "203-King-Handbook-of-Hydraulics-1918-PD",
+            "title": "King Handbook of Hydraulics 1918 PD",
             "author": "",
             "year": "",
             "libId": "",
@@ -16205,7 +16205,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-202",
             "register": "library-manifest",
-            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "title": "OpenStax University Physics Volume 1 CC BY 4.0",
             "author": "",
             "year": "",
             "libId": "",
@@ -16223,7 +16223,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-217",
             "register": "library-manifest",
-            "title": "217-NAVPERS-10788-B-Principles-of-Naval-Engineering-1970-PD",
+            "title": "NAVPERS 10788 B Principles of Naval Engineering 1970 PD",
             "author": "",
             "year": "",
             "libId": "",
@@ -16573,7 +16573,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-202",
             "register": "library-manifest",
-            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "title": "OpenStax University Physics Volume 1 CC BY 4.0",
             "author": "",
             "year": "",
             "libId": "",
@@ -16965,7 +16965,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-202",
             "register": "library-manifest",
-            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "title": "OpenStax University Physics Volume 1 CC BY 4.0",
             "author": "",
             "year": "",
             "libId": "",
@@ -17307,7 +17307,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-200",
             "register": "library-manifest",
-            "title": "200-InTechOpen-Incompressible-Non-Newtonian-Fluid-Flows-2012",
+            "title": "InTechOpen Incompressible Non Newtonian Fluid Flows 2012",
             "author": "",
             "year": "",
             "libId": "",
@@ -17624,7 +17624,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-201",
             "register": "library-manifest",
-            "title": "201-InTechOpen-Basics-of-Fluid-Dynamics-Worku-2021",
+            "title": "InTechOpen Basics of Fluid Dynamics Worku 2021",
             "author": "",
             "year": "",
             "libId": "",
@@ -17967,7 +17967,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-199",
             "register": "library-manifest",
-            "title": "199-Applied-Fluid-Mechanics-Lab-Manual-Ahmari-Kabir-CC-BY",
+            "title": "Applied Fluid Mechanics Lab Manual Ahmari Kabir CC BY",
             "author": "",
             "year": "",
             "libId": "",
@@ -18309,7 +18309,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-202",
             "register": "library-manifest",
-            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "title": "OpenStax University Physics Volume 1 CC BY 4.0",
             "author": "",
             "year": "",
             "libId": "",
@@ -18601,7 +18601,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-202",
             "register": "library-manifest",
-            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "title": "OpenStax University Physics Volume 1 CC BY 4.0",
             "author": "",
             "year": "",
             "libId": "",
@@ -18920,7 +18920,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-202",
             "register": "library-manifest",
-            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "title": "OpenStax University Physics Volume 1 CC BY 4.0",
             "author": "",
             "year": "",
             "libId": "",
@@ -19267,7 +19267,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-187",
             "register": "library-manifest",
-            "title": "187-Bar-Meir-Basics-of-Fluid-Mechanics-GNU-FDL",
+            "title": "Bar Meir Basics of Fluid Mechanics GNU FDL",
             "author": "",
             "year": "",
             "libId": "",
@@ -19282,7 +19282,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-202",
             "register": "library-manifest",
-            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "title": "OpenStax University Physics Volume 1 CC BY 4.0",
             "author": "",
             "year": "",
             "libId": "",
@@ -19297,7 +19297,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-206",
             "register": "library-manifest",
-            "title": "206-USBR-Engineering-Monograph-41-Air-Water-Flow-PD",
+            "title": "USBR Engineering Monograph 41 Air Water Flow PD",
             "author": "",
             "year": "",
             "libId": "",
@@ -19607,7 +19607,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-188",
             "register": "library-manifest",
-            "title": "188-Rein-Introduction-to-Fluid-Mechanics-Goettingen-2026-CC-BY-SA",
+            "title": "Rein Introduction to Fluid Mechanics Goettingen 2026 CC BY SA",
             "author": "",
             "year": "",
             "libId": "",
@@ -19622,7 +19622,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-202",
             "register": "library-manifest",
-            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "title": "OpenStax University Physics Volume 1 CC BY 4.0",
             "author": "",
             "year": "",
             "libId": "",
@@ -20893,7 +20893,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-177",
             "register": "library-manifest",
-            "title": "NRCS-NEH-Part634-Ch4-Pipe-Flow-2022",
+            "title": "NRCS NEH Part634 Ch4 Pipe Flow 2022",
             "author": "",
             "year": "",
             "libId": "",
@@ -21386,7 +21386,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-177",
             "register": "library-manifest",
-            "title": "NRCS-NEH-Part634-Ch4-Pipe-Flow-2022",
+            "title": "NRCS NEH Part634 Ch4 Pipe Flow 2022",
             "author": "",
             "year": "",
             "libId": "",
@@ -22485,7 +22485,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-177",
             "register": "library-manifest",
-            "title": "NRCS-NEH-Part634-Ch4-Pipe-Flow-2022",
+            "title": "NRCS NEH Part634 Ch4 Pipe Flow 2022",
             "author": "",
             "year": "",
             "libId": "",
@@ -22990,7 +22990,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-245",
             "register": "library-manifest",
-            "title": "245-USACE-TM-3-34.70-FM-3-34.471-Plumbing-Pipe-Fitting-and-Sewerage-2012",
+            "title": "USACE TM 3 34.70 FM 3 34.471 Plumbing Pipe Fitting and Sewerage 2012",
             "author": "",
             "year": "",
             "libId": "",
@@ -23550,7 +23550,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-177",
             "register": "library-manifest",
-            "title": "NRCS-NEH-Part634-Ch4-Pipe-Flow-2022",
+            "title": "NRCS NEH Part634 Ch4 Pipe Flow 2022",
             "author": "",
             "year": "",
             "libId": "",
@@ -24021,7 +24021,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-177",
             "register": "library-manifest",
-            "title": "NRCS-NEH-Part634-Ch4-Pipe-Flow-2022",
+            "title": "NRCS NEH Part634 Ch4 Pipe Flow 2022",
             "author": "",
             "year": "",
             "libId": "",
@@ -24436,7 +24436,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-177",
             "register": "library-manifest",
-            "title": "NRCS-NEH-Part634-Ch4-Pipe-Flow-2022",
+            "title": "NRCS NEH Part634 Ch4 Pipe Flow 2022",
             "author": "",
             "year": "",
             "libId": "",
@@ -24909,7 +24909,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-151",
             "register": "library-manifest",
-            "title": "151-UFC-3-230-01-Water-Storage-and-Distribution-c3",
+            "title": "UFC 3 230 01 Water Storage and Distribution c3",
             "author": "",
             "year": "",
             "libId": "",
@@ -25458,7 +25458,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-130",
             "register": "library-manifest",
-            "title": "130-EPA-Control-and-Mitigation-of-Drinking-Water-Losses-816-R-10-019",
+            "title": "EPA Control and Mitigation of Drinking Water Losses 816 R 10 019",
             "author": "",
             "year": "",
             "libId": "",
@@ -25929,7 +25929,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-49",
             "register": "library-manifest",
-            "title": "49 HEC-RAS 6.6 - Hydraulic Reference Manual",
+            "title": "HEC RAS 6.6 Hydraulic Reference Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -26997,7 +26997,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-49",
             "register": "library-manifest",
-            "title": "49 HEC-RAS 6.6 - Hydraulic Reference Manual",
+            "title": "HEC RAS 6.6 Hydraulic Reference Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -27568,7 +27568,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-49",
             "register": "library-manifest",
-            "title": "49 HEC-RAS 6.6 - Hydraulic Reference Manual",
+            "title": "HEC RAS 6.6 Hydraulic Reference Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -27583,7 +27583,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-86",
             "register": "library-manifest",
-            "title": "86 FAO IDP 62 - تخطيط وتصميم شبكات الصرف الزراعي (250 ص)",
+            "title": "FAO IDP 62 تخطيط وتصميم شبكات الصرف الزراعي (250 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -29105,7 +29105,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-49",
             "register": "library-manifest",
-            "title": "49 HEC-RAS 6.6 - Hydraulic Reference Manual",
+            "title": "HEC RAS 6.6 Hydraulic Reference Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -29120,7 +29120,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-72",
             "register": "library-manifest",
-            "title": "72 USBR Small Canal Structures (1978)",
+            "title": "USBR Small Canal Structures (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -29527,7 +29527,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-72",
             "register": "library-manifest",
-            "title": "72 USBR Small Canal Structures (1978)",
+            "title": "USBR Small Canal Structures (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -29926,7 +29926,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-49",
             "register": "library-manifest",
-            "title": "49 HEC-RAS 6.6 - Hydraulic Reference Manual",
+            "title": "HEC RAS 6.6 Hydraulic Reference Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -30287,7 +30287,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-49",
             "register": "library-manifest",
-            "title": "49 HEC-RAS 6.6 - Hydraulic Reference Manual",
+            "title": "HEC RAS 6.6 Hydraulic Reference Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -30606,7 +30606,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-49",
             "register": "library-manifest",
-            "title": "49 HEC-RAS 6.6 - Hydraulic Reference Manual",
+            "title": "HEC RAS 6.6 Hydraulic Reference Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -30957,7 +30957,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-49",
             "register": "library-manifest",
-            "title": "49 HEC-RAS 6.6 - Hydraulic Reference Manual",
+            "title": "HEC RAS 6.6 Hydraulic Reference Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -31333,7 +31333,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-49",
             "register": "library-manifest",
-            "title": "49 HEC-RAS 6.6 - Hydraulic Reference Manual",
+            "title": "HEC RAS 6.6 Hydraulic Reference Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -31348,7 +31348,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-72",
             "register": "library-manifest",
-            "title": "72 USBR Small Canal Structures (1978)",
+            "title": "USBR Small Canal Structures (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -31708,7 +31708,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-72",
             "register": "library-manifest",
-            "title": "72 USBR Small Canal Structures (1978)",
+            "title": "USBR Small Canal Structures (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -32549,7 +32549,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-189",
             "register": "library-manifest",
-            "title": "189-USACE-TM-5-813-3-AFM-88-10-Water-Supply-Water-Treatment-1985",
+            "title": "USACE TM 5 813 3 AFM 88 10 Water Supply Water Treatment 1985",
             "author": "",
             "year": "",
             "libId": "",
@@ -32564,7 +32564,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-197",
             "register": "library-manifest",
-            "title": "197-Hem-Chemical-Characteristics-of-Natural-Water-WSP2254-1985",
+            "title": "Hem Chemical Characteristics of Natural Water WSP2254 1985",
             "author": "",
             "year": "",
             "libId": "",
@@ -32985,7 +32985,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-189",
             "register": "library-manifest",
-            "title": "189-USACE-TM-5-813-3-AFM-88-10-Water-Supply-Water-Treatment-1985",
+            "title": "USACE TM 5 813 3 AFM 88 10 Water Supply Water Treatment 1985",
             "author": "",
             "year": "",
             "libId": "",
@@ -33447,7 +33447,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-189",
             "register": "library-manifest",
-            "title": "189-USACE-TM-5-813-3-AFM-88-10-Water-Supply-Water-Treatment-1985",
+            "title": "USACE TM 5 813 3 AFM 88 10 Water Supply Water Treatment 1985",
             "author": "",
             "year": "",
             "libId": "",
@@ -33801,7 +33801,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-189",
             "register": "library-manifest",
-            "title": "189-USACE-TM-5-813-3-AFM-88-10-Water-Supply-Water-Treatment-1985",
+            "title": "USACE TM 5 813 3 AFM 88 10 Water Supply Water Treatment 1985",
             "author": "",
             "year": "",
             "libId": "",
@@ -34152,7 +34152,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-189",
             "register": "library-manifest",
-            "title": "189-USACE-TM-5-813-3-AFM-88-10-Water-Supply-Water-Treatment-1985",
+            "title": "USACE TM 5 813 3 AFM 88 10 Water Supply Water Treatment 1985",
             "author": "",
             "year": "",
             "libId": "",
@@ -34860,7 +34860,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-189",
             "register": "library-manifest",
-            "title": "189-USACE-TM-5-813-3-AFM-88-10-Water-Supply-Water-Treatment-1985",
+            "title": "USACE TM 5 813 3 AFM 88 10 Water Supply Water Treatment 1985",
             "author": "",
             "year": "",
             "libId": "",
@@ -35235,7 +35235,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-149",
             "register": "library-manifest",
-            "title": "149-UFC-3-240-02-Domestic-Wastewater-Treatment-2012",
+            "title": "UFC 3 240 02 Domestic Wastewater Treatment 2012",
             "author": "",
             "year": "",
             "libId": "",
@@ -35689,7 +35689,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-180",
             "register": "library-manifest",
-            "title": "180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988",
+            "title": "USACE TM 5 814 3 Domestic Wastewater Treatment 1988",
             "author": "",
             "year": "",
             "libId": "",
@@ -36151,7 +36151,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-180",
             "register": "library-manifest",
-            "title": "180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988",
+            "title": "USACE TM 5 814 3 Domestic Wastewater Treatment 1988",
             "author": "",
             "year": "",
             "libId": "",
@@ -36563,7 +36563,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-180",
             "register": "library-manifest",
-            "title": "180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988",
+            "title": "USACE TM 5 814 3 Domestic Wastewater Treatment 1988",
             "author": "",
             "year": "",
             "libId": "",
@@ -36987,7 +36987,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-180",
             "register": "library-manifest",
-            "title": "180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988",
+            "title": "USACE TM 5 814 3 Domestic Wastewater Treatment 1988",
             "author": "",
             "year": "",
             "libId": "",
@@ -37493,7 +37493,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-180",
             "register": "library-manifest",
-            "title": "180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988",
+            "title": "USACE TM 5 814 3 Domestic Wastewater Treatment 1988",
             "author": "",
             "year": "",
             "libId": "",
@@ -37976,7 +37976,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-180",
             "register": "library-manifest",
-            "title": "180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988",
+            "title": "USACE TM 5 814 3 Domestic Wastewater Treatment 1988",
             "author": "",
             "year": "",
             "libId": "",
@@ -38504,7 +38504,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-180",
             "register": "library-manifest",
-            "title": "180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988",
+            "title": "USACE TM 5 814 3 Domestic Wastewater Treatment 1988",
             "author": "",
             "year": "",
             "libId": "",
@@ -39130,7 +39130,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-232",
             "register": "library-manifest",
-            "title": "232-EPA-Wastewater-Technology-Fact-Sheet-Granular-Activated-Carbon-EPA832-F-00-017",
+            "title": "EPA Wastewater Technology Fact Sheet Granular Activated Carbon EPA832 F 00 017",
             "author": "",
             "year": "",
             "libId": "",
@@ -39145,7 +39145,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-233",
             "register": "library-manifest",
-            "title": "233-EPA-Membrane-Filtration-Guidance-Manual-EPA815-R-06-009",
+            "title": "EPA Membrane Filtration Guidance Manual EPA815 R 06 009",
             "author": "",
             "year": "",
             "libId": "",
@@ -40810,7 +40810,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-180",
             "register": "library-manifest",
-            "title": "180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988",
+            "title": "USACE TM 5 814 3 Domestic Wastewater Treatment 1988",
             "author": "",
             "year": "",
             "libId": "",
@@ -41350,7 +41350,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-190",
             "register": "library-manifest",
-            "title": "190-EPA-2012-Guidelines-for-Water-Reuse",
+            "title": "EPA 2012 Guidelines for Water Reuse",
             "author": "",
             "year": "",
             "libId": "",
@@ -49049,7 +49049,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-38",
             "register": "library-manifest",
-            "title": "38 Urban Drainage Design - HEC-22 - Fourth Edition (2024)",
+            "title": "Urban Drainage Design HEC 22 Fourth Edition (2024)",
             "author": "",
             "year": "",
             "libId": "",
@@ -49346,7 +49346,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-48",
             "register": "library-manifest",
-            "title": "48 HEC-HMS 4.12 - User's Manual",
+            "title": "HEC HMS 4.12 User's Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -49642,7 +49642,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-71",
             "register": "library-manifest",
-            "title": "71 USGS TM 4-A3 - Statistical Methods in Water Resources (Helsel et al 2020)",
+            "title": "USGS TM 4 A3 Statistical Methods in Water Resources (Helsel et al 2020)",
             "author": "",
             "year": "",
             "libId": "",
@@ -50008,7 +50008,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-38",
             "register": "library-manifest",
-            "title": "38 Urban Drainage Design - HEC-22 - Fourth Edition (2024)",
+            "title": "Urban Drainage Design HEC 22 Fourth Edition (2024)",
             "author": "",
             "year": "",
             "libId": "",
@@ -50026,7 +50026,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-48",
             "register": "library-manifest",
-            "title": "48 HEC-HMS 4.12 - User's Manual",
+            "title": "HEC HMS 4.12 User's Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -50246,36 +50246,40 @@ export const seasons: Season[] = [
             "what": "معامل التحويل في معادلة ذروة الهيدروغراف (النظام الدولي، العمق بالسنتيمتر)",
             "type": "source_unheld",
             "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 6 «Modeling Direct Runoff»",
-            "external_source": "SRC-901",
+            "external_source": "272",
             "unverified": false,
-            "code": null
+            "code": "272",
+            "code_source": "manifest_id"
           },
           {
             "v": "⁦29⁩",
             "what": "أقصى نسبة للخطوة الزمنية من زمن التأخر",
             "type": "source_unheld",
             "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 6 «Modeling Direct Runoff»",
-            "external_source": "SRC-901",
+            "external_source": "272",
             "unverified": false,
-            "code": null
+            "code": "272",
+            "code_source": "manifest_id"
           },
           {
             "v": "⁦50⁩",
             "what": "أدنى نسبة بين زمن التأخر وزمن التركيز",
             "type": "source_unheld",
             "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 6 «Modeling Direct Runoff»",
-            "external_source": "SRC-901",
+            "external_source": "272",
             "unverified": false,
-            "code": null
+            "code": "272",
+            "code_source": "manifest_id"
           },
           {
             "v": "⁦75⁩",
             "what": "أقصى نسبة بين زمن التأخر وزمن التركيز",
             "type": "source_unheld",
             "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 6 «Modeling Direct Runoff»",
-            "external_source": "SRC-901",
+            "external_source": "272",
             "unverified": false,
-            "code": null
+            "code": "272",
+            "code_source": "manifest_id"
           },
           {
             "v": "⁦37.5⁩",
@@ -50354,9 +50358,24 @@ export const seasons: Season[] = [
         ],
         "sources": [
           {
+            "label": "LIB-272",
+            "register": "library-manifest",
+            "title": "HEC HMS Technical Reference Manual CPD 74B 2000",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "HEC-HMS-Technical-Reference-Manual-CPD-74B-2000.pdf",
+            "libSha256": "bbaff30080b74d8ec27ef52209838f84bd11ac039bbe52f9ecb553e61d63c773",
+            "status": "BOUND",
+            "pages": [],
+            "free": "HEC-HMS Technical Reference Manual (CPD-74B)",
+            "binding": "match",
+            "mismatch": false
+          },
+          {
             "label": "LIB-48",
             "register": "library-manifest",
-            "title": "48 HEC-HMS 4.12 - User's Manual",
+            "title": "HEC HMS 4.12 User's Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -50370,21 +50389,6 @@ export const seasons: Season[] = [
             "free": "مجلد HEC-HMS 4.12 User's Manual",
             "binding": "match",
             "mismatch": false
-          },
-          {
-            "label": "REG-901",
-            "register": "سجل-SRC",
-            "title": "FAO Training manual no. 8 «Structures» — Water Resources, Development and Management Service",
-            "author": "",
-            "year": "",
-            "libId": "",
-            "libFile": "fao-ai586e.pdf",
-            "libSha256": "",
-            "status": "REGISTERED",
-            "pages": [],
-            "free": "HEC-HMS Technical Reference Manual (CPD-74B)",
-            "binding": "mismatch",
-            "mismatch": true
           }
         ],
         "rules": [],
@@ -50624,9 +50628,10 @@ export const seasons: Season[] = [
             "what": "الحد الأقصى لمعامل الوزن X في ماسكينج (عنده مفيش توهين)",
             "type": "source_unheld",
             "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 8 «Modeling Channel Flow» — معادلة 80، ص81",
-            "external_source": "SRC-901",
+            "external_source": "272",
             "unverified": false,
-            "code": null
+            "code": "272",
+            "code_source": "manifest_id"
           },
           {
             "v": "⁦40665⁩",
@@ -50794,9 +50799,24 @@ export const seasons: Season[] = [
         ],
         "sources": [
           {
+            "label": "LIB-272",
+            "register": "library-manifest",
+            "title": "HEC HMS Technical Reference Manual CPD 74B 2000",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "HEC-HMS-Technical-Reference-Manual-CPD-74B-2000.pdf",
+            "libSha256": "bbaff30080b74d8ec27ef52209838f84bd11ac039bbe52f9ecb553e61d63c773",
+            "status": "BOUND",
+            "pages": [],
+            "free": "HEC-HMS Technical Reference Manual (CPD-74B)",
+            "binding": "match",
+            "mismatch": false
+          },
+          {
             "label": "LIB-48",
             "register": "library-manifest",
-            "title": "48 HEC-HMS 4.12 - User's Manual",
+            "title": "HEC HMS 4.12 User's Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -50809,21 +50829,6 @@ export const seasons: Season[] = [
             "free": "مجلد HEC-HMS 4.12 User's Manual",
             "binding": "match",
             "mismatch": false
-          },
-          {
-            "label": "REG-901",
-            "register": "سجل-SRC",
-            "title": "FAO Training manual no. 8 «Structures» — Water Resources, Development and Management Service",
-            "author": "",
-            "year": "",
-            "libId": "",
-            "libFile": "fao-ai586e.pdf",
-            "libSha256": "",
-            "status": "REGISTERED",
-            "pages": [],
-            "free": "HEC-HMS Technical Reference Manual (CPD-74B)",
-            "binding": "mismatch",
-            "mismatch": true
           }
         ],
         "rules": [],
@@ -51109,7 +51114,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-38",
             "register": "library-manifest",
-            "title": "38 Urban Drainage Design - HEC-22 - Fourth Edition (2024)",
+            "title": "Urban Drainage Design HEC 22 Fourth Edition (2024)",
             "author": "",
             "year": "",
             "libId": "",
@@ -51427,7 +51432,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-71",
             "register": "library-manifest",
-            "title": "71 USGS TM 4-A3 - Statistical Methods in Water Resources (Helsel et al 2020)",
+            "title": "USGS TM 4 A3 Statistical Methods in Water Resources (Helsel et al 2020)",
             "author": "",
             "year": "",
             "libId": "",
@@ -51762,7 +51767,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-71",
             "register": "library-manifest",
-            "title": "71 USGS TM 4-A3 - Statistical Methods in Water Resources (Helsel et al 2020)",
+            "title": "USGS TM 4 A3 Statistical Methods in Water Resources (Helsel et al 2020)",
             "author": "",
             "year": "",
             "libId": "",
@@ -52093,7 +52098,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-48",
             "register": "library-manifest",
-            "title": "48 HEC-HMS 4.12 - User's Manual",
+            "title": "HEC HMS 4.12 User's Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -52483,7 +52488,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-48",
             "register": "library-manifest",
-            "title": "48 HEC-HMS 4.12 - User's Manual",
+            "title": "HEC HMS 4.12 User's Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -52855,7 +52860,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-49",
             "register": "library-manifest",
-            "title": "49 HEC-RAS 6.6 - Hydraulic Reference Manual",
+            "title": "HEC RAS 6.6 Hydraulic Reference Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -53254,7 +53259,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-50",
             "register": "library-manifest",
-            "title": "50 HEC-RAS 6.6 - 2D User's Manual",
+            "title": "HEC RAS 6.6 2D User's Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -53538,7 +53543,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-50",
             "register": "library-manifest",
-            "title": "50 HEC-RAS 6.6 - 2D User's Manual",
+            "title": "HEC RAS 6.6 2D User's Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -53904,7 +53909,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-71",
             "register": "library-manifest",
-            "title": "71 USGS TM 4-A3 - Statistical Methods in Water Resources (Helsel et al 2020)",
+            "title": "USGS TM 4 A3 Statistical Methods in Water Resources (Helsel et al 2020)",
             "author": "",
             "year": "",
             "libId": "",
@@ -54513,7 +54518,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-38",
             "register": "library-manifest",
-            "title": "38 Urban Drainage Design - HEC-22 - Fourth Edition (2024)",
+            "title": "Urban Drainage Design HEC 22 Fourth Edition (2024)",
             "author": "",
             "year": "",
             "libId": "",
@@ -54907,7 +54912,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-111",
             "register": "library-manifest",
-            "title": "111 FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures - الإصدار الثالث، المجلد الأول (255 ص)",
+            "title": "FHWA HEC 23 Bridge Scour and Stream Instability Countermeasures الإصدار الثالث، المجلد الأول (255 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -54922,7 +54927,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-49",
             "register": "library-manifest",
-            "title": "49 HEC-RAS 6.6 - Hydraulic Reference Manual",
+            "title": "HEC RAS 6.6 Hydraulic Reference Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -55176,7 +55181,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-104",
             "register": "library-manifest",
-            "title": "104 USBR Ground Water Manual - الجزء 1 من 3",
+            "title": "USBR Ground Water Manual الجزء 1 من 3",
             "author": "",
             "year": "",
             "libId": "",
@@ -55430,7 +55435,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-39",
             "register": "library-manifest",
-            "title": "39 Urban Drainage Design Manual - HEC-22 - Third Edition (2009)",
+            "title": "Urban Drainage Design Manual HEC 22 Third Edition (2009)",
             "author": "",
             "year": "",
             "libId": "",
@@ -55680,7 +55685,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-39",
             "register": "library-manifest",
-            "title": "39 Urban Drainage Design Manual - HEC-22 - Third Edition (2009)",
+            "title": "Urban Drainage Design Manual HEC 22 Third Edition (2009)",
             "author": "",
             "year": "",
             "libId": "",
@@ -55918,7 +55923,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-39",
             "register": "library-manifest",
-            "title": "39 Urban Drainage Design Manual - HEC-22 - Third Edition (2009)",
+            "title": "Urban Drainage Design Manual HEC 22 Third Edition (2009)",
             "author": "",
             "year": "",
             "libId": "",
@@ -56183,7 +56188,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-39",
             "register": "library-manifest",
-            "title": "39 Urban Drainage Design Manual - HEC-22 - Third Edition (2009)",
+            "title": "Urban Drainage Design Manual HEC 22 Third Edition (2009)",
             "author": "",
             "year": "",
             "libId": "",
@@ -56454,7 +56459,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-70",
             "register": "library-manifest",
-            "title": "70 USGS TWRI 4-A2 - Frequency Curves (Riggs 1968)",
+            "title": "USGS TWRI 4 A2 Frequency Curves (Riggs 1968)",
             "author": "",
             "year": "",
             "libId": "",
@@ -56974,7 +56979,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-39",
             "register": "library-manifest",
-            "title": "39 Urban Drainage Design Manual - HEC-22 - Third Edition (2009)",
+            "title": "Urban Drainage Design Manual HEC 22 Third Edition (2009)",
             "author": "",
             "year": "",
             "libId": "",
@@ -57291,7 +57296,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-104",
             "register": "library-manifest",
-            "title": "104 USBR Ground Water Manual - الجزء 1 من 3",
+            "title": "USBR Ground Water Manual الجزء 1 من 3",
             "author": "",
             "year": "",
             "libId": "",
@@ -57308,7 +57313,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-272",
             "register": "library-manifest",
-            "title": "HEC-HMS-Technical-Reference-Manual-CPD-74B-2000",
+            "title": "HEC HMS Technical Reference Manual CPD 74B 2000",
             "author": "",
             "year": "",
             "libId": "",
@@ -60233,7 +60238,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-170",
             "register": "library-manifest",
-            "title": "170-FAO-Irrigation-Manual-Module-5-Irrigation-Pumping-Plant-2001",
+            "title": "FAO Irrigation Manual Module 5 Irrigation Pumping Plant 2001",
             "author": "",
             "year": "",
             "libId": "",
@@ -61024,7 +61029,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-170",
             "register": "library-manifest",
-            "title": "170-FAO-Irrigation-Manual-Module-5-Irrigation-Pumping-Plant-2001",
+            "title": "FAO Irrigation Manual Module 5 Irrigation Pumping Plant 2001",
             "author": "",
             "year": "",
             "libId": "",
@@ -63920,7 +63925,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-92",
             "register": "library-manifest",
-            "title": "92 FAO Irrigation Manual - الوحدة 4 - الاحتياجات المائية والجداول (132 ص)",
+            "title": "FAO Irrigation Manual الوحدة 4 الاحتياجات المائية والجداول (132 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -64722,7 +64727,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-92",
             "register": "library-manifest",
-            "title": "92 FAO Irrigation Manual - الوحدة 4 - الاحتياجات المائية والجداول (132 ص)",
+            "title": "FAO Irrigation Manual الوحدة 4 الاحتياجات المائية والجداول (132 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -65439,7 +65444,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-92",
             "register": "library-manifest",
-            "title": "92 FAO Irrigation Manual - الوحدة 4 - الاحتياجات المائية والجداول (132 ص)",
+            "title": "FAO Irrigation Manual الوحدة 4 الاحتياجات المائية والجداول (132 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -66295,7 +66300,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-158",
             "register": "library-manifest",
-            "title": "158-USDA-NEH-Part-630-Ch10-Estimation-of-Direct-Runoff",
+            "title": "USDA NEH Part 630 Ch10 Estimation of Direct Runoff",
             "author": "",
             "year": "",
             "libId": "",
@@ -66770,7 +66775,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-92",
             "register": "library-manifest",
-            "title": "92 FAO Irrigation Manual - الوحدة 4 - الاحتياجات المائية والجداول (132 ص)",
+            "title": "FAO Irrigation Manual الوحدة 4 الاحتياجات المائية والجداول (132 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -67248,7 +67253,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-88",
             "register": "library-manifest",
-            "title": "88 FAO Irrigation Manual - المجلد الأول - الوحدات 1-6 (72 ص)",
+            "title": "FAO Irrigation Manual المجلد الأول الوحدات 1 6 (72 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -67920,7 +67925,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-89",
             "register": "library-manifest",
-            "title": "89 FAO Irrigation Manual - المجلد الثاني - الوحدة 7 (168 ص)",
+            "title": "FAO Irrigation Manual المجلد الثاني الوحدة 7 (168 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -68578,7 +68583,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-90",
             "register": "library-manifest",
-            "title": "90 FAO Irrigation Manual - المجلد الثالث - الوحدة 8 (92 ص)",
+            "title": "FAO Irrigation Manual المجلد الثالث الوحدة 8 (92 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -69240,7 +69245,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-94",
             "register": "library-manifest",
-            "title": "94 FAO Irrigation Manual - المجلد الرابع - الوحدتان 9 و10 - الري الموضعي ومعدات الأنظمة المضغوطة (96 ص)",
+            "title": "FAO Irrigation Manual المجلد الرابع الوحدتان 9 و10 الري الموضعي ومعدات الأنظمة المضغوطة (96 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -69694,7 +69699,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-94",
             "register": "library-manifest",
-            "title": "94 FAO Irrigation Manual - المجلد الرابع - الوحدتان 9 و10 - الري الموضعي ومعدات الأنظمة المضغوطة (96 ص)",
+            "title": "FAO Irrigation Manual المجلد الرابع الوحدتان 9 و10 الري الموضعي ومعدات الأنظمة المضغوطة (96 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -70238,7 +70243,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-159",
             "register": "library-manifest",
-            "title": "159-FAO-IDP-29-Water-Quality-for-Agriculture-Ayers-Westcot",
+            "title": "FAO IDP 29 Water Quality for Agriculture Ayers Westcot",
             "author": "",
             "year": "",
             "libId": "",
@@ -70826,7 +70831,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-89",
             "register": "library-manifest",
-            "title": "89 FAO Irrigation Manual - المجلد الثاني - الوحدة 7 (168 ص)",
+            "title": "FAO Irrigation Manual المجلد الثاني الوحدة 7 (168 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -71623,7 +71628,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-94",
             "register": "library-manifest",
-            "title": "94 FAO Irrigation Manual - المجلد الرابع - الوحدتان 9 و10 - الري الموضعي ومعدات الأنظمة المضغوطة (96 ص)",
+            "title": "FAO Irrigation Manual المجلد الرابع الوحدتان 9 و10 الري الموضعي ومعدات الأنظمة المضغوطة (96 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -72289,7 +72294,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-89",
             "register": "library-manifest",
-            "title": "89 FAO Irrigation Manual - المجلد الثاني - الوحدة 7 (168 ص)",
+            "title": "FAO Irrigation Manual المجلد الثاني الوحدة 7 (168 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -72308,7 +72313,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-94",
             "register": "library-manifest",
-            "title": "94 FAO Irrigation Manual - المجلد الرابع - الوحدتان 9 و10 - الري الموضعي ومعدات الأنظمة المضغوطة (96 ص)",
+            "title": "FAO Irrigation Manual المجلد الرابع الوحدتان 9 و10 الري الموضعي ومعدات الأنظمة المضغوطة (96 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -72806,7 +72811,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-89",
             "register": "library-manifest",
-            "title": "89 FAO Irrigation Manual - المجلد الثاني - الوحدة 7 (168 ص)",
+            "title": "FAO Irrigation Manual المجلد الثاني الوحدة 7 (168 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -73495,7 +73500,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-92",
             "register": "library-manifest",
-            "title": "92 FAO Irrigation Manual - الوحدة 4 - الاحتياجات المائية والجداول (132 ص)",
+            "title": "FAO Irrigation Manual الوحدة 4 الاحتياجات المائية والجداول (132 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -74461,7 +74466,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-88",
             "register": "library-manifest",
-            "title": "88 FAO Irrigation Manual - المجلد الأول - الوحدات 1-6 (72 ص)",
+            "title": "FAO Irrigation Manual المجلد الأول الوحدات 1 6 (72 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -74478,7 +74483,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-89",
             "register": "library-manifest",
-            "title": "89 FAO Irrigation Manual - المجلد الثاني - الوحدة 7 (168 ص)",
+            "title": "FAO Irrigation Manual المجلد الثاني الوحدة 7 (168 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -75878,7 +75883,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-151",
             "register": "library-manifest",
-            "title": "151-UFC-3-230-01-Water-Storage-and-Distribution-c3",
+            "title": "UFC 3 230 01 Water Storage and Distribution c3",
             "author": "",
             "year": "",
             "libId": "",
@@ -76310,7 +76315,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-151",
             "register": "library-manifest",
-            "title": "151-UFC-3-230-01-Water-Storage-and-Distribution-c3",
+            "title": "UFC 3 230 01 Water Storage and Distribution c3",
             "author": "",
             "year": "",
             "libId": "",
@@ -78971,7 +78976,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-40",
             "register": "library-manifest",
-            "title": "40 EPANET 2.2 User Manual",
+            "title": "EPANET 2.2 User Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -79294,7 +79299,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-40",
             "register": "library-manifest",
-            "title": "40 EPANET 2.2 User Manual",
+            "title": "EPANET 2.2 User Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -79633,7 +79638,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-40",
             "register": "library-manifest",
-            "title": "40 EPANET 2.2 User Manual",
+            "title": "EPANET 2.2 User Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -79912,7 +79917,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-40",
             "register": "library-manifest",
-            "title": "40 EPANET 2.2 User Manual",
+            "title": "EPANET 2.2 User Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -80190,7 +80195,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-40",
             "register": "library-manifest",
-            "title": "40 EPANET 2.2 User Manual",
+            "title": "EPANET 2.2 User Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -80707,7 +80712,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-78",
             "register": "library-manifest",
-            "title": "78 USBR Drainage Manual (1978)",
+            "title": "USBR Drainage Manual (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -81068,7 +81073,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-78",
             "register": "library-manifest",
-            "title": "78 USBR Drainage Manual (1978)",
+            "title": "USBR Drainage Manual (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -81439,7 +81444,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-78",
             "register": "library-manifest",
-            "title": "78 USBR Drainage Manual (1978)",
+            "title": "USBR Drainage Manual (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -81841,7 +81846,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-78",
             "register": "library-manifest",
-            "title": "78 USBR Drainage Manual (1978)",
+            "title": "USBR Drainage Manual (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -82153,7 +82158,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-78",
             "register": "library-manifest",
-            "title": "78 USBR Drainage Manual (1978)",
+            "title": "USBR Drainage Manual (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -82645,7 +82650,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-78",
             "register": "library-manifest",
-            "title": "78 USBR Drainage Manual (1978)",
+            "title": "USBR Drainage Manual (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -83014,7 +83019,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-78",
             "register": "library-manifest",
-            "title": "78 USBR Drainage Manual (1978)",
+            "title": "USBR Drainage Manual (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -83431,7 +83436,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-78",
             "register": "library-manifest",
-            "title": "78 USBR Drainage Manual (1978)",
+            "title": "USBR Drainage Manual (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -83942,7 +83947,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-78",
             "register": "library-manifest",
-            "title": "78 USBR Drainage Manual (1978)",
+            "title": "USBR Drainage Manual (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -84444,7 +84449,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-78",
             "register": "library-manifest",
-            "title": "78 USBR Drainage Manual (1978)",
+            "title": "USBR Drainage Manual (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -85023,7 +85028,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-78",
             "register": "library-manifest",
-            "title": "78 USBR Drainage Manual (1978)",
+            "title": "USBR Drainage Manual (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -85624,7 +85629,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-86",
             "register": "library-manifest",
-            "title": "86 FAO IDP 62 - تخطيط وتصميم شبكات الصرف الزراعي (250 ص)",
+            "title": "FAO IDP 62 تخطيط وتصميم شبكات الصرف الزراعي (250 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -86040,7 +86045,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-78",
             "register": "library-manifest",
-            "title": "78 USBR Drainage Manual (1978)",
+            "title": "USBR Drainage Manual (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -86551,7 +86556,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-78",
             "register": "library-manifest",
-            "title": "78 USBR Drainage Manual (1978)",
+            "title": "USBR Drainage Manual (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -86943,7 +86948,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-78",
             "register": "library-manifest",
-            "title": "78 USBR Drainage Manual (1978)",
+            "title": "USBR Drainage Manual (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -94832,7 +94837,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-72",
             "register": "library-manifest",
-            "title": "72 USBR Small Canal Structures (1978)",
+            "title": "USBR Small Canal Structures (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -94849,7 +94854,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-73",
             "register": "library-manifest",
-            "title": "73 FAO Irrigation and Drainage Paper 26 - Small Hydraulic Structures (1985)",
+            "title": "FAO Irrigation and Drainage Paper 26 Small Hydraulic Structures (1985)",
             "author": "",
             "year": "",
             "libId": "",
@@ -95491,7 +95496,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-72",
             "register": "library-manifest",
-            "title": "72 USBR Small Canal Structures (1978)",
+            "title": "USBR Small Canal Structures (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -96078,7 +96083,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-72",
             "register": "library-manifest",
-            "title": "72 USBR Small Canal Structures (1978)",
+            "title": "USBR Small Canal Structures (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -96484,7 +96489,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-72",
             "register": "library-manifest",
-            "title": "72 USBR Small Canal Structures (1978)",
+            "title": "USBR Small Canal Structures (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -96988,7 +96993,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-74",
             "register": "library-manifest",
-            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "title": "USBR Design of Small Dams (3rd ed)",
             "author": "",
             "year": "",
             "libId": "",
@@ -97524,7 +97529,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-74",
             "register": "library-manifest",
-            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "title": "USBR Design of Small Dams (3rd ed)",
             "author": "",
             "year": "",
             "libId": "",
@@ -97953,7 +97958,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-74",
             "register": "library-manifest",
-            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "title": "USBR Design of Small Dams (3rd ed)",
             "author": "",
             "year": "",
             "libId": "",
@@ -98417,7 +98422,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-72",
             "register": "library-manifest",
-            "title": "72 USBR Small Canal Structures (1978)",
+            "title": "USBR Small Canal Structures (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -98871,7 +98876,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-73",
             "register": "library-manifest",
-            "title": "73 FAO Irrigation and Drainage Paper 26 - Small Hydraulic Structures (1985)",
+            "title": "FAO Irrigation and Drainage Paper 26 Small Hydraulic Structures (1985)",
             "author": "",
             "year": "",
             "libId": "",
@@ -99329,7 +99334,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-72",
             "register": "library-manifest",
-            "title": "72 USBR Small Canal Structures (1978)",
+            "title": "USBR Small Canal Structures (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -99879,7 +99884,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-72",
             "register": "library-manifest",
-            "title": "72 USBR Small Canal Structures (1978)",
+            "title": "USBR Small Canal Structures (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -100426,7 +100431,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-73",
             "register": "library-manifest",
-            "title": "73 FAO Irrigation and Drainage Paper 26 - Small Hydraulic Structures (1985)",
+            "title": "FAO Irrigation and Drainage Paper 26 Small Hydraulic Structures (1985)",
             "author": "",
             "year": "",
             "libId": "",
@@ -101004,7 +101009,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-72",
             "register": "library-manifest",
-            "title": "72 USBR Small Canal Structures (1978)",
+            "title": "USBR Small Canal Structures (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -101429,7 +101434,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-73",
             "register": "library-manifest",
-            "title": "73 FAO Irrigation and Drainage Paper 26 - Small Hydraulic Structures (1985)",
+            "title": "FAO Irrigation and Drainage Paper 26 Small Hydraulic Structures (1985)",
             "author": "",
             "year": "",
             "libId": "",
@@ -101945,7 +101950,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-72",
             "register": "library-manifest",
-            "title": "72 USBR Small Canal Structures (1978)",
+            "title": "USBR Small Canal Structures (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -103010,7 +103015,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-72",
             "register": "library-manifest",
-            "title": "72 USBR Small Canal Structures (1978)",
+            "title": "USBR Small Canal Structures (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -103465,7 +103470,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-72",
             "register": "library-manifest",
-            "title": "72 USBR Small Canal Structures (1978)",
+            "title": "USBR Small Canal Structures (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -104132,7 +104137,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-72",
             "register": "library-manifest",
-            "title": "72 USBR Small Canal Structures (1978)",
+            "title": "USBR Small Canal Structures (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -104605,7 +104610,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-74",
             "register": "library-manifest",
-            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "title": "USBR Design of Small Dams (3rd ed)",
             "author": "",
             "year": "",
             "libId": "",
@@ -105303,7 +105308,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-74",
             "register": "library-manifest",
-            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "title": "USBR Design of Small Dams (3rd ed)",
             "author": "",
             "year": "",
             "libId": "",
@@ -105881,7 +105886,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-74",
             "register": "library-manifest",
-            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "title": "USBR Design of Small Dams (3rd ed)",
             "author": "",
             "year": "",
             "libId": "",
@@ -106448,7 +106453,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-74",
             "register": "library-manifest",
-            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "title": "USBR Design of Small Dams (3rd ed)",
             "author": "",
             "year": "",
             "libId": "",
@@ -106800,7 +106805,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-116",
             "register": "library-manifest",
-            "title": "116 Precalculus - Stitz and Zeager (1094 ص)",
+            "title": "Precalculus Stitz and Zeager (1094 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -107231,7 +107236,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-116",
             "register": "library-manifest",
-            "title": "116 Precalculus - Stitz and Zeager (1094 ص)",
+            "title": "Precalculus Stitz and Zeager (1094 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -107562,7 +107567,7 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "MIT OCW 2.00AJ · «Exploring Earth, Sea & Space: FUNdaMENTALs of Design — Intro. To Engineering Analysis» (lec02) · Section «Derived Units» · PDF 4 (السلايدات بلا ترقيم مطبوع)",
             "unverified": false,
-            "code": "903",
+            "code": "909",
             "code_source": "registry",
             "page": null,
             "page_pdf": 4
@@ -107573,7 +107578,7 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "MIT OCW 2.00AJ · «Exploring Earth, Sea & Space: FUNdaMENTALs of Design — Intro. To Engineering Analysis» (lec02) · Section «Derived Units» · PDF 4 (السلايدات بلا ترقيم مطبوع)",
             "unverified": false,
-            "code": "903",
+            "code": "909",
             "code_source": "registry",
             "page": null,
             "page_pdf": 4
@@ -107584,7 +107589,7 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "MIT OCW 2.00AJ · «Exploring Earth, Sea & Space: FUNdaMENTALs of Design — Intro. To Engineering Analysis» (lec02) · Section «Derived Units» · PDF 4 (السلايدات بلا ترقيم مطبوع)",
             "unverified": false,
-            "code": "903",
+            "code": "909",
             "code_source": "registry",
             "page": null,
             "page_pdf": 4
@@ -107592,19 +107597,19 @@ export const seasons: Season[] = [
         ],
         "sources": [
           {
-            "label": "REG-903",
+            "label": "REG-909",
             "register": "سجل-SRC",
-            "title": "Paul's Online Math Notes — Differential Equations (Lamar University)",
+            "title": "MIT OpenCourseWare — 2.00AJ Exploring Sea, Space, & Earth: Fundamentals of Engineering Design (Spring 2009), Session 2 «Basic design analysis»",
             "author": "",
             "year": "",
             "libId": "",
-            "libFile": "DiffEQ.pdf",
+            "libFile": "`MIT2_00AJs09_lec02.pdf`",
             "libSha256": "",
             "status": "REGISTERED",
             "pages": [],
             "free": "MIT OCW 2.00AJ · «Exploring Earth, Sea & Space: FUNdaMENTALs of Design",
-            "binding": "mismatch",
-            "mismatch": true
+            "binding": "match",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -108028,7 +108033,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-116",
             "register": "library-manifest",
-            "title": "116 Precalculus - Stitz and Zeager (1094 ص)",
+            "title": "Precalculus Stitz and Zeager (1094 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -108465,7 +108470,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-116",
             "register": "library-manifest",
-            "title": "116 Precalculus - Stitz and Zeager (1094 ص)",
+            "title": "Precalculus Stitz and Zeager (1094 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -108908,7 +108913,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-116",
             "register": "library-manifest",
-            "title": "116 Precalculus - Stitz and Zeager (1094 ص)",
+            "title": "Precalculus Stitz and Zeager (1094 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -110438,7 +110443,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-116",
             "register": "library-manifest",
-            "title": "116 Precalculus - Stitz and Zeager (1094 ص)",
+            "title": "Precalculus Stitz and Zeager (1094 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -111217,7 +111222,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-202",
             "register": "library-manifest",
-            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "title": "OpenStax University Physics Volume 1 CC BY 4.0",
             "author": "",
             "year": "",
             "libId": "",
@@ -111632,7 +111637,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-202",
             "register": "library-manifest",
-            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "title": "OpenStax University Physics Volume 1 CC BY 4.0",
             "author": "",
             "year": "",
             "libId": "",
@@ -112393,7 +112398,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-202",
             "register": "library-manifest",
-            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "title": "OpenStax University Physics Volume 1 CC BY 4.0",
             "author": "",
             "year": "",
             "libId": "",
@@ -112864,7 +112869,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-74",
             "register": "library-manifest",
-            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "title": "USBR Design of Small Dams (3rd ed)",
             "author": "",
             "year": "",
             "libId": "",
@@ -113489,7 +113494,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-202",
             "register": "library-manifest",
-            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "title": "OpenStax University Physics Volume 1 CC BY 4.0",
             "author": "",
             "year": "",
             "libId": "",
@@ -114151,7 +114156,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-195",
             "register": "library-manifest",
-            "title": "195-NAVEDTRA-14069-Engineering-Aid-3-1995",
+            "title": "NAVEDTRA 14069 Engineering Aid 3 1995",
             "author": "",
             "year": "",
             "libId": "",
@@ -114626,7 +114631,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-195",
             "register": "library-manifest",
-            "title": "195-NAVEDTRA-14069-Engineering-Aid-3-1995",
+            "title": "NAVEDTRA 14069 Engineering Aid 3 1995",
             "author": "",
             "year": "",
             "libId": "",
@@ -115144,7 +115149,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-196",
             "register": "library-manifest",
-            "title": "196-NAVEDTRA-14337-Engineering-Aid-2-Masaha",
+            "title": "NAVEDTRA 14337 Engineering Aid 2 Masaha",
             "author": "",
             "year": "",
             "libId": "",
@@ -115552,7 +115557,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-97",
             "register": "library-manifest",
-            "title": "97-الإشراف-على-تنفيذ-مياه-الشرب-الريفية-WorldBank",
+            "title": "الإشراف على تنفيذ مياه الشرب الريفية WorldBank",
             "author": "",
             "year": "",
             "libId": "",
@@ -115957,7 +115962,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-202",
             "register": "library-manifest",
-            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "title": "OpenStax University Physics Volume 1 CC BY 4.0",
             "author": "",
             "year": "",
             "libId": "",
@@ -116387,7 +116392,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-139",
             "register": "library-manifest",
-            "title": "139-Beginning-Excel-eCampusOntario",
+            "title": "Beginning Excel eCampusOntario",
             "author": "",
             "year": "",
             "libId": "",
@@ -116863,7 +116868,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-125",
             "register": "library-manifest",
-            "title": "125 TPW Technical and Professional Writing — Will Fleming 2023 (CC BY 4.0، 344 ص)",
+            "title": "TPW Technical and Professional Writing — Will Fleming 2023 (CC BY 4.0، 344 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -116883,7 +116888,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-195",
             "register": "library-manifest",
-            "title": "195-NAVEDTRA-14069-Engineering-Aid-3-1995",
+            "title": "NAVEDTRA 14069 Engineering Aid 3 1995",
             "author": "",
             "year": "",
             "libId": "",
@@ -116900,7 +116905,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-197",
             "register": "library-manifest",
-            "title": "197-Hem-Chemical-Characteristics-of-Natural-Water-WSP2254-1985",
+            "title": "Hem Chemical Characteristics of Natural Water WSP2254 1985",
             "author": "",
             "year": "",
             "libId": "",
@@ -117501,7 +117506,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-75",
             "register": "library-manifest",
-            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "title": "USBR Linings for Irrigation Canals (1976)",
             "author": "",
             "year": "",
             "libId": "",
@@ -117863,7 +117868,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-75",
             "register": "library-manifest",
-            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "title": "USBR Linings for Irrigation Canals (1976)",
             "author": "",
             "year": "",
             "libId": "",
@@ -118396,7 +118401,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-75",
             "register": "library-manifest",
-            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "title": "USBR Linings for Irrigation Canals (1976)",
             "author": "",
             "year": "",
             "libId": "",
@@ -118413,7 +118418,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-78",
             "register": "library-manifest",
-            "title": "78 USBR Drainage Manual (1978)",
+            "title": "USBR Drainage Manual (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -119001,7 +119006,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-75",
             "register": "library-manifest",
-            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "title": "USBR Linings for Irrigation Canals (1976)",
             "author": "",
             "year": "",
             "libId": "",
@@ -119541,7 +119546,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-78",
             "register": "library-manifest",
-            "title": "78 USBR Drainage Manual (1978)",
+            "title": "USBR Drainage Manual (1978)",
             "author": "",
             "year": "",
             "libId": "",
@@ -120096,7 +120101,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-75",
             "register": "library-manifest",
-            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "title": "USBR Linings for Irrigation Canals (1976)",
             "author": "",
             "year": "",
             "libId": "",
@@ -120768,7 +120773,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-75",
             "register": "library-manifest",
-            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "title": "USBR Linings for Irrigation Canals (1976)",
             "author": "",
             "year": "",
             "libId": "",
@@ -121363,7 +121368,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-75",
             "register": "library-manifest",
-            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "title": "USBR Linings for Irrigation Canals (1976)",
             "author": "",
             "year": "",
             "libId": "",
@@ -121864,7 +121869,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-75",
             "register": "library-manifest",
-            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "title": "USBR Linings for Irrigation Canals (1976)",
             "author": "",
             "year": "",
             "libId": "",
@@ -122411,7 +122416,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-75",
             "register": "library-manifest",
-            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "title": "USBR Linings for Irrigation Canals (1976)",
             "author": "",
             "year": "",
             "libId": "",
@@ -122999,7 +123004,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-75",
             "register": "library-manifest",
-            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "title": "USBR Linings for Irrigation Canals (1976)",
             "author": "",
             "year": "",
             "libId": "",
@@ -123692,7 +123697,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-75",
             "register": "library-manifest",
-            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "title": "USBR Linings for Irrigation Canals (1976)",
             "author": "",
             "year": "",
             "libId": "",
@@ -124232,7 +124237,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-75",
             "register": "library-manifest",
-            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "title": "USBR Linings for Irrigation Canals (1976)",
             "author": "",
             "year": "",
             "libId": "",
@@ -124616,7 +124621,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-75",
             "register": "library-manifest",
-            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "title": "USBR Linings for Irrigation Canals (1976)",
             "author": "",
             "year": "",
             "libId": "",
@@ -124972,7 +124977,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-75",
             "register": "library-manifest",
-            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "title": "USBR Linings for Irrigation Canals (1976)",
             "author": "",
             "year": "",
             "libId": "",
@@ -125491,7 +125496,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-75",
             "register": "library-manifest",
-            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "title": "USBR Linings for Irrigation Canals (1976)",
             "author": "",
             "year": "",
             "libId": "",
@@ -125913,7 +125918,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-75",
             "register": "library-manifest",
-            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "title": "USBR Linings for Irrigation Canals (1976)",
             "author": "",
             "year": "",
             "libId": "",
@@ -126367,7 +126372,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-76",
             "register": "library-manifest",
-            "title": "76 USBR Joint Spacing for Concrete Structures (2016)",
+            "title": "USBR Joint Spacing for Concrete Structures (2016)",
             "author": "",
             "year": "",
             "libId": "",
@@ -126737,7 +126742,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-75",
             "register": "library-manifest",
-            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "title": "USBR Linings for Irrigation Canals (1976)",
             "author": "",
             "year": "",
             "libId": "",
@@ -127130,7 +127135,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-75",
             "register": "library-manifest",
-            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "title": "USBR Linings for Irrigation Canals (1976)",
             "author": "",
             "year": "",
             "libId": "",
@@ -127464,7 +127469,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-75",
             "register": "library-manifest",
-            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "title": "USBR Linings for Irrigation Canals (1976)",
             "author": "",
             "year": "",
             "libId": "",
@@ -127836,7 +127841,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-75",
             "register": "library-manifest",
-            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "title": "USBR Linings for Irrigation Canals (1976)",
             "author": "",
             "year": "",
             "libId": "",
@@ -128207,7 +128212,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-75",
             "register": "library-manifest",
-            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "title": "USBR Linings for Irrigation Canals (1976)",
             "author": "",
             "year": "",
             "libId": "",
@@ -128673,7 +128678,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-153",
             "register": "library-manifest",
-            "title": "153-USACE-Contractors-Guide-to-Contract-Administration-2002",
+            "title": "USACE Contractors Guide to Contract Administration 2002",
             "author": "",
             "year": "",
             "libId": "",
@@ -128688,7 +128693,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-75",
             "register": "library-manifest",
-            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "title": "USBR Linings for Irrigation Canals (1976)",
             "author": "",
             "year": "",
             "libId": "",
@@ -129064,7 +129069,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-74",
             "register": "library-manifest",
-            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "title": "USBR Design of Small Dams (3rd ed)",
             "author": "",
             "year": "",
             "libId": "",
@@ -129477,7 +129482,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-74",
             "register": "library-manifest",
-            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "title": "USBR Design of Small Dams (3rd ed)",
             "author": "",
             "year": "",
             "libId": "",
@@ -129871,7 +129876,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-135",
             "register": "library-manifest",
-            "title": "135-USBR-Design-of-Arch-Dams-1977",
+            "title": "USBR Design of Arch Dams 1977",
             "author": "",
             "year": "",
             "libId": "",
@@ -129890,7 +129895,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-93",
             "register": "library-manifest",
-            "title": "93 USACE EM 1110-2-2200 - Gravity Dam Design (1995، 88 ص)",
+            "title": "USACE EM 1110 2 2200 Gravity Dam Design (1995، 88 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -130234,7 +130239,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-74",
             "register": "library-manifest",
-            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "title": "USBR Design of Small Dams (3rd ed)",
             "author": "",
             "year": "",
             "libId": "",
@@ -130644,7 +130649,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-74",
             "register": "library-manifest",
-            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "title": "USBR Design of Small Dams (3rd ed)",
             "author": "",
             "year": "",
             "libId": "",
@@ -131000,7 +131005,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-165",
             "register": "library-manifest",
-            "title": "165-USBR-ACAP-Area-Capacity-Computation-Program-User-Manual-1985",
+            "title": "USBR ACAP Area Capacity Computation Program User Manual 1985",
             "author": "",
             "year": "",
             "libId": "",
@@ -131339,7 +131344,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-74",
             "register": "library-manifest",
-            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "title": "USBR Design of Small Dams (3rd ed)",
             "author": "",
             "year": "",
             "libId": "",
@@ -131672,7 +131677,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-74",
             "register": "library-manifest",
-            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "title": "USBR Design of Small Dams (3rd ed)",
             "author": "",
             "year": "",
             "libId": "",
@@ -132060,7 +132065,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-74",
             "register": "library-manifest",
-            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "title": "USBR Design of Small Dams (3rd ed)",
             "author": "",
             "year": "",
             "libId": "",
@@ -132495,7 +132500,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-93",
             "register": "library-manifest",
-            "title": "93 USACE EM 1110-2-2200 - Gravity Dam Design (1995، 88 ص)",
+            "title": "USACE EM 1110 2 2200 Gravity Dam Design (1995، 88 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -132872,7 +132877,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-74",
             "register": "library-manifest",
-            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "title": "USBR Design of Small Dams (3rd ed)",
             "author": "",
             "year": "",
             "libId": "",
@@ -133218,7 +133223,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-74",
             "register": "library-manifest",
-            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "title": "USBR Design of Small Dams (3rd ed)",
             "author": "",
             "year": "",
             "libId": "",
@@ -133652,7 +133657,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-156",
             "register": "library-manifest",
-            "title": "156-USBR-Embankment-Dam-Instrumentation-Manual",
+            "title": "USBR Embankment Dam Instrumentation Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -134078,7 +134083,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-249",
             "register": "library-manifest",
-            "title": "249-FEMA-P64-Federal-Guidelines-Dam-Safety-EAP-2013",
+            "title": "FEMA P64 Federal Guidelines Dam Safety EAP 2013",
             "author": "",
             "year": "",
             "libId": "",
@@ -134480,7 +134485,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-107",
             "register": "library-manifest",
-            "title": "107 USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs - الجزء 1 من 3 (2025)",
+            "title": "USACE EM 1110 2 4000 Sedimentation Investigations of Rivers and Reservoirs الجزء 1 من 3 (2025)",
             "author": "",
             "year": "",
             "libId": "",
@@ -134855,7 +134860,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-223",
             "register": "library-manifest",
-            "title": "223-USACE-EP-1110-2-13-Dam-Safety-Preparedness-1996-PD",
+            "title": "USACE EP 1110 2 13 Dam Safety Preparedness 1996 PD",
             "author": "",
             "year": "",
             "libId": "",
@@ -134870,7 +134875,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-229",
             "register": "library-manifest",
-            "title": "229-USBR-DS13-10-Embankment-Construction-2012-PD",
+            "title": "USBR DS13 10 Embankment Construction 2012 PD",
             "author": "",
             "year": "",
             "libId": "",
@@ -135335,7 +135340,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-162",
             "register": "library-manifest",
-            "title": "162-Michigan-EGLE-Edenville-Dam-Failure-Preliminary-Report-2020",
+            "title": "Michigan EGLE Edenville Dam Failure Preliminary Report 2020",
             "author": "",
             "year": "",
             "libId": "",
@@ -135751,7 +135756,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-43",
             "register": "library-manifest",
-            "title": "Part-I_Ch-02_COASTAL_DIVERSITY",
+            "title": "Part I Ch 02 COASTAL DIVERSITY",
             "author": "",
             "year": "",
             "libId": "",
@@ -136124,7 +136129,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-43",
             "register": "library-manifest",
-            "title": "Part-I_Ch-02_COASTAL_DIVERSITY",
+            "title": "Part I Ch 02 COASTAL DIVERSITY",
             "author": "",
             "year": "",
             "libId": "",
@@ -136500,7 +136505,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-43",
             "register": "library-manifest",
-            "title": "Part-I_Ch-02_COASTAL_DIVERSITY",
+            "title": "Part I Ch 02 COASTAL DIVERSITY",
             "author": "",
             "year": "",
             "libId": "",
@@ -136856,7 +136861,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-43",
             "register": "library-manifest",
-            "title": "Part-I_Ch-02_COASTAL_DIVERSITY",
+            "title": "Part I Ch 02 COASTAL DIVERSITY",
             "author": "",
             "year": "",
             "libId": "",
@@ -137272,7 +137277,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-43",
             "register": "library-manifest",
-            "title": "Part-I_Ch-02_COASTAL_DIVERSITY",
+            "title": "Part I Ch 02 COASTAL DIVERSITY",
             "author": "",
             "year": "",
             "libId": "",
@@ -137612,7 +137617,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-43",
             "register": "library-manifest",
-            "title": "Part-I_Ch-02_COASTAL_DIVERSITY",
+            "title": "Part I Ch 02 COASTAL DIVERSITY",
             "author": "",
             "year": "",
             "libId": "",
@@ -137959,7 +137964,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-43",
             "register": "library-manifest",
-            "title": "Part-I_Ch-02_COASTAL_DIVERSITY",
+            "title": "Part I Ch 02 COASTAL DIVERSITY",
             "author": "",
             "year": "",
             "libId": "",
@@ -138344,7 +138349,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-43",
             "register": "library-manifest",
-            "title": "Part-I_Ch-02_COASTAL_DIVERSITY",
+            "title": "Part I Ch 02 COASTAL DIVERSITY",
             "author": "",
             "year": "",
             "libId": "",
@@ -138719,7 +138724,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-43",
             "register": "library-manifest",
-            "title": "Part-I_Ch-02_COASTAL_DIVERSITY",
+            "title": "Part I Ch 02 COASTAL DIVERSITY",
             "author": "",
             "year": "",
             "libId": "",
@@ -139061,7 +139066,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-43",
             "register": "library-manifest",
-            "title": "Part-I_Ch-02_COASTAL_DIVERSITY",
+            "title": "Part I Ch 02 COASTAL DIVERSITY",
             "author": "",
             "year": "",
             "libId": "",
@@ -139467,7 +139472,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-43",
             "register": "library-manifest",
-            "title": "Part-I_Ch-02_COASTAL_DIVERSITY",
+            "title": "Part I Ch 02 COASTAL DIVERSITY",
             "author": "",
             "year": "",
             "libId": "",
@@ -139854,7 +139859,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-43",
             "register": "library-manifest",
-            "title": "Part-I_Ch-02_COASTAL_DIVERSITY",
+            "title": "Part I Ch 02 COASTAL DIVERSITY",
             "author": "",
             "year": "",
             "libId": "",
@@ -140245,7 +140250,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-43",
             "register": "library-manifest",
-            "title": "Part-I_Ch-02_COASTAL_DIVERSITY",
+            "title": "Part I Ch 02 COASTAL DIVERSITY",
             "author": "",
             "year": "",
             "libId": "",
@@ -140680,7 +140685,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-118",
             "register": "library-manifest",
-            "title": "118 IPCC AR6 WG1 Ch.9 - ص1211-1265 (55 ص)",
+            "title": "IPCC AR6 WG1 Ch.9 ص1211 1265 (55 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -141134,7 +141139,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-118",
             "register": "library-manifest",
-            "title": "118 IPCC AR6 WG1 Ch.9 - ص1211-1265 (55 ص)",
+            "title": "IPCC AR6 WG1 Ch.9 ص1211 1265 (55 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -141594,7 +141599,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-108",
             "register": "library-manifest",
-            "title": "108 FHWA HDS-6 River Engineering for Highway Encroachments - الجزء 1 من 2 (أرشيفي)",
+            "title": "FHWA HDS 6 River Engineering for Highway Encroachments الجزء 1 من 2 (أرشيفي)",
             "author": "",
             "year": "",
             "libId": "",
@@ -141943,7 +141948,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-79",
             "register": "library-manifest",
-            "title": "79 FHWA HEC-20 Stream Stability at Highway Structures (4th ed 2012)",
+            "title": "FHWA HEC 20 Stream Stability at Highway Structures (4th ed 2012)",
             "author": "",
             "year": "",
             "libId": "",
@@ -142280,7 +142285,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-108",
             "register": "library-manifest",
-            "title": "108 FHWA HDS-6 River Engineering for Highway Encroachments - الجزء 1 من 2 (أرشيفي)",
+            "title": "FHWA HDS 6 River Engineering for Highway Encroachments الجزء 1 من 2 (أرشيفي)",
             "author": "",
             "year": "",
             "libId": "",
@@ -142592,7 +142597,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-108",
             "register": "library-manifest",
-            "title": "108 FHWA HDS-6 River Engineering for Highway Encroachments - الجزء 1 من 2 (أرشيفي)",
+            "title": "FHWA HDS 6 River Engineering for Highway Encroachments الجزء 1 من 2 (أرشيفي)",
             "author": "",
             "year": "",
             "libId": "",
@@ -143098,7 +143103,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-107",
             "register": "library-manifest",
-            "title": "107 USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs - الجزء 1 من 3 (2025)",
+            "title": "USACE EM 1110 2 4000 Sedimentation Investigations of Rivers and Reservoirs الجزء 1 من 3 (2025)",
             "author": "",
             "year": "",
             "libId": "",
@@ -143415,7 +143420,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-107",
             "register": "library-manifest",
-            "title": "107 USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs - الجزء 1 من 3 (2025)",
+            "title": "USACE EM 1110 2 4000 Sedimentation Investigations of Rivers and Reservoirs الجزء 1 من 3 (2025)",
             "author": "",
             "year": "",
             "libId": "",
@@ -143733,7 +143738,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-107",
             "register": "library-manifest",
-            "title": "107 USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs - الجزء 1 من 3 (2025)",
+            "title": "USACE EM 1110 2 4000 Sedimentation Investigations of Rivers and Reservoirs الجزء 1 من 3 (2025)",
             "author": "",
             "year": "",
             "libId": "",
@@ -144050,7 +144055,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-108",
             "register": "library-manifest",
-            "title": "108 FHWA HDS-6 River Engineering for Highway Encroachments - الجزء 1 من 2 (أرشيفي)",
+            "title": "FHWA HDS 6 River Engineering for Highway Encroachments الجزء 1 من 2 (أرشيفي)",
             "author": "",
             "year": "",
             "libId": "",
@@ -144500,7 +144505,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-218",
             "register": "library-manifest",
-            "title": "218-USBR-Computing-Degradation-and-Local-Scour-1984-PD",
+            "title": "USBR Computing Degradation and Local Scour 1984 PD",
             "author": "",
             "year": "",
             "libId": "",
@@ -144861,7 +144866,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-111",
             "register": "library-manifest",
-            "title": "111 FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures - الإصدار الثالث، المجلد الأول (255 ص)",
+            "title": "FHWA HEC 23 Bridge Scour and Stream Instability Countermeasures الإصدار الثالث، المجلد الأول (255 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -145183,7 +145188,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-108",
             "register": "library-manifest",
-            "title": "108 FHWA HDS-6 River Engineering for Highway Encroachments - الجزء 1 من 2 (أرشيفي)",
+            "title": "FHWA HDS 6 River Engineering for Highway Encroachments الجزء 1 من 2 (أرشيفي)",
             "author": "",
             "year": "",
             "libId": "",
@@ -145646,7 +145651,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-108",
             "register": "library-manifest",
-            "title": "108 FHWA HDS-6 River Engineering for Highway Encroachments - الجزء 1 من 2 (أرشيفي)",
+            "title": "FHWA HDS 6 River Engineering for Highway Encroachments الجزء 1 من 2 (أرشيفي)",
             "author": "",
             "year": "",
             "libId": "",
@@ -145661,7 +145666,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-111",
             "register": "library-manifest",
-            "title": "111 FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures - الإصدار الثالث، المجلد الأول (255 ص)",
+            "title": "FHWA HEC 23 Bridge Scour and Stream Instability Countermeasures الإصدار الثالث، المجلد الأول (255 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -146133,7 +146138,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-79",
             "register": "library-manifest",
-            "title": "79 FHWA HEC-20 Stream Stability at Highway Structures (4th ed 2012)",
+            "title": "FHWA HEC 20 Stream Stability at Highway Structures (4th ed 2012)",
             "author": "",
             "year": "",
             "libId": "",
@@ -146586,7 +146591,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-107",
             "register": "library-manifest",
-            "title": "107 USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs - الجزء 1 من 3 (2025)",
+            "title": "USACE EM 1110 2 4000 Sedimentation Investigations of Rivers and Reservoirs الجزء 1 من 3 (2025)",
             "author": "",
             "year": "",
             "libId": "",
@@ -147052,7 +147057,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-108",
             "register": "library-manifest",
-            "title": "108 FHWA HDS-6 River Engineering for Highway Encroachments - الجزء 1 من 2 (أرشيفي)",
+            "title": "FHWA HDS 6 River Engineering for Highway Encroachments الجزء 1 من 2 (أرشيفي)",
             "author": "",
             "year": "",
             "libId": "",
@@ -147540,7 +147545,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-103",
             "register": "library-manifest",
-            "title": "103 USACE EM 1110-1-1905 - Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص)",
+            "title": "USACE EM 1110 1 1905 Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -148055,7 +148060,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-103",
             "register": "library-manifest",
-            "title": "103 USACE EM 1110-1-1905 - Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص)",
+            "title": "USACE EM 1110 1 1905 Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -148073,7 +148078,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-106",
             "register": "library-manifest",
-            "title": "106 NAVFAC DM 7.01 Soil Mechanics - الجزء 1 من 3",
+            "title": "NAVFAC DM 7.01 Soil Mechanics الجزء 1 من 3",
             "author": "",
             "year": "",
             "libId": "",
@@ -148577,7 +148582,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-103",
             "register": "library-manifest",
-            "title": "103 USACE EM 1110-1-1905 - Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص)",
+            "title": "USACE EM 1110 1 1905 Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -149005,7 +149010,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-106",
             "register": "library-manifest",
-            "title": "106 NAVFAC DM 7.01 Soil Mechanics - الجزء 1 من 3",
+            "title": "NAVFAC DM 7.01 Soil Mechanics الجزء 1 من 3",
             "author": "",
             "year": "",
             "libId": "",
@@ -149400,7 +149405,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-106",
             "register": "library-manifest",
-            "title": "106 NAVFAC DM 7.01 Soil Mechanics - الجزء 1 من 3",
+            "title": "NAVFAC DM 7.01 Soil Mechanics الجزء 1 من 3",
             "author": "",
             "year": "",
             "libId": "",
@@ -149415,7 +149420,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-74",
             "register": "library-manifest",
-            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "title": "USBR Design of Small Dams (3rd ed)",
             "author": "",
             "year": "",
             "libId": "",
@@ -149767,7 +149772,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-74",
             "register": "library-manifest",
-            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "title": "USBR Design of Small Dams (3rd ed)",
             "author": "",
             "year": "",
             "libId": "",
@@ -150118,7 +150123,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-103",
             "register": "library-manifest",
-            "title": "103 USACE EM 1110-1-1905 - Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص)",
+            "title": "USACE EM 1110 1 1905 Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -150511,7 +150516,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-110",
             "register": "library-manifest",
-            "title": "110 USACE EM 1110-2-1902 - Slope Stability (208 ص)",
+            "title": "USACE EM 1110 2 1902 Slope Stability (208 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -150927,7 +150932,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-105",
             "register": "library-manifest",
-            "title": "105 USACE EM 1110-2-2504 - Design of Sheet Pile Walls (80 ص)",
+            "title": "USACE EM 1110 2 2504 Design of Sheet Pile Walls (80 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -151297,7 +151302,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-74",
             "register": "library-manifest",
-            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "title": "USBR Design of Small Dams (3rd ed)",
             "author": "",
             "year": "",
             "libId": "",
@@ -151742,7 +151747,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-74",
             "register": "library-manifest",
-            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "title": "USBR Design of Small Dams (3rd ed)",
             "author": "",
             "year": "",
             "libId": "",
@@ -152124,7 +152129,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-81",
             "register": "library-manifest",
-            "title": "81 Caltrans Geotechnical Manual - Geosynthetics module (2013)",
+            "title": "Caltrans Geotechnical Manual Geosynthetics module (2013)",
             "author": "",
             "year": "",
             "libId": "",
@@ -152621,7 +152626,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-102",
             "register": "library-manifest",
-            "title": "102 FHWA GEC 012 - Design and Construction of Driven Pile Foundations Vol I (2016، 563 ص)",
+            "title": "FHWA GEC 012 Design and Construction of Driven Pile Foundations Vol I (2016، 563 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -152639,7 +152644,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-103",
             "register": "library-manifest",
-            "title": "103 USACE EM 1110-1-1905 - Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص)",
+            "title": "USACE EM 1110 1 1905 Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -153150,7 +153155,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-103",
             "register": "library-manifest",
-            "title": "103 USACE EM 1110-1-1905 - Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص)",
+            "title": "USACE EM 1110 1 1905 Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -153168,7 +153173,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-105",
             "register": "library-manifest",
-            "title": "105 USACE EM 1110-2-2504 - Design of Sheet Pile Walls (80 ص)",
+            "title": "USACE EM 1110 2 2504 Design of Sheet Pile Walls (80 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -153632,7 +153637,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-101",
             "register": "library-manifest",
-            "title": "101 USACE EM 1110-2-2104 - Strength Design for Reinforced Concrete Hydraulic Structures (2024، 135 ص)",
+            "title": "USACE EM 1110 2 2104 Strength Design for Reinforced Concrete Hydraulic Structures (2024، 135 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -154057,7 +154062,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-101",
             "register": "library-manifest",
-            "title": "101 USACE EM 1110-2-2104 - Strength Design for Reinforced Concrete Hydraulic Structures (2024، 135 ص)",
+            "title": "USACE EM 1110 2 2104 Strength Design for Reinforced Concrete Hydraulic Structures (2024، 135 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -154497,7 +154502,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-101",
             "register": "library-manifest",
-            "title": "101 USACE EM 1110-2-2104 - Strength Design for Reinforced Concrete Hydraulic Structures (2024، 135 ص)",
+            "title": "USACE EM 1110 2 2104 Strength Design for Reinforced Concrete Hydraulic Structures (2024، 135 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -155078,7 +155083,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-74",
             "register": "library-manifest",
-            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "title": "USBR Design of Small Dams (3rd ed)",
             "author": "",
             "year": "",
             "libId": "",
@@ -155093,7 +155098,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-76",
             "register": "library-manifest",
-            "title": "76 USBR Joint Spacing for Concrete Structures (2016)",
+            "title": "USBR Joint Spacing for Concrete Structures (2016)",
             "author": "",
             "year": "",
             "libId": "",
@@ -155112,7 +155117,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-93",
             "register": "library-manifest",
-            "title": "93 USACE EM 1110-2-2200 - Gravity Dam Design (1995، 88 ص)",
+            "title": "USACE EM 1110 2 2200 Gravity Dam Design (1995، 88 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -155748,7 +155753,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-74",
             "register": "library-manifest",
-            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "title": "USBR Design of Small Dams (3rd ed)",
             "author": "",
             "year": "",
             "libId": "",
@@ -155763,7 +155768,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-93",
             "register": "library-manifest",
-            "title": "93 USACE EM 1110-2-2200 - Gravity Dam Design (1995، 88 ص)",
+            "title": "USACE EM 1110 2 2200 Gravity Dam Design (1995، 88 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -156250,7 +156255,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-101",
             "register": "library-manifest",
-            "title": "101 USACE EM 1110-2-2104 - Strength Design for Reinforced Concrete Hydraulic Structures (2024، 135 ص)",
+            "title": "USACE EM 1110 2 2104 Strength Design for Reinforced Concrete Hydraulic Structures (2024، 135 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -156623,7 +156628,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-103",
             "register": "library-manifest",
-            "title": "103 USACE EM 1110-1-1905 - Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص)",
+            "title": "USACE EM 1110 1 1905 Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -157075,7 +157080,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-136",
             "register": "library-manifest",
-            "title": "136-Python-for-Everybody-PY4E",
+            "title": "Python for Everybody PY4E",
             "author": "",
             "year": "",
             "libId": "",
@@ -157398,7 +157403,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-139",
             "register": "library-manifest",
-            "title": "139-Beginning-Excel-eCampusOntario",
+            "title": "Beginning Excel eCampusOntario",
             "author": "",
             "year": "",
             "libId": "",
@@ -157840,7 +157845,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-212",
             "register": "library-manifest",
-            "title": "212-ERDC-ITL-SR-24-3-AEC-CAD-Standard-Release-6.2-2024-PD",
+            "title": "ERDC ITL SR 24 3 AEC CAD Standard Release 6.2 2024 PD",
             "author": "",
             "year": "",
             "libId": "",
@@ -158289,7 +158294,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-212",
             "register": "library-manifest",
-            "title": "212-ERDC-ITL-SR-24-3-AEC-CAD-Standard-Release-6.2-2024-PD",
+            "title": "ERDC ITL SR 24 3 AEC CAD Standard Release 6.2 2024 PD",
             "author": "",
             "year": "",
             "libId": "",
@@ -158306,7 +158311,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-228",
             "register": "library-manifest",
-            "title": "228-USDA-NRCS-NEH-645-Ch5-Construction-Surveying-and-Quantity-Computations",
+            "title": "USDA NRCS NEH 645 Ch5 Construction Surveying and Quantity Computations",
             "author": "",
             "year": "",
             "libId": "",
@@ -158642,7 +158647,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-53",
             "register": "library-manifest",
-            "title": "53 QGIS 3.44 - Desktop User Guide",
+            "title": "QGIS 3.44 Desktop User Guide",
             "author": "",
             "year": "",
             "libId": "",
@@ -158969,7 +158974,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-48",
             "register": "library-manifest",
-            "title": "48 HEC-HMS 4.12 - User's Manual",
+            "title": "HEC HMS 4.12 User's Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -159282,7 +159287,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-49",
             "register": "library-manifest",
-            "title": "49 HEC-RAS 6.6 - Hydraulic Reference Manual",
+            "title": "HEC RAS 6.6 Hydraulic Reference Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -159615,7 +159620,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-50",
             "register": "library-manifest",
-            "title": "50 HEC-RAS 6.6 - 2D User's Manual",
+            "title": "HEC RAS 6.6 2D User's Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -159963,7 +159968,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-40",
             "register": "library-manifest",
-            "title": "40 EPANET 2.2 User Manual",
+            "title": "EPANET 2.2 User Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -160273,7 +160278,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-51",
             "register": "library-manifest",
-            "title": "51 SWMM 5.2 - User's Manual (EPA-600-R-22-030)",
+            "title": "SWMM 5.2 User's Manual (EPA 600 R 22 030)",
             "author": "",
             "year": "",
             "libId": "",
@@ -160759,7 +160764,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-141",
             "register": "library-manifest",
-            "title": "141-Aquaveo-HY-8-Quick-Start",
+            "title": "Aquaveo HY 8 Quick Start",
             "author": "",
             "year": "",
             "libId": "",
@@ -161082,7 +161087,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-52",
             "register": "library-manifest",
-            "title": "52 MODFLOW 6 - Documentation (USGS TM 6-A55)",
+            "title": "MODFLOW 6 Documentation (USGS TM 6 A55)",
             "author": "",
             "year": "",
             "libId": "",
@@ -161513,7 +161518,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-40",
             "register": "library-manifest",
-            "title": "40 EPANET 2.2 User Manual",
+            "title": "EPANET 2.2 User Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -162387,7 +162392,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-213",
             "register": "library-manifest",
-            "title": "213-VA-BIM-Standard-Manual-v2.2-2023-PD",
+            "title": "VA BIM Standard Manual v2.2 2023 PD",
             "author": "",
             "year": "",
             "libId": "",
@@ -162409,7 +162414,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-214",
             "register": "library-manifest",
-            "title": "214-NISTIR-7796-Model-Based-Engineering-Standardization-Validation-PD",
+            "title": "NISTIR 7796 Model Based Engineering Standardization Validation PD",
             "author": "",
             "year": "",
             "libId": "",
@@ -162427,7 +162432,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-215",
             "register": "library-manifest",
-            "title": "215-NISTIR-7749-MBE-Technical-Data-Package-Requirements-2011-PD",
+            "title": "NISTIR 7749 MBE Technical Data Package Requirements 2011 PD",
             "author": "",
             "year": "",
             "libId": "",
@@ -162448,7 +162453,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-216",
             "register": "library-manifest",
-            "title": "216-NIST-AMS-100-10-PMI-CAD-Models-Verification-2017-PD",
+            "title": "NIST AMS 100 10 PMI CAD Models Verification 2017 PD",
             "author": "",
             "year": "",
             "libId": "",
@@ -162926,7 +162931,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-221",
             "register": "library-manifest",
-            "title": "221-Python-csv-openpyxl-docs",
+            "title": "Python csv openpyxl docs",
             "author": "",
             "year": "",
             "libId": "",
@@ -163228,7 +163233,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-222",
             "register": "library-manifest",
-            "title": "222-SciPy-reference-integrate-interpolate-linalg-optimize",
+            "title": "SciPy reference integrate interpolate linalg optimize",
             "author": "",
             "year": "",
             "libId": "",
@@ -163658,7 +163663,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-272",
             "register": "library-manifest",
-            "title": "HEC-HMS-Technical-Reference-Manual-CPD-74B-2000",
+            "title": "HEC HMS Technical Reference Manual CPD 74B 2000",
             "author": "",
             "year": "",
             "libId": "",
@@ -163675,7 +163680,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-51",
             "register": "library-manifest",
-            "title": "51 SWMM 5.2 - User's Manual (EPA-600-R-22-030)",
+            "title": "SWMM 5.2 User's Manual (EPA 600 R 22 030)",
             "author": "",
             "year": "",
             "libId": "",
@@ -163692,7 +163697,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-71",
             "register": "library-manifest",
-            "title": "71 USGS TM 4-A3 - Statistical Methods in Water Resources (Helsel et al 2020)",
+            "title": "USGS TM 4 A3 Statistical Methods in Water Resources (Helsel et al 2020)",
             "author": "",
             "year": "",
             "libId": "",
@@ -164026,7 +164031,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-49",
             "register": "library-manifest",
-            "title": "49 HEC-RAS 6.6 - Hydraulic Reference Manual",
+            "title": "HEC RAS 6.6 Hydraulic Reference Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -164043,7 +164048,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-50",
             "register": "library-manifest",
-            "title": "50 HEC-RAS 6.6 - 2D User's Manual",
+            "title": "HEC RAS 6.6 2D User's Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -164060,7 +164065,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-52",
             "register": "library-manifest",
-            "title": "52 MODFLOW 6 - Documentation (USGS TM 6-A55)",
+            "title": "MODFLOW 6 Documentation (USGS TM 6 A55)",
             "author": "",
             "year": "",
             "libId": "",
@@ -164385,7 +164390,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-51",
             "register": "library-manifest",
-            "title": "51 SWMM 5.2 - User's Manual (EPA-600-R-22-030)",
+            "title": "SWMM 5.2 User's Manual (EPA 600 R 22 030)",
             "author": "",
             "year": "",
             "libId": "",
@@ -164402,7 +164407,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-53",
             "register": "library-manifest",
-            "title": "53 QGIS 3.44 - Desktop User Guide",
+            "title": "QGIS 3.44 Desktop User Guide",
             "author": "",
             "year": "",
             "libId": "",
@@ -164759,7 +164764,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-50",
             "register": "library-manifest",
-            "title": "50 HEC-RAS 6.6 - 2D User's Manual",
+            "title": "HEC RAS 6.6 2D User's Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -164776,7 +164781,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-53",
             "register": "library-manifest",
-            "title": "53 QGIS 3.44 - Desktop User Guide",
+            "title": "QGIS 3.44 Desktop User Guide",
             "author": "",
             "year": "",
             "libId": "",
@@ -165254,7 +165259,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-48",
             "register": "library-manifest",
-            "title": "48 HEC-HMS 4.12 - User's Manual",
+            "title": "HEC HMS 4.12 User's Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -165271,7 +165276,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-51",
             "register": "library-manifest",
-            "title": "51 SWMM 5.2 - User's Manual (EPA-600-R-22-030)",
+            "title": "SWMM 5.2 User's Manual (EPA 600 R 22 030)",
             "author": "",
             "year": "",
             "libId": "",
@@ -165672,7 +165677,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-50",
             "register": "library-manifest",
-            "title": "50 HEC-RAS 6.6 - 2D User's Manual",
+            "title": "HEC RAS 6.6 2D User's Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -165690,7 +165695,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-51",
             "register": "library-manifest",
-            "title": "51 SWMM 5.2 - User's Manual (EPA-600-R-22-030)",
+            "title": "SWMM 5.2 User's Manual (EPA 600 R 22 030)",
             "author": "",
             "year": "",
             "libId": "",
@@ -165707,7 +165712,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-52",
             "register": "library-manifest",
-            "title": "52 MODFLOW 6 - Documentation (USGS TM 6-A55)",
+            "title": "MODFLOW 6 Documentation (USGS TM 6 A55)",
             "author": "",
             "year": "",
             "libId": "",
@@ -166091,7 +166096,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-52",
             "register": "library-manifest",
-            "title": "52 MODFLOW 6 - Documentation (USGS TM 6-A55)",
+            "title": "MODFLOW 6 Documentation (USGS TM 6 A55)",
             "author": "",
             "year": "",
             "libId": "",
@@ -166575,7 +166580,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-168",
             "register": "library-manifest",
-            "title": "168-NASA-TM-100010-Lecture-Series-in-Computational-Fluid-Dynamics",
+            "title": "NASA TM 100010 Lecture Series in Computational Fluid Dynamics",
             "author": "",
             "year": "",
             "libId": "",
@@ -166947,7 +166952,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-166",
             "register": "library-manifest",
-            "title": "166-NASA-Turbulence-Models-and-Their-Application-to-Complex-Flows-Nichols",
+            "title": "NASA Turbulence Models and Their Application to Complex Flows Nichols",
             "author": "",
             "year": "",
             "libId": "",
@@ -167459,7 +167464,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-107",
             "register": "library-manifest",
-            "title": "107 USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs - الجزء 1 من 3 (2025)",
+            "title": "USACE EM 1110 2 4000 Sedimentation Investigations of Rivers and Reservoirs الجزء 1 من 3 (2025)",
             "author": "",
             "year": "",
             "libId": "",
@@ -167890,7 +167895,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-48",
             "register": "library-manifest",
-            "title": "48 HEC-HMS 4.12 - User's Manual",
+            "title": "HEC HMS 4.12 User's Manual",
             "author": "",
             "year": "",
             "libId": "",
@@ -168361,7 +168366,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-208",
             "register": "library-manifest",
-            "title": "208-MDPI-Water-Digital-Twin-Water-Distribution-Networks-2022-CC-BY",
+            "title": "MDPI Water Digital Twin Water Distribution Networks 2022 CC BY",
             "author": "",
             "year": "",
             "libId": "",
@@ -169119,7 +169124,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-224",
             "register": "library-manifest",
-            "title": "224-USACE-EM-1110-2-3105-Pumping-Stations-2020-PD",
+            "title": "USACE EM 1110 2 3105 Pumping Stations 2020 PD",
             "author": "",
             "year": "",
             "libId": "",
@@ -169861,7 +169866,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-96",
             "register": "library-manifest",
-            "title": "96 USGS OFR 2014-1108 - Landsat and Water - Case Studies (73 ص)",
+            "title": "USGS OFR 2014 1108 Landsat and Water Case Studies (73 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -170284,7 +170289,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-96",
             "register": "library-manifest",
-            "title": "96 USGS OFR 2014-1108 - Landsat and Water - Case Studies (73 ص)",
+            "title": "USGS OFR 2014 1108 Landsat and Water Case Studies (73 ص)",
             "author": "",
             "year": "",
             "libId": "",
@@ -171027,7 +171032,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-71",
             "register": "library-manifest",
-            "title": "71 USGS TM 4-A3 - Statistical Methods in Water Resources (Helsel et al 2020)",
+            "title": "USGS TM 4 A3 Statistical Methods in Water Resources (Helsel et al 2020)",
             "author": "",
             "year": "",
             "libId": "",
@@ -171449,7 +171454,7 @@ export const seasons: Season[] = [
           {
             "label": "LIB-118",
             "register": "library-manifest",
-            "title": "118 IPCC AR6 WG1 Ch.9 - ص1211-1265 (55 ص)",
+            "title": "IPCC AR6 WG1 Ch.9 ص1211 1265 (55 ص)",
             "author": "",
             "year": "",
             "libId": "",

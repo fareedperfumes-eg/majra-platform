@@ -194,6 +194,9 @@
   },
   {
    "cmd": "node scripts/check-no-react-error-leak.mjs"
+  },
+  {
+   "cmd": "node scripts/check-sources-rendered.mjs"
   }
  ]
 }

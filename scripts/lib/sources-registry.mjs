@@ -51,6 +51,17 @@ function parseSourcesTs() {
   return out;
 }
 
+/** اسم ملف المانيفست مش عنوان: نشيل الامتداد وكود الصف والشرطات. */
+export function prettyFile(file) {
+  return String(file ?? "")
+    .replace(/\.pdf$/i, "")
+    .replace(/^\s*\d{1,3}[\s._-]+/, "")
+    .replace(/[_]+/g, " ")
+    .replace(/\s*-\s*|(?<=\S)-(?=\S)/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 let cache = null;
 
 export function loadSourcesRegistry() {
@@ -104,7 +115,7 @@ export function loadSourcesRegistry() {
     const r = byLib.get(num);
     if (!r) return { label, unresolved: true, status: "UNRESOLVED", register: "library-manifest" };
     return {
-      label, register: "library-manifest", title: String(r.file ?? "").replace(/\.pdf$/i, ""),
+      label, register: "library-manifest", title: prettyFile(r.file),
       author: "", year: "", libFile: String(r.file ?? ""), libSha256: String(r.sha256 ?? ""),
       status: "BOUND", unresolved: false,
     };

@@ -199,11 +199,12 @@
    "type": "source_unheld",
    "what": "الحد الأقصى لمعامل الوزن X في ماسكينج (عنده مفيش توهين)",
    "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 8 «Modeling Channel Flow» — معادلة 80، ص81",
-   "source_id": "SRC-901",
+   "source_id": "272",
    "crop_kind": "page",
-   "external_source": "SRC-901",
-   "code": null,
-   "id": "n-1"
+   "external_source": "272",
+   "code": "272",
+   "id": "n-1",
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦40665⁩",

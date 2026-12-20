@@ -53260,8 +53260,9 @@ window.SERIES = {
        "what": "معامل التحويل في معادلة ذروة الهيدروغراف (النظام الدولي، العمق بالسنتيمتر)",
        "type": "source_unheld",
        "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 6 «Modeling Direct Runoff»",
-       "external_source": "SRC-901",
-       "code": null,
+       "external_source": "272",
+       "code": "272",
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
@@ -53269,8 +53270,9 @@ window.SERIES = {
        "what": "أقصى نسبة للخطوة الزمنية من زمن التأخر",
        "type": "source_unheld",
        "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 6 «Modeling Direct Runoff»",
-       "external_source": "SRC-901",
-       "code": null,
+       "external_source": "272",
+       "code": "272",
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
@@ -53278,8 +53280,9 @@ window.SERIES = {
        "what": "أدنى نسبة بين زمن التأخر وزمن التركيز",
        "type": "source_unheld",
        "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 6 «Modeling Direct Runoff»",
-       "external_source": "SRC-901",
-       "code": null,
+       "external_source": "272",
+       "code": "272",
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
@@ -53287,8 +53290,9 @@ window.SERIES = {
        "what": "أقصى نسبة بين زمن التأخر وزمن التركيز",
        "type": "source_unheld",
        "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 6 «Modeling Direct Runoff»",
-       "external_source": "SRC-901",
-       "code": null,
+       "external_source": "272",
+       "code": "272",
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
@@ -53657,8 +53661,9 @@ window.SERIES = {
        "what": "الحد الأقصى لمعامل الوزن X في ماسكينج (عنده مفيش توهين)",
        "type": "source_unheld",
        "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 8 «Modeling Channel Flow» — معادلة 80، ص81",
-       "external_source": "SRC-901",
-       "code": null,
+       "external_source": "272",
+       "code": "272",
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
@@ -114335,7 +114340,7 @@ window.SERIES = {
        "what": "تعريف النيوتن بوحدات الأساس",
        "type": "source",
        "src": "MIT OCW 2.00AJ · «Exploring Earth, Sea & Space: FUNdaMENTALs of Design — Intro. To Engineering Analysis» (lec02) · Section «Derived Units» · PDF 4 (السلايدات بلا ترقيم مطبوع)",
-       "code": "903",
+       "code": "909",
        "code_source": "registry",
        "page": null,
        "page_pdf": 4,
@@ -114346,7 +114351,7 @@ window.SERIES = {
        "what": "وحدة الضغط ووحدة الإجهاد",
        "type": "source",
        "src": "MIT OCW 2.00AJ · «Exploring Earth, Sea & Space: FUNdaMENTALs of Design — Intro. To Engineering Analysis» (lec02) · Section «Derived Units» · PDF 4 (السلايدات بلا ترقيم مطبوع)",
-       "code": "903",
+       "code": "909",
        "code_source": "registry",
        "page": null,
        "page_pdf": 4,
@@ -114357,7 +114362,7 @@ window.SERIES = {
        "what": "أبعاد السرعة والعجلة بوحدات الأساس",
        "type": "source",
        "src": "MIT OCW 2.00AJ · «Exploring Earth, Sea & Space: FUNdaMENTALs of Design — Intro. To Engineering Analysis» (lec02) · Section «Derived Units» · PDF 4 (السلايدات بلا ترقيم مطبوع)",
-       "code": "903",
+       "code": "909",
        "code_source": "registry",
        "page": null,
        "page_pdf": 4,
