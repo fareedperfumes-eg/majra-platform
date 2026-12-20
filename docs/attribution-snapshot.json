@@ -1331,6 +1331,10 @@
   "384b48a380cfde30": "page_image",
   "7209bcb01a240fb5": "page_image",
   "f7a79e55ae42a546": "unverified",
+  "6d8887f633f892f3": "page_image",
+  "8c1b8e49f754a1d7": "page_image",
+  "90381c4c8fcec9f9": "page_image",
+  "1825cb65fb0b4dd2": "page_image",
   "b2842459ba17e4d8": "unverified",
   "7a67ab4472f68628": "unverified",
   "e56ff9bec47fe7b4": "unverified",
@@ -1500,7 +1504,7 @@
   "e1d9469c1f20c727": "page_image",
   "5fff500ac7f92020": "unverified",
   "92f52ba69b59ed3e": "unverified",
-  "6ddcff407116874e": "unverified",
+  "6ddcff407116874e": "page_image",
   "59186568af250ab6": "unverified",
   "566b1857bb9cd7b9": "unverified",
   "8faefa24c0abf1f7": "none",
@@ -1982,6 +1986,6 @@
   "f89c7f40e6522774",
   "fc77b55df1d626f8"
  ],
- "attributed_count": 1376,
- "verified_attribution": 1002
+ "attributed_count": 1378,
+ "verified_attribution": 1005
 }
