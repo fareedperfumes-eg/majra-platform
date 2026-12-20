@@ -479,6 +479,8 @@ for (const s of seasons) {
     const crows = CROP[ep.id] ?? [];
     const epText = proseStrings(ep).map((q) => q.text || "").join(" ") + " " + (ep.transcript ?? []).map((b) => [b.text, b.ar, b.en, ...(b.items || []), ...(b.lines || []), b.note].filter(Boolean).join(" ")).join(" ") + " " + (ep.script?.scenes ?? []).map((x) => x.vo || "").join(" ");
     const GIVEN_DECL = /(معطيات اختيار|معطى اختيار|توضيحي|مش قيمة تصميم|ليست قيمة تصميم|حدود الدرس|افتراض توضيحي|معطيات المثال)/;
+    // إعلان الصف نفسه للأمثلة اللي من عندنا — مش إعلان على مستوى الحلقة.
+    const OWN_ROW = /(من عندنا|من إعدادنا|مثالنا|من تأليفنا|أرقامنا)/;
     const hasSteps = /[=×÷]/.test(epText);
     let srcRows = 0;
     for (const x of numbers) {
@@ -504,6 +506,14 @@ for (const s of seasons) {
         ok(x.page_source == null, `${tag}: صف source_unheld ${x.v} فيه page_source — النوع ده بالباب والفصل بس`);
         ok(x.code == null, `${tag}: صف source_unheld ${x.v} فيه كود ${x.code} — النوع ده بالباب والفصل بس`);
         ok(UNHELD_DECL(epText), `${tag}: صف source_unheld ${x.v} والحلقة مفيهاش سطر إعلان «كتاب مطبوع مش متاح عندنا كنسخة رقمية… بالفصل مش بالصفحة»`);
+        continue;
+      }
+      if (xType === "own") {
+        // مثال من عندنا: مالهوش مصدر، فمالوش اقتباس. الإعلان بيتقفل على الصف نفسه
+        // مش على نص الحلقة — إعلان واحد في أول حلقة مش إعلان لكل صف (قرار ٢٠ ديسمبر ٢٠٢٦).
+        ok(!!x.what, `${tag}: صف own ${x.v} بلا شرح`);
+        ok(OWN_ROW.test(String(x.what || "")), `${tag}: صف own ${x.v} — الشرح نفسه مش بيقول إنه من عندنا (لازم «من عندنا» أو «من إعدادنا» في الصف)`);
+        ok(!/كود\s*\d+/.test(String(x.src || "")), `${tag}: صف own ${x.v} بيحمل كود مصدر — متناقض`);
         continue;
       }
       if (xType !== "source") { fails.push(`${tag}: صف ${x.v} نوع غير معروف «${xType}»`); continue; }
