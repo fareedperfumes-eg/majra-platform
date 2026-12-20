@@ -8,6 +8,7 @@ import type { SourceRecord } from "@/lib/types";
 export const sources: SourceRecord[] = [
   {
     srcId: "SRC-0001",
+    libStatus: "NO_LIB_COPY",
     type: "book",
     typeLabel: "كتاب",
     title: "Open-Channel Hydraulics",
@@ -23,6 +24,10 @@ export const sources: SourceRecord[] = [
   },
   {
     srcId: "SRC-0002",
+    libId: "LIB-72",
+    libFile: "72 USBR Small Canal Structures (1978).pdf",
+    libSha256: "831bfda15e1225fd9a554db0188fbdb17c1f76f40ec5346be13a65a2c6bf8d9e",
+    libStatus: "BOUND",
     type: "standard",
     typeLabel: "دليل رسمي",
     title: "Design of Small Canal Structures",
@@ -38,6 +43,10 @@ export const sources: SourceRecord[] = [
   },
   {
     srcId: "SRC-0004",
+    libId: "LIB-315",
+    libFile: "315 USACE EM 1110-2-1601 - Hydraulic Design of Flood Control Channels.pdf",
+    libSha256: "281e0b95854e18d4b171757be92c059de80d6c13162b4165d8df9d218ea6b55b",
+    libStatus: "BOUND",
     type: "standard",
     typeLabel: "دليل رسمي",
     title: "EM 1110-2-1601، Hydraulic Design of Flood Control Channels",
@@ -53,6 +62,10 @@ export const sources: SourceRecord[] = [
   },
   {
     srcId: "SRC-0005",
+    libId: "LIB-182",
+    libFile: "182-Ten-States-Recommended-Standards-for-Wastewater-Facilities-2014.pdf",
+    libSha256: "cf56d329c46e62048fc7e92eb949e666a7897cc7d1ed55a627149c8d7d031ac6",
+    libStatus: "BOUND",
     type: "standard",
     typeLabel: "معيار رسمي",
     title: 'Recommended Standards for Wastewater Facilities ("Ten States Standards")',
@@ -75,6 +88,10 @@ export const sources: SourceRecord[] = [
   },
   {
     srcId: "SRC-0006",
+    libId: "LIB-181",
+    libFile: "181-Ten-States-Recommended-Standards-for-Water-Works-2012.pdf",
+    libSha256: "4ebd5418ffe0dd55823a2f96d7d8d27fdd53c9a4f37d13c09bb6dff2505e2779",
+    libStatus: "BOUND",
     type: "standard",
     typeLabel: "معيار رسمي",
     title: "Recommended Standards for Water Works",
@@ -95,6 +112,7 @@ export const sources: SourceRecord[] = [
   },
   {
     srcId: "SRC-0007",
+    libStatus: "NO_LIB_COPY",
     type: "paper",
     typeLabel: "نشر علمي",
     title: "Analysis of Flow in Networks of Conductors",
@@ -116,6 +134,10 @@ export const sources: SourceRecord[] = [
   },
   {
     srcId: "SRC-0008",
+    libId: "LIB-175",
+    libFile: "NRCS-NEH-Part634-Ch1-General-Concepts-2022.pdf",
+    libSha256: "154379eaa9ab561834fed64a17ed43b815b07183ea55296f3043ed31fcaeefeb",
+    libStatus: "BOUND",
     type: "standard",
     typeLabel: "دليل هندسي رسمي",
     title: "National Engineering Handbook, Part 634 Hydraulics, Chapter 1: General Concepts",
@@ -137,6 +159,10 @@ export const sources: SourceRecord[] = [
   },
   {
     srcId: "SRC-0009",
+    libId: "LIB-177",
+    libFile: "NRCS-NEH-Part634-Ch4-Pipe-Flow-2022.pdf",
+    libSha256: "2b62e8ea12b557780159b32c76faf4186739f49bfcef193be999789a27b7e52d",
+    libStatus: "BOUND",
     type: "standard",
     typeLabel: "دليل هندسي رسمي",
     title: "National Engineering Handbook, Part 634 Hydraulics, Chapter 4: Pipe Flow",
@@ -157,6 +183,10 @@ export const sources: SourceRecord[] = [
       "210-634-H، الطبعة الأولى فبراير 2022. الدرس اتقرأ من صورة الصفحات 634-4.6 و634-4.7 و634-4.8 (PDF 11–13) مش من OCR، لأن المعادلات صور. ملاحظة داخلية: الوثيقة بتطبع V = 3.7 ft/s (مقرّبة من 3.65) وبتحسب عليها Re = 58,347؛ بالسرعة غير المقرّبة الرقم 57,600 والتصنيف واحد.",
   },  {
     srcId: "SRC-0010",
+    libId: "LIB-183",
+    libFile: "183-EPA-600-4-82-029-Handbook-Sampling-Sample-Preservation-1982.pdf",
+    libSha256: "842b1181e5dc93043e49081e2996a1b2b44922852b10a6c15b806a909dd8da00",
+    libStatus: "BOUND",
     type: "standard",
     typeLabel: "دليل حكومي رسمي",
     title: "Handbook for Sampling and Sample Preservation of Water and Wastewater (EPA-600/4-82-029)",
@@ -177,6 +207,10 @@ export const sources: SourceRecord[] = [
   },
   {
     srcId: "SRC-0011",
+    libId: "LIB-180",
+    libFile: "180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988.pdf",
+    libSha256: "0b9864fe6958ebde9b79f93ddaa56bd4c83e5746b7bd42c3337cb11ef350a094",
+    libStatus: "BOUND",
     type: "standard",
     typeLabel: "دليل هندسي رسمي",
     title: "Domestic Wastewater Treatment (TM 5-814-3/AFM 88-11, Volume III)",
@@ -198,6 +232,10 @@ export const sources: SourceRecord[] = [
   },
   {
     srcId: "SRC-0012",
+    libId: "LIB-148",
+    libFile: "148-EPA-Nutrient-Control-Design-Manual-2010.pdf",
+    libSha256: "fb0b18588e3eed6b92d43fd40860c21822e9844be94458778bcc33dfcdbd9f55",
+    libStatus: "BOUND",
     type: "standard",
     typeLabel: "دليل رسمي",
     title: "Nutrient Control Design Manual (EPA/600/R-10/100)",
@@ -219,6 +257,10 @@ export const sources: SourceRecord[] = [
   },
   {
     srcId: "SRC-0013",
+    libId: "LIB-230",
+    libFile: "230-EPA-2012-Guidelines-for-Water-Reuse-EPA600-R-12-618.pdf",
+    libSha256: "fc277b92cba59d9de99f58e7eca2e1e851649e06d7b399642ec052814f339f28",
+    libStatus: "BOUND",
     type: "standard",
     typeLabel: "دليل رسمي",
     title: "2012 Guidelines for Water Reuse (EPA/600/R-12/618)",
@@ -240,6 +282,10 @@ export const sources: SourceRecord[] = [
   },
   {
     srcId: "SRC-0014",
+    libId: "LIB-189",
+    libFile: "189-USACE-TM-5-813-3-AFM-88-10-Water-Supply-Water-Treatment-1985.pdf",
+    libSha256: "9d7c5d08f8d37d051e9c04b0919c4b99f1341c06cacbdae39b713d0848beae53",
+    libStatus: "BOUND",
     type: "standard",
     typeLabel: "مانوال عسكري",
     title: "Water Supply, Water Treatment (TM 5-813-3 / AFM 88-10, Volume 3)",
@@ -261,6 +307,10 @@ export const sources: SourceRecord[] = [
   },
   {
     srcId: "SRC-0016",
+    libId: "LIB-197",
+    libFile: "197-Hem-Chemical-Characteristics-of-Natural-Water-WSP2254-1985.pdf",
+    libSha256: "2544a4631761b27d4e36de16874b289e93970c2b0cf93cdb5304d7e098a7fad3",
+    libStatus: "BOUND",
     type: "book",
     typeLabel: "مطبوعة حكومية",
     title: "Study and Interpretation of the Chemical Characteristics of Natural Water (USGS Water-Supply Paper 2254)",
@@ -282,6 +332,10 @@ export const sources: SourceRecord[] = [
   },
   {
     srcId: "SRC-0015",
+    libId: "LIB-181",
+    libFile: "181-Ten-States-Recommended-Standards-for-Water-Works-2012.pdf",
+    libSha256: "4ebd5418ffe0dd55823a2f96d7d8d27fdd53c9a4f37d13c09bb6dff2505e2779",
+    libStatus: "BOUND",
     type: "standard",
     typeLabel: "معيار صناعي",
     title: "Recommended Standards for Water Works (Ten States Standards) 2012",
@@ -304,6 +358,8 @@ export const sources: SourceRecord[] = [
 
   {
     srcId: "SRC-0017",
+    internal: true,
+    libStatus: "INTERNAL",
     type: "book",
     typeLabel: "موسوعة المكتبة",
     title: "الموسوعة الهندسية الشاملة للموانئ والمنشآت البحرية والسواحل",
@@ -320,6 +376,8 @@ export const sources: SourceRecord[] = [
   },
   {
     srcId: "SRC-0018",
+    internal: true,
+    libStatus: "INTERNAL",
     type: "book",
     typeLabel: "موسوعة المكتبة",
     title: "الموسوعة الهندسية الشاملة لمعالجة مياه الشرب ومحطات المياه",
@@ -336,6 +394,8 @@ export const sources: SourceRecord[] = [
   },
   {
     srcId: "SRC-0019",
+    internal: true,
+    libStatus: "INTERNAL",
     type: "book",
     typeLabel: "موسوعة المكتبة",
     title: "الموسوعة الهندسية الشاملة للسيول وتصريف مياه الأمطار والحماية من الفيضانات والحصاد المائي",
@@ -352,6 +412,8 @@ export const sources: SourceRecord[] = [
   },
   {
     srcId: "SRC-0020",
+    internal: true,
+    libStatus: "INTERNAL",
     type: "book",
     typeLabel: "موسوعة المكتبة",
     title: "الموسوعة الهندسية الشاملة لهندسة المياه الجوفية والهيدروجيولوجيا",
@@ -368,6 +430,8 @@ export const sources: SourceRecord[] = [
   },
   {
     srcId: "SRC-0021",
+    internal: true,
+    libStatus: "INTERNAL",
     type: "book",
     typeLabel: "موسوعة المكتبة",
     title: "الموسوعة الهندسية الشاملة لتحلية مياه البحر ومحطات إنتاج مياه الشرب",
@@ -384,6 +448,10 @@ export const sources: SourceRecord[] = [
   },
   {
     srcId: "SRC-0022",
+    libId: "LIB-93",
+    libFile: "93 USACE EM 1110-2-2200 - Gravity Dam Design (1995، 88 ص).pdf",
+    libSha256: "a1916bfca6b252019c18b463c77c49d803945957c5d60a717e7e2f7617d646bd",
+    libStatus: "BOUND",
     type: "standard", typeLabel: "دليل رسمي",
     title: "EM 1110-2-2200 — Gravity Dam Design",
     author: "U.S. Army Corps of Engineers",
@@ -397,6 +465,10 @@ export const sources: SourceRecord[] = [
   },
   {
     srcId: "SRC-0023",
+    libId: "LIB-108",
+    libFile: "108 FHWA HDS-6 River Engineering for Highway Encroachments - الجزء 1 من 2 (أرشيفي).pdf",
+    libSha256: "519dd09026a04a24c8c291ba50d7d7fbdfbf26c4571160a971e150276ded0f2c",
+    libStatus: "BOUND",
     type: "standard", typeLabel: "دليل رسمي",
     title: "HDS-6 — River Engineering for Highway Encroachments",
     author: "Federal Highway Administration",
@@ -410,6 +482,10 @@ export const sources: SourceRecord[] = [
   },
   {
     srcId: "SRC-0024",
+    libId: "LIB-111",
+    libFile: "111 FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures - الإصدار الثالث، المجلد الأول (255 ص).pdf",
+    libSha256: "4ec19a491695117f113fb816e1dcbc1d742808fed4396e308fe104da16464b85",
+    libStatus: "BOUND",
     type: "standard", typeLabel: "دليل رسمي",
     title: "HEC-23 — Bridge Scour and Stream Instability Countermeasures (3rd ed) Volume 1",
     author: "Federal Highway Administration",
@@ -423,6 +499,10 @@ export const sources: SourceRecord[] = [
   },
   {
     srcId: "SRC-0025",
+    libId: "LIB-19",
+    libFile: "19 شبكات مياه الشرب والري والصرف - العاصمة الإدارية - المجلد الأول - المواصفات الفنية.pdf",
+    libSha256: "a0c4480ed6a0b7bbd5ced60185b3896d129acf83970eb14fe98fdc769d9c93e8",
+    libStatus: "BOUND",
     type: "standard", typeLabel: "مواصفات",
     title: "شبكات مياه الشرب والري والصرف — العاصمة الإدارية — المجلد الأول: المواصفات الفنية",
     author: "وزارة الإسكان والمرافق والمجتمعات العمرانية",
@@ -436,6 +516,10 @@ export const sources: SourceRecord[] = [
   },
   {
     srcId: "SRC-0026",
+    libId: "LIB-192",
+    libFile: "192-USACE-TM-5-818-4-Backfill-for-Subsurface-Structures-1983.pdf",
+    libSha256: "6d1c7bbbe0a22c4ac3d5c0073a52ab6c58f02e34e394e5c60ef75ece64e37c62",
+    libStatus: "BOUND",
     type: "standard", typeLabel: "دليل رسمي",
     title: "TM 5-818-4 / AFM 88-5 — Backfill for Subsurface Structures",
     author: "U.S. Army Corps of Engineers / U.S. Air Force",
@@ -449,6 +533,10 @@ export const sources: SourceRecord[] = [
   },
   {
     srcId: "SRC-0027",
+    libId: "LIB-245",
+    libFile: "245-USACE-TM-3-34.70-FM-3-34.471-Plumbing-Pipe-Fitting-and-Sewerage-2012.pdf",
+    libSha256: "639796ba364d248dcaf7ff37564c8e392b1d37948d550cf32c43b3d0f9dbc4cf",
+    libStatus: "BOUND",
     type: "standard", typeLabel: "دليل رسمي",
     title: "TM 3-34.70 / MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage",
     author: "U.S. Army Corps of Engineers",
@@ -462,6 +550,7 @@ export const sources: SourceRecord[] = [
   },
   {
     srcId: "SRC-0028",
+    libStatus: "NO_LIB_COPY",
     type: "standard", typeLabel: "دليل رسمي",
     title: "HEC 9 — Debris Control Structures: Evaluation and Countermeasures",
     author: "Federal Highway Administration",
@@ -475,6 +564,7 @@ export const sources: SourceRecord[] = [
   },
   {
     srcId: "SRC-0029",
+    libStatus: "NO_LIB_COPY",
     type: "paper",
     typeLabel: "ورقة محكّمة",
     title: "Mashaly & Ghoneim 2018 — Remote Sensing 10(8):1204",
@@ -491,6 +581,10 @@ export const sources: SourceRecord[] = [
   },
   {
     srcId: "SRC-0030",
+    libId: "LIB-320",
+    libFile: "320-shawky-hassan-2023.pdf",
+    libSha256: "a9984103cb8f64f1bbc60735d734ac139f35d06f4f3b26d609eceea265d75951",
+    libStatus: "BOUND",
     type: "paper",
     typeLabel: "ورقة محكّمة",
     title: "Shawky & Hassan 2023 — Remote Sensing 15(10):2561",
@@ -507,6 +601,7 @@ export const sources: SourceRecord[] = [
   },
   {
     srcId: "SRC-0031",
+    libStatus: "NO_LIB_COPY",
     type: "paper",
     typeLabel: "ورقة محكّمة",
     title: "Hamouda et al. 2023 — Remote Sensing 15(16):3991",
@@ -523,6 +618,7 @@ export const sources: SourceRecord[] = [
   },
   {
     srcId: "SRC-0032",
+    libStatus: "NO_LIB_COPY",
     type: "paper",
     typeLabel: "ورقة محكّمة",
     title: "Liang et al. 2025 — Remote Sensing 17(10):1747",
@@ -539,6 +635,7 @@ export const sources: SourceRecord[] = [
   },
   {
     srcId: "SRC-0033",
+    libStatus: "NO_LIB_COPY",
     type: "paper",
     typeLabel: "ورقة محكّمة",
     title: "El-Bagoury & Gad 2024 — Water 16(2):356",

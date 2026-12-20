@@ -84,6 +84,15 @@ export interface SourceRecord {
   url?: string;
   evidence?: EvidenceTier;
   crop?: string;
+  /* ---- ربط الهوية: الوثيقة مربوطة بالملف والبصمة، مش برقم ----
+     libId/libFile/libSha256 من docs/library-manifest.csv (البادئة LIB-).
+     libStatus: BOUND = في المانيفست · NO_LIB_COPY = وثيقة مش في المكتبة ·
+     INTERNAL = إنتاج داخلي للمكتبة، مالوش وثيقة خارجية. */
+  libId?: string;
+  libFile?: string;
+  libSha256?: string;
+  libStatus?: "BOUND" | "NO_LIB_COPY" | "INTERNAL";
+  internal?: boolean;
 }
 
 export interface Track {
