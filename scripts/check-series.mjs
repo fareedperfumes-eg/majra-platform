@@ -481,7 +481,14 @@ for (const s of seasons) {
     const GIVEN_DECL = /(معطيات اختيار|معطى اختيار|توضيحي|مش قيمة تصميم|ليست قيمة تصميم|حدود الدرس|افتراض توضيحي|معطيات المثال)/;
     // إعلان الصف نفسه للأمثلة اللي من عندنا — مش إعلان على مستوى الحلقة.
     const OWN_ROW = /(من عندنا|من إعدادنا|مثالنا|من تأليفنا|أرقامنا)/;
+    // إعلان الصف نفسه لـ given في الحلقات متعددة المصادر.
+    const GIVEN_ROW = /(معطى اختياري|معطيات اختيار|توضيحي|مش قيمة تصميم|افتراض توضيحي|في المثال)/;
     const hasSteps = /[=×÷]/.test(epText);
+    // مصادر الحلقة: أكواد المادة + أكواد src في الصفوف. أكتر من واحد = حلقة متعددة المصادر.
+    const epCodes = new Set();
+    for (const m of (ep.material ?? [])) { const c = String(m?.n ?? "").trim(); if (c) epCodes.add(c); }
+    for (const x of numbers) for (const c of String(x.src || "").matchAll(/(?:كود|SRC[-/])\s*(\d+)/g)) epCodes.add(c[1]);
+    const multiSourceEp = epCodes.size > 1;
     let srcRows = 0;
     for (const x of numbers) {
       const xType = x.type || (x.src || x.external_source ? "source" : null);
@@ -489,6 +496,11 @@ for (const s of seasons) {
       if (xType === "given") {
         ok(!!x.what, `${tag}: صف given ${x.v} بلا شرح`);
         ok(GIVEN_DECL.test(epText), `${tag}: صف given ${x.v} بلا سطر إعلان في الحلقة (معطيات اختيار توضيحي مش قيمة تصميم)`);
+        // ٢٠ ديسمبر ٢٠٢٦: حلقة بأكتر من مصدر ممنوع فيها إعلان given على مستوى الحلقة —
+        // الإعلان الواحد بيخلي صفوف من مصادر مختلفة تتكلم بصوت واحد. الإعلان يتقفل على الصف.
+        if (multiSourceEp) {
+          ok(GIVEN_ROW.test(String(x.what || "")), `${tag}: صف given ${x.v} في حلقة متعددة المصادر — الشرح لازم يحمل إعلانه في الصف نفسه`);
+        }
         continue;
       }
       if (xType === "derived") {
