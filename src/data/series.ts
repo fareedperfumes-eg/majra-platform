@@ -27,7 +27,7 @@ export type EpisodeSource = {
   label: string; register: string; title: string; author: string; year: string;
   libId: string; libFile: string; libSha256: string;
   status: "BOUND" | "NO_LIB_COPY" | "INTERNAL" | "REGISTERED" | "UNRESOLVED" | "UNKNOWN" | string;
-  pages: string[]; free: string; mismatch: boolean;
+  pages: string[]; free: string; binding: "match" | "mismatch" | "not_comparable" | "unresolved"; mismatch: boolean;
 };
 export type EpisodeRule = { rule: string; src: string; phrasing?: "own"; basis?: string };
 export type ScriptScene = { n: number; dur: number; vo: string; screen: string };
@@ -549,6 +549,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE Contractor's Guide to Contract Administration (Sacramento District، يوليو 2002)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -948,6 +949,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-1-1005 (1 يناير 2007)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -2212,6 +2214,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-6",
+            "binding": "not_comparable",
             "mismatch": false
           }
         ],
@@ -3118,6 +3121,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-2",
+            "binding": "not_comparable",
             "mismatch": false
           }
         ],
@@ -3528,6 +3532,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "UFGS 03 30 00 «Cast-In-Place Concrete» (NAVFAC، إصدار نوفمبر 2026)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -4295,6 +4300,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USBR Joint Spacing for Concrete Structures (2016)",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -4309,6 +4315,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USBR Concrete Manual (الطبعة الثامنة)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -4726,6 +4733,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023)",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -4740,6 +4748,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USBR «Design of Small Dams» (ط3)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -5476,6 +5485,7 @@ export const seasons: Season[] = [
               "26"
             ],
             "free": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021)",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -5490,6 +5500,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "NRCS «National Engineering Handbook» Part 634 «Hydraulics»",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -5504,6 +5515,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE TM 5-818-4 «Backfill for Subsurface Structures» (يونيو 1983)",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -5522,6 +5534,7 @@ export const seasons: Season[] = [
               "35"
             ],
             "free": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -6925,6 +6938,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "FAO Irrigation Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -7304,6 +7318,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "EM 1110-2-3102 «General Principles of Pumping Station Design and Layout»",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -7318,6 +7333,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "EM 1110-2-3105 «Mechanical and Electrical Design of Pumping Stations»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -7782,6 +7798,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures»",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -7796,6 +7813,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE «Contractor's Guide to Contract Administration» (2002)",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -7810,6 +7828,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "FHWA «Construction Program Management and Inspection Guide» (2004)",
+            "binding": "not_comparable",
             "mismatch": false
           }
         ],
@@ -8177,6 +8196,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "NRCS NEH Part 645",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -9015,6 +9035,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021)",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -9029,6 +9050,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "Contractor's Guide to Contract Administration، الفصل 2، Page 2-15",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -9043,6 +9065,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "المواصفات الفنية",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -9059,6 +9082,7 @@ export const seasons: Season[] = [
               "31"
             ],
             "free": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -9412,6 +9436,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -10123,6 +10148,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -10528,6 +10554,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -10928,6 +10955,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -11330,6 +11358,7 @@ export const seasons: Season[] = [
               "83"
             ],
             "free": "NYSDOT Oracle Primavera P6 CPM User Guide (2017، 220 ص)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -11753,6 +11782,7 @@ export const seasons: Season[] = [
               "6"
             ],
             "free": "UFC 3-740-05 Handbook: Construction Cost Estimating (8 نوفمبر 2010، تغيير 2 أبريل 2020، 124 ص)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -12168,6 +12198,7 @@ export const seasons: Season[] = [
               "12"
             ],
             "free": "FAO Irrigation Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -12548,6 +12579,7 @@ export const seasons: Season[] = [
               "21"
             ],
             "free": "OSHA 2202 Construction Industry Digest (2015، 80 ص)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -12926,6 +12958,7 @@ export const seasons: Season[] = [
               "505"
             ],
             "free": "USBR Design of Small Dams (ط3)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -13361,7 +13394,8 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "FHWA «Construction Program Management and Inspection Guide»",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -13934,6 +13968,7 @@ export const seasons: Season[] = [
               "688"
             ],
             "free": "OpenStax University Physics Vol. 1",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -13948,6 +13983,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "King",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -14401,6 +14437,7 @@ export const seasons: Season[] = [
               "724"
             ],
             "free": "OpenStax University Physics Vol. 1",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -14417,6 +14454,7 @@ export const seasons: Season[] = [
               "26"
             ],
             "free": "USBR Engineering Monograph No. 41",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -14433,6 +14471,7 @@ export const seasons: Season[] = [
               "4"
             ],
             "free": "NACA TM 1218",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -14960,6 +14999,7 @@ export const seasons: Season[] = [
               "413"
             ],
             "free": "OpenStax College Physics",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -14976,6 +15016,7 @@ export const seasons: Season[] = [
               "724"
             ],
             "free": "OpenStax University Physics Vol. 1",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -15366,6 +15407,7 @@ export const seasons: Season[] = [
               "701"
             ],
             "free": "OpenStax University Physics Vol. 1",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -15747,6 +15789,7 @@ export const seasons: Season[] = [
               "14"
             ],
             "free": "King",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -16174,6 +16217,7 @@ export const seasons: Season[] = [
               "689"
             ],
             "free": "OpenStax University Physics Vol. 1",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -16191,6 +16235,7 @@ export const seasons: Season[] = [
               "45"
             ],
             "free": "NAVPERS 10788-B Principles of Naval Engineering",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -16541,6 +16586,7 @@ export const seasons: Season[] = [
               "713"
             ],
             "free": "OpenStax University Physics Vol. 1",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -16933,6 +16979,7 @@ export const seasons: Season[] = [
               "724"
             ],
             "free": "OpenStax University Physics Vol. 1",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -17272,6 +17319,7 @@ export const seasons: Season[] = [
               "49"
             ],
             "free": "Continuum Mechanics",
+            "binding": "mismatch",
             "mismatch": true
           }
         ],
@@ -17588,6 +17636,7 @@ export const seasons: Season[] = [
               "12"
             ],
             "free": "Basics of Fluid Dynamics (Worku 2021)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -17929,6 +17978,7 @@ export const seasons: Season[] = [
               "72"
             ],
             "free": "Applied Fluid Mechanics Lab Manual (UT Arlington)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -18270,6 +18320,7 @@ export const seasons: Season[] = [
               "690"
             ],
             "free": "OpenStax University Physics Vol. 1",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -18561,6 +18612,7 @@ export const seasons: Season[] = [
               "713"
             ],
             "free": "OpenStax University Physics Vol. 1",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -18879,6 +18931,7 @@ export const seasons: Season[] = [
               "22"
             ],
             "free": "OpenStax University Physics Vol. 1",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -19223,7 +19276,8 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "مثال بمعطيات من عندنا",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           },
           {
             "label": "LIB-202",
@@ -19237,6 +19291,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "OpenStax University Physics Vol. 1",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -19251,6 +19306,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USBR Engineering Monograph No. 41",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -19560,6 +19616,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "Rein",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -19574,6 +19631,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "OpenStax University Physics Vol. 1",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -20844,6 +20902,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -21336,6 +21395,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -22434,7 +22494,8 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "المجلد: NRCS National Engineering Handbook, Title 210",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -22938,7 +22999,8 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "المجلد: TM 3-34.70/MCRP 3-17.7E",
-            "mismatch": false
+            "binding": "mismatch",
+            "mismatch": true
           }
         ],
         "rules": [
@@ -23497,7 +23559,8 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "المجلد: NRCS National Engineering Handbook, Title 210",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -23967,7 +24030,8 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "المجلد: NRCS National Engineering Handbook, Title 210",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -24381,7 +24445,8 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "المجلد: NRCS National Engineering Handbook, Title 210",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -24857,6 +24922,7 @@ export const seasons: Season[] = [
               "26"
             ],
             "free": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -25401,6 +25467,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -25873,6 +25940,7 @@ export const seasons: Season[] = [
               "133"
             ],
             "free": "HEC-RAS Hydraulic Reference Manual 6.6",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -25887,6 +25955,7 @@ export const seasons: Season[] = [
             "status": "REGISTERED",
             "pages": [],
             "free": "FAO Training manual no. 7 «CANALS»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -26321,6 +26390,7 @@ export const seasons: Season[] = [
             "status": "REGISTERED",
             "pages": [],
             "free": "FAO Training manual no. 7 «CANALS»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -26936,6 +27006,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "HEC-RAS Hydraulic Reference Manual 6.6",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -26950,6 +27021,7 @@ export const seasons: Season[] = [
             "status": "REGISTERED",
             "pages": [],
             "free": "FAO Training manual no. 7 «CANALS»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -27505,6 +27577,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "HEC-RAS Hydraulic Reference Manual 6.6",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -27519,7 +27592,8 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "FAO Irrigation and Drainage Paper 62",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           },
           {
             "label": "REG-900",
@@ -27533,6 +27607,7 @@ export const seasons: Season[] = [
             "status": "REGISTERED",
             "pages": [],
             "free": "FAO Training manual no. 7 «CANALS»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -28022,6 +28097,7 @@ export const seasons: Season[] = [
             "status": "REGISTERED",
             "pages": [],
             "free": "FAO Training manual no. 7 «CANALS»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -28606,6 +28682,7 @@ export const seasons: Season[] = [
             "status": "REGISTERED",
             "pages": [],
             "free": "FAO Training manual no. 7 «CANALS»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -29037,6 +29114,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49)",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -29051,6 +29129,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USBR Design of Small Canal Structures (1978) (كود 72)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -29457,6 +29536,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USBR Design of Small Canal Structures (1978) (كود 72)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -29855,6 +29935,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -30215,6 +30296,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -30533,6 +30615,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -30883,6 +30966,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -31258,6 +31342,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49)",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -31272,6 +31357,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USBR Design of Small Canal Structures (1978) (كود 72)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -31631,6 +31717,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USBR Design of Small Canal Structures (1978) (كود 72)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -32023,6 +32110,7 @@ export const seasons: Season[] = [
             "status": "REGISTERED",
             "pages": [],
             "free": "FAO Training manual no. 7 «CANALS» (كود 900)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -32470,6 +32558,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment»",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -32486,6 +32575,7 @@ export const seasons: Season[] = [
               "165"
             ],
             "free": "[197] USGS Water-Supply Paper 2254 «Study and Interpretation of the Chemical Characteristics of Natural Water» (Hem)",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -32502,6 +32592,7 @@ export const seasons: Season[] = [
               "5"
             ],
             "free": "[244] EPA «Equations Utilized In Conjunction With ISM02.3» (نوفمبر 2015)",
+            "binding": "unresolved",
             "mismatch": false
           }
         ],
@@ -32903,6 +32994,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -33364,6 +33456,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -33717,6 +33810,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -34067,6 +34161,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -34419,6 +34514,7 @@ export const seasons: Season[] = [
               "135"
             ],
             "free": "[239] EPA «Design Manual: Municipal Wastewater Disinfection» (EPA 625/1-86/021، أكتوبر 1986)",
+            "binding": "unresolved",
             "mismatch": false
           },
           {
@@ -34433,6 +34529,7 @@ export const seasons: Season[] = [
             "status": "UNRESOLVED",
             "pages": [],
             "free": "[240] EPA «Wastewater Technology Fact Sheet: Disinfection for Small Systems» (EPA 832-F-03-024)",
+            "binding": "unresolved",
             "mismatch": false
           }
         ],
@@ -34772,6 +34869,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -35151,6 +35249,7 @@ export const seasons: Season[] = [
               "8"
             ],
             "free": "[149] UFC 3-240-02 Domestic Wastewater Treatment (1 November 2012)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -35599,6 +35698,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -36060,6 +36160,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -36471,6 +36572,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -36894,6 +36996,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -37399,6 +37502,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -37881,6 +37985,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -38408,6 +38513,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -39033,6 +39139,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "[232] EPA 832-F-00-017 «Wastewater Technology Fact Sheet",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -39047,6 +39154,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "[233] EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -39748,6 +39856,7 @@ export const seasons: Season[] = [
             "status": "UNRESOLVED",
             "pages": [],
             "free": "[235] EPA 932-F-99-073 «Wastewater Technology Fact Sheet",
+            "binding": "unresolved",
             "mismatch": false
           },
           {
@@ -39767,6 +39876,7 @@ export const seasons: Season[] = [
               "7"
             ],
             "free": "[236] EPA 832-F-00-038 «Wastewater Management Fact Sheet",
+            "binding": "unresolved",
             "mismatch": false
           },
           {
@@ -39781,6 +39891,7 @@ export const seasons: Season[] = [
             "status": "UNRESOLVED",
             "pages": [],
             "free": "[238] EPA 832-R-08-009 «Municipal Nutrient Removal Technologies Reference Document» (September 2008)",
+            "binding": "unresolved",
             "mismatch": false
           }
         ],
@@ -40249,6 +40360,7 @@ export const seasons: Season[] = [
             "status": "UNRESOLVED",
             "pages": [],
             "free": "[238] EPA 832-R-08-009 «Municipal Nutrient Removal Technologies Reference Document» (September 2008)",
+            "binding": "unresolved",
             "mismatch": false
           }
         ],
@@ -40707,6 +40819,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -41246,6 +41359,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -48946,7 +49060,8 @@ export const seasons: Season[] = [
               "26"
             ],
             "free": "مجلد HEC-22 4th ed",
-            "mismatch": true
+            "binding": "match",
+            "mismatch": false
           }
         ],
         "rules": [],
@@ -49242,6 +49357,7 @@ export const seasons: Season[] = [
               "470"
             ],
             "free": "مجلد HEC-HMS 4.12 User's Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -49537,6 +49653,7 @@ export const seasons: Season[] = [
               "80"
             ],
             "free": "مجلد USGS TM 4-A3",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -49903,7 +50020,8 @@ export const seasons: Season[] = [
               "28"
             ],
             "free": "مجلد HEC-22 4th ed",
-            "mismatch": true
+            "binding": "match",
+            "mismatch": false
           },
           {
             "label": "LIB-48",
@@ -49919,6 +50037,7 @@ export const seasons: Season[] = [
               "366"
             ],
             "free": "مجلد HEC-HMS 4.12 User's Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -50249,6 +50368,7 @@ export const seasons: Season[] = [
               "366"
             ],
             "free": "مجلد HEC-HMS 4.12 User's Manual",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -50263,6 +50383,7 @@ export const seasons: Season[] = [
             "status": "REGISTERED",
             "pages": [],
             "free": "HEC-HMS Technical Reference Manual (CPD-74B)",
+            "binding": "mismatch",
             "mismatch": true
           }
         ],
@@ -50686,6 +50807,7 @@ export const seasons: Season[] = [
               "394"
             ],
             "free": "مجلد HEC-HMS 4.12 User's Manual",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -50700,6 +50822,7 @@ export const seasons: Season[] = [
             "status": "REGISTERED",
             "pages": [],
             "free": "HEC-HMS Technical Reference Manual (CPD-74B)",
+            "binding": "mismatch",
             "mismatch": true
           }
         ],
@@ -50997,7 +51120,8 @@ export const seasons: Season[] = [
               "90"
             ],
             "free": "مجلد HEC-22 4th ed",
-            "mismatch": true
+            "binding": "match",
+            "mismatch": false
           }
         ],
         "rules": [],
@@ -51314,6 +51438,7 @@ export const seasons: Season[] = [
               "80"
             ],
             "free": "مجلد USGS TM 4-A3",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -51648,6 +51773,7 @@ export const seasons: Season[] = [
               "72"
             ],
             "free": "مجلد USGS TM 4-A3",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -51978,6 +52104,7 @@ export const seasons: Season[] = [
               "290"
             ],
             "free": "HEC-HMS 4.12 User's Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -52370,6 +52497,7 @@ export const seasons: Season[] = [
               "394"
             ],
             "free": "HEC-HMS 4.12 User's Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -52739,6 +52867,7 @@ export const seasons: Season[] = [
               "33"
             ],
             "free": "HEC-RAS 6.6 Hydraulic Reference Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -53138,6 +53267,7 @@ export const seasons: Season[] = [
               "210"
             ],
             "free": "HEC-RAS 2D 6.6 User's Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -53420,6 +53550,7 @@ export const seasons: Season[] = [
               "241"
             ],
             "free": "HEC-RAS 2D 6.6 User's Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -53785,6 +53916,7 @@ export const seasons: Season[] = [
               "58"
             ],
             "free": "مجلد USGS TM 4-A3",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -54394,7 +54526,8 @@ export const seasons: Season[] = [
               "27"
             ],
             "free": "مجلد HEC-22 4th ed",
-            "mismatch": true
+            "binding": "match",
+            "mismatch": false
           }
         ],
         "rules": [],
@@ -54783,6 +54916,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "مجلد FHWA HEC-23",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -54799,6 +54933,7 @@ export const seasons: Season[] = [
               "355"
             ],
             "free": "مجلد HEC-RAS Ref",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -55052,7 +55187,8 @@ export const seasons: Season[] = [
               "76"
             ],
             "free": "مجلد الهيدرولوجيا والموارد المائية",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           }
         ],
         "rules": [],
@@ -55305,7 +55441,8 @@ export const seasons: Season[] = [
               "3"
             ],
             "free": "مجلد الهيدرولوجيا والموارد المائية",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           }
         ],
         "rules": [],
@@ -55554,7 +55691,8 @@ export const seasons: Season[] = [
               "3"
             ],
             "free": "مجلد الهيدرولوجيا والموارد المائية",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           }
         ],
         "rules": [],
@@ -55791,7 +55929,8 @@ export const seasons: Season[] = [
               "3"
             ],
             "free": "مجلد الهيدرولوجيا والموارد المائية",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           }
         ],
         "rules": [],
@@ -56055,7 +56194,8 @@ export const seasons: Season[] = [
               "3"
             ],
             "free": "مجلد الهيدرولوجيا والموارد المائية",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           }
         ],
         "rules": [],
@@ -56325,7 +56465,8 @@ export const seasons: Season[] = [
               "8"
             ],
             "free": "مجلد الهيدرولوجيا والموارد المائية",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           }
         ],
         "rules": [],
@@ -56844,7 +56985,8 @@ export const seasons: Season[] = [
               "3"
             ],
             "free": "مجلد الهيدرولوجيا والموارد المائية",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           }
         ],
         "rules": [],
@@ -57160,7 +57302,8 @@ export const seasons: Season[] = [
               "76"
             ],
             "free": "مجلد الهيدرولوجيا والموارد المائية",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           },
           {
             "label": "LIB-272",
@@ -57176,7 +57319,8 @@ export const seasons: Season[] = [
               "68"
             ],
             "free": "مجلد الهيدرولوجيا والموارد المائية",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           }
         ],
         "rules": [],
@@ -60100,6 +60244,7 @@ export const seasons: Season[] = [
               "20"
             ],
             "free": "SRC-170 · FAO Irrigation Manual Module 5 (Irrigation Pumping Plant, 2001)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -60890,6 +61035,7 @@ export const seasons: Season[] = [
               "20"
             ],
             "free": "SRC-170 · FAO Irrigation Manual Module 5 (Irrigation Pumping Plant, 2001)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -63783,6 +63929,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "FAO Irrigation Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -64584,6 +64731,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "FAO Irrigation Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -65300,6 +65448,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "FAO Irrigation Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -66155,6 +66304,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USDA NRCS NEH 630",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -66633,6 +66783,7 @@ export const seasons: Season[] = [
               "99"
             ],
             "free": "FAO Irrigation Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -67108,6 +67259,7 @@ export const seasons: Season[] = [
               "26"
             ],
             "free": "FAO Irrigation Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -67788,6 +67940,7 @@ export const seasons: Season[] = [
               "18"
             ],
             "free": "FAO Irrigation Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -68438,6 +68591,7 @@ export const seasons: Season[] = [
               "9"
             ],
             "free": "FAO Irrigation Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -69101,6 +69255,7 @@ export const seasons: Season[] = [
               "8"
             ],
             "free": "FAO Irrigation Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -69555,6 +69710,7 @@ export const seasons: Season[] = [
               "32"
             ],
             "free": "FAO Irrigation Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -70094,6 +70250,7 @@ export const seasons: Season[] = [
               "9"
             ],
             "free": "FAO Irrigation and Drainage Paper 29 «Water quality for agriculture» (Ayers & Westcot)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -70683,6 +70840,7 @@ export const seasons: Season[] = [
               "40"
             ],
             "free": "FAO Irrigation Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -71482,6 +71640,7 @@ export const seasons: Season[] = [
               "26"
             ],
             "free": "FAO Irrigation Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -72143,6 +72302,7 @@ export const seasons: Season[] = [
               "148"
             ],
             "free": "FAO Irrigation Manual",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -72161,6 +72321,7 @@ export const seasons: Season[] = [
               "60"
             ],
             "free": "FAO Irrigation Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -72656,6 +72817,7 @@ export const seasons: Season[] = [
               "59"
             ],
             "free": "FAO Irrigation Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -73327,6 +73489,7 @@ export const seasons: Season[] = [
               "103"
             ],
             "free": "USBR Technical Review Report «Weather- and Soil Moisture-Based Landscape Irrigation Scheduling Devices», 6th Edition, Dec 2018",
+            "binding": "unresolved",
             "mismatch": false
           },
           {
@@ -73346,6 +73509,7 @@ export const seasons: Season[] = [
               "100"
             ],
             "free": "FAO Irrigation Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -74308,6 +74472,7 @@ export const seasons: Season[] = [
               "55"
             ],
             "free": "FAO Irrigation Manual",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -74327,6 +74492,7 @@ export const seasons: Season[] = [
               "136"
             ],
             "free": "FAO Irrigation Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -75721,6 +75887,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -76152,6 +76319,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -78812,7 +78980,8 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133)",
-            "mismatch": true
+            "binding": "match",
+            "mismatch": false
           }
         ],
         "rules": [],
@@ -79134,7 +79303,8 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133)",
-            "mismatch": true
+            "binding": "match",
+            "mismatch": false
           }
         ],
         "rules": [],
@@ -79472,7 +79642,8 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133)",
-            "mismatch": true
+            "binding": "match",
+            "mismatch": false
           }
         ],
         "rules": [],
@@ -79750,7 +79921,8 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133)",
-            "mismatch": true
+            "binding": "match",
+            "mismatch": false
           }
         ],
         "rules": [],
@@ -80027,7 +80199,8 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133)",
-            "mismatch": true
+            "binding": "match",
+            "mismatch": false
           }
         ],
         "rules": [],
@@ -80550,6 +80723,7 @@ export const seasons: Season[] = [
               "33"
             ],
             "free": "USBR Drainage Manual (1993 SI)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -80906,6 +81080,7 @@ export const seasons: Season[] = [
               "6"
             ],
             "free": "USBR Drainage Manual (1993 SI)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -81275,6 +81450,7 @@ export const seasons: Season[] = [
               "190"
             ],
             "free": "USBR Drainage Manual (1993 SI)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -81676,6 +81852,7 @@ export const seasons: Season[] = [
               "204"
             ],
             "free": "USBR Drainage Manual (1993 SI)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -81988,6 +82165,7 @@ export const seasons: Season[] = [
               "154"
             ],
             "free": "USBR Drainage Manual (1993 SI)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -82479,6 +82657,7 @@ export const seasons: Season[] = [
               "95"
             ],
             "free": "USBR Drainage Manual (1993 SI)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -82846,6 +83025,7 @@ export const seasons: Season[] = [
               "155"
             ],
             "free": "USBR Drainage Manual (1993 SI)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -83262,6 +83442,7 @@ export const seasons: Season[] = [
               "272"
             ],
             "free": "USBR Drainage Manual (1993 SI)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -83774,6 +83955,7 @@ export const seasons: Season[] = [
               "237"
             ],
             "free": "USBR Drainage Manual (1993 SI)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -84275,6 +84457,7 @@ export const seasons: Season[] = [
               "200"
             ],
             "free": "USBR Drainage Manual (1993 SI)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -84852,6 +85035,7 @@ export const seasons: Season[] = [
               "244"
             ],
             "free": "USBR Drainage Manual (1993 SI)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -85453,6 +85637,7 @@ export const seasons: Season[] = [
               "97"
             ],
             "free": "FAO IDP 62",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -85867,6 +86052,7 @@ export const seasons: Season[] = [
               "37"
             ],
             "free": "USBR Drainage Manual (1993 SI)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -86378,6 +86564,7 @@ export const seasons: Season[] = [
               "226"
             ],
             "free": "USBR Drainage Manual (1993 SI)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -86768,6 +86955,7 @@ export const seasons: Season[] = [
               "269"
             ],
             "free": "USBR Drainage Manual (1993 SI)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -94655,6 +94843,7 @@ export const seasons: Season[] = [
               "10"
             ],
             "free": "USBR",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -94669,6 +94858,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "FAO Irrigation and Drainage Paper 26",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -95318,6 +95508,7 @@ export const seasons: Season[] = [
               "55"
             ],
             "free": "USBR",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -95901,6 +96092,7 @@ export const seasons: Season[] = [
               "118"
             ],
             "free": "USBR",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -96304,6 +96496,7 @@ export const seasons: Season[] = [
               "209"
             ],
             "free": "USBR",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -96813,6 +97006,7 @@ export const seasons: Season[] = [
               "360"
             ],
             "free": "USBR",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -97342,6 +97536,7 @@ export const seasons: Season[] = [
               "387"
             ],
             "free": "USBR",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -97772,6 +97967,7 @@ export const seasons: Season[] = [
               "27"
             ],
             "free": "USBR",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -98233,6 +98429,7 @@ export const seasons: Season[] = [
               "304"
             ],
             "free": "USBR",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -98686,6 +98883,7 @@ export const seasons: Season[] = [
               "269"
             ],
             "free": "FAO Irrigation and Drainage Paper 26",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -99143,6 +99341,7 @@ export const seasons: Season[] = [
               "353"
             ],
             "free": "USBR",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -99692,6 +99891,7 @@ export const seasons: Season[] = [
               "343"
             ],
             "free": "USBR",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -100241,6 +100441,7 @@ export const seasons: Season[] = [
               "44"
             ],
             "free": "FAO 26 Small Hydraulic Structures",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -100815,6 +101016,7 @@ export const seasons: Season[] = [
               "246"
             ],
             "free": "USBR",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -101239,6 +101441,7 @@ export const seasons: Season[] = [
               "58"
             ],
             "free": "FAO 26 Small Hydraulic Structures",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -101756,6 +101959,7 @@ export const seasons: Season[] = [
               "22"
             ],
             "free": "USBR",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -102158,6 +102362,7 @@ export const seasons: Season[] = [
             "status": "REGISTERED",
             "pages": [],
             "free": "NPTEL / IIT Kharagpur",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -102817,6 +103022,7 @@ export const seasons: Season[] = [
               "182"
             ],
             "free": "USBR",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -103271,6 +103477,7 @@ export const seasons: Season[] = [
               "362"
             ],
             "free": "USBR",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -103937,6 +104144,7 @@ export const seasons: Season[] = [
               "346"
             ],
             "free": "USBR",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -104410,6 +104618,7 @@ export const seasons: Season[] = [
               "71"
             ],
             "free": "USBR",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -105108,6 +105317,7 @@ export const seasons: Season[] = [
               "80"
             ],
             "free": "USBR",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -105684,6 +105894,7 @@ export const seasons: Season[] = [
               "657"
             ],
             "free": "USBR",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -106251,6 +106462,7 @@ export const seasons: Season[] = [
               "518"
             ],
             "free": "USBR",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -106600,6 +106812,7 @@ export const seasons: Season[] = [
               "20"
             ],
             "free": "Stitz-Zeager",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -107033,6 +107246,7 @@ export const seasons: Season[] = [
               "216"
             ],
             "free": "Stitz-Zeager",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -107389,6 +107603,7 @@ export const seasons: Season[] = [
             "status": "REGISTERED",
             "pages": [],
             "free": "MIT OCW 2.00AJ · «Exploring Earth, Sea & Space: FUNdaMENTALs of Design",
+            "binding": "mismatch",
             "mismatch": true
           }
         ],
@@ -107826,6 +108041,7 @@ export const seasons: Season[] = [
               "164"
             ],
             "free": "Stitz-Zeager",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -108268,6 +108484,7 @@ export const seasons: Season[] = [
               "910"
             ],
             "free": "Stitz-Zeager",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -108708,6 +108925,7 @@ export const seasons: Season[] = [
               "121"
             ],
             "free": "Stitz-Zeager",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -109104,6 +109322,7 @@ export const seasons: Season[] = [
             "status": "REGISTERED",
             "pages": [],
             "free": "Paul's Online Math Notes",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -109464,6 +109683,7 @@ export const seasons: Season[] = [
             "status": "REGISTERED",
             "pages": [],
             "free": "Paul's Online Math Notes",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -109839,7 +110059,8 @@ export const seasons: Season[] = [
             "status": "REGISTERED",
             "pages": [],
             "free": "مثال من عندنا",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -110231,6 +110452,7 @@ export const seasons: Season[] = [
               "585"
             ],
             "free": "Stitz-Zeager",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -110593,6 +110815,7 @@ export const seasons: Season[] = [
             "status": "REGISTERED",
             "pages": [],
             "free": "Paul's Online Math Notes",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -111007,6 +111230,7 @@ export const seasons: Season[] = [
               "228"
             ],
             "free": "OpenStax",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -111422,6 +111646,7 @@ export const seasons: Season[] = [
               "22"
             ],
             "free": "OpenStax",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -112181,6 +112406,7 @@ export const seasons: Season[] = [
               "32"
             ],
             "free": "OpenStax",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -112650,6 +112876,7 @@ export const seasons: Season[] = [
               "90"
             ],
             "free": "USBR",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -113279,6 +113506,7 @@ export const seasons: Season[] = [
               "729"
             ],
             "free": "OpenStax",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -113938,6 +114166,7 @@ export const seasons: Season[] = [
               "5-6"
             ],
             "free": "NAVEDTRA 14069",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -114410,6 +114639,7 @@ export const seasons: Season[] = [
               "10-27"
             ],
             "free": "NAVEDTRA 14069",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -114927,6 +115157,7 @@ export const seasons: Season[] = [
               "7-14"
             ],
             "free": "NAVEDTRA 14337",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -115334,7 +115565,8 @@ export const seasons: Season[] = [
               "1.4"
             ],
             "free": "World Bank",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -115738,6 +115970,7 @@ export const seasons: Season[] = [
               "266"
             ],
             "free": "OpenStax",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -116168,6 +116401,7 @@ export const seasons: Season[] = [
               "83"
             ],
             "free": "Beginning Excel (eCampusOntario / Open Oregon, CC BY)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -116643,6 +116877,7 @@ export const seasons: Season[] = [
               "282"
             ],
             "free": "TPW: Technical and Professional Writing",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -116659,6 +116894,7 @@ export const seasons: Season[] = [
               "3-11"
             ],
             "free": "NAVEDTRA 14069 Engineering Aid 3",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -116676,6 +116912,7 @@ export const seasons: Season[] = [
               "61"
             ],
             "free": "Hem 1985",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -117278,6 +117515,7 @@ export const seasons: Season[] = [
               "4"
             ],
             "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -117638,6 +117876,7 @@ export const seasons: Season[] = [
               "130"
             ],
             "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -118168,6 +118407,7 @@ export const seasons: Season[] = [
               "13"
             ],
             "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -118187,6 +118427,7 @@ export const seasons: Season[] = [
               "69"
             ],
             "free": "مادة 78 «USBR Drainage Manual»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -118774,6 +119015,7 @@ export const seasons: Season[] = [
               "15"
             ],
             "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -119312,6 +119554,7 @@ export const seasons: Season[] = [
               "21"
             ],
             "free": "مادة 78 «USBR Drainage Manual»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -119867,6 +120110,7 @@ export const seasons: Season[] = [
               "11"
             ],
             "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -120543,6 +120787,7 @@ export const seasons: Season[] = [
               "56"
             ],
             "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -121132,6 +121377,7 @@ export const seasons: Season[] = [
               "68"
             ],
             "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -121631,6 +121877,7 @@ export const seasons: Season[] = [
               "91"
             ],
             "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -122176,6 +122423,7 @@ export const seasons: Season[] = [
               "92"
             ],
             "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -122766,6 +123014,7 @@ export const seasons: Season[] = [
               "47"
             ],
             "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -123458,6 +123707,7 @@ export const seasons: Season[] = [
               "56"
             ],
             "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -123993,6 +124243,7 @@ export const seasons: Season[] = [
               "35"
             ],
             "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -124376,6 +124627,7 @@ export const seasons: Season[] = [
               "54"
             ],
             "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -124732,6 +124984,7 @@ export const seasons: Season[] = [
               "31"
             ],
             "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -125251,6 +125504,7 @@ export const seasons: Season[] = [
               "121"
             ],
             "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -125671,6 +125925,7 @@ export const seasons: Season[] = [
               "32"
             ],
             "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -126125,6 +126380,7 @@ export const seasons: Season[] = [
               "23"
             ],
             "free": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -126495,6 +126751,7 @@ export const seasons: Season[] = [
               "54"
             ],
             "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -126886,6 +127143,7 @@ export const seasons: Season[] = [
               "52"
             ],
             "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -127219,6 +127477,7 @@ export const seasons: Season[] = [
               "55"
             ],
             "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -127589,6 +127848,7 @@ export const seasons: Season[] = [
               "45"
             ],
             "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -127960,6 +128220,7 @@ export const seasons: Season[] = [
               "61"
             ],
             "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -128421,6 +128682,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE «Contractor's Guide to Contract Administration» (2002)",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -128439,6 +128701,7 @@ export const seasons: Season[] = [
               "66"
             ],
             "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -128814,6 +129077,7 @@ export const seasons: Season[] = [
               "61"
             ],
             "free": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -129226,6 +129490,7 @@ export const seasons: Season[] = [
               "287"
             ],
             "free": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -129619,6 +129884,7 @@ export const seasons: Season[] = [
               "2"
             ],
             "free": "SRC-135 · USBR Design of Arch Dams (1977)",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -129633,6 +129899,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "SRC-93 · USACE EM 1110-2-2200 Gravity Dam Design (1995)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -129980,6 +130247,7 @@ export const seasons: Season[] = [
               "71"
             ],
             "free": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -130389,6 +130657,7 @@ export const seasons: Season[] = [
               "31"
             ],
             "free": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -130740,6 +131009,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "SRC-165 · USBR ACAP85",
+            "binding": "not_comparable",
             "mismatch": false
           }
         ],
@@ -131078,6 +131348,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "SRC-74 · USBR Design of Small Dams",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -131410,6 +131681,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "SRC-74 · USBR Design of Small Dams",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -131797,6 +132069,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "SRC-74 · USBR Design of Small Dams",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -132231,6 +132504,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "SRC-93 · USACE EM 1110-2-2200 (Gravity Dam Design)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -132607,6 +132881,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "SRC-74 · USBR Design of Small Dams",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -132952,6 +133227,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "SRC-74 · USBR Design of Small Dams",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -133385,6 +133661,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "SRC-156 · USBR Embankment Dam Instrumentation Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -133810,6 +134087,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -134211,6 +134489,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "SRC-107 · USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -134585,6 +134864,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "SRC-223 · USACE EP 1110-2-13 Dam Safety Preparedness (28 Jun 1996)",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -134599,6 +134879,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "SRC-229 · USBR Design Standards No. 13",
+            "binding": "not_comparable",
             "mismatch": false
           }
         ],
@@ -135063,6 +135344,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "SRC-162 · Michigan EGLE",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -135478,6 +135760,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-1100 (CEM)",
+            "binding": "mismatch",
             "mismatch": true
           }
         ],
@@ -135850,6 +136133,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-1100 (CEM)",
+            "binding": "mismatch",
             "mismatch": true
           }
         ],
@@ -136225,6 +136509,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-1100 (CEM)",
+            "binding": "mismatch",
             "mismatch": true
           }
         ],
@@ -136580,6 +136865,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-1100 (CEM)",
+            "binding": "mismatch",
             "mismatch": true
           }
         ],
@@ -136995,6 +137281,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-1100 (CEM)",
+            "binding": "mismatch",
             "mismatch": true
           }
         ],
@@ -137334,6 +137621,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-1100 (CEM)",
+            "binding": "mismatch",
             "mismatch": true
           }
         ],
@@ -137680,6 +137968,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-1100 (CEM)",
+            "binding": "mismatch",
             "mismatch": true
           }
         ],
@@ -138064,6 +138353,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-1100 (CEM)",
+            "binding": "mismatch",
             "mismatch": true
           }
         ],
@@ -138438,6 +138728,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-1100 (CEM)",
+            "binding": "mismatch",
             "mismatch": true
           }
         ],
@@ -138779,6 +139070,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-1100 (CEM)",
+            "binding": "mismatch",
             "mismatch": true
           }
         ],
@@ -139184,6 +139476,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-1100 (CEM)",
+            "binding": "mismatch",
             "mismatch": true
           }
         ],
@@ -139570,6 +139863,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-1100 (CEM)",
+            "binding": "mismatch",
             "mismatch": true
           }
         ],
@@ -139960,6 +140254,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-1100 (CEM)",
+            "binding": "mismatch",
             "mismatch": true
           }
         ],
@@ -140397,6 +140692,7 @@ export const seasons: Season[] = [
               "1309"
             ],
             "free": "IPCC AR6 WG1 (2021)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -140850,6 +141146,7 @@ export const seasons: Season[] = [
               "1316"
             ],
             "free": "IPCC AR6 WG1 (2021)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -141306,6 +141603,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "FHWA HDS-6 River Engineering for Highway Encroachments",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -141654,6 +141952,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "FHWA HEC-20 Stream Stability at Highway Structures",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -141990,6 +142289,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "FHWA HDS-6 River Engineering for Highway Encroachments",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -142301,6 +142601,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "FHWA HDS-6 River Engineering for Highway Encroachments",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -142806,6 +143107,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -143122,6 +143424,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -143439,6 +143742,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -143755,6 +144059,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "FHWA HDS-6 River Engineering for Highway Encroachments",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -144204,6 +144509,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -144564,6 +144870,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -144885,6 +145192,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "FHWA HDS-6 River Engineering for Highway Encroachments",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -145347,6 +145655,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "FHWA HDS-6 River Engineering for Highway Encroachments",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -145361,6 +145670,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -145832,6 +146142,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "FHWA HEC-20 Stream Stability at Highway Structures",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -146284,6 +146595,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -146749,6 +147061,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "FHWA HDS-6 River Engineering for Highway Encroachments",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -147242,6 +147555,7 @@ export const seasons: Season[] = [
               "84"
             ],
             "free": "USACE EM 1110-1-1905",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -147753,6 +148067,7 @@ export const seasons: Season[] = [
               "35"
             ],
             "free": "USACE EM 1110-1-1905",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -147767,6 +148082,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "NAVFAC DM 7.01",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -148276,6 +148592,7 @@ export const seasons: Season[] = [
               "124"
             ],
             "free": "USACE EM 1110-1-1905",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -148697,6 +149014,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "NAVFAC DM 7.01 Soil Mechanics (2020)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -149091,6 +149409,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "NAVFAC DM 7.01 Soil Mechanics (2020)",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -149107,6 +149426,7 @@ export const seasons: Season[] = [
               "217"
             ],
             "free": "USBR Design of Small Dams (3rd ed)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -149458,6 +149778,7 @@ export const seasons: Season[] = [
               "320"
             ],
             "free": "USBR Design of Small Dams (3rd ed, 1987)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -149808,6 +150129,7 @@ export const seasons: Season[] = [
               "146"
             ],
             "free": "USACE EM 1110-1-1905 (2025)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -150198,6 +150520,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-1902 (31 Oct 2003)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -150613,6 +150936,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-2504 (31 Mar 1994)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -150984,6 +151308,7 @@ export const seasons: Season[] = [
               "225"
             ],
             "free": "USBR Design of Small Dams (الطبعة التالتة، 1987)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -151429,6 +151754,7 @@ export const seasons: Season[] = [
               "220"
             ],
             "free": "USBR Design of Small Dams (3rd ed.)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -151810,6 +152136,7 @@ export const seasons: Season[] = [
               "4"
             ],
             "free": "Caltrans Geotechnical Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -152306,6 +152633,7 @@ export const seasons: Season[] = [
               "223"
             ],
             "free": "FHWA GEC 012 / NHI-16-009 (2016)",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -152323,6 +152651,7 @@ export const seasons: Season[] = [
               "104"
             ],
             "free": "USACE EM 1110-1-1905 (2025)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -152833,6 +153162,7 @@ export const seasons: Season[] = [
               "130"
             ],
             "free": "USACE EM 1110-1-1905 (2025)",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -152847,6 +153177,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-2504 (31 Mar 1994)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -153313,6 +153644,7 @@ export const seasons: Season[] = [
               "94"
             ],
             "free": "USACE EM 1110-2-2104 Strength Design for Reinforced Concrete Hydraulic Structures (2023)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -153738,6 +154070,7 @@ export const seasons: Season[] = [
               "35"
             ],
             "free": "USACE EM 1110-2-2104 Strength Design for Reinforced Concrete Hydraulic Structures (2023)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -154176,6 +154509,7 @@ export const seasons: Season[] = [
               "7"
             ],
             "free": "USACE EM 1110-2-2104 Strength Design for Reinforced Concrete Hydraulic Structures (2023)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -154753,6 +155087,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USBR Design of Small Dams (1973)",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -154771,6 +155106,7 @@ export const seasons: Season[] = [
               "22"
             ],
             "free": "USBR Joint Spacing for Concrete Structures (Technical Memorandum No. CGSL-8530-2016-13, 2016)",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -154785,6 +155121,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-2200 Gravity Dam Design (1995، 88 ص)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -155420,6 +155757,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USBR Design of Small Dams (1973)",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -155434,6 +155772,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USACE EM 1110-2-2200 (30 Jun 1995)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -155923,6 +156262,7 @@ export const seasons: Season[] = [
               "4"
             ],
             "free": "USACE EM 1110-2-2104 (1 نوفمبر 2023)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -156294,6 +156634,7 @@ export const seasons: Season[] = [
               "263"
             ],
             "free": "USACE EM 1110-1-1905 (31 يوليو 2025)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -156749,6 +157090,7 @@ export const seasons: Season[] = [
               "12"
             ],
             "free": "PY4E",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -157065,6 +157407,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "Beginning Excel (eCampusOntario, CC BY 4.0)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -157511,6 +157854,7 @@ export const seasons: Season[] = [
               "36"
             ],
             "free": "ERDC/ITL SR-24-3 «A/E/C CAD Standard R6.2» (2024)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -157956,6 +158300,7 @@ export const seasons: Season[] = [
               "9"
             ],
             "free": "ERDC/ITL SR-24-3",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -157970,6 +158315,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USDA NRCS NEH Part 645، الفصل 5 «Construction Surveying and Quantity Computations»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -158309,6 +158655,7 @@ export const seasons: Season[] = [
               "115"
             ],
             "free": "QGIS Desktop 3.44 User Guide",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -158635,6 +158982,7 @@ export const seasons: Season[] = [
               "63"
             ],
             "free": "HEC-HMS 4.12 User's Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -158947,6 +159295,7 @@ export const seasons: Season[] = [
               "62"
             ],
             "free": "HEC-RAS 6.6 Hydraulic Reference Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -159280,6 +159629,7 @@ export const seasons: Season[] = [
               "274"
             ],
             "free": "HEC-RAS 6.6 2D User's Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -159626,6 +159976,7 @@ export const seasons: Season[] = [
               "86"
             ],
             "free": "EPANET 2.2 User's Manual (EPA/600/R-20/133)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -159934,6 +160285,7 @@ export const seasons: Season[] = [
               "16"
             ],
             "free": "EPA SWMM 5.2 User's Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -160419,6 +160771,7 @@ export const seasons: Season[] = [
               "12"
             ],
             "free": "HY-8 Quick Start Guide (Aquaveo)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -160738,6 +161091,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "MODFLOW 6 User Guide (USGS)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -161174,6 +161528,7 @@ export const seasons: Season[] = [
               "19"
             ],
             "free": "EPANET 2.2 User's Manual (EPA/600/R-20/133)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -162048,6 +162403,7 @@ export const seasons: Season[] = [
               "4"
             ],
             "free": "VA BIM Manual «VA BIM STANDARD» (Rev. November 1, 2023)",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -162065,6 +162421,7 @@ export const seasons: Season[] = [
               "4"
             ],
             "free": "NISTIR 7796 «Model Based Engineering Standardization and Validation»",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -162085,6 +162442,7 @@ export const seasons: Season[] = [
               "5"
             ],
             "free": "NISTIR 7749 «Model Based Enterprise / Technical Data Package Summit Report»",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -162102,6 +162460,7 @@ export const seasons: Season[] = [
               "35"
             ],
             "free": "NIST AMS 100-10 «MBE PMI Validation and Conformance Testing Methods»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -162576,6 +162935,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "توثيق Python 3.15.2 الرسمي «csv",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -162877,7 +163237,8 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "توثيق SciPy v1.18.0 الرسمي",
-            "mismatch": true
+            "binding": "not_comparable",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -163308,6 +163669,7 @@ export const seasons: Season[] = [
               "25"
             ],
             "free": "HEC-HMS Technical Reference Manual (CPD-74B)",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -163324,6 +163686,7 @@ export const seasons: Season[] = [
               "161"
             ],
             "free": "EPA SWMM 5.2 User's Manual",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -163341,6 +163704,7 @@ export const seasons: Season[] = [
               "59"
             ],
             "free": "USGS TM 4-A3 «Statistical Methods in Water Resources»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -163673,6 +164037,7 @@ export const seasons: Season[] = [
               "61"
             ],
             "free": "HEC-RAS 6.6 Hydraulic Reference Manual",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -163689,6 +164054,7 @@ export const seasons: Season[] = [
               "270"
             ],
             "free": "HEC-RAS 6.6 2D User's Manual",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -163703,6 +164069,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USGS TM 6-A55 «MODFLOW 6 Groundwater Flow Model»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -164029,6 +164396,7 @@ export const seasons: Season[] = [
               "187"
             ],
             "free": "EPA SWMM 5.2 User's Manual",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -164045,6 +164413,7 @@ export const seasons: Season[] = [
               "747"
             ],
             "free": "QGIS Desktop 3.44 User Guide",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -164401,6 +164770,7 @@ export const seasons: Season[] = [
               "15"
             ],
             "free": "HEC-RAS 6.6 2D User's Manual",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -164419,6 +164789,7 @@ export const seasons: Season[] = [
               "653"
             ],
             "free": "QGIS Desktop 3.44 User Guide",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -164894,6 +165265,7 @@ export const seasons: Season[] = [
               "63"
             ],
             "free": "HEC-HMS 4.12 User's Manual",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -164912,6 +165284,7 @@ export const seasons: Season[] = [
               "159"
             ],
             "free": "EPA SWMM 5.2 User's Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -165311,6 +165684,7 @@ export const seasons: Season[] = [
               "274"
             ],
             "free": "HEC-RAS 6.6 2D User's Manual",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -165327,6 +165701,7 @@ export const seasons: Season[] = [
               "411"
             ],
             "free": "EPA SWMM 5.2 User's Manual",
+            "binding": "match",
             "mismatch": false
           },
           {
@@ -165341,6 +165716,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USGS TM 6-A55 «MODFLOW 6 Groundwater Flow Model»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -165724,6 +166100,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "USGS TM 6-A55 Documentation for MODFLOW 6",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -166210,6 +166587,7 @@ export const seasons: Season[] = [
               "66"
             ],
             "free": "NASA TM 100010 «Lectures Series in Computational Fluid Dynamics» (Thompson 1987)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -166578,6 +166956,7 @@ export const seasons: Season[] = [
             "status": "BOUND",
             "pages": [],
             "free": "NASA «Turbulence Models and Their Application to Complex Flows»",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -167092,6 +167471,7 @@ export const seasons: Season[] = [
               "566"
             ],
             "free": "USACE EM 1110-2-4000 «Sedimentation Investigations of Rivers and Reservoirs» (4 أغسطس 2025)",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -167521,6 +167901,7 @@ export const seasons: Season[] = [
               "290"
             ],
             "free": "HEC-HMS 4.12 User's Manual",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -167992,6 +168373,7 @@ export const seasons: Season[] = [
               "8"
             ],
             "free": "Ramos et al., «New Challenges towards Smart Systems' Efficiency by Digital Twin in Water Distribution Networks», Water 2022, 14(8):1304",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -168748,6 +169130,7 @@ export const seasons: Season[] = [
               "275"
             ],
             "free": "USACE EM 1110-2-3105",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -169490,6 +169873,7 @@ export const seasons: Season[] = [
               "7"
             ],
             "free": "USGS Open-File Report 2014–1108",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -169912,6 +170296,7 @@ export const seasons: Season[] = [
               "51"
             ],
             "free": "USGS Open-File Report 2014–1108",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -170653,6 +171038,7 @@ export const seasons: Season[] = [
               "10"
             ],
             "free": "USGS Techniques and Methods 4-A3",
+            "binding": "match",
             "mismatch": false
           }
         ],
@@ -171074,6 +171460,7 @@ export const seasons: Season[] = [
               "1261"
             ],
             "free": "IPCC AR6 Working Group I, Chapter 9",
+            "binding": "match",
             "mismatch": false
           }
         ],

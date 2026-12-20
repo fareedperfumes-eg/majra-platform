@@ -9,7 +9,7 @@ import fs from "node:fs";
 import { parseCsvLine } from "./lib/csv.mjs";
 import path from "node:path";
 import { ROOT, readSeasons } from "./lib-series.mjs";
-import { loadSourcesRegistry, overlap } from "./lib/sources-registry.mjs";
+import { loadSourcesRegistry, classifyBinding } from "./lib/sources-registry.mjs";
 
 const SOURCES = loadSourcesRegistry();
 
@@ -32,7 +32,10 @@ function sourcesOf(ep) {
     .map((e) => {
       const freeText = [...e.free][0] ?? "";
       const title = e.title ?? "";
-      const mismatch = !e.unresolved && !!freeText && !!title && overlap(freeText, title) < 0.34;
+      // اسم الملف في المانيفست بيبدأ بكود الصف نفسه («245-...»، «99-...») — الكود مش رقم وثيقة.
+      const cleanTitle = String(title).replace(/^\s*\d{1,3}[\s-]+/, "");
+      const binding = e.unresolved ? "unresolved" : classifyBinding(freeText, cleanTitle);
+      const mismatch = binding === "mismatch";
       return {
         label: e.label,
         register: e.register ?? "",
@@ -45,6 +48,7 @@ function sourcesOf(ep) {
         status: e.unresolved ? "UNRESOLVED" : e.status ?? "",
         pages: [...e.pages],
         free: freeText,
+        binding,
         mismatch,
       };
     })
@@ -327,7 +331,7 @@ export type EpisodeSource = {
   label: string; register: string; title: string; author: string; year: string;
   libId: string; libFile: string; libSha256: string;
   status: "BOUND" | "NO_LIB_COPY" | "INTERNAL" | "REGISTERED" | "UNRESOLVED" | "UNKNOWN" | string;
-  pages: string[]; free: string; mismatch: boolean;
+  pages: string[]; free: string; binding: "match" | "mismatch" | "not_comparable" | "unresolved"; mismatch: boolean;
 };
 export type EpisodeRule = { rule: string; src: string; phrasing?: "own"; basis?: string };
 export type ScriptScene = { n: number; dur: number; vo: string; screen: string };

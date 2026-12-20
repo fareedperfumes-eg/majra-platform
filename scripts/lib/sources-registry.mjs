@@ -126,18 +126,48 @@ export function tokens(s) {
   );
 }
 export function overlap(a, b) {
-  // أرقام الوثيقة بتتكسر بالفاصلة («5-818-4» → «58184»)، فالمقارنة بالكلمات لوحدها
-  // بتقول «مش متطابق» على وثيقة واحدة. الأولوية للرقم: لو رقم الوثيقة موجود في
-  // عنوان السجل (بعد شيل الفواصل) يبقى نفس الوثيقة، مهما اختلفت الصياغة.
-  const flat = (s) => String(s ?? "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, "");
-  const flatA = flat(a), flatB = flat(b);
-  const ids = [...String(a ?? "").matchAll(/\d[\d\s./-]{3,}\d|\d{3,}/g)]
-    .map((m) => m[0].replace(/[^0-9]/g, ""))
-    .filter((x) => x.length >= 3);
-  if (ids.some((id) => flatB.includes(id))) return 1;
   const A = tokens(a), B = tokens(b);
-  if (!A.size || !B.size) return flatA && flatB && (flatA.includes(flatB) || flatB.includes(flatA)) ? 1 : 0;
+  if (!A.size || !B.size) return 0;
   let hit = 0;
   for (const w of A) if (B.has(w)) hit++;
   return hit / A.size;
+}
+
+/** أرقام الوثائق: CPD-74B · 932-F-99-073 · EM 1110-2-2200 · «no. 8» · Part 634 */
+export function docIds(s) {
+  const text = String(s ?? "");
+  const out = new Set();
+  for (const m of text.matchAll(/\b(?:no\.?|رقم|الجزء|part|chapter|ch)\.?\s*(\d{1,4})\b/gi)) out.add(m[1]);
+  for (const m of text.matchAll(/\b[A-Za-z]{1,6}[\s-]?\d[\dA-Za-z]*(?:[.\-/][\dA-Za-z]+)*/g)) {
+    const v = m[0].toUpperCase().replace(/[^0-9A-Z]/g, "");
+    if (/\d/.test(v) && v.length >= 3) out.add(v);
+  }
+  return out;
+}
+
+const LATIN = (s) => new Set([...tokens(s)].filter((w) => /^[a-z0-9]+$/i.test(w) && w.length >= 4));
+
+/**
+ * تصنيف الربط تلات حالات، مش اتنين:
+ *   match          — رقم وثيقة مشترك، أو تطابق لفظي كافٍ.
+ *   mismatch       — الطرفان بيسموا وثيقة برقم/اسم، ومفيش أي رقم مشترك.
+ *   not_comparable — نص عربي مقابل اسم ملف لاتيني ومفيش رقم مشترك: مفيش دليل خلاف.
+ * القاعدة: مفيش «مخالف» من غير دليل إيجابي على الخلاف.
+ */
+export function classifyBinding(free, title) {
+  const f = String(free ?? "").trim(), t = String(title ?? "").trim();
+  if (!f || !t) return "not_comparable";
+  const idA = docIds(f), idB = docIds(t);
+  // نفس الرقم بصيغتين: «TM33470» و«TM33470FM» — البادئة المشتركة (٤+ حروف) كافية.
+  const shared = [...idA].some((x) => idB.has(x)) ||
+    [...idA].some((x) => x.length >= 4 && [...idB].some((y) => y.startsWith(x) || x.startsWith(y)));
+  if (shared) return "match";
+  const ov = overlap(f, t);
+  if (ov >= 0.34) return "match";
+  const latA = LATIN(f), latB = LATIN(t);
+  if (!latA.size || !latB.size) return "not_comparable";
+  const sharedWord = [...latA].some((w) => latB.has(w));
+  if (idA.size !== idB.size) return sharedWord ? "not_comparable" : "mismatch";
+  if (idA.size && idB.size) return "mismatch";
+  return sharedWord ? "match" : "not_comparable";
 }
