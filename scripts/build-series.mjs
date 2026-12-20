@@ -9,6 +9,48 @@ import fs from "node:fs";
 import { parseCsvLine } from "./lib/csv.mjs";
 import path from "node:path";
 import { ROOT, readSeasons } from "./lib-series.mjs";
+import { loadSourcesRegistry, overlap } from "./lib/sources-registry.mjs";
+
+const SOURCES = loadSourcesRegistry();
+
+/** بلوك مصادر الحلقة: كل كود بيتحل لاسم وثيقة من سجله، والتطابق النصي بيتقاس مش بيتفترض. */
+function sourcesOf(ep) {
+  const map = new Map();
+  for (const x of ep.numbers ?? []) {
+    const ext = String(x.external_source ?? "").trim();
+    const raw = /^SRC-/i.test(ext) ? ext : x.code;
+    if (raw == null || String(raw).trim() === "") continue;
+    const r = SOURCES.resolve(raw);
+    if (!r.label) continue;
+    if (!map.has(r.label)) map.set(r.label, { ...r, pages: new Set(), free: new Set() });
+    const e = map.get(r.label);
+    if (x.page != null && String(x.page).trim() !== "") e.pages.add(String(x.page).trim());
+    const free = String(x.src ?? "").split("—")[0].trim();
+    if (free) e.free.add(free);
+  }
+  return [...map.values()]
+    .map((e) => {
+      const freeText = [...e.free][0] ?? "";
+      const title = e.title ?? "";
+      const mismatch = !e.unresolved && !!freeText && !!title && overlap(freeText, title) < 0.34;
+      return {
+        label: e.label,
+        register: e.register ?? "",
+        title,
+        author: e.author ?? "",
+        year: e.year ?? "",
+        libId: e.libId ?? "",
+        libFile: e.libFile ?? "",
+        libSha256: e.libSha256 ?? "",
+        status: e.unresolved ? "UNRESOLVED" : e.status ?? "",
+        pages: [...e.pages],
+        free: freeText,
+        mismatch,
+      };
+    })
+    .sort((a, b) => a.label.localeCompare(b.label));
+}
+
 
 const UNVERIFIED_CODES = (() => {
   const f = path.join(ROOT, 'docs/page-offsets.csv');
@@ -243,6 +285,7 @@ const tsSeason = (s) => ({
     units: (ep.units ?? []).map((u) => ({ code: u.code, title: u.title, part: !!u.part, ...(u.part_status ? { part_status: u.part_status } : {}), ...(u.declared_limit ? { declared_limit: u.declared_limit } : {}) })),
     transcript: flatBlocks(ep.transcript),
     numbers: (ep.numbers ?? []).map((x) => ({ v: x.v, what: x.what, type: x.type, src: x.src, printed: x.printed, external_source: x.external_source, unverified: !!(x.code && UNVERIFIED_CODES.has(String(Number(x.code)))), code: x.code, code_source: x.code_source, page: x.page, page_pdf: x.page_pdf, page_source: x.page_source, quote: x.quote, quote_lang: x.quote_lang, quote_page: x.quote_page, quote_hash: x.quote_hash, verified_at: x.verified_at, verified_by: x.verified_by })),
+    sources: sourcesOf(ep),
     // phrasing/basis: قاعدة بصياغتنا (مش نقل) — لازم يعدّوا للمولّد وإلا الصفحة متعرفهمش
     rules: (ep.rules ?? []).map((x) => ({
       rule: x.rule,
@@ -280,6 +323,12 @@ export type EpisodeNumber = {
   verified_at?: string;
   verified_by?: string;
 };
+export type EpisodeSource = {
+  label: string; register: string; title: string; author: string; year: string;
+  libId: string; libFile: string; libSha256: string;
+  status: "BOUND" | "NO_LIB_COPY" | "INTERNAL" | "REGISTERED" | "UNRESOLVED" | "UNKNOWN" | string;
+  pages: string[]; free: string; mismatch: boolean;
+};
 export type EpisodeRule = { rule: string; src: string; phrasing?: "own"; basis?: string };
 export type ScriptScene = { n: number; dur: number; vo: string; screen: string };
 export type EpisodeQuiz = { q: string; options: string[]; a: number; why: string };
@@ -296,6 +345,7 @@ export type Episode = {
   units: EpisodeUnit[];
   transcript: TranscriptBlock[];
   numbers: EpisodeNumber[];
+  sources: EpisodeSource[];
   rules: EpisodeRule[];
   methodology_ref?: MethodologyRef[];
   script: { scenes: ScriptScene[] };

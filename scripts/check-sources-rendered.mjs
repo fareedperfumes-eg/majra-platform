@@ -8,6 +8,7 @@
 // الحلقة اللي مفيهاش أكواد أصلاً مش داخلة القياس، وبتتعدّ في COVERAGE.
 import fs from "node:fs";
 import path from "node:path";
+import { loadSourcesRegistry } from "./lib/sources-registry.mjs";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const OUT = path.join(ROOT, "out");
@@ -34,21 +35,15 @@ for (const dir of fs.readdirSync(CONTENT, { withFileTypes: true })) {
 }
 episodes.sort((a, b) => (a.series + String(a.n).padStart(4, "0")).localeCompare(b.series + String(b.n).padStart(4, "0")));
 
-const label = (num) => (/^\d+$/.test(String(num)) ? `LIB-${String(num).replace(/^0+(?=\d)/, "")}` : null);
+// التطبيع من نفس مكان الجسر — بوابة بتطبّع لوحدها وبوابة بتبني لوحدها = نزاع على التسمية.
+const { normalize } = loadSourcesRegistry();
 const expectedOf = (ep) => {
   const codes = new Set();
   for (const n of ep.numbers ?? []) {
     const ext = String(n.external_source ?? "").trim();
-    if (ext.startsWith("SRC-")) {
-      const bare = ext.slice(4);
-      codes.add(/^\d+$/.test(bare) ? `SRC-${bare.padStart(4, "0")}` : ext);
-      continue;
-    }
-    const c = String(n.code ?? "").trim();
-    if (/^\d+$/.test(c)) {
-      const l = label(c);
-      if (l) codes.add(l);
-    }
+    const raw = /^SRC-/i.test(ext) ? ext : n.code;
+    const l = normalize(raw);
+    if (l) codes.add(l);
   }
   return codes;
 };

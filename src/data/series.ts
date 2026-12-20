@@ -23,6 +23,12 @@ export type EpisodeNumber = {
   verified_at?: string;
   verified_by?: string;
 };
+export type EpisodeSource = {
+  label: string; register: string; title: string; author: string; year: string;
+  libId: string; libFile: string; libSha256: string;
+  status: "BOUND" | "NO_LIB_COPY" | "INTERNAL" | "REGISTERED" | "UNRESOLVED" | "UNKNOWN" | string;
+  pages: string[]; free: string; mismatch: boolean;
+};
 export type EpisodeRule = { rule: string; src: string; phrasing?: "own"; basis?: string };
 export type ScriptScene = { n: number; dur: number; vo: string; screen: string };
 export type EpisodeQuiz = { q: string; options: string[]; a: number; why: string };
@@ -39,6 +45,7 @@ export type Episode = {
   units: EpisodeUnit[];
   transcript: TranscriptBlock[];
   numbers: EpisodeNumber[];
+  sources: EpisodeSource[];
   rules: EpisodeRule[];
   methodology_ref?: MethodologyRef[];
   script: { scenes: ScriptScene[] };
@@ -214,6 +221,7 @@ export const seasons: Season[] = [
           }
         ],
         "numbers": [],
+        "sources": [],
         "rules": [
           {
             "rule": "حياة المشروع تلات مراحل: ما قبل الترسية، والترسية، وما بعد الترسية؛ وكلمة «الإنشاء» في إدارة البرنامج بتشير لأنشطة ما بعد الترسية.",
@@ -526,6 +534,22 @@ export const seasons: Season[] = [
             "code": "153",
             "code_source": "src_dash",
             "page_pdf": 7
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-153",
+            "register": "library-manifest",
+            "title": "153-USACE-Contractors-Guide-to-Contract-Administration-2002",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "153-USACE-Contractors-Guide-to-Contract-Administration-2002.pdf",
+            "libSha256": "7585114514ad852cf56b82120cdcd20b243dc47120f1fcfb3b56c316ff05422a",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE Contractor's Guide to Contract Administration (Sacramento District، يوليو 2002)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -909,6 +933,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "120",
             "code_source": "src_dash"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-120",
+            "register": "library-manifest",
+            "title": "120 USACE EM 1110-1-1005 - Control and Topographic Surveying (498 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "120 USACE EM 1110-1-1005 - Control and Topographic Surveying (498 ص).pdf",
+            "libSha256": "366a2a5c3014cd45de6ba75e76600fe45e5925f97b201597c9b7439fec64ea9a",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE EM 1110-1-1005 (1 يناير 2007)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -2159,6 +2199,22 @@ export const seasons: Season[] = [
             "page_pdf": 31
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-192",
+            "register": "library-manifest",
+            "title": "192-USACE-TM-5-818-4-Backfill-for-Subsurface-Structures-1983",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "192-USACE-TM-5-818-4-Backfill-for-Subsurface-Structures-1983.pdf",
+            "libSha256": "6d1c7bbbe0a22c4ac3d5c0073a52ab6c58f02e34e394e5c60ef75ece64e37c62",
+            "status": "BOUND",
+            "pages": [],
+            "free": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-6",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الردم مادة إنشائية بتتختار وبتتختبر؛ كل درجات الدمك بتتقاس على أقصى كثافة جافة من بروكتور القياسي CE 55.",
@@ -3049,6 +3105,22 @@ export const seasons: Season[] = [
             "page_pdf": 155
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-191",
+            "register": "library-manifest",
+            "title": "191-USACE-TM-5-818-5-Dewatering-and-Groundwater-Control-1983",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "191-USACE-TM-5-818-5-Dewatering-and-Groundwater-Control-1983.pdf",
+            "libSha256": "c714adbf051589a63ed253a965f91a6ff171b77b73d31e7df029239de380250d",
+            "status": "BOUND",
+            "pages": [],
+            "free": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-2",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "المرحلة الواحدة من الـwellpoints بتنزل المية حوالي 15 قدم؛ وأكتر من كده مراحل متعددة أو آبار عميقة.",
@@ -3441,6 +3513,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": 251,
             "code_source": "manifest_id"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-251",
+            "register": "library-manifest",
+            "title": "251-UFGS-03-30-00-Cast-In-Place-Concrete-2026-11",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "251-UFGS-03-30-00-Cast-In-Place-Concrete-2026-11.pdf",
+            "libSha256": "75ff4d252d3ed617940cf88f1b1f7c25abcf9528e3aa2c25819257e1db6f4ca4",
+            "status": "BOUND",
+            "pages": [],
+            "free": "UFGS 03 30 00 «Cast-In-Place Concrete» (NAVFAC، إصدار نوفمبر 2026)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -4194,6 +4282,36 @@ export const seasons: Season[] = [
             "code_source": "manifest_id"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-76",
+            "register": "library-manifest",
+            "title": "76 USBR Joint Spacing for Concrete Structures (2016)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "76 USBR Joint Spacing for Concrete Structures (2016).pdf",
+            "libSha256": "ad08c1502462c7b5391ced614b2b1ade547f944aac077d6fc27e0a7deaba71ce",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USBR Joint Spacing for Concrete Structures (2016)",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-77",
+            "register": "library-manifest",
+            "title": "77 USBR Concrete Manual (8th ed)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "77 USBR Concrete Manual (8th ed).pdf",
+            "libSha256": "4582d1a625b5b2e489f9fba5571a459f707014153c391472dd68ec2fead82bdb",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USBR Concrete Manual (الطبعة الثامنة)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "فاصل الصب الأفقي في الجدران بحد أقصى 30 قدم أو ارتفاع دور، والرأسي بحد أقصى 40 قدم عند ACI.",
@@ -4593,6 +4711,36 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": 74,
             "code_source": "manifest_id"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-252",
+            "register": "library-manifest",
+            "title": "252-UFGS-31-00-00-Earthwork-2023-08",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "252-UFGS-31-00-00-Earthwork-2023-08.pdf",
+            "libSha256": "d4bc82ed7a520ecfd20cd2164e2338e1aab4d86447ba9f9c5eb65e720d1c2d30",
+            "status": "BOUND",
+            "pages": [],
+            "free": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023)",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-74",
+            "register": "library-manifest",
+            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "74 USBR Design of Small Dams (3rd ed).pdf",
+            "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USBR «Design of Small Dams» (ط3)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -5309,6 +5457,72 @@ export const seasons: Season[] = [
             "code_source": "manifest_id",
             "page": 25,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-151",
+            "register": "library-manifest",
+            "title": "151-UFC-3-230-01-Water-Storage-and-Distribution-c3",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "151-UFC-3-230-01-Water-Storage-and-Distribution-c3.pdf",
+            "libSha256": "a72fa2ce64289aab35d2779b96dfed47275047c7b47c704a4272fb6060a94a5b",
+            "status": "BOUND",
+            "pages": [
+              "24",
+              "25",
+              "26"
+            ],
+            "free": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021)",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-177",
+            "register": "library-manifest",
+            "title": "NRCS-NEH-Part634-Ch4-Pipe-Flow-2022",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "NRCS-NEH-Part634-Ch4-Pipe-Flow-2022.pdf",
+            "libSha256": "2b62e8ea12b557780159b32c76faf4186739f49bfcef193be999789a27b7e52d",
+            "status": "BOUND",
+            "pages": [],
+            "free": "NRCS «National Engineering Handbook» Part 634 «Hydraulics»",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-192",
+            "register": "library-manifest",
+            "title": "192-USACE-TM-5-818-4-Backfill-for-Subsurface-Structures-1983",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "192-USACE-TM-5-818-4-Backfill-for-Subsurface-Structures-1983.pdf",
+            "libSha256": "6d1c7bbbe0a22c4ac3d5c0073a52ab6c58f02e34e394e5c60ef75ece64e37c62",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE TM 5-818-4 «Backfill for Subsurface Structures» (يونيو 1983)",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-252",
+            "register": "library-manifest",
+            "title": "252-UFGS-31-00-00-Earthwork-2023-08",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "252-UFGS-31-00-00-Earthwork-2023-08.pdf",
+            "libSha256": "d4bc82ed7a520ecfd20cd2164e2338e1aab4d86447ba9f9c5eb65e720d1c2d30",
+            "status": "BOUND",
+            "pages": [
+              "28",
+              "33",
+              "35"
+            ],
+            "free": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -6698,6 +6912,22 @@ export const seasons: Season[] = [
             "page_pdf": 40
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-144",
+            "register": "library-manifest",
+            "title": "144-FAO-Irrigation-Manual-Module-13-Construction-of-Irrigation-Schemes",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "144-FAO-Irrigation-Manual-Module-13-Construction-of-Irrigation-Schemes.pdf",
+            "libSha256": "cee75eb561acfdbbd36cf57e5aede7d01adcea62226b632d16d7c4478c02220a",
+            "status": "BOUND",
+            "pages": [],
+            "free": "FAO Irrigation Manual",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "أوتاد التخطيط بتتحط كل 10 متر، ومنسوب قمة الوتد أقل من منسوب التصميم بسماكة أرضية التبطين (50 مم في الترع الصغيرة).",
@@ -7059,6 +7289,36 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": 128,
             "code_source": "manifest_id"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-127",
+            "register": "library-manifest",
+            "title": "127 USACE EM 1110-2-3102 - General Principles of Pumping Station Design and Layout (1999، 34 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "127 USACE EM 1110-2-3102 - General Principles of Pumping Station Design and Layout (1999، 34 ص).pdf",
+            "libSha256": "0f6ea2e0fe008a576daae673055de604c9f3868356c28ae2f1bd0334334967fb",
+            "status": "BOUND",
+            "pages": [],
+            "free": "EM 1110-2-3102 «General Principles of Pumping Station Design and Layout»",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-128",
+            "register": "library-manifest",
+            "title": "128 USACE EM 1110-2-3105 - Mechanical and Electrical Design of Pumping Stations (1999، 171 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "128 USACE EM 1110-2-3105 - Mechanical and Electrical Design of Pumping Stations (1999، 171 ص).pdf",
+            "libSha256": "e1ea7d04df25fa4e353d4a2585d43048512a3765958d1644a8c9ca1a7aab9c8f",
+            "status": "BOUND",
+            "pages": [],
+            "free": "EM 1110-2-3105 «Mechanical and Electrical Design of Pumping Stations»",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -7509,6 +7769,50 @@ export const seasons: Season[] = [
             "code_source": "manifest_id"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-101",
+            "register": "library-manifest",
+            "title": "101 USACE EM 1110-2-2104 - Strength Design for Reinforced Concrete Hydraulic Structures (2024، 135 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "101 USACE EM 1110-2-2104 - Strength Design for Reinforced Concrete Hydraulic Structures (2024، 135 ص).pdf",
+            "libSha256": "2d6733e9a3e2e5d0fc82723cf30976780444b72c71a0b252d8e01bcdb421d706",
+            "status": "BOUND",
+            "pages": [],
+            "free": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures»",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-153",
+            "register": "library-manifest",
+            "title": "153-USACE-Contractors-Guide-to-Contract-Administration-2002",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "153-USACE-Contractors-Guide-to-Contract-Administration-2002.pdf",
+            "libSha256": "7585114514ad852cf56b82120cdcd20b243dc47120f1fcfb3b56c316ff05422a",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE «Contractor's Guide to Contract Administration» (2002)",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-99",
+            "register": "library-manifest",
+            "title": "99-دليل-إدارة-وبرنامج-التفتيش-في-الإنشاءات-FHWA-2004",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "99-دليل-إدارة-وبرنامج-التفتيش-في-الإنشاءات-FHWA-2004.pdf",
+            "libSha256": "0e84a84f62ad08ddfa971f00cd07829d41aaed5fbb2a04752c455e989585e21f",
+            "status": "BOUND",
+            "pages": [],
+            "free": "FHWA «Construction Program Management and Inspection Guide» (2004)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "أقصى مسافة مركز لمركز بين الأسياخ 12 in. (30 cm)، وفي حسابها يستخدم غطاء لا يزيد على 2.5 inches أو الغطاء الفعلي أيهما أقل.",
@@ -7858,6 +8162,22 @@ export const seasons: Season[] = [
             "what": "حجم الردم بين المقطعين = 52 × 100",
             "type": "derived",
             "unverified": false
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-228",
+            "register": "library-manifest",
+            "title": "228-USDA-NRCS-NEH-645-Ch5-Construction-Surveying-and-Quantity-Computations",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "228-USDA-NRCS-NEH-645-Ch5-Construction-Surveying-and-Quantity-Computations.pdf",
+            "libSha256": "f5c4a56ebf3dd5bfbeac2489d6b5348314ecb0568031c1d25c51ee628cb657dc",
+            "status": "BOUND",
+            "pages": [],
+            "free": "NRCS NEH Part 645",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -8682,6 +9002,66 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-151",
+            "register": "library-manifest",
+            "title": "151-UFC-3-230-01-Water-Storage-and-Distribution-c3",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "151-UFC-3-230-01-Water-Storage-and-Distribution-c3.pdf",
+            "libSha256": "a72fa2ce64289aab35d2779b96dfed47275047c7b47c704a4272fb6060a94a5b",
+            "status": "BOUND",
+            "pages": [],
+            "free": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021)",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-153",
+            "register": "library-manifest",
+            "title": "153-USACE-Contractors-Guide-to-Contract-Administration-2002",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "153-USACE-Contractors-Guide-to-Contract-Administration-2002.pdf",
+            "libSha256": "7585114514ad852cf56b82120cdcd20b243dc47120f1fcfb3b56c316ff05422a",
+            "status": "BOUND",
+            "pages": [],
+            "free": "Contractor's Guide to Contract Administration، الفصل 2، Page 2-15",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-19",
+            "register": "library-manifest",
+            "title": "19 شبكات مياه الشرب والري والصرف - العاصمة الإدارية - المجلد الأول - المواصفات الفنية",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "19 شبكات مياه الشرب والري والصرف - العاصمة الإدارية - المجلد الأول - المواصفات الفنية.pdf",
+            "libSha256": "a0c4480ed6a0b7bbd5ced60185b3896d129acf83970eb14fe98fdc769d9c93e8",
+            "status": "BOUND",
+            "pages": [],
+            "free": "المواصفات الفنية",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-252",
+            "register": "library-manifest",
+            "title": "252-UFGS-31-00-00-Earthwork-2023-08",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "252-UFGS-31-00-00-Earthwork-2023-08.pdf",
+            "libSha256": "d4bc82ed7a520ecfd20cd2164e2338e1aab4d86447ba9f9c5eb65e720d1c2d30",
+            "status": "BOUND",
+            "pages": [
+              "31"
+            ],
+            "free": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "المواسير تتحمل ضغط تشغيل لا يقل عن 10 كجم/سم²، وتُختبر بالموقع بضغط 15 كجم/سم².",
@@ -9019,6 +9399,22 @@ export const seasons: Season[] = [
             "page_pdf": 15
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-153",
+            "register": "library-manifest",
+            "title": "153-USACE-Contractors-Guide-to-Contract-Administration-2002",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "153-USACE-Contractors-Guide-to-Contract-Administration-2002.pdf",
+            "libSha256": "7585114514ad852cf56b82120cdcd20b243dc47120f1fcfb3b56c316ff05422a",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "كل الإرسالات المطلوبة لازم تتعمل في وقت يسمح بالتقييم والاعتماد والتوريد والتسليم قبل مرحلة التجهيز وقبل ما البند يحتاجه العمل.",
@@ -9345,6 +9741,7 @@ export const seasons: Season[] = [
           }
         ],
         "numbers": [],
+        "sources": [],
         "rules": [
           {
             "rule": "عملية التفتيش والمراجعة فيها خطوات: تحضير مسبق، وجمع بيانات، وعمل المراجعة، وتقييم النتائج وإبلاغها، وكتابة التقرير وعرضه، وتوزيعه وأرشفته.",
@@ -9711,6 +10108,22 @@ export const seasons: Season[] = [
             "code": "153",
             "code_source": "src_dash",
             "page_pdf": 24
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-153",
+            "register": "library-manifest",
+            "title": "153-USACE-Contractors-Guide-to-Contract-Administration-2002",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "153-USACE-Contractors-Guide-to-Contract-Administration-2002.pdf",
+            "libSha256": "7585114514ad852cf56b82120cdcd20b243dc47120f1fcfb3b56c316ff05422a",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -10102,6 +10515,22 @@ export const seasons: Season[] = [
             "page_pdf": 57
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-153",
+            "register": "library-manifest",
+            "title": "153-USACE-Contractors-Guide-to-Contract-Administration-2002",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "153-USACE-Contractors-Guide-to-Contract-Administration-2002.pdf",
+            "libSha256": "7585114514ad852cf56b82120cdcd20b243dc47120f1fcfb3b56c316ff05422a",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "لوحات الـas-built بتتعمل لتوضيح التغييرات اللي حصلت أثناء التنفيذ، وهي السجل الرسمي للمشروع وقت اكتمال التنفيذ، وكل إضافة أو حذف أو تغيير بيتسجل بتعديل لوحات العقد الأصلية ومواصفاته.",
@@ -10486,6 +10915,22 @@ export const seasons: Season[] = [
             "page_pdf": 55
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-153",
+            "register": "library-manifest",
+            "title": "153-USACE-Contractors-Guide-to-Contract-Administration-2002",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "153-USACE-Contractors-Guide-to-Contract-Administration-2002.pdf",
+            "libSha256": "7585114514ad852cf56b82120cdcd20b243dc47120f1fcfb3b56c316ff05422a",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الشغل المنفذ تحت العقد، مقاساً كنسبة أو ككميات محددة، لازم يتحدث على الأقل كل شهر، وبعد التحديث بيتولد تقرير طلب الدفع من النظام.",
@@ -10867,6 +11312,25 @@ export const seasons: Season[] = [
             "code_source": "src_dash",
             "page": 83,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-220",
+            "register": "library-manifest",
+            "title": "220-NYSDOT-Primavera-P6-CPM-Scheduling-Guide-2017",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "220-NYSDOT-Primavera-P6-CPM-Scheduling-Guide-2017.pdf",
+            "libSha256": "39389b5b010c5eea3ad39d767ee00d2f5914c1cc8aa803c84bd15027713de85c",
+            "status": "BOUND",
+            "pages": [
+              "60",
+              "83"
+            ],
+            "free": "NYSDOT Oracle Primavera P6 CPM User Guide (2017، 220 ص)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -11273,6 +11737,25 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-146",
+            "register": "library-manifest",
+            "title": "146-UFC-3-740-05-Handbook-Construction-Cost-Estimating",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "146-UFC-3-740-05-Handbook-Construction-Cost-Estimating.pdf",
+            "libSha256": "ea22434986ccc6a58041e1cd318f20368e064e0b7bc1be6f27040a3ce30c2ed8",
+            "status": "BOUND",
+            "pages": [
+              "5",
+              "6"
+            ],
+            "free": "UFC 3-740-05 Handbook: Construction Cost Estimating (8 نوفمبر 2010، تغيير 2 أبريل 2020، 124 ص)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "تقدير مقارنة المشروعات بيتستخدم في مراحل التخطيط الأولى لما تكون المعلومات عن المشروع محدودة، وبيعتمد على تكاليف مشروعات مشابهة في نفس المنطقة الجغرافية.",
@@ -11670,6 +12153,24 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-143",
+            "register": "library-manifest",
+            "title": "143-FAO-Irrigation-Manual-Module-12-Tender-Documents",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "143-FAO-Irrigation-Manual-Module-12-Tender-Documents.pdf",
+            "libSha256": "87ea48e46b8d71b7143274ae8deb3d27983e81dda9ef51c54f4d3d9d613023f2",
+            "status": "BOUND",
+            "pages": [
+              "12"
+            ],
+            "free": "FAO Irrigation Manual",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "المتقدم بيقدم ضمانة تقديم مع عرضه، وفي النموذج نسبتها اثنين في المية من قيمة العرض، ووظيفتها منع الانسحاب بعد الترسية.",
@@ -12031,6 +12532,25 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-100",
+            "register": "library-manifest",
+            "title": "100-دليل-صناعة الإنشاءات-OSHA 2202",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "100-دليل-صناعة الإنشاءات-OSHA 2202.pdf",
+            "libSha256": "44b62d0057264c6c50c14843d15e4cc35ff17fb4dfbb201cb6e9e4a0bb1e1a97",
+            "status": "BOUND",
+            "pages": [
+              "24",
+              "21"
+            ],
+            "free": "OSHA 2202 Construction Industry Digest (2015، 80 ص)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "صاحب العمل ملزم بتقييم مكان العمل للتأكد إن سطح الحركة ليه قوة وسلامة إنشائية كافية، والعمال ممنوعين يشتغلوا عليه قبل التأكد.",
@@ -12389,6 +12909,24 @@ export const seasons: Season[] = [
             "code_source": "src_dash",
             "page": 505,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-74",
+            "register": "library-manifest",
+            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "74 USBR Design of Small Dams (3rd ed).pdf",
+            "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
+            "status": "BOUND",
+            "pages": [
+              "505"
+            ],
+            "free": "USBR Design of Small Dams (ط3)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -12808,6 +13346,22 @@ export const seasons: Season[] = [
             "unverified": true,
             "code": "99",
             "code_source": "src_dash"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-99",
+            "register": "library-manifest",
+            "title": "99-دليل-إدارة-وبرنامج-التفتيش-في-الإنشاءات-FHWA-2004",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "99-دليل-إدارة-وبرنامج-التفتيش-في-الإنشاءات-FHWA-2004.pdf",
+            "libSha256": "0e84a84f62ad08ddfa971f00cd07829d41aaed5fbb2a04752c455e989585e21f",
+            "status": "BOUND",
+            "pages": [],
+            "free": "FHWA «Construction Program Management and Inspection Guide»",
+            "mismatch": true
           }
         ],
         "rules": [
@@ -13365,6 +13919,38 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-202",
+            "register": "library-manifest",
+            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0.pdf",
+            "libSha256": "baaa1f5ceef30bb30efbd192375ad6ae89e3baa8ac195ae081542971f3a4343a",
+            "status": "BOUND",
+            "pages": [
+              "688"
+            ],
+            "free": "OpenStax University Physics Vol. 1",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-203",
+            "register": "library-manifest",
+            "title": "203-King-Handbook-of-Hydraulics-1918-PD",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "203-King-Handbook-of-Hydraulics-1918-PD.pdf",
+            "libSha256": "2be70e8ce3d9406b780c9bdb918d0b02c228cc27047a1c8df4b61c97f7334de0",
+            "status": "BOUND",
+            "pages": [],
+            "free": "King",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الكثافة المتوسطة لجسم = كتلته على حجمه، ρ = m/V، والحرف ρ (رو) هو رمز الكثافة.",
@@ -13797,6 +14383,57 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 4,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-202",
+            "register": "library-manifest",
+            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0.pdf",
+            "libSha256": "baaa1f5ceef30bb30efbd192375ad6ae89e3baa8ac195ae081542971f3a4343a",
+            "status": "BOUND",
+            "pages": [
+              "729",
+              "724"
+            ],
+            "free": "OpenStax University Physics Vol. 1",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-206",
+            "register": "library-manifest",
+            "title": "206-USBR-Engineering-Monograph-41-Air-Water-Flow-PD",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "206-USBR-Engineering-Monograph-41-Air-Water-Flow-PD.pdf",
+            "libSha256": "522e1f96da8ad4f81c2bcd28a1eabd08f7aa7403523a66f06475caa8ea95d250",
+            "status": "BOUND",
+            "pages": [
+              "26"
+            ],
+            "free": "USBR Engineering Monograph No. 41",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-210",
+            "register": "library-manifest",
+            "title": "210-NACA-TM-1218-Boundary-Layer-Theory-Part2-Turbulent-1949-PD",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "210-NACA-TM-1218-Boundary-Layer-Theory-Part2-Turbulent-1949-PD.pdf",
+            "libSha256": "1a28d9b2580de5bc748c12c8b5486644f17d6a92cfa28e3ce8476f87b0822dd7",
+            "status": "BOUND",
+            "pages": [
+              "4"
+            ],
+            "free": "NACA TM 1218",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -14306,6 +14943,42 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-137",
+            "register": "library-manifest",
+            "title": "137-OpenStax-College-Physics-archive-copy",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "137-OpenStax-College-Physics-archive-copy.pdf",
+            "libSha256": "6feddfb7467ab621db5824eacbb6fea9d6c7e5aac223775bd170889c22c5f021",
+            "status": "BOUND",
+            "pages": [
+              "415",
+              "418",
+              "413"
+            ],
+            "free": "OpenStax College Physics",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-202",
+            "register": "library-manifest",
+            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0.pdf",
+            "libSha256": "baaa1f5ceef30bb30efbd192375ad6ae89e3baa8ac195ae081542971f3a4343a",
+            "status": "BOUND",
+            "pages": [
+              "724"
+            ],
+            "free": "OpenStax University Physics Vol. 1",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "اللزوجة η هي المعامل اللي بيربط القص بالمعدل: F = η·v·A/L، ومنها η = F·L/(v·A)، ووحدتها في النظام الدولي Pa·s.",
@@ -14675,6 +15348,27 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-202",
+            "register": "library-manifest",
+            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0.pdf",
+            "libSha256": "baaa1f5ceef30bb30efbd192375ad6ae89e3baa8ac195ae081542971f3a4343a",
+            "status": "BOUND",
+            "pages": [
+              "688",
+              "689",
+              "698",
+              "701"
+            ],
+            "free": "OpenStax University Physics Vol. 1",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الكثافة ρ = m/V، ووحدتها في النظام الدولي kg/m³، و1 g/cm³ = 1000 kg/m³.",
@@ -15034,6 +15728,26 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 14,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-203",
+            "register": "library-manifest",
+            "title": "203-King-Handbook-of-Hydraulics-1918-PD",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "203-King-Handbook-of-Hydraulics-1918-PD.pdf",
+            "libSha256": "2be70e8ce3d9406b780c9bdb918d0b02c228cc27047a1c8df4b61c97f7334de0",
+            "status": "BOUND",
+            "pages": [
+              "18",
+              "19",
+              "14"
+            ],
+            "free": "King",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -15444,6 +16158,42 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-202",
+            "register": "library-manifest",
+            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0.pdf",
+            "libSha256": "baaa1f5ceef30bb30efbd192375ad6ae89e3baa8ac195ae081542971f3a4343a",
+            "status": "BOUND",
+            "pages": [
+              "710",
+              "689"
+            ],
+            "free": "OpenStax University Physics Vol. 1",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-217",
+            "register": "library-manifest",
+            "title": "217-NAVPERS-10788-B-Principles-of-Naval-Engineering-1970-PD",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "217-NAVPERS-10788-B-Principles-of-Naval-Engineering-1970-PD.pdf",
+            "libSha256": "f3e37b56d39340a5daa2a5a0dea384029bd553d5e4e143b56ec44f30fc426997",
+            "status": "BOUND",
+            "pages": [
+              "38",
+              "45"
+            ],
+            "free": "NAVPERS 10788-B Principles of Naval Engineering",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "قوة الطفو بتساوي وزن السائل المُزاح: F_B = w_fl. والسبب إن الضغط على قاع الجسم أعمق فبيبقى أعلى من الضغط على قمته، والمحصلة لفوق.",
@@ -15772,6 +16522,26 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 713,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-202",
+            "register": "library-manifest",
+            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0.pdf",
+            "libSha256": "baaa1f5ceef30bb30efbd192375ad6ae89e3baa8ac195ae081542971f3a4343a",
+            "status": "BOUND",
+            "pages": [
+              "714",
+              "715",
+              "713"
+            ],
+            "free": "OpenStax University Physics Vol. 1",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -16145,6 +16915,27 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-202",
+            "register": "library-manifest",
+            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0.pdf",
+            "libSha256": "baaa1f5ceef30bb30efbd192375ad6ae89e3baa8ac195ae081542971f3a4343a",
+            "status": "BOUND",
+            "pages": [
+              "714",
+              "715",
+              "729",
+              "724"
+            ],
+            "free": "OpenStax University Physics Vol. 1",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "معدل التصريف Q = A·v، ووحدته متر مكعب على الثانية، وبيتحول لتر على الدقيقة بالضرب في سِتّين وألف.",
@@ -16465,6 +17256,25 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-200",
+            "register": "library-manifest",
+            "title": "200-InTechOpen-Incompressible-Non-Newtonian-Fluid-Flows-2012",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "200-InTechOpen-Incompressible-Non-Newtonian-Fluid-Flows-2012.pdf",
+            "libSha256": "a5da46f910ad4845622b731a09142f76b0595ed658bf721aa501b9804fe8794f",
+            "status": "BOUND",
+            "pages": [
+              "50",
+              "49"
+            ],
+            "free": "Continuum Mechanics",
+            "mismatch": true
+          }
+        ],
         "rules": [
           {
             "rule": "المائع النيوتوني علاقة القص عنده خطية وبتعدي من نقطة الأصل، ومعامل التناسب هو اللزوجة، فاللزوجة ثابتة ومش بتعتمد على معدل القص.",
@@ -16760,6 +17570,25 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 12,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-201",
+            "register": "library-manifest",
+            "title": "201-InTechOpen-Basics-of-Fluid-Dynamics-Worku-2021",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "201-InTechOpen-Basics-of-Fluid-Dynamics-Worku-2021.pdf",
+            "libSha256": "8d14f6c306e9efea4a2b3640f8b3f062dd3de59d8342c276eb484f3d4b9802dc",
+            "status": "BOUND",
+            "pages": [
+              "10",
+              "12"
+            ],
+            "free": "Basics of Fluid Dynamics (Worku 2021)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -17085,6 +17914,24 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-199",
+            "register": "library-manifest",
+            "title": "199-Applied-Fluid-Mechanics-Lab-Manual-Ahmari-Kabir-CC-BY",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "199-Applied-Fluid-Mechanics-Lab-Manual-Ahmari-Kabir-CC-BY.pdf",
+            "libSha256": "c2b77ea92249bcfad884b61b46fbee35dfbd4715116ade16d8763c3aef4eafb8",
+            "status": "BOUND",
+            "pages": [
+              "72"
+            ],
+            "free": "Applied Fluid Mechanics Lab Manual (UT Arlington)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الجدول الأول في تجربة رينولدز بيانات خام: نظام الجريان المرصود، والحجم باللتر، والزمن بالثانية، والحرارة.",
@@ -17408,6 +18255,24 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-202",
+            "register": "library-manifest",
+            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0.pdf",
+            "libSha256": "baaa1f5ceef30bb30efbd192375ad6ae89e3baa8ac195ae081542971f3a4343a",
+            "status": "BOUND",
+            "pages": [
+              "690"
+            ],
+            "free": "OpenStax University Physics Vol. 1",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "السائل بيتشوه بسهولة تحت إجهاد القص وما بيرجعش لشكله الأصلي لما القوة تتشال، لأن ذراته بتنزلق على بعضها — وده اللي بيخليه مائع.",
@@ -17679,6 +18544,24 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 713,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-202",
+            "register": "library-manifest",
+            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0.pdf",
+            "libSha256": "baaa1f5ceef30bb30efbd192375ad6ae89e3baa8ac195ae081542971f3a4343a",
+            "status": "BOUND",
+            "pages": [
+              "713"
+            ],
+            "free": "OpenStax University Physics Vol. 1",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -17979,6 +18862,24 @@ export const seasons: Season[] = [
             "src": "NRCS National Engineering Handbook — الفصل 634 §634.0101 — ص 634-1.2",
             "unverified": false,
             "code": null
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-202",
+            "register": "library-manifest",
+            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0.pdf",
+            "libSha256": "baaa1f5ceef30bb30efbd192375ad6ae89e3baa8ac195ae081542971f3a4343a",
+            "status": "BOUND",
+            "pages": [
+              "22"
+            ],
+            "free": "OpenStax University Physics Vol. 1",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -18309,6 +19210,50 @@ export const seasons: Season[] = [
             "code_source": "manifest_id"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-187",
+            "register": "library-manifest",
+            "title": "187-Bar-Meir-Basics-of-Fluid-Mechanics-GNU-FDL",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "187-Bar-Meir-Basics-of-Fluid-Mechanics-GNU-FDL.pdf",
+            "libSha256": "b2539d294b6eff95b2cb1cab5c43a51054a5905ae34d72f451d83fcb98d570a8",
+            "status": "BOUND",
+            "pages": [],
+            "free": "مثال بمعطيات من عندنا",
+            "mismatch": true
+          },
+          {
+            "label": "LIB-202",
+            "register": "library-manifest",
+            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0.pdf",
+            "libSha256": "baaa1f5ceef30bb30efbd192375ad6ae89e3baa8ac195ae081542971f3a4343a",
+            "status": "BOUND",
+            "pages": [],
+            "free": "OpenStax University Physics Vol. 1",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-206",
+            "register": "library-manifest",
+            "title": "206-USBR-Engineering-Monograph-41-Air-Water-Flow-PD",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "206-USBR-Engineering-Monograph-41-Air-Water-Flow-PD.pdf",
+            "libSha256": "522e1f96da8ad4f81c2bcd28a1eabd08f7aa7403523a66f06475caa8ea95d250",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USBR Engineering Monograph No. 41",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "رقم رينولدز تحت 2000 جريان صفحي، وفوق 3000 مضطرب، وبين الرقمين غير مستقر.",
@@ -18602,6 +19547,36 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-188",
+            "register": "library-manifest",
+            "title": "188-Rein-Introduction-to-Fluid-Mechanics-Goettingen-2026-CC-BY-SA",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "188-Rein-Introduction-to-Fluid-Mechanics-Goettingen-2026-CC-BY-SA.pdf",
+            "libSha256": "48955ed71f843944f0874ea42f4831963d54cf03501fc06777e5964bb3b4ecc2",
+            "status": "BOUND",
+            "pages": [],
+            "free": "Rein",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-202",
+            "register": "library-manifest",
+            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0.pdf",
+            "libSha256": "baaa1f5ceef30bb30efbd192375ad6ae89e3baa8ac195ae081542971f3a4343a",
+            "status": "BOUND",
+            "pages": [],
+            "free": "OpenStax University Physics Vol. 1",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "تحت رقم رينولدز 2000 الجريان صفحي، وفوق 3000 مضطرب، وبين الرقمين غير مستقر.",
@@ -18878,6 +19853,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -19097,6 +20073,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -19363,6 +20340,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -19853,6 +20831,22 @@ export const seasons: Season[] = [
             "code_source": "lib_code"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-177",
+            "register": "library-manifest",
+            "title": "NRCS-NEH-Part634-Ch4-Pipe-Flow-2022",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "NRCS-NEH-Part634-Ch4-Pipe-Flow-2022.pdf",
+            "libSha256": "2b62e8ea12b557780159b32c76faf4186739f49bfcef193be999789a27b7e52d",
+            "status": "BOUND",
+            "pages": [],
+            "free": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "معادلة هازن-ويليامز تجريبية، ولكل مادة وحالة معامل C مطبوع، والقيمة نفسها بتتدهور مع عمر الماسورة: 130 جديد و80 بعد تلاتين سنة لنفس الحديد غير المطلي.",
@@ -20329,6 +21323,22 @@ export const seasons: Season[] = [
             "code_source": "lib_code"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-177",
+            "register": "library-manifest",
+            "title": "NRCS-NEH-Part634-Ch4-Pipe-Flow-2022",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "NRCS-NEH-Part634-Ch4-Pipe-Flow-2022.pdf",
+            "libSha256": "2b62e8ea12b557780159b32c76faf4186739f49bfcef193be999789a27b7e52d",
+            "status": "BOUND",
+            "pages": [],
+            "free": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "فقد الوصلة الموضعي = معامل K مضروب في ارتفاع السرعة، والمعامل مطبوع لكل وصلة في جدول الدليل، وبيتجمع على الخط بالجمع مش بالمتوسط.",
@@ -20640,6 +21650,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -20878,6 +21889,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -21083,6 +22095,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -21406,6 +22419,22 @@ export const seasons: Season[] = [
             "unverified": true,
             "code": "177",
             "code_source": "lib_code"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-177",
+            "register": "library-manifest",
+            "title": "NRCS-NEH-Part634-Ch4-Pipe-Flow-2022",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "NRCS-NEH-Part634-Ch4-Pipe-Flow-2022.pdf",
+            "libSha256": "2b62e8ea12b557780159b32c76faf4186739f49bfcef193be999789a27b7e52d",
+            "status": "BOUND",
+            "pages": [],
+            "free": "المجلد: NRCS National Engineering Handbook, Title 210",
+            "mismatch": true
           }
         ],
         "rules": [
@@ -21894,6 +22923,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "245",
             "code_source": "lib_code"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-245",
+            "register": "library-manifest",
+            "title": "245-USACE-TM-3-34.70-FM-3-34.471-Plumbing-Pipe-Fitting-and-Sewerage-2012",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "245-USACE-TM-3-34.70-FM-3-34.471-Plumbing-Pipe-Fitting-and-Sewerage-2012.pdf",
+            "libSha256": "639796ba364d248dcaf7ff37564c8e392b1d37948d550cf32c43b3d0f9dbc4cf",
+            "status": "BOUND",
+            "pages": [],
+            "free": "المجلد: TM 3-34.70/MCRP 3-17.7E",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -22439,6 +23484,22 @@ export const seasons: Season[] = [
             "verified_by": "eye"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-177",
+            "register": "library-manifest",
+            "title": "NRCS-NEH-Part634-Ch4-Pipe-Flow-2022",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "NRCS-NEH-Part634-Ch4-Pipe-Flow-2022.pdf",
+            "libSha256": "2b62e8ea12b557780159b32c76faf4186739f49bfcef193be999789a27b7e52d",
+            "status": "BOUND",
+            "pages": [],
+            "free": "المجلد: NRCS National Engineering Handbook, Title 210",
+            "mismatch": true
+          }
+        ],
         "rules": [
           {
             "rule": "جيوب الهوا بتقلل التصرف من 5 إلى 15 في المية في الخطوط المدفوعة، ولحد 50 في المية في الجريان بالجاذبية منخفض الهيد؛ وغياب الهوا وقت التفريغ بيسحق الماسورة.",
@@ -22893,6 +23954,22 @@ export const seasons: Season[] = [
             "code_source": "lib_code"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-177",
+            "register": "library-manifest",
+            "title": "NRCS-NEH-Part634-Ch4-Pipe-Flow-2022",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "NRCS-NEH-Part634-Ch4-Pipe-Flow-2022.pdf",
+            "libSha256": "2b62e8ea12b557780159b32c76faf4186739f49bfcef193be999789a27b7e52d",
+            "status": "BOUND",
+            "pages": [],
+            "free": "المجلد: NRCS National Engineering Handbook, Title 210",
+            "mismatch": true
+          }
+        ],
         "rules": [
           {
             "rule": "الاندفاع الهيدروليكي تغيّر سريع في التصرف والضغط، مصادره إغلاق صمام أو فشل مضخة أو زيادة مفاجئة في الطلب؛ الموجة بتسير بسرعة حوالي 1440 م/ث أو 4700 قدم/ث، وبتنعكس عند طرفي الخط وتتكرر لحد ما الاحتكاك يخمدها.",
@@ -23289,6 +24366,22 @@ export const seasons: Season[] = [
             "unverified": true,
             "code": "177",
             "code_source": "lib_code"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-177",
+            "register": "library-manifest",
+            "title": "NRCS-NEH-Part634-Ch4-Pipe-Flow-2022",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "NRCS-NEH-Part634-Ch4-Pipe-Flow-2022.pdf",
+            "libSha256": "2b62e8ea12b557780159b32c76faf4186739f49bfcef193be999789a27b7e52d",
+            "status": "BOUND",
+            "pages": [],
+            "free": "المجلد: NRCS National Engineering Handbook, Title 210",
+            "mismatch": true
           }
         ],
         "rules": [
@@ -23745,6 +24838,26 @@ export const seasons: Season[] = [
             "code_source": "lib_code",
             "page": 26,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-151",
+            "register": "library-manifest",
+            "title": "151-UFC-3-230-01-Water-Storage-and-Distribution-c3",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "151-UFC-3-230-01-Water-Storage-and-Distribution-c3.pdf",
+            "libSha256": "a72fa2ce64289aab35d2779b96dfed47275047c7b47c704a4272fb6060a94a5b",
+            "status": "BOUND",
+            "pages": [
+              "20",
+              "23",
+              "26"
+            ],
+            "free": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -24275,6 +25388,22 @@ export const seasons: Season[] = [
             "code_source": "lib_code"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-130",
+            "register": "library-manifest",
+            "title": "130-EPA-Control-and-Mitigation-of-Drinking-Water-Losses-816-R-10-019",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "130-EPA-Control-and-Mitigation-of-Drinking-Water-Losses-816-R-10-019.pdf",
+            "libSha256": "4a7cfbc0c837fac487c90953b05cd1179a83734e9ba02e030f124c85e50ded6f",
+            "status": "BOUND",
+            "pages": [],
+            "free": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الفقد الحقيقي = فقد النقل + فقد التوزيع + فقد الخزانات + فقد خطوط الخدمة، والمؤشر بيتقسم على عدد الوصلات أو طول الخطوط حسب كثافة الوصلات (حد 32 وصلة/ميل).",
@@ -24729,6 +25858,38 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-49",
+            "register": "library-manifest",
+            "title": "49 HEC-RAS 6.6 - Hydraulic Reference Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "49 HEC-RAS 6.6 - Hydraulic Reference Manual.pdf",
+            "libSha256": "9360ef093696d1c05eccb05f5d68897a68433ca14fd7c296cbec3e95850de9df",
+            "status": "BOUND",
+            "pages": [
+              "133"
+            ],
+            "free": "HEC-RAS Hydraulic Reference Manual 6.6",
+            "mismatch": false
+          },
+          {
+            "label": "REG-900",
+            "register": "سجل-SRC",
+            "title": "FAO Training manual no. 7 «CANALS» — Water Resources, Development and Management Service",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "fao-ai585e.pdf",
+            "libSha256": "",
+            "status": "REGISTERED",
+            "pages": [],
+            "free": "FAO Training manual no. 7 «CANALS»",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "التصرف هو حجم المية المنقول كل ثانية، ووحداته اللتر والمتر المكعب، والمتر المكعب ألف لتر.",
@@ -25145,6 +26306,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "900",
             "code_source": "sid_num"
+          }
+        ],
+        "sources": [
+          {
+            "label": "REG-900",
+            "register": "سجل-SRC",
+            "title": "FAO Training manual no. 7 «CANALS» — Water Resources, Development and Management Service",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "fao-ai585e.pdf",
+            "libSha256": "",
+            "status": "REGISTERED",
+            "pages": [],
+            "free": "FAO Training manual no. 7 «CANALS»",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -25746,6 +26923,36 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-49",
+            "register": "library-manifest",
+            "title": "49 HEC-RAS 6.6 - Hydraulic Reference Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "49 HEC-RAS 6.6 - Hydraulic Reference Manual.pdf",
+            "libSha256": "9360ef093696d1c05eccb05f5d68897a68433ca14fd7c296cbec3e95850de9df",
+            "status": "BOUND",
+            "pages": [],
+            "free": "HEC-RAS Hydraulic Reference Manual 6.6",
+            "mismatch": false
+          },
+          {
+            "label": "REG-900",
+            "register": "سجل-SRC",
+            "title": "FAO Training manual no. 7 «CANALS» — Water Resources, Development and Management Service",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "fao-ai585e.pdf",
+            "libSha256": "",
+            "status": "REGISTERED",
+            "pages": [],
+            "free": "FAO Training manual no. 7 «CANALS»",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "التصرف بيتكتب باللتر أو بالمتر المكعب، و1 م³ = 1 000 لتر، والسعة هي أقصى تصرف قبل وصول المنسوب للحد الأعلى.",
@@ -26285,6 +27492,50 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-49",
+            "register": "library-manifest",
+            "title": "49 HEC-RAS 6.6 - Hydraulic Reference Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "49 HEC-RAS 6.6 - Hydraulic Reference Manual.pdf",
+            "libSha256": "9360ef093696d1c05eccb05f5d68897a68433ca14fd7c296cbec3e95850de9df",
+            "status": "BOUND",
+            "pages": [],
+            "free": "HEC-RAS Hydraulic Reference Manual 6.6",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-86",
+            "register": "library-manifest",
+            "title": "86 FAO IDP 62 - تخطيط وتصميم شبكات الصرف الزراعي (250 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "86 FAO IDP 62 - تخطيط وتصميم شبكات الصرف الزراعي (250 ص).pdf",
+            "libSha256": "3812f61c1c1b1f337f4bbe8a0a2de8a9466d503359bb95aff73af38452fde986",
+            "status": "BOUND",
+            "pages": [],
+            "free": "FAO Irrigation and Drainage Paper 62",
+            "mismatch": true
+          },
+          {
+            "label": "REG-900",
+            "register": "سجل-SRC",
+            "title": "FAO Training manual no. 7 «CANALS» — Water Resources, Development and Management Service",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "fao-ai585e.pdf",
+            "libSha256": "",
+            "status": "REGISTERED",
+            "pages": [],
+            "free": "FAO Training manual no. 7 «CANALS»",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "رقم فرود = السرعة ÷ جذر (الجاذبية × العمق)، والجاذبية 9.81 م/ث²، وأقل من 1 هادي وأكبر من 1 سريع.",
@@ -26756,6 +28007,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "900",
             "code_source": "sid_num"
+          }
+        ],
+        "sources": [
+          {
+            "label": "REG-900",
+            "register": "سجل-SRC",
+            "title": "FAO Training manual no. 7 «CANALS» — Water Resources, Development and Management Service",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "fao-ai585e.pdf",
+            "libSha256": "",
+            "status": "REGISTERED",
+            "pages": [],
+            "free": "FAO Training manual no. 7 «CANALS»",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -27326,6 +28593,22 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [
+          {
+            "label": "REG-900",
+            "register": "سجل-SRC",
+            "title": "FAO Training manual no. 7 «CANALS» — Water Resources, Development and Management Service",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "fao-ai585e.pdf",
+            "libSha256": "",
+            "status": "REGISTERED",
+            "pages": [],
+            "free": "FAO Training manual no. 7 «CANALS»",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "أقصى منسوب مسموح = ارتفاع الجسر من القاع ناقص المساحة الحرة.",
@@ -27741,6 +29024,36 @@ export const seasons: Season[] = [
             "code_source": "sid_num"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-49",
+            "register": "library-manifest",
+            "title": "49 HEC-RAS 6.6 - Hydraulic Reference Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "49 HEC-RAS 6.6 - Hydraulic Reference Manual.pdf",
+            "libSha256": "9360ef093696d1c05eccb05f5d68897a68433ca14fd7c296cbec3e95850de9df",
+            "status": "BOUND",
+            "pages": [],
+            "free": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49)",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-72",
+            "register": "library-manifest",
+            "title": "72 USBR Small Canal Structures (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "72 USBR Small Canal Structures (1978).pdf",
+            "libSha256": "831bfda15e1225fd9a554db0188fbdb17c1f76f40ec5346be13a65a2c6bf8d9e",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USBR Design of Small Canal Structures (1978) (كود 72)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "معادلة الطاقة مش صالحة عند القفزة؛ تُستخدم معادلة كمية الحركة المبنية على قانون نيوتن التاني.",
@@ -28131,6 +29444,22 @@ export const seasons: Season[] = [
             "code_source": "sid_num"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-72",
+            "register": "library-manifest",
+            "title": "72 USBR Small Canal Structures (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "72 USBR Small Canal Structures (1978).pdf",
+            "libSha256": "831bfda15e1225fd9a554db0188fbdb17c1f76f40ec5346be13a65a2c6bf8d9e",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USBR Design of Small Canal Structures (1978) (كود 72)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "البارشال بيقيس من 0.01 لـ3000 قدم مكعبة/ثانية، والنطاق المغطى في المرجع من 0.05 لـ139.5 بعروق 6 بوصة لـ8 أقدام.",
@@ -28513,6 +29842,22 @@ export const seasons: Season[] = [
             "code_source": "sid_num"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-49",
+            "register": "library-manifest",
+            "title": "49 HEC-RAS 6.6 - Hydraulic Reference Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "49 HEC-RAS 6.6 - Hydraulic Reference Manual.pdf",
+            "libSha256": "9360ef093696d1c05eccb05f5d68897a68433ca14fd7c296cbec3e95850de9df",
+            "status": "BOUND",
+            "pages": [],
+            "free": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "المنسوب بيتحسب من مقطع لمقطع بحل معادلة الطاقة بطريقة تكرارية (standard step).",
@@ -28857,6 +30202,22 @@ export const seasons: Season[] = [
             "code_source": "sid_num"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-49",
+            "register": "library-manifest",
+            "title": "49 HEC-RAS 6.6 - Hydraulic Reference Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "49 HEC-RAS 6.6 - Hydraulic Reference Manual.pdf",
+            "libSha256": "9360ef093696d1c05eccb05f5d68897a68433ca14fd7c296cbec3e95850de9df",
+            "status": "BOUND",
+            "pages": [],
+            "free": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "خمس صيغ للفقد الاحتكاكي، الافتراضية متوسط التصرف لأنها الأفضل عمومًا على مدى أنواع المنحنيات.",
@@ -29157,6 +30518,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "49",
             "code_source": "sid_num"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-49",
+            "register": "library-manifest",
+            "title": "49 HEC-RAS 6.6 - Hydraulic Reference Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "49 HEC-RAS 6.6 - Hydraulic Reference Manual.pdf",
+            "libSha256": "9360ef093696d1c05eccb05f5d68897a68433ca14fd7c296cbec3e95850de9df",
+            "status": "BOUND",
+            "pages": [],
+            "free": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -29491,6 +30868,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "49",
             "code_source": "sid_num"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-49",
+            "register": "library-manifest",
+            "title": "49 HEC-RAS 6.6 - Hydraulic Reference Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "49 HEC-RAS 6.6 - Hydraulic Reference Manual.pdf",
+            "libSha256": "9360ef093696d1c05eccb05f5d68897a68433ca14fd7c296cbec3e95850de9df",
+            "status": "BOUND",
+            "pages": [],
+            "free": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -29852,6 +31245,36 @@ export const seasons: Season[] = [
             "code_source": "sid_num"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-49",
+            "register": "library-manifest",
+            "title": "49 HEC-RAS 6.6 - Hydraulic Reference Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "49 HEC-RAS 6.6 - Hydraulic Reference Manual.pdf",
+            "libSha256": "9360ef093696d1c05eccb05f5d68897a68433ca14fd7c296cbec3e95850de9df",
+            "status": "BOUND",
+            "pages": [],
+            "free": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49)",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-72",
+            "register": "library-manifest",
+            "title": "72 USBR Small Canal Structures (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "72 USBR Small Canal Structures (1978).pdf",
+            "libSha256": "831bfda15e1225fd9a554db0188fbdb17c1f76f40ec5346be13a65a2c6bf8d9e",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USBR Design of Small Canal Structures (1978) (كود 72)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "معاملات فقد الانتقال المكسور الظهر: K1 = 0.4 للمدخل وK2 = 0.7 للمخرج.",
@@ -30193,6 +31616,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "72",
             "code_source": "sid_num"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-72",
+            "register": "library-manifest",
+            "title": "72 USBR Small Canal Structures (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "72 USBR Small Canal Structures (1978).pdf",
+            "libSha256": "831bfda15e1225fd9a554db0188fbdb17c1f76f40ec5346be13a65a2c6bf8d9e",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USBR Design of Small Canal Structures (1978) (كود 72)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -30569,6 +32008,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "900",
             "code_source": "sid_num"
+          }
+        ],
+        "sources": [
+          {
+            "label": "REG-900",
+            "register": "سجل-SRC",
+            "title": "FAO Training manual no. 7 «CANALS» — Water Resources, Development and Management Service",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "fao-ai585e.pdf",
+            "libSha256": "",
+            "status": "REGISTERED",
+            "pages": [],
+            "free": "FAO Training manual no. 7 «CANALS» (كود 900)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -31002,6 +32457,54 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-189",
+            "register": "library-manifest",
+            "title": "189-USACE-TM-5-813-3-AFM-88-10-Water-Supply-Water-Treatment-1985",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "189-USACE-TM-5-813-3-AFM-88-10-Water-Supply-Water-Treatment-1985.pdf",
+            "libSha256": "9d7c5d08f8d37d051e9c04b0919c4b99f1341c06cacbdae39b713d0848beae53",
+            "status": "BOUND",
+            "pages": [],
+            "free": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment»",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-197",
+            "register": "library-manifest",
+            "title": "197-Hem-Chemical-Characteristics-of-Natural-Water-WSP2254-1985",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "197-Hem-Chemical-Characteristics-of-Natural-Water-WSP2254-1985.pdf",
+            "libSha256": "2544a4631761b27d4e36de16874b289e93970c2b0cf93cdb5304d7e098a7fad3",
+            "status": "BOUND",
+            "pages": [
+              "165"
+            ],
+            "free": "[197] USGS Water-Supply Paper 2254 «Study and Interpretation of the Chemical Characteristics of Natural Water» (Hem)",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-244",
+            "register": "library-manifest",
+            "title": "",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "",
+            "libSha256": "",
+            "status": "UNRESOLVED",
+            "pages": [
+              "5"
+            ],
+            "free": "[244] EPA «Equations Utilized In Conjunction With ISM02.3» (نوفمبر 2015)",
+            "mismatch": false
+          }
+        ],
         "rules": [],
         "script": {
           "scenes": [
@@ -31385,6 +32888,22 @@ export const seasons: Season[] = [
             "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
             "unverified": false,
             "code": null
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-189",
+            "register": "library-manifest",
+            "title": "189-USACE-TM-5-813-3-AFM-88-10-Water-Supply-Water-Treatment-1985",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "189-USACE-TM-5-813-3-AFM-88-10-Water-Supply-Water-Treatment-1985.pdf",
+            "libSha256": "9d7c5d08f8d37d051e9c04b0919c4b99f1341c06cacbdae39b713d0848beae53",
+            "status": "BOUND",
+            "pages": [],
+            "free": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment»",
+            "mismatch": false
           }
         ],
         "rules": [],
@@ -31832,6 +33351,22 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-189",
+            "register": "library-manifest",
+            "title": "189-USACE-TM-5-813-3-AFM-88-10-Water-Supply-Water-Treatment-1985",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "189-USACE-TM-5-813-3-AFM-88-10-Water-Supply-Water-Treatment-1985.pdf",
+            "libSha256": "9d7c5d08f8d37d051e9c04b0919c4b99f1341c06cacbdae39b713d0848beae53",
+            "status": "BOUND",
+            "pages": [],
+            "free": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment»",
+            "mismatch": false
+          }
+        ],
         "rules": [],
         "script": {
           "scenes": [
@@ -32169,6 +33704,22 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-189",
+            "register": "library-manifest",
+            "title": "189-USACE-TM-5-813-3-AFM-88-10-Water-Supply-Water-Treatment-1985",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "189-USACE-TM-5-813-3-AFM-88-10-Water-Supply-Water-Treatment-1985.pdf",
+            "libSha256": "9d7c5d08f8d37d051e9c04b0919c4b99f1341c06cacbdae39b713d0848beae53",
+            "status": "BOUND",
+            "pages": [],
+            "free": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment»",
+            "mismatch": false
+          }
+        ],
         "rules": [],
         "script": {
           "scenes": [
@@ -32501,6 +34052,22 @@ export const seasons: Season[] = [
             "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
             "unverified": false,
             "code": null
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-189",
+            "register": "library-manifest",
+            "title": "189-USACE-TM-5-813-3-AFM-88-10-Water-Supply-Water-Treatment-1985",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "189-USACE-TM-5-813-3-AFM-88-10-Water-Supply-Water-Treatment-1985.pdf",
+            "libSha256": "9d7c5d08f8d37d051e9c04b0919c4b99f1341c06cacbdae39b713d0848beae53",
+            "status": "BOUND",
+            "pages": [],
+            "free": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment»",
+            "mismatch": false
           }
         ],
         "rules": [],
@@ -32837,6 +34404,38 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-239",
+            "register": "library-manifest",
+            "title": "",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "",
+            "libSha256": "",
+            "status": "UNRESOLVED",
+            "pages": [
+              "135"
+            ],
+            "free": "[239] EPA «Design Manual: Municipal Wastewater Disinfection» (EPA 625/1-86/021، أكتوبر 1986)",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-240",
+            "register": "library-manifest",
+            "title": "",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "",
+            "libSha256": "",
+            "status": "UNRESOLVED",
+            "pages": [],
+            "free": "[240] EPA «Wastewater Technology Fact Sheet: Disinfection for Small Systems» (EPA 832-F-03-024)",
+            "mismatch": false
+          }
+        ],
         "rules": [],
         "script": {
           "scenes": [
@@ -33158,6 +34757,22 @@ export const seasons: Season[] = [
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-189",
+            "register": "library-manifest",
+            "title": "189-USACE-TM-5-813-3-AFM-88-10-Water-Supply-Water-Treatment-1985",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "189-USACE-TM-5-813-3-AFM-88-10-Water-Supply-Water-Treatment-1985.pdf",
+            "libSha256": "9d7c5d08f8d37d051e9c04b0919c4b99f1341c06cacbdae39b713d0848beae53",
+            "status": "BOUND",
+            "pages": [],
+            "free": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment»",
+            "mismatch": false
           }
         ],
         "rules": [],
@@ -33516,6 +35131,27 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 8,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-149",
+            "register": "library-manifest",
+            "title": "149-UFC-3-240-02-Domestic-Wastewater-Treatment-2012",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "149-UFC-3-240-02-Domestic-Wastewater-Treatment-2012.pdf",
+            "libSha256": "d459e8c1d2cfa236987629065a2a808b4e9ae11390a7a5aaebe6ab5e4fe947e1",
+            "status": "BOUND",
+            "pages": [
+              "5",
+              "6",
+              "7",
+              "8"
+            ],
+            "free": "[149] UFC 3-240-02 Domestic Wastewater Treatment (1 November 2012)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -33948,6 +35584,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "180",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-180",
+            "register": "library-manifest",
+            "title": "180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988.pdf",
+            "libSha256": "0b9864fe6958ebde9b79f93ddaa56bd4c83e5746b7bd42c3337cb11ef350a094",
+            "status": "BOUND",
+            "pages": [],
+            "free": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -34395,6 +36047,22 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-180",
+            "register": "library-manifest",
+            "title": "180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988.pdf",
+            "libSha256": "0b9864fe6958ebde9b79f93ddaa56bd4c83e5746b7bd42c3337cb11ef350a094",
+            "status": "BOUND",
+            "pages": [],
+            "free": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الترسيب الابتدائي المصمم كويس بيشيل من 50 إلى 65 في المية من العوالق العالقة ومن 25 إلى 40 في المية من الأكسجين الحيوي الممتص.",
@@ -34788,6 +36456,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "180",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-180",
+            "register": "library-manifest",
+            "title": "180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988.pdf",
+            "libSha256": "0b9864fe6958ebde9b79f93ddaa56bd4c83e5746b7bd42c3337cb11ef350a094",
+            "status": "BOUND",
+            "pages": [],
+            "free": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -35195,6 +36879,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "180",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-180",
+            "register": "library-manifest",
+            "title": "180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988.pdf",
+            "libSha256": "0b9864fe6958ebde9b79f93ddaa56bd4c83e5746b7bd42c3337cb11ef350a094",
+            "status": "BOUND",
+            "pages": [],
+            "free": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -35686,6 +37386,22 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-180",
+            "register": "library-manifest",
+            "title": "180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988.pdf",
+            "libSha256": "0b9864fe6958ebde9b79f93ddaa56bd4c83e5746b7bd42c3337cb11ef350a094",
+            "status": "BOUND",
+            "pages": [],
+            "free": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الحوض بيتصمم على المتوسط اليومي أو تصريف أقصى ثلاث ساعات أيهما أكبر، والملحقات كلها على تصريف الذروة، وبثلاثة أضعاف المتوسط لو مفيش بيانات.",
@@ -36150,6 +37866,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "180",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-180",
+            "register": "library-manifest",
+            "title": "180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988.pdf",
+            "libSha256": "0b9864fe6958ebde9b79f93ddaa56bd4c83e5746b7bd42c3337cb11ef350a094",
+            "status": "BOUND",
+            "pages": [],
+            "free": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -36661,6 +38393,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "180",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-180",
+            "register": "library-manifest",
+            "title": "180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988.pdf",
+            "libSha256": "0b9864fe6958ebde9b79f93ddaa56bd4c83e5746b7bd42c3337cb11ef350a094",
+            "status": "BOUND",
+            "pages": [],
+            "free": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -37270,6 +39018,36 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "233",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-232",
+            "register": "library-manifest",
+            "title": "232-EPA-Wastewater-Technology-Fact-Sheet-Granular-Activated-Carbon-EPA832-F-00-017",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "232-EPA-Wastewater-Technology-Fact-Sheet-Granular-Activated-Carbon-EPA832-F-00-017.pdf",
+            "libSha256": "373ba11ea0d819ba356b4fc0c6964599fc62edd48ee395271432844a1463271f",
+            "status": "BOUND",
+            "pages": [],
+            "free": "[232] EPA 832-F-00-017 «Wastewater Technology Fact Sheet",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-233",
+            "register": "library-manifest",
+            "title": "233-EPA-Membrane-Filtration-Guidance-Manual-EPA815-R-06-009",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "233-EPA-Membrane-Filtration-Guidance-Manual-EPA815-R-06-009.pdf",
+            "libSha256": "45872c75488960e62f1ff4367353f547bb1228d5644e1825aacf2faa1841ec75",
+            "status": "BOUND",
+            "pages": [],
+            "free": "[233] EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -37957,6 +39735,55 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-235",
+            "register": "library-manifest",
+            "title": "",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "",
+            "libSha256": "",
+            "status": "UNRESOLVED",
+            "pages": [],
+            "free": "[235] EPA 932-F-99-073 «Wastewater Technology Fact Sheet",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-236",
+            "register": "library-manifest",
+            "title": "",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "",
+            "libSha256": "",
+            "status": "UNRESOLVED",
+            "pages": [
+              "2",
+              "3",
+              "5",
+              "7"
+            ],
+            "free": "[236] EPA 832-F-00-038 «Wastewater Management Fact Sheet",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-238",
+            "register": "library-manifest",
+            "title": "",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "",
+            "libSha256": "",
+            "status": "UNRESOLVED",
+            "pages": [],
+            "free": "[238] EPA 832-R-08-009 «Municipal Nutrient Removal Technologies Reference Document» (September 2008)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "المفاعل الدفعي بيجمع التهوية والترسيب في حوض واحد بالترتيب الزمني، والأرقام الحاكمة نسبة الغذاء للكتلة وزمن الدورة وزمن المكوث الهيدروليكي.",
@@ -38409,6 +40236,22 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-238",
+            "register": "library-manifest",
+            "title": "",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "",
+            "libSha256": "",
+            "status": "UNRESOLVED",
+            "pages": [],
+            "free": "[238] EPA 832-R-08-009 «Municipal Nutrient Removal Technologies Reference Document» (September 2008)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "النيتروجين محتاج مناطق متعاقبة: هوائية للنترجة وأنوكسيكية لنزع النترات، والمناطق الأنوكسيكية بتاخد من 35 لـ50 في المية من حجم المعالجة الثانوية.",
@@ -38849,6 +40692,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "180",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-180",
+            "register": "library-manifest",
+            "title": "180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988.pdf",
+            "libSha256": "0b9864fe6958ebde9b79f93ddaa56bd4c83e5746b7bd42c3337cb11ef350a094",
+            "status": "BOUND",
+            "pages": [],
+            "free": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -39374,6 +41233,22 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-190",
+            "register": "library-manifest",
+            "title": "190-EPA-2012-Guidelines-for-Water-Reuse",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "190-EPA-2012-Guidelines-for-Water-Reuse.pdf",
+            "libSha256": "fc277b92cba59d9de99f58e7eca2e1e851649e06d7b399642ec052814f339f28",
+            "status": "BOUND",
+            "pages": [],
+            "free": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "مستوى المعالجة والجودة بيتحدد بالاستخدام النهائي، ومكان الاستخدام (مقيّد ولا مفتوح للناس) هو اللي بيفصل الفئتين.",
@@ -39746,6 +41621,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -40055,6 +41931,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -40316,6 +42193,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -40665,6 +42543,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -40914,6 +42793,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -41157,6 +43037,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -41431,6 +43312,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -41682,6 +43564,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -41989,6 +43872,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -42242,6 +44126,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -42469,6 +44354,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -42715,6 +44601,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -42953,6 +44840,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -43203,6 +45091,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -43438,6 +45327,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -43721,6 +45611,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -43993,6 +45884,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -44264,6 +46156,7 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -44562,6 +46455,7 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -44825,6 +46719,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -45057,6 +46952,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -45281,6 +47177,7 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -45509,6 +47406,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -45757,6 +47655,7 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -46009,6 +47908,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -46256,6 +48156,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -46503,6 +48404,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -46737,6 +48639,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -47028,6 +48931,24 @@ export const seasons: Season[] = [
             "page_source": "writer"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-38",
+            "register": "library-manifest",
+            "title": "38 Urban Drainage Design - HEC-22 - Fourth Edition (2024)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "38 Urban Drainage Design - HEC-22 - Fourth Edition (2024).pdf",
+            "libSha256": "06fb11aa4c0fca2a66e9d7f01c592f5b07064be3a32de8b86647d1b4b165a49d",
+            "status": "BOUND",
+            "pages": [
+              "26"
+            ],
+            "free": "مجلد HEC-22 4th ed",
+            "mismatch": true
+          }
+        ],
         "rules": [],
         "script": {
           "scenes": [
@@ -47306,6 +49227,24 @@ export const seasons: Season[] = [
             "page_source": "writer"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-48",
+            "register": "library-manifest",
+            "title": "48 HEC-HMS 4.12 - User's Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "48 HEC-HMS 4.12 - User's Manual.pdf",
+            "libSha256": "92c31cc1aaf9bcb136a57e0990ebde87a79a23e4d1abc9822dbd4170e5963572",
+            "status": "BOUND",
+            "pages": [
+              "470"
+            ],
+            "free": "مجلد HEC-HMS 4.12 User's Manual",
+            "mismatch": false
+          }
+        ],
         "rules": [],
         "script": {
           "scenes": [
@@ -47581,6 +49520,24 @@ export const seasons: Season[] = [
             "code_source": "manifest_id",
             "page": 80,
             "page_source": "writer"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-71",
+            "register": "library-manifest",
+            "title": "71 USGS TM 4-A3 - Statistical Methods in Water Resources (Helsel et al 2020)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "71 USGS TM 4-A3 - Statistical Methods in Water Resources (Helsel et al 2020).pdf",
+            "libSha256": "adf99da3ba821cc858056663ba5c3f5c0954013a308d314338af5f99893f907f",
+            "status": "BOUND",
+            "pages": [
+              "80"
+            ],
+            "free": "مجلد USGS TM 4-A3",
+            "mismatch": false
           }
         ],
         "rules": [],
@@ -47930,6 +49887,41 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-38",
+            "register": "library-manifest",
+            "title": "38 Urban Drainage Design - HEC-22 - Fourth Edition (2024)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "38 Urban Drainage Design - HEC-22 - Fourth Edition (2024).pdf",
+            "libSha256": "06fb11aa4c0fca2a66e9d7f01c592f5b07064be3a32de8b86647d1b4b165a49d",
+            "status": "BOUND",
+            "pages": [
+              "27",
+              "28"
+            ],
+            "free": "مجلد HEC-22 4th ed",
+            "mismatch": true
+          },
+          {
+            "label": "LIB-48",
+            "register": "library-manifest",
+            "title": "48 HEC-HMS 4.12 - User's Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "48 HEC-HMS 4.12 - User's Manual.pdf",
+            "libSha256": "92c31cc1aaf9bcb136a57e0990ebde87a79a23e4d1abc9822dbd4170e5963572",
+            "status": "BOUND",
+            "pages": [
+              "366"
+            ],
+            "free": "مجلد HEC-HMS 4.12 User's Manual",
+            "mismatch": false
+          }
+        ],
         "rules": [],
         "script": {
           "scenes": [
@@ -48239,6 +50231,39 @@ export const seasons: Season[] = [
             "what": "حجم الجريان = 25 مليمتر على 12 كيلومتر مربع، بالمتر المكعب",
             "type": "derived",
             "unverified": false
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-48",
+            "register": "library-manifest",
+            "title": "48 HEC-HMS 4.12 - User's Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "48 HEC-HMS 4.12 - User's Manual.pdf",
+            "libSha256": "92c31cc1aaf9bcb136a57e0990ebde87a79a23e4d1abc9822dbd4170e5963572",
+            "status": "BOUND",
+            "pages": [
+              "365",
+              "366"
+            ],
+            "free": "مجلد HEC-HMS 4.12 User's Manual",
+            "mismatch": false
+          },
+          {
+            "label": "REG-901",
+            "register": "سجل-SRC",
+            "title": "FAO Training manual no. 8 «Structures» — Water Resources, Development and Management Service",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "fao-ai586e.pdf",
+            "libSha256": "",
+            "status": "REGISTERED",
+            "pages": [],
+            "free": "HEC-HMS Technical Reference Manual (CPD-74B)",
+            "mismatch": true
           }
         ],
         "rules": [],
@@ -48646,6 +50671,38 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-48",
+            "register": "library-manifest",
+            "title": "48 HEC-HMS 4.12 - User's Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "48 HEC-HMS 4.12 - User's Manual.pdf",
+            "libSha256": "92c31cc1aaf9bcb136a57e0990ebde87a79a23e4d1abc9822dbd4170e5963572",
+            "status": "BOUND",
+            "pages": [
+              "394"
+            ],
+            "free": "مجلد HEC-HMS 4.12 User's Manual",
+            "mismatch": false
+          },
+          {
+            "label": "REG-901",
+            "register": "سجل-SRC",
+            "title": "FAO Training manual no. 8 «Structures» — Water Resources, Development and Management Service",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "fao-ai586e.pdf",
+            "libSha256": "",
+            "status": "REGISTERED",
+            "pages": [],
+            "free": "HEC-HMS Technical Reference Manual (CPD-74B)",
+            "mismatch": true
+          }
+        ],
         "rules": [],
         "script": {
           "scenes": [
@@ -48923,6 +50980,24 @@ export const seasons: Season[] = [
             "what": "التصرف = 210 × e مرفوع لأس (سالب 0.006 × 45)",
             "type": "derived",
             "unverified": false
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-38",
+            "register": "library-manifest",
+            "title": "38 Urban Drainage Design - HEC-22 - Fourth Edition (2024)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "38 Urban Drainage Design - HEC-22 - Fourth Edition (2024).pdf",
+            "libSha256": "06fb11aa4c0fca2a66e9d7f01c592f5b07064be3a32de8b86647d1b4b165a49d",
+            "status": "BOUND",
+            "pages": [
+              "90"
+            ],
+            "free": "مجلد HEC-22 4th ed",
+            "mismatch": true
           }
         ],
         "rules": [],
@@ -49222,6 +51297,24 @@ export const seasons: Season[] = [
             "what": "فترة الرجوع في السيناريو التاني، بالسنة",
             "type": "given",
             "unverified": false
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-71",
+            "register": "library-manifest",
+            "title": "71 USGS TM 4-A3 - Statistical Methods in Water Resources (Helsel et al 2020)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "71 USGS TM 4-A3 - Statistical Methods in Water Resources (Helsel et al 2020).pdf",
+            "libSha256": "adf99da3ba821cc858056663ba5c3f5c0954013a308d314338af5f99893f907f",
+            "status": "BOUND",
+            "pages": [
+              "80"
+            ],
+            "free": "مجلد USGS TM 4-A3",
+            "mismatch": false
           }
         ],
         "rules": [],
@@ -49540,6 +51633,24 @@ export const seasons: Season[] = [
             "page_source": "writer"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-71",
+            "register": "library-manifest",
+            "title": "71 USGS TM 4-A3 - Statistical Methods in Water Resources (Helsel et al 2020)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "71 USGS TM 4-A3 - Statistical Methods in Water Resources (Helsel et al 2020).pdf",
+            "libSha256": "adf99da3ba821cc858056663ba5c3f5c0954013a308d314338af5f99893f907f",
+            "status": "BOUND",
+            "pages": [
+              "72"
+            ],
+            "free": "مجلد USGS TM 4-A3",
+            "mismatch": false
+          }
+        ],
         "rules": [],
         "script": {
           "scenes": [
@@ -49850,6 +51961,24 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 290,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-48",
+            "register": "library-manifest",
+            "title": "48 HEC-HMS 4.12 - User's Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "48 HEC-HMS 4.12 - User's Manual.pdf",
+            "libSha256": "92c31cc1aaf9bcb136a57e0990ebde87a79a23e4d1abc9822dbd4170e5963572",
+            "status": "BOUND",
+            "pages": [
+              "290"
+            ],
+            "free": "HEC-HMS 4.12 User's Manual",
+            "mismatch": false
           }
         ],
         "rules": [],
@@ -50223,6 +52352,27 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-48",
+            "register": "library-manifest",
+            "title": "48 HEC-HMS 4.12 - User's Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "48 HEC-HMS 4.12 - User's Manual.pdf",
+            "libSha256": "92c31cc1aaf9bcb136a57e0990ebde87a79a23e4d1abc9822dbd4170e5963572",
+            "status": "BOUND",
+            "pages": [
+              "126",
+              "470",
+              "342",
+              "394"
+            ],
+            "free": "HEC-HMS 4.12 User's Manual",
+            "mismatch": false
+          }
+        ],
         "rules": [],
         "script": {
           "scenes": [
@@ -50571,6 +52721,25 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "49",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-49",
+            "register": "library-manifest",
+            "title": "49 HEC-RAS 6.6 - Hydraulic Reference Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "49 HEC-RAS 6.6 - Hydraulic Reference Manual.pdf",
+            "libSha256": "9360ef093696d1c05eccb05f5d68897a68433ca14fd7c296cbec3e95850de9df",
+            "status": "BOUND",
+            "pages": [
+              "131",
+              "33"
+            ],
+            "free": "HEC-RAS 6.6 Hydraulic Reference Manual",
+            "mismatch": false
           }
         ],
         "rules": [],
@@ -50952,6 +53121,26 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-50",
+            "register": "library-manifest",
+            "title": "50 HEC-RAS 6.6 - 2D User's Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "50 HEC-RAS 6.6 - 2D User's Manual.pdf",
+            "libSha256": "84ac836eaf207b14e2bf531bb77f49b5976735dbfed5aa1f520447a2661cc399",
+            "status": "BOUND",
+            "pages": [
+              "11",
+              "203",
+              "210"
+            ],
+            "free": "HEC-RAS 2D 6.6 User's Manual",
+            "mismatch": false
+          }
+        ],
         "rules": [],
         "script": {
           "scenes": [
@@ -51213,6 +53402,25 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 241,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-50",
+            "register": "library-manifest",
+            "title": "50 HEC-RAS 6.6 - 2D User's Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "50 HEC-RAS 6.6 - 2D User's Manual.pdf",
+            "libSha256": "84ac836eaf207b14e2bf531bb77f49b5976735dbfed5aa1f520447a2661cc399",
+            "status": "BOUND",
+            "pages": [
+              "233",
+              "241"
+            ],
+            "free": "HEC-RAS 2D 6.6 User's Manual",
+            "mismatch": false
           }
         ],
         "rules": [],
@@ -51559,6 +53767,25 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 58,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-71",
+            "register": "library-manifest",
+            "title": "71 USGS TM 4-A3 - Statistical Methods in Water Resources (Helsel et al 2020)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "71 USGS TM 4-A3 - Statistical Methods in Water Resources (Helsel et al 2020).pdf",
+            "libSha256": "adf99da3ba821cc858056663ba5c3f5c0954013a308d314338af5f99893f907f",
+            "status": "BOUND",
+            "pages": [
+              "57",
+              "58"
+            ],
+            "free": "مجلد USGS TM 4-A3",
+            "mismatch": false
           }
         ],
         "rules": [],
@@ -52150,6 +54377,26 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-38",
+            "register": "library-manifest",
+            "title": "38 Urban Drainage Design - HEC-22 - Fourth Edition (2024)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "38 Urban Drainage Design - HEC-22 - Fourth Edition (2024).pdf",
+            "libSha256": "06fb11aa4c0fca2a66e9d7f01c592f5b07064be3a32de8b86647d1b4b165a49d",
+            "status": "BOUND",
+            "pages": [
+              "25",
+              "26",
+              "27"
+            ],
+            "free": "مجلد HEC-22 4th ed",
+            "mismatch": true
+          }
+        ],
         "rules": [],
         "script": {
           "scenes": [
@@ -52523,6 +54770,38 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-111",
+            "register": "library-manifest",
+            "title": "111 FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures - الإصدار الثالث، المجلد الأول (255 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "111 FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures - الإصدار الثالث، المجلد الأول (255 ص).pdf",
+            "libSha256": "4ec19a491695117f113fb816e1dcbc1d742808fed4396e308fe104da16464b85",
+            "status": "BOUND",
+            "pages": [],
+            "free": "مجلد FHWA HEC-23",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-49",
+            "register": "library-manifest",
+            "title": "49 HEC-RAS 6.6 - Hydraulic Reference Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "49 HEC-RAS 6.6 - Hydraulic Reference Manual.pdf",
+            "libSha256": "9360ef093696d1c05eccb05f5d68897a68433ca14fd7c296cbec3e95850de9df",
+            "status": "BOUND",
+            "pages": [
+              "355"
+            ],
+            "free": "مجلد HEC-RAS Ref",
+            "mismatch": false
+          }
+        ],
         "rules": [],
         "script": {
           "scenes": [
@@ -52756,6 +55035,24 @@ export const seasons: Season[] = [
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الماء في الطبيعة والدورة الهيدرولوجية» — ناتج C_r = Q / P، والخطوات على الصفحة",
             "unverified": false,
             "code": null
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-104",
+            "register": "library-manifest",
+            "title": "104 USBR Ground Water Manual - الجزء 1 من 3",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "104 USBR Ground Water Manual - الجزء 1 من 3.pdf",
+            "libSha256": "5131d17c8251eddc2e44a9c765d89ceec62623852fcc810b5344aeb7a529fc43",
+            "status": "BOUND",
+            "pages": [
+              "76"
+            ],
+            "free": "مجلد الهيدرولوجيا والموارد المائية",
+            "mismatch": true
           }
         ],
         "rules": [],
@@ -52993,6 +55290,24 @@ export const seasons: Season[] = [
             "page": 3
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-39",
+            "register": "library-manifest",
+            "title": "39 Urban Drainage Design Manual - HEC-22 - Third Edition (2009)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "39 Urban Drainage Design Manual - HEC-22 - Third Edition (2009).pdf",
+            "libSha256": "9f7517dee40d7184690996afb7b48ab65cbfed4d7848b9e7dc7e5409bf8a8dce",
+            "status": "BOUND",
+            "pages": [
+              "3"
+            ],
+            "free": "مجلد الهيدرولوجيا والموارد المائية",
+            "mismatch": true
+          }
+        ],
         "rules": [],
         "script": {
           "scenes": [
@@ -53224,6 +55539,24 @@ export const seasons: Season[] = [
             "page": 3
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-39",
+            "register": "library-manifest",
+            "title": "39 Urban Drainage Design Manual - HEC-22 - Third Edition (2009)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "39 Urban Drainage Design Manual - HEC-22 - Third Edition (2009).pdf",
+            "libSha256": "9f7517dee40d7184690996afb7b48ab65cbfed4d7848b9e7dc7e5409bf8a8dce",
+            "status": "BOUND",
+            "pages": [
+              "3"
+            ],
+            "free": "مجلد الهيدرولوجيا والموارد المائية",
+            "mismatch": true
+          }
+        ],
         "rules": [],
         "script": {
           "scenes": [
@@ -53441,6 +55774,24 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "39",
             "page": 3
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-39",
+            "register": "library-manifest",
+            "title": "39 Urban Drainage Design Manual - HEC-22 - Third Edition (2009)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "39 Urban Drainage Design Manual - HEC-22 - Third Edition (2009).pdf",
+            "libSha256": "9f7517dee40d7184690996afb7b48ab65cbfed4d7848b9e7dc7e5409bf8a8dce",
+            "status": "BOUND",
+            "pages": [
+              "3"
+            ],
+            "free": "مجلد الهيدرولوجيا والموارد المائية",
+            "mismatch": true
           }
         ],
         "rules": [],
@@ -53687,6 +56038,24 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "39",
             "page": 3
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-39",
+            "register": "library-manifest",
+            "title": "39 Urban Drainage Design Manual - HEC-22 - Third Edition (2009)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "39 Urban Drainage Design Manual - HEC-22 - Third Edition (2009).pdf",
+            "libSha256": "9f7517dee40d7184690996afb7b48ab65cbfed4d7848b9e7dc7e5409bf8a8dce",
+            "status": "BOUND",
+            "pages": [
+              "3"
+            ],
+            "free": "مجلد الهيدرولوجيا والموارد المائية",
+            "mismatch": true
           }
         ],
         "rules": [],
@@ -53939,6 +56308,24 @@ export const seasons: Season[] = [
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 109 «الهيدرولوجيا الإحصائية» — ناتج x_T = x̄ + K σ، والخطوات على الصفحة",
             "unverified": false,
             "code": null
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-70",
+            "register": "library-manifest",
+            "title": "70 USGS TWRI 4-A2 - Frequency Curves (Riggs 1968)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "70 USGS TWRI 4-A2 - Frequency Curves (Riggs 1968).pdf",
+            "libSha256": "1448c520d42192d6ea6d1da7f24cb43f2a22c14181f792231ae35e07a76393ae",
+            "status": "BOUND",
+            "pages": [
+              "8"
+            ],
+            "free": "مجلد الهيدرولوجيا والموارد المائية",
+            "mismatch": true
           }
         ],
         "rules": [],
@@ -54194,6 +56581,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -54439,6 +56827,24 @@ export const seasons: Season[] = [
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — اختيار مدة الشدة، والزمن معطى معلن",
             "unverified": false,
             "code": null
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-39",
+            "register": "library-manifest",
+            "title": "39 Urban Drainage Design Manual - HEC-22 - Third Edition (2009)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "39 Urban Drainage Design Manual - HEC-22 - Third Edition (2009).pdf",
+            "libSha256": "9f7517dee40d7184690996afb7b48ab65cbfed4d7848b9e7dc7e5409bf8a8dce",
+            "status": "BOUND",
+            "pages": [
+              "3"
+            ],
+            "free": "مجلد الهيدرولوجيا والموارد المائية",
+            "mismatch": true
           }
         ],
         "rules": [],
@@ -54739,6 +57145,40 @@ export const seasons: Season[] = [
             "page": 76
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-104",
+            "register": "library-manifest",
+            "title": "104 USBR Ground Water Manual - الجزء 1 من 3",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "104 USBR Ground Water Manual - الجزء 1 من 3.pdf",
+            "libSha256": "5131d17c8251eddc2e44a9c765d89ceec62623852fcc810b5344aeb7a529fc43",
+            "status": "BOUND",
+            "pages": [
+              "76"
+            ],
+            "free": "مجلد الهيدرولوجيا والموارد المائية",
+            "mismatch": true
+          },
+          {
+            "label": "LIB-272",
+            "register": "library-manifest",
+            "title": "HEC-HMS-Technical-Reference-Manual-CPD-74B-2000",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "HEC-HMS-Technical-Reference-Manual-CPD-74B-2000.pdf",
+            "libSha256": "bbaff30080b74d8ec27ef52209838f84bd11ac039bbe52f9ecb553e61d63c773",
+            "status": "BOUND",
+            "pages": [
+              "68"
+            ],
+            "free": "مجلد الهيدرولوجيا والموارد المائية",
+            "mismatch": true
+          }
+        ],
         "rules": [],
         "script": {
           "scenes": [
@@ -55008,6 +57448,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -55253,6 +57694,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -55530,6 +57972,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -55910,6 +58353,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -56228,6 +58672,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -56520,6 +58965,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -56861,6 +59307,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -57246,6 +59693,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -57637,6 +60085,24 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-170",
+            "register": "library-manifest",
+            "title": "170-FAO-Irrigation-Manual-Module-5-Irrigation-Pumping-Plant-2001",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "170-FAO-Irrigation-Manual-Module-5-Irrigation-Pumping-Plant-2001.pdf",
+            "libSha256": "0d8a12f74236c0792301bd3eb358eeafc929f4f2f80c0499dcd8954ea1a75a7f",
+            "status": "BOUND",
+            "pages": [
+              "20"
+            ],
+            "free": "SRC-170 · FAO Irrigation Manual Module 5 (Irrigation Pumping Plant, 2001)",
+            "mismatch": false
+          }
+        ],
         "rules": [],
         "script": {
           "scenes": [
@@ -57957,6 +60423,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -58408,6 +60875,24 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-170",
+            "register": "library-manifest",
+            "title": "170-FAO-Irrigation-Manual-Module-5-Irrigation-Pumping-Plant-2001",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "170-FAO-Irrigation-Manual-Module-5-Irrigation-Pumping-Plant-2001.pdf",
+            "libSha256": "0d8a12f74236c0792301bd3eb358eeafc929f4f2f80c0499dcd8954ea1a75a7f",
+            "status": "BOUND",
+            "pages": [
+              "20"
+            ],
+            "free": "SRC-170 · FAO Irrigation Manual Module 5 (Irrigation Pumping Plant, 2001)",
+            "mismatch": false
+          }
+        ],
         "rules": [],
         "script": {
           "scenes": [
@@ -58818,6 +61303,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -59258,6 +61744,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -59678,6 +62165,7 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -60066,6 +62554,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -60367,6 +62856,7 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -60736,6 +63226,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -61277,6 +63768,22 @@ export const seasons: Season[] = [
             "unverified": true,
             "code": "92",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-92",
+            "register": "library-manifest",
+            "title": "92 FAO Irrigation Manual - الوحدة 4 - الاحتياجات المائية والجداول (132 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "92 FAO Irrigation Manual - الوحدة 4 - الاحتياجات المائية والجداول (132 ص).pdf",
+            "libSha256": "e28c56625d2f0c120bcd33b7519a6aa1057e49b5f7c697bee500b36b8aba1563",
+            "status": "BOUND",
+            "pages": [],
+            "free": "FAO Irrigation Manual",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -62064,6 +64571,22 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-92",
+            "register": "library-manifest",
+            "title": "92 FAO Irrigation Manual - الوحدة 4 - الاحتياجات المائية والجداول (132 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "92 FAO Irrigation Manual - الوحدة 4 - الاحتياجات المائية والجداول (132 ص).pdf",
+            "libSha256": "e28c56625d2f0c120bcd33b7519a6aa1057e49b5f7c697bee500b36b8aba1563",
+            "status": "BOUND",
+            "pages": [],
+            "free": "FAO Irrigation Manual",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "احتياج الري الصافي بيساوي البخرنتح ناقص مجموع المطر الفعال ومساهمة الماء الجوفي والمخزون في التربة، زائد متطلب الغسيل؛ والإجمالي بيساوي الصافي مقسوم على كفاءة المشروع الكلية.",
@@ -62762,6 +65285,22 @@ export const seasons: Season[] = [
             "unverified": true,
             "code": "92",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-92",
+            "register": "library-manifest",
+            "title": "92 FAO Irrigation Manual - الوحدة 4 - الاحتياجات المائية والجداول (132 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "92 FAO Irrigation Manual - الوحدة 4 - الاحتياجات المائية والجداول (132 ص).pdf",
+            "libSha256": "e28c56625d2f0c120bcd33b7519a6aa1057e49b5f7c697bee500b36b8aba1563",
+            "status": "BOUND",
+            "pages": [],
+            "free": "FAO Irrigation Manual",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -63603,6 +66142,22 @@ export const seasons: Season[] = [
             "code_source": "sid_num"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-158",
+            "register": "library-manifest",
+            "title": "158-USDA-NEH-Part-630-Ch10-Estimation-of-Direct-Runoff",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "158-USDA-NEH-Part-630-Ch10-Estimation-of-Direct-Runoff.pdf",
+            "libSha256": "e12fd20d3c813dc8f8150ab92a7f31c20bab8623a51818500300ffb6392fda21",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USDA NRCS NEH 630",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الجريان المباشر بيساوي مربع (المطر ناقص الاختزال الأولي) مقسوم على (المطر ناقص الاختزال الأولي) زائد أقصى احتجاز، والجريان صفر لو المطر أقل من الاختزال الأولي.",
@@ -64061,6 +66616,26 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-92",
+            "register": "library-manifest",
+            "title": "92 FAO Irrigation Manual - الوحدة 4 - الاحتياجات المائية والجداول (132 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "92 FAO Irrigation Manual - الوحدة 4 - الاحتياجات المائية والجداول (132 ص).pdf",
+            "libSha256": "e28c56625d2f0c120bcd33b7519a6aa1057e49b5f7c697bee500b36b8aba1563",
+            "status": "BOUND",
+            "pages": [
+              "97",
+              "98",
+              "99"
+            ],
+            "free": "FAO Irrigation Manual",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الجدولة اليومية بتتبني على قرايات حقل، والتخطيط هو اللي بيتبني على قيم محسوبة.",
@@ -64516,6 +67091,24 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 26,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-88",
+            "register": "library-manifest",
+            "title": "88 FAO Irrigation Manual - المجلد الأول - الوحدات 1-6 (72 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "88 FAO Irrigation Manual - المجلد الأول - الوحدات 1-6 (72 ص).pdf",
+            "libSha256": "20d4c8da12fe5c5ffa04841d6cbcf05e02af7898b87f553e470ed63b9728175a",
+            "status": "BOUND",
+            "pages": [
+              "26"
+            ],
+            "free": "FAO Irrigation Manual",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -65171,6 +67764,33 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-89",
+            "register": "library-manifest",
+            "title": "89 FAO Irrigation Manual - المجلد الثاني - الوحدة 7 (168 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "89 FAO Irrigation Manual - المجلد الثاني - الوحدة 7 (168 ص).pdf",
+            "libSha256": "dd8bc7bd92436c50676952675d84e3c2b594546dd63f87f50ad2e5966d27cbf7",
+            "status": "BOUND",
+            "pages": [
+              "4",
+              "5",
+              "7",
+              "8",
+              "9",
+              "16",
+              "15",
+              "13",
+              "17",
+              "18"
+            ],
+            "free": "FAO Irrigation Manual",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "تصرف الرأس لازم يبقى أكبر من معدل ارتشاح التربة، وإلا المية بتتشرب قبل ما توصل آخر الحقل.",
@@ -65799,6 +68419,26 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 9,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-90",
+            "register": "library-manifest",
+            "title": "90 FAO Irrigation Manual - المجلد الثالث - الوحدة 8 (92 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "90 FAO Irrigation Manual - المجلد الثالث - الوحدة 8 (92 ص).pdf",
+            "libSha256": "3b5521d3a5a18e09d6ddc9265248f7549e5f0a40bf25e5cad2fbd3fdc056226d",
+            "status": "BOUND",
+            "pages": [
+              "7",
+              "8",
+              "9"
+            ],
+            "free": "FAO Irrigation Manual",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -66442,6 +69082,28 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-94",
+            "register": "library-manifest",
+            "title": "94 FAO Irrigation Manual - المجلد الرابع - الوحدتان 9 و10 - الري الموضعي ومعدات الأنظمة المضغوطة (96 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "94 FAO Irrigation Manual - المجلد الرابع - الوحدتان 9 و10 - الري الموضعي ومعدات الأنظمة المضغوطة (96 ص).pdf",
+            "libSha256": "db14929c6c1e5b08125028c1e818dd11b315f0417c19eafa430b8c862ef5132f",
+            "status": "BOUND",
+            "pages": [
+              "4",
+              "5",
+              "6",
+              "7",
+              "8"
+            ],
+            "free": "FAO Irrigation Manual",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الطلب الصافي = (الاستهلاك × معامل التغطية) − المطر + الغسيل.",
@@ -66871,6 +69533,29 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 33,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-94",
+            "register": "library-manifest",
+            "title": "94 FAO Irrigation Manual - المجلد الرابع - الوحدتان 9 و10 - الري الموضعي ومعدات الأنظمة المضغوطة (96 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "94 FAO Irrigation Manual - المجلد الرابع - الوحدتان 9 و10 - الري الموضعي ومعدات الأنظمة المضغوطة (96 ص).pdf",
+            "libSha256": "db14929c6c1e5b08125028c1e818dd11b315f0417c19eafa430b8c862ef5132f",
+            "status": "BOUND",
+            "pages": [
+              "2",
+              "33",
+              "31",
+              "29",
+              "30",
+              "32"
+            ],
+            "free": "FAO Irrigation Manual",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -67391,6 +70076,25 @@ export const seasons: Season[] = [
             "code_source": "sid_num",
             "page": 8,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-159",
+            "register": "library-manifest",
+            "title": "159-FAO-IDP-29-Water-Quality-for-Agriculture-Ayers-Westcot",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "159-FAO-IDP-29-Water-Quality-for-Agriculture-Ayers-Westcot.pdf",
+            "libSha256": "62f501f411efdcbe1c20977e9481038021591ebaedfe29490482d26078ddbca2",
+            "status": "BOUND",
+            "pages": [
+              "8",
+              "9"
+            ],
+            "free": "FAO Irrigation and Drainage Paper 29 «Water quality for agriculture» (Ayers & Westcot)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -67959,6 +70663,27 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 40,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-89",
+            "register": "library-manifest",
+            "title": "89 FAO Irrigation Manual - المجلد الثاني - الوحدة 7 (168 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "89 FAO Irrigation Manual - المجلد الثاني - الوحدة 7 (168 ص).pdf",
+            "libSha256": "dd8bc7bd92436c50676952675d84e3c2b594546dd63f87f50ad2e5966d27cbf7",
+            "status": "BOUND",
+            "pages": [
+              "39",
+              "49",
+              "51",
+              "40"
+            ],
+            "free": "FAO Irrigation Manual",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -68736,6 +71461,30 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-94",
+            "register": "library-manifest",
+            "title": "94 FAO Irrigation Manual - المجلد الرابع - الوحدتان 9 و10 - الري الموضعي ومعدات الأنظمة المضغوطة (96 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "94 FAO Irrigation Manual - المجلد الرابع - الوحدتان 9 و10 - الري الموضعي ومعدات الأنظمة المضغوطة (96 ص).pdf",
+            "libSha256": "db14929c6c1e5b08125028c1e818dd11b315f0417c19eafa430b8c862ef5132f",
+            "status": "BOUND",
+            "pages": [
+              "8",
+              "7",
+              "13",
+              "33",
+              "34",
+              "24",
+              "26"
+            ],
+            "free": "FAO Irrigation Manual",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "اختيار الماسورة بيبدأ من أقصى ضغط تشغيل متوقع، مش من القطر بس.",
@@ -69377,6 +72126,44 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-89",
+            "register": "library-manifest",
+            "title": "89 FAO Irrigation Manual - المجلد الثاني - الوحدة 7 (168 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "89 FAO Irrigation Manual - المجلد الثاني - الوحدة 7 (168 ص).pdf",
+            "libSha256": "dd8bc7bd92436c50676952675d84e3c2b594546dd63f87f50ad2e5966d27cbf7",
+            "status": "BOUND",
+            "pages": [
+              "143",
+              "146",
+              "148"
+            ],
+            "free": "FAO Irrigation Manual",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-94",
+            "register": "library-manifest",
+            "title": "94 FAO Irrigation Manual - المجلد الرابع - الوحدتان 9 و10 - الري الموضعي ومعدات الأنظمة المضغوطة (96 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "94 FAO Irrigation Manual - المجلد الرابع - الوحدتان 9 و10 - الري الموضعي ومعدات الأنظمة المضغوطة (96 ص).pdf",
+            "libSha256": "db14929c6c1e5b08125028c1e818dd11b315f0417c19eafa430b8c862ef5132f",
+            "status": "BOUND",
+            "pages": [
+              "54",
+              "59",
+              "60"
+            ],
+            "free": "FAO Irrigation Manual",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "التوزيع لازم يكون متوافق مع التصميم واحتياج المحصول، والعادل بين المزارعين.",
@@ -69852,6 +72639,24 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 59,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-89",
+            "register": "library-manifest",
+            "title": "89 FAO Irrigation Manual - المجلد الثاني - الوحدة 7 (168 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "89 FAO Irrigation Manual - المجلد الثاني - الوحدة 7 (168 ص).pdf",
+            "libSha256": "dd8bc7bd92436c50676952675d84e3c2b594546dd63f87f50ad2e5966d27cbf7",
+            "status": "BOUND",
+            "pages": [
+              "59"
+            ],
+            "free": "FAO Irrigation Manual",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -70503,6 +73308,45 @@ export const seasons: Season[] = [
             "code_source": "sid_num",
             "page": 103,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-243",
+            "register": "library-manifest",
+            "title": "",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "",
+            "libSha256": "",
+            "status": "UNRESOLVED",
+            "pages": [
+              "99",
+              "102",
+              "103"
+            ],
+            "free": "USBR Technical Review Report «Weather- and Soil Moisture-Based Landscape Irrigation Scheduling Devices», 6th Edition, Dec 2018",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-92",
+            "register": "library-manifest",
+            "title": "92 FAO Irrigation Manual - الوحدة 4 - الاحتياجات المائية والجداول (132 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "92 FAO Irrigation Manual - الوحدة 4 - الاحتياجات المائية والجداول (132 ص).pdf",
+            "libSha256": "e28c56625d2f0c120bcd33b7519a6aa1057e49b5f7c697bee500b36b8aba1563",
+            "status": "BOUND",
+            "pages": [
+              "98",
+              "99",
+              "101",
+              "100"
+            ],
+            "free": "FAO Irrigation Manual",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -71449,6 +74293,43 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-88",
+            "register": "library-manifest",
+            "title": "88 FAO Irrigation Manual - المجلد الأول - الوحدات 1-6 (72 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "88 FAO Irrigation Manual - المجلد الأول - الوحدات 1-6 (72 ص).pdf",
+            "libSha256": "20d4c8da12fe5c5ffa04841d6cbcf05e02af7898b87f553e470ed63b9728175a",
+            "status": "BOUND",
+            "pages": [
+              "55"
+            ],
+            "free": "FAO Irrigation Manual",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-89",
+            "register": "library-manifest",
+            "title": "89 FAO Irrigation Manual - المجلد الثاني - الوحدة 7 (168 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "89 FAO Irrigation Manual - المجلد الثاني - الوحدة 7 (168 ص).pdf",
+            "libSha256": "dd8bc7bd92436c50676952675d84e3c2b594546dd63f87f50ad2e5966d27cbf7",
+            "status": "BOUND",
+            "pages": [
+              "133",
+              "134",
+              "135",
+              "136"
+            ],
+            "free": "FAO Irrigation Manual",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "التحليل الاقتصادي بيدّي المبرر ويقارن البدائل، والتحليل المالي بيقيم القدرة على السداد.",
@@ -71919,6 +74800,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -72371,6 +75253,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -72825,6 +75708,22 @@ export const seasons: Season[] = [
             "page_pdf": 31
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-151",
+            "register": "library-manifest",
+            "title": "151-UFC-3-230-01-Water-Storage-and-Distribution-c3",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "151-UFC-3-230-01-Water-Storage-and-Distribution-c3.pdf",
+            "libSha256": "a72fa2ce64289aab35d2779b96dfed47275047c7b47c704a4272fb6060a94a5b",
+            "status": "BOUND",
+            "pages": [],
+            "free": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021)",
+            "mismatch": false
+          }
+        ],
         "rules": [],
         "script": {
           "scenes": [
@@ -73238,6 +76137,22 @@ export const seasons: Season[] = [
             "code": 151,
             "code_source": "manifest_id",
             "page_pdf": 33
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-151",
+            "register": "library-manifest",
+            "title": "151-UFC-3-230-01-Water-Storage-and-Distribution-c3",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "151-UFC-3-230-01-Water-Storage-and-Distribution-c3.pdf",
+            "libSha256": "a72fa2ce64289aab35d2779b96dfed47275047c7b47c704a4272fb6060a94a5b",
+            "status": "BOUND",
+            "pages": [],
+            "free": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021)",
+            "mismatch": false
           }
         ],
         "rules": [],
@@ -73704,6 +76619,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -74071,6 +76987,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -74297,6 +77214,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -74534,6 +77452,7 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -74763,6 +77682,7 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -75148,6 +78068,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -75537,6 +78458,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -75877,6 +78799,22 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-40",
+            "register": "library-manifest",
+            "title": "40 EPANET 2.2 User Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "40 EPANET 2.2 User Manual.pdf",
+            "libSha256": "c3ce1c870298b812230e271049bc5b8f007b33e5ed071383cce27e5395eb44f0",
+            "status": "BOUND",
+            "pages": [],
+            "free": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133)",
+            "mismatch": true
+          }
+        ],
         "rules": [],
         "script": {
           "scenes": [
@@ -76181,6 +79119,22 @@ export const seasons: Season[] = [
             "unverified": true,
             "code": "40",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-40",
+            "register": "library-manifest",
+            "title": "40 EPANET 2.2 User Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "40 EPANET 2.2 User Manual.pdf",
+            "libSha256": "c3ce1c870298b812230e271049bc5b8f007b33e5ed071383cce27e5395eb44f0",
+            "status": "BOUND",
+            "pages": [],
+            "free": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133)",
+            "mismatch": true
           }
         ],
         "rules": [],
@@ -76505,6 +79459,22 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-40",
+            "register": "library-manifest",
+            "title": "40 EPANET 2.2 User Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "40 EPANET 2.2 User Manual.pdf",
+            "libSha256": "c3ce1c870298b812230e271049bc5b8f007b33e5ed071383cce27e5395eb44f0",
+            "status": "BOUND",
+            "pages": [],
+            "free": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133)",
+            "mismatch": true
+          }
+        ],
         "rules": [],
         "script": {
           "scenes": [
@@ -76767,6 +79737,22 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-40",
+            "register": "library-manifest",
+            "title": "40 EPANET 2.2 User Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "40 EPANET 2.2 User Manual.pdf",
+            "libSha256": "c3ce1c870298b812230e271049bc5b8f007b33e5ed071383cce27e5395eb44f0",
+            "status": "BOUND",
+            "pages": [],
+            "free": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133)",
+            "mismatch": true
+          }
+        ],
         "rules": [],
         "script": {
           "scenes": [
@@ -77026,6 +80012,22 @@ export const seasons: Season[] = [
             "unverified": true,
             "code": "40",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-40",
+            "register": "library-manifest",
+            "title": "40 EPANET 2.2 User Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "40 EPANET 2.2 User Manual.pdf",
+            "libSha256": "c3ce1c870298b812230e271049bc5b8f007b33e5ed071383cce27e5395eb44f0",
+            "status": "BOUND",
+            "pages": [],
+            "free": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133)",
+            "mismatch": true
           }
         ],
         "rules": [],
@@ -77528,6 +80530,29 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-78",
+            "register": "library-manifest",
+            "title": "78 USBR Drainage Manual (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "78 USBR Drainage Manual (1978).pdf",
+            "libSha256": "d2176db5e2f48a10227256598207785b4f04c75b82bf0f529287c4cccc9b5070",
+            "status": "BOUND",
+            "pages": [
+              "1",
+              "4",
+              "5",
+              "28",
+              "30",
+              "33"
+            ],
+            "free": "USBR Drainage Manual (1993 SI)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "التغدق مش معناها مية زيادة على السطح، معناها إن مسام التربة اتملت مية والأوكسجين خرج؛ والنبات بيقف عن النمو من قلة الأوكسجين في الجذور قبل ما يبان عليه عطش.",
@@ -77863,6 +80888,25 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 6,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-78",
+            "register": "library-manifest",
+            "title": "78 USBR Drainage Manual (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "78 USBR Drainage Manual (1978).pdf",
+            "libSha256": "d2176db5e2f48a10227256598207785b4f04c75b82bf0f529287c4cccc9b5070",
+            "status": "BOUND",
+            "pages": [
+              "9",
+              "6"
+            ],
+            "free": "USBR Drainage Manual (1993 SI)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -78214,6 +81258,24 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 190,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-78",
+            "register": "library-manifest",
+            "title": "78 USBR Drainage Manual (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "78 USBR Drainage Manual (1978).pdf",
+            "libSha256": "d2176db5e2f48a10227256598207785b4f04c75b82bf0f529287c4cccc9b5070",
+            "status": "BOUND",
+            "pages": [
+              "190"
+            ],
+            "free": "USBR Drainage Manual (1993 SI)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -78599,6 +81661,24 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-78",
+            "register": "library-manifest",
+            "title": "78 USBR Drainage Manual (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "78 USBR Drainage Manual (1978).pdf",
+            "libSha256": "d2176db5e2f48a10227256598207785b4f04c75b82bf0f529287c4cccc9b5070",
+            "status": "BOUND",
+            "pages": [
+              "204"
+            ],
+            "free": "USBR Drainage Manual (1993 SI)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الماسورة بتتستخدم لما تكلفتها الرأسمالية والسنوية تطلع أقل من القناة المفتوحة، والحساب لازم يشمل تكلفة الأرض وفقد الإنتاج والقيمة البيئية، مش الحفر بس.",
@@ -78890,6 +81970,25 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 154,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-78",
+            "register": "library-manifest",
+            "title": "78 USBR Drainage Manual (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "78 USBR Drainage Manual (1978).pdf",
+            "libSha256": "d2176db5e2f48a10227256598207785b4f04c75b82bf0f529287c4cccc9b5070",
+            "status": "BOUND",
+            "pages": [
+              "148",
+              "154"
+            ],
+            "free": "USBR Drainage Manual (1993 SI)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -79364,6 +82463,25 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-78",
+            "register": "library-manifest",
+            "title": "78 USBR Drainage Manual (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "78 USBR Drainage Manual (1978).pdf",
+            "libSha256": "d2176db5e2f48a10227256598207785b4f04c75b82bf0f529287c4cccc9b5070",
+            "status": "BOUND",
+            "pages": [
+              "75",
+              "95"
+            ],
+            "free": "USBR Drainage Manual (1993 SI)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "اختبار الحفرة بالمثقاب بيدي متوسط التوصيل الأفقي من المنسوب الساكن لقاع الحفرة، وده الرقم اللي معادلات التباعد محتاجاه لأن المية في الحقل بتتحرك أفقيًا ناحية المصرف.",
@@ -79711,6 +82829,24 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 155,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-78",
+            "register": "library-manifest",
+            "title": "78 USBR Drainage Manual (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "78 USBR Drainage Manual (1978).pdf",
+            "libSha256": "d2176db5e2f48a10227256598207785b4f04c75b82bf0f529287c4cccc9b5070",
+            "status": "BOUND",
+            "pages": [
+              "155"
+            ],
+            "free": "USBR Drainage Manual (1993 SI)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -80109,6 +83245,24 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 272,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-78",
+            "register": "library-manifest",
+            "title": "78 USBR Drainage Manual (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "78 USBR Drainage Manual (1978).pdf",
+            "libSha256": "d2176db5e2f48a10227256598207785b4f04c75b82bf0f529287c4cccc9b5070",
+            "status": "BOUND",
+            "pages": [
+              "272"
+            ],
+            "free": "USBR Drainage Manual (1993 SI)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -80603,6 +83757,26 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-78",
+            "register": "library-manifest",
+            "title": "78 USBR Drainage Manual (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "78 USBR Drainage Manual (1978).pdf",
+            "libSha256": "d2176db5e2f48a10227256598207785b4f04c75b82bf0f529287c4cccc9b5070",
+            "status": "BOUND",
+            "pages": [
+              "212",
+              "213",
+              "237"
+            ],
+            "free": "USBR Drainage Manual (1993 SI)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الحد الأدنى لميل المصرف المغطي 1/1000، والأشد أفضل لأنه بيقلل دقة التحكم المطلوبة وفرصة السدد.",
@@ -81082,6 +84256,26 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 200,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-78",
+            "register": "library-manifest",
+            "title": "78 USBR Drainage Manual (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "78 USBR Drainage Manual (1978).pdf",
+            "libSha256": "d2176db5e2f48a10227256598207785b4f04c75b82bf0f529287c4cccc9b5070",
+            "status": "BOUND",
+            "pages": [
+              "194",
+              "199",
+              "200"
+            ],
+            "free": "USBR Drainage Manual (1993 SI)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -81640,6 +84834,25 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 244,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-78",
+            "register": "library-manifest",
+            "title": "78 USBR Drainage Manual (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "78 USBR Drainage Manual (1978).pdf",
+            "libSha256": "d2176db5e2f48a10227256598207785b4f04c75b82bf0f529287c4cccc9b5070",
+            "status": "BOUND",
+            "pages": [
+              "243",
+              "244"
+            ],
+            "free": "USBR Drainage Manual (1993 SI)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -82223,6 +85436,26 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-86",
+            "register": "library-manifest",
+            "title": "86 FAO IDP 62 - تخطيط وتصميم شبكات الصرف الزراعي (250 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "86 FAO IDP 62 - تخطيط وتصميم شبكات الصرف الزراعي (250 ص).pdf",
+            "libSha256": "3812f61c1c1b1f337f4bbe8a0a2de8a9466d503359bb95aff73af38452fde986",
+            "status": "BOUND",
+            "pages": [
+              "95",
+              "96",
+              "97"
+            ],
+            "free": "FAO IDP 62",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "عمق المصرف هو مجموع العمق المطلوب للمنسوب في نص المسافة وفقد الرأس اللي بيدفع المية ناحية المصرف.",
@@ -82616,6 +85849,25 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 37,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-78",
+            "register": "library-manifest",
+            "title": "78 USBR Drainage Manual (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "78 USBR Drainage Manual (1978).pdf",
+            "libSha256": "d2176db5e2f48a10227256598207785b4f04c75b82bf0f529287c4cccc9b5070",
+            "status": "BOUND",
+            "pages": [
+              "36",
+              "37"
+            ],
+            "free": "USBR Drainage Manual (1993 SI)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -83109,6 +86361,26 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-78",
+            "register": "library-manifest",
+            "title": "78 USBR Drainage Manual (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "78 USBR Drainage Manual (1978).pdf",
+            "libSha256": "d2176db5e2f48a10227256598207785b4f04c75b82bf0f529287c4cccc9b5070",
+            "status": "BOUND",
+            "pages": [
+              "224",
+              "225",
+              "226"
+            ],
+            "free": "USBR Drainage Manual (1993 SI)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "أي ماسورة مشروخة أو مشدودة بتترمي، والخندق الزائد بيتعالج بمادة مختارة أو مرشح لا بترك الماسورة معلقة.",
@@ -83480,6 +86752,25 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-78",
+            "register": "library-manifest",
+            "title": "78 USBR Drainage Manual (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "78 USBR Drainage Manual (1978).pdf",
+            "libSha256": "d2176db5e2f48a10227256598207785b4f04c75b82bf0f529287c4cccc9b5070",
+            "status": "BOUND",
+            "pages": [
+              "268",
+              "269"
+            ],
+            "free": "USBR Drainage Manual (1993 SI)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "المصارف المفتوحة المستقرة بتاخد تنضيفا موضعيا سنويا وتنضيفا كاملا كل خمس سنين تقريبا، والتربة غير المستقرة قد تحتاج تنضيفا سنويا على القاع.",
@@ -83757,6 +87048,7 @@ export const seasons: Season[] = [
           }
         ],
         "numbers": [],
+        "sources": [],
         "rules": [
           {
             "rule": "المشروع بيبدأ بتشخيص المشكلة لا بحساب التباعد، وسجلات المنسوب لازم تتاح لسنة على الأقل.",
@@ -84106,6 +87398,7 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -84467,6 +87760,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -84854,6 +88148,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -85087,6 +88382,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -85411,6 +88707,7 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -85690,6 +88987,7 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -85990,6 +89288,7 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -86328,6 +89627,7 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -86700,6 +90000,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -87046,6 +90347,7 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -87328,6 +90630,7 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -87641,6 +90944,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -87889,6 +91193,7 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -88115,6 +91420,7 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -88355,6 +91661,7 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -88589,6 +91896,7 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [],
         "rules": [],
         "script": {
           "scenes": [
@@ -88778,6 +92086,7 @@ export const seasons: Season[] = [
           }
         ],
         "numbers": [],
+        "sources": [],
         "rules": [
           {
             "rule": "العبارة مجرى مائي مغلق بيمر بماء الترعة أو المصرف تحت الطريق، ومحورها غالبًا عمودي على الطريق.",
@@ -88990,6 +92299,7 @@ export const seasons: Season[] = [
           }
         ],
         "numbers": [],
+        "sources": [],
         "rules": [
           {
             "rule": "بعض الترع في ظروف معينة يزيد منسوب الماء فيها لدرجة يُخشى معها غرق الجسور، فيلزم التخلص من الماء الزائد عن طريق منشأ يسمح بمرور الماء الزائد عن منسوب محدد تلقائيًا.",
@@ -89214,6 +92524,7 @@ export const seasons: Season[] = [
           }
         ],
         "numbers": [],
+        "sources": [],
         "rules": [
           {
             "rule": "نظم التحكم هي أساليب ووسائل تتبع لتقنين وضبط التصرفات المارة في الترع المختلفة، وكذلك المحافظة على مناسيب المياه التصميمية بها، ويتم ذلك من خلال منشآت خاصة تسمى منشآت التحكم (control structures).",
@@ -89456,6 +92767,7 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [],
         "rules": [
           {
             "rule": "بعد تحديد خط سطح المياه في القطاعات الطولية للمياه، يلزم استكمال هذه القطاعات بوضع خطوط القاع والجسور والمسطاح.",
@@ -89698,6 +93010,7 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [],
         "rules": [
           {
             "rule": "أول خطوة في التخطيط: تحديد مسار الترعة الرئيسية بحيث تمر بأعلى مناطق الأرض المراد ريها، وهي الأرض المحصورة بين المصرفين الرئيسيين.",
@@ -89940,6 +93253,7 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [],
         "rules": [
           {
             "rule": "فتحات المواسير من أكثر وسائل التحكم شيوعًا، وذلك لسهولة إنشائها وتشغيلها وقلة تكلفتها.",
@@ -90194,6 +93508,7 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [],
         "rules": [
           {
             "rule": "الهدار ذو المقطع العملي مقطعه على شكل شبه منحرف عرض هامته (العتب sill or crest) يُؤخذ عادة ثلاثي الضاغط (clear overfall weir).",
@@ -90474,6 +93789,7 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [],
         "rules": [
           {
             "rule": "تُستخدم البوابات في فتحات الري للتحكم في التصرفات المارة، وكانت البوابات المستوية (plane gates) شائعة الاستخدام، ثم استُبدلت تدريجيًا بالبوابات القطرية (radial gates) لأنها تحتاج إلى مجهود أقل في حركتها وغلاقها مقارنة بالمستوية.",
@@ -90693,6 +94009,7 @@ export const seasons: Season[] = [
           }
         ],
         "numbers": [],
+        "sources": [],
         "rules": [
           {
             "rule": "تتكون البوابة القطرية من لوح حديدي منحنى (skin plate) مدعم بدعامات حديدية أفقية ورأسية ذات قطاعات، ومثبت على كل جانب من جانبيها ذراع يدور حول محور (pivot or pin) مثبت بالحائط الجانبي.",
@@ -90937,6 +94254,7 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [],
         "rules": [
           {
             "rule": "منشآت نظام التحكم الخلفي تنقسم إلى منشآت تستخدم في التحكم في التصرفات، ومنشآت تستخدم في التحكم في المناسيب؛ منشآت التحكم في التصرفات توضع عند بدايات ترع التوزيع (الموزعات)، ومنشآت التحكم في المناسيب (بوابات ذاتية قطرية) توضع عند بدايات الترع الفرعية وعند بدايات ونهايات أحباسها.",
@@ -91320,6 +94638,38 @@ export const seasons: Season[] = [
             "unverified": true,
             "code": "73",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-72",
+            "register": "library-manifest",
+            "title": "72 USBR Small Canal Structures (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "72 USBR Small Canal Structures (1978).pdf",
+            "libSha256": "831bfda15e1225fd9a554db0188fbdb17c1f76f40ec5346be13a65a2c6bf8d9e",
+            "status": "BOUND",
+            "pages": [
+              "10"
+            ],
+            "free": "USBR",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-73",
+            "register": "library-manifest",
+            "title": "73 FAO Irrigation and Drainage Paper 26 - Small Hydraulic Structures (1985)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "73 FAO Irrigation and Drainage Paper 26 - Small Hydraulic Structures (1985).pdf",
+            "libSha256": "0d0cebf223a137e202c72f98529902ec85588a427608e99287edd85e1c6ef4cd",
+            "status": "BOUND",
+            "pages": [],
+            "free": "FAO Irrigation and Drainage Paper 26",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -91947,6 +95297,30 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-72",
+            "register": "library-manifest",
+            "title": "72 USBR Small Canal Structures (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "72 USBR Small Canal Structures (1978).pdf",
+            "libSha256": "831bfda15e1225fd9a554db0188fbdb17c1f76f40ec5346be13a65a2c6bf8d9e",
+            "status": "BOUND",
+            "pages": [
+              "59",
+              "60",
+              "61",
+              "67",
+              "62",
+              "63",
+              "55"
+            ],
+            "free": "USBR",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "السقوط في القناة المكشوفة ليه شكلين: السقوط المائل المستطيل (rectangular inclined drop) — قناة مائلة قصيرة بتنزّل المنسوب — وسقوط الماسورة (pipe drop) اللي الماسورة فيه بتنقل الماء للمنسوب الأوطى.",
@@ -92509,6 +95883,27 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-72",
+            "register": "library-manifest",
+            "title": "72 USBR Small Canal Structures (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "72 USBR Small Canal Structures (1978).pdf",
+            "libSha256": "831bfda15e1225fd9a554db0188fbdb17c1f76f40ec5346be13a65a2c6bf8d9e",
+            "status": "BOUND",
+            "pages": [
+              "104",
+              "105",
+              "116",
+              "118"
+            ],
+            "free": "USBR",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "المزلاق المفتوح (open channel chute) بياخد الهبوط على مسافة مائلة طويلة نسبيًا، والسقوط بياخده في منشأة قصيرة. المزلاق بيتختار لما الهبوط كبير والمسافة متاحة، والسقوط لما المسافة قصيرة.",
@@ -92891,6 +96286,25 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 209,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-72",
+            "register": "library-manifest",
+            "title": "72 USBR Small Canal Structures (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "72 USBR Small Canal Structures (1978).pdf",
+            "libSha256": "831bfda15e1225fd9a554db0188fbdb17c1f76f40ec5346be13a65a2c6bf8d9e",
+            "status": "BOUND",
+            "pages": [
+              "207",
+              "209"
+            ],
+            "free": "USBR",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -93375,6 +96789,31 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 360,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-74",
+            "register": "library-manifest",
+            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "74 USBR Design of Small Dams (3rd ed).pdf",
+            "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
+            "status": "BOUND",
+            "pages": [
+              "341",
+              "342",
+              "353",
+              "356",
+              "357",
+              "358",
+              "359",
+              "360"
+            ],
+            "free": "USBR",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -93887,6 +97326,25 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-74",
+            "register": "library-manifest",
+            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "74 USBR Design of Small Dams (3rd ed).pdf",
+            "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
+            "status": "BOUND",
+            "pages": [
+              "388",
+              "387"
+            ],
+            "free": "USBR",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "حوض فرود أقل من ١.٧ مش محتاج حواجز ولا عتبات ولا أي أداة تبديد؛ الشرط الوحيد إن القناة بعد نقطة تغيّر العمق ما تقلش عن ٤ أمثال العمق المزدوج.",
@@ -94294,6 +97752,27 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 27,
             "page_source": "image"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-74",
+            "register": "library-manifest",
+            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "74 USBR Design of Small Dams (3rd ed).pdf",
+            "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
+            "status": "BOUND",
+            "pages": [
+              "24",
+              "25",
+              "26",
+              "27"
+            ],
+            "free": "USBR",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -94738,6 +98217,25 @@ export const seasons: Season[] = [
             "page_source": "image"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-72",
+            "register": "library-manifest",
+            "title": "72 USBR Small Canal Structures (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "72 USBR Small Canal Structures (1978).pdf",
+            "libSha256": "831bfda15e1225fd9a554db0188fbdb17c1f76f40ec5346be13a65a2c6bf8d9e",
+            "status": "BOUND",
+            "pages": [
+              "302",
+              "304"
+            ],
+            "free": "USBR",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "طول المدرج المعرقل مش بيأثر على كفاءته؛ الفقد في الطاقة بيحصل عند الحواجز مش على الطول.",
@@ -95170,6 +98668,25 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 269,
             "page_source": "image"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-73",
+            "register": "library-manifest",
+            "title": "73 FAO Irrigation and Drainage Paper 26 - Small Hydraulic Structures (1985)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "73 FAO Irrigation and Drainage Paper 26 - Small Hydraulic Structures (1985).pdf",
+            "libSha256": "0d0cebf223a137e202c72f98529902ec85588a427608e99287edd85e1c6ef4cd",
+            "status": "BOUND",
+            "pages": [
+              "268",
+              "269"
+            ],
+            "free": "FAO Irrigation and Drainage Paper 26",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -95608,6 +99125,25 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 353,
             "page_source": "image"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-72",
+            "register": "library-manifest",
+            "title": "72 USBR Small Canal Structures (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "72 USBR Small Canal Structures (1978).pdf",
+            "libSha256": "831bfda15e1225fd9a554db0188fbdb17c1f76f40ec5346be13a65a2c6bf8d9e",
+            "status": "BOUND",
+            "pages": [
+              "349",
+              "353"
+            ],
+            "free": "USBR",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -96140,6 +99676,25 @@ export const seasons: Season[] = [
             "page_source": "image"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-72",
+            "register": "library-manifest",
+            "title": "72 USBR Small Canal Structures (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "72 USBR Small Canal Structures (1978).pdf",
+            "libSha256": "831bfda15e1225fd9a554db0188fbdb17c1f76f40ec5346be13a65a2c6bf8d9e",
+            "status": "BOUND",
+            "pages": [
+              "342",
+              "343"
+            ],
+            "free": "USBR",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "زاوية سطح الماء في الانتقال الداخل ما تزيدش عن 27.5 درجة، وفي الخارج ما تزيدش عن 22.5 درجة.",
@@ -96665,6 +100220,28 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 49,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-73",
+            "register": "library-manifest",
+            "title": "73 FAO Irrigation and Drainage Paper 26 - Small Hydraulic Structures (1985)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "73 FAO Irrigation and Drainage Paper 26 - Small Hydraulic Structures (1985).pdf",
+            "libSha256": "0d0cebf223a137e202c72f98529902ec85588a427608e99287edd85e1c6ef4cd",
+            "status": "BOUND",
+            "pages": [
+              "33",
+              "37",
+              "49",
+              "43",
+              "44"
+            ],
+            "free": "FAO 26 Small Hydraulic Structures",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -97222,6 +100799,25 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-72",
+            "register": "library-manifest",
+            "title": "72 USBR Small Canal Structures (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "72 USBR Small Canal Structures (1978).pdf",
+            "libSha256": "831bfda15e1225fd9a554db0188fbdb17c1f76f40ec5346be13a65a2c6bf8d9e",
+            "status": "BOUND",
+            "pages": [
+              "245",
+              "246"
+            ],
+            "free": "USBR",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "فلوم بارشال بيقيس من 0.01 إلى 3,000 قدم مكعب في الثانية، والفصل محصور في الفلومات الصغيرة من 0.05 إلى 139.5.",
@@ -97625,6 +101221,25 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 58,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-73",
+            "register": "library-manifest",
+            "title": "73 FAO Irrigation and Drainage Paper 26 - Small Hydraulic Structures (1985)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "73 FAO Irrigation and Drainage Paper 26 - Small Hydraulic Structures (1985).pdf",
+            "libSha256": "0d0cebf223a137e202c72f98529902ec85588a427608e99287edd85e1c6ef4cd",
+            "status": "BOUND",
+            "pages": [
+              "57",
+              "58"
+            ],
+            "free": "FAO 26 Small Hydraulic Structures",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -98123,6 +101738,27 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-72",
+            "register": "library-manifest",
+            "title": "72 USBR Small Canal Structures (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "72 USBR Small Canal Structures (1978).pdf",
+            "libSha256": "831bfda15e1225fd9a554db0188fbdb17c1f76f40ec5346be13a65a2c6bf8d9e",
+            "status": "BOUND",
+            "pages": [
+              "19",
+              "20",
+              "361",
+              "22"
+            ],
+            "free": "USBR",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الفصل محصور في منشآت التوصيل اللي تصرفها 100 قدم مكعب في الثانية أو أقل.",
@@ -98509,6 +102145,22 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [
+          {
+            "label": "REG-904",
+            "register": "سجل-SRC",
+            "title": "NPTEL / IIT Kharagpur — Irrigation Engineering, Module 3 Lecture 8 «Conveyance Structures for Canal Flows»",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "m3l08.pdf",
+            "libSha256": "",
+            "status": "REGISTERED",
+            "pages": [],
+            "free": "NPTEL / IIT Kharagpur",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الأكيدكت بيعدّي مياه القناة فوق مجرى طبيعي في حوض محمول على دعامات، والمجرى تحت بين الدعامات.",
@@ -98779,6 +102431,7 @@ export const seasons: Season[] = [
           }
         ],
         "numbers": [],
+        "sources": [],
         "rules": [
           {
             "rule": "الـSuperpassage بيعدّي فيه المجرى الطبيعي فوق القناة، والقناة بتمشي تحت.",
@@ -99146,6 +102799,25 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 182,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-72",
+            "register": "library-manifest",
+            "title": "72 USBR Small Canal Structures (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "72 USBR Small Canal Structures (1978).pdf",
+            "libSha256": "831bfda15e1225fd9a554db0188fbdb17c1f76f40ec5346be13a65a2c6bf8d9e",
+            "status": "BOUND",
+            "pages": [
+              "181",
+              "182"
+            ],
+            "free": "USBR",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -99581,6 +103253,25 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 362,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-72",
+            "register": "library-manifest",
+            "title": "72 USBR Small Canal Structures (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "72 USBR Small Canal Structures (1978).pdf",
+            "libSha256": "831bfda15e1225fd9a554db0188fbdb17c1f76f40ec5346be13a65a2c6bf8d9e",
+            "status": "BOUND",
+            "pages": [
+              "9",
+              "362"
+            ],
+            "free": "USBR",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -100230,6 +103921,25 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-72",
+            "register": "library-manifest",
+            "title": "72 USBR Small Canal Structures (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "72 USBR Small Canal Structures (1978).pdf",
+            "libSha256": "831bfda15e1225fd9a554db0188fbdb17c1f76f40ec5346be13a65a2c6bf8d9e",
+            "status": "BOUND",
+            "pages": [
+              "347",
+              "346"
+            ],
+            "free": "USBR",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "أربع درجات حماية: نوع 1 زلط خشن 6 بوصات، نوع 2 زلط خشن 12 بوصة، نوع 3 ريب راب 12 بوصة على فرشة 6 بوصات، نوع 4 ريب راب 18 بوصة على نفس الفرشة.",
@@ -100681,6 +104391,26 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 71,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-74",
+            "register": "library-manifest",
+            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "74 USBR Design of Small Dams (3rd ed).pdf",
+            "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
+            "status": "BOUND",
+            "pages": [
+              "87",
+              "70",
+              "71"
+            ],
+            "free": "USBR",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -101360,6 +105090,27 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-74",
+            "register": "library-manifest",
+            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "74 USBR Design of Small Dams (3rd ed).pdf",
+            "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
+            "status": "BOUND",
+            "pages": [
+              "73",
+              "74",
+              "76",
+              "80"
+            ],
+            "free": "USBR",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "اختيار مقياس الخريطة بيتحدد بالغرض من الدراسة، والتفاصيل اللي ممكن تتعرض، ومقدار البيانات الكمية المطلوبة من الخريطة.",
@@ -101916,6 +105667,26 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-74",
+            "register": "library-manifest",
+            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "74 USBR Design of Small Dams (3rd ed).pdf",
+            "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
+            "status": "BOUND",
+            "pages": [
+              "642",
+              "654",
+              "657"
+            ],
+            "free": "USBR",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "جهد الرص القياسي: 12 مرة بأسطوانة مزدوجة 20 طن على طبقات سائبة من 8 إلى 9 بوصة (طبقة مرصوصة 6 بوصة).",
@@ -102462,6 +106233,27 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-74",
+            "register": "library-manifest",
+            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "74 USBR Design of Small Dams (3rd ed).pdf",
+            "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
+            "status": "BOUND",
+            "pages": [
+              "517",
+              "514",
+              "512",
+              "518"
+            ],
+            "free": "USBR",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الفشل هو التحرر المفاجئ السريع غير المتحكم فيه للمياه، وأي خلل خارج افتراضات التصميم بيتعامل معاه كفشل بدرجة أقل.",
@@ -102790,6 +106582,25 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 20,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-116",
+            "register": "library-manifest",
+            "title": "116 Precalculus - Stitz and Zeager (1094 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "116 Precalculus - Stitz and Zeager (1094 ص).pdf",
+            "libSha256": "cbaa878abab91cfdb8bb3d5733727ac434877972081f7e2d945a97051127e98f",
+            "status": "BOUND",
+            "pages": [
+              "6",
+              "20"
+            ],
+            "free": "Stitz-Zeager",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -103203,6 +107014,28 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-116",
+            "register": "library-manifest",
+            "title": "116 Precalculus - Stitz and Zeager (1094 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "116 Precalculus - Stitz and Zeager (1094 ص).pdf",
+            "libSha256": "cbaa878abab91cfdb8bb3d5733727ac434877972081f7e2d945a97051127e98f",
+            "status": "BOUND",
+            "pages": [
+              "196",
+              "194",
+              "197",
+              "215",
+              "216"
+            ],
+            "free": "Stitz-Zeager",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الدالة التربيعية شكلها ⁦f(x) = ax² + bx + c⁩ بشرط إن a ما يساويش صفر؛ ولو a بقى صفر الحد التربيعي بيختفي والدالة بتبقى خطية.",
@@ -103541,6 +107374,22 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": null,
             "page_pdf": 4
+          }
+        ],
+        "sources": [
+          {
+            "label": "REG-903",
+            "register": "سجل-SRC",
+            "title": "Paul's Online Math Notes — Differential Equations (Lamar University)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "DiffEQ.pdf",
+            "libSha256": "",
+            "status": "REGISTERED",
+            "pages": [],
+            "free": "MIT OCW 2.00AJ · «Exploring Earth, Sea & Space: FUNdaMENTALs of Design",
+            "mismatch": true
           }
         ],
         "rules": [
@@ -103960,6 +107809,26 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-116",
+            "register": "library-manifest",
+            "title": "116 Precalculus - Stitz and Zeager (1094 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "116 Precalculus - Stitz and Zeager (1094 ص).pdf",
+            "libSha256": "cbaa878abab91cfdb8bb3d5733727ac434877972081f7e2d945a97051127e98f",
+            "status": "BOUND",
+            "pages": [
+              "154",
+              "161",
+              "164"
+            ],
+            "free": "Stitz-Zeager",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الميل هو نسبة: الفرق في الصادات على الفرق في السينات، ⁦m = (y₂ − y₁) / (x₂ − x₁)⁩، ووحدته وحدة الصادات على وحدة السينات.",
@@ -104374,6 +108243,32 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 911,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-116",
+            "register": "library-manifest",
+            "title": "116 Precalculus - Stitz and Zeager (1094 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "116 Precalculus - Stitz and Zeager (1094 ص).pdf",
+            "libSha256": "cbaa878abab91cfdb8bb3d5733727ac434877972081f7e2d945a97051127e98f",
+            "status": "BOUND",
+            "pages": [
+              "694",
+              "695",
+              "702",
+              "704",
+              "705",
+              "707",
+              "896",
+              "911",
+              "910"
+            ],
+            "free": "Stitz-Zeager",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -104792,6 +108687,30 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-116",
+            "register": "library-manifest",
+            "title": "116 Precalculus - Stitz and Zeager (1094 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "116 Precalculus - Stitz and Zeager (1094 ص).pdf",
+            "libSha256": "cbaa878abab91cfdb8bb3d5733727ac434877972081f7e2d945a97051127e98f",
+            "status": "BOUND",
+            "pages": [
+              "45",
+              "56",
+              "58",
+              "61",
+              "93",
+              "103",
+              "121"
+            ],
+            "free": "Stitz-Zeager",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الدالة علاقة كل إدخال فيها ليه إخراج واحد بس، واختبار الخط الرأسي هو اللي بيكشف ده على الرسم.",
@@ -105172,6 +109091,22 @@ export const seasons: Season[] = [
             "unverified": false
           }
         ],
+        "sources": [
+          {
+            "label": "REG-902",
+            "register": "سجل-SRC",
+            "title": "Paul's Online Math Notes — Calculus (Lamar University)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "Calculus.pdf",
+            "libSha256": "",
+            "status": "REGISTERED",
+            "pages": [],
+            "free": "Paul's Online Math Notes",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "المشتقة هي نهاية معدل التغير على فترة صغيرة لما الفترة تقرب من صفر: ⁦f′(x) = lim (f(x + h) − f(x)) / h⁩ عند ⁦h → 0⁩.",
@@ -105514,6 +109449,22 @@ export const seasons: Season[] = [
             "type": "source_unheld",
             "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.6⁩ البند Example 1",
             "unverified": false
+          }
+        ],
+        "sources": [
+          {
+            "label": "REG-902",
+            "register": "سجل-SRC",
+            "title": "Paul's Online Math Notes — Calculus (Lamar University)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "Calculus.pdf",
+            "libSha256": "",
+            "status": "REGISTERED",
+            "pages": [],
+            "free": "Paul's Online Math Notes",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -105873,6 +109824,22 @@ export const seasons: Season[] = [
             "src": "مثال من عندنا — مبني على منهج Paul's Online Math Notes (§1.1). صفر نقل: المعادلة والشروط والحلول كلها من إعدادنا.",
             "external_source": "SRC-903",
             "unverified": false
+          }
+        ],
+        "sources": [
+          {
+            "label": "REG-903",
+            "register": "سجل-SRC",
+            "title": "Paul's Online Math Notes — Differential Equations (Lamar University)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "DiffEQ.pdf",
+            "libSha256": "",
+            "status": "REGISTERED",
+            "pages": [],
+            "free": "مثال من عندنا",
+            "mismatch": true
           }
         ],
         "rules": [
@@ -106246,6 +110213,27 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-116",
+            "register": "library-manifest",
+            "title": "116 Precalculus - Stitz and Zeager (1094 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "116 Precalculus - Stitz and Zeager (1094 ص).pdf",
+            "libSha256": "cbaa878abab91cfdb8bb3d5733727ac434877972081f7e2d945a97051127e98f",
+            "status": "BOUND",
+            "pages": [
+              "567",
+              "569",
+              "584",
+              "585"
+            ],
+            "free": "Stitz-Zeager",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "المصفوفة جدول مستطيل من الأعداد، وحجمها عدد صفوفها في عدد أعمدتها.",
@@ -106590,6 +110578,22 @@ export const seasons: Season[] = [
             "type": "source_unheld",
             "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.4⁩ البند Example 1",
             "unverified": false
+          }
+        ],
+        "sources": [
+          {
+            "label": "REG-902",
+            "register": "سجل-SRC",
+            "title": "Paul's Online Math Notes — Calculus (Lamar University)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "Calculus.pdf",
+            "libSha256": "",
+            "status": "REGISTERED",
+            "pages": [],
+            "free": "Paul's Online Math Notes",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -106986,6 +110990,26 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-202",
+            "register": "library-manifest",
+            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0.pdf",
+            "libSha256": "baaa1f5ceef30bb30efbd192375ad6ae89e3baa8ac195ae081542971f3a4343a",
+            "status": "BOUND",
+            "pages": [
+              "222",
+              "224",
+              "228"
+            ],
+            "free": "OpenStax",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الكينماتيكا بتوصف الحركة، والديناميكا بتدرس أثر القوى على الحركة — القوى هي سبب التغير.",
@@ -107378,6 +111402,27 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 22,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-202",
+            "register": "library-manifest",
+            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0.pdf",
+            "libSha256": "baaa1f5ceef30bb30efbd192375ad6ae89e3baa8ac195ae081542971f3a4343a",
+            "status": "BOUND",
+            "pages": [
+              "20",
+              "21",
+              "16",
+              "22"
+            ],
+            "free": "OpenStax",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -108119,6 +112164,26 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-202",
+            "register": "library-manifest",
+            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0.pdf",
+            "libSha256": "baaa1f5ceef30bb30efbd192375ad6ae89e3baa8ac195ae081542971f3a4343a",
+            "status": "BOUND",
+            "pages": [
+              "30",
+              "31",
+              "32"
+            ],
+            "free": "OpenStax",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الدقة قرب القياس من القيمة المرجعية، والضبط اتفاق القياسات المتكررة؛ الضبط مش محتاج قيمة مرجعية.",
@@ -108567,6 +112632,25 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 90,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-74",
+            "register": "library-manifest",
+            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "74 USBR Design of Small Dams (3rd ed).pdf",
+            "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
+            "status": "BOUND",
+            "pages": [
+              "88",
+              "90"
+            ],
+            "free": "USBR",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -109172,6 +113256,30 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 714,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-202",
+            "register": "library-manifest",
+            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0.pdf",
+            "libSha256": "baaa1f5ceef30bb30efbd192375ad6ae89e3baa8ac195ae081542971f3a4343a",
+            "status": "BOUND",
+            "pages": [
+              "688",
+              "690",
+              "702",
+              "707",
+              "714",
+              "726",
+              "729"
+            ],
+            "free": "OpenStax",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -109811,6 +113919,28 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-195",
+            "register": "library-manifest",
+            "title": "195-NAVEDTRA-14069-Engineering-Aid-3-1995",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "195-NAVEDTRA-14069-Engineering-Aid-3-1995.pdf",
+            "libSha256": "e48ea4dbbe54e7f09d32761d2fe7e242b310e9671d6608a68eafed93a215999f",
+            "status": "BOUND",
+            "pages": [
+              "3-11",
+              "3-13",
+              "3-21",
+              "3-25",
+              "5-6"
+            ],
+            "free": "NAVEDTRA 14069",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "مقاسات الأوراق القياسية بتتبع ANSI Y14.1 وDoD-STD-100C، وكل أبعاد الجدول بالبوصة.",
@@ -110261,6 +114391,26 @@ export const seasons: Season[] = [
             "page": "10-27",
             "page_pdf": 347,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-195",
+            "register": "library-manifest",
+            "title": "195-NAVEDTRA-14069-Engineering-Aid-3-1995",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "195-NAVEDTRA-14069-Engineering-Aid-3-1995.pdf",
+            "libSha256": "e48ea4dbbe54e7f09d32761d2fe7e242b310e9671d6608a68eafed93a215999f",
+            "status": "BOUND",
+            "pages": [
+              "10-5",
+              "10-7",
+              "10-27"
+            ],
+            "free": "NAVEDTRA 14069",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -110760,6 +114910,26 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-196",
+            "register": "library-manifest",
+            "title": "196-NAVEDTRA-14337-Engineering-Aid-2-Masaha",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "196-NAVEDTRA-14337-Engineering-Aid-2-Masaha.pdf",
+            "libSha256": "2c7c94e316b6012e2d16deffabc7f4a4d652e36011e869c2186d310ae977c410",
+            "status": "BOUND",
+            "pages": [
+              "7-4",
+              "7-5",
+              "7-14"
+            ],
+            "free": "NAVEDTRA 14337",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "ارتفاع الجهاز HI = قراءة المؤخرة + فرق الارتفاع + منسوب النقطة.",
@@ -111147,6 +115317,26 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-97",
+            "register": "library-manifest",
+            "title": "97-الإشراف-على-تنفيذ-مياه-الشرب-الريفية-WorldBank",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "97-الإشراف-على-تنفيذ-مياه-الشرب-الريفية-WorldBank.pdf",
+            "libSha256": "f6ad356adee1acf789f88fba48618209a68a0f141591a50ffc240c6d7690ddcb",
+            "status": "BOUND",
+            "pages": [
+              "1.3",
+              "1.2",
+              "1.4"
+            ],
+            "free": "World Bank",
+            "mismatch": true
+          }
+        ],
         "rules": [
           {
             "rule": "تقرير المراقب سجل قريب للأحداث وقت حدوثها، وبيبقى مرجع لاحقًا وربما المصدر الوحيد لتحليل عطل.",
@@ -111529,6 +115719,26 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 138,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-202",
+            "register": "library-manifest",
+            "title": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "202-OpenStax-University-Physics-Volume-1-CC-BY-4.0.pdf",
+            "libSha256": "baaa1f5ceef30bb30efbd192375ad6ae89e3baa8ac195ae081542971f3a4343a",
+            "status": "BOUND",
+            "pages": [
+              "3",
+              "138",
+              "266"
+            ],
+            "free": "OpenStax",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -111938,6 +116148,27 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 83,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-139",
+            "register": "library-manifest",
+            "title": "139-Beginning-Excel-eCampusOntario",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "139-Beginning-Excel-eCampusOntario.pdf",
+            "libSha256": "64bc88243dca9761de4c9e899f79571fb897d3d6554603095bb70275274dec1d",
+            "status": "BOUND",
+            "pages": [
+              "3",
+              "5",
+              "9",
+              "83"
+            ],
+            "free": "Beginning Excel (eCampusOntario / Open Oregon, CC BY)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -112392,6 +116623,60 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 61,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-125",
+            "register": "library-manifest",
+            "title": "125 TPW Technical and Professional Writing — Will Fleming 2023 (CC BY 4.0، 344 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "125 TPW Technical and Professional Writing — Will Fleming 2023 (CC BY 4.0، 344 ص).pdf",
+            "libSha256": "1683d00d667cf81bea6f998b7126da37133683a99c5a363910c25195e0c2e8a6",
+            "status": "BOUND",
+            "pages": [
+              "263",
+              "228",
+              "58",
+              "282"
+            ],
+            "free": "TPW: Technical and Professional Writing",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-195",
+            "register": "library-manifest",
+            "title": "195-NAVEDTRA-14069-Engineering-Aid-3-1995",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "195-NAVEDTRA-14069-Engineering-Aid-3-1995.pdf",
+            "libSha256": "e48ea4dbbe54e7f09d32761d2fe7e242b310e9671d6608a68eafed93a215999f",
+            "status": "BOUND",
+            "pages": [
+              "3-11"
+            ],
+            "free": "NAVEDTRA 14069 Engineering Aid 3",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-197",
+            "register": "library-manifest",
+            "title": "197-Hem-Chemical-Characteristics-of-Natural-Water-WSP2254-1985",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "197-Hem-Chemical-Characteristics-of-Natural-Water-WSP2254-1985.pdf",
+            "libSha256": "2544a4631761b27d4e36de16874b289e93970c2b0cf93cdb5304d7e098a7fad3",
+            "status": "BOUND",
+            "pages": [
+              "55",
+              "61"
+            ],
+            "free": "Hem 1985",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -112975,6 +117260,27 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-75",
+            "register": "library-manifest",
+            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "75 USBR Linings for Irrigation Canals (1976).pdf",
+            "libSha256": "e655e9b3cff3dbb8ae8293af6093d64d4e65f7acd0601522ea4f71d099f871c6",
+            "status": "BOUND",
+            "pages": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "التبطين مش منع كامل للتسرب، ده تقليل لنفاذية المقطع والجوانب لحد تكلفة مقبولة، والمية اللي بتفضل بتتسرب بند في الحساب مش خطأ.",
@@ -113313,6 +117619,26 @@ export const seasons: Season[] = [
             "code_source": "madda",
             "page": 130,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-75",
+            "register": "library-manifest",
+            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "75 USBR Linings for Irrigation Canals (1976).pdf",
+            "libSha256": "e655e9b3cff3dbb8ae8293af6093d64d4e65f7acd0601522ea4f71d099f871c6",
+            "status": "BOUND",
+            "pages": [
+              "16",
+              "7",
+              "130"
+            ],
+            "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -113825,6 +118151,43 @@ export const seasons: Season[] = [
             "code_source": "madda",
             "page": 69,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-75",
+            "register": "library-manifest",
+            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "75 USBR Linings for Irrigation Canals (1976).pdf",
+            "libSha256": "e655e9b3cff3dbb8ae8293af6093d64d4e65f7acd0601522ea4f71d099f871c6",
+            "status": "BOUND",
+            "pages": [
+              "13"
+            ],
+            "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-78",
+            "register": "library-manifest",
+            "title": "78 USBR Drainage Manual (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "78 USBR Drainage Manual (1978).pdf",
+            "libSha256": "d2176db5e2f48a10227256598207785b4f04c75b82bf0f529287c4cccc9b5070",
+            "status": "BOUND",
+            "pages": [
+              "61",
+              "67",
+              "68",
+              "69"
+            ],
+            "free": "مادة 78 «USBR Drainage Manual»",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -114393,6 +118756,27 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-75",
+            "register": "library-manifest",
+            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "75 USBR Linings for Irrigation Canals (1976).pdf",
+            "libSha256": "e655e9b3cff3dbb8ae8293af6093d64d4e65f7acd0601522ea4f71d099f871c6",
+            "status": "BOUND",
+            "pages": [
+              "20",
+              "21",
+              "23",
+              "15"
+            ],
+            "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الغمر أدق طريقة معروفة لقياس التسرب، لأنها بتعزل مقطع محدد وتقيس نزول المنسوب في زمن معروف، لكنها بتتطلب إخراج الترعة من الخدمة.",
@@ -114909,6 +119293,26 @@ export const seasons: Season[] = [
             "code_source": "madda",
             "page": 21,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-78",
+            "register": "library-manifest",
+            "title": "78 USBR Drainage Manual (1978)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "78 USBR Drainage Manual (1978).pdf",
+            "libSha256": "d2176db5e2f48a10227256598207785b4f04c75b82bf0f529287c4cccc9b5070",
+            "status": "BOUND",
+            "pages": [
+              "19",
+              "20",
+              "21"
+            ],
+            "free": "مادة 78 «USBR Drainage Manual»",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -115443,6 +119847,27 @@ export const seasons: Season[] = [
             "code_source": "madda",
             "page": 11,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-75",
+            "register": "library-manifest",
+            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "75 USBR Linings for Irrigation Canals (1976).pdf",
+            "libSha256": "e655e9b3cff3dbb8ae8293af6093d64d4e65f7acd0601522ea4f71d099f871c6",
+            "status": "BOUND",
+            "pages": [
+              "8",
+              "9",
+              "10",
+              "11"
+            ],
+            "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -116095,6 +120520,32 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-75",
+            "register": "library-manifest",
+            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "75 USBR Linings for Irrigation Canals (1976).pdf",
+            "libSha256": "e655e9b3cff3dbb8ae8293af6093d64d4e65f7acd0601522ea4f71d099f871c6",
+            "status": "BOUND",
+            "pages": [
+              "47",
+              "29",
+              "35",
+              "49",
+              "51",
+              "52",
+              "53",
+              "55",
+              "56"
+            ],
+            "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "التبطين الخرساني المصبوب في الموقع، لو اتصمم واتنفذ واتصان صح، متوسط عمره التشغيلي بيكسر الأربعين سنة، وده اللي بيخليه خط الأساس اللي كل نظام تبطين تاني بيتقاس عليه.",
@@ -116663,6 +121114,27 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-75",
+            "register": "library-manifest",
+            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "75 USBR Linings for Irrigation Canals (1976).pdf",
+            "libSha256": "e655e9b3cff3dbb8ae8293af6093d64d4e65f7acd0601522ea4f71d099f871c6",
+            "status": "BOUND",
+            "pages": [
+              "65",
+              "66",
+              "67",
+              "68"
+            ],
+            "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "البلاطات والبلوكات سابقة الصب ليها تطبيق محدود: بتنفع في الترع الصغيرة والترع الفرعية، وفي القطع القصيرة والإصلاح، مش في المشروعات الكبيرة الممتدة.",
@@ -117140,6 +121612,26 @@ export const seasons: Season[] = [
             "code_source": "madda",
             "page": 91,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-75",
+            "register": "library-manifest",
+            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "75 USBR Linings for Irrigation Canals (1976).pdf",
+            "libSha256": "e655e9b3cff3dbb8ae8293af6093d64d4e65f7acd0601522ea4f71d099f871c6",
+            "status": "BOUND",
+            "pages": [
+              "68",
+              "87",
+              "91"
+            ],
+            "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -117666,6 +122158,25 @@ export const seasons: Season[] = [
             "code_source": "madda",
             "page": 92,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-75",
+            "register": "library-manifest",
+            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "75 USBR Linings for Irrigation Canals (1976).pdf",
+            "libSha256": "e655e9b3cff3dbb8ae8293af6093d64d4e65f7acd0601522ea4f71d099f871c6",
+            "status": "BOUND",
+            "pages": [
+              "91",
+              "92"
+            ],
+            "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -118234,6 +122745,28 @@ export const seasons: Season[] = [
             "code_source": "madda",
             "page": 47,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-75",
+            "register": "library-manifest",
+            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "75 USBR Linings for Irrigation Canals (1976).pdf",
+            "libSha256": "e655e9b3cff3dbb8ae8293af6093d64d4e65f7acd0601522ea4f71d099f871c6",
+            "status": "BOUND",
+            "pages": [
+              "37",
+              "38",
+              "39",
+              "40",
+              "47"
+            ],
+            "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -118906,6 +123439,28 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-75",
+            "register": "library-manifest",
+            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "75 USBR Linings for Irrigation Canals (1976).pdf",
+            "libSha256": "e655e9b3cff3dbb8ae8293af6093d64d4e65f7acd0601522ea4f71d099f871c6",
+            "status": "BOUND",
+            "pages": [
+              "33",
+              "34",
+              "35",
+              "37",
+              "56"
+            ],
+            "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "اختيار المادة مش اختيار قوة، هو اختيار معامل خشونة: كل نوع له معامل n بيدخل في معادلة ماننج، والمعامل ده بيحدد سعة الترعة عند نفس الميل ونفس العمق.",
@@ -119423,6 +123978,24 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-75",
+            "register": "library-manifest",
+            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "75 USBR Linings for Irrigation Canals (1976).pdf",
+            "libSha256": "e655e9b3cff3dbb8ae8293af6093d64d4e65f7acd0601522ea4f71d099f871c6",
+            "status": "BOUND",
+            "pages": [
+              "35"
+            ],
+            "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الشق في التبطين الخرساني مش عيب تنفيذ، هو نتيجة متوقعة لشد الانكماش، والتحكم فيه بيبقى بحديد أو بفواصل انكماش، مش بتصميم البلاطة تقاوم الشق.",
@@ -119788,6 +124361,24 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-75",
+            "register": "library-manifest",
+            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "75 USBR Linings for Irrigation Canals (1976).pdf",
+            "libSha256": "e655e9b3cff3dbb8ae8293af6093d64d4e65f7acd0601522ea4f71d099f871c6",
+            "status": "BOUND",
+            "pages": [
+              "54"
+            ],
+            "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الفاصل مش نوع واحد: فاصل تمدد عند المنشآت الثابتة، وفاصل تنفيذ لما الشغل يتوقف ويتكمل، وفاصل انكماش بيتحط فيه الحشو المرن، وكل واحد له تفصيلة مختلفة.",
@@ -120123,6 +124714,25 @@ export const seasons: Season[] = [
             "code_source": "madda",
             "page": 31,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-75",
+            "register": "library-manifest",
+            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "75 USBR Linings for Irrigation Canals (1976).pdf",
+            "libSha256": "e655e9b3cff3dbb8ae8293af6093d64d4e65f7acd0601522ea4f71d099f871c6",
+            "status": "BOUND",
+            "pages": [
+              "30",
+              "31"
+            ],
+            "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -120624,6 +125234,26 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-75",
+            "register": "library-manifest",
+            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "75 USBR Linings for Irrigation Canals (1976).pdf",
+            "libSha256": "e655e9b3cff3dbb8ae8293af6093d64d4e65f7acd0601522ea4f71d099f871c6",
+            "status": "BOUND",
+            "pages": [
+              "30",
+              "120",
+              "121"
+            ],
+            "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الضغط الرفعي مش بييجي من الترعة، بييجي من منسوب مية أعلى من قاعها، ولما الترعة بتفضى أو ينزل منسوبها بسرعة الضغط تحت التبطين بيفضل زي ما هو والتبطين بيتشقق أو بيتشال.",
@@ -121023,6 +125653,25 @@ export const seasons: Season[] = [
             "code_source": "madda",
             "page": 32,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-75",
+            "register": "library-manifest",
+            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "75 USBR Linings for Irrigation Canals (1976).pdf",
+            "libSha256": "e655e9b3cff3dbb8ae8293af6093d64d4e65f7acd0601522ea4f71d099f871c6",
+            "status": "BOUND",
+            "pages": [
+              "31",
+              "32"
+            ],
+            "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -121459,6 +126108,26 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-76",
+            "register": "library-manifest",
+            "title": "76 USBR Joint Spacing for Concrete Structures (2016)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "76 USBR Joint Spacing for Concrete Structures (2016).pdf",
+            "libSha256": "ad08c1502462c7b5391ced614b2b1ade547f944aac077d6fc27e0a7deaba71ce",
+            "status": "BOUND",
+            "pages": [
+              "6",
+              "14",
+              "23"
+            ],
+            "free": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)»",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الشرخ في البطانة الخرسانية مش عيب تنفيذ بالضرورة: الخرسانة بتنكمش وهي بتنشف، والسطح بينكمش أسرع من القلب، فالسطح بيتشد على القلب ويتشرخ لو مفيش فاصل بيوجه الشرخ لمكان محدد.",
@@ -121806,6 +126475,27 @@ export const seasons: Season[] = [
             "code_source": "madda",
             "page": 54,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-75",
+            "register": "library-manifest",
+            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "75 USBR Linings for Irrigation Canals (1976).pdf",
+            "libSha256": "e655e9b3cff3dbb8ae8293af6093d64d4e65f7acd0601522ea4f71d099f871c6",
+            "status": "BOUND",
+            "pages": [
+              "47",
+              "58",
+              "59",
+              "54"
+            ],
+            "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -122179,6 +126869,26 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-75",
+            "register": "library-manifest",
+            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "75 USBR Linings for Irrigation Canals (1976).pdf",
+            "libSha256": "e655e9b3cff3dbb8ae8293af6093d64d4e65f7acd0601522ea4f71d099f871c6",
+            "status": "BOUND",
+            "pages": [
+              "49",
+              "51",
+              "52"
+            ],
+            "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الماكينة مش تفصيلة تنفيذ، هي اللي بتحدد شكل البطانة: السليب فورم هو القالب المتحرك اللي بيشكّل السطح ويملسه، فدقته هي دقة السطح النهائي.",
@@ -122490,6 +127200,26 @@ export const seasons: Season[] = [
             "code_source": "madda",
             "page": 55,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-75",
+            "register": "library-manifest",
+            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "75 USBR Linings for Irrigation Canals (1976).pdf",
+            "libSha256": "e655e9b3cff3dbb8ae8293af6093d64d4e65f7acd0601522ea4f71d099f871c6",
+            "status": "BOUND",
+            "pages": [
+              "81",
+              "82",
+              "55"
+            ],
+            "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -122843,6 +127573,25 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-75",
+            "register": "library-manifest",
+            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "75 USBR Linings for Irrigation Canals (1976).pdf",
+            "libSha256": "e655e9b3cff3dbb8ae8293af6093d64d4e65f7acd0601522ea4f71d099f871c6",
+            "status": "BOUND",
+            "pages": [
+              "44",
+              "45"
+            ],
+            "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الفشل مش سبب واحد: المصدر بيربطه بنظام اتختار في ظروف مش مناسبة، وبمادة ضعيفة الرابطة، وبطريقة تنفيذ سايبة المادة طرية بعد سنة، وببيئة بتجمد. أربع مراحل مختلفة، وكل واحدة ليها شاهد في الصفحة.",
@@ -123192,6 +127941,26 @@ export const seasons: Season[] = [
             "code_source": "madda",
             "page": 61,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-75",
+            "register": "library-manifest",
+            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "75 USBR Linings for Irrigation Canals (1976).pdf",
+            "libSha256": "e655e9b3cff3dbb8ae8293af6093d64d4e65f7acd0601522ea4f71d099f871c6",
+            "status": "BOUND",
+            "pages": [
+              "58",
+              "59",
+              "61"
+            ],
+            "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -123639,6 +128408,40 @@ export const seasons: Season[] = [
             "page_pdf": 57
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-153",
+            "register": "library-manifest",
+            "title": "153-USACE-Contractors-Guide-to-Contract-Administration-2002",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "153-USACE-Contractors-Guide-to-Contract-Administration-2002.pdf",
+            "libSha256": "7585114514ad852cf56b82120cdcd20b243dc47120f1fcfb3b56c316ff05422a",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE «Contractor's Guide to Contract Administration» (2002)",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-75",
+            "register": "library-manifest",
+            "title": "75 USBR Linings for Irrigation Canals (1976)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "75 USBR Linings for Irrigation Canals (1976).pdf",
+            "libSha256": "e655e9b3cff3dbb8ae8293af6093d64d4e65f7acd0601522ea4f71d099f871c6",
+            "status": "BOUND",
+            "pages": [
+              "2",
+              "55",
+              "66"
+            ],
+            "free": "مادة 75 «USBR Linings for Irrigation Canals»",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "المستند أربع حزم بتقفل على بعض: الحصر والمواصفات والرسومات وجدول الكميات. الرسم بيحدد الشكل، والحصر بيحول الشكل لكمية، والمواصفة بتحدد البند، وجدول الكميات بيجمع الكمية على البند بسعر. لو حزمة واحدة ناقصة، الباقي ورق مش مستند.",
@@ -123992,6 +128795,26 @@ export const seasons: Season[] = [
             "code_source": "src_dash",
             "page": 61,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-74",
+            "register": "library-manifest",
+            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "74 USBR Design of Small Dams (3rd ed).pdf",
+            "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
+            "status": "BOUND",
+            "pages": [
+              "59",
+              "60",
+              "61"
+            ],
+            "free": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -124386,6 +129209,26 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-74",
+            "register": "library-manifest",
+            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "74 USBR Design of Small Dams (3rd ed).pdf",
+            "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
+            "status": "BOUND",
+            "pages": [
+              "188",
+              "192",
+              "287"
+            ],
+            "free": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "السد الترابي المتجانس (homogeneous) مش بيتستخدم لو المواد المتاحة قابلة للتشتت أو التعرية أو معرضة لجفاف شديد؛ لازم تختبر الخواص دي الأول.",
@@ -124759,6 +129602,40 @@ export const seasons: Season[] = [
             "code_source": "src_dash"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-135",
+            "register": "library-manifest",
+            "title": "135-USBR-Design-of-Arch-Dams-1977",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "135-USBR-Design-of-Arch-Dams-1977.pdf",
+            "libSha256": "ff736795e2b04b74f3e586130507ce2719fe1138bb7bc0f402821b49701d298c",
+            "status": "BOUND",
+            "pages": [
+              "1",
+              "3",
+              "2"
+            ],
+            "free": "SRC-135 · USBR Design of Arch Dams (1977)",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-93",
+            "register": "library-manifest",
+            "title": "93 USACE EM 1110-2-2200 - Gravity Dam Design (1995، 88 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "93 USACE EM 1110-2-2200 - Gravity Dam Design (1995، 88 ص).pdf",
+            "libSha256": "a1916bfca6b252019c18b463c77c49d803945957c5d60a717e7e2f7617d646bd",
+            "status": "BOUND",
+            "pages": [],
+            "free": "SRC-93 · USACE EM 1110-2-2200 Gravity Dam Design (1995)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "السد القوسي سد خرساني صلب مقوّس لأعلى في المسقط الأفقي، بيقاوم جزء من ضغط الخزان بوزنه، وبياخد أغلب الاستقرار من نقل باقي الضغط والأحمال بالقوس إلى جناب الوادي.",
@@ -125084,6 +129961,26 @@ export const seasons: Season[] = [
             "code_source": "src_dash",
             "page": 71,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-74",
+            "register": "library-manifest",
+            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "74 USBR Design of Small Dams (3rd ed).pdf",
+            "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
+            "status": "BOUND",
+            "pages": [
+              "69",
+              "70",
+              "71"
+            ],
+            "free": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -125475,6 +130372,26 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-74",
+            "register": "library-manifest",
+            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "74 USBR Design of Small Dams (3rd ed).pdf",
+            "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
+            "status": "BOUND",
+            "pages": [
+              "28",
+              "30",
+              "31"
+            ],
+            "free": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "وحدة الهيدروجراف بتحوّل مطر على حوض التصريف إلى جريان من نفس الحوض، والطريقة اقترحها Sherman سنة 1932 واتعرضت في Engineering News-Record.",
@@ -125810,6 +130727,22 @@ export const seasons: Season[] = [
             "code_source": "src_dash"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-165",
+            "register": "library-manifest",
+            "title": "165-USBR-ACAP-Area-Capacity-Computation-Program-User-Manual-1985",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "165-USBR-ACAP-Area-Capacity-Computation-Program-User-Manual-1985.pdf",
+            "libSha256": "f571866063f8143be3be8a6144e266f61cbbe19922163e2a369108faf9a5aee4",
+            "status": "BOUND",
+            "pages": [],
+            "free": "SRC-165 · USBR ACAP85",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "هدف البرنامج: بناء جداول مساحة-سعة لخزان من مجموعة مساحات أفقية عند مناسيب مختلفة في الخزان.",
@@ -126132,6 +131065,22 @@ export const seasons: Season[] = [
             "code_source": "src_dash"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-74",
+            "register": "library-manifest",
+            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "74 USBR Design of Small Dams (3rd ed).pdf",
+            "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
+            "status": "BOUND",
+            "pages": [],
+            "free": "SRC-74 · USBR Design of Small Dams",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الفيضان التصميمي الداخل (IDF) هو أكبر فيضان ممكن يتوقع حدوثه، والفيضان اللي فشل السد في مواجهته بيهدد الأرواح بياخد أعلى قيمة منه.",
@@ -126446,6 +131395,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "74",
             "code_source": "src_dash"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-74",
+            "register": "library-manifest",
+            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "74 USBR Design of Small Dams (3rd ed).pdf",
+            "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
+            "status": "BOUND",
+            "pages": [],
+            "free": "SRC-74 · USBR Design of Small Dams",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -126817,6 +131782,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "74",
             "code_source": "src_dash"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-74",
+            "register": "library-manifest",
+            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "74 USBR Design of Small Dams (3rd ed).pdf",
+            "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
+            "status": "BOUND",
+            "pages": [],
+            "free": "SRC-74 · USBR Design of Small Dams",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -127237,6 +132218,22 @@ export const seasons: Season[] = [
             "code_source": "src_dash"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-93",
+            "register": "library-manifest",
+            "title": "93 USACE EM 1110-2-2200 - Gravity Dam Design (1995، 88 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "93 USACE EM 1110-2-2200 - Gravity Dam Design (1995، 88 ص).pdf",
+            "libSha256": "a1916bfca6b252019c18b463c77c49d803945957c5d60a717e7e2f7617d646bd",
+            "status": "BOUND",
+            "pages": [],
+            "free": "SRC-93 · USACE EM 1110-2-2200 (Gravity Dam Design)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "متطلبات الثبات الأساسية للسد الثقيلي تلاتة: آمن ضد الانقلاب عند أي مستوى أفقي جوه المنشأ أو عند القاعدة، وآمن ضد الانزلاق على أي مستوى أفقي أو شبه أفقي جوه المنشأ أو على أي سطح صخر جوه الأساس، والإجهادات المسموحة في الخرسانة أو في مادة الأساس مش متعدية.",
@@ -127597,6 +132594,22 @@ export const seasons: Season[] = [
             "code_source": "src_dash"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-74",
+            "register": "library-manifest",
+            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "74 USBR Design of Small Dams (3rd ed).pdf",
+            "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
+            "status": "BOUND",
+            "pages": [],
+            "free": "SRC-74 · USBR Design of Small Dams",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "حقن الأساسات عملية ضخ مواد سادة تحت ضغط في التكوينات اللي تحت السطح عبر ثقوب محفورة، عشان تقفل الشقوق والفواصل والمستويات والكهوف والفتحات.",
@@ -127924,6 +132937,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "74",
             "code_source": "src_dash"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-74",
+            "register": "library-manifest",
+            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "74 USBR Design of Small Dams (3rd ed).pdf",
+            "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
+            "status": "BOUND",
+            "pages": [],
+            "free": "SRC-74 · USBR Design of Small Dams",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -128343,6 +133372,22 @@ export const seasons: Season[] = [
             "code_source": "src_dash"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-156",
+            "register": "library-manifest",
+            "title": "156-USBR-Embankment-Dam-Instrumentation-Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "156-USBR-Embankment-Dam-Instrumentation-Manual.pdf",
+            "libSha256": "581a051f57d5e6d24b37b17f591b0bd5db49596abe9ae5185fcb67958c7722dd",
+            "status": "BOUND",
+            "pages": [],
+            "free": "SRC-156 · USBR Embankment Dam Instrumentation Manual",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الغرض من الرصد إنه يكمّل برنامج فحص وسلامة السد، ويدي جزء كبير من المعلومات اللي محتاجها المهندس عن السلوك الإنشائي — مش بديل عن الفحص، لكنه مصدر أساسي للمعلومة.",
@@ -128752,6 +133797,22 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-249",
+            "register": "library-manifest",
+            "title": "249-FEMA-P64-Federal-Guidelines-Dam-Safety-EAP-2013",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "249-FEMA-P64-Federal-Guidelines-Dam-Safety-EAP-2013.pdf",
+            "libSha256": "531b4e91cb56e2aeb6f6dd1ca209bbba03597dcd80eecc431a4da93fb300b0ab",
+            "status": "BOUND",
+            "pages": [],
+            "free": "FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الغرض من خطة الطوارئ حماية الأرواح وتقليل أضرار الممتلكات: سكان المناطق اللي ممكن يتأثروا بفشل السد أو حادث تشغيلي معرضين لخطر فقد الحياة والإصابات وتلف الممتلكات.",
@@ -129137,6 +134198,22 @@ export const seasons: Season[] = [
             "code_source": "src_dash"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-107",
+            "register": "library-manifest",
+            "title": "107 USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs - الجزء 1 من 3 (2025)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "107 USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs - الجزء 1 من 3 (2025).pdf",
+            "libSha256": "0ad29a0cfb4f0b3b93942921c08051689ad4fad7f1d26273b829e2f08acff245",
+            "status": "BOUND",
+            "pages": [],
+            "free": "SRC-107 · USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الترسيب في الخزانات نوع فشل إنشائي تدريجي ومنتشر: بيأثر على سدود السلاح وعلى البرنامج الحالي والمستقبلي، لأنه بينقص السعة والمرونة التشغيلية سنة ورا سنة.",
@@ -129493,6 +134570,36 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "223",
             "code_source": "src_dash"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-223",
+            "register": "library-manifest",
+            "title": "223-USACE-EP-1110-2-13-Dam-Safety-Preparedness-1996-PD",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "223-USACE-EP-1110-2-13-Dam-Safety-Preparedness-1996-PD.pdf",
+            "libSha256": "3fa30172b034b9b2ce0b3e7bec0dab79b67295f39f4770acd0509df95c83cc18",
+            "status": "BOUND",
+            "pages": [],
+            "free": "SRC-223 · USACE EP 1110-2-13 Dam Safety Preparedness (28 Jun 1996)",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-229",
+            "register": "library-manifest",
+            "title": "229-USBR-DS13-10-Embankment-Construction-2012-PD",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "229-USBR-DS13-10-Embankment-Construction-2012-PD.pdf",
+            "libSha256": "ea4d075cc5127377a9d31d5f4bae9aa85f24d825db0b8eb41a9cea0593cb1886",
+            "status": "BOUND",
+            "pages": [],
+            "free": "SRC-229 · USBR Design Standards No. 13",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -129943,6 +135050,22 @@ export const seasons: Season[] = [
             "code_source": "src_dash"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-162",
+            "register": "library-manifest",
+            "title": "162-Michigan-EGLE-Edenville-Dam-Failure-Preliminary-Report-2020",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "162-Michigan-EGLE-Edenville-Dam-Failure-Preliminary-Report-2020.pdf",
+            "libSha256": "4102a22efa637a2b04bac49126c23b1a3eeab347cfec52917b6a8aeafdb43db6",
+            "status": "BOUND",
+            "pages": [],
+            "free": "SRC-162 · Michigan EGLE",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الفشل بدأ بمطر غزير: على مدى 48 ساعة من 16 إلى 18 مايو 2020، أمطار محليًا من 6 إلى 8 بوصة ضربت وسط ميشيغان، ومطر إضافي من مساء 18 مايو لظهر 19 مايو حط ضغط إضافي على سدود على نظامي Tobacco وTittabawassee.",
@@ -130342,6 +135465,22 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-43",
+            "register": "library-manifest",
+            "title": "Part-I_Ch-02_COASTAL_DIVERSITY",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "Part-I_Ch-02_COASTAL_DIVERSITY.pdf",
+            "libSha256": "471ae98bf2fd5e28e7678de40c869f68307f764346867e7b40a1e685c6359d40",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE EM 1110-2-1100 (CEM)",
+            "mismatch": true
+          }
+        ],
         "rules": [
           {
             "rule": "السواحل مش نوع واحد: الفصل بيقسّم سواحل أمريكا لعشرة أنواع بحسب المنشأ (جليدي، حواجز ووديان غارقة، مرجاني ومانجروف، أراضي رطبة، سهول، جروف، سهول قطبية، دلتاوي، جزر بركانية، وبحيرات عذبة)، وكل نوع ليه مواد وطاقة مختلفة.",
@@ -130696,6 +135835,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "43",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-43",
+            "register": "library-manifest",
+            "title": "Part-I_Ch-02_COASTAL_DIVERSITY",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "Part-I_Ch-02_COASTAL_DIVERSITY.pdf",
+            "libSha256": "471ae98bf2fd5e28e7678de40c869f68307f764346867e7b40a1e685c6359d40",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE EM 1110-2-1100 (CEM)",
+            "mismatch": true
           }
         ],
         "rules": [
@@ -131057,6 +136212,22 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-43",
+            "register": "library-manifest",
+            "title": "Part-I_Ch-02_COASTAL_DIVERSITY",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "Part-I_Ch-02_COASTAL_DIVERSITY.pdf",
+            "libSha256": "471ae98bf2fd5e28e7678de40c869f68307f764346867e7b40a1e685c6359d40",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE EM 1110-2-1100 (CEM)",
+            "mismatch": true
+          }
+        ],
         "rules": [
           {
             "rule": "المد بيتفكك لمكوّنات، كل واحد ليه سرعة بالدرجة في الساعة ودور بالساعة: M2 سرعته 28.984 ودوره 12.421 ساعة، وS2 سرعته 30.000 ودوره 12.000 ساعة.",
@@ -131394,6 +136565,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "43",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-43",
+            "register": "library-manifest",
+            "title": "Part-I_Ch-02_COASTAL_DIVERSITY",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "Part-I_Ch-02_COASTAL_DIVERSITY.pdf",
+            "libSha256": "471ae98bf2fd5e28e7678de40c869f68307f764346867e7b40a1e685c6359d40",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE EM 1110-2-1100 (CEM)",
+            "mismatch": true
           }
         ],
         "rules": [
@@ -131795,6 +136982,22 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-43",
+            "register": "library-manifest",
+            "title": "Part-I_Ch-02_COASTAL_DIVERSITY",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "Part-I_Ch-02_COASTAL_DIVERSITY.pdf",
+            "libSha256": "471ae98bf2fd5e28e7678de40c869f68307f764346867e7b40a1e685c6359d40",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE EM 1110-2-1100 (CEM)",
+            "mismatch": true
+          }
+        ],
         "rules": [
           {
             "rule": "ارتفاع الموجة عند عمق معين = ارتفاعها في الماء العميق × معامل الانحدار × معامل الانكسار، والدور بيفضل ثابت.",
@@ -132116,6 +137319,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "43",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-43",
+            "register": "library-manifest",
+            "title": "Part-I_Ch-02_COASTAL_DIVERSITY",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "Part-I_Ch-02_COASTAL_DIVERSITY.pdf",
+            "libSha256": "471ae98bf2fd5e28e7678de40c869f68307f764346867e7b40a1e685c6359d40",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE EM 1110-2-1100 (CEM)",
+            "mismatch": true
           }
         ],
         "rules": [
@@ -132446,6 +137665,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "43",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-43",
+            "register": "library-manifest",
+            "title": "Part-I_Ch-02_COASTAL_DIVERSITY",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "Part-I_Ch-02_COASTAL_DIVERSITY.pdf",
+            "libSha256": "471ae98bf2fd5e28e7678de40c869f68307f764346867e7b40a1e685c6359d40",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE EM 1110-2-1100 (CEM)",
+            "mismatch": true
           }
         ],
         "rules": [
@@ -132816,6 +138051,22 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-43",
+            "register": "library-manifest",
+            "title": "Part-I_Ch-02_COASTAL_DIVERSITY",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "Part-I_Ch-02_COASTAL_DIVERSITY.pdf",
+            "libSha256": "471ae98bf2fd5e28e7678de40c869f68307f764346867e7b40a1e685c6359d40",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE EM 1110-2-1100 (CEM)",
+            "mismatch": true
+          }
+        ],
         "rules": [
           {
             "rule": "معامل النقل الموجي هو نسبة ارتفاع الموجة خلف الحاجز لارتفاعها قدامه، وبيعتمد على نوع الحاجز ونفاذيته.",
@@ -133174,6 +138425,22 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-43",
+            "register": "library-manifest",
+            "title": "Part-I_Ch-02_COASTAL_DIVERSITY",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "Part-I_Ch-02_COASTAL_DIVERSITY.pdf",
+            "libSha256": "471ae98bf2fd5e28e7678de40c869f68307f764346867e7b40a1e685c6359d40",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE EM 1110-2-1100 (CEM)",
+            "mismatch": true
+          }
+        ],
         "rules": [
           {
             "rule": "المرشح بيتصمم بشرط احتفاظ (نسبة الوزن بين المرشح والأساس) وشرط نفاذية (نسبة d15) وشرط استقرار داخلي (نسبة d60 إلى d10).",
@@ -133497,6 +138764,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "43",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-43",
+            "register": "library-manifest",
+            "title": "Part-I_Ch-02_COASTAL_DIVERSITY",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "Part-I_Ch-02_COASTAL_DIVERSITY.pdf",
+            "libSha256": "471ae98bf2fd5e28e7678de40c869f68307f764346867e7b40a1e685c6359d40",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE EM 1110-2-1100 (CEM)",
+            "mismatch": true
           }
         ],
         "rules": [
@@ -133888,6 +139171,22 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-43",
+            "register": "library-manifest",
+            "title": "Part-I_Ch-02_COASTAL_DIVERSITY",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "Part-I_Ch-02_COASTAL_DIVERSITY.pdf",
+            "libSha256": "471ae98bf2fd5e28e7678de40c869f68307f764346867e7b40a1e685c6359d40",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE EM 1110-2-1100 (CEM)",
+            "mismatch": true
+          }
+        ],
         "rules": [
           {
             "rule": "ارتفاع الموجة المولدة بالسفينة بيعتمد على سرعتها وحجمها والمسافة عن مسارها، وبيزيد مع السرعة.",
@@ -134256,6 +139555,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "43",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-43",
+            "register": "library-manifest",
+            "title": "Part-I_Ch-02_COASTAL_DIVERSITY",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "Part-I_Ch-02_COASTAL_DIVERSITY.pdf",
+            "libSha256": "471ae98bf2fd5e28e7678de40c869f68307f764346867e7b40a1e685c6359d40",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE EM 1110-2-1100 (CEM)",
+            "mismatch": true
           }
         ],
         "rules": [
@@ -134630,6 +139945,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "43",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-43",
+            "register": "library-manifest",
+            "title": "Part-I_Ch-02_COASTAL_DIVERSITY",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "Part-I_Ch-02_COASTAL_DIVERSITY.pdf",
+            "libSha256": "471ae98bf2fd5e28e7678de40c869f68307f764346867e7b40a1e685c6359d40",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE EM 1110-2-1100 (CEM)",
+            "mismatch": true
           }
         ],
         "rules": [
@@ -135048,6 +140379,25 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 1302,
             "page_source": "volume"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-118",
+            "register": "library-manifest",
+            "title": "118 IPCC AR6 WG1 Ch.9 - ص1211-1265 (55 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "118 IPCC AR6 WG1 Ch.9 - ص1211-1265 (55 ص).pdf",
+            "libSha256": "22d9629b96ff6a1202770f487c01f210e5df2404f177dbcee2950e72041b83fd",
+            "status": "BOUND",
+            "pages": [
+              "1302",
+              "1309"
+            ],
+            "free": "IPCC AR6 WG1 (2021)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -135482,6 +140832,25 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 1312,
             "page_source": "volume"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-118",
+            "register": "library-manifest",
+            "title": "118 IPCC AR6 WG1 Ch.9 - ص1211-1265 (55 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "118 IPCC AR6 WG1 Ch.9 - ص1211-1265 (55 ص).pdf",
+            "libSha256": "22d9629b96ff6a1202770f487c01f210e5df2404f177dbcee2950e72041b83fd",
+            "status": "BOUND",
+            "pages": [
+              "1312",
+              "1316"
+            ],
+            "free": "IPCC AR6 WG1 (2021)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -135924,6 +141293,22 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-108",
+            "register": "library-manifest",
+            "title": "108 FHWA HDS-6 River Engineering for Highway Encroachments - الجزء 1 من 2 (أرشيفي)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "108 FHWA HDS-6 River Engineering for Highway Encroachments - الجزء 1 من 2 (أرشيفي).pdf",
+            "libSha256": "519dd09026a04a24c8c291ba50d7d7fbdfbf26c4571160a971e150276ded0f2c",
+            "status": "BOUND",
+            "pages": [],
+            "free": "FHWA HDS-6 River Engineering for Highway Encroachments",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "في منظومات الأنهار الغرينية، تآكل البنوك وترسيب الرواسب وتغيّر سهول الفيضان والجزر والقنوات الجانبية هي القاعدة، والمجرى الثابت أو الساكن هو الاستثناء.",
@@ -136256,6 +141641,22 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-79",
+            "register": "library-manifest",
+            "title": "79 FHWA HEC-20 Stream Stability at Highway Structures (4th ed 2012)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "79 FHWA HEC-20 Stream Stability at Highway Structures (4th ed 2012).pdf",
+            "libSha256": "6f7007e549ba8faaaf6da54408e06725574de0d7d30a4a8518a60f9e1f02fcc9",
+            "status": "BOUND",
+            "pages": [],
+            "free": "FHWA HEC-20 Stream Stability at Highway Structures",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "رتبة النهر بتوصف علاقته بكل مجاري الحوض: المجرى اللي مالوش روافد رتبته واحد، ورتبة اتنين بتنتج من التقاء مجريين من رتبة واحد أو من رتبة واحد واتنين، والرقم بيزيد في اتجاه المصب.",
@@ -136576,6 +141977,22 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-108",
+            "register": "library-manifest",
+            "title": "108 FHWA HDS-6 River Engineering for Highway Encroachments - الجزء 1 من 2 (أرشيفي)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "108 FHWA HDS-6 River Engineering for Highway Encroachments - الجزء 1 من 2 (أرشيفي).pdf",
+            "libSha256": "519dd09026a04a24c8c291ba50d7d7fbdfbf26c4571160a971e150276ded0f2c",
+            "status": "BOUND",
+            "pages": [],
+            "free": "FHWA HDS-6 River Engineering for Highway Encroachments",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الحساب الهيدروليكي في النهر بيرجع لتلات معادلات: الاستمرارية (التصرف يساوي السرعة في المساحة)، والزخم (القوى على حجم الماء تساوي معدل تغيّر كمية الحركة)، والطاقة (منسوب الطاقة يساوي منسوب القاع زائد العمق زائد علو السرعة، والفقد بين مقطعين هو المقاومة).",
@@ -136869,6 +142286,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "108",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-108",
+            "register": "library-manifest",
+            "title": "108 FHWA HDS-6 River Engineering for Highway Encroachments - الجزء 1 من 2 (أرشيفي)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "108 FHWA HDS-6 River Engineering for Highway Encroachments - الجزء 1 من 2 (أرشيفي).pdf",
+            "libSha256": "519dd09026a04a24c8c291ba50d7d7fbdfbf26c4571160a971e150276ded0f2c",
+            "status": "BOUND",
+            "pages": [],
+            "free": "FHWA HDS-6 River Engineering for Highway Encroachments",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -137360,6 +142793,22 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-107",
+            "register": "library-manifest",
+            "title": "107 USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs - الجزء 1 من 3 (2025)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "107 USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs - الجزء 1 من 3 (2025).pdf",
+            "libSha256": "0ad29a0cfb4f0b3b93942921c08051689ad4fad7f1d26273b829e2f08acff245",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "تصنيف الجمعية الجيوفيزيائية الأمريكية بيقسم الرواسب من الطين الناعم جدًا للجلاميد الكبيرة بحدود حجم، والمتوسط الهندسي لكل فئة هو الجذر التربيعي لحاصل ضرب حدّيها، ومش متوسط حسابي.",
@@ -137658,6 +143107,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "107",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-107",
+            "register": "library-manifest",
+            "title": "107 USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs - الجزء 1 من 3 (2025)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "107 USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs - الجزء 1 من 3 (2025).pdf",
+            "libSha256": "0ad29a0cfb4f0b3b93942921c08051689ad4fad7f1d26273b829e2f08acff245",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -137961,6 +143426,22 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-107",
+            "register": "library-manifest",
+            "title": "107 USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs - الجزء 1 من 3 (2025)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "107 USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs - الجزء 1 من 3 (2025).pdf",
+            "libSha256": "0ad29a0cfb4f0b3b93942921c08051689ad4fad7f1d26273b829e2f08acff245",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "حمل القاع بيحصل لما الرسوبيات غير المتماسكة تتدحرج أو تنزلق أو تقفز على القاع، وحمل القاع عادة بين 10% و25% من الحمل الكلي، والنسبة بتزيد لو نسبة الرواسب الخشنة في القاع عالية.",
@@ -138259,6 +143740,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "108",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-108",
+            "register": "library-manifest",
+            "title": "108 FHWA HDS-6 River Engineering for Highway Encroachments - الجزء 1 من 2 (أرشيفي)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "108 FHWA HDS-6 River Engineering for Highway Encroachments - الجزء 1 من 2 (أرشيفي).pdf",
+            "libSha256": "519dd09026a04a24c8c291ba50d7d7fbdfbf26c4571160a971e150276ded0f2c",
+            "status": "BOUND",
+            "pages": [],
+            "free": "FHWA HDS-6 River Engineering for Highway Encroachments",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -138694,6 +144191,22 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-218",
+            "register": "library-manifest",
+            "title": "218-USBR-Computing-Degradation-and-Local-Scour-1984-PD",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "218-USBR-Computing-Degradation-and-Local-Scour-1984-PD.pdf",
+            "libSha256": "0587fa6fc3e79002218ae6fd1500890f942d0fd1a6ff35ec701b99b3d8a4ff6e",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "التغير في حجم الرسوبيات داخل مقطع بيحصل لما إمداد الرسوبيات الداخل ما يساويش قدرة النقل للخارج، ولو الإمداد أقل من قدرة النقل بيحصل تدهور، ولو أكبر بيحصل تعالٍ.",
@@ -139038,6 +144551,22 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-111",
+            "register": "library-manifest",
+            "title": "111 FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures - الإصدار الثالث، المجلد الأول (255 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "111 FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures - الإصدار الثالث، المجلد الأول (255 ص).pdf",
+            "libSha256": "4ec19a491695117f113fb816e1dcbc1d742808fed4396e308fe104da16464b85",
+            "status": "BOUND",
+            "pages": [],
+            "free": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "معادلة إسباش القياسية بتحسب المقاس المتوسط للرباط الصخري من مربع السرعة مضروبًا في معامل، مقسومًا على الوزن النوعي النسبي للصخر، فالحجم بيكبر مع مربع السرعة والكثافة النوعية المعتادة للصخر 2.65.",
@@ -139341,6 +144870,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "108",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-108",
+            "register": "library-manifest",
+            "title": "108 FHWA HDS-6 River Engineering for Highway Encroachments - الجزء 1 من 2 (أرشيفي)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "108 FHWA HDS-6 River Engineering for Highway Encroachments - الجزء 1 من 2 (أرشيفي).pdf",
+            "libSha256": "519dd09026a04a24c8c291ba50d7d7fbdfbf26c4571160a971e150276ded0f2c",
+            "status": "BOUND",
+            "pages": [],
+            "free": "FHWA HDS-6 River Engineering for Highway Encroachments",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -139787,6 +145332,36 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "108",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-108",
+            "register": "library-manifest",
+            "title": "108 FHWA HDS-6 River Engineering for Highway Encroachments - الجزء 1 من 2 (أرشيفي)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "108 FHWA HDS-6 River Engineering for Highway Encroachments - الجزء 1 من 2 (أرشيفي).pdf",
+            "libSha256": "519dd09026a04a24c8c291ba50d7d7fbdfbf26c4571160a971e150276ded0f2c",
+            "status": "BOUND",
+            "pages": [],
+            "free": "FHWA HDS-6 River Engineering for Highway Encroachments",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-111",
+            "register": "library-manifest",
+            "title": "111 FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures - الإصدار الثالث، المجلد الأول (255 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "111 FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures - الإصدار الثالث، المجلد الأول (255 ص).pdf",
+            "libSha256": "4ec19a491695117f113fb816e1dcbc1d742808fed4396e308fe104da16464b85",
+            "status": "BOUND",
+            "pages": [],
+            "free": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -140244,6 +145819,22 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-79",
+            "register": "library-manifest",
+            "title": "79 FHWA HEC-20 Stream Stability at Highway Structures (4th ed 2012)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "79 FHWA HEC-20 Stream Stability at Highway Structures (4th ed 2012).pdf",
+            "libSha256": "6f7007e549ba8faaaf6da54408e06725574de0d7d30a4a8518a60f9e1f02fcc9",
+            "status": "BOUND",
+            "pages": [],
+            "free": "FHWA HEC-20 Stream Stability at Highway Structures",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "التحليل بيمشي على تلات مستويات: فحص نوعي بالمفاهيم الجيومورفولوجية، ثم هيدرولوجيا وهيدروليكا ونقل رسوبيات أساسي، ثم نمذجة رياضية أو فيزيائية. والانتقال للمستوى الأعلى مشروط بأن المشكلة ما اتحلّتش والعلاقات ما اتوضحتش.",
@@ -140678,6 +146269,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "107",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-107",
+            "register": "library-manifest",
+            "title": "107 USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs - الجزء 1 من 3 (2025)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "107 USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs - الجزء 1 من 3 (2025).pdf",
+            "libSha256": "0ad29a0cfb4f0b3b93942921c08051689ad4fad7f1d26273b829e2f08acff245",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -141127,6 +146734,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "108",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-108",
+            "register": "library-manifest",
+            "title": "108 FHWA HDS-6 River Engineering for Highway Encroachments - الجزء 1 من 2 (أرشيفي)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "108 FHWA HDS-6 River Engineering for Highway Encroachments - الجزء 1 من 2 (أرشيفي).pdf",
+            "libSha256": "519dd09026a04a24c8c291ba50d7d7fbdfbf26c4571160a971e150276ded0f2c",
+            "status": "BOUND",
+            "pages": [],
+            "free": "FHWA HDS-6 River Engineering for Highway Encroachments",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -141598,6 +147221,28 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 84,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-103",
+            "register": "library-manifest",
+            "title": "103 USACE EM 1110-1-1905 - Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "103 USACE EM 1110-1-1905 - Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص).pdf",
+            "libSha256": "bfb312f66915a6c26a261060c47bd796ebb35165f52ca5a186cd5b8a3740874c",
+            "status": "BOUND",
+            "pages": [
+              "68",
+              "69",
+              "74",
+              "78",
+              "84"
+            ],
+            "free": "USACE EM 1110-1-1905",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -142092,6 +147737,39 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-103",
+            "register": "library-manifest",
+            "title": "103 USACE EM 1110-1-1905 - Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "103 USACE EM 1110-1-1905 - Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص).pdf",
+            "libSha256": "bfb312f66915a6c26a261060c47bd796ebb35165f52ca5a186cd5b8a3740874c",
+            "status": "BOUND",
+            "pages": [
+              "34",
+              "35"
+            ],
+            "free": "USACE EM 1110-1-1905",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-106",
+            "register": "library-manifest",
+            "title": "106 NAVFAC DM 7.01 Soil Mechanics - الجزء 1 من 3",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "106 NAVFAC DM 7.01 Soil Mechanics - الجزء 1 من 3.pdf",
+            "libSha256": "d87c31e1973c86bcbfb7bdea3305dc5b5457b11fd3eedc1be703ebc1a26f4ef6",
+            "status": "BOUND",
+            "pages": [],
+            "free": "NAVFAC DM 7.01",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "التصنيف الموحد بيقسم التربة خشنة وناعمة على نسبة المارّة من منخل 200: نص المادة أو أكتر أخشن من المنخل تبقى خشنة، وأكتر من النص أعدى من المنخل تبقى ناعمة.",
@@ -142579,6 +148257,28 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-103",
+            "register": "library-manifest",
+            "title": "103 USACE EM 1110-1-1905 - Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "103 USACE EM 1110-1-1905 - Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص).pdf",
+            "libSha256": "bfb312f66915a6c26a261060c47bd796ebb35165f52ca5a186cd5b8a3740874c",
+            "status": "BOUND",
+            "pages": [
+              "130",
+              "126",
+              "139",
+              "144",
+              "124"
+            ],
+            "free": "USACE EM 1110-1-1905",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الإجهاد الكلي الرأسي عند أي عمق هو مجموع سماكة كل طبقة فوق النقطة مضروبة في وزنها الحجمي الكلي، والوزن المستخدم هو الكلي اللي بيشمل مية الفراغات.",
@@ -142984,6 +148684,22 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-106",
+            "register": "library-manifest",
+            "title": "106 NAVFAC DM 7.01 Soil Mechanics - الجزء 1 من 3",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "106 NAVFAC DM 7.01 Soil Mechanics - الجزء 1 من 3.pdf",
+            "libSha256": "d87c31e1973c86bcbfb7bdea3305dc5b5457b11fd3eedc1be703ebc1a26f4ef6",
+            "status": "BOUND",
+            "pages": [],
+            "free": "NAVFAC DM 7.01 Soil Mechanics (2020)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "خطوط الجريان وخطوط تساوي الطاقة في شبكة الجريان بيتقاطعوا بزوايا قائمة، والمربعات المحصورة بينهم لازم تكون متساوية الأبعاد، والخط اللي بيلمس سطح الماء الحر بيقطع السطح ده، والخط الأخير بيطلع من وجه الصرف.",
@@ -143362,6 +149078,38 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-106",
+            "register": "library-manifest",
+            "title": "106 NAVFAC DM 7.01 Soil Mechanics - الجزء 1 من 3",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "106 NAVFAC DM 7.01 Soil Mechanics - الجزء 1 من 3.pdf",
+            "libSha256": "d87c31e1973c86bcbfb7bdea3305dc5b5457b11fd3eedc1be703ebc1a26f4ef6",
+            "status": "BOUND",
+            "pages": [],
+            "free": "NAVFAC DM 7.01 Soil Mechanics (2020)",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-74",
+            "register": "library-manifest",
+            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "74 USBR Design of Small Dams (3rd ed).pdf",
+            "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
+            "status": "BOUND",
+            "pages": [
+              "217"
+            ],
+            "free": "USBR Design of Small Dams (3rd ed)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "خطوط الجريان وخطوط تساوي الطاقة بيتقاطعوا بزوايا قائمة، والمربعات بينهم متساوية الأبعاد، والخط اللي بيلمس سطح الماء الحر بيقطع السطح، والخط الأخير بيطلع من وجه الصرف.",
@@ -143695,6 +149443,24 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-74",
+            "register": "library-manifest",
+            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "74 USBR Design of Small Dams (3rd ed).pdf",
+            "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
+            "status": "BOUND",
+            "pages": [
+              "320"
+            ],
+            "free": "USBR Design of Small Dams (3rd ed, 1987)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "توزيع الضغط المائي الداخلي على مقطع أفقي بيفترض خطي: من ضغط الحوض الكامل عند الوش الأمامي لصفر أو لضغط المياه الخلفية عند الوش الخلفي، وده في حالة عدم وجود مصارف أو تحليل تفصيلي أدق.",
@@ -144025,6 +149791,24 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 146,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-103",
+            "register": "library-manifest",
+            "title": "103 USACE EM 1110-1-1905 - Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "103 USACE EM 1110-1-1905 - Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص).pdf",
+            "libSha256": "bfb312f66915a6c26a261060c47bd796ebb35165f52ca5a186cd5b8a3740874c",
+            "status": "BOUND",
+            "pages": [
+              "146"
+            ],
+            "free": "USACE EM 1110-1-1905 (2025)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -144399,6 +150183,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "110",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-110",
+            "register": "library-manifest",
+            "title": "110 USACE EM 1110-2-1902 - Slope Stability (208 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "110 USACE EM 1110-2-1902 - Slope Stability (208 ص).pdf",
+            "libSha256": "cbc5dbb4ccb408db8c0754caba356cce7e57f2a885a7ac91056c1808ae6e425c",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE EM 1110-2-1902 (31 Oct 2003)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -144800,6 +150600,22 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-105",
+            "register": "library-manifest",
+            "title": "105 USACE EM 1110-2-2504 - Design of Sheet Pile Walls (80 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "105 USACE EM 1110-2-2504 - Design of Sheet Pile Walls (80 ص).pdf",
+            "libSha256": "44e5934e6f88802fb4d8292508877a411bc2e14f487a96a2f854b0128bfa5005",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE EM 1110-2-2504 (31 Mar 1994)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "التنسيق بين الهندسة الهيدروليكية والجيوتقنية والإنشائية مستمر من بداية المشروع للتشغيل، وبيتضمن مقارنة أنواع حوائط ومسارات بديلة قبل التصميم.",
@@ -145151,6 +150967,24 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 225,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-74",
+            "register": "library-manifest",
+            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "74 USBR Design of Small Dams (3rd ed).pdf",
+            "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
+            "status": "BOUND",
+            "pages": [
+              "225"
+            ],
+            "free": "USBR Design of Small Dams (الطبعة التالتة، 1987)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -145579,6 +151413,25 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-74",
+            "register": "library-manifest",
+            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "74 USBR Design of Small Dams (3rd ed).pdf",
+            "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
+            "status": "BOUND",
+            "pages": [
+              "219",
+              "220"
+            ],
+            "free": "USBR Design of Small Dams (3rd ed.)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الفلتر لازم يحقق شرطين مع بعض: يمرر الماء ويحجز حبيبات التربة المحمية؛ والقاعدة إن D15 للفلتر ≤ 5 × D15 للتربة و≤ 5 × D85 للتربة.",
@@ -145939,6 +151792,25 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 4,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-81",
+            "register": "library-manifest",
+            "title": "81 Caltrans Geotechnical Manual - Geosynthetics module (2013)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "81 Caltrans Geotechnical Manual - Geosynthetics module (2013).pdf",
+            "libSha256": "0f0a4c96cf8c5d8e96859d8de3ace30a0238e46d4b9d2b537859ff6ef7338f35",
+            "status": "BOUND",
+            "pages": [
+              "3",
+              "4"
+            ],
+            "free": "Caltrans Geotechnical Manual",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -146416,6 +152288,42 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 223,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-102",
+            "register": "library-manifest",
+            "title": "102 FHWA GEC 012 - Design and Construction of Driven Pile Foundations Vol I (2016، 563 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "102 FHWA GEC 012 - Design and Construction of Driven Pile Foundations Vol I (2016، 563 ص).pdf",
+            "libSha256": "db75afd2ab72f23a496f4d9c8aae65e9068589561b0dadec334e66748951d7f6",
+            "status": "BOUND",
+            "pages": [
+              "224",
+              "223"
+            ],
+            "free": "FHWA GEC 012 / NHI-16-009 (2016)",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-103",
+            "register": "library-manifest",
+            "title": "103 USACE EM 1110-1-1905 - Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "103 USACE EM 1110-1-1905 - Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص).pdf",
+            "libSha256": "bfb312f66915a6c26a261060c47bd796ebb35165f52ca5a186cd5b8a3740874c",
+            "status": "BOUND",
+            "pages": [
+              "16",
+              "104"
+            ],
+            "free": "USACE EM 1110-1-1905 (2025)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -146909,6 +152817,39 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-103",
+            "register": "library-manifest",
+            "title": "103 USACE EM 1110-1-1905 - Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "103 USACE EM 1110-1-1905 - Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص).pdf",
+            "libSha256": "bfb312f66915a6c26a261060c47bd796ebb35165f52ca5a186cd5b8a3740874c",
+            "status": "BOUND",
+            "pages": [
+              "128",
+              "130"
+            ],
+            "free": "USACE EM 1110-1-1905 (2025)",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-105",
+            "register": "library-manifest",
+            "title": "105 USACE EM 1110-2-2504 - Design of Sheet Pile Walls (80 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "105 USACE EM 1110-2-2504 - Design of Sheet Pile Walls (80 ص).pdf",
+            "libSha256": "44e5934e6f88802fb4d8292508877a411bc2e14f487a96a2f854b0128bfa5005",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE EM 1110-2-2504 (31 Mar 1994)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "معاملات مقاومة التربة (زاوية الاحتكاك والتماسك) مش خواص ثابتة للمادة، لكن معاملات بتعتمد على الإجهادات المسلطة ودرجة التصلد وظروف الصرف وقت القص؛ وقيمتها لازم تيجي من اختبارات بتمثل الظروف المتوقعة في الموقع.",
@@ -147356,6 +153297,25 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-101",
+            "register": "library-manifest",
+            "title": "101 USACE EM 1110-2-2104 - Strength Design for Reinforced Concrete Hydraulic Structures (2024، 135 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "101 USACE EM 1110-2-2104 - Strength Design for Reinforced Concrete Hydraulic Structures (2024، 135 ص).pdf",
+            "libSha256": "2d6733e9a3e2e5d0fc82723cf30976780444b72c71a0b252d8e01bcdb421d706",
+            "status": "BOUND",
+            "pages": [
+              "15",
+              "94"
+            ],
+            "free": "USACE EM 1110-2-2104 Strength Design for Reinforced Concrete Hydraulic Structures (2023)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "المنشأ الخرساني المائي لازم يحقق حد الخدمة وحد المقاومة والاتزان العام، وبيتصمم على أصول الكود الأمريكي للخرسانة المسلحة بفروق الدليل في معاملات الحمل وحالات التحميل وحدود التسليح.",
@@ -147759,6 +153719,26 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 35,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-101",
+            "register": "library-manifest",
+            "title": "101 USACE EM 1110-2-2104 - Strength Design for Reinforced Concrete Hydraulic Structures (2024، 135 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "101 USACE EM 1110-2-2104 - Strength Design for Reinforced Concrete Hydraulic Structures (2024، 135 ص).pdf",
+            "libSha256": "2d6733e9a3e2e5d0fc82723cf30976780444b72c71a0b252d8e01bcdb421d706",
+            "status": "BOUND",
+            "pages": [
+              "22",
+              "30",
+              "35"
+            ],
+            "free": "USACE EM 1110-2-2104 Strength Design for Reinforced Concrete Hydraulic Structures (2023)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -148178,6 +154158,25 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 7,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-101",
+            "register": "library-manifest",
+            "title": "101 USACE EM 1110-2-2104 - Strength Design for Reinforced Concrete Hydraulic Structures (2024، 135 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "101 USACE EM 1110-2-2104 - Strength Design for Reinforced Concrete Hydraulic Structures (2024، 135 ص).pdf",
+            "libSha256": "2d6733e9a3e2e5d0fc82723cf30976780444b72c71a0b252d8e01bcdb421d706",
+            "status": "BOUND",
+            "pages": [
+              "26",
+              "7"
+            ],
+            "free": "USACE EM 1110-2-2104 Strength Design for Reinforced Concrete Hydraulic Structures (2023)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -148739,6 +154738,54 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": 74,
             "code_source": "manifest_id"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-74",
+            "register": "library-manifest",
+            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "74 USBR Design of Small Dams (3rd ed).pdf",
+            "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USBR Design of Small Dams (1973)",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-76",
+            "register": "library-manifest",
+            "title": "76 USBR Joint Spacing for Concrete Structures (2016)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "76 USBR Joint Spacing for Concrete Structures (2016).pdf",
+            "libSha256": "ad08c1502462c7b5391ced614b2b1ade547f944aac077d6fc27e0a7deaba71ce",
+            "status": "BOUND",
+            "pages": [
+              "6",
+              "21",
+              "22"
+            ],
+            "free": "USBR Joint Spacing for Concrete Structures (Technical Memorandum No. CGSL-8530-2016-13, 2016)",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-93",
+            "register": "library-manifest",
+            "title": "93 USACE EM 1110-2-2200 - Gravity Dam Design (1995، 88 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "93 USACE EM 1110-2-2200 - Gravity Dam Design (1995، 88 ص).pdf",
+            "libSha256": "a1916bfca6b252019c18b463c77c49d803945957c5d60a717e7e2f7617d646bd",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE EM 1110-2-2200 Gravity Dam Design (1995، 88 ص)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -149360,6 +155407,36 @@ export const seasons: Season[] = [
             "code_source": "manifest_id"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-74",
+            "register": "library-manifest",
+            "title": "74 USBR Design of Small Dams (3rd ed)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "74 USBR Design of Small Dams (3rd ed).pdf",
+            "libSha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USBR Design of Small Dams (1973)",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-93",
+            "register": "library-manifest",
+            "title": "93 USACE EM 1110-2-2200 - Gravity Dam Design (1995، 88 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "93 USACE EM 1110-2-2200 - Gravity Dam Design (1995، 88 ص).pdf",
+            "libSha256": "a1916bfca6b252019c18b463c77c49d803945957c5d60a717e7e2f7617d646bd",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USACE EM 1110-2-2200 (30 Jun 1995)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "نطاق الدليل: السدود الخرسانية الثقيلة في المشروعات المدنية، خرسانة تقليدية ورصّية مدموجة بنفس الإرشادات؛ الأساسات صخرية فقط، والسدود على خوازيق ليها دليل تاني، والسدود المقوسة اللي بتشتغل بقوس بره النطاق.",
@@ -149830,6 +155907,25 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-101",
+            "register": "library-manifest",
+            "title": "101 USACE EM 1110-2-2104 - Strength Design for Reinforced Concrete Hydraulic Structures (2024، 135 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "101 USACE EM 1110-2-2104 - Strength Design for Reinforced Concrete Hydraulic Structures (2024، 135 ص).pdf",
+            "libSha256": "2d6733e9a3e2e5d0fc82723cf30976780444b72c71a0b252d8e01bcdb421d706",
+            "status": "BOUND",
+            "pages": [
+              "5",
+              "4"
+            ],
+            "free": "USACE EM 1110-2-2104 (1 نوفمبر 2023)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "النوع والدرجة الافتراضية للتسليح حسب مواصفة الاختبار الأمريكية للحديد ودرجة ستين، وأنواع ودرجات تانية مسموحة لو حققت متطلبات الكود الأمريكي والبند المذكور في الفصل التالت.",
@@ -150181,6 +156277,24 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 263,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-103",
+            "register": "library-manifest",
+            "title": "103 USACE EM 1110-1-1905 - Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "103 USACE EM 1110-1-1905 - Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص).pdf",
+            "libSha256": "bfb312f66915a6c26a261060c47bd796ebb35165f52ca5a186cd5b8a3740874c",
+            "status": "BOUND",
+            "pages": [
+              "263"
+            ],
+            "free": "USACE EM 1110-1-1905 (31 يوليو 2025)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -150616,6 +156730,28 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-136",
+            "register": "library-manifest",
+            "title": "136-Python-for-Everybody-PY4E",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "136-Python-for-Everybody-PY4E.pdf",
+            "libSha256": "827634a2e832308d47bb9abb9377d7ba85efb7c1ef3fb2839b3989b3eae86cfb",
+            "status": "BOUND",
+            "pages": [
+              "2",
+              "3",
+              "9",
+              "11",
+              "12"
+            ],
+            "free": "PY4E",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "المعالج بيسأل «إيه اللي بعده» بمعدل تردده، فالتعليمات لازم تتكتب مقدمًا لأن الرد اللحظي مستحيل.",
@@ -150914,6 +157050,22 @@ export const seasons: Season[] = [
             "code": "139",
             "code_source": "registry",
             "page_pdf": 4
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-139",
+            "register": "library-manifest",
+            "title": "139-Beginning-Excel-eCampusOntario",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "139-Beginning-Excel-eCampusOntario.pdf",
+            "libSha256": "64bc88243dca9761de4c9e899f79571fb897d3d6554603095bb70275274dec1d",
+            "status": "BOUND",
+            "pages": [],
+            "free": "Beginning Excel (eCampusOntario, CC BY 4.0)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -151339,6 +157491,27 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": "36",
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-212",
+            "register": "library-manifest",
+            "title": "212-ERDC-ITL-SR-24-3-AEC-CAD-Standard-Release-6.2-2024-PD",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "212-ERDC-ITL-SR-24-3-AEC-CAD-Standard-Release-6.2-2024-PD.pdf",
+            "libSha256": "4f508901248a8595bdf4f010470b2bbe8bc2e5b36e6286278e1984cb58010fcf",
+            "status": "BOUND",
+            "pages": [
+              "28",
+              "33",
+              "35",
+              "36"
+            ],
+            "free": "ERDC/ITL SR-24-3 «A/E/C CAD Standard R6.2» (2024)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -151768,6 +157941,38 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-212",
+            "register": "library-manifest",
+            "title": "212-ERDC-ITL-SR-24-3-AEC-CAD-Standard-Release-6.2-2024-PD",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "212-ERDC-ITL-SR-24-3-AEC-CAD-Standard-Release-6.2-2024-PD.pdf",
+            "libSha256": "4f508901248a8595bdf4f010470b2bbe8bc2e5b36e6286278e1984cb58010fcf",
+            "status": "BOUND",
+            "pages": [
+              "9"
+            ],
+            "free": "ERDC/ITL SR-24-3",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-228",
+            "register": "library-manifest",
+            "title": "228-USDA-NRCS-NEH-645-Ch5-Construction-Surveying-and-Quantity-Computations",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "228-USDA-NRCS-NEH-645-Ch5-Construction-Surveying-and-Quantity-Computations.pdf",
+            "libSha256": "f5c4a56ebf3dd5bfbeac2489d6b5348314ecb0568031c1d25c51ee628cb657dc",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USDA NRCS NEH Part 645، الفصل 5 «Construction Surveying and Quantity Computations»",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "منطقة النمذجة هي اللي التمثيل ثلاثي الأبعاد للمكوّنات الفيزيائية بيتترسم فيه بحجمه الحقيقي، والنص بيقل فيها عشان ما يتقريش كمحتوى رسم في مسقط تاني.",
@@ -152087,6 +158292,26 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-53",
+            "register": "library-manifest",
+            "title": "53 QGIS 3.44 - Desktop User Guide",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "53 QGIS 3.44 - Desktop User Guide.pdf",
+            "libSha256": "522c0c0c13ba7a5c129986480ef5b77a773ca42c3e5c7f7cbb3e2c59c258f494",
+            "status": "BOUND",
+            "pages": [
+              "113",
+              "114",
+              "115"
+            ],
+            "free": "QGIS Desktop 3.44 User Guide",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "نظام إحداثيات الطبقة بيوصف البيانات، ونظام المشروع بيوصف العرض، والاتنين مش حاجة واحدة.",
@@ -152393,6 +158618,26 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-48",
+            "register": "library-manifest",
+            "title": "48 HEC-HMS 4.12 - User's Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "48 HEC-HMS 4.12 - User's Manual.pdf",
+            "libSha256": "92c31cc1aaf9bcb136a57e0990ebde87a79a23e4d1abc9822dbd4170e5963572",
+            "status": "BOUND",
+            "pages": [
+              "61",
+              "60",
+              "63"
+            ],
+            "free": "HEC-HMS 4.12 User's Manual",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "التصميم بيسمح بشبكة شجرية بس، وكل عنصر ليه وصلة واحدة للأسفل، فالتفرع والتدوير محتاجين خيار تحويل أو نموذج تاني.",
@@ -152683,6 +158928,26 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 62,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-49",
+            "register": "library-manifest",
+            "title": "49 HEC-RAS 6.6 - Hydraulic Reference Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "49 HEC-RAS 6.6 - Hydraulic Reference Manual.pdf",
+            "libSha256": "9360ef093696d1c05eccb05f5d68897a68433ca14fd7c296cbec3e95850de9df",
+            "status": "BOUND",
+            "pages": [
+              "61",
+              "60",
+              "62"
+            ],
+            "free": "HEC-RAS 6.6 Hydraulic Reference Manual",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -152995,6 +159260,27 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 274,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-50",
+            "register": "library-manifest",
+            "title": "50 HEC-RAS 6.6 - 2D User's Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "50 HEC-RAS 6.6 - 2D User's Manual.pdf",
+            "libSha256": "84ac836eaf207b14e2bf531bb77f49b5976735dbfed5aa1f520447a2661cc399",
+            "status": "BOUND",
+            "pages": [
+              "271",
+              "270",
+              "15",
+              "274"
+            ],
+            "free": "HEC-RAS 6.6 2D User's Manual",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -153323,6 +159609,26 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-40",
+            "register": "library-manifest",
+            "title": "40 EPANET 2.2 User Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "40 EPANET 2.2 User Manual.pdf",
+            "libSha256": "c3ce1c870298b812230e271049bc5b8f007b33e5ed071383cce27e5395eb44f0",
+            "status": "BOUND",
+            "pages": [
+              "16",
+              "27",
+              "86"
+            ],
+            "free": "EPANET 2.2 User's Manual (EPA/600/R-20/133)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الخزان بيوقف التصريف الخارج لو وصل للحد الأدنى، وبيوقف الدخول لو وصل للحد الأعلى.",
@@ -153610,6 +159916,25 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 16,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-51",
+            "register": "library-manifest",
+            "title": "51 SWMM 5.2 - User's Manual (EPA-600-R-22-030)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "51 SWMM 5.2 - User's Manual (EPA-600-R-22-030).pdf",
+            "libSha256": "536363b91fd5a982ee7f48f4e2502ebf40bda818f2a995578c0e644b97a90246",
+            "status": "BOUND",
+            "pages": [
+              "15",
+              "16"
+            ],
+            "free": "EPA SWMM 5.2 User's Manual",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -154078,6 +160403,25 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-141",
+            "register": "library-manifest",
+            "title": "141-Aquaveo-HY-8-Quick-Start",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "141-Aquaveo-HY-8-Quick-Start.pdf",
+            "libSha256": "a2a8875a2443dd6e1a255e55601277f1553b27704b8c9443c3b7bfd9a2cfd0c3",
+            "status": "BOUND",
+            "pages": [
+              "10",
+              "12"
+            ],
+            "free": "HY-8 Quick Start Guide (Aquaveo)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "نظام العبارة هو مجموعة عبارات ليها نفس النوع والمادة والمدخل والأبعاد والتخطيط، وده اللي بيحدد إيه اللي بيتحسب مع بعض.",
@@ -154379,6 +160723,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "52",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-52",
+            "register": "library-manifest",
+            "title": "52 MODFLOW 6 - Documentation (USGS TM 6-A55)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "52 MODFLOW 6 - Documentation (USGS TM 6-A55).pdf",
+            "libSha256": "7559c3e6fd150c88af22ff12fcabfbd53811d62164e00348103e0a1016a190bf",
+            "status": "BOUND",
+            "pages": [],
+            "free": "MODFLOW 6 User Guide (USGS)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -154793,6 +161153,28 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": "19",
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-40",
+            "register": "library-manifest",
+            "title": "40 EPANET 2.2 User Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "40 EPANET 2.2 User Manual.pdf",
+            "libSha256": "c3ce1c870298b812230e271049bc5b8f007b33e5ed071383cce27e5395eb44f0",
+            "status": "BOUND",
+            "pages": [
+              "108",
+              "82",
+              "15",
+              "18",
+              "19"
+            ],
+            "free": "EPANET 2.2 User's Manual (EPA/600/R-20/133)",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -155646,6 +162028,83 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-213",
+            "register": "library-manifest",
+            "title": "213-VA-BIM-Standard-Manual-v2.2-2023-PD",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "213-VA-BIM-Standard-Manual-v2.2-2023-PD.pdf",
+            "libSha256": "fded720eb30f907be27e9a1009b2ed62f465414ee3b893497336e36a83b4af1a",
+            "status": "BOUND",
+            "pages": [
+              "5",
+              "6",
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "free": "VA BIM Manual «VA BIM STANDARD» (Rev. November 1, 2023)",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-214",
+            "register": "library-manifest",
+            "title": "214-NISTIR-7796-Model-Based-Engineering-Standardization-Validation-PD",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "214-NISTIR-7796-Model-Based-Engineering-Standardization-Validation-PD.pdf",
+            "libSha256": "abec52c6ee9fb9b6ffa922b7beee83b04579f3ec3804c58012165b4126d0fd98",
+            "status": "BOUND",
+            "pages": [
+              "3",
+              "4"
+            ],
+            "free": "NISTIR 7796 «Model Based Engineering Standardization and Validation»",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-215",
+            "register": "library-manifest",
+            "title": "215-NISTIR-7749-MBE-Technical-Data-Package-Requirements-2011-PD",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "215-NISTIR-7749-MBE-Technical-Data-Package-Requirements-2011-PD.pdf",
+            "libSha256": "203d0b0b9b6a48fce76ab02a1c8d9ca5b8aba2f097bb6c4ba7fb422f9d1b847d",
+            "status": "BOUND",
+            "pages": [
+              "4",
+              "6",
+              "9",
+              "7",
+              "5"
+            ],
+            "free": "NISTIR 7749 «Model Based Enterprise / Technical Data Package Summit Report»",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-216",
+            "register": "library-manifest",
+            "title": "216-NIST-AMS-100-10-PMI-CAD-Models-Verification-2017-PD",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "216-NIST-AMS-100-10-PMI-CAD-Models-Verification-2017-PD.pdf",
+            "libSha256": "6a3385a8192d171fac391bde29fbbd6414e1ebcd59e8cc3c1c7b458f3c114818",
+            "status": "BOUND",
+            "pages": [
+              "9",
+              "35"
+            ],
+            "free": "NIST AMS 100-10 «MBE PMI Validation and Conformance Testing Methods»",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "خطة تنفيذ BIM لازم تحتوي على المعايير والمسؤوليات وبروتوكولات النمذجة ونقل الملفات، بما في ذلك إعداد سيرفرات المشاركة.",
@@ -156104,6 +162563,22 @@ export const seasons: Season[] = [
             "page_pdf": 1
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-221",
+            "register": "library-manifest",
+            "title": "221-Python-csv-openpyxl-docs",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "221-Python-csv-openpyxl-docs.pdf",
+            "libSha256": "e5c11cf607bedd6340184713b77d199206eada9ab55e6ff46e3d5f26557be123",
+            "status": "BOUND",
+            "pages": [],
+            "free": "توثيق Python 3.15.2 الرسمي «csv",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "قراءة ملف القيم المفصولة لازم تكون بوصف صريح للفاصل وحرف الاقتباس وقواعد الاقتباس، مش بالإعداد الافتراضي.",
@@ -156387,6 +162862,22 @@ export const seasons: Season[] = [
             "code": "222",
             "code_source": "registry",
             "page_pdf": 5
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-222",
+            "register": "library-manifest",
+            "title": "222-SciPy-reference-integrate-interpolate-linalg-optimize",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "222-SciPy-reference-integrate-interpolate-linalg-optimize.pdf",
+            "libSha256": "e8c7dad104c4ca8add074c1b2787dfd3f79922260c43af32d5877ac61dfe2e53",
+            "status": "BOUND",
+            "pages": [],
+            "free": "توثيق SciPy v1.18.0 الرسمي",
+            "mismatch": true
           }
         ],
         "rules": [
@@ -156802,6 +163293,57 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-272",
+            "register": "library-manifest",
+            "title": "HEC-HMS-Technical-Reference-Manual-CPD-74B-2000",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "HEC-HMS-Technical-Reference-Manual-CPD-74B-2000.pdf",
+            "libSha256": "bbaff30080b74d8ec27ef52209838f84bd11ac039bbe52f9ecb553e61d63c773",
+            "status": "BOUND",
+            "pages": [
+              "25"
+            ],
+            "free": "HEC-HMS Technical Reference Manual (CPD-74B)",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-51",
+            "register": "library-manifest",
+            "title": "51 SWMM 5.2 - User's Manual (EPA-600-R-22-030)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "51 SWMM 5.2 - User's Manual (EPA-600-R-22-030).pdf",
+            "libSha256": "536363b91fd5a982ee7f48f4e2502ebf40bda818f2a995578c0e644b97a90246",
+            "status": "BOUND",
+            "pages": [
+              "161"
+            ],
+            "free": "EPA SWMM 5.2 User's Manual",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-71",
+            "register": "library-manifest",
+            "title": "71 USGS TM 4-A3 - Statistical Methods in Water Resources (Helsel et al 2020)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "71 USGS TM 4-A3 - Statistical Methods in Water Resources (Helsel et al 2020).pdf",
+            "libSha256": "adf99da3ba821cc858056663ba5c3f5c0954013a308d314338af5f99893f907f",
+            "status": "BOUND",
+            "pages": [
+              "31",
+              "59"
+            ],
+            "free": "USGS TM 4-A3 «Statistical Methods in Water Resources»",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "الرسم البياني للبيانات بيتعمل قبل أي حساب، لأنه بيكشف الذيل الطويل والقيم الشاذة والانحناء اللي بتغيّر اختيار الطريقة.",
@@ -157116,6 +163658,54 @@ export const seasons: Season[] = [
             "code_source": "registry"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-49",
+            "register": "library-manifest",
+            "title": "49 HEC-RAS 6.6 - Hydraulic Reference Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "49 HEC-RAS 6.6 - Hydraulic Reference Manual.pdf",
+            "libSha256": "9360ef093696d1c05eccb05f5d68897a68433ca14fd7c296cbec3e95850de9df",
+            "status": "BOUND",
+            "pages": [
+              "61"
+            ],
+            "free": "HEC-RAS 6.6 Hydraulic Reference Manual",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-50",
+            "register": "library-manifest",
+            "title": "50 HEC-RAS 6.6 - 2D User's Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "50 HEC-RAS 6.6 - 2D User's Manual.pdf",
+            "libSha256": "84ac836eaf207b14e2bf531bb77f49b5976735dbfed5aa1f520447a2661cc399",
+            "status": "BOUND",
+            "pages": [
+              "270"
+            ],
+            "free": "HEC-RAS 6.6 2D User's Manual",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-52",
+            "register": "library-manifest",
+            "title": "52 MODFLOW 6 - Documentation (USGS TM 6-A55)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "52 MODFLOW 6 - Documentation (USGS TM 6-A55).pdf",
+            "libSha256": "7559c3e6fd150c88af22ff12fcabfbd53811d62164e00348103e0a1016a190bf",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USGS TM 6-A55 «MODFLOW 6 Groundwater Flow Model»",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "قرار نوع السريان وبعد النموذج بيتاخد من الغرض والمخرجات المطلوبة والبيانات المتاحة، مش من إعداد افتراضي في البرنامج.",
@@ -157422,6 +164012,40 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 187,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-51",
+            "register": "library-manifest",
+            "title": "51 SWMM 5.2 - User's Manual (EPA-600-R-22-030)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "51 SWMM 5.2 - User's Manual (EPA-600-R-22-030).pdf",
+            "libSha256": "536363b91fd5a982ee7f48f4e2502ebf40bda818f2a995578c0e644b97a90246",
+            "status": "BOUND",
+            "pages": [
+              "187"
+            ],
+            "free": "EPA SWMM 5.2 User's Manual",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-53",
+            "register": "library-manifest",
+            "title": "53 QGIS 3.44 - Desktop User Guide",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "53 QGIS 3.44 - Desktop User Guide.pdf",
+            "libSha256": "522c0c0c13ba7a5c129986480ef5b77a773ca42c3e5c7f7cbb3e2c59c258f494",
+            "status": "BOUND",
+            "pages": [
+              "747"
+            ],
+            "free": "QGIS Desktop 3.44 User Guide",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -157760,6 +164384,42 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 15,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-50",
+            "register": "library-manifest",
+            "title": "50 HEC-RAS 6.6 - 2D User's Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "50 HEC-RAS 6.6 - 2D User's Manual.pdf",
+            "libSha256": "84ac836eaf207b14e2bf531bb77f49b5976735dbfed5aa1f520447a2661cc399",
+            "status": "BOUND",
+            "pages": [
+              "15"
+            ],
+            "free": "HEC-RAS 6.6 2D User's Manual",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-53",
+            "register": "library-manifest",
+            "title": "53 QGIS 3.44 - Desktop User Guide",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "53 QGIS 3.44 - Desktop User Guide.pdf",
+            "libSha256": "522c0c0c13ba7a5c129986480ef5b77a773ca42c3e5c7f7cbb3e2c59c258f494",
+            "status": "BOUND",
+            "pages": [
+              "421",
+              "495",
+              "653"
+            ],
+            "free": "QGIS Desktop 3.44 User Guide",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -158219,6 +164879,42 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-48",
+            "register": "library-manifest",
+            "title": "48 HEC-HMS 4.12 - User's Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "48 HEC-HMS 4.12 - User's Manual.pdf",
+            "libSha256": "92c31cc1aaf9bcb136a57e0990ebde87a79a23e4d1abc9822dbd4170e5963572",
+            "status": "BOUND",
+            "pages": [
+              "63"
+            ],
+            "free": "HEC-HMS 4.12 User's Manual",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-51",
+            "register": "library-manifest",
+            "title": "51 SWMM 5.2 - User's Manual (EPA-600-R-22-030)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "51 SWMM 5.2 - User's Manual (EPA-600-R-22-030).pdf",
+            "libSha256": "536363b91fd5a982ee7f48f4e2502ebf40bda818f2a995578c0e644b97a90246",
+            "status": "BOUND",
+            "pages": [
+              "411",
+              "158",
+              "159"
+            ],
+            "free": "EPA SWMM 5.2 User's Manual",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "كل رسالة خطأ ليها كود ثابت وسبب محدد، والكود بيتقري الأول قبل أي تغيير في الإدخال.",
@@ -158599,6 +165295,55 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-50",
+            "register": "library-manifest",
+            "title": "50 HEC-RAS 6.6 - 2D User's Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "50 HEC-RAS 6.6 - 2D User's Manual.pdf",
+            "libSha256": "84ac836eaf207b14e2bf531bb77f49b5976735dbfed5aa1f520447a2661cc399",
+            "status": "BOUND",
+            "pages": [
+              "270",
+              "274"
+            ],
+            "free": "HEC-RAS 6.6 2D User's Manual",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-51",
+            "register": "library-manifest",
+            "title": "51 SWMM 5.2 - User's Manual (EPA-600-R-22-030)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "51 SWMM 5.2 - User's Manual (EPA-600-R-22-030).pdf",
+            "libSha256": "536363b91fd5a982ee7f48f4e2502ebf40bda818f2a995578c0e644b97a90246",
+            "status": "BOUND",
+            "pages": [
+              "411"
+            ],
+            "free": "EPA SWMM 5.2 User's Manual",
+            "mismatch": false
+          },
+          {
+            "label": "LIB-52",
+            "register": "library-manifest",
+            "title": "52 MODFLOW 6 - Documentation (USGS TM 6-A55)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "52 MODFLOW 6 - Documentation (USGS TM 6-A55).pdf",
+            "libSha256": "7559c3e6fd150c88af22ff12fcabfbd53811d62164e00348103e0a1016a190bf",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USGS TM 6-A55 «MODFLOW 6 Groundwater Flow Model»",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "قرار نوع السريان وبعد النموذج بيتاخد قبل التشغيل، والغلط فيه بيطلع نتيجة مضبوطة رياضيًا وغالطة فيزيائيًا.",
@@ -158964,6 +165709,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "52",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-52",
+            "register": "library-manifest",
+            "title": "52 MODFLOW 6 - Documentation (USGS TM 6-A55)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "52 MODFLOW 6 - Documentation (USGS TM 6-A55).pdf",
+            "libSha256": "7559c3e6fd150c88af22ff12fcabfbd53811d62164e00348103e0a1016a190bf",
+            "status": "BOUND",
+            "pages": [],
+            "free": "USGS TM 6-A55 Documentation for MODFLOW 6",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -159433,6 +166194,25 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-168",
+            "register": "library-manifest",
+            "title": "168-NASA-TM-100010-Lecture-Series-in-Computational-Fluid-Dynamics",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "168-NASA-TM-100010-Lecture-Series-in-Computational-Fluid-Dynamics.pdf",
+            "libSha256": "0690d36d27399e20d881b9bc26674453396923965caf5570f2d0d119b007102d",
+            "status": "BOUND",
+            "pages": [
+              "36",
+              "66"
+            ],
+            "free": "NASA TM 100010 «Lectures Series in Computational Fluid Dynamics» (Thompson 1987)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "المخطط العددي بيفضل مستقر لو المؤثر بتاعه بيفضل محدود لكل الخطوات الزمنية في مدى مسموح، والمخطط غير المستقر بيطلّع نمو أُسّي في الحل.",
@@ -159783,6 +166563,22 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "166",
             "code_source": "registry"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-166",
+            "register": "library-manifest",
+            "title": "166-NASA-Turbulence-Models-and-Their-Application-to-Complex-Flows-Nichols",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "166-NASA-Turbulence-Models-and-Their-Application-to-Complex-Flows-Nichols.pdf",
+            "libSha256": "cc06f5c05fc3d247aae13efef2c3f9ec952736771ba4e86e5f9066e50572018e",
+            "status": "BOUND",
+            "pages": [],
+            "free": "NASA «Turbulence Models and Their Application to Complex Flows»",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -160280,6 +167076,25 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-107",
+            "register": "library-manifest",
+            "title": "107 USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs - الجزء 1 من 3 (2025)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "107 USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs - الجزء 1 من 3 (2025).pdf",
+            "libSha256": "0ad29a0cfb4f0b3b93942921c08051689ad4fad7f1d26273b829e2f08acff245",
+            "status": "BOUND",
+            "pages": [
+              "527",
+              "566"
+            ],
+            "free": "USACE EM 1110-2-4000 «Sedimentation Investigations of Rivers and Reservoirs» (4 أغسطس 2025)",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "أخطاء شروط البداية في الموديل الهيدروليكي بتتصلح مع خطوات الحل، لكنها في الموديل الرسوبي بتأثر على النتيجة للفترة كلها.",
@@ -160689,6 +167504,24 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 290,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-48",
+            "register": "library-manifest",
+            "title": "48 HEC-HMS 4.12 - User's Manual",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "48 HEC-HMS 4.12 - User's Manual.pdf",
+            "libSha256": "92c31cc1aaf9bcb136a57e0990ebde87a79a23e4d1abc9822dbd4170e5963572",
+            "status": "BOUND",
+            "pages": [
+              "290"
+            ],
+            "free": "HEC-HMS 4.12 User's Manual",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -161143,6 +167976,25 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-208",
+            "register": "library-manifest",
+            "title": "208-MDPI-Water-Digital-Twin-Water-Distribution-Networks-2022-CC-BY",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "208-MDPI-Water-Digital-Twin-Water-Distribution-Networks-2022-CC-BY.pdf",
+            "libSha256": "efe4ef73751f868752ee26f6ae0ee70dafc074454baf9c78e61c34add73d680c",
+            "status": "BOUND",
+            "pages": [
+              "12",
+              "8"
+            ],
+            "free": "Ramos et al., «New Challenges towards Smart Systems' Efficiency by Digital Twin in Water Distribution Networks», Water 2022, 14(8):1304",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "نموذج الشبكة في الدراسة خزان واحد بقدرة غير محدودة وأنابيب بمعامل هازن-ويليامز مية وقطر ميتين مللي متر، مع تلات سيناريوهات استهلاك منخفض ومتوسط وعالي.",
@@ -161506,6 +168358,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [
           {
             "rule": "قرارات الحماية الحديثة والتنفيذ المرتبط بيها لازم تحصل في إطار زمني أقل من دورة واحدة، أقل من 15 مللي ثانية، وده اللي فرض نزول التحكم لحافة الشبكة.",
@@ -161880,6 +168733,24 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-224",
+            "register": "library-manifest",
+            "title": "224-USACE-EM-1110-2-3105-Pumping-Stations-2020-PD",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "224-USACE-EM-1110-2-3105-Pumping-Stations-2020-PD.pdf",
+            "libSha256": "a0542e65f30813620ba7915e03566d74b8d427663e9a2f908143fb9d9c0f73a5",
+            "status": "BOUND",
+            "pages": [
+              "275"
+            ],
+            "free": "USACE EM 1110-2-3105",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "المضخة بتشتغل على منسوب inlet أو حوض، وبتقف على منسوب أوطى من اللي اشتغلت عليه، والفرق بينهم هو فرق التشغيل اللي بيمنع التشغيل والإيقاف المتكرر.",
@@ -162223,6 +169094,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [
           {
             "rule": "الوفر في المياه بيتقاس بمقارنة استهلاك الموسم كامل في مساحة تقليدية ومساحة مروية بنظام دعم قرار، مش بتقدير نظري.",
@@ -162600,6 +169472,25 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 7,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-96",
+            "register": "library-manifest",
+            "title": "96 USGS OFR 2014-1108 - Landsat and Water - Case Studies (73 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "96 USGS OFR 2014-1108 - Landsat and Water - Case Studies (73 ص).pdf",
+            "libSha256": "88a1287374ec93c2b5711a613ef9ccc9444b21b335f0a14a8303f59db2145ee3",
+            "status": "BOUND",
+            "pages": [
+              "3",
+              "7"
+            ],
+            "free": "USGS Open-File Report 2014–1108",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -163005,6 +169896,25 @@ export const seasons: Season[] = [
             "page_source": "prose"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-96",
+            "register": "library-manifest",
+            "title": "96 USGS OFR 2014-1108 - Landsat and Water - Case Studies (73 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "96 USGS OFR 2014-1108 - Landsat and Water - Case Studies (73 ص).pdf",
+            "libSha256": "88a1287374ec93c2b5711a613ef9ccc9444b21b335f0a14a8303f59db2145ee3",
+            "status": "BOUND",
+            "pages": [
+              "50",
+              "51"
+            ],
+            "free": "USGS Open-File Report 2014–1108",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "منتجات مدى الفيضان من صور الأقمار بتُستخدم في تخطيط الوصول للمناطق المغمورة وتحديد مواقع محطات الطعام والدواء ومتابعة تقدّم الفيضان.",
@@ -163383,6 +170293,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [
           {
             "rule": "مقارنة طرق التعلم لازم تكون على نفس البيانات ونفس المقاييس، والترتيب بيتحسب بمعامل التحديد أو مقياس خطأ موحد.",
@@ -163725,6 +170636,24 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 10,
             "page_source": "prose"
+          }
+        ],
+        "sources": [
+          {
+            "label": "LIB-71",
+            "register": "library-manifest",
+            "title": "71 USGS TM 4-A3 - Statistical Methods in Water Resources (Helsel et al 2020)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "71 USGS TM 4-A3 - Statistical Methods in Water Resources (Helsel et al 2020).pdf",
+            "libSha256": "adf99da3ba821cc858056663ba5c3f5c0954013a308d314338af5f99893f907f",
+            "status": "BOUND",
+            "pages": [
+              "10"
+            ],
+            "free": "USGS Techniques and Methods 4-A3",
+            "mismatch": false
           }
         ],
         "rules": [
@@ -164130,6 +171059,24 @@ export const seasons: Season[] = [
             "page_source": "volume"
           }
         ],
+        "sources": [
+          {
+            "label": "LIB-118",
+            "register": "library-manifest",
+            "title": "118 IPCC AR6 WG1 Ch.9 - ص1211-1265 (55 ص)",
+            "author": "",
+            "year": "",
+            "libId": "",
+            "libFile": "118 IPCC AR6 WG1 Ch.9 - ص1211-1265 (55 ص).pdf",
+            "libSha256": "22d9629b96ff6a1202770f487c01f210e5df2404f177dbcee2950e72041b83fd",
+            "status": "BOUND",
+            "pages": [
+              "1261"
+            ],
+            "free": "IPCC AR6 Working Group I, Chapter 9",
+            "mismatch": false
+          }
+        ],
         "rules": [
           {
             "rule": "مساهمة صفائح الجليد في ارتفاع مستوى البحر بتُعرض كمدى لكل سيناريو انبعاثات، مش كرقم واحد.",
@@ -164468,6 +171415,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [
           {
             "rule": "الخسائر غير المباشرة في حدث واحد كانت أعلى بعدة أضعاف من الخسائر المباشرة، وده اللي بيحدد قرار الاستثمار في المرونة.",
@@ -164771,6 +171719,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [
           {
             "rule": "قواعد البحث بتحدد الحد الأدنى للسلوك وبتسمح بأقل من المستوى الأمثل، فالبحث المسؤول بيتطلب تقدير شخصي فوق الحد الأدنى.",
@@ -165094,6 +172043,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [
           {
             "rule": "تصميم استراتيجية البحث بيوازن بين اعتبارين متعارضين: الشمول والكفاءة، وزيادة واحدة غالبًا بتقلل التانية، فالأولوية للشمول مع تعظيم الكفاءة.",
@@ -165410,6 +172360,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [
           {
             "rule": "التجربة العشوائية السليمة بتتكافئ بالتصميم، وكل تصميم شبه تجريبي والتجارب المعطوبة والتجارب الفردية بانقطاع عالي لازم تستوفي شرط التكافؤ عند خط الأساس.",
@@ -165702,6 +172653,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [
           {
             "rule": "التأليف بيتحدد بتلاتة شروط مجتمعة: مساهمة جوهرية في التصور أو البيانات أو التحليل والتفسير، وكتابة المقال أو مراجعته نقديًا، والموافقة النهائية على النسخة المنشورة.",
@@ -165991,6 +172943,7 @@ export const seasons: Season[] = [
             "code": null
           }
         ],
+        "sources": [],
         "rules": [
           {
             "rule": "مدة حفظ البيانات المفروض تكون أطول من الحد الأدنى اللي بتفرضه اللوائح، مع سياسة حفظ واضحة توازن بين مصلحة المجتمع والمؤسسة والباحث.",

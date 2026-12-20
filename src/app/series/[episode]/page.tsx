@@ -355,6 +355,47 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
         </section>
       ) : null}
 
+      {ep.sources?.length ? (
+        <section
+          className="card p-4"
+          data-sources-block
+          data-src-codes={ep.sources.map((s) => s.label).join(",")}
+        >
+          <div className="flex flex-wrap items-baseline justify-between gap-2">
+            <h2 className="font-display text-lg font-bold text-ink">مصادر الحلقة</h2>
+            <p className="text-[11px] text-muted">
+              {ar(ep.sources.length)} وثيقة · الاسم من السجل، مش من نص الإسناد
+            </p>
+          </div>
+          <ul className="mt-3 space-y-2">
+            {ep.sources.map((s) => (
+              <li key={s.label} className="rounded-lg border border-line/70 p-3">
+                <div className="flex flex-wrap items-baseline gap-2">
+                  <span className="rounded bg-surface-2 px-1.5 py-0.5 font-mono text-[10px] text-muted" dir="ltr">{s.label}</span>
+                  <span className="text-[12.5px] font-bold text-ink">{iso(s.title || "—")}</span>
+                  {s.pages.length ? <span className="text-[11px] text-muted">ص {s.pages.join(" · ")}</span> : null}
+                  {s.status === "UNRESOLVED" ? (
+                    <span className="rounded bg-surface-2 px-1.5 py-0.5 text-[10px] font-bold text-accent-strong">
+                      الكود مش مسجل في أي سجل
+                    </span>
+                  ) : s.mismatch ? (
+                    <span className="rounded bg-surface-2 px-1.5 py-0.5 text-[10px] font-bold text-accent-strong">
+                      الربط مش متطابق
+                    </span>
+                  ) : null}
+                </div>
+                {s.mismatch ? (
+                  <p className="mt-1 text-[11.5px] leading-7 text-ink">
+                    <span className="font-bold">النص بيقول: </span>{iso(s.free)}
+                    <span className="font-bold"> · السجل بيقول: </span>{iso(s.title)}
+                  </p>
+                ) : null}
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
+
       {scenes.length ? (
         <section className="card p-4">
           <div className="flex flex-wrap items-baseline justify-between gap-2">
