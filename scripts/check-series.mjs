@@ -489,6 +489,18 @@ for (const s of seasons) {
     for (const m of (ep.material ?? [])) { const c = String(m?.n ?? "").trim(); if (c) epCodes.add(c); }
     for (const x of numbers) for (const c of String(x.src || "").matchAll(/(?:كود|SRC[-/])\s*(\d+)/g)) epCodes.add(c[1]);
     const multiSourceEp = epCodes.size > 1;
+    // ٢٠ ديسمبر ٢٠٢٦: methodology_ref إسناد منهج مش مصدر محتوى. لو نفس الكود ظهر في src
+    // أي صف given/source في نفس الحلقة، يبقى المحتوى متبنى عليه — ومكانه material مش هنا.
+    const methCodes = new Set((ep.methodology_ref ?? []).map((m) => String(m?.n ?? "").trim()).filter(Boolean));
+    if (methCodes.size) {
+      for (const x of numbers) {
+        const xt = x.type || (x.src || x.external_source ? "source" : null);
+        if (xt !== "given" && xt !== "source") continue;
+        for (const c of String(x.src || "").matchAll(/(?:كود|SRC[-/])\s*(\d+)/g)) {
+          ok(!methCodes.has(c[1]), `${tag}: كود ${c[1]} في methodology_ref وبيستند له صف ${xt} «${x.v}» — إسناد منهج مش مصدر محتوى`);
+        }
+      }
+    }
     let srcRows = 0;
     for (const x of numbers) {
       const xType = x.type || (x.src || x.external_source ? "source" : null);
