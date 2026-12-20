@@ -1,10 +1,10 @@
 {
  "generated_by": "scripts/build-review-cards.mjs",
  "rule": "كل بطاقة مراجعة أصلها بطاقة موسوعة عندها دليل (اقتباس أو مراجعة بصرية) ومرجع صفحة في source_ref",
- "total_cards": 1432,
+ "total_cards": 1434,
  "skipped": {
-  "no_evidence": 9547,
-  "no_page": 532
+  "no_evidence": 9543,
+  "no_page": 534
  },
  "items": [
   {
@@ -990,6 +990,30 @@
    "evidence": "Left click to add additional points, and right click to re-center the view within the window. Double click to end a break line.",
    "source_ref": "كود 50 · ص 58",
    "href": "/encyclopedia/v6/ch12/"
+  },
+  {
+   "id": "V7.12.041",
+   "vol": "v7",
+   "chapter": "ch12",
+   "type": "concept",
+   "front": "قاموس الفصل — RTK",
+   "back": "RTK\nالتثبيت الحركي اللحظي\nتقنية تحديد موقع بدقة عالية للنقاط المسحية.\nما تقوله الوثيقة: ٣١٣ تذكر GNSS عمومًا في مسح العلامات. وما يلزم منه: RTK حالة خاصة من GNSS، وهي غير مذكورة بالاسم في الصفحة.",
+   "evidence_kind": "quote",
+   "evidence": "High-water marks in locations with unobstructed space overhead expand the surveyor’s options for choosing appropriate rod heights or Global Navigation Satellite Systems (GNSS) setups, depending on the survey method used.",
+   "source_ref": "كود 313 · ص 29",
+   "href": "/encyclopedia/v7/ch12/"
+  },
+  {
+   "id": "V8.1.042",
+   "vol": "v8",
+   "chapter": "ch01",
+   "type": "advisory",
+   "front": "معاملات الفصل ٨.١ ونطاقاتها المعتادة ومصادرها — Ia",
+   "back": "الرمز: Ia\nالمعنى: الاحتفاظ الابتدائي\nالوحدة: مم\nالنطاق المعتاد: ٠٫٢S\nالمصدر: طريقة SCS-CN؛ الفرق بينهما يُعلن",
+   "evidence_kind": "quote",
+   "evidence": "Ia = 0.2S",
+   "source_ref": "كود 158 · ص 10–3",
+   "href": "/encyclopedia/v8/ch01/"
   },
   {
    "id": "V8.12.040",
@@ -3025,7 +3049,7 @@
    "chapter": "ch06",
    "type": "number",
    "front": "ما تقوله التجربة",
-   "back": "العائد يتناسب مع مقلوب لوغاريتم نسبة نصف قطر التأثير إلى نصف قطر البئر، فمضاعفة **قطر** البئر مكسبها صغير ومتضائل؛ وفي ظروف مواتية قد يصل المكسب إلى ٢٥%، ويُعزى الفرق إلى تقليل الاضطراب وزيادة مساحة الدخول وعوامل تقلل فواقد البئر.",
+   "back": "العائد يتناسب مع مقلوب لوغاريتم نسبة نصف قطر التأثير إلى نصف قطر البئر. مضاعفة **نصف القطر** مكسبها صغير: من ٨ إلى ١٣٪ في الخزان المحصور، ومن ١٠ إلى ١٧٪ في غير المحصور. أما **مضاعفة القطر** — مش نصف القطر — فقد ترفع العائد في بعض الحالات لحد ٢٥٪، والفرق يُعزى إلى تقليل الاضطراب في الخزان وفي البئر، وزيادة مساحة الدخول، وعوامل أخرى تقلل فواقد البئر.",
    "evidence_kind": "quote",
    "evidence": "Experience has indicated, however, that doubling the diameter of wells will, in some instances, result in an increase in yield of as much as 25 percent.",
    "source_ref": "كود 104 · ص 168 إلى 169",
