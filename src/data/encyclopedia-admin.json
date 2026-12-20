@@ -46037,7 +46037,8 @@
    "type": "concept",
    "title": "قاموس الفصل — RTK",
    "body": "RTK\nالتثبيت الحركي اللحظي\nتقنية تحديد موقع بدقة عالية للنقاط المسحية.\nما تقوله الوثيقة: ٣١٣ تذكر GNSS عمومًا في مسح العلامات. وما يلزم منه: RTK حالة خاصة من GNSS، وهي غير مذكورة بالاسم في الصفحة.",
-   "source_ref": "كود 313 · Identifying and Preserving High-Water Mark Data (USGS Techniques and Methods 3-A24) · ص 29"
+   "source_ref": "كود 313 · Identifying and Preserving High-Water Mark Data (USGS Techniques and Methods 3-A24) · ص 29",
+   "quote": "High-water marks in locations with unobstructed space overhead expand the surveyor’s options for choosing appropriate rod heights or Global Navigation Satellite Systems (GNSS) setups, depending on the survey method used."
   },
   {
    "id": "V7.12.042",
@@ -46221,7 +46222,8 @@
    "type": "concept",
    "title": "التحليل يصلح للمقارنة بين بدائل تُقاس بالمال",
    "body": "التحليل يصلح للمقارنة بين بدائل تُقاس بالمال، ويصلح للترتيب بين استثمارات متنافسة. وللقرارات التي تحكمها حماية الأرواح تُضاف معايير غير مالية، لأن الحياة لا تُسعَّر بمعامل خصم.\nما تقوله الوثيقة: الملحق D يقارن المنافع والتكاليف عند نقطة زمنية واحدة لمشروعات المياه الفيدرالية (كود 305 · ص D-6 · الملحق D). وما يلزم منه (استنتاج): التحليل يصلح للترتيب بين استثمارات تُقاس بالمال، ولا يصلح للقرارات التي حدها الأدنى أرواح أو حقوق قانونية.\nحدّ: الوثيقة تقارن المنافع والتكاليف بالمال ولا تنص على استثناء قرارات الأرواح أو الحقوق القانونية؛ المطلوب مرجع سياسات وحوكمة هندسية — مسجّل في docs/acquisition-needed.md.",
-   "source_ref": "كود 305 · USACE-ER-1105-2-100-Planning-Guidance-Notebook · ص D-4"
+   "source_ref": "كود 305 · USACE-ER-1105-2-100-Planning-Guidance-Notebook · ص D-4",
+   "quote": "Proper NED analysis requires that project NED costs and benefits be compared at a common point in time. Costs are calculated in annualized terms (see paragraph D-6)."
   },
   {
    "id": "V7.13.018",
@@ -46403,7 +46405,8 @@
    "type": "concept",
    "title": "قاموس الفصل — Net present value (NPV)",
    "body": "Net present value (NPV)\nالقيمة الحالية الصافية\nالفرق بين قيمة المنافع وقيمة التكاليف بعد الخصم.\nما تقوله الوثيقة: الملحق D يستخدم القيمة الحالية والمكافئات السنوية (كود 305 · ص D-6 · الملحق D). وما يلزم منه: تعريف القيمة الحالية الصافية صياغة الفصل.",
-   "source_ref": "كود 305 · USACE-ER-1105-2-100-Planning-Guidance-Notebook · ص D-5"
+   "source_ref": "كود 305 · USACE-ER-1105-2-100-Planning-Guidance-Notebook · ص D-5",
+   "quote": "All NED costs will be converted to an annual equivalent value over the period of analysis."
   },
   {
    "id": "V7.13.044",
@@ -47286,7 +47289,8 @@
    "type": "advisory",
    "title": "معاملات الفصل ٨.١ ونطاقاتها المعتادة ومصادرها — Ia",
    "body": "الرمز: Ia\nالمعنى: الاحتفاظ الابتدائي\nالوحدة: مم\nالنطاق المعتاد: ٠٫٢S\nالمصدر: طريقة SCS-CN؛ الفرق بينهما يُعلن",
-   "source_ref": "كود 158 · 158-USDA-NEH-Part-630-Ch10-Estimation-of-Direct-Runoff · ص 10–3"
+   "source_ref": "كود 158 · 158-USDA-NEH-Part-630-Ch10-Estimation-of-Direct-Runoff · ص 10–3",
+   "quote": "Ia = 0.2S"
   },
   {
    "id": "V8.1.043",
