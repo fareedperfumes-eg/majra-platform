@@ -3,5 +3,5 @@
 export const totalCards = 11571;
 export const internalRefCards = 8;
 export const circularInternalRefCards = 0;
-export const foundationLessons = 2;
-export const foundationPublishedLessons = 2;
+export const foundationLessons = 3;
+export const foundationPublishedLessons = 3;
