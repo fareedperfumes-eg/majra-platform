@@ -2,8 +2,8 @@ card_id,field,code,page_in_ref,pdf_page_found,verdict,page_head
 V9.5.050,quote,104,كود 104 · ص 250  ,283,مطابق,PDF283=ص250 · «250 GROUND WATER MANUAL» · الصيغة مطابقة بالعين
 V9.5.052,quote,104,كود 104 · ص 250  ,283,مطابق,PDF283=ص250 · «250 GROUND WATER MANUAL» · الصيغة مطابقة بالعين
 V9.5.053,quote,104,كود 104 · ص 250  ,283,مطابق,PDF283=ص250 · «250 GROUND WATER MANUAL» · الصيغة مطابقة بالعين
-V9.5.054,quote,104,كود 104 · ص 247  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
-V9.5.055,quote,104,كود 104 · ص 248  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
+V9.5.054,quote,104,كود 104 · ص 247  ,280,مطابق,PDF280 · مطبوع «247» · «Q=1210 gal/min=161.8 ft³/min · Δs 1.90-1.0=0.90 · T₁=29.65/0.90=33.0 ft²/min» مطابقة
+V9.5.055,quote,104,كود 104 · ص 248  ,281,مطابق,PDF281 · مطبوع «248» · «Q=1210… Δs=2.17−0.33=1.84 ft · r₀=1510 ft · T=372.6/2Π×1.84=32.2 ft²/min · S=…=0.065» مطابقة
 V9.5.073,quote,104,كود 104 · ص 367  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
 V4.A.037,quote,172,كود 172 · ص 24  ,14,موجود,Table
 V4.A.038,quote,172,كود 172 · ص 24  ,14,موجود,Table
@@ -16,16 +16,16 @@ V4.5.040,quote,172,كود 172 · ص 30  ,20,موجود,2.4 Pore Size Determinati
 V4.5.041,quote,172,كود 172 · ص 39  ,29,موجود,"Depending on the application, plate and frame modules may be"
 V4.5.043,quote,172,كود 172 · ص 70  ,60,موجود,"For sanitization, one of the following solutions"
 V9.5.006,quote,55,كود 55 · ص 3  ,8,مطابق,PDF8 · مطبوع «3» · «At every test site the boundary conditions…» موجودة
-V9.5.023,quote,55,كود 55 · ص 11  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
-V9.5.025,quote,55,كود 55 · ص 11  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
-V9.5.028,quote,55,كود 55 · ص 16  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
-V9.5.029,quote,55,كود 55 · ص 16  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
-V9.5.033,quote,55,كود 55 · ص 11  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
-V9.5.039,quote,55,كود 55 · ص 17  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
+V9.5.023,quote,55,كود 55 · ص 11  ,16,مطابق,"PDF16 · مطبوع «11» · «For b=100 feet, S=0.2, and Kz=10 feet per day…t=5×100×0.2/10=10 days» حرفيًا"
+V9.5.025,quote,55,كود 55 · ص 11  ,16,مطابق,PDF16 · مطبوع «11» · قائمة ١–١١: «1. Control-well discharge (±10 percent). 2. Depth to water…(±0.01 ft).»
+V9.5.028,quote,55,كود 55 · ص 16  ,21,مطابق,PDF21 · مطبوع «16» · «Depth to water in all wells should be measured with sufficient frequency that each logarithmic cycle…» حرفيًا
+V9.5.029,quote,55,كود 55 · ص 16  ,21,مطابق,PDF21 · مطبوع «16» · نفس السطر (بطاقة تانية بنفس الاقتباس)
+V9.5.033,quote,55,كود 55 · ص 11  ,16,مطابق,PDF16 · مطبوع «11» · «1. Control-well discharge (±10 percent).» سطر ١ من القائمة
+V9.5.039,quote,55,كود 55 · ص 17  ,22,مطابق,"PDF22 · مطبوع «17» · «Where there is doubt about control of discharge, the observer should continuously monitor…» حرفيًا"
 V9.5.060,quote,55,كود 55 · ص 5  ,10,مش موجود بالكامل,
-V9.5.068,quote,55,كود 55 · ص 17  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
-V9.5.094,quote,55,كود 55 · ص 21  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
-V9.5.058,quote,57,كود 57 · القسم III · ص 35  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
+V9.5.068,quote,55,كود 55 · ص 17  ,22,مطابق,PDF22 · مطبوع «17» · «The curve β=0 is for nonleaky artesian aquifers and is identical with the Theis type curve.»
+V9.5.094,quote,55,كود 55 · ص 21  ,26,مطابق,"PDF26 · مطبوع «21» · «If Tt/SB² > 3 at r/B < 0.5, (12) effects on drawdown due to delayed yield are negligible.»"
+V9.5.058,quote,57,كود 57 · القسم III · ص 35  ,49,مطابق,"PDF49 · مطبوع «35» · «leading to the logarithmic cone of depression in the potentiometric surface, is a feature of every discharging well problem.»"
 V9.7.083,quote,63,كود 63 · ص 19  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
 V9.7.084,quote,63,كود 63 · ص 23  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
 V14.9.013,quote,75,كود 75 · §VI.44 · ص 93  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
