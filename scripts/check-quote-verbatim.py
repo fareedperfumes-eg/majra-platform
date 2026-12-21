@@ -1223,12 +1223,51 @@ def selftest_scheme(by_code):
     return 0
 
 
+# ── مدخلات القياس: كل حاجة برّه الريبو بتغيّر الرقم، فلازم تطلع في أول المخرَج ──
+# قرار المالك ٢١ ديسمبر ٢٠٢٦: «بوابة رقمها بيتغيّر بمكان التشغيل مش بوابة».
+# السبب اللي اتقاس: نفس الكوميت (83324b14) على نفس الأداة طلّع ١٠٠٩ مقيس عند واحد
+# و١١٨٣ عند التاني — الفرق كان في عدد الوثائق الموجودة على الجهاز، مش في الكود.
+def _sha12(path):
+    import hashlib
+    try:
+        return hashlib.sha256(open(path, "rb").read()).hexdigest()[:12]
+    except Exception:
+        return "—"
+
+
+def print_measurement_inputs(files):
+    import subprocess as _sp
+    try:
+        _tool = (_sp.run(["pdftotext", "-v"], capture_output=True, text=True).stderr or "").splitlines()
+        tool = _tool[0].strip() if _tool else "pdftotext (بلا إصدار)"
+    except Exception:
+        tool = "pdftotext مش موجود على الجهاز"
+    held = sum(1 for c in MANIFEST if _manifest_path(c))
+    base = read_baseline()
+    _roots = [r for r in LIBRARY_ROOTS if os.path.isdir(r)]
+    print("── مدخلات القياس ──")
+    print(f"كوميت: {_git_sha()} · baseline: {BASELINE_FILE} "
+          f"({len(base) if base is not None else 'مفيش'} معرّف · sha {_sha12(os.path.join(ROOT, BASELINE_FILE))})")
+    print(f"مكتبة القياس: {' · '.join(_roots) or 'مفيش'} · وثائق في المانيفست: {len(MANIFEST)} · "
+          f"موجودة على الديسك: {held} · ناقصة: {len(MANIFEST) - held}")
+    print(f"أداة النص: {tool}")
+    import hashlib as _h
+    _ch = _h.sha256()
+    for f in files:
+        _ch.update(os.path.basename(f).encode())
+        _ch.update(_sha12(f).encode())
+    print(f"sha المدخلات: cards={_ch.hexdigest()[:12]} · offsets={_sha12(OFFSETS)} · "
+          f"manifest={_sha12(os.path.join(ROOT, 'docs/source-manifest.csv'))} · "
+          f"reference-text={_sha12(REF_CSV)}")
+
+
 def main(selftest=False):
     by_code = load_offsets()
     REF_TEXT.update(load_reference_text())
     for _c, _i in sorted(REF_TEXT.items()):
         print(f"مرجع نص مُعاد بناؤه: كود {_c} · دقة {_i['accuracy']}% · {os.path.relpath(_i['path'], ROOT)}")
     files = sorted(glob.glob(os.path.join(CARDS, "v*", "*", "cards.json")))
+    print_measurement_inputs(files)
 
     cards = []
     for f in files:
