@@ -34,10 +34,10 @@ V14.9.017,quote,75,كود 75 · §VI.44 · ص 95  ,106,مطابق,"PDF106 · م�
 V14.9.034,quote,75,كود 75 · §VI.45 · ص 100  ,111,مطابق,"PDF111 · مطبوع «100» · Table 11: خلية «Bottom,24 inches thick Sides,8 feet thick(horizontal)» — خلية جدول متكررة في صفوف 5467/5470/5516"
 V14.9.035,quote,75,كود 75 · §VI.45 · ص 98  ,110,موجود,EARTH LININGS
 V14.7.008,quote,75,كود 75 · §IV.33 · ص 68  ,81,مطابق,PDF81 · مطبوع «68» · «this brick was 1½ by 5½ by 11½ inches in size with longitudinal cylindrical holes which decreased the weight…» حرفيًا
-V14.7.010,quote,75,كود 75 · §IV.33 · ص 69  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
+V14.7.010,quote,75,كود 75 · §IV.33 · ص 69  ,82,مطابق (فرق حرف),PDF82 · مطبوع «69» · الصفحة «The Haveli Canal in India was lined in 1937…» والبطاقة «Havelli» — حرف l زيادة في البطاقة، الباقي حرفي
 V14.7.022,quote,75,كود 75 · §IV.35 · ص 73  ,86,موجود,73
-V14.7.023,quote,75,كود 75 · §IV.35 · ص 72  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
-V14.8.018,quote,75,كود 75 · §V.39 · ص 83  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
+V14.7.023,quote,75,كود 75 · §IV.35 · ص 72  ,85,مطابق,PDF85 · مطبوع «72» · «those portions with higher cement contents can be made serviceable for many years with reasonable maintenance.»
+V14.8.018,quote,75,كود 75 · §V.39 · ص 83  ,96,مطابق,PDF96 · مطبوع «83» · «The thinner (1/8- to 1/4-inch thick) prefabricated linings are designed to be handled and placed much in the same manner as rolled roofing…»
 V14.8.038,quote,75,كود 75 · §V.42 · ص 88  ,,صفحة ناقصة في الملف,الصفحة المطبوعة ٨٨/٨٩ مش موجودة في النسخة الممسوحة — PDF99=86 · PDF100=87 · PDF101=90 · PDF102=91، والقفزة ٨٧→٩٠ معناها الورقتين ناقصتين من الملف
 V14.8.039,quote,75,كود 75 · §V.42 · ص 88  ,,صفحة ناقصة في الملف,الصفحة المطبوعة ٨٨/٨٩ مش موجودة في النسخة الممسوحة — PDF99=86 · PDF100=87 · PDF101=90 · PDF102=91، والقفزة ٨٧→٩٠ معناها الورقتين ناقصتين من الملف
 V14.8.040,quote,75,كود 75 · §V.42 · ص 88  ,,صفحة ناقصة في الملف,الصفحة المطبوعة ٨٨/٨٩ مش موجودة في النسخة الممسوحة — PDF99=86 · PDF100=87 · PDF101=90 · PDF102=91، والقفزة ٨٧→٩٠ معناها الورقتين ناقصتين من الملف
@@ -50,16 +50,16 @@ V14.8.046,quote,75,كود 75 · §V.42 · ص 89  ,,صفحة ناقصة في ال
 V14.8.047,quote,75,كود 75 · §V.42 · ص 89  ,,صفحة ناقصة في الملف,الصفحة المطبوعة ٨٩ مش موجودة في النسخة الممسوحة — PDF99=86 · PDF100=87 · PDF101=90 · PDF102=91
 V14.8.048,quote,75,كود 75 · §V.42 · ص 89  ,,صفحة ناقصة في الملف,الصفحة المطبوعة ٨٩ مش موجودة في النسخة الممسوحة — PDF99=86 · PDF100=87 · PDF101=90 · PDF102=91
 V14.4.051,quote,75,كود 75 · §IV.29(a) · ص 58  ,73,مش موجود بالكامل,
-V14.5.009,quote,75,كود 75 · §IV.30(c) · ص 63  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
+V14.5.009,quote,75,كود 75 · §IV.30(c) · ص 63  ,76,مطابق,"PDF76 · مطبوع «63» · «that lining thickness, as well as design details, cannot be arbitrarily set but must be established from engineering considerations on each job.»"
 V14.5.015,quote,75,كود 75 · §IV.30(e) · ص 64  ,77,مش موجود بالكامل,
 V14.2.002,quote,75,كود 75 · §II.6 · ص 7  ,20,موجود,Chapter II
 V14.11.007,quote,75,كود 75 · §VIII.56(b) · ص 119  ,130,موجود,Chapter VIII
-V14.11.010,quote,75,كود 75 · §VIII.56(b) · ص 120  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
-V14.11.012,quote,75,كود 75 · §VIII.57 · ص 120  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
+V14.11.010,quote,75,كود 75 · §VIII.56(b) · ص 120  ,131,لا — كلمة زيادة,PDF131 · مطبوع «120» · الصفحة: «Much of this increase in seepage after the first year…» والبطاقة: «This much of this increase…» — «This» مش على الصفحة
+V14.11.012,quote,75,كود 75 · §VIII.57 · ص 120  ,131,مطابق,"PDF131 · مطبوع «120» · «holes, usually 1½ inches in diameter on 6- or 8-foot centers and adjusted to crack and joint patterns…»"
 V14.11.031,quote,75,كود 75 · §VIII.59(a) · ص 123  ,134,موجود,123
 V14.11.038,quote,75,كود 75 · §VIII.59(e) · ص 127  ,138,موجود,OTHER MEANS OF SEEPAGE CONTROL
 V14.3.001,quote,75,كود 75 · §III.13 · ص 13  ,26,موجود,Chapter I I I
-V14.3.009,quote,75,كود 75 · §III.15 · ص 15  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
+V14.3.009,quote,75,كود 75 · §III.15 · ص 15  ,28,مطابق,PDF28 · مطبوع «15» · «A modification of the ponding method consists of adding water to the pond to maintain a constant water surface elevation.»
 V14.10.025,quote,75,كود 75 · §VII.54 · ص 115  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
 V14.10.030,quote,75,كود 75 · §VII.54 · ص 116  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
 V14.10.034,quote,75,كود 75 · §VII.54 · ص 117  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
