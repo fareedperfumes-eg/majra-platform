@@ -22,7 +22,7 @@ V9.5.028,quote,55,كود 55 · ص 16  ,21,مطابق,PDF21 · مطبوع «16» 
 V9.5.029,quote,55,كود 55 · ص 16  ,21,مطابق,PDF21 · مطبوع «16» · نفس السطر (بطاقة تانية بنفس الاقتباس)
 V9.5.033,quote,55,كود 55 · ص 11  ,16,مطابق,PDF16 · مطبوع «11» · «1. Control-well discharge (±10 percent).» سطر ١ من القائمة
 V9.5.039,quote,55,كود 55 · ص 17  ,22,مطابق,"PDF22 · مطبوع «17» · «Where there is doubt about control of discharge, the observer should continuously monitor…» حرفيًا"
-V9.5.060,quote,55,كود 55 · ص 5  ,10,مش موجود بالكامل,
+V9.5.060,quote,55,كود 55 · ص 5  ,10,مطابق,"PDF10 · مطبوع «5» · «Gunther Thiem is credited with first developing, in 1906, the response equation for steady radial flow (Ferris and others, 1962). The Thiem formula endured as the analytical equation for aquifer-test analysis for about 30 years.»"
 V9.5.068,quote,55,كود 55 · ص 17  ,22,مطابق,PDF22 · مطبوع «17» · «The curve β=0 is for nonleaky artesian aquifers and is identical with the Theis type curve.»
 V9.5.094,quote,55,كود 55 · ص 21  ,26,مطابق,"PDF26 · مطبوع «21» · «If Tt/SB² > 3 at r/B < 0.5, (12) effects on drawdown due to delayed yield are negligible.»"
 V9.5.058,quote,57,كود 57 · القسم III · ص 35  ,49,مطابق,"PDF49 · مطبوع «35» · «leading to the logarithmic cone of depression in the potentiometric surface, is a feature of every discharging well problem.»"
@@ -34,27 +34,27 @@ V14.9.017,quote,75,كود 75 · §VI.44 · ص 95  ,106,مطابق,"PDF106 · م�
 V14.9.034,quote,75,كود 75 · §VI.45 · ص 100  ,111,مطابق,"PDF111 · مطبوع «100» · Table 11: خلية «Bottom,24 inches thick Sides,8 feet thick(horizontal)» — خلية جدول متكررة في صفوف 5467/5470/5516"
 V14.9.035,quote,75,كود 75 · §VI.45 · ص 98  ,110,موجود,EARTH LININGS
 V14.7.008,quote,75,كود 75 · §IV.33 · ص 68  ,81,مطابق,PDF81 · مطبوع «68» · «this brick was 1½ by 5½ by 11½ inches in size with longitudinal cylindrical holes which decreased the weight…» حرفيًا
-V14.7.010,quote,75,كود 75 · §IV.33 · ص 69  ,82,مطابق (فرق حرف),PDF82 · مطبوع «69» · الصفحة «The Haveli Canal in India was lined in 1937…» والبطاقة «Havelli» — حرف l زيادة في البطاقة، الباقي حرفي
+V14.7.010,quote,75,كود 75 · §IV.33 · ص 69  ,82,مطابق,PDF82 · مطبوع «69» · «The Haveli Canal in India was lined in 1937 with a double layer of 12- by 5¾- by 2½-inch tile brick.» — اتصلّح: «Havelli»→«Haveli» (حرف l زيادة في البطاقة)
 V14.7.022,quote,75,كود 75 · §IV.35 · ص 73  ,86,موجود,73
 V14.7.023,quote,75,كود 75 · §IV.35 · ص 72  ,85,مطابق,PDF85 · مطبوع «72» · «those portions with higher cement contents can be made serviceable for many years with reasonable maintenance.»
 V14.8.018,quote,75,كود 75 · §V.39 · ص 83  ,96,مطابق,PDF96 · مطبوع «83» · «The thinner (1/8- to 1/4-inch thick) prefabricated linings are designed to be handled and placed much in the same manner as rolled roofing…»
-V14.8.038,quote,75,كود 75 · §V.42 · ص 88  ,,صفحة ناقصة في الملف,الصفحة المطبوعة ٨٨/٨٩ مش موجودة في النسخة الممسوحة — PDF99=86 · PDF100=87 · PDF101=90 · PDF102=91، والقفزة ٨٧→٩٠ معناها الورقتين ناقصتين من الملف
-V14.8.039,quote,75,كود 75 · §V.42 · ص 88  ,,صفحة ناقصة في الملف,الصفحة المطبوعة ٨٨/٨٩ مش موجودة في النسخة الممسوحة — PDF99=86 · PDF100=87 · PDF101=90 · PDF102=91، والقفزة ٨٧→٩٠ معناها الورقتين ناقصتين من الملف
-V14.8.040,quote,75,كود 75 · §V.42 · ص 88  ,,صفحة ناقصة في الملف,الصفحة المطبوعة ٨٨/٨٩ مش موجودة في النسخة الممسوحة — PDF99=86 · PDF100=87 · PDF101=90 · PDF102=91، والقفزة ٨٧→٩٠ معناها الورقتين ناقصتين من الملف
-V14.8.041,quote,75,كود 75 · §V.42 · ص 88  ,,صفحة ناقصة في الملف,الصفحة المطبوعة ٨٨/٨٩ مش موجودة في النسخة الممسوحة — PDF99=86 · PDF100=87 · PDF101=90 · PDF102=91، والقفزة ٨٧→٩٠ معناها الورقتين ناقصتين من الملف
-V14.8.042,quote,75,كود 75 · §V.42 · ص 88  ,,صفحة ناقصة في الملف,الصفحة المطبوعة ٨٨/٨٩ مش موجودة في النسخة الممسوحة — PDF99=86 · PDF100=87 · PDF101=90 · PDF102=91، والقفزة ٨٧→٩٠ معناها الورقتين ناقصتين من الملف
-V14.8.043,quote,75,كود 75 · §V.42 · ص 88  ,,صفحة ناقصة في الملف,الصفحة المطبوعة ٨٨/٨٩ مش موجودة في النسخة الممسوحة — PDF99=86 · PDF100=87 · PDF101=90 · PDF102=91، والقفزة ٨٧→٩٠ معناها الورقتين ناقصتين من الملف
-V14.8.044,quote,75,كود 75 · §V.42 · ص 89  ,,صفحة ناقصة في الملف,الصفحة المطبوعة ٨٩ مش موجودة في النسخة الممسوحة — PDF99=86 · PDF100=87 · PDF101=90 · PDF102=91
-V14.8.045,quote,75,كود 75 · §V.42 · ص 89  ,,صفحة ناقصة في الملف,الصفحة المطبوعة ٨٩ مش موجودة في النسخة الممسوحة — PDF99=86 · PDF100=87 · PDF101=90 · PDF102=91
-V14.8.046,quote,75,كود 75 · §V.42 · ص 89  ,,صفحة ناقصة في الملف,الصفحة المطبوعة ٨٩ مش موجودة في النسخة الممسوحة — PDF99=86 · PDF100=87 · PDF101=90 · PDF102=91
-V14.8.047,quote,75,كود 75 · §V.42 · ص 89  ,,صفحة ناقصة في الملف,الصفحة المطبوعة ٨٩ مش موجودة في النسخة الممسوحة — PDF99=86 · PDF100=87 · PDF101=90 · PDF102=91
-V14.8.048,quote,75,كود 75 · §V.42 · ص 89  ,,صفحة ناقصة في الملف,الصفحة المطبوعة ٨٩ مش موجودة في النسخة الممسوحة — PDF99=86 · PDF100=87 · PDF101=90 · PDF102=91
-V14.4.051,quote,75,كود 75 · §IV.29(a) · ص 58  ,73,مش موجود بالكامل,
+V14.8.038,quote,75,كود 75 · §V.42 · ص 88  ,,صفحة مش في نسختنا,الصفحة المطبوعة ٨٨/٨٩ مش موجودة في النسخة الممسوحة — PDF99=86 · PDF100=87 · PDF101=90 · PDF102=91، والقفزة ٨٧→٩٠ معناها الورقتين ناقصتين من الملف
+V14.8.039,quote,75,كود 75 · §V.42 · ص 88  ,,صفحة مش في نسختنا,الصفحة المطبوعة ٨٨/٨٩ مش موجودة في النسخة الممسوحة — PDF99=86 · PDF100=87 · PDF101=90 · PDF102=91، والقفزة ٨٧→٩٠ معناها الورقتين ناقصتين من الملف
+V14.8.040,quote,75,كود 75 · §V.42 · ص 88  ,,صفحة مش في نسختنا,الصفحة المطبوعة ٨٨/٨٩ مش موجودة في النسخة الممسوحة — PDF99=86 · PDF100=87 · PDF101=90 · PDF102=91، والقفزة ٨٧→٩٠ معناها الورقتين ناقصتين من الملف
+V14.8.041,quote,75,كود 75 · §V.42 · ص 88  ,,صفحة مش في نسختنا,الصفحة المطبوعة ٨٨/٨٩ مش موجودة في النسخة الممسوحة — PDF99=86 · PDF100=87 · PDF101=90 · PDF102=91، والقفزة ٨٧→٩٠ معناها الورقتين ناقصتين من الملف
+V14.8.042,quote,75,كود 75 · §V.42 · ص 88  ,,صفحة مش في نسختنا,الصفحة المطبوعة ٨٨/٨٩ مش موجودة في النسخة الممسوحة — PDF99=86 · PDF100=87 · PDF101=90 · PDF102=91، والقفزة ٨٧→٩٠ معناها الورقتين ناقصتين من الملف
+V14.8.043,quote,75,كود 75 · §V.42 · ص 88  ,,صفحة مش في نسختنا,الصفحة المطبوعة ٨٨/٨٩ مش موجودة في النسخة الممسوحة — PDF99=86 · PDF100=87 · PDF101=90 · PDF102=91، والقفزة ٨٧→٩٠ معناها الورقتين ناقصتين من الملف
+V14.8.044,quote,75,كود 75 · §V.42 · ص 89  ,,صفحة مش في نسختنا,الصفحة المطبوعة ٨٩ مش موجودة في النسخة الممسوحة — PDF99=86 · PDF100=87 · PDF101=90 · PDF102=91
+V14.8.045,quote,75,كود 75 · §V.42 · ص 89  ,,صفحة مش في نسختنا,الصفحة المطبوعة ٨٩ مش موجودة في النسخة الممسوحة — PDF99=86 · PDF100=87 · PDF101=90 · PDF102=91
+V14.8.046,quote,75,كود 75 · §V.42 · ص 89  ,,صفحة مش في نسختنا,الصفحة المطبوعة ٨٩ مش موجودة في النسخة الممسوحة — PDF99=86 · PDF100=87 · PDF101=90 · PDF102=91
+V14.8.047,quote,75,كود 75 · §V.42 · ص 89  ,,صفحة مش في نسختنا,الصفحة المطبوعة ٨٩ مش موجودة في النسخة الممسوحة — PDF99=86 · PDF100=87 · PDF101=90 · PDF102=91
+V14.8.048,quote,75,كود 75 · §V.42 · ص 89  ,,صفحة مش في نسختنا,الصفحة المطبوعة ٨٩ مش موجودة في النسخة الممسوحة — PDF99=86 · PDF100=87 · PDF101=90 · PDF102=91
+V14.4.051,quote,75,كود 75 · §IV.29(a) · ص 58  ,71,مطابق,"PDF71 · مطبوع «58» · «A prime coat of SS-1 asphalt emulsion applied at a rate of 0.05 to 0.1 gallon per square yard, followed by a tack coat of hot 50-60 penetration asphalt cement applied at a rate of 0.15 to 0.25 gallon per square yard, was found to be superio[r]»"
 V14.5.009,quote,75,كود 75 · §IV.30(c) · ص 63  ,76,مطابق,"PDF76 · مطبوع «63» · «that lining thickness, as well as design details, cannot be arbitrarily set but must be established from engineering considerations on each job.»"
-V14.5.015,quote,75,كود 75 · §IV.30(e) · ص 64  ,77,مش موجود بالكامل,
+V14.5.015,quote,75,كود 75 · §IV.30(e) · ص 64  ,77,مطابق,PDF77 · مطبوع «64» · «The rebound has a greater percentage of coarse sand particles and a much smaller cement content than the mortar leaving the nozzle.»
 V14.2.002,quote,75,كود 75 · §II.6 · ص 7  ,20,موجود,Chapter II
 V14.11.007,quote,75,كود 75 · §VIII.56(b) · ص 119  ,130,موجود,Chapter VIII
-V14.11.010,quote,75,كود 75 · §VIII.56(b) · ص 120  ,131,لا — كلمة زيادة,PDF131 · مطبوع «120» · الصفحة: «Much of this increase in seepage after the first year…» والبطاقة: «This much of this increase…» — «This» مش على الصفحة
+V14.11.010,quote,75,كود 75 · §VIII.56(b) · ص 120  ,131,مطابق,PDF131 · مطبوع «120» · اتصلّح: «This» اتشالت — الصفحة: «Much of this increase in seepage after the first year was attributed to the chemical action between the bentonite and the gypsum in the soil.»
 V14.11.012,quote,75,كود 75 · §VIII.57 · ص 120  ,131,مطابق,"PDF131 · مطبوع «120» · «holes, usually 1½ inches in diameter on 6- or 8-foot centers and adjusted to crack and joint patterns…»"
 V14.11.031,quote,75,كود 75 · §VIII.59(a) · ص 123  ,134,موجود,123
 V14.11.038,quote,75,كود 75 · §VIII.59(e) · ص 127  ,138,موجود,OTHER MEANS OF SEEPAGE CONTROL
@@ -69,7 +69,7 @@ V14.10.038,quote,75,كود 75 · §VII.54 · ص 117  ,128,مطابق,PDF128 · �
 V14.12.015,quote,75,كود 75 · §IX.65 · ص 131  ,142,موجود,ECONOMICS OF CANAL
 V14.1.008,quote,75,كود 75 · §I.2 · ص 2  ,15,مطابق,PDF15 · مطبوع «2» · «TABLE 1.—Quantities of canal linings placed on Bureau-operated projects»
 V14.1.015,quote,75,كود 75 · §I.3 · ص 3  ,16,مطابق,PDF16 · مطبوع «3» · حاشية Table 2: «Costs are for contract construction over period 1956-1960.»
-V9.8.033,quote,78,كود 78 · ص 30 · الباب II — BASIC DATA  ,49,مش موجود بالكامل,
+V9.8.033,quote,78,كود 78 · ص 30 · الباب II — BASIC DATA  ,49,مطابق,PDF49 · مطبوع «30» · قايمة التعريفات: «LR = leaching requirement in percent» · «ECiw = electrical conductivity of irrigation water including effective precipitation in millimhos per centimeter (mmho/cm)» · «ECdw = … in mmho/cm»
 V9.8.055,quote,78,كود 78 · ص 34 · الباب II — BASIC DATA  ,53,مطابق,"PDF53 · مطبوع «34» · «INF = 80/(1−0.24) = 105 millimeters (rounded).» + «Therefore, deep percolation per irrigation = 105 - 80 = 25 millimeters.»"
 V9.8.056,quote,78,كود 78 · ص 30 · الباب II — BASIC DATA  ,49,مطابق,PDF49 · مطبوع «30» · «The value for ECdw is determined from the relative salt tolerance of the least salt-tolerant crop to be grown in the area.»
 V9.10.005,quote,78,كود 78 · ص 8 · الباب I — INTRODUCTION  ,27,مطابق,"PDF27 · مطبوع «8» · «Drains may be either surface or subsurface, open or pipe, constructed concurrently with project development or deferred.»"
