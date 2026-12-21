@@ -2037,6 +2037,13 @@ def main(selftest=False):
             _f.write("card_id,field,state,why\n")
             for uid, key, st, why in red:
                 _f.write(",".join([uid, key, st, '"' + str(why).replace('"', "'") + '"']) + "\n")
+    # سجل المقيس: أي حقل عدّى وبأي باب — عشان التقسيم يبقى مقيس مش مقدَّر.
+    with open(os.path.join(ROOT, "docs/quote-passed.csv"), "w", encoding="utf-8-sig") as _f:
+        _f.write("card_id,field,mode\n")
+        for _r in text_pass:
+            _f.write("%s,%s,text\n" % (_r[0], _r[1]))
+        for _r in image_pass:
+            _f.write("%s,%s,image\n" % (_r[0], _r[1]))
     # الـbaseline: دَين مسجّل بالاسم بسقف. مش استثناء ومش تخضير —
     # البطاقة اللي في الملف لسه حمرا، لكن ممنوع يزيد عددها.
     _red_ids = {u for u, _k, *_r in red}
