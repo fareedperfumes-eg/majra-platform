@@ -1,6 +1,8 @@
 ﻿card_id,field,reason,detail
 V12.2.003,quote,نهاية," of subsurface exploration in the field."
 V6.12.010,quote,طول,"23 كلمة · بلا وسم · أطول من السقف 15"
+V7.12.041,quote,طول,"30 كلمة · بلا وسم · أطول من السقف 15"
+V8.1.042,quote,قصير,"2 كلمة · بلا وسم · بلا وسم short_item"
 V8.2.016,verify_quote,طول,"28 كلمة · بلا وسم · أطول من السقف 15"
 V8.2.017,verify_quote,طول,"16 كلمة · بلا وسم · أطول من السقف 15"
 V8.2.018,verify_quote,طول,"26 كلمة · بلا وسم · أطول من السقف 15"
