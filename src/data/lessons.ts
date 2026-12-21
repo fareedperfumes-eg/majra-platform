@@ -53,6 +53,10 @@ import { plantTypesAdvancedLesson } from "@/data/lesson-plant-types-advanced-tre
 import { siteLayoutLesson } from "@/data/lesson-site-preparation-plant-layout";
 import { plantHydraulicsLesson } from "@/data/lesson-plant-hydraulics-auxiliary-facilities";
 import { hydrostaticPressureLesson } from "@/data/lesson-hydrostatic-pressure";
+import { weirDischargeLesson } from "@/data/lesson-weir-discharge";
+import { hydraulicModelingIntroLesson } from "@/data/lesson-hydraulic-modeling-intro";
+import { siteQuantitiesLesson } from "@/data/lesson-site-quantities";
+import { sourceVerificationLesson } from "@/data/lesson-source-verification";
 
 /**
  * The lesson catalogue. `manning` is the fully authored model lesson; the rest are
@@ -369,78 +373,10 @@ export const lessons: Lesson[] = [
     ],
   },
   hydrostaticPressureLesson,
-  {
-    slug: "weir-discharge",
-    trackId: "professional",
-    title: "قياس التصريف بالهدارات",
-    subtitle: "من عتب بسيط لرقم تصريف معتمد",
-    summary: "أنواع الهدارات ومعاملاتها وشروط التركيب السليم في الحقل.",
-    level: "LEVEL 3 · تطبيقي",
-    status: "DRAFT",
-    updatedAt: "2026-12-07",
-    published: false,
-    primarySrcId: "SRC-0002",
-    read: { intro: "", sections: [], symbols: [] },
-    watch: { chapters: [], note: "" },
-    solve: { problem: "", given: [], steps: [], answer: [] },
-    limits: [],
-    quiz: [],
-    claims: [],
-  },
-  {
-    slug: "hydraulic-modeling-intro",
-    trackId: "software",
-    title: "مقدمة في النمذجة الهيدروليكية",
-    subtitle: "قبل ما تثق في مخرجات البرنامج",
-    summary: "إدخال البيانات، التحقق، ومقارنة المخرجات بالحساب اليدوي قبل الاعتماد.",
-    level: "LEVEL 4 · تصميم",
-    status: "DRAFT",
-    updatedAt: "2026-12-07",
-    published: false,
-    primarySrcId: "SRC-0004",
-    read: { intro: "", sections: [], symbols: [] },
-    watch: { chapters: [], note: "" },
-    solve: { problem: "", given: [], steps: [], answer: [] },
-    limits: [],
-    quiz: [],
-    claims: [],
-  },
-  {
-    slug: "site-quantities",
-    trackId: "site",
-    title: "حصر كميات أعمال الري من المخطط",
-    subtitle: "من الرسمة لجدول كميات",
-    summary: "قراءة المقاطع، حساب الحفر والردم، وتوثيق الفروق مع الموقع.",
-    level: "LEVEL 5 · تطبيق مهني",
-    status: "DRAFT",
-    updatedAt: "2026-12-07",
-    published: false,
-    primarySrcId: "SRC-0002",
-    read: { intro: "", sections: [], symbols: [] },
-    watch: { chapters: [], note: "" },
-    solve: { problem: "", given: [], steps: [], answer: [] },
-    limits: [],
-    quiz: [],
-    claims: [],
-  },
-  {
-    slug: "source-verification",
-    trackId: "research",
-    title: "إزاي تتحقق من مصدر هندسي",
-    subtitle: "الفرق بين مرجع ورقم على الإنترنت",
-    summary: "طبقات المصادر، حالة الحقوق، وبناء ادعاء قابل للدفاع عنه.",
-    level: "LEVEL 7 · بحث",
-    status: "DRAFT",
-    updatedAt: "2026-12-07",
-    published: false,
-    primarySrcId: "SRC-0004",
-    read: { intro: "", sections: [], symbols: [] },
-    watch: { chapters: [], note: "" },
-    solve: { problem: "", given: [], steps: [], answer: [] },
-    limits: [],
-    quiz: [],
-    claims: [],
-  },
+  weirDischargeLesson,
+  hydraulicModelingIntroLesson,
+  siteQuantitiesLesson,
+  sourceVerificationLesson,
 ];
 
 export const publishedLessons = lessons.filter((l) => l.published);

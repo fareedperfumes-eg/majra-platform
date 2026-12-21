@@ -50247,9 +50247,7 @@ export const seasons: Season[] = [
             "type": "source_unheld",
             "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 6 «Modeling Direct Runoff»",
             "external_source": "272",
-            "unverified": false,
-            "code": "272",
-            "code_source": "manifest_id"
+            "unverified": false
           },
           {
             "v": "⁦29⁩",
@@ -50257,9 +50255,7 @@ export const seasons: Season[] = [
             "type": "source_unheld",
             "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 6 «Modeling Direct Runoff»",
             "external_source": "272",
-            "unverified": false,
-            "code": "272",
-            "code_source": "manifest_id"
+            "unverified": false
           },
           {
             "v": "⁦50⁩",
@@ -50267,9 +50263,7 @@ export const seasons: Season[] = [
             "type": "source_unheld",
             "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 6 «Modeling Direct Runoff»",
             "external_source": "272",
-            "unverified": false,
-            "code": "272",
-            "code_source": "manifest_id"
+            "unverified": false
           },
           {
             "v": "⁦75⁩",
@@ -50277,9 +50271,7 @@ export const seasons: Season[] = [
             "type": "source_unheld",
             "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 6 «Modeling Direct Runoff»",
             "external_source": "272",
-            "unverified": false,
-            "code": "272",
-            "code_source": "manifest_id"
+            "unverified": false
           },
           {
             "v": "⁦37.5⁩",
@@ -50357,21 +50349,6 @@ export const seasons: Season[] = [
           }
         ],
         "sources": [
-          {
-            "label": "LIB-272",
-            "register": "library-manifest",
-            "title": "HEC HMS Technical Reference Manual CPD 74B 2000",
-            "author": "",
-            "year": "",
-            "libId": "",
-            "libFile": "HEC-HMS-Technical-Reference-Manual-CPD-74B-2000.pdf",
-            "libSha256": "bbaff30080b74d8ec27ef52209838f84bd11ac039bbe52f9ecb553e61d63c773",
-            "status": "BOUND",
-            "pages": [],
-            "free": "HEC-HMS Technical Reference Manual (CPD-74B)",
-            "binding": "match",
-            "mismatch": false
-          },
           {
             "label": "LIB-48",
             "register": "library-manifest",
@@ -50626,7 +50603,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.5⁩",
             "what": "الحد الأقصى لمعامل الوزن X في ماسكينج (عنده مفيش توهين)",
-            "type": "source_unheld",
+            "type": "source",
             "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 8 «Modeling Channel Flow» — معادلة 80، ص81",
             "external_source": "272",
             "unverified": false,

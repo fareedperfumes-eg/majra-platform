@@ -82,7 +82,8 @@ for (const ep of episodes) {
     failures.push(`${rel} · مفيش بلوك مصادر · متوقع ${[...expected].sort().join(", ")}`);
     continue;
   }
-  const shown = new Set(block[1].split(",").map((s) => s.trim()).filter(Boolean));
+  // البادئات SRC- · REG- · LIB- بأرقامها — استخراج بالنمط، مش تقسيم نص (مش CSV).
+  const shown = new Set(block[1].match(/[A-Z]+-\d+/g) ?? []);
   const missing = [...expected].filter((c) => !shown.has(c));
   if (missing.length) {
     codesMissing++;

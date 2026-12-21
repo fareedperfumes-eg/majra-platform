@@ -3,7 +3,7 @@
    العنوان من المنهج، والترتيب قوس تعليمي، وكل رقم في الحلقة له صف في numbers بمصدره. */
 window.SERIES = {
  "v": 1,
- "built": "2026-12-20",
+ "built": "2026-12-21",
  "seasons": [
   {
    "id": "ex-s1",
@@ -53261,8 +53261,6 @@ window.SERIES = {
        "type": "source_unheld",
        "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 6 «Modeling Direct Runoff»",
        "external_source": "272",
-       "code": "272",
-       "code_source": "manifest_id",
        "unverified": false
       },
       {
@@ -53271,8 +53269,6 @@ window.SERIES = {
        "type": "source_unheld",
        "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 6 «Modeling Direct Runoff»",
        "external_source": "272",
-       "code": "272",
-       "code_source": "manifest_id",
        "unverified": false
       },
       {
@@ -53281,8 +53277,6 @@ window.SERIES = {
        "type": "source_unheld",
        "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 6 «Modeling Direct Runoff»",
        "external_source": "272",
-       "code": "272",
-       "code_source": "manifest_id",
        "unverified": false
       },
       {
@@ -53291,8 +53285,6 @@ window.SERIES = {
        "type": "source_unheld",
        "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 6 «Modeling Direct Runoff»",
        "external_source": "272",
-       "code": "272",
-       "code_source": "manifest_id",
        "unverified": false
       },
       {
@@ -53659,7 +53651,7 @@ window.SERIES = {
       {
        "v": "⁦0.5⁩",
        "what": "الحد الأقصى لمعامل الوزن X في ماسكينج (عنده مفيش توهين)",
-       "type": "source_unheld",
+       "type": "source",
        "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 8 «Modeling Channel Flow» — معادلة 80، ص81",
        "external_source": "272",
        "code": "272",
