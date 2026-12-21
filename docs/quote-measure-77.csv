@@ -70,9 +70,9 @@ V14.12.015,quote,75,كود 75 · §IX.65 · ص 131  ,142,موجود,ECONOMICS OF
 V14.1.008,quote,75,كود 75 · §I.2 · ص 2  ,15,مطابق,PDF15 · مطبوع «2» · «TABLE 1.—Quantities of canal linings placed on Bureau-operated projects»
 V14.1.015,quote,75,كود 75 · §I.3 · ص 3  ,16,مطابق,PDF16 · مطبوع «3» · حاشية Table 2: «Costs are for contract construction over period 1956-1960.»
 V9.8.033,quote,78,كود 78 · ص 30 · الباب II — BASIC DATA  ,49,مش موجود بالكامل,
-V9.8.055,quote,78,كود 78 · ص 34 · الباب II — BASIC DATA  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
-V9.8.056,quote,78,كود 78 · ص 30 · الباب II — BASIC DATA  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
-V9.10.005,quote,78,كود 78 · ص 8 · الباب I — INTRODUCTION  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
-V9.10.012,quote,78,كود 78 · ص 30 · الباب II — BASIC DATA  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
-V9.10.126,quote,78,كود 78 · ص 82 · الباب III — FIELD AND LABORATORY PROCEDURES ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
-V9.10.159,quote,78,كود 78 · ص 186 · الباب V — DESIGN AND CONSTRUCTION  ,,NOT_MEASURED,مطابق نصي بسيط مالقاش الاقتباس (صيغة/رموز) — محتاج مطابقة صيغ أو عين
+V9.8.055,quote,78,كود 78 · ص 34 · الباب II — BASIC DATA  ,53,مطابق,"PDF53 · مطبوع «34» · «INF = 80/(1−0.24) = 105 millimeters (rounded).» + «Therefore, deep percolation per irrigation = 105 - 80 = 25 millimeters.»"
+V9.8.056,quote,78,كود 78 · ص 30 · الباب II — BASIC DATA  ,49,مطابق,PDF49 · مطبوع «30» · «The value for ECdw is determined from the relative salt tolerance of the least salt-tolerant crop to be grown in the area.»
+V9.10.005,quote,78,كود 78 · ص 8 · الباب I — INTRODUCTION  ,27,مطابق,"PDF27 · مطبوع «8» · «Drains may be either surface or subsurface, open or pipe, constructed concurrently with project development or deferred.»"
+V9.10.012,quote,78,كود 78 · ص 30 · الباب II — BASIC DATA  ,49,مطابق,PDF49 · مطبوع «30» · نفس السطر (بطاقة تانية بنفس الاقتباس)
+V9.10.126,quote,78,كود 78 · ص 82 · الباب III — FIELD AND LABORATORY PROCEDURES ,101,مطابق,PDF101 · مطبوع «82» · Figure 3-11(a): «Assume R = 500 x r for most cases.»
+V9.10.159,quote,78,كود 78 · ص 186 · الباب V — DESIGN AND CONSTRUCTION  ,205,مطابق,PDF205 · مطبوع «186» · «The size of the first drain should be designed to handle all deep percolating water between the upper edge of the field plus normal flow from the downslope side…»
