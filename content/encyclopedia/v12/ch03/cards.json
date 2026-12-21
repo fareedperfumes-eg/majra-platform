@@ -1,84 +1,84 @@
 {
-  "volume": 12,
-  "chapter": "ch03",
-  "order": 3,
-  "kicker": "الباب ١٢.3",
-  "title_ar": "LABORATORY TESTING",
-  "title_en": "LABORATORY TESTING",
-  "count": 6,
-  "source_pages": "",
-  "cards": [
-    {
-      "unit_id": "V12.3.001",
-      "ref": "C-1115",
-      "type": "rule",
-      "title": "العينة لازم تكون ممثلة للطبقة، وممنوع خلط الطبقات",
-      "body": "الاختبار لا يصلح إلا إذا كانت العينة ممثلة للطبقة التي أخذت منها. والعينة الممثلة إما أن تشبه معظم الطبقة أو تكون متوسطًا لمدى المواد الموجودة فيها.\nوإذا كان الاختلاف داخل الطبقة كبيرًا، فقد يلزم تقسيمها إلى أقسام تُعامل كل واحدة على حدة في أخذ العينات والاختبار والتصميم.\nوالقاعدة أن اختبار عينة مختلطة أو متطبقة (مثل الطين المتطبق) يجب تجنبه، لأن نتيجته لا تدل على خواص المادة، والأفضل اختبار كل مادة على حدة.",
-      "source_ref": "كود 106 · ص 7.1-117 · الفصل 3 · Section 1",
-      "quote": "In general, tests on samples of mixed or stratified material, such as varved clay, should be avoided; usually such results are not indicative of material characteristics; and better data for analysis can be obtained by testing the different materials separately.",
-      "quote_form": "long_sentence",
-      "quote_verified_visual": null,
-      "verified_by": "pdf_layer"
-    },
-    {
-      "unit_id": "V12.3.002",
-      "ref": "C-1116",
-      "type": "rule",
-      "title": "معامل النفاذية يُحسب من بيانات اختبار الترسيب",
-      "body": "معامل النفاذية يُستخدم لحساب كمية وسرعة تدفق الماء في التربة في تحليل الصرف والتسرب.\nوالاختبارات المعملية مناسبة للعينات غير المقلقلة من المواد الناعمة، وللمواد المدموكة في السدود والمرشحات ومنشآت الصرف.\nونفاذية التربة الناعمة (غير المقلقلة أو المدموكة) تُحسب عمومًا من بيانات اختبار الترسيب أو باختبار مباشر.\nوالقاعدة: يجب اشتقاق النفاذية من الاختبار المناسب لنوع التربة، لا من جدول عام.",
-      "source_ref": "كود 106 · ص 7.1-137 · الفصل 3 · Section 3",
-      "quote": "Permeability coefficient is used to compute the quantity and rate of water flow through soils in drainage and seepage analysis.",
-      "quote_form": "long_sentence",
-      "quote_verified_visual": null,
-      "verified_by": "pdf_layer"
-    },
-    {
-      "unit_id": "V12.3.003",
-      "ref": "C-1117",
-      "type": "rule",
-      "title": "اختبار الترسيب يحتاج عينة غير مقلقلة بأعلى جودة",
-      "body": "اختبارات الترسيب أحادية الاتجاه باحتجاز جانبي كامل تُستخدم لتحديد الانضغاط الكلي للتربة الناعمة تحت حمل مسلَّط، ومعدل الانضغاط الزمني الناتج عن نقص الحجم التدريجي المصاحب لعصر ماء المسام من التربة.\nواختبارات الترسيب تتطلب عينات غير مقلقلة بأعلى جودة، تُختار ممثلة للطبقات القابلة للانضغاط الرئيسية.\nوالقاعدة أن جودة العينة هي أول شرط في اختبار الترسيب، لا دقة الحساب بعده.",
-      "source_ref": "كود 106 · ص 7.1-138 · الفصل 3 · Section 4",
-      "quote": "Consolidation tests require undisturbed samples of highest quality.",
-      "quote_form": "sentence",
-      "quote_verified_visual": null,
-      "verified_by": "pdf_layer"
-    },
-    {
-      "unit_id": "V12.3.004",
-      "ref": "C-1118",
-      "type": "rule",
-      "title": "مقاومة القص مطلوبة لكل مسائل استقرار الأساسات والأعمال الترابية",
-      "body": "مقاومة القص للتربة مطلوبة لتحليل كل مسائل استقرار الأساسات والأعمال الترابية.\nويمكن تحديدها باختبارات معملية وحقلية، وبعلاقات تقريبية مع حجم الحبيبات ومحتوى الماء والكثافة ومقاومة الاختراق.\nوالقاعدة: يجب تسجيل معدل التشكل ونوع المعاملات (إجهاد كلي أو فعلي) مع كل نتيجة قص، فالاختبار نفسه يعطي معاملين مختلفين.",
-      "source_ref": "كود 106 · ص 7.1-145 · الفصل 3 · Section 5",
-      "quote": "The shear strength of soil is required for the analysis of all foundation and earthwork stability problems.",
-      "quote_form": "sentence",
-      "quote_verified_visual": null,
-      "verified_by": "pdf_layer"
-    },
-    {
-      "unit_id": "V12.3.005",
-      "ref": "C-1119",
-      "type": "rule",
-      "title": "اختبارات الصخر الإنشائية لا تصلح إلا للصخر السليم",
-      "body": "الطرق القياسية لاختبار الصخر في المعمل للخواص الإنشائية هي للصخر السليم (intact rock) فقط.\nوالقاعدة: لا يجوز نقل نتائج الاختبار المعملي للصخر السليم إلى كتلة صخرية مشققة، فليست صخرًا سليمًا.",
-      "source_ref": "كود 106 · ص 7.1-154 · الفصل 3 · Section 8",
-      "quote": "Standard methods of testing rock in the laboratory for structural characteristics are only for intact rock.",
-      "quote_form": "sentence",
-      "quote_verified_visual": null,
-      "verified_by": "pdf_layer"
-    },
-    {
-      "unit_id": "V12.3.006",
-      "ref": "C-1120",
-      "type": "rule",
-      "title": "العينة «غير المقلقلة» لو ثبت أنها مقلقلة لا تُختبر",
-      "body": "العينات غير المقلقلة الخاصة باختبارات الخواص الإنشائية يجب أن تُناول بعناية لتجنب الإقلاقل، والعينة التي يُكتشف قبل الاختبار أنها مقلقلة لا تُختبر عادةً.\nوالعينات الناعمة المتماسكة الرطبة طبيعيًا في الأرض يجب ألا تُترك لتجف قبل الاختبار، لأن تغيرات لا رجعة فيها يمكن أن تحدث، والتربة العضوية أشد حساسية لذلك.\nوالتربة التي تحتوي أملاحًا كيميائية في ماء مسامها قد تتغير إذا أضيف ماء يخفف تركيز الملح، أو إذا أزيل الماء فركّز الملح أو ترسّب.",
-      "source_ref": "كود 106 · ص 7.1-117 · الفصل 3 · Section 1",
-      "quote": "sample found to be disturbed before testing normally should not be tested.",
-      "quote_form": "sentence",
-      "quote_verified_visual": null,
-      "verified_by": "pdf_layer"
-    }
-  ]
+ "volume": 12,
+ "chapter": "ch03",
+ "order": 3,
+ "kicker": "الباب ١٢.3",
+ "title_ar": "LABORATORY TESTING",
+ "title_en": "LABORATORY TESTING",
+ "count": 6,
+ "source_pages": "",
+ "cards": [
+  {
+   "unit_id": "V12.3.001",
+   "ref": "C-1115",
+   "type": "rule",
+   "title": "العينة لازم تكون ممثلة للطبقة، وممنوع خلط الطبقات",
+   "body": "الاختبار لا يصلح إلا إذا كانت العينة ممثلة للطبقة التي أخذت منها. والعينة الممثلة إما أن تشبه معظم الطبقة أو تكون متوسطًا لمدى المواد الموجودة فيها.\nوإذا كان الاختلاف داخل الطبقة كبيرًا، فقد يلزم تقسيمها إلى أقسام تُعامل كل واحدة على حدة في أخذ العينات والاختبار والتصميم.\nوالقاعدة أن اختبار عينة مختلطة أو متطبقة (مثل الطين المتطبق) يجب تجنبه، لأن نتيجته لا تدل على خواص المادة، والأفضل اختبار كل مادة على حدة.",
+   "source_ref": "كود 106 · ص 7.1-117 · الفصل 3 · Section 1",
+   "quote": "In general, tests on samples of mixed or stratified material, such as varved clay, should be avoided; usually such results are not indicative of material characteristics; and better data for analysis can be obtained by testing the different materials separately.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": null,
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V12.3.002",
+   "ref": "C-1116",
+   "type": "concept",
+   "title": "معامل النفاذية يُحسب من بيانات اختبار الترسيب",
+   "body": "معامل النفاذية يُستخدم لحساب كمية وسرعة تدفق الماء في التربة في تحليل الصرف والتسرب.\nوالاختبارات المعملية مناسبة للعينات غير المقلقلة من المواد الناعمة، وللمواد المدموكة في السدود والمرشحات ومنشآت الصرف.\nونفاذية التربة الناعمة (غير المقلقلة أو المدموكة) تُحسب عمومًا من بيانات اختبار الترسيب أو باختبار مباشر.\nوالقاعدة: يجب اشتقاق النفاذية من الاختبار المناسب لنوع التربة، لا من جدول عام.",
+   "source_ref": "كود 106 · ص 7.1-137 · الفصل 3 · Section 3",
+   "quote": "Permeability coefficient is used to compute the quantity and rate of water flow through soils in drainage and seepage analysis.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": null,
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V12.3.003",
+   "ref": "C-1117",
+   "type": "concept",
+   "title": "اختبار الترسيب يحتاج عينة غير مقلقلة بأعلى جودة",
+   "body": "اختبارات الترسيب أحادية الاتجاه باحتجاز جانبي كامل تُستخدم لتحديد الانضغاط الكلي للتربة الناعمة تحت حمل مسلَّط، ومعدل الانضغاط الزمني الناتج عن نقص الحجم التدريجي المصاحب لعصر ماء المسام من التربة.\nواختبارات الترسيب تتطلب عينات غير مقلقلة بأعلى جودة، تُختار ممثلة للطبقات القابلة للانضغاط الرئيسية.\nوالقاعدة أن جودة العينة هي أول شرط في اختبار الترسيب، لا دقة الحساب بعده.",
+   "source_ref": "كود 106 · ص 7.1-138 · الفصل 3 · Section 4",
+   "quote": "Consolidation tests require undisturbed samples of highest quality.",
+   "quote_form": "sentence",
+   "quote_verified_visual": null,
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V12.3.004",
+   "ref": "C-1118",
+   "type": "rule",
+   "title": "مقاومة القص مطلوبة لكل مسائل استقرار الأساسات والأعمال الترابية",
+   "body": "مقاومة القص للتربة مطلوبة لتحليل كل مسائل استقرار الأساسات والأعمال الترابية.\nويمكن تحديدها باختبارات معملية وحقلية، وبعلاقات تقريبية مع حجم الحبيبات ومحتوى الماء والكثافة ومقاومة الاختراق.\nوالقاعدة: يجب تسجيل معدل التشكل ونوع المعاملات (إجهاد كلي أو فعلي) مع كل نتيجة قص، فالاختبار نفسه يعطي معاملين مختلفين.",
+   "source_ref": "كود 106 · ص 7.1-145 · الفصل 3 · Section 5",
+   "quote": "The shear strength of soil is required for the analysis of all foundation and earthwork stability problems.",
+   "quote_form": "sentence",
+   "quote_verified_visual": null,
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V12.3.005",
+   "ref": "C-1119",
+   "type": "rule",
+   "title": "اختبارات الصخر الإنشائية لا تصلح إلا للصخر السليم",
+   "body": "الطرق القياسية لاختبار الصخر في المعمل للخواص الإنشائية هي للصخر السليم (intact rock) فقط.\nوالقاعدة: لا يجوز نقل نتائج الاختبار المعملي للصخر السليم إلى كتلة صخرية مشققة، فليست صخرًا سليمًا.",
+   "source_ref": "كود 106 · ص 7.1-154 · الفصل 3 · Section 8",
+   "quote": "Standard methods of testing rock in the laboratory for structural characteristics are only for intact rock.",
+   "quote_form": "sentence",
+   "quote_verified_visual": null,
+   "verified_by": "pdf_layer"
+  },
+  {
+   "unit_id": "V12.3.006",
+   "ref": "C-1120",
+   "type": "rule",
+   "title": "العينة «غير المقلقلة» لو ثبت أنها مقلقلة لا تُختبر",
+   "body": "العينات غير المقلقلة الخاصة باختبارات الخواص الإنشائية يجب أن تُناول بعناية لتجنب الإقلاقل، والعينة التي يُكتشف قبل الاختبار أنها مقلقلة لا تُختبر عادةً.\nوالعينات الناعمة المتماسكة الرطبة طبيعيًا في الأرض يجب ألا تُترك لتجف قبل الاختبار، لأن تغيرات لا رجعة فيها يمكن أن تحدث، والتربة العضوية أشد حساسية لذلك.\nوالتربة التي تحتوي أملاحًا كيميائية في ماء مسامها قد تتغير إذا أضيف ماء يخفف تركيز الملح، أو إذا أزيل الماء فركّز الملح أو ترسّب.",
+   "source_ref": "كود 106 · ص 7.1-117 · الفصل 3 · Section 1",
+   "quote": "sample found to be disturbed before testing normally should not be tested.",
+   "quote_form": "sentence",
+   "quote_verified_visual": null,
+   "verified_by": "pdf_layer"
+  }
+ ]
 }
