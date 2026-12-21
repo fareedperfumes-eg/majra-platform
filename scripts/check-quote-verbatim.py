@@ -880,6 +880,36 @@ def _flat(s):
     return re.sub(r"\s+", " ", str(s or "")).strip()
 
 
+def _spaceless(s):
+    """كل المسافات بتشال: المسافة اللي بتسقط في طبقة نص الـPDF (ligatures/kerning) مش فرق نص."""
+    return re.sub(r"\s+", "", str(s or ""))
+
+
+def _locate_spaceless(pq, pp):
+    """يرجّع (pp, start, end) لو الاقتباس موجود بعد شيل المسافات من الطرفين، وإلا None.
+    الفرق في حرف حقيقي لسه بيفشل — اللي بيسقط هو فرق المسافة بس."""
+    sq, sp = _spaceless(pq), _spaceless(pp)
+    if not sq:
+        return None
+    j = sp.find(sq)
+    if j < 0:
+        return None
+    cnt = 0
+    start = end = None
+    for idx, ch in enumerate(pp):
+        if ch.isspace():
+            continue
+        if cnt == j:
+            start = idx
+        cnt += 1
+        if start is not None and cnt == j + len(sq):
+            end = idx + 1
+            break
+    if start is None or end is None:
+        return None
+    return pp, start, end
+
+
 def _locate(q, page):
     """مكان الاقتباس كامل في نص الصفحة بعد تطبيع المسافات — (نص مسطّح، بداية، نهاية).
     الأولوية للنص الكامل (ده اللي بيثبت إن الاقتباس مش مقطوع)، وبعدها أول ٦ كلمات
@@ -896,6 +926,10 @@ def _locate(q, page):
         k = pp.find(h)
         if k >= 0:
             return pp, k, k + len(pq)
+    # آخر ملاذ: مطابقة بلا مسافات — المسافة الساقطة في طبقة الـPDF مش فرق نص.
+    hit = _locate_spaceless(pq, pp)
+    if hit:
+        return hit
     return pp, -1, -1
 
 
